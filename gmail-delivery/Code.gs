@@ -73,6 +73,11 @@ function setupReadingQueueSheet() {
   refreshReadingQueueSheetFromGenerated_();
 }
 
+/** Syncs the Drive-backed reading queue from the generated fallback library. */
+function syncReadingQueueSheet() {
+  ensureReadingQueueSheetCurrent_();
+}
+
 /** Logs the Drive-backed reading queue without sending email. */
 function logReadingQueueSummary() {
   const readings = getApprovedReadings_();
@@ -96,6 +101,11 @@ function sendDailyReading() {
     refreshRecipientStatusSheet_();
   } catch (error) {
     console.error(`Recipient status refresh failed: ${error.message}`);
+  }
+  try {
+    ensureReadingQueueSheetCurrent_();
+  } catch (error) {
+    console.error(`Reading queue refresh failed: ${error.message}`);
   }
   const sentIds = getSentReadingIds_();
   const readings = getApprovedReadings_();
@@ -130,6 +140,7 @@ function sendDailyReading() {
 
 /** Sends the owner an observability report without sending a poem. */
 function sendDailyStatusReport() {
+  ensureReadingQueueSheetCurrent_();
   sendStatusReport_({ event: "manual-status" });
 }
 
@@ -756,6 +767,48 @@ function refreshReadingQueueSheetFromGenerated_() {
     JSON.stringify(reading),
     "Seeded from Readings.gs"
   ]));
+  sheet.autoResizeColumns(1, 9);
+}
+
+function ensureReadingQueueSheetCurrent_() {
+  const spreadsheetId = getObservabilitySpreadsheetId_();
+  if (!spreadsheetId) return;
+
+  const sheet = getReadingQueueSheet_();
+  const existingRows = sheet.getLastRow() > 1
+    ? sheet.getRange(2, 1, sheet.getLastRow() - 1, 9).getDisplayValues()
+    : [];
+  const existingById = {};
+  existingRows.forEach((row, index) => {
+    const id = row[1];
+    if (id) existingById[id] = { rowNumber: index + 2, row };
+  });
+
+  const rowsToAppend = [];
+  GENERATED_READINGS.forEach((reading, index) => {
+    const existing = existingById[reading.id];
+    const row = [
+      index + 1,
+      reading.id,
+      existing ? existing.row[2] || "yes" : "yes",
+      reading.title,
+      reading.transliteration,
+      reading.collection,
+      reading.sourceUrl,
+      JSON.stringify(reading),
+      existing ? existing.row[8] || "Synced from Readings.gs" : "Appended from Readings.gs"
+    ];
+
+    if (existing) {
+      sheet.getRange(existing.rowNumber, 1, 1, 9).setValues([row]);
+    } else {
+      rowsToAppend.push(row);
+    }
+  });
+
+  if (rowsToAppend.length) {
+    sheet.getRange(sheet.getLastRow() + 1, 1, rowsToAppend.length, 9).setValues(rowsToAppend);
+  }
   sheet.autoResizeColumns(1, 9);
 }
 
