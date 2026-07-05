@@ -1,0 +1,253 @@
+{
+  "schemaVersion": 1,
+  "id": "bal-e-jibril-part02-13-قرطبہ-میں-لکھے-گئے",
+  "status": "draft",
+  "generatedAt": "2026-07-05T13:47:23.260Z",
+  "generator": {
+    "provider": "google-gemini-ai-studio",
+    "model": "gemini-3.1-flash-lite"
+  },
+  "usage": {
+    "source": "generateContent.usageMetadata",
+    "inputTokens": 864,
+    "cachedInputTokens": 0,
+    "outputTokens": 1676,
+    "thinkingTokens": 0,
+    "totalTokens": 2540
+  },
+  "cost": {
+    "currency": "USD",
+    "tier": "paid-standard",
+    "inputUsd": 0.000216,
+    "uncachedInputUsd": 0.000216,
+    "cachedInputUsd": 0,
+    "outputUsd": 0.0025139999999999997,
+    "totalUsd": 0.00273,
+    "rates": {
+      "inputPerMillionTokens": 0.25,
+      "cachedInputPerMillionTokens": 0.025,
+      "outputPerMillionTokens": 1.5,
+      "outputIncludesThinking": true
+    },
+    "pricingCheckedOn": "2026-06-25",
+    "pricingSourceUrl": "https://ai.google.dev/gemini-api/docs/pricing"
+  },
+  "source": {
+    "id": "bal-e-jibril-part02-13-قرطبہ-میں-لکھے-گئے",
+    "title": ") قرطبہ میں لکھے گئے (",
+    "sourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part02/13.htm",
+    "legacySourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part02/13.htm",
+    "sequence": 29,
+    "section": {
+      "key": "part02",
+      "kind": "ghazal",
+      "collection": "بالِ جبریل · حصہ دوم"
+    },
+    "collection": "بالِ جبریل · حصہ دوم",
+    "sourceChecked": true,
+    "importStatus": "reviewed_against_iqbal_academy_html",
+    "reviewNotes": [
+      "Promoted from full-book Academy import for batch generation.",
+      "Generated explanation, translation, context, and word meanings still require editorial review before public use.",
+      "Importer repair: removed the duplicated title line and restored the final line from the official Iqbal Academy page."
+    ],
+    "verses": [
+      {
+        "lines": [
+          "یہ حوریان فرنگی، دل و نظر کا حجاب",
+          "بہشت مغربیاں، جلوہ ہائے پا بہ رکاب"
+        ]
+      },
+      {
+        "lines": [
+          "دل و نظر کا سفینہ سنبھال کر لے جا",
+          "مہ و ستارہ ہیں بحر وجود میں گرداب"
+        ]
+      },
+      {
+        "lines": [
+          "جہان صوت و صدا میں سما نہیں سکتی",
+          "لطیفہ ازلی ہے فغان چنگ و رباب"
+        ]
+      },
+      {
+        "lines": [
+          "سکھا دیے ہیں اسے شیوہ ہائے خانقہی",
+          "فقیہ شہر کو صوفی نے کر دیا ہے خراب"
+        ]
+      },
+      {
+        "lines": [
+          "وہ سجدہ، روح زمیں جس سے کانپ جاتی تھی",
+          "اسی کو آج ترستے ہیں منبر و محراب"
+        ]
+      },
+      {
+        "lines": [
+          "سنی نہ مصر و فلسطیں میں وہ اذاں میں نے",
+          "دیا تھا جس نے پہاڑوں کو رعشہ سیماب"
+        ]
+      },
+      {
+        "lines": [
+          "ہوائے قرطبہ! شاید یہ ہے اثر تیرا",
+          "مری نوا میں ہے سوز و سرور عہد شباب"
+        ]
+      }
+    ],
+    "verification": {
+      "source": "Iqbal Academy Pakistan Unicode HTML",
+      "checkedOn": "2026-07-05",
+      "note": "Promoted from the full-book Academy import for batch generation."
+    }
+  },
+  "annotations": {
+    "verseAnnotations": [
+      {
+        "verseIndex": 0,
+        "explanationUrdu": "اس شعر میں شاعر مغربی تہذیب کی ظاہری چمک دمک کو دل اور نظر کے لیے ایک رکاوٹ قرار دے رہے ہیں۔ یہاں حوریانِ فرنگی سے مراد مغربی معاشرت کی دلکشی ہے جو انسان کو روحانیت سے دور کر دیتی ہے۔",
+        "englishTranslation": "These European houris are a veil for the heart and sight; the paradise of the Westerners is but a display of those ready to depart.",
+        "difficultWords": [
+          {
+            "term": "حوریان فرنگی",
+            "meaningUrdu": "مغربی عورتیں"
+          },
+          {
+            "term": "حجاب",
+            "meaningUrdu": "پردہ یا رکاوٹ"
+          },
+          {
+            "term": "پا بہ رکاب",
+            "meaningUrdu": "سفر کے لیے تیار"
+          }
+        ]
+      },
+      {
+        "verseIndex": 1,
+        "explanationUrdu": "شاعر نصیحت کر رہے ہیں کہ انسان کو اپنی روحانی کشتی کو سنبھال کر چلانا چاہیے کیونکہ دنیا کی مادی زندگی میں چاند اور ستارے بھی خطرے کی مانند ہیں۔",
+        "englishTranslation": "Take your heart and sight's vessel carefully; the moon and stars are whirlpools in the ocean of existence.",
+        "difficultWords": [
+          {
+            "term": "سفینہ",
+            "meaningUrdu": "کشتی"
+          },
+          {
+            "term": "بحر وجود",
+            "meaningUrdu": "ہستی کا سمندر"
+          },
+          {
+            "term": "گرداب",
+            "meaningUrdu": "بھنور"
+          }
+        ]
+      },
+      {
+        "verseIndex": 2,
+        "explanationUrdu": "یہاں شاعر کا کہنا ہے کہ اصل روحانی حقیقت یا الہامی نغمہ دنیاوی ساز و سامان کی آوازوں میں قید نہیں ہو سکتا۔",
+        "englishTranslation": "It cannot be contained in the world of sound and noise; the eternal subtlety is the lament of the harp and lute.",
+        "difficultWords": [
+          {
+            "term": "جہان صوت و صدا",
+            "meaningUrdu": "آوازوں کی دنیا"
+          },
+          {
+            "term": "لطیفہ ازلی",
+            "meaningUrdu": "قدیم اور باریک حقیقت"
+          },
+          {
+            "term": "فغان",
+            "meaningUrdu": "فریاد یا نالہ"
+          }
+        ]
+      },
+      {
+        "verseIndex": 3,
+        "explanationUrdu": "شاعر تنقید کر رہے ہیں کہ مذہبی پیشواؤں نے تصوف کے نام پر ایسی رسومات اپنا لی ہیں جو ان کے اصل کام سے ہٹ کر ہیں۔",
+        "englishTranslation": "He has taught him the ways of the monastery; the Sufi has corrupted the jurist of the city.",
+        "difficultWords": [
+          {
+            "term": "شیوہ ہائے خانقہی",
+            "meaningUrdu": "خانقاہ کے طریقے"
+          },
+          {
+            "term": "فقیہ",
+            "meaningUrdu": "شریعت کا عالم"
+          },
+          {
+            "term": "خراب",
+            "meaningUrdu": "بگاڑ دینا"
+          }
+        ]
+      },
+      {
+        "verseIndex": 4,
+        "explanationUrdu": "اس شعر میں ماضی کے اس سجدے کی یاد دلائی گئی ہے جس میں خلوص اور طاقت تھی، اور اب مساجد میں اس کیفیت کا فقدان ہے۔",
+        "englishTranslation": "That prostration, from which the spirit of the earth used to tremble; the pulpit and the prayer niche yearn for it today.",
+        "difficultWords": [
+          {
+            "term": "منبر",
+            "meaningUrdu": "خطبہ دینے کی جگہ"
+          },
+          {
+            "term": "محراب",
+            "meaningUrdu": "مسجد کا وہ حصہ جہاں امام کھڑا ہوتا ہے"
+          }
+        ]
+      },
+      {
+        "verseIndex": 5,
+        "explanationUrdu": "شاعر اپنے مشاہدے کا ذکر کر رہے ہیں کہ مصر اور فلسطین میں انہیں وہ ایمان افروز اذان سننے کو نہیں ملی جس میں پہاڑوں کو ہلا دینے والی طاقت تھی۔",
+        "englishTranslation": "I did not hear that call to prayer in Egypt or Palestine, which had once given the mountains the tremor of quicksilver.",
+        "difficultWords": [
+          {
+            "term": "اذان",
+            "meaningUrdu": "نماز کے لیے پکار"
+          },
+          {
+            "term": "رعشہ سیماب",
+            "meaningUrdu": "پارے کی طرح تھرتھراہٹ"
+          }
+        ]
+      },
+      {
+        "verseIndex": 6,
+        "explanationUrdu": "شاعر قرطبہ کی ہوا کو مخاطب کر کے کہہ رہے ہیں کہ شاید یہ تیرے ہی اثرات ہیں کہ میری شاعری میں جوانی کا سوز اور جوش دوبارہ پیدا ہو گیا ہے۔",
+        "englishTranslation": "O breeze of Cordoba! Perhaps this is your effect; in my voice is the burning and joy of the age of youth.",
+        "difficultWords": [
+          {
+            "term": "نوا",
+            "meaningUrdu": "آواز یا گیت"
+          },
+          {
+            "term": "سوز و سرور",
+            "meaningUrdu": "درد اور خوشی"
+          },
+          {
+            "term": "عہد شباب",
+            "meaningUrdu": "جوانی کا زمانہ"
+          }
+        ]
+      }
+    ],
+    "reflectionQuestion": "How does the poet contrast the external beauty of Western culture with the internal spiritual decay he observes in his own society?",
+    "takeaway": "The poem serves as a reflection on the loss of spiritual intensity and the need to reclaim the sincerity of faith that once moved mountains.",
+    "themes": [
+      "Spiritual decline",
+      "Critique of Western influence",
+      "Nostalgia for Islamic heritage",
+      "The power of authentic faith"
+    ],
+    "historicalContext": {
+      "period": "بالِ جبریل (1935)",
+      "place": "قرطبہ (اسپین)",
+      "summaryUrdu": "یہ نظم بالِ جبریل کے دوسرے حصے میں شامل ہے۔ اس کا عنوان قرطبہ میں لکھے گئے ہے، جو شاعر کے دورہ اسپین کی عکاسی کرتا ہے۔",
+      "summaryEnglish": "This poem is part of the second section of Bal-e-Jibril. The title indicates it was written in Cordoba, reflecting the poet's visit to Spain.",
+      "confidence": "verified",
+      "sourceNote": "The title and collection are explicitly provided in the source metadata."
+    },
+    "editorialWarnings": [
+      "The interpretation of 'حوریان فرنگی' as Western culture is a common literary reading but remains an interpretation.",
+      "The connection between the poet's personal state and the 'breeze of Cordoba' is poetic and should not be taken as a literal historical account of the poem's composition moment."
+    ]
+  }
+}

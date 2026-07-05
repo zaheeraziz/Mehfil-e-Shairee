@@ -1,0 +1,207 @@
+{
+  "schemaVersion": 1,
+  "id": "bal-e-jibril-part02-12-پوچھ-اس-سے-کہ-مقبول-ہے-فطرت",
+  "status": "draft",
+  "generatedAt": "2026-07-05T13:37:25.223Z",
+  "generator": {
+    "provider": "google-gemini-ai-studio",
+    "model": "gemini-3.1-flash-lite"
+  },
+  "usage": {
+    "source": "generateContent.usageMetadata",
+    "inputTokens": 800,
+    "cachedInputTokens": 0,
+    "outputTokens": 1415,
+    "thinkingTokens": 0,
+    "totalTokens": 2215
+  },
+  "cost": {
+    "currency": "USD",
+    "tier": "paid-standard",
+    "inputUsd": 0.0002,
+    "uncachedInputUsd": 0.0002,
+    "cachedInputUsd": 0,
+    "outputUsd": 0.0021225000000000003,
+    "totalUsd": 0.0023225000000000003,
+    "rates": {
+      "inputPerMillionTokens": 0.25,
+      "cachedInputPerMillionTokens": 0.025,
+      "outputPerMillionTokens": 1.5,
+      "outputIncludesThinking": true
+    },
+    "pricingCheckedOn": "2026-06-25",
+    "pricingSourceUrl": "https://ai.google.dev/gemini-api/docs/pricing"
+  },
+  "source": {
+    "id": "bal-e-jibril-part02-12-پوچھ-اس-سے-کہ-مقبول-ہے-فطرت",
+    "title": "پوچھ اس سے کہ مقبول ہے فطرت کی گواہی",
+    "sourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part02/12.htm",
+    "legacySourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part02/12.htm",
+    "sequence": 28,
+    "section": {
+      "key": "part02",
+      "kind": "ghazal",
+      "collection": "بالِ جبریل · حصہ دوم"
+    },
+    "collection": "بالِ جبریل · حصہ دوم",
+    "sourceChecked": true,
+    "importStatus": "reviewed_against_iqbal_academy_html",
+    "reviewNotes": [
+      "Promoted from full-book Academy import for batch generation.",
+      "Generated explanation, translation, context, and word meanings still require editorial review before public use."
+    ],
+    "verses": [
+      {
+        "lines": [
+          "پوچھ اس سے کہ مقبول ہے فطرت کی گواہی",
+          "تو صاحب منزل ہے کہ بھٹکا ہوا راہی"
+        ]
+      },
+      {
+        "lines": [
+          "کافر ہے مسلماں تو نہ شاہی نہ فقیری",
+          "مومن ہے تو کرتا ہے فقیری میں بھی شاہی"
+        ]
+      },
+      {
+        "lines": [
+          "کافر ہے تو شمشیر پہ کرتا ہے بھروسا",
+          "مومن ہے تو بے تیغ بھی لڑتا ہے سپاہی"
+        ]
+      },
+      {
+        "lines": [
+          "کافر ہے تو ہے تابع تقدیر مسلماں",
+          "مومن ہے تو وہ آپ ہے تقدیر الہی"
+        ]
+      },
+      {
+        "lines": [
+          "میں نے توکیا پردئہ اسرار کو بھی چاک",
+          "دیرینہ ہے تیرا مرض کور نگاہی"
+        ]
+      }
+    ],
+    "verification": {
+      "source": "Iqbal Academy Pakistan Unicode HTML",
+      "checkedOn": "2026-07-05",
+      "note": "Promoted from the full-book Academy import for batch generation."
+    }
+  },
+  "annotations": {
+    "verseAnnotations": [
+      {
+        "verseIndex": 0,
+        "explanationUrdu": "اس شعر میں شاعر انسان کو اپنی اندرونی کیفیت پر غور کرنے کی دعوت دے رہا ہے۔ فطرت کی گواہی سے مراد انسان کا اپنا ضمیر یا اس کی فطری صلاحیتیں ہو سکتی ہیں، جو اسے بتاتی ہیں کہ وہ اپنے مقصدِ حیات تک پہنچ چکا ہے یا ابھی راستے میں بھٹک رہا ہے۔",
+        "englishTranslation": "Ask him if the testimony of nature is accepted, whether you are the master of the destination or a lost traveler.",
+        "difficultWords": [
+          {
+            "term": "مقبول",
+            "meaningUrdu": "قبول کیا ہوا"
+          },
+          {
+            "term": "فطرت",
+            "meaningUrdu": "قدرتی مزاج"
+          },
+          {
+            "term": "صاحب منزل",
+            "meaningUrdu": "منزل تک پہنچنے والا"
+          },
+          {
+            "term": "راہی",
+            "meaningUrdu": "مسافر"
+          }
+        ]
+      },
+      {
+        "verseIndex": 1,
+        "explanationUrdu": "یہاں مومن اور کافر کے فرق کو بیان کیا گیا ہے۔ شاعر کے نزدیک مومن وہ ہے جو اپنی روحانی طاقت سے فقیری میں بھی بادشاہوں جیسی شان رکھتا ہے، جبکہ ایمان سے خالی شخص نہ تو حقیقی حکمران ہے اور نہ ہی حقیقی فقیر۔",
+        "englishTranslation": "If a Muslim is a disbeliever, then there is neither kingship nor asceticism; if he is a believer, he exercises kingship even in asceticism.",
+        "difficultWords": [
+          {
+            "term": "شاہی",
+            "meaningUrdu": "بادشاہت"
+          },
+          {
+            "term": "فقیری",
+            "meaningUrdu": "درویشی"
+          }
+        ]
+      },
+      {
+        "verseIndex": 2,
+        "explanationUrdu": "اس شعر میں طاقت کے سرچشمے پر بات کی گئی ہے۔ کافر مادی ہتھیاروں پر انحصار کرتا ہے، جبکہ مومن کے لیے اس کا ایمان ہی اس کی سب سے بڑی طاقت ہے، جس کے سہارے وہ بغیر ہتھیار کے بھی لڑ سکتا ہے۔",
+        "englishTranslation": "If he is a disbeliever, he relies on the sword; if he is a believer, he fights as a soldier even without a blade.",
+        "difficultWords": [
+          {
+            "term": "شمشیر",
+            "meaningUrdu": "تلوار"
+          },
+          {
+            "term": "بے تیغ",
+            "meaningUrdu": "بغیر تلوار کے"
+          }
+        ]
+      },
+      {
+        "verseIndex": 3,
+        "explanationUrdu": "یہاں تقدیر کے تصور کو واضح کیا گیا ہے۔ شاعر کہتا ہے کہ ایمان سے محروم شخص تقدیر کا غلام بن جاتا ہے، جبکہ مومن اپنی عملی جدوجہد سے اللہ کی تقدیر کا مظہر بن جاتا ہے۔",
+        "englishTranslation": "If he is a disbeliever, the Muslim is a follower of fate; if he is a believer, he himself is the divine fate.",
+        "difficultWords": [
+          {
+            "term": "تابع",
+            "meaningUrdu": "پیروکار"
+          },
+          {
+            "term": "تقدیر",
+            "meaningUrdu": "مقدر"
+          }
+        ]
+      },
+      {
+        "verseIndex": 4,
+        "explanationUrdu": "شاعر یہاں مخاطب کی بصیرت پر تنقید کر رہا ہے۔ وہ کہتا ہے کہ میں نے تو حقیقت کے پردے چاک کر دیے ہیں، لیکن تمہاری بصیرت کی کمی ایک پرانی بیماری کی طرح ہے۔",
+        "englishTranslation": "I have even torn the veil of secrets; your ailment of short-sightedness is ancient.",
+        "difficultWords": [
+          {
+            "term": "پردئہ اسرار",
+            "meaningUrdu": "رازوں کا پردہ"
+          },
+          {
+            "term": "چاک",
+            "meaningUrdu": "پھاڑنا"
+          },
+          {
+            "term": "دیرینہ",
+            "meaningUrdu": "پرانا"
+          },
+          {
+            "term": "کور نگاہی",
+            "meaningUrdu": "بصیرت کی کمی"
+          }
+        ]
+      }
+    ],
+    "reflectionQuestion": "How does the poet distinguish between material reliance and spiritual strength in the context of the believer's identity?",
+    "takeaway": "The poem emphasizes that true power and status are derived from faith and internal conviction rather than external circumstances or material tools.",
+    "themes": [
+      "Faith",
+      "Self-realization",
+      "Destiny",
+      "Spiritual strength vs Materialism"
+    ],
+    "historicalContext": {
+      "period": "Unknown",
+      "place": "Unknown",
+      "summaryUrdu": "یہ نظم علامہ اقبال کی کتاب 'بالِ جبریل' کے دوسرے حصے میں شامل ہے۔ اس مجموعے کی اشاعت کا دورانیہ بیسویں صدی کے اوائل کا ہے، تاہم اس مخصوص نظم کے لکھنے کے مقام اور وقت کے بارے میں کوئی حتمی معلومات دستیاب نہیں ہیں۔",
+      "summaryEnglish": "This poem is included in the second part of Allama Iqbal's collection 'Bal-e-Jibril'. While the collection was published in the early 20th century, there is no specific information available regarding the time or place of composition for this particular poem.",
+      "confidence": "likely",
+      "sourceNote": "Context is derived from the collection-level metadata provided by Iqbal Academy Pakistan."
+    },
+    "editorialWarnings": [
+      "The interpretation of 'taqdeer-e-ilahi' in the fourth verse is complex and requires careful theological study to avoid oversimplification.",
+      "The term 'kaafir' is used here in a specific philosophical and spiritual context by the poet, which should not be conflated with common legalistic definitions.",
+      "The historical context is limited to the collection publication and does not provide specific dates for this poem."
+    ]
+  }
+}

@@ -1,0 +1,265 @@
+{
+  "schemaVersion": 1,
+  "id": "bal-e-jibril-part02-10-دل-سوز-سے-خالی-ہے-نگہ-پاک",
+  "status": "draft",
+  "generatedAt": "2026-07-05T13:37:13.168Z",
+  "generator": {
+    "provider": "google-gemini-ai-studio",
+    "model": "gemini-3.1-flash-lite"
+  },
+  "usage": {
+    "source": "generateContent.usageMetadata",
+    "inputTokens": 844,
+    "cachedInputTokens": 0,
+    "outputTokens": 1719,
+    "thinkingTokens": 0,
+    "totalTokens": 2563
+  },
+  "cost": {
+    "currency": "USD",
+    "tier": "paid-standard",
+    "inputUsd": 0.000211,
+    "uncachedInputUsd": 0.000211,
+    "cachedInputUsd": 0,
+    "outputUsd": 0.0025785,
+    "totalUsd": 0.0027895,
+    "rates": {
+      "inputPerMillionTokens": 0.25,
+      "cachedInputPerMillionTokens": 0.025,
+      "outputPerMillionTokens": 1.5,
+      "outputIncludesThinking": true
+    },
+    "pricingCheckedOn": "2026-06-25",
+    "pricingSourceUrl": "https://ai.google.dev/gemini-api/docs/pricing"
+  },
+  "source": {
+    "id": "bal-e-jibril-part02-10-دل-سوز-سے-خالی-ہے-نگہ-پاک",
+    "title": "دل سوز سے خالی ہے، نگہ پاک نہیں ہے",
+    "sourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part02/10.htm",
+    "legacySourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part02/10.htm",
+    "sequence": 26,
+    "section": {
+      "key": "part02",
+      "kind": "ghazal",
+      "collection": "بالِ جبریل · حصہ دوم"
+    },
+    "collection": "بالِ جبریل · حصہ دوم",
+    "sourceChecked": true,
+    "importStatus": "reviewed_against_iqbal_academy_html",
+    "reviewNotes": [
+      "Promoted from full-book Academy import for batch generation.",
+      "Generated explanation, translation, context, and word meanings still require editorial review before public use."
+    ],
+    "verses": [
+      {
+        "lines": [
+          "دل سوز سے خالی ہے، نگہ پاک نہیں ہے",
+          "پھر اس میں عجب کیا کہ تو بے باک نہیں ہے"
+        ]
+      },
+      {
+        "lines": [
+          "ہے ذوق تجلی بھی اسی خاک میں پنہاں",
+          "غافل! تو نرا صاحب ادراک نہیں ہے"
+        ]
+      },
+      {
+        "lines": [
+          "وہ آنکھ کہ ہے سرم ہ افرنگ سے روشن",
+          "پرکار و سخن ساز ہے، نم ناک نہیں ہے"
+        ]
+      },
+      {
+        "lines": [
+          "کیا صوفی و ملا کو خبر میرے جنوں کی",
+          "ان کا سر دامن بھی ابھی چاک نہیں ہے"
+        ]
+      },
+      {
+        "lines": [
+          "کب تک رہے محکومی انجم میں مری خاک",
+          "یا میں نہیں، یا گردش افلاک نہیں ہے"
+        ]
+      },
+      {
+        "lines": [
+          "بجلی ہوں، نظر کوہ و بیاباں پہ ہے مری",
+          "میرے لیے شایاں خس و خاشاک نہیں ہے"
+        ]
+      },
+      {
+        "lines": [
+          "عالم ہے فقط مومن جاں باز کی میراث",
+          "مومن نہیں جو صاحب لولاک نہیں ہے!"
+        ]
+      }
+    ],
+    "verification": {
+      "source": "Iqbal Academy Pakistan Unicode HTML",
+      "checkedOn": "2026-07-05",
+      "note": "Promoted from the full-book Academy import for batch generation."
+    }
+  },
+  "annotations": {
+    "verseAnnotations": [
+      {
+        "verseIndex": 0,
+        "explanationUrdu": "شاعر کہتا ہے کہ اگر دل میں جذبہ اور تڑپ نہ ہو اور نظر میں پاکیزگی نہ ہو تو انسان میں جرات اور بے باکی پیدا نہیں ہوتی۔",
+        "englishTranslation": "The heart is devoid of passion, the gaze is not pure; then what is the wonder that you are not bold?",
+        "difficultWords": [
+          {
+            "term": "سوز",
+            "meaningUrdu": "تڑپ، جلن"
+          },
+          {
+            "term": "نگہ",
+            "meaningUrdu": "نظر"
+          },
+          {
+            "term": "بے باک",
+            "meaningUrdu": "نڈر، جری"
+          }
+        ]
+      },
+      {
+        "verseIndex": 1,
+        "explanationUrdu": "انسان کی مٹی میں ہی خدا کی تجلی دیکھنے کی صلاحیت چھپی ہے، لیکن غفلت کی وجہ سے وہ صرف عقل تک محدود رہ گیا ہے۔",
+        "englishTranslation": "The desire for divine manifestation is also hidden in this dust; O heedless one! You are not merely a possessor of intellect.",
+        "difficultWords": [
+          {
+            "term": "ذوق",
+            "meaningUrdu": "شوق، طلب"
+          },
+          {
+            "term": "تجلی",
+            "meaningUrdu": "خدا کا نور، ظہور"
+          },
+          {
+            "term": "پنہاں",
+            "meaningUrdu": "چھپا ہوا"
+          },
+          {
+            "term": "ادراک",
+            "meaningUrdu": "سمجھ، عقل"
+          }
+        ]
+      },
+      {
+        "verseIndex": 2,
+        "explanationUrdu": "جو آنکھ مغربی تہذیب کے اثر میں آ کر روشن ہوئی ہے، وہ صرف ظاہری ہنر اور گفتگو میں ماہر ہے، اس میں روحانی گداز نہیں ہے۔",
+        "englishTranslation": "That eye which is illuminated by the kohl of the West, is skilled and eloquent, but not moist with tears.",
+        "difficultWords": [
+          {
+            "term": "سرمہ",
+            "meaningUrdu": "آنکھوں میں لگانے والی دوا"
+          },
+          {
+            "term": "افرنگ",
+            "meaningUrdu": "مغرب، یورپ"
+          },
+          {
+            "term": "پرکار",
+            "meaningUrdu": "ہنر مند"
+          },
+          {
+            "term": "نم ناک",
+            "meaningUrdu": "آنسوؤں سے بھیگی ہوئی"
+          }
+        ]
+      },
+      {
+        "verseIndex": 3,
+        "explanationUrdu": "صوفی اور ملا کی روایتی سوچ عشق کے جنون کو نہیں سمجھ سکتی کیونکہ ان کا دامن ابھی تک عشق کی راہ میں تار تار نہیں ہوا۔",
+        "englishTranslation": "What do the Sufi and the Mullah know of my madness? Their hem is not yet torn.",
+        "difficultWords": [
+          {
+            "term": "جنوں",
+            "meaningUrdu": "دیوانگی، عشق"
+          },
+          {
+            "term": "دامن",
+            "meaningUrdu": "کپڑے کا نچلا حصہ"
+          },
+          {
+            "term": "چاک",
+            "meaningUrdu": "پھٹا ہوا"
+          }
+        ]
+      },
+      {
+        "verseIndex": 4,
+        "explanationUrdu": "شاعر ستاروں اور گردشِ افلاک کی محکومی سے نکلنے کا عزم ظاہر کر رہا ہے، یا تو وہ خود بدل جائے گا یا کائنات کا نظام بدل جائے گا۔",
+        "englishTranslation": "How long will my dust remain under the subjugation of the stars? Either I do not exist, or the revolution of the heavens does not.",
+        "difficultWords": [
+          {
+            "term": "محکومی",
+            "meaningUrdu": "غلامی"
+          },
+          {
+            "term": "انجم",
+            "meaningUrdu": "ستارے"
+          },
+          {
+            "term": "گردش افلاک",
+            "meaningUrdu": "آسمانوں کا گھومنا"
+          }
+        ]
+      },
+      {
+        "verseIndex": 5,
+        "explanationUrdu": "اپنی ہمت اور عزم کو بجلی سے تشبیہ دی ہے، جس کی نظر بلند مقاصد پر ہے اور وہ معمولی چیزوں میں نہیں الجھتا۔",
+        "englishTranslation": "I am lightning, my gaze is upon the mountains and the deserts; for me, straw and rubbish are not worthy.",
+        "difficultWords": [
+          {
+            "term": "شایاں",
+            "meaningUrdu": "لائق، مناسب"
+          },
+          {
+            "term": "خس و خاشاک",
+            "meaningUrdu": "تنکے اور کوڑا کرکٹ"
+          }
+        ]
+      },
+      {
+        "verseIndex": 6,
+        "explanationUrdu": "دنیا اسی مومن کی میراث ہے جو جان دینے کے لیے تیار ہو اور جس کا تعلق حضورِ اکرم ﷺ کی ذات سے گہرا ہو۔",
+        "englishTranslation": "The world is only the inheritance of the self-sacrificing believer; he is not a believer who is not a possessor of 'Lawlak'.",
+        "difficultWords": [
+          {
+            "term": "جاں باز",
+            "meaningUrdu": "جان دینے والا"
+          },
+          {
+            "term": "میراث",
+            "meaningUrdu": "ورثہ"
+          },
+          {
+            "term": "لولاک",
+            "meaningUrdu": "حضور ﷺ کی شان میں اشارہ"
+          }
+        ]
+      }
+    ],
+    "reflectionQuestion": "How does the poet contrast the 'intellectual' knowledge of the West with the 'passionate' knowledge of the believer?",
+    "takeaway": "True spiritual strength and worldly success require both a passionate heart and a connection to divine truth, rather than mere intellectual or material skill.",
+    "themes": [
+      "Passion vs Intellect",
+      "Spiritual Awakening",
+      "Self-Reliance",
+      "Critique of Materialism"
+    ],
+    "historicalContext": {
+      "period": "Unknown",
+      "place": "Unknown",
+      "summaryUrdu": "یہ نظم بالِ جبریل کے حصہ دوم میں شامل ہے۔ اس مجموعے کی اشاعت کا دورانیہ بیسویں صدی کے اوائل کا ہے۔",
+      "summaryEnglish": "This poem is part of the second section of Bal-e-Jibril. The collection was published in the early 20th century.",
+      "confidence": "likely",
+      "sourceNote": "Context derived from the collection title provided in the source metadata."
+    },
+    "editorialWarnings": [
+      "The term 'Lawlak' is a complex theological reference to the Hadith-e-Qudsi 'Lawlaka lama khalaqtu al-aflak'; its interpretation here is simplified for educational purposes.",
+      "The historical context is based on the collection's general publication period rather than specific poem-level data.",
+      "The translation of 'Sarma-e-Afrang' as 'kohl of the West' is a literal rendering of the metaphor."
+    ]
+  }
+}

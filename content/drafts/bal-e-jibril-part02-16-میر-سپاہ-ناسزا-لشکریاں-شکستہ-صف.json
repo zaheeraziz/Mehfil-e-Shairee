@@ -1,0 +1,277 @@
+{
+  "schemaVersion": 1,
+  "id": "bal-e-jibril-part02-16-میر-سپاہ-ناسزا-لشکریاں-شکستہ-صف",
+  "status": "draft",
+  "generatedAt": "2026-07-05T13:47:51.455Z",
+  "generator": {
+    "provider": "google-gemini-ai-studio",
+    "model": "gemini-3.1-flash-lite"
+  },
+  "usage": {
+    "source": "generateContent.usageMetadata",
+    "inputTokens": 858,
+    "cachedInputTokens": 0,
+    "outputTokens": 1891,
+    "thinkingTokens": 0,
+    "totalTokens": 2749
+  },
+  "cost": {
+    "currency": "USD",
+    "tier": "paid-standard",
+    "inputUsd": 0.0002145,
+    "uncachedInputUsd": 0.0002145,
+    "cachedInputUsd": 0,
+    "outputUsd": 0.0028365,
+    "totalUsd": 0.003051,
+    "rates": {
+      "inputPerMillionTokens": 0.25,
+      "cachedInputPerMillionTokens": 0.025,
+      "outputPerMillionTokens": 1.5,
+      "outputIncludesThinking": true
+    },
+    "pricingCheckedOn": "2026-06-25",
+    "pricingSourceUrl": "https://ai.google.dev/gemini-api/docs/pricing"
+  },
+  "source": {
+    "id": "bal-e-jibril-part02-16-میر-سپاہ-ناسزا-لشکریاں-شکستہ-صف",
+    "title": "میر سپاہ ناسزا، لشکریاں شکستہ صف",
+    "sourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part02/16.htm",
+    "legacySourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part02/16.htm",
+    "sequence": 32,
+    "section": {
+      "key": "part02",
+      "kind": "ghazal",
+      "collection": "بالِ جبریل · حصہ دوم"
+    },
+    "collection": "بالِ جبریل · حصہ دوم",
+    "sourceChecked": true,
+    "importStatus": "reviewed_against_iqbal_academy_html",
+    "reviewNotes": [
+      "Promoted from full-book Academy import for batch generation.",
+      "Generated explanation, translation, context, and word meanings still require editorial review before public use."
+    ],
+    "verses": [
+      {
+        "lines": [
+          "میر سپاہ ناسزا، لشکریاں شکستہ صف",
+          "آہ! وہ تیر نیم کش جس کا نہ ہو کوئی ہدف"
+        ]
+      },
+      {
+        "lines": [
+          "تیرے محیط میں کہیں گوہر زندگی نہیں",
+          "ڈھونڈ چکا میں موج موج، دیکھ چکا صدف صدف"
+        ]
+      },
+      {
+        "lines": [
+          "عشق بتاں سے ہاتھ اٹھا، اپنی خودی میں ڈوب جا",
+          "نقش و نگار دیر میں خون جگر نہ کر تلف"
+        ]
+      },
+      {
+        "lines": [
+          "کھول کے کیا بیاں کروں سر مقام مرگ و عشق",
+          "عشق ہے مرگ با شرف، مرگ حیات بے شرف"
+        ]
+      },
+      {
+        "lines": [
+          "صحبت پیر روم سے مجھ پہ ہوا یہ راز فاش",
+          "لاکھ حکیم سر بجیب، ایک کلیم سر بکف"
+        ]
+      },
+      {
+        "lines": [
+          "مثل کلیم ہو اگر معرکہ آزما کوئی",
+          "اب بھی درخت طور سے آتی ہے بانگ' لا تخف"
+        ]
+      },
+      {
+        "lines": [
+          "خیرہ نہ کر سکا مجھے جلوہ دانش فرنگ",
+          "سرمہ ہے میری آنکھ کا خاک مدینہ و نجف"
+        ]
+      }
+    ],
+    "verification": {
+      "source": "Iqbal Academy Pakistan Unicode HTML",
+      "checkedOn": "2026-07-05",
+      "note": "Promoted from the full-book Academy import for batch generation."
+    }
+  },
+  "annotations": {
+    "verseAnnotations": [
+      {
+        "verseIndex": 0,
+        "explanationUrdu": "اس شعر میں شاعر ایک ایسی فوج اور اس کے سپہ سالار کی کیفیت بیان کر رہے ہیں جو غیر منظم اور کمزور ہے۔ تیر نیم کش سے مراد وہ تیر ہے جو کمان سے پوری طرح نہ نکلا ہو، یعنی ایک ایسا عمل جو ادھورا اور بے مقصد ہو۔",
+        "englishTranslation": "The commander of the army is unworthy, the soldiers are broken in ranks; Alas! That half-drawn arrow which has no target.",
+        "difficultWords": [
+          {
+            "term": "میر سپاہ",
+            "meaningUrdu": "فوج کا سردار"
+          },
+          {
+            "term": "ناسزا",
+            "meaningUrdu": "نااہل یا غیر مناسب"
+          },
+          {
+            "term": "شکستہ صف",
+            "meaningUrdu": "بکھری ہوئی قطاریں"
+          },
+          {
+            "term": "تیر نیم کش",
+            "meaningUrdu": "وہ تیر جو کمان میں تھوڑا کھنچا ہوا ہو"
+          }
+        ]
+      },
+      {
+        "verseIndex": 1,
+        "explanationUrdu": "شاعر یہاں دنیا کو ایک سمندر سے تشبیہ دے رہے ہیں اور کہہ رہے ہیں کہ اس میں زندگی کا اصل جوہر یا مقصد نہیں ملتا۔ موج اور صدف کی تلاش سے مراد ہر ممکن جگہ پر زندگی کی حقیقت کو ڈھونڈنا ہے۔",
+        "englishTranslation": "In your ocean there is no pearl of life anywhere; I have searched every wave, I have looked into every seashell.",
+        "difficultWords": [
+          {
+            "term": "محیط",
+            "meaningUrdu": "سمندر"
+          },
+          {
+            "term": "گوہر",
+            "meaningUrdu": "موتی"
+          },
+          {
+            "term": "صدف",
+            "meaningUrdu": "سیپی"
+          }
+        ]
+      },
+      {
+        "verseIndex": 2,
+        "explanationUrdu": "یہاں شاعر ظاہری بت پرستی یا مادی دنیا کی محبت چھوڑ کر اپنی ذات (خودی) کی پہچان پر زور دے رہے ہیں۔ دیر (مندر) کے نقش و نگار سے مراد دنیاوی آرائش ہے۔",
+        "englishTranslation": "Give up the love of idols, dive into your own self; Do not waste the blood of your liver on the carvings of the temple.",
+        "difficultWords": [
+          {
+            "term": "عشق بتاں",
+            "meaningUrdu": "بتوں کی محبت"
+          },
+          {
+            "term": "خودی",
+            "meaningUrdu": "ذات کا عرفان"
+          },
+          {
+            "term": "دیر",
+            "meaningUrdu": "مندر"
+          },
+          {
+            "term": "تلف",
+            "meaningUrdu": "ضائع"
+          }
+        ]
+      },
+      {
+        "verseIndex": 3,
+        "explanationUrdu": "شاعر عشق اور موت کے تعلق کو بیان کر رہے ہیں۔ ان کے نزدیک وہ موت جو عزت اور مقصد کے ساتھ ہو، اس زندگی سے بہتر ہے جو بے عزتی اور بے مقصد ہو۔",
+        "englishTranslation": "How can I explain the secret of the station of death and love; Love is an honorable death, death is a dishonorable life.",
+        "difficultWords": [
+          {
+            "term": "مقام",
+            "meaningUrdu": "درجہ یا ٹھکانہ"
+          },
+          {
+            "term": "با شرف",
+            "meaningUrdu": "عزت والا"
+          },
+          {
+            "term": "بے شرف",
+            "meaningUrdu": "بے عزت"
+          }
+        ]
+      },
+      {
+        "verseIndex": 4,
+        "explanationUrdu": "مولانا رومی کی تعلیمات کا حوالہ دیتے ہوئے شاعر کہہ رہے ہیں کہ بہت سے دانشور صرف سوچ بچار میں لگے رہتے ہیں، جبکہ اصل کامیابی اس شخص کی ہے جو عملی جدوجہد کے لیے تیار ہو۔",
+        "englishTranslation": "From the company of the Sage of Rum, this secret was revealed to me; A hundred thousand sages are lost in thought, one Moses is ready for action.",
+        "difficultWords": [
+          {
+            "term": "صحبت",
+            "meaningUrdu": "ساتھ یا مجلس"
+          },
+          {
+            "term": "پیر روم",
+            "meaningUrdu": "مولانا جلال الدین رومی"
+          },
+          {
+            "term": "سر بجیب",
+            "meaningUrdu": "سوچ میں ڈوبا ہوا"
+          },
+          {
+            "term": "سر بکف",
+            "meaningUrdu": "جان ہتھیلی پر لیے ہوئے"
+          }
+        ]
+      },
+      {
+        "verseIndex": 5,
+        "explanationUrdu": "یہاں حضرت موسیٰ کا واقعہ یاد دلایا گیا ہے۔ شاعر کا کہنا ہے کہ اگر کوئی آج بھی حق کے لیے کھڑا ہو تو اسے الہامی مدد اور تسلی مل سکتی ہے۔",
+        "englishTranslation": "If there is anyone who struggles like Moses; Even now, from the tree of Tur, comes the call 'do not fear'.",
+        "difficultWords": [
+          {
+            "term": "معرکہ آزما",
+            "meaningUrdu": "مقابلہ کرنے والا"
+          },
+          {
+            "term": "درخت طور",
+            "meaningUrdu": "کوہِ طور کا درخت"
+          },
+          {
+            "term": "بانگ",
+            "meaningUrdu": "آواز"
+          },
+          {
+            "term": "لا تخف",
+            "meaningUrdu": "ڈرو مت"
+          }
+        ]
+      },
+      {
+        "verseIndex": 6,
+        "explanationUrdu": "شاعر مغربی تہذیب کی ظاہری چمک دمک سے متاثر نہیں ہوئے۔ ان کے نزدیک روحانی بصیرت کا سرچشمہ مدینہ اور نجف کی خاک ہے۔",
+        "englishTranslation": "The splendor of Western knowledge could not dazzle me; The dust of Medina and Najaf is the kohl for my eyes.",
+        "difficultWords": [
+          {
+            "term": "خیرہ",
+            "meaningUrdu": "چندھیا دینا"
+          },
+          {
+            "term": "دانش فرنگ",
+            "meaningUrdu": "مغربی علم و حکمت"
+          },
+          {
+            "term": "سرمہ",
+            "meaningUrdu": "آنکھوں میں لگانے والی دوا"
+          }
+        ]
+      }
+    ],
+    "reflectionQuestion": "How does the poet contrast the 'sages lost in thought' with the 'Moses ready for action' in the context of personal struggle?",
+    "takeaway": "The poem emphasizes that true life is found in self-realization, courageous action, and spiritual grounding rather than in superficial worldly knowledge or passive contemplation.",
+    "themes": [
+      "Self-realization (Khudi)",
+      "Courage and Action",
+      "Spiritual Guidance",
+      "Critique of Western Materialism",
+      "Love and Sacrifice"
+    ],
+    "historicalContext": {
+      "period": "Bal-e-Jibril (1935)",
+      "place": "Unknown",
+      "summaryUrdu": "یہ نظم علامہ اقبال کی کتاب 'بالِ جبریل' کے دوسرے حصے میں شامل ہے۔ یہ مجموعہ اقبال کی پختہ فکری دور کی عکاسی کرتا ہے۔",
+      "summaryEnglish": "This poem is part of the second section of Allama Iqbal's collection 'Bal-e-Jibril', which reflects his mature philosophical period.",
+      "confidence": "likely",
+      "sourceNote": "Context derived from the collection publication details provided in the source metadata."
+    },
+    "editorialWarnings": [
+      "The interpretation of 'Pir-e-Rum' as Maulana Rumi is a standard literary reading, but the specific influence on this poem is an analytical inference.",
+      "The historical context is based on the collection publication date; no specific date or location of composition is provided in the source."
+    ]
+  }
+}

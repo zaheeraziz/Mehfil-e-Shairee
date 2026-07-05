@@ -1,0 +1,211 @@
+{
+  "schemaVersion": 1,
+  "id": "bal-e-jibril-part02-06-امین-راز-ہے-مردان-حر-کی-درویشی",
+  "status": "draft",
+  "generatedAt": "2026-07-05T13:36:44.855Z",
+  "generator": {
+    "provider": "google-gemini-ai-studio",
+    "model": "gemini-3.1-flash-lite"
+  },
+  "usage": {
+    "source": "generateContent.usageMetadata",
+    "inputTokens": 794,
+    "cachedInputTokens": 0,
+    "outputTokens": 1375,
+    "thinkingTokens": 0,
+    "totalTokens": 2169
+  },
+  "cost": {
+    "currency": "USD",
+    "tier": "paid-standard",
+    "inputUsd": 0.0001985,
+    "uncachedInputUsd": 0.0001985,
+    "cachedInputUsd": 0,
+    "outputUsd": 0.0020625,
+    "totalUsd": 0.002261,
+    "rates": {
+      "inputPerMillionTokens": 0.25,
+      "cachedInputPerMillionTokens": 0.025,
+      "outputPerMillionTokens": 1.5,
+      "outputIncludesThinking": true
+    },
+    "pricingCheckedOn": "2026-06-25",
+    "pricingSourceUrl": "https://ai.google.dev/gemini-api/docs/pricing"
+  },
+  "source": {
+    "id": "bal-e-jibril-part02-06-امین-راز-ہے-مردان-حر-کی-درویشی",
+    "title": "امین راز ہے مردان حر کی درویشی",
+    "sourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part02/06.htm",
+    "legacySourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part02/06.htm",
+    "sequence": 22,
+    "section": {
+      "key": "part02",
+      "kind": "ghazal",
+      "collection": "بالِ جبریل · حصہ دوم"
+    },
+    "collection": "بالِ جبریل · حصہ دوم",
+    "sourceChecked": true,
+    "importStatus": "reviewed_against_iqbal_academy_html",
+    "reviewNotes": [
+      "Promoted from full-book Academy import for batch generation.",
+      "Generated explanation, translation, context, and word meanings still require editorial review before public use."
+    ],
+    "verses": [
+      {
+        "lines": [
+          "امین راز ہے مردان حر کی درویشی",
+          "کہ جبرئیل سے ہے اس کو نسبت خویشی"
+        ]
+      },
+      {
+        "lines": [
+          "کسے خبر کہ سفینے ڈبو چکی کتنے",
+          "فقیہ و صوفی و شاعر کی نا خوش اندیشی"
+        ]
+      },
+      {
+        "lines": [
+          "نگاہ گرم کہ شیروں کے جس سے ہوش اڑ جائیں",
+          "نہ آہ سرد کہ ہے گوسفندی و میشی"
+        ]
+      },
+      {
+        "lines": [
+          "طبیب عشق نے دیکھا مجھے تو فرمایا",
+          "ترا مرض ہے فقط آرزو کی بے نیشی"
+        ]
+      },
+      {
+        "lines": [
+          "وہ شے کچھ اور ہے کہتے ہیں جان پاک جسے",
+          "یہ رنگ و نم، یہ لہو، آب و ناں کی ہے بیشی"
+        ]
+      }
+    ],
+    "verification": {
+      "source": "Iqbal Academy Pakistan Unicode HTML",
+      "checkedOn": "2026-07-05",
+      "note": "Promoted from the full-book Academy import for batch generation."
+    }
+  },
+  "annotations": {
+    "verseAnnotations": [
+      {
+        "verseIndex": 0,
+        "explanationUrdu": "اس شعر میں شاعر آزاد منش اور خود دار انسانوں کی درویشی کی تعریف کر رہا ہے۔ کہا گیا ہے کہ ان کی درویشی کسی خاص راز کی امین ہے اور اس کا تعلق حضرت جبرئیل علیہ السلام کی صفات سے جوڑا گیا ہے۔",
+        "englishTranslation": "The dervish-hood of free men is the keeper of a secret, for it shares a kinship with Gabriel.",
+        "difficultWords": [
+          {
+            "term": "امین",
+            "meaningUrdu": "امانت دار"
+          },
+          {
+            "term": "مردان حر",
+            "meaningUrdu": "آزاد انسان"
+          },
+          {
+            "term": "درویشی",
+            "meaningUrdu": "فقیرانہ زندگی"
+          },
+          {
+            "term": "نسبت خویشی",
+            "meaningUrdu": "قریبی تعلق"
+          }
+        ]
+      },
+      {
+        "verseIndex": 1,
+        "explanationUrdu": "شاعر یہاں تنقید کر رہا ہے کہ مذہبی پیشواؤں، صوفیوں اور شاعروں کی کوتاہ نظری نے کتنے ہی معاشروں یا کشتیوں کو تباہ کر دیا ہے، مگر اس حقیقت کا کسی کو اندازہ نہیں۔",
+        "englishTranslation": "Who knows how many ships have been sunk by the short-sightedness of the jurist, the mystic, and the poet.",
+        "difficultWords": [
+          {
+            "term": "سفینے",
+            "meaningUrdu": "کشتیوں"
+          },
+          {
+            "term": "فقیہ",
+            "meaningUrdu": "مذہبی قانون کا عالم"
+          },
+          {
+            "term": "نا خوش اندیشی",
+            "meaningUrdu": "کوتاہ نظری"
+          }
+        ]
+      },
+      {
+        "verseIndex": 2,
+        "explanationUrdu": "یہاں ایک باہمت انسان کی نگاہ کی تاثیر اور کم ہمتی کی مذمت کی گئی ہے۔ شیروں کے ہوش اڑا دینے والی نگاہ سے مراد جرات مندانہ نظر ہے، جبکہ آہ سرد کو بھیڑ بکریوں جیسی کمزوری سے تشبیہ دی گئی ہے۔",
+        "englishTranslation": "A gaze so intense that it makes lions lose their senses, not a cold sigh that is characteristic of sheep and goats.",
+        "difficultWords": [
+          {
+            "term": "نگاہ گرم",
+            "meaningUrdu": "پرجوش نظر"
+          },
+          {
+            "term": "گوسفندی",
+            "meaningUrdu": "بھیڑ پن"
+          },
+          {
+            "term": "میشی",
+            "meaningUrdu": "بکری پن"
+          }
+        ]
+      },
+      {
+        "verseIndex": 3,
+        "explanationUrdu": "شاعر اپنے روحانی مرض کی تشخیص بیان کر رہا ہے۔ طبیبِ عشق نے یہ نتیجہ نکالا ہے کہ اس کی بیماری کا سبب آرزو یا تڑپ کا ختم ہو جانا ہے۔",
+        "englishTranslation": "When the physician of love examined me, he said: your only ailment is the lack of sting in your desire.",
+        "difficultWords": [
+          {
+            "term": "طبیب عشق",
+            "meaningUrdu": "محبت کا معالج"
+          },
+          {
+            "term": "بے نیشی",
+            "meaningUrdu": "ڈنک یا تڑپ کا نہ ہونا"
+          }
+        ]
+      },
+      {
+        "verseIndex": 4,
+        "explanationUrdu": "اس شعر میں مادی وجود اور روح کے فرق کو واضح کیا گیا ہے۔ جانِ پاک کسی اور حقیقت کا نام ہے، جبکہ رنگ، نمو، خون اور خوراک محض مادی اضافے ہیں۔",
+        "englishTranslation": "That thing is something else which they call the pure soul; this color, growth, blood, and water and bread are mere excess.",
+        "difficultWords": [
+          {
+            "term": "جان پاک",
+            "meaningUrdu": "روح"
+          },
+          {
+            "term": "رنگ و نم",
+            "meaningUrdu": "ظاہری نشوونما"
+          },
+          {
+            "term": "بیشی",
+            "meaningUrdu": "زیادتی یا اضافہ"
+          }
+        ]
+      }
+    ],
+    "reflectionQuestion": "How does the poet distinguish between the 'pure soul' and the physical aspects of human existence in the final verse?",
+    "takeaway": "The poem emphasizes that true spiritual strength lies in freedom, intense desire, and a vision that transcends mere material existence and conventional short-sightedness.",
+    "themes": [
+      "Spirituality",
+      "Self-realization",
+      "Critique of conventionalism",
+      "The nature of desire"
+    ],
+    "historicalContext": {
+      "period": "Unknown",
+      "place": "Unknown",
+      "summaryUrdu": "یہ نظم بالِ جبریل کے دوسرے حصے میں شامل ہے۔ اس کے لکھنے کے مقام اور وقت کے بارے میں کوئی حتمی معلومات فراہم نہیں کی گئی ہیں۔",
+      "summaryEnglish": "This poem is included in the second part of Bal-e-Jibril. No specific information regarding the time or place of its composition is provided in the source metadata.",
+      "confidence": "unknown",
+      "sourceNote": "Metadata provided only identifies the collection as Bal-e-Jibril Part 2."
+    },
+    "editorialWarnings": [
+      "The interpretation of 'dervish-hood' and 'Gabriel' is metaphorical and subjective; readers may hold different views.",
+      "The historical context is limited to the collection name; no specific date or location is verified.",
+      "The translation of 'بے نیشی' as 'lack of sting' is a literal interpretation of the metaphor and may require further literary nuance."
+    ]
+  }
+}

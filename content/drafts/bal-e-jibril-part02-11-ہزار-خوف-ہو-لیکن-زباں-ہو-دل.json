@@ -1,0 +1,249 @@
+{
+  "schemaVersion": 1,
+  "id": "bal-e-jibril-part02-11-ہزار-خوف-ہو-لیکن-زباں-ہو-دل",
+  "status": "draft",
+  "generatedAt": "2026-07-05T13:37:19.525Z",
+  "generator": {
+    "provider": "google-gemini-ai-studio",
+    "model": "gemini-3.1-flash-lite"
+  },
+  "usage": {
+    "source": "generateContent.usageMetadata",
+    "inputTokens": 849,
+    "cachedInputTokens": 0,
+    "outputTokens": 1551,
+    "thinkingTokens": 0,
+    "totalTokens": 2400
+  },
+  "cost": {
+    "currency": "USD",
+    "tier": "paid-standard",
+    "inputUsd": 0.00021225,
+    "uncachedInputUsd": 0.00021225,
+    "cachedInputUsd": 0,
+    "outputUsd": 0.0023265,
+    "totalUsd": 0.00253875,
+    "rates": {
+      "inputPerMillionTokens": 0.25,
+      "cachedInputPerMillionTokens": 0.025,
+      "outputPerMillionTokens": 1.5,
+      "outputIncludesThinking": true
+    },
+    "pricingCheckedOn": "2026-06-25",
+    "pricingSourceUrl": "https://ai.google.dev/gemini-api/docs/pricing"
+  },
+  "source": {
+    "id": "bal-e-jibril-part02-11-ہزار-خوف-ہو-لیکن-زباں-ہو-دل",
+    "title": "ہزار خوف ہو لیکن زباں ہو دل کی رفیق",
+    "sourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part02/11.htm",
+    "legacySourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part02/11.htm",
+    "sequence": 27,
+    "section": {
+      "key": "part02",
+      "kind": "ghazal",
+      "collection": "بالِ جبریل · حصہ دوم"
+    },
+    "collection": "بالِ جبریل · حصہ دوم",
+    "sourceChecked": true,
+    "importStatus": "reviewed_against_iqbal_academy_html",
+    "reviewNotes": [
+      "Promoted from full-book Academy import for batch generation.",
+      "Generated explanation, translation, context, and word meanings still require editorial review before public use."
+    ],
+    "verses": [
+      {
+        "lines": [
+          "ہزار خوف ہو لیکن زباں ہو دل کی رفیق",
+          "یہی رہا ہے ازل سے قلندروں کا طریق"
+        ]
+      },
+      {
+        "lines": [
+          "ہجوم کیوں ہے زیادہ شراب خانے میں",
+          "فقط یہ بات کہ پیر مغاں ہے مرد خلیق"
+        ]
+      },
+      {
+        "lines": [
+          "علاج ضعف یقیں ان سے ہو نہیں سکتا",
+          "غریب اگرچہ ہیں رازی کے نکتہ ہائے دقیق"
+        ]
+      },
+      {
+        "lines": [
+          "مرید سادہ تو رو رو کے ہو گیا تائب",
+          "خدا کرے کہ ملے شیخ کو بھی یہ توفیق"
+        ]
+      },
+      {
+        "lines": [
+          "اسی طلسم کہن میں اسیر ہے آدم",
+          "بغل میں اس کی ہیں اب تک بتان عہد عتیق"
+        ]
+      },
+      {
+        "lines": [
+          "مرے لیے تو ہے اقرار باللساں بھی بہت",
+          "ہزار شکر کہ ملا ہیں صاحب تصدیق"
+        ]
+      },
+      {
+        "lines": [
+          "اگر ہو عشق تو ہے کفر بھی مسلمانی",
+          "نہ ہو تو مرد مسلماں بھی کافر و زندیق"
+        ]
+      }
+    ],
+    "verification": {
+      "source": "Iqbal Academy Pakistan Unicode HTML",
+      "checkedOn": "2026-07-05",
+      "note": "Promoted from the full-book Academy import for batch generation."
+    }
+  },
+  "annotations": {
+    "verseAnnotations": [
+      {
+        "verseIndex": 0,
+        "explanationUrdu": "اس شعر میں شاعر سچ بولنے کی اہمیت پر زور دے رہے ہیں۔ یہ ایک ممکنہ تشریح ہو سکتی ہے کہ انسان کو حالات کے خوف کے باوجود اپنے دل کی بات سچائی سے کہنی چاہیے۔",
+        "englishTranslation": "Even if there be a thousand fears, let the tongue be a companion to the heart; this has been the way of the Qalandars since the beginning of time.",
+        "difficultWords": [
+          {
+            "term": "رفیق",
+            "meaningUrdu": "دوست یا ساتھی"
+          },
+          {
+            "term": "ازل",
+            "meaningUrdu": "شروعات یا ہمیشہ سے"
+          },
+          {
+            "term": "قلندروں",
+            "meaningUrdu": "آزاد منش صوفی یا درویش"
+          }
+        ]
+      },
+      {
+        "verseIndex": 1,
+        "explanationUrdu": "شاعر یہاں سوال اٹھا رہے ہیں کہ شراب خانے میں لوگوں کا ہجوم کیوں ہے، اور اس کی وجہ پیرِ مغاں کے اخلاق کو قرار دے رہے ہیں۔",
+        "englishTranslation": "Why is there such a crowd in the tavern? Only because the tavern-keeper is a man of good character.",
+        "difficultWords": [
+          {
+            "term": "ہجوم",
+            "meaningUrdu": "بھیڑ"
+          },
+          {
+            "term": "پیر مغاں",
+            "meaningUrdu": "شراب خانے کا بوڑھا مالک"
+          },
+          {
+            "term": "خلیق",
+            "meaningUrdu": "خوش اخلاق"
+          }
+        ]
+      },
+      {
+        "verseIndex": 2,
+        "explanationUrdu": "یہاں رازی (امام فخر الدین رازی) کے فلسفیانہ نکات کا ذکر ہے، جنہیں شاعر کمزور یقین کے علاج کے لیے ناکافی سمجھتے ہیں۔",
+        "englishTranslation": "The cure for the weakness of faith cannot be found in them, even though the subtle points of Razi are profound.",
+        "difficultWords": [
+          {
+            "term": "ضعف",
+            "meaningUrdu": "کمزوری"
+          },
+          {
+            "term": "نکتہ ہائے دقیق",
+            "meaningUrdu": "باریک اور گہرے نکات"
+          }
+        ]
+      },
+      {
+        "verseIndex": 3,
+        "explanationUrdu": "شاعر ایک سادہ مرید کے تائب ہونے کا ذکر کرتے ہوئے شیخ کے لیے بھی ہدایت کی دعا کر رہے ہیں۔",
+        "englishTranslation": "The simple disciple has repented through weeping; may God grant the Sheikh the same grace.",
+        "difficultWords": [
+          {
+            "term": "تائب",
+            "meaningUrdu": "توبہ کرنے والا"
+          },
+          {
+            "term": "توفیق",
+            "meaningUrdu": "نیکی کرنے کی توفیق یا ہمت"
+          }
+        ]
+      },
+      {
+        "verseIndex": 4,
+        "explanationUrdu": "انسان کے پرانے توہمات اور قدیم بتوں کی غلامی میں جکڑے ہونے کی طرف اشارہ کیا گیا ہے۔",
+        "englishTranslation": "Man is still a prisoner in this ancient spell; he still carries the idols of the ancient age under his arm.",
+        "difficultWords": [
+          {
+            "term": "طلسم کہن",
+            "meaningUrdu": "پرانا جادو یا فریب"
+          },
+          {
+            "term": "اسیر",
+            "meaningUrdu": "قیدی"
+          },
+          {
+            "term": "عہد عتیق",
+            "meaningUrdu": "پرانا زمانہ"
+          }
+        ]
+      },
+      {
+        "verseIndex": 5,
+        "explanationUrdu": "شاعر زبان سے اقرار کرنے کو بھی غنیمت سمجھتے ہیں اور شکر ادا کرتے ہیں۔",
+        "englishTranslation": "For me, even the confession by tongue is enough; a thousand thanks that I have found confirmation.",
+        "difficultWords": [
+          {
+            "term": "اقرار باللساں",
+            "meaningUrdu": "زبان سے اقرار کرنا"
+          },
+          {
+            "term": "صاحب تصدیق",
+            "meaningUrdu": "تصدیق کرنے والا"
+          }
+        ]
+      },
+      {
+        "verseIndex": 6,
+        "explanationUrdu": "اس شعر میں عشق کی اہمیت کو بیان کیا گیا ہے کہ عشق کے بغیر ایمان کی کیفیت بدل جاتی ہے۔",
+        "englishTranslation": "If there is love, then even disbelief is faith; if there is no love, then even a Muslim man is a disbeliever and a heretic.",
+        "difficultWords": [
+          {
+            "term": "کفر",
+            "meaningUrdu": "انکار یا بے ایمانی"
+          },
+          {
+            "term": "مسلمانی",
+            "meaningUrdu": "اسلام یا ایمان"
+          },
+          {
+            "term": "زندیق",
+            "meaningUrdu": "دین سے پھر جانے والا"
+          }
+        ]
+      }
+    ],
+    "reflectionQuestion": "How does the poet contrast the role of intellectual philosophy with the role of love in defining one's faith?",
+    "takeaway": "The poem emphasizes the importance of sincerity, the limitations of purely intellectual arguments in matters of faith, and the transformative power of love.",
+    "themes": [
+      "Sincerity",
+      "Faith",
+      "Love",
+      "Intellectualism",
+      "Tradition"
+    ],
+    "historicalContext": {
+      "period": "Unknown",
+      "place": "Unknown",
+      "summaryUrdu": "یہ کلام بالِ جبریل کے حصہ دوم میں شامل ہے۔ اس کے لکھنے کے مخصوص وقت اور مقام کے بارے میں کوئی حتمی معلومات فراہم نہیں کی گئی ہیں۔",
+      "summaryEnglish": "This poem is included in the second part of Bal-e-Jibril. No specific information regarding the time or place of its composition is provided.",
+      "confidence": "likely",
+      "sourceNote": "Context derived from the collection-level metadata provided in the source."
+    },
+    "editorialWarnings": [
+      "The interpretation of 'Qalandar' and 'Pir-e-Mughan' is based on common literary usage in Iqbal's poetry and should not be considered the only possible meaning.",
+      "The historical context is limited to collection-level information; no specific date or location for this poem is verified."
+    ]
+  }
+}

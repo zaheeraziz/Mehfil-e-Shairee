@@ -1,0 +1,290 @@
+{
+  "schemaVersion": 1,
+  "id": "bal-e-jibril-part02-03-وہ-حرف-راز-کہ-مجھ-کو-سکھا",
+  "status": "draft",
+  "generatedAt": "2026-07-05T13:36:28.079Z",
+  "generator": {
+    "provider": "google-gemini-ai-studio",
+    "model": "gemini-3.1-flash-lite"
+  },
+  "usage": {
+    "source": "generateContent.usageMetadata",
+    "inputTokens": 901,
+    "cachedInputTokens": 0,
+    "outputTokens": 1859,
+    "thinkingTokens": 0,
+    "totalTokens": 2760
+  },
+  "cost": {
+    "currency": "USD",
+    "tier": "paid-standard",
+    "inputUsd": 0.00022525,
+    "uncachedInputUsd": 0.00022525,
+    "cachedInputUsd": 0,
+    "outputUsd": 0.0027885,
+    "totalUsd": 0.0030137500000000004,
+    "rates": {
+      "inputPerMillionTokens": 0.25,
+      "cachedInputPerMillionTokens": 0.025,
+      "outputPerMillionTokens": 1.5,
+      "outputIncludesThinking": true
+    },
+    "pricingCheckedOn": "2026-06-25",
+    "pricingSourceUrl": "https://ai.google.dev/gemini-api/docs/pricing"
+  },
+  "source": {
+    "id": "bal-e-jibril-part02-03-وہ-حرف-راز-کہ-مجھ-کو-سکھا",
+    "title": "وہ حرف راز کہ مجھ کو سکھا گیا ہے جنوں",
+    "sourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part02/03.htm",
+    "legacySourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part02/03.htm",
+    "sequence": 19,
+    "section": {
+      "key": "part02",
+      "kind": "ghazal",
+      "collection": "بالِ جبریل · حصہ دوم"
+    },
+    "collection": "بالِ جبریل · حصہ دوم",
+    "sourceChecked": true,
+    "importStatus": "reviewed_against_iqbal_academy_html",
+    "reviewNotes": [
+      "Promoted from full-book Academy import for batch generation.",
+      "Generated explanation, translation, context, and word meanings still require editorial review before public use."
+    ],
+    "verses": [
+      {
+        "lines": [
+          "وہ حرف راز کہ مجھ کو سکھا گیا ہے جنوں",
+          "خدا مجھے نفس جبرئیل دے تو کہوں"
+        ]
+      },
+      {
+        "lines": [
+          "ستارہ کیا مری تقدیر کی خبر دے گا",
+          "وہ خود فراخی افلاک میں ہے خوار و زبوں"
+        ]
+      },
+      {
+        "lines": [
+          "حیات کیا ہے، خیال و نظر کی مجذوبی",
+          "خودی کی موت ہے اندیشہ ہائے گونا گوں"
+        ]
+      },
+      {
+        "lines": [
+          "عجب مزا ہے، مجھے لذت خودی دے کر",
+          "وہ چاہتے ہیں کہ میں اپنے آپ میں نہ رہوں"
+        ]
+      },
+      {
+        "lines": [
+          "ضمیر پاک و نگاہ بلند و مستی شوق",
+          "نہ مال و دولت قاروں، نہ فکر افلاطوں"
+        ]
+      },
+      {
+        "lines": [
+          "سبق ملا ہے یہ معراج مصطفی سے مجھے",
+          "کہ عالم بشریت کی زد میں ہے گردوں"
+        ]
+      },
+      {
+        "lines": [
+          "یہ کائنات ابھی ناتمام ہے شاید",
+          "کہ آرہی ہے دما دم صدائے 'کن فیکوں '"
+        ]
+      },
+      {
+        "lines": [
+          "علاج آتش رومی کے سوز میں ہے ترا",
+          "تری خرد پہ ہے غالب فرنگیوں کا فسوں"
+        ]
+      },
+      {
+        "lines": [
+          "اسی کے فیض سے میری نگاہ ہے روشن",
+          "اسی کے فیض سے میرے سبو میں ہے جیحوں"
+        ]
+      }
+    ],
+    "verification": {
+      "source": "Iqbal Academy Pakistan Unicode HTML",
+      "checkedOn": "2026-07-05",
+      "note": "Promoted from the full-book Academy import for batch generation."
+    }
+  },
+  "annotations": {
+    "verseAnnotations": [
+      {
+        "verseIndex": 0,
+        "explanationUrdu": "شاعر کہتا ہے کہ جنون نے مجھے جو راز کی بات سکھائی ہے، اسے بیان کرنے کے لیے مجھے جبرئیل جیسی پاکیزہ قوتِ گویائی درکار ہے۔",
+        "englishTranslation": "The secret word that madness has taught me, if God grants me the breath of Gabriel, then I shall speak it.",
+        "difficultWords": [
+          {
+            "term": "حرف راز",
+            "meaningUrdu": "پوشیدہ بات"
+          },
+          {
+            "term": "جنوں",
+            "meaningUrdu": "دیوانگی"
+          },
+          {
+            "term": "نفس جبرئیل",
+            "meaningUrdu": "جبرئیل کی سانس یا قوتِ گویائی"
+          }
+        ]
+      },
+      {
+        "verseIndex": 1,
+        "explanationUrdu": "ستارے کی حیثیت کیا ہے کہ وہ میری تقدیر بتائے، جبکہ وہ خود آسمان کی وسعتوں میں اپنی جگہ تلاش کرنے میں بے بس اور کمزور ہے۔",
+        "englishTranslation": "What can a star tell of my destiny? It is itself wretched and lowly in the vastness of the heavens.",
+        "difficultWords": [
+          {
+            "term": "فراخی افلاک",
+            "meaningUrdu": "آسمانوں کی وسعت"
+          },
+          {
+            "term": "خوار و زبوں",
+            "meaningUrdu": "ذلیل اور کمزور"
+          }
+        ]
+      },
+      {
+        "verseIndex": 2,
+        "explanationUrdu": "زندگی کا مفہوم خیال اور نظر کی یکسوئی میں ہے، جبکہ طرح طرح کے وسوسے اور سوچیں خودی کو کمزور کر دیتی ہیں۔",
+        "englishTranslation": "What is life? The absorption of thought and vision; the death of the self is the multitude of anxieties.",
+        "difficultWords": [
+          {
+            "term": "مجذوبی",
+            "meaningUrdu": "کھو جانا یا یکسوئی"
+          },
+          {
+            "term": "اندیشہ ہائے گونا گوں",
+            "meaningUrdu": "مختلف قسم کے وسوسے"
+          }
+        ]
+      },
+      {
+        "verseIndex": 3,
+        "explanationUrdu": "یہ ایک عجیب کیفیت ہے کہ مجھے خودی کا احساس تو دیا گیا، لیکن ساتھ ہی یہ تقاضا بھی ہے کہ میں اپنی ذات کے حصار سے باہر نکل آؤں۔",
+        "englishTranslation": "It is a strange pleasure; having given me the taste of selfhood, they desire that I should not remain within myself.",
+        "difficultWords": [
+          {
+            "term": "لذت خودی",
+            "meaningUrdu": "اپنی ذات کا احساس"
+          }
+        ]
+      },
+      {
+        "verseIndex": 4,
+        "explanationUrdu": "پاکیزہ ضمیر، بلند نگاہ اور شوق کی مستی ہی اصل دولت ہے، نہ کہ قارون کا مال یا افلاطون جیسی فلسفیانہ سوچ۔",
+        "englishTranslation": "A pure conscience, a high vision, and the intoxication of longing; neither the wealth of Korah nor the philosophy of Plato.",
+        "difficultWords": [
+          {
+            "term": "ضمیر پاک",
+            "meaningUrdu": "صاف باطن"
+          },
+          {
+            "term": "مستی شوق",
+            "meaningUrdu": "تڑپ کا نشہ"
+          }
+        ]
+      },
+      {
+        "verseIndex": 5,
+        "explanationUrdu": "معراجِ مصطفیٰ سے یہ سبق ملتا ہے کہ انسان کی ہمت اور مقام آسمانوں سے بھی بلند ہے۔",
+        "englishTranslation": "I have received this lesson from the Ascension of the Prophet: that the heavens are within the reach of humanity.",
+        "difficultWords": [
+          {
+            "term": "معراج مصطفی",
+            "meaningUrdu": "پیغمبر اسلام کا آسمانی سفر"
+          },
+          {
+            "term": "عالم بشریت",
+            "meaningUrdu": "انسانی دنیا"
+          },
+          {
+            "term": "گردوں",
+            "meaningUrdu": "آسمان"
+          }
+        ]
+      },
+      {
+        "verseIndex": 6,
+        "explanationUrdu": "کائنات شاید ابھی مکمل نہیں ہوئی، کیونکہ ہر لمحہ تخلیق کا حکم 'کن فیکون' سنائی دے رہا ہے۔",
+        "englishTranslation": "Perhaps this universe is still incomplete, for the command 'Be, and it is' is coming every moment.",
+        "difficultWords": [
+          {
+            "term": "ناتمام",
+            "meaningUrdu": "ادھوری"
+          },
+          {
+            "term": "دما دم",
+            "meaningUrdu": "ہر لمحہ"
+          },
+          {
+            "term": "کن فیکون",
+            "meaningUrdu": "ہو جا اور وہ ہو گیا"
+          }
+        ]
+      },
+      {
+        "verseIndex": 7,
+        "explanationUrdu": "تمہاری خرد پر مغربی تہذیب کا جادو ہے، اس کا علاج رومی کے کلام میں موجود سوز و گداز میں ہے۔",
+        "englishTranslation": "Your remedy lies in the burning passion of Rumi; your intellect is under the spell of the Westerners.",
+        "difficultWords": [
+          {
+            "term": "آتش رومی",
+            "meaningUrdu": "مولانا رومی کا روحانی جوش"
+          },
+          {
+            "term": "خرد",
+            "meaningUrdu": "عقل"
+          },
+          {
+            "term": "فسوں",
+            "meaningUrdu": "جادو"
+          }
+        ]
+      },
+      {
+        "verseIndex": 8,
+        "explanationUrdu": "رومی کے فیض سے ہی میری بصیرت روشن ہے اور میرے ظرف میں علم و عرفان کا سمندر موجزن ہے۔",
+        "englishTranslation": "By his grace my vision is illuminated; by his grace there is a river in my cup.",
+        "difficultWords": [
+          {
+            "term": "فیض",
+            "meaningUrdu": "کرم یا اثر"
+          },
+          {
+            "term": "سبو",
+            "meaningUrdu": "پیالہ"
+          },
+          {
+            "term": "جیحوں",
+            "meaningUrdu": "ایک بڑا دریا"
+          }
+        ]
+      }
+    ],
+    "reflectionQuestion": "How does the poet contrast the limitations of worldly intellect with the spiritual passion derived from Rumi?",
+    "takeaway": "The poem emphasizes that true human potential is realized through spiritual elevation and self-awareness rather than material wealth or purely rationalistic philosophy.",
+    "themes": [
+      "Selfhood (Khudi)",
+      "Spiritual Awakening",
+      "Critique of Western Materialism",
+      "Human Potential"
+    ],
+    "historicalContext": {
+      "period": "Bal-e-Jibril (1935)",
+      "place": "Unknown",
+      "summaryUrdu": "یہ نظم بالِ جبریل کے دوسرے حصے میں شامل ہے جو علامہ اقبال کی پختہ فکری دور کی عکاس ہے۔",
+      "summaryEnglish": "This poem is part of the second section of Bal-e-Jibril, reflecting the mature philosophical period of Allama Iqbal.",
+      "confidence": "likely",
+      "sourceNote": "Context derived from the collection publication details provided in the metadata."
+    },
+    "editorialWarnings": [
+      "The interpretation of 'Kun Fayakun' and 'Meraj' is based on standard literary and theological understanding and should not be taken as the only possible reading.",
+      "The identification of 'Farangiyon' as Westerners is a standard contextual interpretation but remains subject to scholarly debate regarding the specific historical target."
+    ]
+  }
+}

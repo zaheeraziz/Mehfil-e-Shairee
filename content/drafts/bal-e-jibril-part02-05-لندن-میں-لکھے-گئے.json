@@ -1,0 +1,224 @@
+{
+  "schemaVersion": 1,
+  "id": "bal-e-jibril-part02-05-لندن-میں-لکھے-گئے",
+  "status": "draft",
+  "generatedAt": "2026-07-05T13:36:39.238Z",
+  "generator": {
+    "provider": "google-gemini-ai-studio",
+    "model": "gemini-3.1-flash-lite"
+  },
+  "usage": {
+    "source": "generateContent.usageMetadata",
+    "inputTokens": 807,
+    "cachedInputTokens": 0,
+    "outputTokens": 1326,
+    "thinkingTokens": 0,
+    "totalTokens": 2133
+  },
+  "cost": {
+    "currency": "USD",
+    "tier": "paid-standard",
+    "inputUsd": 0.00020175,
+    "uncachedInputUsd": 0.00020175,
+    "cachedInputUsd": 0,
+    "outputUsd": 0.001989,
+    "totalUsd": 0.00219075,
+    "rates": {
+      "inputPerMillionTokens": 0.25,
+      "cachedInputPerMillionTokens": 0.025,
+      "outputPerMillionTokens": 1.5,
+      "outputIncludesThinking": true
+    },
+    "pricingCheckedOn": "2026-06-25",
+    "pricingSourceUrl": "https://ai.google.dev/gemini-api/docs/pricing"
+  },
+  "source": {
+    "id": "bal-e-jibril-part02-05-لندن-میں-لکھے-گئے",
+    "title": ") لندن میں لکھے گئے (",
+    "sourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part02/05.htm",
+    "legacySourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part02/05.htm",
+    "sequence": 21,
+    "section": {
+      "key": "part02",
+      "kind": "ghazal",
+      "collection": "بالِ جبریل · حصہ دوم"
+    },
+    "collection": "بالِ جبریل · حصہ دوم",
+    "sourceChecked": true,
+    "importStatus": "reviewed_against_iqbal_academy_html",
+    "reviewNotes": [
+      "Promoted from full-book Academy import for batch generation.",
+      "Generated explanation, translation, context, and word meanings still require editorial review before public use.",
+      "Odd number of imported lines (11); last line requires review."
+    ],
+    "verses": [
+      {
+        "lines": [
+          "تو ابھی رہ گزر میں ہے، قید مقام سے گزر",
+          "تو ابھی رہ گزر میں ہے، قید مقام سے گزر"
+        ]
+      },
+      {
+        "lines": [
+          "مصر و حجاز سے گزر، پارس و شام سے گزر",
+          "جس کا عمل ہے بے غرض، اس کی جزا کچھ اور ہے"
+        ]
+      },
+      {
+        "lines": [
+          "حور و خیام سے گزر، بادہ و جام سے گزر",
+          "گرچہ ہے دلکشا بہت حسن فرنگ کی بہار"
+        ]
+      },
+      {
+        "lines": [
+          "طائرک بلند بال، دانہ و دام سے گزر",
+          "کوہ شگاف تیری ضرب، تجھ سے کشاد شرق و غرب"
+        ]
+      },
+      {
+        "lines": [
+          "تیغ ہلال کی طرح عیش نیام سے گزر",
+          "تیرا امام بے حضور، تیری نماز بے سرور"
+        ]
+      }
+    ],
+    "verification": {
+      "source": "Iqbal Academy Pakistan Unicode HTML",
+      "checkedOn": "2026-07-05",
+      "note": "Promoted from the full-book Academy import for batch generation."
+    }
+  },
+  "annotations": {
+    "verseAnnotations": [
+      {
+        "verseIndex": 0,
+        "explanationUrdu": "شاعر مخاطب کو نصیحت کر رہا ہے کہ وہ دنیاوی منزلوں اور مقامات کی قید سے نکل کر آگے بڑھے۔ یہ ایک روحانی سفر کی طرف اشارہ ہو سکتا ہے جہاں انسان کو محدودیت سے نکل کر وسعت کی تلاش کرنی چاہیے۔",
+        "englishTranslation": "You are still on the path, pass beyond the confinement of place.",
+        "difficultWords": [
+          {
+            "term": "رہ گزر",
+            "meaningUrdu": "راستہ"
+          },
+          {
+            "term": "قید مقام",
+            "meaningUrdu": "جگہ کی پابندی"
+          }
+        ]
+      },
+      {
+        "verseIndex": 1,
+        "explanationUrdu": "یہاں جغرافیائی حدود سے نکلنے کی بات کی گئی ہے۔ شاعر کا ماننا ہے کہ انسان کو کسی ایک خطے یا ملک کی محبت میں محدود نہیں ہونا چاہیے، بلکہ اس سے بلند تر مقصد کی طرف دیکھنا چاہیے۔",
+        "englishTranslation": "Pass beyond Egypt and Hejaz, pass beyond Persia and Syria.",
+        "difficultWords": [
+          {
+            "term": "مصر",
+            "meaningUrdu": "ملک مصر"
+          },
+          {
+            "term": "حجاز",
+            "meaningUrdu": "عرب کا خطہ"
+          },
+          {
+            "term": "پارس",
+            "meaningUrdu": "ایران"
+          },
+          {
+            "term": "شام",
+            "meaningUrdu": "ملک شام"
+          }
+        ]
+      },
+      {
+        "verseIndex": 2,
+        "explanationUrdu": "شاعر دنیاوی لذتوں اور آسائشوں سے کنارہ کشی اختیار کرنے کا مشورہ دے رہا ہے۔ یہ اشارہ ہے کہ حقیقی کامیابی ان عارضی چیزوں سے آگے ہے۔",
+        "englishTranslation": "Pass beyond the houris and tents, pass beyond the wine and the cup.",
+        "difficultWords": [
+          {
+            "term": "حور",
+            "meaningUrdu": "جنت کی عورتیں"
+          },
+          {
+            "term": "خیام",
+            "meaningUrdu": "خیمے"
+          },
+          {
+            "term": "بادہ",
+            "meaningUrdu": "شراب"
+          },
+          {
+            "term": "جام",
+            "meaningUrdu": "پیالہ"
+          }
+        ]
+      },
+      {
+        "verseIndex": 3,
+        "explanationUrdu": "انسان کو اپنی صلاحیتوں کو پہچان کر دنیاوی لالچ اور جال سے بچنے کی تلقین کی گئی ہے۔ بلند پرواز انسان کو معمولی چیزوں میں نہیں الجھنا چاہیے۔",
+        "englishTranslation": "O bird of high flight, pass beyond the grain and the net.",
+        "difficultWords": [
+          {
+            "term": "طائر",
+            "meaningUrdu": "پرندہ"
+          },
+          {
+            "term": "بلند بال",
+            "meaningUrdu": "اونچی پرواز کرنے والا"
+          },
+          {
+            "term": "دانہ",
+            "meaningUrdu": "خوراک"
+          },
+          {
+            "term": "دام",
+            "meaningUrdu": "جال"
+          }
+        ]
+      },
+      {
+        "verseIndex": 4,
+        "explanationUrdu": "یہاں تلوار کی مثال دے کر آرام طلبی کو چھوڑنے کا کہا گیا ہے۔ تلوار تب ہی کارآمد ہوتی ہے جب وہ نیام سے باہر نکلے، اسی طرح انسان کو بھی آرام چھوڑ کر عمل کرنا چاہیے۔",
+        "englishTranslation": "Like the crescent sword, pass beyond the comfort of the scabbard.",
+        "difficultWords": [
+          {
+            "term": "تیغ",
+            "meaningUrdu": "تلوار"
+          },
+          {
+            "term": "ہلال",
+            "meaningUrdu": "نیا چاند"
+          },
+          {
+            "term": "عیش",
+            "meaningUrdu": "آرام"
+          },
+          {
+            "term": "نیام",
+            "meaningUrdu": "تلوار کا غلاف"
+          }
+        ]
+      }
+    ],
+    "reflectionQuestion": "How does the poet's call to 'pass beyond' physical and material boundaries challenge the reader's current priorities?",
+    "takeaway": "The poem emphasizes transcending material limitations, geographical boundaries, and comfort zones to achieve a higher state of existence and purpose.",
+    "themes": [
+      "Self-transcendence",
+      "Spiritual journey",
+      "Rejection of materialism",
+      "Action over comfort"
+    ],
+    "historicalContext": {
+      "period": "Bal-e-Jibril (Part 2)",
+      "place": "London",
+      "summaryUrdu": "یہ نظم بالِ جبریل کے دوسرے حصے میں شامل ہے اور اس کا عنوان 'لندن میں لکھے گئے' ہے۔",
+      "summaryEnglish": "This poem is included in the second part of Bal-e-Jibril and is titled 'Written in London'.",
+      "confidence": "verified",
+      "sourceNote": "Source metadata explicitly identifies the collection as Bal-e-Jibril and the title as 'Written in London'."
+    },
+    "editorialWarnings": [
+      "The source text provided contains an odd number of lines (11), suggesting potential fragmentation or missing couplets in the provided snippet.",
+      "The interpretation of 'Hoor' and 'Khiyam' as purely metaphorical is a common literary reading but remains subjective.",
+      "The historical context is limited to the title provided in the source metadata."
+    ]
+  }
+}

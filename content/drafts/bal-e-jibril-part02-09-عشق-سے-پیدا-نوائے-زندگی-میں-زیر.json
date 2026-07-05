@@ -1,0 +1,219 @@
+{
+  "schemaVersion": 1,
+  "id": "bal-e-jibril-part02-09-عشق-سے-پیدا-نوائے-زندگی-میں-زیر",
+  "status": "draft",
+  "generatedAt": "2026-07-05T13:37:05.305Z",
+  "generator": {
+    "provider": "google-gemini-ai-studio",
+    "model": "gemini-3.1-flash-lite"
+  },
+  "usage": {
+    "source": "generateContent.usageMetadata",
+    "inputTokens": 805,
+    "cachedInputTokens": 0,
+    "outputTokens": 1449,
+    "thinkingTokens": 0,
+    "totalTokens": 2254
+  },
+  "cost": {
+    "currency": "USD",
+    "tier": "paid-standard",
+    "inputUsd": 0.00020125,
+    "uncachedInputUsd": 0.00020125,
+    "cachedInputUsd": 0,
+    "outputUsd": 0.0021735,
+    "totalUsd": 0.00237475,
+    "rates": {
+      "inputPerMillionTokens": 0.25,
+      "cachedInputPerMillionTokens": 0.025,
+      "outputPerMillionTokens": 1.5,
+      "outputIncludesThinking": true
+    },
+    "pricingCheckedOn": "2026-06-25",
+    "pricingSourceUrl": "https://ai.google.dev/gemini-api/docs/pricing"
+  },
+  "source": {
+    "id": "bal-e-jibril-part02-09-عشق-سے-پیدا-نوائے-زندگی-میں-زیر",
+    "title": "عشق سے پیدا نوائے زندگی میں زیر و بم",
+    "sourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part02/09.htm",
+    "legacySourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part02/09.htm",
+    "sequence": 25,
+    "section": {
+      "key": "part02",
+      "kind": "ghazal",
+      "collection": "بالِ جبریل · حصہ دوم"
+    },
+    "collection": "بالِ جبریل · حصہ دوم",
+    "sourceChecked": true,
+    "importStatus": "reviewed_against_iqbal_academy_html",
+    "reviewNotes": [
+      "Promoted from full-book Academy import for batch generation.",
+      "Generated explanation, translation, context, and word meanings still require editorial review before public use."
+    ],
+    "verses": [
+      {
+        "lines": [
+          "عشق سے پیدا نوائے زندگی میں زیر و بم",
+          "عشق سے مٹی کی تصویروں میں سوز وم بہ دم"
+        ]
+      },
+      {
+        "lines": [
+          "آدمی کے ریشے ریشے میں سما جاتا ہے عشق",
+          "شاخ گل میں جس طرح باد سحر گاہی کا نم"
+        ]
+      },
+      {
+        "lines": [
+          "اپنے رازق کو نہ پہچانے تو محتاج ملوک",
+          "اور پہچانے تو ہیں تیرے گدا دارا و جم"
+        ]
+      },
+      {
+        "lines": [
+          "دل کی آزادی شہنشاہی، شکم سامان موت",
+          "فیصلہ تیرا ترے ہاتھوں میں ہے، دل یا شکم!"
+        ]
+      },
+      {
+        "lines": [
+          "اے مسلماں! اپنے دل سے پوچھ، ملا سے نہ پوچھ",
+          "ہوگیا اللہ کے بندوں سے کیوں خالی حرم"
+        ]
+      }
+    ],
+    "verification": {
+      "source": "Iqbal Academy Pakistan Unicode HTML",
+      "checkedOn": "2026-07-05",
+      "note": "Promoted from the full-book Academy import for batch generation."
+    }
+  },
+  "annotations": {
+    "verseAnnotations": [
+      {
+        "verseIndex": 0,
+        "explanationUrdu": "اس شعر میں شاعر عشق کو زندگی کی تمام تر حرکات و سکنات کا مرکز قرار دے رہا ہے۔ ایسا لگتا ہے کہ عشق ہی وہ قوت ہے جو بے جان مٹی سے بنے انسان میں جذبات اور زندگی کی لہر پیدا کرتی ہے۔",
+        "englishTranslation": "From love is born the rise and fall in the melody of life; from love, the images of clay possess a breath of fire.",
+        "difficultWords": [
+          {
+            "term": "نوائے زندگی",
+            "meaningUrdu": "زندگی کا گیت یا آواز"
+          },
+          {
+            "term": "زیر و بم",
+            "meaningUrdu": "آواز کا اتار چڑھاؤ"
+          },
+          {
+            "term": "سوز",
+            "meaningUrdu": "جلن یا تڑپ"
+          },
+          {
+            "term": "دم",
+            "meaningUrdu": "سانس یا روح"
+          }
+        ]
+      },
+      {
+        "verseIndex": 1,
+        "explanationUrdu": "یہاں عشق کے انسانی وجود میں سرایت کرنے کو ایک لطیف مثال سے سمجھایا گیا ہے۔ جس طرح صبح کی ہوا پھول کی شاخ میں نمی اور تازگی بھر دیتی ہے، اسی طرح عشق انسان کے ہر ریشے میں رچ بس جاتا ہے۔",
+        "englishTranslation": "Love permeates every fiber of a human being, just as the moisture of the dawn breeze enters the flower's branch.",
+        "difficultWords": [
+          {
+            "term": "ریشے ریشے",
+            "meaningUrdu": "ہر ایک رگ یا حصہ"
+          },
+          {
+            "term": "شاخ گل",
+            "meaningUrdu": "پھول کی ٹہنی"
+          },
+          {
+            "term": "باد سحر گاہی",
+            "meaningUrdu": "صبح کی ہوا"
+          },
+          {
+            "term": "نم",
+            "meaningUrdu": "نمی یا تری"
+          }
+        ]
+      },
+      {
+        "verseIndex": 2,
+        "explanationUrdu": "شاعر کا کہنا ہے کہ اگر انسان اپنے خالق کو پہچان لے تو وہ دنیاوی بادشاہوں کا محتاج نہیں رہتا۔ معرفتِ الٰہی حاصل کرنے کے بعد دنیا کے بڑے بڑے بادشاہ بھی اس کے سامنے فقیر کی حیثیت رکھتے ہیں۔",
+        "englishTranslation": "If you do not recognize your Provider, you are a beggar to kings; and if you do recognize Him, then Dara and Jam are your beggars.",
+        "difficultWords": [
+          {
+            "term": "رازق",
+            "meaningUrdu": "رزق دینے والا"
+          },
+          {
+            "term": "ملوک",
+            "meaningUrdu": "بادشاہ"
+          },
+          {
+            "term": "گدا",
+            "meaningUrdu": "فقیر یا مانگنے والا"
+          },
+          {
+            "term": "دارا و جم",
+            "meaningUrdu": "قدیم ایران کے عظیم بادشاہ"
+          }
+        ]
+      },
+      {
+        "verseIndex": 3,
+        "explanationUrdu": "یہاں دل کی آزادی کو اصل بادشاہی قرار دیا گیا ہے۔ انسان کو اختیار دیا گیا ہے کہ وہ اپنی زندگی کا مقصد دل کی بلندیوں کو چنتا ہے یا محض پیٹ کی ضروریات کو، جو کہ موت کا سامان ہیں۔",
+        "englishTranslation": "The freedom of the heart is sovereignty; the belly is the equipment of death. The decision is in your hands: the heart or the belly!",
+        "difficultWords": [
+          {
+            "term": "شہنشاہی",
+            "meaningUrdu": "بادشاہت"
+          },
+          {
+            "term": "شکم",
+            "meaningUrdu": "پیٹ"
+          },
+          {
+            "term": "سامان موت",
+            "meaningUrdu": "موت کا اسباب"
+          }
+        ]
+      },
+      {
+        "verseIndex": 4,
+        "explanationUrdu": "شاعر مسلمانوں کو مخاطب کر کے کہتا ہے کہ وہ اپنے باطن سے رجوع کریں۔ وہ سوال اٹھاتا ہے کہ اگر ایمان زندہ ہے تو پھر اللہ کے بندوں سے حرم (مسجد یا دل) خالی کیوں نظر آتا ہے۔",
+        "englishTranslation": "O Muslim! Ask your own heart, do not ask the Mullah; why has the sanctuary become empty of the servants of God?",
+        "difficultWords": [
+          {
+            "term": "ملا",
+            "meaningUrdu": "مذہبی پیشوا"
+          },
+          {
+            "term": "حرم",
+            "meaningUrdu": "مقدس جگہ یا دل"
+          }
+        ]
+      }
+    ],
+    "reflectionQuestion": "How does the poet contrast the 'freedom of the heart' with the 'needs of the belly' in the context of human dignity?",
+    "takeaway": "The poem emphasizes that true life and dignity are derived from love (Ishq) and the recognition of the Divine, rather than material pursuits or external religious authority.",
+    "themes": [
+      "Ishq (Divine Love)",
+      "Self-realization",
+      "Human Dignity",
+      "Spiritual Freedom",
+      "Critique of Materialism"
+    ],
+    "historicalContext": {
+      "period": "Bal-e-Jibril (1935)",
+      "place": "Unknown",
+      "summaryUrdu": "یہ نظم علامہ اقبال کی کتاب 'بالِ جبریل' کے دوسرے حصے میں شامل ہے۔ یہ مجموعہ اقبال کی پختہ فکری دور کی عکاسی کرتا ہے۔",
+      "summaryEnglish": "This poem is part of the second section of Allama Iqbal's collection 'Bal-e-Jibril', which reflects his mature philosophical period.",
+      "confidence": "likely",
+      "sourceNote": "Context is derived from the collection-level metadata provided."
+    },
+    "editorialWarnings": [
+      "The interpretation of 'Haram' as both a physical sanctuary and the human heart is a common literary reading but remains an interpretation.",
+      "The historical context is based on the collection publication date; specific composition date for this poem is not provided in the metadata."
+    ]
+  }
+}

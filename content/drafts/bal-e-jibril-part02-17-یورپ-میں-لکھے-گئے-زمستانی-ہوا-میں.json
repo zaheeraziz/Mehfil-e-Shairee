@@ -1,0 +1,211 @@
+{
+  "schemaVersion": 1,
+  "id": "bal-e-jibril-part02-17-یورپ-میں-لکھے-گئے-زمستانی-ہوا-میں",
+  "status": "draft",
+  "generatedAt": "2026-07-05T13:48:43.095Z",
+  "generator": {
+    "provider": "google-gemini-ai-studio",
+    "model": "gemini-3.1-flash-lite"
+  },
+  "usage": {
+    "source": "generateContent.usageMetadata",
+    "inputTokens": 814,
+    "cachedInputTokens": 0,
+    "outputTokens": 1396,
+    "thinkingTokens": 0,
+    "totalTokens": 2210
+  },
+  "cost": {
+    "currency": "USD",
+    "tier": "paid-standard",
+    "inputUsd": 0.0002035,
+    "uncachedInputUsd": 0.0002035,
+    "cachedInputUsd": 0,
+    "outputUsd": 0.0020940000000000004,
+    "totalUsd": 0.0022975000000000005,
+    "rates": {
+      "inputPerMillionTokens": 0.25,
+      "cachedInputPerMillionTokens": 0.025,
+      "outputPerMillionTokens": 1.5,
+      "outputIncludesThinking": true
+    },
+    "pricingCheckedOn": "2026-06-25",
+    "pricingSourceUrl": "https://ai.google.dev/gemini-api/docs/pricing"
+  },
+  "source": {
+    "id": "bal-e-jibril-part02-17-یورپ-میں-لکھے-گئے-زمستانی-ہوا-میں",
+    "title": ") یورپ میں لکھے گئے ( زمستانی ہوا میں گرچہ تھی شمشیر کی تیزی",
+    "sourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part02/17.htm",
+    "legacySourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part02/17.htm",
+    "sequence": 33,
+    "section": {
+      "key": "part02",
+      "kind": "ghazal",
+      "collection": "بالِ جبریل · حصہ دوم"
+    },
+    "collection": "بالِ جبریل · حصہ دوم",
+    "sourceChecked": true,
+    "importStatus": "reviewed_against_iqbal_academy_html",
+    "reviewNotes": [
+      "Promoted from full-book Academy import for batch generation.",
+      "Generated explanation, translation, context, and word meanings still require editorial review before public use."
+    ],
+    "verses": [
+      {
+        "lines": [
+          "زمستانی ہوا میں گرچہ تھی شمشیر کی تیزی",
+          "نہ چھوٹے مجھ سے لندن میں بھی آداب سحر خیزی"
+        ]
+      },
+      {
+        "lines": [
+          "کہیں سرمایہ محفل تھی میری گرم گفتاری",
+          "کہیں سب کو پریشاں کر گئی میری کم آمیزی"
+        ]
+      },
+      {
+        "lines": [
+          "زمام کار اگر مزدور کے ہاتھوں میں ہو پھر کیا!",
+          "طریق کوہکن میں بھی وہی حیلے ہیں پرویزی"
+        ]
+      },
+      {
+        "lines": [
+          "جلال پادشاہی ہو کہ جمہوری تماشا ہو",
+          "جدا ہو دیں سیاست سے تو رہ جاتی ہے چنگیزی"
+        ]
+      },
+      {
+        "lines": [
+          "سواد رومة الکبرے میں دلی یاد آتی ہے",
+          "وہی عبرت، وہی عظمت، وہی شان دل آویزی"
+        ]
+      }
+    ],
+    "verification": {
+      "source": "Iqbal Academy Pakistan Unicode HTML",
+      "checkedOn": "2026-07-05",
+      "note": "Promoted from the full-book Academy import for batch generation."
+    }
+  },
+  "annotations": {
+    "verseAnnotations": [
+      {
+        "verseIndex": 0,
+        "explanationUrdu": "شاعر یہاں بیان کر رہے ہیں کہ لندن کی شدید سردی اور سخت موسم کے باوجود، انہوں نے اپنی صبح سویرے اٹھنے کی عادت کو ترک نہیں کیا۔ یہ شعر نظم و ضبط اور اپنے اصولوں پر قائم رہنے کی طرف اشارہ ہو سکتا ہے۔",
+        "englishTranslation": "Although there was the sharpness of a sword in the winter wind, I did not abandon the etiquette of early rising even in London.",
+        "difficultWords": [
+          {
+            "term": "زمستانی",
+            "meaningUrdu": "سردیوں کی"
+          },
+          {
+            "term": "شمشیر",
+            "meaningUrdu": "تلوار"
+          },
+          {
+            "term": "سحر خیزی",
+            "meaningUrdu": "صبح سویرے اٹھنا"
+          }
+        ]
+      },
+      {
+        "verseIndex": 1,
+        "explanationUrdu": "شاعر اپنی شخصیت کے دو پہلوؤں کا ذکر کر رہے ہیں۔ ایک طرف ان کی گفتگو محفلوں میں مرکزِ توجہ بنتی تھی، اور دوسری طرف ان کی تنہائی پسندی یا کم ملنا جلنا دوسروں کے لیے پریشانی کا باعث بنتا تھا۔",
+        "englishTranslation": "At times my passionate speech was the capital of the gathering, at other times my reserve left everyone perplexed.",
+        "difficultWords": [
+          {
+            "term": "سرمایہ محفل",
+            "meaningUrdu": "محفل کی رونق"
+          },
+          {
+            "term": "گرم گفتاری",
+            "meaningUrdu": "پرجوش گفتگو"
+          },
+          {
+            "term": "کم آمیزی",
+            "meaningUrdu": "کم ملنا جلنا"
+          }
+        ]
+      },
+      {
+        "verseIndex": 2,
+        "explanationUrdu": "شاعر مزدور طبقے کی طاقت پر غور کر رہے ہیں۔ وہ سوال اٹھاتے ہیں کہ اگر اختیار مزدور کے پاس آ جائے تو کیا ہوگا، اور یہ خدشہ ظاہر کرتے ہیں کہ کہیں مزدور بھی وہی پرانے ظالمانہ طریقے نہ اپنا لے۔",
+        "englishTranslation": "If the reins of work were in the hands of the laborer, then what! Even in the way of the mountain-digger, there are the same tricks of kingship.",
+        "difficultWords": [
+          {
+            "term": "زمام کار",
+            "meaningUrdu": "کام کی باگ ڈور"
+          },
+          {
+            "term": "کوہکن",
+            "meaningUrdu": "پہاڑ کاٹنے والا"
+          },
+          {
+            "term": "پرویزی",
+            "meaningUrdu": "بادشاہی کے طریقے"
+          }
+        ]
+      },
+      {
+        "verseIndex": 3,
+        "explanationUrdu": "شاعر کا ماننا ہے کہ چاہے بادشاہت ہو یا جمہوریت، اگر سیاست سے اخلاقیات اور دین کو الگ کر دیا جائے تو نتیجہ صرف ظلم و بربریت ہی نکلتا ہے۔",
+        "englishTranslation": "Whether it is the majesty of kingship or the spectacle of democracy, if religion is separated from politics, only Genghis-ism remains.",
+        "difficultWords": [
+          {
+            "term": "جلال پادشاہی",
+            "meaningUrdu": "بادشاہت کا رعب"
+          },
+          {
+            "term": "جمہوری تماشا",
+            "meaningUrdu": "جمہوریت کا کھیل"
+          },
+          {
+            "term": "چنگیزی",
+            "meaningUrdu": "ظلم و بربریت"
+          }
+        ]
+      },
+      {
+        "verseIndex": 4,
+        "explanationUrdu": "روم کے شہر میں کھڑے ہو کر شاعر کو اپنے وطن (دلی) کی یاد آتی ہے۔ وہ ماضی کی عظمت اور عبرت کے مناظر کا موازنہ کر رہے ہیں۔",
+        "englishTranslation": "In the outskirts of the Great Rome, Delhi is remembered; the same lesson, the same greatness, the same heart-attracting glory.",
+        "difficultWords": [
+          {
+            "term": "سواد",
+            "meaningUrdu": "مضافات یا حدود"
+          },
+          {
+            "term": "رومۃ الکبرے",
+            "meaningUrdu": "عظیم روم"
+          },
+          {
+            "term": "دل آویزی",
+            "meaningUrdu": "دل کو لبھانے والی"
+          }
+        ]
+      }
+    ],
+    "reflectionQuestion": "How does the poet's observation of historical ruins in Rome influence his perspective on contemporary political systems like democracy and kingship?",
+    "takeaway": "The poem emphasizes that political systems, regardless of their form, lose their humanity and descend into tyranny when stripped of ethical and spiritual foundations.",
+    "themes": [
+      "Political Philosophy",
+      "Historical Reflection",
+      "Human Nature",
+      "Social Justice"
+    ],
+    "historicalContext": {
+      "period": "Bal-e-Jibril (1935)",
+      "place": "Europe",
+      "summaryUrdu": "یہ نظم بالِ جبریل کے حصہ دوم میں شامل ہے، جو اقبال کے یورپ کے سفر کے دوران یا اس کے تاثرات پر مبنی ہے۔",
+      "summaryEnglish": "This poem is part of Bal-e-Jibril, Part II, reflecting Iqbal's observations during or inspired by his time in Europe.",
+      "confidence": "likely",
+      "sourceNote": "Context derived from the collection title and poem section metadata."
+    },
+    "editorialWarnings": [
+      "The interpretation of 'Pervaizi' and 'Genghis-ism' as specific political critiques is a common literary reading but remains an interpretation.",
+      "The connection between the poet's personal habits in London and the broader political themes is thematic and not explicitly linked in the text.",
+      "The identification of 'Delhi' as the specific object of longing is a standard literary interpretation of Iqbal's nostalgia but relies on biographical context."
+    ]
+  }
+}

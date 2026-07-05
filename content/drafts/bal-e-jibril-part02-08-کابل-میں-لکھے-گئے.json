@@ -1,0 +1,239 @@
+{
+  "schemaVersion": 1,
+  "id": "bal-e-jibril-part02-08-کابل-میں-لکھے-گئے",
+  "status": "draft",
+  "generatedAt": "2026-07-05T13:36:58.707Z",
+  "generator": {
+    "provider": "google-gemini-ai-studio",
+    "model": "gemini-3.1-flash-lite"
+  },
+  "usage": {
+    "source": "generateContent.usageMetadata",
+    "inputTokens": 825,
+    "cachedInputTokens": 0,
+    "outputTokens": 1567,
+    "thinkingTokens": 0,
+    "totalTokens": 2392
+  },
+  "cost": {
+    "currency": "USD",
+    "tier": "paid-standard",
+    "inputUsd": 0.00020625,
+    "uncachedInputUsd": 0.00020625,
+    "cachedInputUsd": 0,
+    "outputUsd": 0.0023505,
+    "totalUsd": 0.00255675,
+    "rates": {
+      "inputPerMillionTokens": 0.25,
+      "cachedInputPerMillionTokens": 0.025,
+      "outputPerMillionTokens": 1.5,
+      "outputIncludesThinking": true
+    },
+    "pricingCheckedOn": "2026-06-25",
+    "pricingSourceUrl": "https://ai.google.dev/gemini-api/docs/pricing"
+  },
+  "source": {
+    "id": "bal-e-jibril-part02-08-کابل-میں-لکھے-گئے",
+    "title": ") کابل میں لکھے گئے (",
+    "sourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part02/08.htm",
+    "legacySourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part02/08.htm",
+    "sequence": 24,
+    "section": {
+      "key": "part02",
+      "kind": "ghazal",
+      "collection": "بالِ جبریل · حصہ دوم"
+    },
+    "collection": "بالِ جبریل · حصہ دوم",
+    "sourceChecked": true,
+    "importStatus": "reviewed_against_iqbal_academy_html",
+    "reviewNotes": [
+      "Promoted from full-book Academy import for batch generation.",
+      "Generated explanation, translation, context, and word meanings still require editorial review before public use."
+    ],
+    "verses": [
+      {
+        "lines": [
+          "مسلماں کے لہو میں ہے سلیقہ دل نوازی کا",
+          "مروت حسن عالم گیر ہے مردان غازی کا"
+        ]
+      },
+      {
+        "lines": [
+          "شکایت ہے مجھے یا رب! خداوندان مکتب سے",
+          "سبق شاہیں بچوں کو دے رہے ہیں خاکبازی کا"
+        ]
+      },
+      {
+        "lines": [
+          "بہت مدت کے نخچیروں کا انداز نگہ بدلا",
+          "کہ میں نے فاش کر ڈالا طریقہ شاہبازی کا"
+        ]
+      },
+      {
+        "lines": [
+          "قلندر جز دو حرف لاالہ کچھ بھی نہیں رکھتا",
+          "فقیہ شہر قاروں ہے لغت ہائے حجازی کا"
+        ]
+      },
+      {
+        "lines": [
+          "حدیث بادہ و مینا و جام آتی نہیں مجھ کو",
+          "نہ کر خارا شگافوں سے تقاضا شیشہ سازی کا"
+        ]
+      },
+      {
+        "lines": [
+          "کہاں سے تونے اے اقبال سیکھی ہے یہ درویشی",
+          "کہ چرچا پادشاہوں میں ہے تیری بے نیازی کا"
+        ]
+      }
+    ],
+    "verification": {
+      "source": "Iqbal Academy Pakistan Unicode HTML",
+      "checkedOn": "2026-07-05",
+      "note": "Promoted from the full-book Academy import for batch generation."
+    }
+  },
+  "annotations": {
+    "verseAnnotations": [
+      {
+        "verseIndex": 0,
+        "explanationUrdu": "اس شعر میں شاعر کہتا ہے کہ مسلمانوں کی فطرت میں دوسروں کے دل جیتنے کا ہنر شامل ہے۔ مروت اور انسانیت ان کے کردار کا ایک ایسا پہلو ہے جو دنیا بھر میں ان کی پہچان ہے۔",
+        "englishTranslation": "In the blood of the Muslim lies the art of winning hearts; courtesy is the world-encompassing beauty of the warrior men.",
+        "difficultWords": [
+          {
+            "term": "سلیقہ",
+            "meaningUrdu": "ہنر یا ڈھنگ"
+          },
+          {
+            "term": "دل نوازی",
+            "meaningUrdu": "دل جیتنا"
+          },
+          {
+            "term": "مروت",
+            "meaningUrdu": "لحاظ یا انسانیت"
+          },
+          {
+            "term": "مردان غازی",
+            "meaningUrdu": "بہادر یا مجاہد لوگ"
+          }
+        ]
+      },
+      {
+        "verseIndex": 1,
+        "explanationUrdu": "شاعر یہاں تعلیمی نظام پر تنقید کر رہا ہے۔ اس کا کہنا ہے کہ جو قوم شاہین جیسی بلند پرواز ہونی چاہیے تھی، اسے سکولوں میں زمین پر رہنے اور معمولی کاموں میں الجھنے کا سبق دیا جا رہا ہے۔",
+        "englishTranslation": "I have a complaint, O Lord, against the masters of the school; they are teaching the eaglets the lesson of playing in the dust.",
+        "difficultWords": [
+          {
+            "term": "خداوندان مکتب",
+            "meaningUrdu": "اساتذہ یا تعلیمی نظام کے ذمہ دار"
+          },
+          {
+            "term": "شاہیں",
+            "meaningUrdu": "عقاب"
+          },
+          {
+            "term": "خاکبازی",
+            "meaningUrdu": "مٹی میں کھیلنا"
+          }
+        ]
+      },
+      {
+        "verseIndex": 2,
+        "explanationUrdu": "شاعر کہتا ہے کہ اب پرانے شکاریوں کا انداز بدل گیا ہے کیونکہ میں نے ان کے سامنے شاہین بننے کا اصل طریقہ ظاہر کر دیا ہے۔",
+        "englishTranslation": "The gaze of the long-time hunters has changed, for I have revealed the method of the falcon.",
+        "difficultWords": [
+          {
+            "term": "نخچیروں",
+            "meaningUrdu": "شکاریوں"
+          },
+          {
+            "term": "فاش",
+            "meaningUrdu": "ظاہر کرنا"
+          },
+          {
+            "term": "شاہبازی",
+            "meaningUrdu": "باز یا شاہین کا عمل"
+          }
+        ]
+      },
+      {
+        "verseIndex": 3,
+        "explanationUrdu": "یہاں شاعر قلندر (درویش) کی سادگی اور فقیہ (مذہبی عالم) کی دنیا پرستی کا موازنہ کر رہا ہے۔ قلندر کے پاس صرف توحید ہے، جبکہ فقیہ دنیاوی دولت جمع کرنے میں لگا ہے۔",
+        "englishTranslation": "The Qalandar possesses nothing but the two words 'La Ilaha'; the city jurist is a Qarun of the Hijazi vocabulary.",
+        "difficultWords": [
+          {
+            "term": "قلندر",
+            "meaningUrdu": "درویش"
+          },
+          {
+            "term": "فقیہ",
+            "meaningUrdu": "مذہبی عالم"
+          },
+          {
+            "term": "قارون",
+            "meaningUrdu": "انتہائی امیر شخص"
+          }
+        ]
+      },
+      {
+        "verseIndex": 4,
+        "explanationUrdu": "شاعر کہتا ہے کہ مجھے دنیاوی عیش و عشرت کی باتوں سے کوئی تعلق نہیں، اس لیے مجھ سے نازک کاموں کی توقع نہ رکھی جائے۔",
+        "englishTranslation": "I do not know the discourse of wine, decanter, and cup; do not demand the art of glass-making from those who split rocks.",
+        "difficultWords": [
+          {
+            "term": "بادہ",
+            "meaningUrdu": "شراب"
+          },
+          {
+            "term": "خارا شگافوں",
+            "meaningUrdu": "پتھر توڑنے والے"
+          },
+          {
+            "term": "شیشہ سازی",
+            "meaningUrdu": "شیشہ بنانے کا کام"
+          }
+        ]
+      },
+      {
+        "verseIndex": 5,
+        "explanationUrdu": "آخر میں شاعر اپنی بے نیازی پر حیرت کا اظہار کرتا ہے کہ بادشاہوں کے درمیان بھی اس کی درویشی اور بے پرواہی کا چرچا ہے۔",
+        "englishTranslation": "Where have you learned this dervish-hood, O Iqbal, that your indifference is the talk among kings?",
+        "difficultWords": [
+          {
+            "term": "درویشی",
+            "meaningUrdu": "فقیرانہ زندگی"
+          },
+          {
+            "term": "چرچا",
+            "meaningUrdu": "تذکرہ"
+          },
+          {
+            "term": "بے نیازی",
+            "meaningUrdu": "لاپرواہی یا استغنا"
+          }
+        ]
+      }
+    ],
+    "reflectionQuestion": "How does the poet contrast the 'falcon' (Shaheen) with the 'city jurist' (Faqih) in the context of spiritual and worldly values?",
+    "takeaway": "The poem emphasizes the importance of maintaining high spiritual aspirations and independence of character, contrasting them with worldly materialism and conventional education.",
+    "themes": [
+      "Self-respect",
+      "Spiritual independence",
+      "Critique of education",
+      "Dervish-hood vs Materialism"
+    ],
+    "historicalContext": {
+      "period": "Bal-e-Jibril (1935)",
+      "place": "Kabul",
+      "summaryUrdu": "یہ کلام بالِ جبریل کے حصہ دوم میں شامل ہے اور اس کا عنوان 'کابل میں لکھے گئے' ہے۔",
+      "summaryEnglish": "This poem is part of the second section of Bal-e-Jibril, titled 'Written in Kabul'.",
+      "confidence": "verified",
+      "sourceNote": "The title explicitly mentions Kabul, and the collection is Bal-e-Jibril."
+    },
+    "editorialWarnings": [
+      "The interpretation of 'Shaheen' as a symbol for the ideal Muslim youth is a common literary reading but remains an interpretation.",
+      "The historical context is based on the poem's title; specific dates of composition within the Kabul visit are not provided in the source metadata."
+    ]
+  }
+}

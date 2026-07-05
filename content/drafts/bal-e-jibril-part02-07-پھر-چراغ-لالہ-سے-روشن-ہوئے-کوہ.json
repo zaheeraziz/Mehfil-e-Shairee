@@ -1,0 +1,303 @@
+{
+  "schemaVersion": 1,
+  "id": "bal-e-jibril-part02-07-پھر-چراغ-لالہ-سے-روشن-ہوئے-کوہ",
+  "status": "draft",
+  "generatedAt": "2026-07-05T13:36:52.799Z",
+  "generator": {
+    "provider": "google-gemini-ai-studio",
+    "model": "gemini-3.1-flash-lite"
+  },
+  "usage": {
+    "source": "generateContent.usageMetadata",
+    "inputTokens": 943,
+    "cachedInputTokens": 0,
+    "outputTokens": 2119,
+    "thinkingTokens": 0,
+    "totalTokens": 3062
+  },
+  "cost": {
+    "currency": "USD",
+    "tier": "paid-standard",
+    "inputUsd": 0.00023575,
+    "uncachedInputUsd": 0.00023575,
+    "cachedInputUsd": 0,
+    "outputUsd": 0.0031785,
+    "totalUsd": 0.0034142499999999998,
+    "rates": {
+      "inputPerMillionTokens": 0.25,
+      "cachedInputPerMillionTokens": 0.025,
+      "outputPerMillionTokens": 1.5,
+      "outputIncludesThinking": true
+    },
+    "pricingCheckedOn": "2026-06-25",
+    "pricingSourceUrl": "https://ai.google.dev/gemini-api/docs/pricing"
+  },
+  "source": {
+    "id": "bal-e-jibril-part02-07-پھر-چراغ-لالہ-سے-روشن-ہوئے-کوہ",
+    "title": "پھر چراغ لالہ سے روشن ہوئے کوہ و دمن",
+    "sourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part02/07.htm",
+    "legacySourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part02/07.htm",
+    "sequence": 23,
+    "section": {
+      "key": "part02",
+      "kind": "ghazal",
+      "collection": "بالِ جبریل · حصہ دوم"
+    },
+    "collection": "بالِ جبریل · حصہ دوم",
+    "sourceChecked": true,
+    "importStatus": "reviewed_against_iqbal_academy_html",
+    "reviewNotes": [
+      "Promoted from full-book Academy import for batch generation.",
+      "Generated explanation, translation, context, and word meanings still require editorial review before public use."
+    ],
+    "verses": [
+      {
+        "lines": [
+          "پھر چراغ لالہ سے روشن ہوئے کوہ و دمن",
+          "مجھ کو پھر نغموں پہ اکسانے لگا مرغ چمن"
+        ]
+      },
+      {
+        "lines": [
+          "پھول ہیں صحرا میں یا پریاں قطار اندر قطار",
+          "اودے اودے، نیلے نیلے، پیلے پیلے پیرہن"
+        ]
+      },
+      {
+        "lines": [
+          "برگ گل پر رکھ گئی شبنم کا موتی باد صبح",
+          "اور چمکاتی ہے اس موتی کو سورج کی کرن"
+        ]
+      },
+      {
+        "lines": [
+          "حسن بے پروا کو اپنی بے نقابی کے لیے",
+          "ہوں اگر شہروں سے بن پیارے تو شہر اچھے کہ بن"
+        ]
+      },
+      {
+        "lines": [
+          "اپنے من میں ڈوب کر پا جا سراغ زندگی",
+          "تو اگر میرا نہیں بنتا نہ بن، اپنا تو بن"
+        ]
+      },
+      {
+        "lines": [
+          "من کی دنیا! من کی دنیا سوز و مستی، جذب و شوق",
+          "تن کی دنیا! تن کی دنیا سود و سودا، مکروفن"
+        ]
+      },
+      {
+        "lines": [
+          "من کی دولت ہاتھ آتی ہے تو پھر جاتی نہیں",
+          "تن کی دولت چھاؤں ہے، آتا ہے دھن جاتا ہے دھن"
+        ]
+      },
+      {
+        "lines": [
+          "من کی دنیا میں نہ پایا میں نے افرنگی کا راج",
+          "من کی دنیا میں نہ دیکھے میں نے شیخ و برہمن"
+        ]
+      },
+      {
+        "lines": [
+          "پانی پانی کر گئی مجھ کو قلندر کی یہ بات",
+          "تو جھکا جب غیر کے آگے، نہ من تیرا نہ تن"
+        ]
+      }
+    ],
+    "verification": {
+      "source": "Iqbal Academy Pakistan Unicode HTML",
+      "checkedOn": "2026-07-05",
+      "note": "Promoted from the full-book Academy import for batch generation."
+    }
+  },
+  "annotations": {
+    "verseAnnotations": [
+      {
+        "verseIndex": 0,
+        "explanationUrdu": "شاعر بہار کے موسم کی آمد کا ذکر کر رہا ہے جہاں لالہ کے پھولوں سے پہاڑ اور میدان روشن ہو گئے ہیں۔ یہ منظر شاعر کو دوبارہ شاعری اور نغمہ سرائی کی طرف مائل کر رہا ہے۔",
+        "englishTranslation": "Once again the mountains and plains are illuminated by the tulip lamps; once again the garden bird is inciting me to sing.",
+        "difficultWords": [
+          {
+            "term": "چراغ لالہ",
+            "meaningUrdu": "لالہ کے پھول جو چراغ کی طرح سرخ ہیں"
+          },
+          {
+            "term": "کوہ و دمن",
+            "meaningUrdu": "پہاڑ اور میدان"
+          },
+          {
+            "term": "مرغ چمن",
+            "meaningUrdu": "باغ کا پرندہ"
+          }
+        ]
+      },
+      {
+        "verseIndex": 1,
+        "explanationUrdu": "صحرا میں کھلے ہوئے رنگ برنگے پھولوں کو دیکھ کر شاعر کو ایسا محسوس ہو رہا ہے جیسے پریاں قطار در قطار کھڑی ہوں اور انہوں نے مختلف رنگوں کے لباس پہن رکھے ہوں۔",
+        "englishTranslation": "Are these flowers in the desert, or fairies in row upon row; wearing purple, blue, and yellow garments?",
+        "difficultWords": [
+          {
+            "term": "صحرا",
+            "meaningUrdu": "ویرانہ یا ریگستان"
+          },
+          {
+            "term": "اودے",
+            "meaningUrdu": "گہرا جامنی یا ارغوانی رنگ"
+          },
+          {
+            "term": "پیرہن",
+            "meaningUrdu": "لباس"
+          }
+        ]
+      },
+      {
+        "verseIndex": 2,
+        "explanationUrdu": "صبح کی ہوا پھول کی پتی پر شبنم کا قطرہ چھوڑ جاتی ہے، اور سورج کی روشنی اس قطرے کو موتی کی طرح چمکاتی ہے۔",
+        "englishTranslation": "The morning breeze placed a pearl of dew on the flower petal, and the sun's ray makes that pearl shine.",
+        "difficultWords": [
+          {
+            "term": "برگ گل",
+            "meaningUrdu": "پھول کی پتی"
+          },
+          {
+            "term": "شبنم",
+            "meaningUrdu": "اوس"
+          },
+          {
+            "term": "باد صبح",
+            "meaningUrdu": "صبح کی ہوا"
+          }
+        ]
+      },
+      {
+        "verseIndex": 3,
+        "explanationUrdu": "شاعر حسن کی بے پرواہی پر غور کر رہا ہے کہ اگر حسن کو اپنی نمائش کرنی ہو تو اسے شہروں کے مقابلے میں جنگل زیادہ پسند آتے ہیں۔",
+        "englishTranslation": "For the indifferent beauty to reveal itself, if forests are dearer than cities, then are forests better or cities?",
+        "difficultWords": [
+          {
+            "term": "حسن بے پروا",
+            "meaningUrdu": "وہ حسن جو کسی کی پروا نہ کرے"
+          },
+          {
+            "term": "بے نقابی",
+            "meaningUrdu": "نقاب ہٹانا یا ظاہر ہونا"
+          },
+          {
+            "term": "بن",
+            "meaningUrdu": "جنگل"
+          }
+        ]
+      },
+      {
+        "verseIndex": 4,
+        "explanationUrdu": "شاعر خود شناسی کی تلقین کر رہا ہے کہ انسان اپنے اندر جھانک کر زندگی کا مقصد تلاش کرے۔ اگر وہ دوسروں کا نہیں بن سکتا تو کم از کم اپنا تو بنے۔",
+        "englishTranslation": "Dive into your own self and find the secret of life; if you do not become mine, then do not, but at least become your own.",
+        "difficultWords": [
+          {
+            "term": "من",
+            "meaningUrdu": "دل یا باطن"
+          },
+          {
+            "term": "سراغ",
+            "meaningUrdu": "پتہ یا نشان"
+          }
+        ]
+      },
+      {
+        "verseIndex": 5,
+        "explanationUrdu": "شاعر باطنی دنیا اور ظاہری دنیا کا موازنہ کر رہا ہے۔ باطنی دنیا جذبات اور شوق سے عبارت ہے، جبکہ ظاہری دنیا مادی مفادات اور مکاریوں کا نام ہے۔",
+        "englishTranslation": "The world of the heart! The world of the heart is passion and ecstasy, attraction and longing; the world of the body! The world of the body is profit and trade, deceit and artifice.",
+        "difficultWords": [
+          {
+            "term": "سوز و مستی",
+            "meaningUrdu": "جذبہ اور کیف"
+          },
+          {
+            "term": "سود و سودا",
+            "meaningUrdu": "کاروبار اور لین دین"
+          },
+          {
+            "term": "مکر و فن",
+            "meaningUrdu": "فریب اور چالاکی"
+          }
+        ]
+      },
+      {
+        "verseIndex": 6,
+        "explanationUrdu": "باطنی دولت (روحانیت) پائیدار ہے، جبکہ ظاہری دولت (مادیت) عارضی ہے جو آتی جاتی رہتی ہے۔",
+        "englishTranslation": "When the wealth of the heart is attained, it does not go away; the wealth of the body is like a shadow, wealth comes and wealth goes.",
+        "difficultWords": [
+          {
+            "term": "دولت",
+            "meaningUrdu": "سرمایہ یا مال"
+          },
+          {
+            "term": "چھاؤں",
+            "meaningUrdu": "سایہ"
+          },
+          {
+            "term": "دھن",
+            "meaningUrdu": "دولت یا مال"
+          }
+        ]
+      },
+      {
+        "verseIndex": 7,
+        "explanationUrdu": "شاعر کہتا ہے کہ باطنی دنیا میں نہ تو استعمار کا غلبہ ہے اور نہ ہی وہاں مذہبی فرقہ واریت یا شیخ و برہمن کی تفریق موجود ہے۔",
+        "englishTranslation": "In the world of the heart, I did not find the rule of the Westerner; in the world of the heart, I did not see the Sheikh and the Brahmin.",
+        "difficultWords": [
+          {
+            "term": "افرنگی",
+            "meaningUrdu": "مغربی یا انگریز"
+          },
+          {
+            "term": "شیخ و برہمن",
+            "meaningUrdu": "مذہبی پیشوا"
+          }
+        ]
+      },
+      {
+        "verseIndex": 8,
+        "explanationUrdu": "ایک قلندر کی بات کا ذکر ہے کہ جب انسان غیر کے سامنے جھک جاتا ہے تو اس کی خودی ختم ہو جاتی ہے اور وہ نہ تو باطنی طور پر آزاد رہتا ہے نہ ظاہری طور پر۔",
+        "englishTranslation": "This saying of the Qalandar made me ashamed: when you bowed before another, neither your heart remained nor your body.",
+        "difficultWords": [
+          {
+            "term": "پانی پانی کر گئی",
+            "meaningUrdu": "شرمندہ کر دیا"
+          },
+          {
+            "term": "قلندر",
+            "meaningUrdu": "آزاد منش درویش"
+          },
+          {
+            "term": "غیر",
+            "meaningUrdu": "دوسرا یا پرایا"
+          }
+        ]
+      }
+    ],
+    "reflectionQuestion": "How does the poet distinguish between the 'world of the heart' and the 'world of the body' in the context of personal identity?",
+    "takeaway": "The poem emphasizes self-discovery and the preservation of one's inner integrity over material pursuits and external validation.",
+    "themes": [
+      "Self-discovery",
+      "Spirituality vs Materialism",
+      "Nature",
+      "Dignity of the individual"
+    ],
+    "historicalContext": {
+      "period": "Unknown",
+      "place": "Unknown",
+      "summaryUrdu": "یہ نظم بالِ جبریل کے دوسرے حصے میں شامل ہے۔ اس کے لکھنے کے مقام اور وقت کے بارے میں کوئی حتمی معلومات فراہم نہیں کی گئی ہیں۔",
+      "summaryEnglish": "This poem is included in the second part of Bal-e-Jibril. No specific information regarding the time or place of its composition is provided in the source metadata.",
+      "confidence": "unknown",
+      "sourceNote": "Source metadata provides collection-level context but lacks specific composition details for this poem."
+    },
+    "editorialWarnings": [
+      "The interpretation of 'Qalandar' and 'Farangi' is based on general literary conventions of Iqbal's work, as the text does not explicitly define these terms.",
+      "The distinction between 'world of the heart' and 'world of the body' is a philosophical interpretation and should be treated as one possible reading.",
+      "Historical context is limited to collection-level information; no specific date or location is verified for this individual poem."
+    ]
+  }
+}

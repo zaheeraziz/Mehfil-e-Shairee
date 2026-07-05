@@ -1,0 +1,614 @@
+{
+  "schemaVersion": 1,
+  "id": "bal-e-jibril-part02-01-ا-علےحضرت-شہید-امیرالمومنین-نادر-شاہ-غازی",
+  "status": "draft",
+  "generatedAt": "2026-07-05T13:34:45.600Z",
+  "generator": {
+    "provider": "google-gemini-ai-studio",
+    "model": "gemini-3.1-flash-lite"
+  },
+  "usage": {
+    "source": "generateContent.usageMetadata",
+    "inputTokens": 1569,
+    "cachedInputTokens": 0,
+    "outputTokens": 4496,
+    "thinkingTokens": 0,
+    "totalTokens": 6065
+  },
+  "cost": {
+    "currency": "USD",
+    "tier": "paid-standard",
+    "inputUsd": 0.00039225,
+    "uncachedInputUsd": 0.00039225,
+    "cachedInputUsd": 0,
+    "outputUsd": 0.006744,
+    "totalUsd": 0.00713625,
+    "rates": {
+      "inputPerMillionTokens": 0.25,
+      "cachedInputPerMillionTokens": 0.025,
+      "outputPerMillionTokens": 1.5,
+      "outputIncludesThinking": true
+    },
+    "pricingCheckedOn": "2026-06-25",
+    "pricingSourceUrl": "https://ai.google.dev/gemini-api/docs/pricing"
+  },
+  "source": {
+    "id": "bal-e-jibril-part02-01-ا-علےحضرت-شہید-امیرالمومنین-نادر-شاہ-غازی",
+    "title": "ا علےحضرت شہید امیرالمومنین نادر شاہ غازی رحمتہ اللہ علیہ کے لطف و کرم سے نومبر1933ء میں مصنف کو حکیم سنائی غزنوی رحمتہاللہ علیہ کے مزار مقدس کی زیارت نصیب ہوئی - یہ چند افکار پریشاں جن میں حکیم ہی کے ایک مشہور قصیدے کی پیروی کی گئی ہے، اس روز سعید کی یادگار میں سپرد قلم کیے گئے -:",
+    "sourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part02/01.htm",
+    "legacySourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part02/01.htm",
+    "sequence": 17,
+    "section": {
+      "key": "part02",
+      "kind": "ghazal",
+      "collection": "بالِ جبریل · حصہ دوم"
+    },
+    "collection": "بالِ جبریل · حصہ دوم",
+    "sourceChecked": true,
+    "importStatus": "reviewed_against_iqbal_academy_html",
+    "reviewNotes": [
+      "Promoted from full-book Academy import for batch generation.",
+      "Generated explanation, translation, context, and word meanings still require editorial review before public use.",
+      "Importer repair: kept the opening Persian epigraph separately, removed footnote/separator lines, and restored the final line from the official Iqbal Academy page."
+    ],
+    "verses": [
+      {
+        "lines": [
+          "سما سکتا نہیں پہنائے فطرت میں مرا سودا",
+          "غلط تھا اے جنوں شاید ترا اندازہ صحرا"
+        ]
+      },
+      {
+        "lines": [
+          "خودی سے اس طلسم رنگ و بو کو توڑ سکتے ہیں",
+          "یہی توحید تھی جس کو نہ تو سمجھا نہ میں سمجھا"
+        ]
+      },
+      {
+        "lines": [
+          "نگہ پیدا کر اے غافل تجلی عین فطرت ہے",
+          "کہ اپنی موج سے بیگانہ رہ سکتا نہیں دریا"
+        ]
+      },
+      {
+        "lines": [
+          "رقابت علم و عرفاں میں غلط بینی ہے منبر کی",
+          "کہ وہ حلاج کی سولی کو سمجھا ہے رقیب اپنا"
+        ]
+      },
+      {
+        "lines": [
+          "خدا کے پاک بندوں کو حکومت میں، غلامی میں",
+          "زرہ کوئی اگر محفوظ رکھتی ہے تو استغنا"
+        ]
+      },
+      {
+        "lines": [
+          "نہ کر تقلید اے جبریل میرے جذب و مستی کی",
+          "تن آساں عرشیوں کو ذکر و تسبیح و طواف اولی!"
+        ]
+      },
+      {
+        "lines": [
+          "بہت دیکھے ہیں میں نے مشرق و مغرب کے میخانے",
+          "یہاں ساقی نہیں پیدا، وہاں بے ذوق ہے صہبا"
+        ]
+      },
+      {
+        "lines": [
+          "نہ ایراں میں رہے باقی، نہ توراں میں رہے باقی",
+          "وہ بندے فقر تھا جن کا ہلاک قیصر و کسری"
+        ]
+      },
+      {
+        "lines": [
+          "یہی شیخ حرم ہے جو چرا کر بیچ کھاتا ہے",
+          "گلیم بوذر و دلق اویس و چادر زہرا!"
+        ]
+      },
+      {
+        "lines": [
+          "حضور حق میں اسرافیل نے میری شکایت کی",
+          "یہ بندہ وقت سے پہلے قیامت کر نہ دے برپا"
+        ]
+      },
+      {
+        "lines": [
+          "ندا آئی کہ آشوب قیامت سے یہ کیا کم ہے",
+          "' گرفتہ چینیاں احرام و مکی خفتہ در بطحا1 '!"
+        ]
+      },
+      {
+        "lines": [
+          "لبالب شیشہ تہذیب حاضر ہے مے 'لا' سے",
+          "مگر ساقی کے ہاتھوں میں نہیں پیمانہ 'الا '"
+        ]
+      },
+      {
+        "lines": [
+          "دبا رکھا ہے اس کو زخمہ ور کی تیز دستی نے",
+          "بہت نیچے سروں میں ہے ابھی یورپ کا واویلا"
+        ]
+      },
+      {
+        "lines": [
+          "اسی دریا سے اٹھتی ہے وہ موج تند جولاں بھی",
+          "نہنگوں کے نشیمن جس سے ہوتے ہیں تہ و بالا"
+        ]
+      },
+      {
+        "lines": [
+          "غلامی کیا ہے؟ ذوق حسن و زیبائی سے محرومی",
+          "جسے زیبا کہیں آزاد بندے، ہے وہی زیبا"
+        ]
+      },
+      {
+        "lines": [
+          "بھروسا کر نہیں سکتے غلاموں کی بصیرت پر",
+          "کہ دنیا میں فقط مردان حر کی آنکھ ہے بینا"
+        ]
+      },
+      {
+        "lines": [
+          "وہی ہے صاحب امروز جس نے اپنی ہمت سے",
+          "زمانے کے سمندر سے نکالا گوہر فردا"
+        ]
+      },
+      {
+        "lines": [
+          "فرنگی شیشہ گر کے فن سے پتھر ہوگئے پانی",
+          "مری اکسیر نے شیشے کو بخشی سختی خارا"
+        ]
+      },
+      {
+        "lines": [
+          "رہے ہیں، اور ہیں فرعون میری گھات میں اب تک",
+          "مگر کیا غم کہ میری آستیں میں ہے ید بیضا"
+        ]
+      },
+      {
+        "lines": [
+          "وہ چنگاری خس و خاشاک سے کس طرح دب جائے",
+          "جسے حق نے کیا ہو نیستاں کے واسطے پیدا"
+        ]
+      },
+      {
+        "lines": [
+          "محبت خویشتن بینی، محبت خویشتن داری",
+          "محبت آستان قیصر و کسری سے بے پروا"
+        ]
+      },
+      {
+        "lines": [
+          "عجب کیا رمہ و پرویں مرے نخچیر ہو جائیں",
+          "' کہ برفتراک صاحب دولتے بستم سر خود را'1"
+        ]
+      },
+      {
+        "lines": [
+          "وہ دانائے سبل، ختم الرسل، مولائے کل جس نے",
+          "غبار راہ کو بخشا فروغ وادی سینا"
+        ]
+      },
+      {
+        "lines": [
+          "نگاہ عشق و مستی میں وہی اول، وہی آخر",
+          "وہی قرآں، وہی فرقاں، وہی یسیں، وہی طہ"
+        ]
+      },
+      {
+        "lines": [
+          "سنائی کے ادب سے میں نے غواصی نہ کی ورنہ",
+          "ابھی اس بحر میں باقی ہیں لاکھوں لولوئے لالا"
+        ]
+      }
+    ],
+    "verification": {
+      "source": "Iqbal Academy Pakistan Unicode HTML",
+      "checkedOn": "2026-07-05",
+      "note": "Promoted from the full-book Academy import for batch generation."
+    },
+    "epigraph": "' ما از پے سنائی و عطار آمدیم '"
+  },
+  "annotations": {
+    "verseAnnotations": [
+      {
+        "verseIndex": 0,
+        "explanationUrdu": "شاعر کہتا ہے کہ میری دیوانگی اور میرے خیالات کی وسعت اتنی زیادہ ہے کہ یہ کائنات بھی اسے سمیٹنے کے لیے چھوٹی پڑتی ہے۔ شاید میرا یہ گمان غلط تھا کہ صحرا میری وسعتوں کے لیے کافی ہوگا۔",
+        "englishTranslation": "My madness cannot be contained within the vastness of nature; perhaps, O madness, your estimation of the desert was wrong.",
+        "difficultWords": [
+          {
+            "term": "پہنائے فطرت",
+            "meaningUrdu": "کائنات کی وسعت"
+          },
+          {
+            "term": "سودا",
+            "meaningUrdu": "دیوانگی یا جنون"
+          }
+        ]
+      },
+      {
+        "verseIndex": 1,
+        "explanationUrdu": "انسان اپنی خودی کو پہچان کر اس ظاہری دنیا کے طلسم کو توڑ سکتا ہے۔ یہی وہ توحید کا سبق ہے جسے نہ تو نے سمجھا اور نہ میں نے مکمل طور پر سمجھ پایا۔",
+        "englishTranslation": "We can break this illusion of color and scent through the self; this was the very unity (Tawheed) that neither you nor I understood.",
+        "difficultWords": [
+          {
+            "term": "طلسم رنگ و بو",
+            "meaningUrdu": "ظاہری دنیا کا جادو"
+          },
+          {
+            "term": "توحید",
+            "meaningUrdu": "اللہ کو ایک ماننا"
+          }
+        ]
+      },
+      {
+        "verseIndex": 2,
+        "explanationUrdu": "اے غافل انسان! اپنی بصیرت کو بیدار کر، کیونکہ حقیقت کا مشاہدہ فطرت کے عین مطابق ہے۔ جیسے دریا اپنی موج سے الگ نہیں رہ سکتا، ویسے ہی انسان کو اپنی حقیقت سے جڑے رہنا چاہیے۔",
+        "englishTranslation": "Develop vision, O heedless one, for manifestation is the essence of nature; the river cannot remain oblivious to its own wave.",
+        "difficultWords": [
+          {
+            "term": "نگہ",
+            "meaningUrdu": "نظر یا بصیرت"
+          },
+          {
+            "term": "تجلی",
+            "meaningUrdu": "ظہور یا چمک"
+          }
+        ]
+      },
+      {
+        "verseIndex": 3,
+        "explanationUrdu": "مذہبی پیشواؤں کی یہ سوچ غلط ہے کہ علم اور عرفان ایک دوسرے کے دشمن ہیں۔ انہوں نے منصور حلاج کی سولی کو بھی اپنا رقیب سمجھ لیا۔",
+        "englishTranslation": "The pulpit's misjudgment in the rivalry between knowledge and spiritual insight is clear, for it has deemed Hallaj's gallows as its own rival.",
+        "difficultWords": [
+          {
+            "term": "رقابت",
+            "meaningUrdu": "دشمنی یا مقابلہ"
+          },
+          {
+            "term": "عرفاں",
+            "meaningUrdu": "باطنی علم"
+          }
+        ]
+      },
+      {
+        "verseIndex": 4,
+        "explanationUrdu": "اللہ کے نیک بندے چاہے حکومت میں ہوں یا غلامی کی حالت میں، اگر کوئی چیز انہیں محفوظ رکھتی ہے تو وہ ان کی بے نیازی اور استغنا ہے۔",
+        "englishTranslation": "If anything keeps the pure servants of God protected, whether in power or in slavery, it is their self-sufficiency.",
+        "difficultWords": [
+          {
+            "term": "استغنا",
+            "meaningUrdu": "بے نیازی"
+          },
+          {
+            "term": "زرہ",
+            "meaningUrdu": "جنگی لباس"
+          }
+        ]
+      },
+      {
+        "verseIndex": 5,
+        "explanationUrdu": "اے جبریل! میرے جذب و مستی کی تقلید نہ کرو۔ تم جیسے عرش نشینوں کے لیے ذکر و تسبیح ہی بہتر ہے کیونکہ تم آرام پسند ہو۔",
+        "englishTranslation": "Do not imitate my passion and ecstasy, O Gabriel; for the comfort-loving dwellers of the heavens, prayer and praise are more appropriate.",
+        "difficultWords": [
+          {
+            "term": "تن آساں",
+            "meaningUrdu": "آرام پسند"
+          },
+          {
+            "term": "اولی",
+            "meaningUrdu": "بہتر"
+          }
+        ]
+      },
+      {
+        "verseIndex": 6,
+        "explanationUrdu": "میں نے مشرق و مغرب کے تمام میخانے دیکھ لیے ہیں۔ مشرق میں ساقی (رہبر) نہیں ہے اور مغرب میں شراب (علم و عرفان) کا ذوق نہیں رہا۔",
+        "englishTranslation": "I have seen many taverns of the East and the West; here there is no cupbearer, there the wine lacks taste.",
+        "difficultWords": [
+          {
+            "term": "میخانے",
+            "meaningUrdu": "شراب خانے"
+          },
+          {
+            "term": "صہبا",
+            "meaningUrdu": "شراب"
+          }
+        ]
+      },
+      {
+        "verseIndex": 7,
+        "explanationUrdu": "اب نہ ایران میں وہ لوگ رہے اور نہ توران میں، جن کا فقر قیصر و کسریٰ جیسی طاقتوں کو ہلاک کرنے والا تھا۔",
+        "englishTranslation": "They no longer remain in Iran, nor in Turan; those people whose poverty was the destroyer of Caesars and Chosroes.",
+        "difficultWords": [
+          {
+            "term": "فقر",
+            "meaningUrdu": "درویشی"
+          },
+          {
+            "term": "قیصر و کسری",
+            "meaningUrdu": "بادشاہوں کے لقب"
+          }
+        ]
+      },
+      {
+        "verseIndex": 8,
+        "explanationUrdu": "یہ وہی شیخ حرم ہے جو مقدس ہستیوں کی نشانیوں (لباس) کو چرا کر بیچ کھاتا ہے۔",
+        "englishTranslation": "This is the same Sheikh of the Haram who steals and sells the cloak of Abuzar, the garment of Owais, and the veil of Zahra.",
+        "difficultWords": [
+          {
+            "term": "گلیم",
+            "meaningUrdu": "کمبل یا چادر"
+          },
+          {
+            "term": "دلق",
+            "meaningUrdu": "پھٹا ہوا لباس"
+          }
+        ]
+      },
+      {
+        "verseIndex": 9,
+        "explanationUrdu": "اسرافیل نے بارگاہِ الہی میں شکایت کی کہ یہ بندہ کہیں وقت سے پہلے قیامت نہ برپا کر دے۔",
+        "englishTranslation": "In the presence of Truth, Israfil complained about me: 'Might this servant bring about the Resurrection before its time?'",
+        "difficultWords": [
+          {
+            "term": "حضور حق",
+            "meaningUrdu": "اللہ کی بارگاہ"
+          },
+          {
+            "term": "برپا",
+            "meaningUrdu": "قائم کرنا"
+          }
+        ]
+      },
+      {
+        "verseIndex": 10,
+        "explanationUrdu": "جواب ملا کہ یہ قیامت کے ہنگامے سے کم نہیں کہ غیر مسلم احرام باندھ رہے ہیں اور مسلمان غفلت کی نیند سو رہے ہیں۔",
+        "englishTranslation": "The call came: 'What is this less than the turmoil of Resurrection? The Chinese have taken up the Ihram, while the people of Mecca sleep in the valley of Batha.'",
+        "difficultWords": [
+          {
+            "term": "آشوب",
+            "meaningUrdu": "ہنگامہ"
+          },
+          {
+            "term": "احرام",
+            "meaningUrdu": "حج کا لباس"
+          }
+        ]
+      },
+      {
+        "verseIndex": 11,
+        "explanationUrdu": "موجودہ تہذیب کا پیالہ 'لا' (نفی) سے بھرا ہوا ہے، لیکن ساقی کے ہاتھوں میں 'الا' (اثبات) کا پیمانہ نہیں ہے۔",
+        "englishTranslation": "The glass of modern civilization is brimming with the wine of 'No', but in the cupbearer's hands, there is no cup of 'Except'.",
+        "difficultWords": [
+          {
+            "term": "تہذیب حاضر",
+            "meaningUrdu": "موجودہ دور کی ثقافت"
+          },
+          {
+            "term": "پیمانہ",
+            "meaningUrdu": "شراب کا پیالہ"
+          }
+        ]
+      },
+      {
+        "verseIndex": 12,
+        "explanationUrdu": "یورپ کا واویلا ابھی بہت دبا ہوا ہے، لیکن اسے کسی ماہر کے ہاتھوں سے دبایا گیا ہے۔",
+        "englishTranslation": "It has been suppressed by the sharp hand of a master; Europe's lament is still in very low tones.",
+        "difficultWords": [
+          {
+            "term": "زخمہ ور",
+            "meaningUrdu": "ساز بجانے والا"
+          },
+          {
+            "term": "واویلا",
+            "meaningUrdu": "شور و فغاں"
+          }
+        ]
+      },
+      {
+        "verseIndex": 13,
+        "explanationUrdu": "اسی دریا سے وہ موج اٹھتی ہے جو مگرمچھوں کے ٹھکانوں کو بھی تہ و بالا کر دیتی ہے۔",
+        "englishTranslation": "From this same river rises that swift, surging wave, which turns the dwellings of the crocodiles upside down.",
+        "difficultWords": [
+          {
+            "term": "موج تند جولاں",
+            "meaningUrdu": "تیز لہر"
+          },
+          {
+            "term": "نہنگوں",
+            "meaningUrdu": "مگرمچھ"
+          }
+        ]
+      },
+      {
+        "verseIndex": 14,
+        "explanationUrdu": "غلامی حسن و جمال کے ذوق سے محرومی کا نام ہے۔ آزاد بندے جسے خوبصورت کہیں، وہی حقیقت میں خوبصورت ہے۔",
+        "englishTranslation": "What is slavery? It is the deprivation of the taste for beauty; whatever the free men call beautiful, that alone is beautiful.",
+        "difficultWords": [
+          {
+            "term": "ذوق",
+            "meaningUrdu": "شوق یا ذائقہ"
+          },
+          {
+            "term": "زیبائی",
+            "meaningUrdu": "خوبصورتی"
+          }
+        ]
+      },
+      {
+        "verseIndex": 15,
+        "explanationUrdu": "غلاموں کی بصیرت پر بھروسا نہیں کیا جا سکتا، کیونکہ دنیا میں صرف آزاد مردوں کی آنکھ ہی حقیقت کو دیکھ سکتی ہے۔",
+        "englishTranslation": "One cannot rely on the insight of slaves, for in this world, only the eye of the free man is discerning.",
+        "difficultWords": [
+          {
+            "term": "بصیرت",
+            "meaningUrdu": "بصارت یا سمجھ"
+          },
+          {
+            "term": "بینا",
+            "meaningUrdu": "دیکھنے والی"
+          }
+        ]
+      },
+      {
+        "verseIndex": 16,
+        "explanationUrdu": "صاحبِ امروز وہی ہے جس نے اپنی ہمت سے زمانے کے سمندر سے مستقبل کا موتی نکال لیا ہے۔",
+        "englishTranslation": "He alone is the master of today who, through his own courage, has extracted the pearl of tomorrow from the ocean of time.",
+        "difficultWords": [
+          {
+            "term": "صاحب امروز",
+            "meaningUrdu": "آج کا مالک"
+          },
+          {
+            "term": "گوہر فردا",
+            "meaningUrdu": "مستقبل کا موتی"
+          }
+        ]
+      },
+      {
+        "verseIndex": 17,
+        "explanationUrdu": "مغربی شیشہ گر کے فن سے پتھر بھی پانی ہو گئے، لیکن میری اکسیر نے شیشے کو پتھر جیسی سختی دے دی۔",
+        "englishTranslation": "Through the art of the Frankish glassmaker, stones turned to water; my elixir has granted the glass the hardness of rock.",
+        "difficultWords": [
+          {
+            "term": "شیشہ گر",
+            "meaningUrdu": "شیشہ بنانے والا"
+          },
+          {
+            "term": "اکسیر",
+            "meaningUrdu": "کیمیا یا دوا"
+          }
+        ]
+      },
+      {
+        "verseIndex": 18,
+        "explanationUrdu": "فرعون میری گھات میں ہیں، لیکن مجھے غم نہیں کیونکہ میری آستین میں یدِ بیضا (موسیٰ کا معجزہ) موجود ہے۔",
+        "englishTranslation": "Pharaohs have been and still are in wait for me, but what grief, when in my sleeve lies the Radiant Hand (Yad-e-Baiza).",
+        "difficultWords": [
+          {
+            "term": "گھات",
+            "meaningUrdu": "کمین گاہ"
+          },
+          {
+            "term": "ید بیضا",
+            "meaningUrdu": "حضرت موسیٰ کا چمکتا ہاتھ"
+          }
+        ]
+      },
+      {
+        "verseIndex": 19,
+        "explanationUrdu": "وہ چنگاری کیسے دب سکتی ہے جسے اللہ نے جنگل کو جلانے کے لیے پیدا کیا ہو۔",
+        "englishTranslation": "How can that spark be suppressed by straw and rubbish, which God has created for the sake of the wilderness?",
+        "difficultWords": [
+          {
+            "term": "خس و خاشاک",
+            "meaningUrdu": "تنکے اور کوڑا"
+          },
+          {
+            "term": "نیستاں",
+            "meaningUrdu": "نیستان یا جنگل"
+          }
+        ]
+      },
+      {
+        "verseIndex": 20,
+        "explanationUrdu": "محبت کا مطلب خود کو پہچاننا اور خود داری ہے، اور یہ محبت قیصر و کسریٰ کے درباروں سے بے پروا ہے۔",
+        "englishTranslation": "Love is self-recognition, love is self-respect; love is indifferent to the thresholds of Caesars and Chosroes.",
+        "difficultWords": [
+          {
+            "term": "خویشتن بینی",
+            "meaningUrdu": "خود کو دیکھنا"
+          },
+          {
+            "term": "آستان",
+            "meaningUrdu": "دروازہ یا دہلیز"
+          }
+        ]
+      },
+      {
+        "verseIndex": 21,
+        "explanationUrdu": "اگر سورج اور ستارے میرے شکار ہو جائیں تو تعجب کیسا، کیونکہ میں نے خود کو صاحبِ دولت کے ساتھ باندھ لیا ہے۔",
+        "englishTranslation": "What wonder if the sun and the Pleiades become my prey, 'for I have tied myself to the saddle-strap of a possessor of fortune'.",
+        "difficultWords": [
+          {
+            "term": "رمہ",
+            "meaningUrdu": "سورج"
+          },
+          {
+            "term": "نخچیر",
+            "meaningUrdu": "شکار"
+          }
+        ]
+      },
+      {
+        "verseIndex": 22,
+        "explanationUrdu": "وہ نبی کریم ﷺ جنہوں نے راستے کی دھول کو وادیِ سینا جیسی چمک عطا کر دی۔",
+        "englishTranslation": "That knower of the paths, the Seal of Prophets, the Master of all, who granted the dust of the road the radiance of the Valley of Sinai.",
+        "difficultWords": [
+          {
+            "term": "دانائے سبل",
+            "meaningUrdu": "راستوں کا جاننے والا"
+          },
+          {
+            "term": "فروغ",
+            "meaningUrdu": "چمک یا روشنی"
+          }
+        ]
+      },
+      {
+        "verseIndex": 23,
+        "explanationUrdu": "عشق کی نظر میں وہی اول و آخر ہے، وہی قرآن ہے، وہی فرقان ہے، وہی یسیں اور وہی طہ ہے۔",
+        "englishTranslation": "In the sight of love and ecstasy, he is the first and the last; he is the Quran, he is the Furqan, he is Yasin, he is Taha.",
+        "difficultWords": [
+          {
+            "term": "فرقاں",
+            "meaningUrdu": "حق و باطل میں فرق کرنے والا"
+          },
+          {
+            "term": "یسیں",
+            "meaningUrdu": "قرآن کا ایک نام"
+          }
+        ]
+      },
+      {
+        "verseIndex": 24,
+        "explanationUrdu": "سنائی کے ادب کی وجہ سے میں نے زیادہ گہرائی میں غوطہ نہیں لگایا، ورنہ اس سمندر میں ابھی لاکھوں موتی باقی ہیں۔",
+        "englishTranslation": "Out of respect for Sanai, I did not dive deep, otherwise, millions of pearls still remain in this ocean.",
+        "difficultWords": [
+          {
+            "term": "غواصی",
+            "meaningUrdu": "غوطہ خوری"
+          },
+          {
+            "term": "لولوئے لالا",
+            "meaningUrdu": "موتی"
+          }
+        ]
+      }
+    ],
+    "reflectionQuestion": "How does the poet contrast the 'modern civilization's glass' with the 'cup of Except' (Illa), and what does this imply about the spiritual state of the contemporary world?",
+    "takeaway": "The poem emphasizes the necessity of self-recognition (Khudi), the importance of spiritual vision, and the enduring legacy of the Prophet as the ultimate source of guidance, contrasting these with the superficiality of modern materialist culture.",
+    "themes": [
+      "Khudi (Selfhood)",
+      "Tawheed (Unity of God)",
+      "Spiritual vs Material",
+      "Critique of Modernity",
+      "Love for the Prophet"
+    ],
+    "historicalContext": {
+      "period": "November 1933",
+      "place": "Unknown",
+      "summaryUrdu": "یہ نظم نومبر 1933ء میں نادر شاہ غازی کے لطف و کرم سے حکیم سنائی غزنوی کے مزار کی زیارت کے موقع پر لکھی گئی۔",
+      "summaryEnglish": "This poem was written in November 1933, following the author's visit to the shrine of Hakim Sanai Ghaznavi, facilitated by the kindness of Nadir Shah Ghazi.",
+      "confidence": "verified",
+      "sourceNote": "The context is explicitly provided in the poem's title/preface within the source metadata."
+    },
+    "editorialWarnings": [
+      "The interpretation of 'modern civilization's glass' and 'cup of Except' is a philosophical reading and should not be taken as the only possible meaning.",
+      "The reference to 'Nadir Shah Ghazi' is historical, but the poem's content is primarily spiritual and reflective rather than a direct political commentary on his reign.",
+      "The translation of the Persian epigraph and the embedded Persian verse is provided for context but is not part of the Urdu verse analysis."
+    ]
+  }
+}

@@ -1,0 +1,285 @@
+{
+  "schemaVersion": 1,
+  "id": "bal-e-jibril-part02-14-دل-بیدار-فاروقی-دل-بیدار-کراری",
+  "status": "draft",
+  "generatedAt": "2026-07-05T13:47:38.191Z",
+  "generator": {
+    "provider": "google-gemini-ai-studio",
+    "model": "gemini-3.1-flash-lite"
+  },
+  "usage": {
+    "source": "generateContent.usageMetadata",
+    "inputTokens": 866,
+    "cachedInputTokens": 0,
+    "outputTokens": 2019,
+    "thinkingTokens": 0,
+    "totalTokens": 2885
+  },
+  "cost": {
+    "currency": "USD",
+    "tier": "paid-standard",
+    "inputUsd": 0.0002165,
+    "uncachedInputUsd": 0.0002165,
+    "cachedInputUsd": 0,
+    "outputUsd": 0.0030285,
+    "totalUsd": 0.003245,
+    "rates": {
+      "inputPerMillionTokens": 0.25,
+      "cachedInputPerMillionTokens": 0.025,
+      "outputPerMillionTokens": 1.5,
+      "outputIncludesThinking": true
+    },
+    "pricingCheckedOn": "2026-06-25",
+    "pricingSourceUrl": "https://ai.google.dev/gemini-api/docs/pricing"
+  },
+  "source": {
+    "id": "bal-e-jibril-part02-14-دل-بیدار-فاروقی-دل-بیدار-کراری",
+    "title": "دل بیدار فاروقی، دل بیدار کراری",
+    "sourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part02/14.htm",
+    "legacySourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part02/14.htm",
+    "sequence": 30,
+    "section": {
+      "key": "part02",
+      "kind": "ghazal",
+      "collection": "بالِ جبریل · حصہ دوم"
+    },
+    "collection": "بالِ جبریل · حصہ دوم",
+    "sourceChecked": true,
+    "importStatus": "reviewed_against_iqbal_academy_html",
+    "reviewNotes": [
+      "Promoted from full-book Academy import for batch generation.",
+      "Generated explanation, translation, context, and word meanings still require editorial review before public use."
+    ],
+    "verses": [
+      {
+        "lines": [
+          "دل بیدار فاروقی، دل بیدار کراری",
+          "مس آدم کے حق میں کیمیا ہے دل کی بیداری"
+        ]
+      },
+      {
+        "lines": [
+          "دل بیدار پیدا کر کہ دل خوابیدہ ہے جب تک",
+          "نہ تیری ضرب ہے کاری، نہ میری ضرب ہے کاری"
+        ]
+      },
+      {
+        "lines": [
+          "مشام تیز سے ملتا ہے صحرا میں نشاں اس کا",
+          "ظن و تخمیں سے ہاتھ آتا نہیں آہوئے تاتاری"
+        ]
+      },
+      {
+        "lines": [
+          "اس اندیشے سے ضبط آہ میں کرتا رہوں کب تک",
+          "کہ مغ زادے نہ لے جائیں تری قسمت کی چنگاری"
+        ]
+      },
+      {
+        "lines": [
+          "خداوندا یہ تیرے سادہ دل بندے کدھر جائیں",
+          "کہ درویشی بھی عیاری ہے، سلطانی بھی عیاری"
+        ]
+      },
+      {
+        "lines": [
+          "مجھے تہذیب حاضر نے عطا کی ہے وہ آزادی",
+          "کہ ظاہر میں تو آزادی ہے، باطن میں گرفتاری"
+        ]
+      },
+      {
+        "lines": [
+          "تو اے مولائے یثرب! آپ میری چارہ سازی کر",
+          "مری دانش ہے افرنگی، مرا ایماں ہے زناری"
+        ]
+      }
+    ],
+    "verification": {
+      "source": "Iqbal Academy Pakistan Unicode HTML",
+      "checkedOn": "2026-07-05",
+      "note": "Promoted from the full-book Academy import for batch generation."
+    }
+  },
+  "annotations": {
+    "verseAnnotations": [
+      {
+        "verseIndex": 0,
+        "explanationUrdu": "اس شعر میں شاعر بیدار دل کی اہمیت بیان کر رہے ہیں۔ فاروقی اور کراری سے مراد حق و باطل میں فرق کرنے والی اور مضبوط قوتِ ارادی رکھنے والی کیفیت ہو سکتی ہے۔ بیدار دل انسان کے لیے ایک ایسی طاقت ہے جو اسے روحانی بلندی عطا کرتی ہے۔",
+        "englishTranslation": "A heart awake is Faruqi (distinguisher of truth), a heart awake is Karari (firm/decisive); for the clay of Adam, the awakening of the heart is alchemy.",
+        "difficultWords": [
+          {
+            "term": "فاروقی",
+            "meaningUrdu": "حق و باطل میں فرق کرنے والا"
+          },
+          {
+            "term": "کراری",
+            "meaningUrdu": "مضبوط، فیصلہ کن"
+          },
+          {
+            "term": "مس آدم",
+            "meaningUrdu": "انسان کی مٹی، انسانی وجود"
+          },
+          {
+            "term": "کیمیا",
+            "meaningUrdu": "وہ مادہ جو دھات کو سونا بنا دے"
+          }
+        ]
+      },
+      {
+        "verseIndex": 1,
+        "explanationUrdu": "شاعر نصیحت کر رہے ہیں کہ جب تک دل غفلت کی نیند سو رہا ہو، انسان کے اعمال میں تاثیر پیدا نہیں ہوتی۔ ضرب کاری سے مراد وہ عمل ہے جو اپنے مقصد میں کامیاب ہو اور گہرا اثر چھوڑے۔",
+        "englishTranslation": "Cultivate an awake heart, for as long as the heart is asleep, neither is your strike effective, nor is my strike effective.",
+        "difficultWords": [
+          {
+            "term": "خوابیدہ",
+            "meaningUrdu": "سویا ہوا"
+          },
+          {
+            "term": "ضرب",
+            "meaningUrdu": "چوٹ، وار"
+          },
+          {
+            "term": "کاری",
+            "meaningUrdu": "گہرا اثر کرنے والی، مؤثر"
+          }
+        ]
+      },
+      {
+        "verseIndex": 2,
+        "explanationUrdu": "یہاں شاعر ایک استعارہ استعمال کر رہے ہیں کہ سچائی یا حقیقت کو محض قیاس آرائیوں سے نہیں پایا جا سکتا۔ اس کے لیے بصیرت اور تیز فہمی کی ضرورت ہوتی ہے، جیسے صحرا میں کسی خاص چیز کو ڈھونڈنے کے لیے۔",
+        "englishTranslation": "It is found in the desert by a sharp sense of smell; it cannot be grasped by conjecture and estimation, that Tatar deer.",
+        "difficultWords": [
+          {
+            "term": "مشام",
+            "meaningUrdu": "سونگھنے کی حس"
+          },
+          {
+            "term": "ظن",
+            "meaningUrdu": "گمان، شک"
+          },
+          {
+            "term": "تخمیں",
+            "meaningUrdu": "اندازہ لگانا"
+          },
+          {
+            "term": "آہوئے تاتاری",
+            "meaningUrdu": "تاتار کا ہرن"
+          }
+        ]
+      },
+      {
+        "verseIndex": 3,
+        "explanationUrdu": "شاعر اپنی اندرونی کیفیت اور خوف کا اظہار کر رہے ہیں کہ کہیں ان کی صلاحیتیں یا ان کی قسمت کا جوہر دوسرے لوگ نہ چھین لیں۔ یہاں مغ زادے سے مراد مغربی تہذیب کے پیروکار ہو سکتے ہیں۔",
+        "englishTranslation": "How long should I continue to suppress my sighs out of this fear, that the sons of the West might not take away the spark of your destiny?",
+        "difficultWords": [
+          {
+            "term": "اندیشے",
+            "meaningUrdu": "خوف، خدشہ"
+          },
+          {
+            "term": "ضبط آہ",
+            "meaningUrdu": "آہ کو روکنا"
+          },
+          {
+            "term": "مغ زادے",
+            "meaningUrdu": "مغرب کے لوگ"
+          },
+          {
+            "term": "چنگاری",
+            "meaningUrdu": "آگ کا چھوٹا ٹکڑا"
+          }
+        ]
+      },
+      {
+        "verseIndex": 4,
+        "explanationUrdu": "اس شعر میں دورِ حاضر کے تضادات پر تنقید کی گئی ہے۔ درویشی اور سلطانی دونوں میں جب عیاری شامل ہو جائے تو سادہ دل انسان کے لیے راستہ تلاش کرنا مشکل ہو جاتا ہے۔",
+        "englishTranslation": "O Lord, where should these simple-hearted servants of Yours go, when even dervish-hood is deceit, and kingship is also deceit?",
+        "difficultWords": [
+          {
+            "term": "سادہ دل",
+            "meaningUrdu": "بھولے بھالے"
+          },
+          {
+            "term": "درویشی",
+            "meaningUrdu": "فقیرانہ زندگی"
+          },
+          {
+            "term": "عیاری",
+            "meaningUrdu": "چالاکی، دھوکہ"
+          },
+          {
+            "term": "سلطانی",
+            "meaningUrdu": "بادشاہت"
+          }
+        ]
+      },
+      {
+        "verseIndex": 5,
+        "explanationUrdu": "شاعر موجودہ تہذیب کی آزادی کو ایک دھوکہ قرار دے رہے ہیں۔ بظاہر یہ آزادی نظر آتی ہے لیکن حقیقت میں یہ انسان کو مادی اور فکری غلامی میں جکڑ لیتی ہے۔",
+        "englishTranslation": "The present civilization has granted me that freedom, which is freedom in appearance, but imprisonment in reality.",
+        "difficultWords": [
+          {
+            "term": "تہذیب حاضر",
+            "meaningUrdu": "موجودہ دور کی تہذیب"
+          },
+          {
+            "term": "ظاہر",
+            "meaningUrdu": "اوپر سے، دکھاوے میں"
+          },
+          {
+            "term": "باطن",
+            "meaningUrdu": "اندر سے، حقیقت میں"
+          },
+          {
+            "term": "گرفتاری",
+            "meaningUrdu": "قید"
+          }
+        ]
+      },
+      {
+        "verseIndex": 6,
+        "explanationUrdu": "یہاں شاعر نبی کریم ﷺ سے مدد کے طالب ہیں۔ وہ اپنی فکری کشمکش کا اظہار کر رہے ہیں کہ ان کی عقل مغربی ہے لیکن دل میں ایمان کی تڑپ موجود ہے، جو ایک تضاد کی کیفیت ہے۔",
+        "englishTranslation": "So O Master of Yathrib! You provide the remedy for me; my intellect is Western, my faith is that of a Zunnar-wearer.",
+        "difficultWords": [
+          {
+            "term": "مولائے یثرب",
+            "meaningUrdu": "مدینہ کے آقا"
+          },
+          {
+            "term": "چارہ سازی",
+            "meaningUrdu": "علاج، مدد"
+          },
+          {
+            "term": "دانش",
+            "meaningUrdu": "عقل، علم"
+          },
+          {
+            "term": "زناری",
+            "meaningUrdu": "زنار پہننے والا، غیر مسلم"
+          }
+        ]
+      }
+    ],
+    "reflectionQuestion": "How does the poet reconcile the conflict between Western intellectual influence and his spiritual faith?",
+    "takeaway": "The poem emphasizes the necessity of an 'awake heart' to navigate the complexities and deceptions of modern civilization.",
+    "themes": [
+      "Spiritual Awakening",
+      "Critique of Modernity",
+      "Intellectual Conflict",
+      "Spiritual Guidance"
+    ],
+    "historicalContext": {
+      "period": "Bal-e-Jibril (1935)",
+      "place": "Unknown",
+      "summaryUrdu": "یہ نظم بالِ جبریل کے دوسرے حصے میں شامل ہے۔ یہ مجموعہ اقبال کی پختہ فکری دور کی عکاسی کرتا ہے۔",
+      "summaryEnglish": "This poem is part of the second section of Bal-e-Jibril, which reflects Iqbal's mature intellectual period.",
+      "confidence": "likely",
+      "sourceNote": "Context derived from the collection publication details provided in the source metadata."
+    },
+    "editorialWarnings": [
+      "The interpretation of 'Faruqi' and 'Karari' as specific spiritual states is a common literary reading but remains subjective.",
+      "The identification of 'Magh-zaday' as specifically Western-influenced individuals is an interpretive inference.",
+      "The term 'Zunnari' is used metaphorically to denote a state of spiritual confusion or contradiction, not a literal description of the poet's faith."
+    ]
+  }
+}

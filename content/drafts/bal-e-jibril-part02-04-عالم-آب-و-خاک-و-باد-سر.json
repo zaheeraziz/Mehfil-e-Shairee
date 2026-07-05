@@ -1,0 +1,201 @@
+{
+  "schemaVersion": 1,
+  "id": "bal-e-jibril-part02-04-عالم-آب-و-خاک-و-باد-سر",
+  "status": "draft",
+  "generatedAt": "2026-07-05T13:36:33.609Z",
+  "generator": {
+    "provider": "google-gemini-ai-studio",
+    "model": "gemini-3.1-flash-lite"
+  },
+  "usage": {
+    "source": "generateContent.usageMetadata",
+    "inputTokens": 779,
+    "cachedInputTokens": 0,
+    "outputTokens": 1290,
+    "thinkingTokens": 0,
+    "totalTokens": 2069
+  },
+  "cost": {
+    "currency": "USD",
+    "tier": "paid-standard",
+    "inputUsd": 0.00019475,
+    "uncachedInputUsd": 0.00019475,
+    "cachedInputUsd": 0,
+    "outputUsd": 0.0019349999999999999,
+    "totalUsd": 0.0021297499999999997,
+    "rates": {
+      "inputPerMillionTokens": 0.25,
+      "cachedInputPerMillionTokens": 0.025,
+      "outputPerMillionTokens": 1.5,
+      "outputIncludesThinking": true
+    },
+    "pricingCheckedOn": "2026-06-25",
+    "pricingSourceUrl": "https://ai.google.dev/gemini-api/docs/pricing"
+  },
+  "source": {
+    "id": "bal-e-jibril-part02-04-عالم-آب-و-خاک-و-باد-سر",
+    "title": "عالم آب و خاک و باد! سر عیاں ہے تو کہ میں",
+    "sourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part02/04.htm",
+    "legacySourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part02/04.htm",
+    "sequence": 20,
+    "section": {
+      "key": "part02",
+      "kind": "ghazal",
+      "collection": "بالِ جبریل · حصہ دوم"
+    },
+    "collection": "بالِ جبریل · حصہ دوم",
+    "sourceChecked": true,
+    "importStatus": "reviewed_against_iqbal_academy_html",
+    "reviewNotes": [
+      "Promoted from full-book Academy import for batch generation.",
+      "Generated explanation, translation, context, and word meanings still require editorial review before public use."
+    ],
+    "verses": [
+      {
+        "lines": [
+          "عالم آب و خاک و باد! سر عیاں ہے تو کہ میں",
+          "وہ جو نظر سے ہے نہاں، اس کا جہاں ہے تو کہ میں"
+        ]
+      },
+      {
+        "lines": [
+          "وہ شب درد و سوز و غم، کہتے ہیں زندگی جسے",
+          "اس کی سحر ہے تو کہ میں، اس کی اذاں ہے تو کہ میں"
+        ]
+      },
+      {
+        "lines": [
+          "کس کی نمود کے لیے شام و سحر ہیں گرم سیر",
+          "شانہ روزگار پر بار گراں ہے تو کہ میں"
+        ]
+      },
+      {
+        "lines": [
+          "تو کف خاک و بے بصر، میں کف خاک و خودنگر",
+          "کشت وجود کے لیے آب رواں ہے تو کہ میں"
+        ]
+      }
+    ],
+    "verification": {
+      "source": "Iqbal Academy Pakistan Unicode HTML",
+      "checkedOn": "2026-07-05",
+      "note": "Promoted from the full-book Academy import for batch generation."
+    }
+  },
+  "annotations": {
+    "verseAnnotations": [
+      {
+        "verseIndex": 0,
+        "explanationUrdu": "شاعر اس شعر میں کائنات کے مظاہر اور اپنی ذات کے درمیان تعلق پر غور کر رہا ہے۔ یہاں سوال یہ اٹھایا گیا ہے کہ کیا یہ ظاہری دنیا حقیقت ہے یا وہ پوشیدہ حقیقت جو نظروں سے اوجھل ہے، اس کا اصل مرکز انسان ہے یا کائنات۔",
+        "englishTranslation": "O world of water, earth, and wind! Is it you who is manifest, or I? Is it you or I who is the world of that which is hidden from sight?",
+        "difficultWords": [
+          {
+            "term": "عالم",
+            "meaningUrdu": "دنیا"
+          },
+          {
+            "term": "آب و خاک و باد",
+            "meaningUrdu": "پانی، مٹی اور ہوا"
+          },
+          {
+            "term": "سر عیاں",
+            "meaningUrdu": "ظاہر راز"
+          },
+          {
+            "term": "نہاں",
+            "meaningUrdu": "چھپا ہوا"
+          }
+        ]
+      },
+      {
+        "verseIndex": 1,
+        "explanationUrdu": "زندگی کو درد، سوز اور غم سے تعبیر کیا گیا ہے۔ شاعر یہ پوچھتا ہے کہ اس تاریک زندگی کی صبح اور اس کی پکار (اذان) بننے کا اعزاز کسے حاصل ہے، کیا یہ کائنات کی مادی حقیقت ہے یا انسان کی روح۔",
+        "englishTranslation": "That night of pain, burning, and sorrow, which they call life; is it you or I who is its dawn, is it you or I who is its call to prayer?",
+        "difficultWords": [
+          {
+            "term": "شب",
+            "meaningUrdu": "رات"
+          },
+          {
+            "term": "سوز",
+            "meaningUrdu": "جلن"
+          },
+          {
+            "term": "سحر",
+            "meaningUrdu": "صبح"
+          },
+          {
+            "term": "اذاں",
+            "meaningUrdu": "پکار"
+          }
+        ]
+      },
+      {
+        "verseIndex": 2,
+        "explanationUrdu": "یہاں وقت کے گزرنے اور کائنات کی حرکت پر سوال اٹھایا گیا ہے۔ شاعر یہ سوچتا ہے کہ وقت کا پہیہ کس کے وجود کے لیے چل رہا ہے اور زمانے کے کندھے پر بوجھ کون ہے۔",
+        "englishTranslation": "For whose manifestation are the evening and morning in constant motion? Is it you or I who is a heavy burden on the shoulder of time?",
+        "difficultWords": [
+          {
+            "term": "نمود",
+            "meaningUrdu": "ظہور"
+          },
+          {
+            "term": "گرم سیر",
+            "meaningUrdu": "تیز رفتار"
+          },
+          {
+            "term": "شانہ",
+            "meaningUrdu": "کندھا"
+          },
+          {
+            "term": "بار گراں",
+            "meaningUrdu": "بھاری بوجھ"
+          }
+        ]
+      },
+      {
+        "verseIndex": 3,
+        "explanationUrdu": "شاعر مٹی کے ایک ڈھیر اور خود کو دیکھنے والے انسان کے درمیان فرق بیان کرتا ہے۔ وہ پوچھتا ہے کہ وجود کی کھیتی کو سیراب کرنے والی زندگی کی لہر کس میں ہے۔",
+        "englishTranslation": "You are a handful of dust and sightless, I am a handful of dust and self-observing; is it you or I who is the flowing water for the field of existence?",
+        "difficultWords": [
+          {
+            "term": "کف خاک",
+            "meaningUrdu": "مٹھی بھر مٹی"
+          },
+          {
+            "term": "بے بصر",
+            "meaningUrdu": "اندھا"
+          },
+          {
+            "term": "خودنگر",
+            "meaningUrdu": "اپنے آپ کو دیکھنے والا"
+          },
+          {
+            "term": "کشت وجود",
+            "meaningUrdu": "وجود کی کھیتی"
+          }
+        ]
+      }
+    ],
+    "reflectionQuestion": "How does the poet's repeated questioning of 'is it you or I' challenge the reader's perception of the relationship between the physical universe and the human soul?",
+    "takeaway": "The poem explores the ontological tension between the material world and human consciousness, suggesting that the true essence of existence may lie in self-awareness rather than mere physical manifestation.",
+    "themes": [
+      "Existentialism",
+      "Human Consciousness",
+      "Nature of Reality",
+      "Self-Awareness"
+    ],
+    "historicalContext": {
+      "period": "Bal-e-Jibril (1935)",
+      "place": "Unknown",
+      "summaryUrdu": "یہ نظم بالِ جبریل کے دوسرے حصے میں شامل ہے جو علامہ اقبال کی شاعری کا ایک اہم مجموعہ ہے۔",
+      "summaryEnglish": "This poem is part of the second section of Bal-e-Jibril, a significant collection of Allama Iqbal's poetry.",
+      "confidence": "likely",
+      "sourceNote": "Context derived from the collection metadata provided in the source."
+    },
+    "editorialWarnings": [
+      "The interpretation of 'you' (tu) as the material universe versus 'I' (main) as the human soul is a common literary reading but remains an interpretation rather than a definitive fact.",
+      "The historical context regarding the specific place of composition is not provided in the source and remains unknown."
+    ]
+  }
+}

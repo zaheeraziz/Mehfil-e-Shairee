@@ -1,0 +1,257 @@
+{
+  "schemaVersion": 1,
+  "id": "bal-e-jibril-part02-02-یہ-کون-غزل-خواں-ہے-پرسوز-و",
+  "status": "draft",
+  "generatedAt": "2026-07-05T13:36:20.392Z",
+  "generator": {
+    "provider": "google-gemini-ai-studio",
+    "model": "gemini-3.1-flash-lite"
+  },
+  "usage": {
+    "source": "generateContent.usageMetadata",
+    "inputTokens": 852,
+    "cachedInputTokens": 0,
+    "outputTokens": 1730,
+    "thinkingTokens": 0,
+    "totalTokens": 2582
+  },
+  "cost": {
+    "currency": "USD",
+    "tier": "paid-standard",
+    "inputUsd": 0.000213,
+    "uncachedInputUsd": 0.000213,
+    "cachedInputUsd": 0,
+    "outputUsd": 0.002595,
+    "totalUsd": 0.002808,
+    "rates": {
+      "inputPerMillionTokens": 0.25,
+      "cachedInputPerMillionTokens": 0.025,
+      "outputPerMillionTokens": 1.5,
+      "outputIncludesThinking": true
+    },
+    "pricingCheckedOn": "2026-06-25",
+    "pricingSourceUrl": "https://ai.google.dev/gemini-api/docs/pricing"
+  },
+  "source": {
+    "id": "bal-e-jibril-part02-02-یہ-کون-غزل-خواں-ہے-پرسوز-و",
+    "title": "یہ کون غزل خواں ہے پرسوز و نشاط انگیز",
+    "sourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part02/02.htm",
+    "legacySourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part02/02.htm",
+    "sequence": 18,
+    "section": {
+      "key": "part02",
+      "kind": "ghazal",
+      "collection": "بالِ جبریل · حصہ دوم"
+    },
+    "collection": "بالِ جبریل · حصہ دوم",
+    "sourceChecked": true,
+    "importStatus": "reviewed_against_iqbal_academy_html",
+    "reviewNotes": [
+      "Promoted from full-book Academy import for batch generation.",
+      "Generated explanation, translation, context, and word meanings still require editorial review before public use."
+    ],
+    "verses": [
+      {
+        "lines": [
+          "یہ کون غزل خواں ہے پرسوز و نشاط انگیز",
+          "اندیشہ دانا کو کرتا ہے جنوں آمیز"
+        ]
+      },
+      {
+        "lines": [
+          "گو فقر بھی رکھتا ہے انداز ملوکانہ",
+          "نا پختہ ہے پرویزی بے سلطنت پرویز"
+        ]
+      },
+      {
+        "lines": [
+          "اب حجرہ صوفی میں وہ فقر نہیں باقی",
+          "خون دل شیراں ہو جس فقر کی دستاویز"
+        ]
+      },
+      {
+        "lines": [
+          "اے حلقہ درویشاں! وہ مرد خدا کیسا",
+          "ہو جس کے گریباں میں ہنگامہ رستا خیز"
+        ]
+      },
+      {
+        "lines": [
+          "جو ذکر کی گرمی سے شعلے کی طرح روشن",
+          "جو فکر کی سرعت میں بجلی سے زیادہ تیز!"
+        ]
+      },
+      {
+        "lines": [
+          "کرتی ہے ملوکیت آثار جنوں پیدا",
+          "اللہ کے نشتر ہیں تیمور ہو یا چنگیز"
+        ]
+      },
+      {
+        "lines": [
+          "یوں داد سخن مجھ کو دیتے ہیں عراق و پارس",
+          "یہ کافر ہندی ہے بے تیغ و سناں خوں ریز"
+        ]
+      }
+    ],
+    "verification": {
+      "source": "Iqbal Academy Pakistan Unicode HTML",
+      "checkedOn": "2026-07-05",
+      "note": "Promoted from the full-book Academy import for batch generation."
+    }
+  },
+  "annotations": {
+    "verseAnnotations": [
+      {
+        "verseIndex": 0,
+        "explanationUrdu": "شاعر اس شعر میں ایک ایسے غزل خواں کا ذکر کر رہا ہے جس کی آواز میں سوز اور خوشی دونوں شامل ہیں۔ یہ آواز عقل مند انسان کی سوچ کو بھی دیوانگی اور جوش سے بھر دیتی ہے۔",
+        "englishTranslation": "Who is this singer of ghazals, full of pathos and joy, who makes the wise man's intellect prone to madness?",
+        "difficultWords": [
+          {
+            "term": "غزل خواں",
+            "meaningUrdu": "غزل گانے والا"
+          },
+          {
+            "term": "پرسوز",
+            "meaningUrdu": "درد بھرا"
+          },
+          {
+            "term": "نشاط انگیز",
+            "meaningUrdu": "خوشی پیدا کرنے والا"
+          },
+          {
+            "term": "اندیشہ دانا",
+            "meaningUrdu": "عقل مند کی سوچ"
+          },
+          {
+            "term": "جنوں آمیز",
+            "meaningUrdu": "دیوانگی سے بھرا ہوا"
+          }
+        ]
+      },
+      {
+        "verseIndex": 1,
+        "explanationUrdu": "یہاں فقر کی بلندی کا ذکر ہے کہ اگرچہ فقر میں بادشاہوں جیسا انداز ہوتا ہے، لیکن پرویز کے بغیر پرویز جیسا شاہانہ جاہ و جلال حاصل کرنا ابھی نامکمل ہے۔",
+        "englishTranslation": "Although poverty also possesses a kingly style, the Parvez-like grandeur is immature without the kingdom of Parvez.",
+        "difficultWords": [
+          {
+            "term": "فقر",
+            "meaningUrdu": "درویشی"
+          },
+          {
+            "term": "ملوکانہ",
+            "meaningUrdu": "بادشاہوں جیسا"
+          },
+          {
+            "term": "نا پختہ",
+            "meaningUrdu": "ادھورا"
+          }
+        ]
+      },
+      {
+        "verseIndex": 2,
+        "explanationUrdu": "شاعر کہتا ہے کہ صوفیوں کے حجروں میں اب وہ پرانا فقر نہیں رہا، کیونکہ حقیقی فقر تو شیروں کے دل کے خون سے عبارت ہوتا ہے۔",
+        "englishTranslation": "Now that poverty is no longer left in the Sufi's cell, which has the blood of lions as its document.",
+        "difficultWords": [
+          {
+            "term": "حجرہ",
+            "meaningUrdu": "چھوٹا کمرہ"
+          },
+          {
+            "term": "دستاویز",
+            "meaningUrdu": "ثبوت یا سند"
+          }
+        ]
+      },
+      {
+        "verseIndex": 3,
+        "explanationUrdu": "درویشوں سے سوال کیا جا رہا ہے کہ وہ مردِ خدا کیسا ہے جس کے گریبان میں قیامت خیز ہنگامے برپا ہوں۔",
+        "englishTranslation": "O circle of dervishes! What kind of man of God is he, in whose collar there is a resurrection-like commotion?",
+        "difficultWords": [
+          {
+            "term": "حلقہ درویشاں",
+            "meaningUrdu": "درویشوں کی محفل"
+          },
+          {
+            "term": "گریباں",
+            "meaningUrdu": "کُرتے کا گلا"
+          },
+          {
+            "term": "رستا خیز",
+            "meaningUrdu": "قیامت خیز"
+          }
+        ]
+      },
+      {
+        "verseIndex": 4,
+        "explanationUrdu": "اس شعر میں مردِ خدا کی صفات بیان کی گئی ہیں کہ وہ ذکر کی گرمی سے روشن اور فکر کی تیزی میں بجلی سے بھی زیادہ تیز ہے۔",
+        "englishTranslation": "He who is bright like a flame from the heat of remembrance, and faster than lightning in the speed of thought!",
+        "difficultWords": [
+          {
+            "term": "ذکر",
+            "meaningUrdu": "یاد الہی"
+          },
+          {
+            "term": "سرعت",
+            "meaningUrdu": "تیزی"
+          }
+        ]
+      },
+      {
+        "verseIndex": 5,
+        "explanationUrdu": "شاعر کا خیال ہے کہ ملوکیت (بادشاہت) انسان میں جنون اور تباہی کے آثار پیدا کرتی ہے، اور تیمور یا چنگیز جیسے حکمران اللہ کے عذاب کا نشانہ بن کر آتے ہیں۔",
+        "englishTranslation": "Kingship creates signs of madness; whether it be Timur or Genghis, they are God's lancets.",
+        "difficultWords": [
+          {
+            "term": "ملوکیت",
+            "meaningUrdu": "بادشاہت"
+          },
+          {
+            "term": "نشتر",
+            "meaningUrdu": "جراحی کا آلہ"
+          }
+        ]
+      },
+      {
+        "verseIndex": 6,
+        "explanationUrdu": "شاعر کہتا ہے کہ عراق اور فارس کے لوگ میری شاعری کی تعریف کرتے ہیں اور کہتے ہیں کہ یہ کافرِ ہندی تلوار کے بغیر ہی خون ریزی کر رہا ہے۔",
+        "englishTranslation": "Thus Iraq and Persia give me praise for my speech; this Indian infidel is a blood-shedder without sword or spear.",
+        "difficultWords": [
+          {
+            "term": "داد سخن",
+            "meaningUrdu": "شاعری کی تعریف"
+          },
+          {
+            "term": "کافر ہندی",
+            "meaningUrdu": "ہندوستان کا رہنے والا"
+          },
+          {
+            "term": "سناں",
+            "meaningUrdu": "نیزہ"
+          }
+        ]
+      }
+    ],
+    "reflectionQuestion": "How does the poet contrast the traditional Sufi concept of poverty with his own vision of a 'man of God'?",
+    "takeaway": "The poem emphasizes that true spiritual strength is not found in seclusion, but in a dynamic, revolutionary, and courageous engagement with the world.",
+    "themes": [
+      "Spiritual vitality",
+      "Critique of traditional asceticism",
+      "The nature of true poverty (Faqr)",
+      "The impact of poetry on the soul"
+    ],
+    "historicalContext": {
+      "period": "Bal-e-Jibril (1935)",
+      "place": "Unknown",
+      "summaryUrdu": "یہ نظم علامہ اقبال کی کتاب بالِ جبریل کے دوسرے حصے میں شامل ہے۔ یہ مجموعہ 1935 میں شائع ہوا۔",
+      "summaryEnglish": "This poem is part of the second section of Allama Iqbal's collection 'Bal-e-Jibril', published in 1935.",
+      "confidence": "likely",
+      "sourceNote": "The poem is verified as part of the Bal-e-Jibril collection via Iqbal Academy Pakistan."
+    },
+    "editorialWarnings": [
+      "The interpretation of 'Kafir-e-Hindi' as a self-referential term by Iqbal is a common literary reading but remains a subjective interpretation.",
+      "The identification of historical figures like Timur and Genghis as 'God's lancets' is a metaphorical critique of tyranny and should not be taken as a literal theological endorsement.",
+      "The distinction between 'traditional Sufi poverty' and 'Iqbal's vision of Faqr' is an analytical framework and not explicitly defined in the text."
+    ]
+  }
+}

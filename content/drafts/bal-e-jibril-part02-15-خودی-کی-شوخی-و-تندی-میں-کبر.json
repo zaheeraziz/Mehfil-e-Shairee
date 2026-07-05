@@ -1,0 +1,256 @@
+{
+  "schemaVersion": 1,
+  "id": "bal-e-jibril-part02-15-خودی-کی-شوخی-و-تندی-میں-کبر",
+  "status": "draft",
+  "generatedAt": "2026-07-05T13:47:44.066Z",
+  "generator": {
+    "provider": "google-gemini-ai-studio",
+    "model": "gemini-3.1-flash-lite"
+  },
+  "usage": {
+    "source": "generateContent.usageMetadata",
+    "inputTokens": 831,
+    "cachedInputTokens": 0,
+    "outputTokens": 1619,
+    "thinkingTokens": 0,
+    "totalTokens": 2450
+  },
+  "cost": {
+    "currency": "USD",
+    "tier": "paid-standard",
+    "inputUsd": 0.00020775,
+    "uncachedInputUsd": 0.00020775,
+    "cachedInputUsd": 0,
+    "outputUsd": 0.0024285,
+    "totalUsd": 0.00263625,
+    "rates": {
+      "inputPerMillionTokens": 0.25,
+      "cachedInputPerMillionTokens": 0.025,
+      "outputPerMillionTokens": 1.5,
+      "outputIncludesThinking": true
+    },
+    "pricingCheckedOn": "2026-06-25",
+    "pricingSourceUrl": "https://ai.google.dev/gemini-api/docs/pricing"
+  },
+  "source": {
+    "id": "bal-e-jibril-part02-15-خودی-کی-شوخی-و-تندی-میں-کبر",
+    "title": "خودی کی شوخی و تندی میں کبر و ناز نہیں",
+    "sourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part02/15.htm",
+    "legacySourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part02/15.htm",
+    "sequence": 31,
+    "section": {
+      "key": "part02",
+      "kind": "ghazal",
+      "collection": "بالِ جبریل · حصہ دوم"
+    },
+    "collection": "بالِ جبریل · حصہ دوم",
+    "sourceChecked": true,
+    "importStatus": "reviewed_against_iqbal_academy_html",
+    "reviewNotes": [
+      "Promoted from full-book Academy import for batch generation.",
+      "Generated explanation, translation, context, and word meanings still require editorial review before public use."
+    ],
+    "verses": [
+      {
+        "lines": [
+          "خودی کی شوخی و تندی میں کبر و ناز نہیں",
+          "جو ناز ہو بھی تو بے لذت نیاز نہیں"
+        ]
+      },
+      {
+        "lines": [
+          "نگاہ عشق دل زندہ کی تلاش میں ہے",
+          "شکار مردہ سزاوار شاہباز نہیں"
+        ]
+      },
+      {
+        "lines": [
+          "مری نوا میں نہیں ہے ادائے محبوبی",
+          "کہ بانگ صور سرافیل دل نواز نہیں"
+        ]
+      },
+      {
+        "lines": [
+          "سوال مے نہ کروں ساقی فرنگ سے میں",
+          "کہ یہ طریقہ رندان پاک باز نہیں"
+        ]
+      },
+      {
+        "lines": [
+          "ہوئی نہ عام جہاں میں کبھی حکومت عشق",
+          "سبب یہ ہے کہ محبت زمانہ ساز نہیں"
+        ]
+      },
+      {
+        "lines": [
+          "اک اضطراب مسلسل، غیاب ہو کہ حضور",
+          "میں خود کہوں تو مری داستاں دراز نہیں"
+        ]
+      },
+      {
+        "lines": [
+          "اگر ہو ذوق تو خلوت میں پڑھ زبور عجم",
+          "فغان نیم شبی بے نوائے راز نہیں"
+        ]
+      }
+    ],
+    "verification": {
+      "source": "Iqbal Academy Pakistan Unicode HTML",
+      "checkedOn": "2026-07-05",
+      "note": "Promoted from the full-book Academy import for batch generation."
+    }
+  },
+  "annotations": {
+    "verseAnnotations": [
+      {
+        "verseIndex": 0,
+        "explanationUrdu": "اس شعر میں شاعر کہتا ہے کہ خودی کی تیزی اور جوش میں تکبر نہیں ہوتا۔ اگر اس میں کوئی ناز یا غرور پایا جائے تو وہ عاجزی اور بندگی کے احساس سے خالی نہیں ہوتا۔",
+        "englishTranslation": "There is no arrogance or vanity in the playfulness and intensity of the self; even if there is pride, it is not without the pleasure of humility.",
+        "difficultWords": [
+          {
+            "term": "خودی",
+            "meaningUrdu": "ذات کا شعور"
+          },
+          {
+            "term": "شوخی",
+            "meaningUrdu": "چنچل پن"
+          },
+          {
+            "term": "تندی",
+            "meaningUrdu": "تیزی"
+          },
+          {
+            "term": "کبر",
+            "meaningUrdu": "غرور"
+          },
+          {
+            "term": "نیاز",
+            "meaningUrdu": "عاجزی"
+          }
+        ]
+      },
+      {
+        "verseIndex": 1,
+        "explanationUrdu": "عشق کی نظر ہمیشہ زندہ دل انسانوں کی متلاشی رہتی ہے۔ شاہباز (عقاب) جیسے بلند پرواز پرندے کے لیے مردہ شکار کا کوئی مقام نہیں ہے۔",
+        "englishTranslation": "The gaze of love is in search of a living heart; a dead prey is not worthy of a royal falcon.",
+        "difficultWords": [
+          {
+            "term": "نگاہ عشق",
+            "meaningUrdu": "محبت کی نظر"
+          },
+          {
+            "term": "سزاوار",
+            "meaningUrdu": "لائق"
+          },
+          {
+            "term": "شاہباز",
+            "meaningUrdu": "عقاب"
+          }
+        ]
+      },
+      {
+        "verseIndex": 2,
+        "explanationUrdu": "شاعر کہتا ہے کہ میری شاعری میں محبوبانہ انداز نہیں ہے کیونکہ میری آواز میں وہ نرمی نہیں جو دل کو لبھائے، بلکہ یہ صورِ اسرافیل کی طرح بیدار کرنے والی ہے۔",
+        "englishTranslation": "There is no beloved-like affectation in my voice, for the trumpet blast of Israfil is not meant to be heart-pleasing.",
+        "difficultWords": [
+          {
+            "term": "نوا",
+            "meaningUrdu": "آواز"
+          },
+          {
+            "term": "ادائے محبوبی",
+            "meaningUrdu": "محبوب کا انداز"
+          },
+          {
+            "term": "بانگ صور",
+            "meaningUrdu": "صور کی آواز"
+          }
+        ]
+      },
+      {
+        "verseIndex": 3,
+        "explanationUrdu": "میں مغربی ساقی سے شراب (فیض) کا سوال نہیں کروں گا کیونکہ یہ طریقہ ان لوگوں کا نہیں جو پاک باز اور خوددار ہیں۔",
+        "englishTranslation": "I shall not ask for wine from the Western cup-bearer, for this is not the way of the pure-hearted.",
+        "difficultWords": [
+          {
+            "term": "ساقی فرنگ",
+            "meaningUrdu": "مغربی ساقی"
+          },
+          {
+            "term": "رندان پاک باز",
+            "meaningUrdu": "پاکیزہ کردار والے لوگ"
+          }
+        ]
+      },
+      {
+        "verseIndex": 4,
+        "explanationUrdu": "دنیا میں محبت کی حکومت کبھی قائم نہیں ہو سکی کیونکہ محبت زمانہ سازی یا مصلحت پسندی نہیں جانتی۔",
+        "englishTranslation": "The rule of love never became common in the world; the reason is that love is not opportunistic.",
+        "difficultWords": [
+          {
+            "term": "زمانہ ساز",
+            "meaningUrdu": "موقع پرست"
+          }
+        ]
+      },
+      {
+        "verseIndex": 5,
+        "explanationUrdu": "چاہے غیاب ہو یا حضور، زندگی ایک مسلسل اضطراب کا نام ہے۔ اگر میں اپنی داستان بیان کرنے لگوں تو وہ بہت طویل ہو جائے گی۔",
+        "englishTranslation": "A continuous restlessness, whether in absence or presence; if I were to tell it myself, my story would not be short.",
+        "difficultWords": [
+          {
+            "term": "اضطراب",
+            "meaningUrdu": "بے چینی"
+          },
+          {
+            "term": "غیاب",
+            "meaningUrdu": "غیر موجودگی"
+          },
+          {
+            "term": "حضور",
+            "meaningUrdu": "موجودگی"
+          }
+        ]
+      },
+      {
+        "verseIndex": 6,
+        "explanationUrdu": "اگر تم میں ذوق ہے تو تنہائی میں زبورِ عجم پڑھو۔ آدھی رات کی فریاد رازوں کی آواز سے خالی نہیں ہوتی۔",
+        "englishTranslation": "If you have the taste, read the Zabur-e-Ajam in solitude; the lament of the midnight hour is not without the voice of secrets.",
+        "difficultWords": [
+          {
+            "term": "ذوق",
+            "meaningUrdu": "شوق"
+          },
+          {
+            "term": "خلوت",
+            "meaningUrdu": "تنہائی"
+          },
+          {
+            "term": "فغان نیم شبی",
+            "meaningUrdu": "آدھی رات کی فریاد"
+          }
+        ]
+      }
+    ],
+    "reflectionQuestion": "How does the poet distinguish between 'arrogance' and the 'intensity of the self'?",
+    "takeaway": "The poem emphasizes that true self-realization is rooted in humility and sincerity rather than worldly opportunism or superficial charm.",
+    "themes": [
+      "Khudi (Selfhood)",
+      "Ishq (Love)",
+      "Sincerity",
+      "Restlessness of the soul"
+    ],
+    "historicalContext": {
+      "period": "Bal-e-Jibril (1935)",
+      "place": "Unknown",
+      "summaryUrdu": "یہ نظم بالِ جبریل کے دوسرے حصے میں شامل ہے جو علامہ اقبال کی شاعری کا اہم مجموعہ ہے۔",
+      "summaryEnglish": "This poem is part of the second section of Bal-e-Jibril, a significant collection of Allama Iqbal's poetry.",
+      "confidence": "likely",
+      "sourceNote": "Context derived from the collection title provided in the metadata."
+    },
+    "editorialWarnings": [
+      "The interpretation of 'Zabur-e-Ajam' as a specific reference to Iqbal's own work is a common literary assumption but requires verification against the poet's intent.",
+      "The distinction between 'Western cup-bearer' and 'pure-hearted' is a metaphorical critique of colonial influence and should not be taken as a literal historical event."
+    ]
+  }
+}

@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-06-27T15:04:55.190Z",
+  "generatedAt": "2026-07-05T13:49:23.144Z",
   "source": "content/approved-readings.json",
-  "totalReadings": 17,
+  "totalReadings": 34,
   "readings": [
     {
       "sequence": 1,
@@ -155,6 +155,159 @@
       "transliteration": "",
       "collection": "بالِ جبریل · حصہ اول",
       "sourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part01/16.htm",
+      "status": "planned"
+    },
+    {
+      "sequence": 18,
+      "id": "bal-e-jibril-part02-01-ا-علےحضرت-شہید-امیرالمومنین-نادر-شاہ-غازی",
+      "title": "ا علےحضرت شہید امیرالمومنین نادر شاہ غازی رحمتہ اللہ علیہ کے لطف و کرم سے نومبر1933ء میں مصنف کو حکیم سنائی غزنوی رحمتہاللہ علیہ کے مزار مقدس کی زیارت نصیب ہوئی - یہ چند افکار پریشاں جن میں حکیم ہی کے ایک مشہور قصیدے کی پیروی کی گئی ہے، اس روز سعید کی یادگار میں سپرد قلم کیے گئے -:",
+      "transliteration": "",
+      "collection": "بالِ جبریل · حصہ دوم",
+      "sourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part02/01.htm",
+      "status": "planned"
+    },
+    {
+      "sequence": 19,
+      "id": "bal-e-jibril-part02-02-یہ-کون-غزل-خواں-ہے-پرسوز-و",
+      "title": "یہ کون غزل خواں ہے پرسوز و نشاط انگیز",
+      "transliteration": "",
+      "collection": "بالِ جبریل · حصہ دوم",
+      "sourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part02/02.htm",
+      "status": "planned"
+    },
+    {
+      "sequence": 20,
+      "id": "bal-e-jibril-part02-03-وہ-حرف-راز-کہ-مجھ-کو-سکھا",
+      "title": "وہ حرف راز کہ مجھ کو سکھا گیا ہے جنوں",
+      "transliteration": "",
+      "collection": "بالِ جبریل · حصہ دوم",
+      "sourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part02/03.htm",
+      "status": "planned"
+    },
+    {
+      "sequence": 21,
+      "id": "bal-e-jibril-part02-04-عالم-آب-و-خاک-و-باد-سر",
+      "title": "عالم آب و خاک و باد! سر عیاں ہے تو کہ میں",
+      "transliteration": "",
+      "collection": "بالِ جبریل · حصہ دوم",
+      "sourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part02/04.htm",
+      "status": "planned"
+    },
+    {
+      "sequence": 22,
+      "id": "bal-e-jibril-part02-05-لندن-میں-لکھے-گئے",
+      "title": ") لندن میں لکھے گئے (",
+      "transliteration": "",
+      "collection": "بالِ جبریل · حصہ دوم",
+      "sourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part02/05.htm",
+      "status": "planned"
+    },
+    {
+      "sequence": 23,
+      "id": "bal-e-jibril-part02-06-امین-راز-ہے-مردان-حر-کی-درویشی",
+      "title": "امین راز ہے مردان حر کی درویشی",
+      "transliteration": "",
+      "collection": "بالِ جبریل · حصہ دوم",
+      "sourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part02/06.htm",
+      "status": "planned"
+    },
+    {
+      "sequence": 24,
+      "id": "bal-e-jibril-part02-07-پھر-چراغ-لالہ-سے-روشن-ہوئے-کوہ",
+      "title": "پھر چراغ لالہ سے روشن ہوئے کوہ و دمن",
+      "transliteration": "",
+      "collection": "بالِ جبریل · حصہ دوم",
+      "sourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part02/07.htm",
+      "status": "planned"
+    },
+    {
+      "sequence": 25,
+      "id": "bal-e-jibril-part02-08-کابل-میں-لکھے-گئے",
+      "title": ") کابل میں لکھے گئے (",
+      "transliteration": "",
+      "collection": "بالِ جبریل · حصہ دوم",
+      "sourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part02/08.htm",
+      "status": "planned"
+    },
+    {
+      "sequence": 26,
+      "id": "bal-e-jibril-part02-09-عشق-سے-پیدا-نوائے-زندگی-میں-زیر",
+      "title": "عشق سے پیدا نوائے زندگی میں زیر و بم",
+      "transliteration": "",
+      "collection": "بالِ جبریل · حصہ دوم",
+      "sourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part02/09.htm",
+      "status": "planned"
+    },
+    {
+      "sequence": 27,
+      "id": "bal-e-jibril-part02-10-دل-سوز-سے-خالی-ہے-نگہ-پاک",
+      "title": "دل سوز سے خالی ہے، نگہ پاک نہیں ہے",
+      "transliteration": "",
+      "collection": "بالِ جبریل · حصہ دوم",
+      "sourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part02/10.htm",
+      "status": "planned"
+    },
+    {
+      "sequence": 28,
+      "id": "bal-e-jibril-part02-11-ہزار-خوف-ہو-لیکن-زباں-ہو-دل",
+      "title": "ہزار خوف ہو لیکن زباں ہو دل کی رفیق",
+      "transliteration": "",
+      "collection": "بالِ جبریل · حصہ دوم",
+      "sourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part02/11.htm",
+      "status": "planned"
+    },
+    {
+      "sequence": 29,
+      "id": "bal-e-jibril-part02-12-پوچھ-اس-سے-کہ-مقبول-ہے-فطرت",
+      "title": "پوچھ اس سے کہ مقبول ہے فطرت کی گواہی",
+      "transliteration": "",
+      "collection": "بالِ جبریل · حصہ دوم",
+      "sourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part02/12.htm",
+      "status": "planned"
+    },
+    {
+      "sequence": 30,
+      "id": "bal-e-jibril-part02-13-قرطبہ-میں-لکھے-گئے",
+      "title": ") قرطبہ میں لکھے گئے (",
+      "transliteration": "",
+      "collection": "بالِ جبریل · حصہ دوم",
+      "sourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part02/13.htm",
+      "status": "planned"
+    },
+    {
+      "sequence": 31,
+      "id": "bal-e-jibril-part02-14-دل-بیدار-فاروقی-دل-بیدار-کراری",
+      "title": "دل بیدار فاروقی، دل بیدار کراری",
+      "transliteration": "",
+      "collection": "بالِ جبریل · حصہ دوم",
+      "sourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part02/14.htm",
+      "status": "planned"
+    },
+    {
+      "sequence": 32,
+      "id": "bal-e-jibril-part02-15-خودی-کی-شوخی-و-تندی-میں-کبر",
+      "title": "خودی کی شوخی و تندی میں کبر و ناز نہیں",
+      "transliteration": "",
+      "collection": "بالِ جبریل · حصہ دوم",
+      "sourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part02/15.htm",
+      "status": "planned"
+    },
+    {
+      "sequence": 33,
+      "id": "bal-e-jibril-part02-16-میر-سپاہ-ناسزا-لشکریاں-شکستہ-صف",
+      "title": "میر سپاہ ناسزا، لشکریاں شکستہ صف",
+      "transliteration": "",
+      "collection": "بالِ جبریل · حصہ دوم",
+      "sourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part02/16.htm",
+      "status": "planned"
+    },
+    {
+      "sequence": 34,
+      "id": "bal-e-jibril-part02-17-یورپ-میں-لکھے-گئے-زمستانی-ہوا-میں",
+      "title": ") یورپ میں لکھے گئے ( زمستانی ہوا میں گرچہ تھی شمشیر کی تیزی",
+      "transliteration": "",
+      "collection": "بالِ جبریل · حصہ دوم",
+      "sourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part02/17.htm",
       "status": "planned"
     }
   ]

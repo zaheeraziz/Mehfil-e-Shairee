@@ -198,7 +198,9 @@ function validateAnnotations(source, result) {
     for (const word of annotation.difficultWords) {
       const term = normalizeUrdu(word?.term || "");
       if (!term || !word?.meaningUrdu?.trim()) throw new Error(`Annotation ${index} contains an incomplete word meaning.`);
-      if (!couplet.includes(term)) throw new Error(`Gemini suggested a word not present in couplet ${index + 1}: ${word.term}`);
+      if (!termOccursInCouplet(couplet, term)) {
+        throw new Error(`Gemini suggested a word not present in couplet ${index + 1}: ${word.term}`);
+      }
       if (seenTerms.has(term)) throw new Error(`Duplicate difficult word in couplet ${index + 1}: ${word.term}`);
       seenTerms.add(term);
     }
@@ -219,11 +221,20 @@ function normalizeUrdu(value) {
   return value
     .normalize("NFKC")
     .replace(/[ۂۀ]/g, "ہ")
+    .replace(/[ةۃ]/g, "ہ")
+    .replace(/ں/g, "ن")
     .replace(/ہ[ٔء]/g, "ہ")
     .replace(/[\u064B-\u065F\u0670\u06D6-\u06ED]/g, "")
     .replace(/[،؛؟,.!:'"()\[\]{}\sـ-]/g, "")
-    .replace(/[يى]/g, "ی")
+    .replace(/[يىے]/g, "ی")
     .replace(/ك/g, "ک");
+}
+
+function termOccursInCouplet(couplet, term) {
+  if (couplet.includes(term)) return true;
+
+  const components = term.split(/[و]+/).filter(Boolean);
+  return components.length > 1 && components.every(component => couplet.includes(component));
 }
 
 async function loadEnvFile(filePath) {
