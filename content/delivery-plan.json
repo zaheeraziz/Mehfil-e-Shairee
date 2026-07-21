@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-07-05T13:49:23.144Z",
+  "generatedAt": "2026-07-21T12:33:15.802Z",
   "source": "content/approved-readings.json",
-  "totalReadings": 34,
+  "totalReadings": 51,
   "readings": [
     {
       "sequence": 1,
@@ -308,6 +308,159 @@
       "transliteration": "",
       "collection": "بالِ جبریل · حصہ دوم",
       "sourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part02/17.htm",
+      "status": "planned"
+    },
+    {
+      "sequence": 35,
+      "id": "bal-e-jibril-part02-18-یہ-دیر-کہن-کیا-ہے-انبار-خس",
+      "title": "یہ دیر کہن کیا ہے، انبار خس و خاشاک",
+      "transliteration": "",
+      "collection": "بالِ جبریل · حصہ دوم",
+      "sourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part02/18.htm",
+      "status": "planned"
+    },
+    {
+      "sequence": 36,
+      "id": "bal-e-jibril-part02-19-کمال-ترک-نہیں-آب-و-گل-سے",
+      "title": "کمال ترک نہیں آب و گل سے مہجوری",
+      "transliteration": "",
+      "collection": "بالِ جبریل · حصہ دوم",
+      "sourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part02/19.htm",
+      "status": "planned"
+    },
+    {
+      "sequence": 37,
+      "id": "bal-e-jibril-part02-20-عقل-گو-آستاں-سے-دور-نہیں",
+      "title": "عقل گو آستاں سے دور نہیں",
+      "transliteration": "",
+      "collection": "بالِ جبریل · حصہ دوم",
+      "sourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part02/20.htm",
+      "status": "planned"
+    },
+    {
+      "sequence": 38,
+      "id": "bal-e-jibril-part02-21-خودی-وہ-بحر-ہے-جس-کا-کوئی",
+      "title": "خودی وہ بحر ہے جس کا کوئی کنارہ نہیں",
+      "transliteration": "",
+      "collection": "بالِ جبریل · حصہ دوم",
+      "sourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part02/21.htm",
+      "status": "planned"
+    },
+    {
+      "sequence": 39,
+      "id": "bal-e-jibril-part02-22-یہ-پیام-دے-گئی-ہے-مجھے-باد",
+      "title": "یہ پیام دے گئی ہے مجھے باد صبح گاہی",
+      "transliteration": "",
+      "collection": "بالِ جبریل · حصہ دوم",
+      "sourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part02/22.htm",
+      "status": "planned"
+    },
+    {
+      "sequence": 40,
+      "id": "bal-e-jibril-part02-23-تری-نگاہ-فرومایہ-ہاتھ-ہے-کوتاہ",
+      "title": "تری نگاہ فرومایہ، ہاتھ ہے کوتاہ",
+      "transliteration": "",
+      "collection": "بالِ جبریل · حصہ دوم",
+      "sourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part02/23.htm",
+      "status": "planned"
+    },
+    {
+      "sequence": 41,
+      "id": "bal-e-jibril-part02-24-خرد-کے-پاس-خبر-کے-سوا-کچھ",
+      "title": "خرد کے پاس خبر کے سوا کچھ اور نہیں",
+      "transliteration": "",
+      "collection": "بالِ جبریل · حصہ دوم",
+      "sourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part02/24.htm",
+      "status": "planned"
+    },
+    {
+      "sequence": 42,
+      "id": "bal-e-jibril-part02-25-نگاہ-فقر-میں-شان-سکندری-کیا-ہے",
+      "title": "نگاہ فقر میں شان سکندری کیا ہے",
+      "transliteration": "",
+      "collection": "بالِ جبریل · حصہ دوم",
+      "sourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part02/25.htm",
+      "status": "planned"
+    },
+    {
+      "sequence": 43,
+      "id": "bal-e-jibril-part02-26-نہ-تو-زمیں-کے-لیے-ہے-نہ",
+      "title": "نہ تو زمیں کے لیے ہے نہ آسماں کے لیے",
+      "transliteration": "",
+      "collection": "بالِ جبریل · حصہ دوم",
+      "sourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part02/26.htm",
+      "status": "planned"
+    },
+    {
+      "sequence": 44,
+      "id": "bal-e-jibril-part02-27-تو-اے-اسیر-مکاں-لامکاں-سے-دور",
+      "title": "تو اے اسیر مکاں! لامکاں سے دور نہیں",
+      "transliteration": "",
+      "collection": "بالِ جبریل · حصہ دوم",
+      "sourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part02/27.htm",
+      "status": "planned"
+    },
+    {
+      "sequence": 45,
+      "id": "bal-e-jibril-part02-28-یورپ-میں-لکھے-گئے-خرد-نے-مجھ",
+      "title": ") یورپ میں لکھے گئے ( خرد نے مجھ کو عطا کی نظر حکیمانہ",
+      "transliteration": "",
+      "collection": "بالِ جبریل · حصہ دوم",
+      "sourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part02/28.htm",
+      "status": "planned"
+    },
+    {
+      "sequence": 46,
+      "id": "bal-e-jibril-part02-29-افلاک-سے-آتا-ہے-نالوں-کا-جواب",
+      "title": "افلاک سے آتا ہے نالوں کا جواب آخر",
+      "transliteration": "",
+      "collection": "بالِ جبریل · حصہ دوم",
+      "sourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part02/29.htm",
+      "status": "planned"
+    },
+    {
+      "sequence": 47,
+      "id": "bal-e-jibril-part02-30-ہر-شے-مسافر-ہر-چیز-راہی",
+      "title": "ہر شے مسافر، ہر چیز راہی",
+      "transliteration": "",
+      "collection": "بالِ جبریل · حصہ دوم",
+      "sourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part02/30.htm",
+      "status": "planned"
+    },
+    {
+      "sequence": 48,
+      "id": "bal-e-jibril-part02-31-ہر-چیز-ہے-محو-خود-نمائی",
+      "title": "ہر چیز ہے محو خود نمائی .",
+      "transliteration": "",
+      "collection": "بالِ جبریل · حصہ دوم",
+      "sourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part02/31.htm",
+      "status": "planned"
+    },
+    {
+      "sequence": 49,
+      "id": "bal-e-jibril-part02-32-اعجاز-ہے-کسی-کا-یا-گردش-زمانہ",
+      "title": "اعجاز ہے کسی کا یا گردش زمانہ!",
+      "transliteration": "",
+      "collection": "بالِ جبریل · حصہ دوم",
+      "sourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part02/32.htm",
+      "status": "planned"
+    },
+    {
+      "sequence": 50,
+      "id": "bal-e-jibril-part02-33-خردمندوں-سے-کیا-پوچھوں-کہ-میری-ابتدا",
+      "title": "خردمندوں سے کیا پوچھوں کہ میری ابتدا کیا ہے",
+      "transliteration": "",
+      "collection": "بالِ جبریل · حصہ دوم",
+      "sourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part02/33.htm",
+      "status": "planned"
+    },
+    {
+      "sequence": 51,
+      "id": "bal-e-jibril-part02-34-جب-عشق-سکھاتا-ہے-آداب-خود-آگاہی",
+      "title": "جب عشق سکھاتا ہے آداب خود آگاہی",
+      "transliteration": "",
+      "collection": "بالِ جبریل · حصہ دوم",
+      "sourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part02/34.htm",
       "status": "planned"
     }
   ]

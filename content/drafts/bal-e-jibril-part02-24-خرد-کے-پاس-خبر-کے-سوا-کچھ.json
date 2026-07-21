@@ -1,0 +1,265 @@
+{
+  "schemaVersion": 1,
+  "id": "bal-e-jibril-part02-24-خرد-کے-پاس-خبر-کے-سوا-کچھ",
+  "status": "draft",
+  "generatedAt": "2026-07-21T12:31:21.665Z",
+  "generator": {
+    "provider": "google-gemini-ai-studio",
+    "model": "gemini-3.1-flash-lite"
+  },
+  "usage": {
+    "source": "generateContent.usageMetadata",
+    "inputTokens": 829,
+    "cachedInputTokens": 0,
+    "outputTokens": 1645,
+    "thinkingTokens": 0,
+    "totalTokens": 2474
+  },
+  "cost": {
+    "currency": "USD",
+    "tier": "paid-standard",
+    "inputUsd": 0.00020725,
+    "uncachedInputUsd": 0.00020725,
+    "cachedInputUsd": 0,
+    "outputUsd": 0.0024675,
+    "totalUsd": 0.00267475,
+    "rates": {
+      "inputPerMillionTokens": 0.25,
+      "cachedInputPerMillionTokens": 0.025,
+      "outputPerMillionTokens": 1.5,
+      "outputIncludesThinking": true
+    },
+    "pricingCheckedOn": "2026-06-25",
+    "pricingSourceUrl": "https://ai.google.dev/gemini-api/docs/pricing"
+  },
+  "source": {
+    "id": "bal-e-jibril-part02-24-خرد-کے-پاس-خبر-کے-سوا-کچھ",
+    "title": "خرد کے پاس خبر کے سوا کچھ اور نہیں",
+    "sourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part02/24.htm",
+    "legacySourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part02/24.htm",
+    "sequence": 40,
+    "section": {
+      "key": "part02",
+      "kind": "ghazal",
+      "collection": "بالِ جبریل · حصہ دوم"
+    },
+    "collection": "بالِ جبریل · حصہ دوم",
+    "sourceChecked": true,
+    "importStatus": "reviewed_against_iqbal_academy_html",
+    "reviewNotes": [
+      "Promoted from full-book Academy import for batch generation.",
+      "Generated explanation, translation, context, and word meanings still require editorial review before public use."
+    ],
+    "verses": [
+      {
+        "lines": [
+          "خرد کے پاس خبر کے سوا کچھ اور نہیں",
+          "ترا علاج نظر کے سوا کچھ اور نہیں"
+        ]
+      },
+      {
+        "lines": [
+          "ہر اک مقام سے آگے مقام ہے تیرا",
+          "حیات ذوق سفر کے سوا کچھ اور نہیں"
+        ]
+      },
+      {
+        "lines": [
+          "گراں بہا ہے تو حفظ خودی سے ہے ورنہ",
+          "گہر میں آب گہر کے سوا کچھ اور نہیں"
+        ]
+      },
+      {
+        "lines": [
+          "رگوں میں گردش خوں ہے اگر تو کیا حاصل",
+          "حیات سوز جگر کے سوا کچھ اور نہیں"
+        ]
+      },
+      {
+        "lines": [
+          "عروس لالہ! مناسب نہیں ہے مجھ سے حجاب",
+          "کہ میں نسیم سحر کے سوا کچھ اور نہیں"
+        ]
+      },
+      {
+        "lines": [
+          "جسے کساد سمجھتے ہیں تاجران فرنگ",
+          "وہ شے متاع ہنر کے سوا کچھ اور نہیں"
+        ]
+      },
+      {
+        "lines": [
+          "بڑا کریم ہے اقبال بے نوا لیکن",
+          "عطائے شعلہ شرر کے سوا کچھ اور نہیں"
+        ]
+      }
+    ],
+    "verification": {
+      "source": "Iqbal Academy Pakistan Unicode HTML",
+      "checkedOn": "2026-07-21",
+      "note": "Promoted from the full-book Academy import for batch generation."
+    }
+  },
+  "annotations": {
+    "verseAnnotations": [
+      {
+        "verseIndex": 0,
+        "explanationUrdu": "اس شعر میں شاعر عقل اور مشاہدے کے فرق کو بیان کر رہے ہیں۔ عقل صرف معلومات فراہم کرتی ہے جبکہ حقیقت تک پہنچنے کے لیے بصیرت یا نظر کی ضرورت ہوتی ہے۔",
+        "englishTranslation": "Intellect possesses nothing but information, your remedy is nothing but vision.",
+        "difficultWords": [
+          {
+            "term": "خرد",
+            "meaningUrdu": "عقل"
+          },
+          {
+            "term": "خبر",
+            "meaningUrdu": "معلومات"
+          },
+          {
+            "term": "نظر",
+            "meaningUrdu": "بصیرت"
+          }
+        ]
+      },
+      {
+        "verseIndex": 1,
+        "explanationUrdu": "یہاں زندگی کو ایک مسلسل سفر سے تشبیہ دی گئی ہے۔ شاعر کے نزدیک زندگی کا مقصد کسی ایک مقام پر رک جانا نہیں بلکہ مسلسل آگے بڑھتے رہنا ہے۔",
+        "englishTranslation": "Beyond every station there is a station for you, life is nothing but the desire for travel.",
+        "difficultWords": [
+          {
+            "term": "مقام",
+            "meaningUrdu": "ٹھکانہ"
+          },
+          {
+            "term": "حیات",
+            "meaningUrdu": "زندگی"
+          },
+          {
+            "term": "ذوق",
+            "meaningUrdu": "شوق"
+          }
+        ]
+      },
+      {
+        "verseIndex": 2,
+        "explanationUrdu": "انسان کی قدر و قیمت اس کی خودی کی حفاظت میں ہے۔ جس طرح موتی کی اہمیت اس کی آب و تاب سے ہے، اسی طرح انسان کی اہمیت اس کے کردار سے ہے۔",
+        "englishTranslation": "You are precious only if you preserve your selfhood, otherwise, in a pearl there is nothing but the luster of the pearl.",
+        "difficultWords": [
+          {
+            "term": "گراں بہا",
+            "meaningUrdu": "قیمتی"
+          },
+          {
+            "term": "حفظ خودی",
+            "meaningUrdu": "اپنی ذات کی حفاظت"
+          },
+          {
+            "term": "گہر",
+            "meaningUrdu": "موتی"
+          }
+        ]
+      },
+      {
+        "verseIndex": 3,
+        "explanationUrdu": "شاعر کے نزدیک محض جسمانی زندگی یا خون کی گردش کافی نہیں ہے۔ زندگی کا اصل جوہر جذبہ اور تڑپ ہے جو انسان کے اندر موجود ہو۔",
+        "englishTranslation": "If there is circulation of blood in the veins, what is the gain? Life is nothing but the burning of the heart.",
+        "difficultWords": [
+          {
+            "term": "گردش خوں",
+            "meaningUrdu": "خون کا بہاؤ"
+          },
+          {
+            "term": "سوز جگر",
+            "meaningUrdu": "دل کی تڑپ"
+          }
+        ]
+      },
+      {
+        "verseIndex": 4,
+        "explanationUrdu": "یہاں شاعر خود کو نسیم سحر سے تشبیہ دے کر مخاطب سے حجاب نہ رکھنے کی درخواست کر رہے ہیں۔ یہ ایک شاعرانہ انداز ہے جس میں قربت کا اظہار ہے۔",
+        "englishTranslation": "O bride of the tulip! It is not appropriate for you to veil from me, for I am nothing but the morning breeze.",
+        "difficultWords": [
+          {
+            "term": "عروس",
+            "meaningUrdu": "دلہن"
+          },
+          {
+            "term": "لالہ",
+            "meaningUrdu": "ایک سرخ پھول"
+          },
+          {
+            "term": "حجاب",
+            "meaningUrdu": "پردہ"
+          },
+          {
+            "term": "نسیم سحر",
+            "meaningUrdu": "صبح کی ٹھنڈی ہوا"
+          }
+        ]
+      },
+      {
+        "verseIndex": 5,
+        "explanationUrdu": "شاعر مغربی تاجروں کے نقطہ نظر پر تنقید کر رہے ہیں کہ وہ ہنر کی قدر نہیں کرتے، حالانکہ ہنر ہی اصل قیمتی اثاثہ ہے۔",
+        "englishTranslation": "That which the merchants of the West consider a slump, that thing is nothing but the commodity of art.",
+        "difficultWords": [
+          {
+            "term": "کساد",
+            "meaningUrdu": "بازاری مندی"
+          },
+          {
+            "term": "متاع",
+            "meaningUrdu": "سرمایہ"
+          },
+          {
+            "term": "ہنر",
+            "meaningUrdu": "فن"
+          }
+        ]
+      },
+      {
+        "verseIndex": 6,
+        "explanationUrdu": "مقطع میں شاعر اپنی عاجزی کا اظہار کر رہے ہیں۔ وہ خود کو ایک معمولی چنگاری قرار دیتے ہیں جو اللہ کی عطا کردہ ہے۔",
+        "englishTranslation": "Iqbal, the destitute, is very generous, but his gift is nothing but the spark of a flame.",
+        "difficultWords": [
+          {
+            "term": "کریم",
+            "meaningUrdu": "سخی"
+          },
+          {
+            "term": "بے نوا",
+            "meaningUrdu": "غریب"
+          },
+          {
+            "term": "عطا",
+            "meaningUrdu": "بخشش"
+          },
+          {
+            "term": "شرر",
+            "meaningUrdu": "چنگاری"
+          }
+        ]
+      }
+    ],
+    "reflectionQuestion": "How does the poet differentiate between intellectual knowledge and the 'vision' required for a meaningful life?",
+    "takeaway": "The poem emphasizes that true value lies in self-preservation, artistic integrity, and the constant pursuit of spiritual growth rather than mere material existence.",
+    "themes": [
+      "Khudi (Selfhood)",
+      "Intellect vs. Intuition",
+      "The nature of life",
+      "Art and value"
+    ],
+    "historicalContext": {
+      "period": "Bal-e-Jibril (1935)",
+      "place": "Unknown",
+      "summaryUrdu": "یہ نظم بالِ جبریل کے دوسرے حصے میں شامل ہے۔ یہ مجموعہ اقبال کی پختہ فکری دور کی عکاسی کرتا ہے۔",
+      "summaryEnglish": "This poem is part of the second section of Bal-e-Jibril, reflecting the mature philosophical period of Iqbal's work.",
+      "confidence": "likely",
+      "sourceNote": "Context derived from the collection publication details provided in the metadata."
+    },
+    "editorialWarnings": [
+      "The interpretation of 'Urusi-e-Lala' as a metaphorical address is a standard literary reading but remains subjective.",
+      "The critique of 'Western merchants' is a specific historical allusion that requires further research into Iqbal's socio-political views for a complete understanding.",
+      "The poem's specific date and place of composition are not explicitly stated in the provided metadata."
+    ]
+  }
+}

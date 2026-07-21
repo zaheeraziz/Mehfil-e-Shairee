@@ -1,0 +1,261 @@
+{
+  "schemaVersion": 1,
+  "id": "bal-e-jibril-part02-23-تری-نگاہ-فرومایہ-ہاتھ-ہے-کوتاہ",
+  "status": "draft",
+  "generatedAt": "2026-07-21T12:31:15.300Z",
+  "generator": {
+    "provider": "google-gemini-ai-studio",
+    "model": "gemini-3.1-flash-lite"
+  },
+  "usage": {
+    "source": "generateContent.usageMetadata",
+    "inputTokens": 846,
+    "cachedInputTokens": 0,
+    "outputTokens": 1635,
+    "thinkingTokens": 0,
+    "totalTokens": 2481
+  },
+  "cost": {
+    "currency": "USD",
+    "tier": "paid-standard",
+    "inputUsd": 0.0002115,
+    "uncachedInputUsd": 0.0002115,
+    "cachedInputUsd": 0,
+    "outputUsd": 0.0024525,
+    "totalUsd": 0.0026639999999999997,
+    "rates": {
+      "inputPerMillionTokens": 0.25,
+      "cachedInputPerMillionTokens": 0.025,
+      "outputPerMillionTokens": 1.5,
+      "outputIncludesThinking": true
+    },
+    "pricingCheckedOn": "2026-06-25",
+    "pricingSourceUrl": "https://ai.google.dev/gemini-api/docs/pricing"
+  },
+  "source": {
+    "id": "bal-e-jibril-part02-23-تری-نگاہ-فرومایہ-ہاتھ-ہے-کوتاہ",
+    "title": "تری نگاہ فرومایہ، ہاتھ ہے کوتاہ",
+    "sourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part02/23.htm",
+    "legacySourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part02/23.htm",
+    "sequence": 39,
+    "section": {
+      "key": "part02",
+      "kind": "ghazal",
+      "collection": "بالِ جبریل · حصہ دوم"
+    },
+    "collection": "بالِ جبریل · حصہ دوم",
+    "sourceChecked": true,
+    "importStatus": "reviewed_against_iqbal_academy_html",
+    "reviewNotes": [
+      "Promoted from full-book Academy import for batch generation.",
+      "Generated explanation, translation, context, and word meanings still require editorial review before public use."
+    ],
+    "verses": [
+      {
+        "lines": [
+          "تری نگاہ فرومایہ، ہاتھ ہے کوتاہ",
+          "ترا گنہ کہ نخیل بلند کا ہے گناہ"
+        ]
+      },
+      {
+        "lines": [
+          "گلا تو گھونٹ دیا اہل مدرسہ نے ترا",
+          "کہاں سے آئے صدا 'لا الہ الا اللہ '"
+        ]
+      },
+      {
+        "lines": [
+          "خودی میں گم ہے خدائی، تلاش کر غافل!",
+          "یہی ہے تیرے لیے اب صلاح کار کی راہ"
+        ]
+      },
+      {
+        "lines": [
+          "حدیث دل کسی درویش بے گلیم سے پوچھ",
+          "خدا کرے تجھے تیرے مقام سے آگاہ"
+        ]
+      },
+      {
+        "lines": [
+          "برہنہ سر ہے تو عزم بلند پیدا کر",
+          "یہاں فقط سر شاہیں کے واسطے ہے کلاہ"
+        ]
+      },
+      {
+        "lines": [
+          "نہ ہے ستارے کی گردش، نہ بازی افلاک",
+          "خودی کی موت ہے تیرا زوال نعمت و جاہ"
+        ]
+      },
+      {
+        "lines": [
+          "اٹھا میں مدرسہ و خانقاہ سے غم ناک",
+          "نہ زندگی، نہ محبت، نہ معرفت، نہ نگاہ!"
+        ]
+      }
+    ],
+    "verification": {
+      "source": "Iqbal Academy Pakistan Unicode HTML",
+      "checkedOn": "2026-07-21",
+      "note": "Promoted from the full-book Academy import for batch generation."
+    }
+  },
+  "annotations": {
+    "verseAnnotations": [
+      {
+        "verseIndex": 0,
+        "explanationUrdu": "اس شعر میں شاعر انسان کی پست ہمتی اور محدود سوچ پر تنقید کر رہا ہے۔ ایسا لگتا ہے کہ انسان اپنی ناکامیوں کا الزام تقدیر یا بلند مقاصد پر ڈال دیتا ہے، حالانکہ اس کی اپنی نظر اور عمل محدود ہیں۔",
+        "englishTranslation": "Your vision is base, your hand is short; it is your sin that the tall palm tree is blamed.",
+        "difficultWords": [
+          {
+            "term": "فرومایہ",
+            "meaningUrdu": "پست، کم تر"
+          },
+          {
+            "term": "کوتاہ",
+            "meaningUrdu": "چھوٹا"
+          },
+          {
+            "term": "نخیل",
+            "meaningUrdu": "کھجور کا درخت"
+          }
+        ]
+      },
+      {
+        "verseIndex": 1,
+        "explanationUrdu": "یہاں مدرسے کے روایتی نظام پر تنقید کی گئی ہے کہ وہ روحِ دین کو ختم کر دیتا ہے، جس کی وجہ سے توحید کی حقیقی صدا سنائی نہیں دیتی۔",
+        "englishTranslation": "The people of the school have strangled you; from where will the cry of 'There is no god but Allah' come?",
+        "difficultWords": [
+          {
+            "term": "اہل مدرسہ",
+            "meaningUrdu": "مدرسے کے لوگ"
+          },
+          {
+            "term": "صدا",
+            "meaningUrdu": "آواز"
+          }
+        ]
+      },
+      {
+        "verseIndex": 2,
+        "explanationUrdu": "شاعر انسان کو اپنی خودی کی پہچان کرنے کی تلقین کر رہا ہے، کیونکہ کائنات کے اسرار اسی کے اندر پوشیدہ ہیں۔",
+        "englishTranslation": "Divinity is lost within the self, search for it, O heedless one! This is the path of guidance for you now.",
+        "difficultWords": [
+          {
+            "term": "خودی",
+            "meaningUrdu": "ذات، انا"
+          },
+          {
+            "term": "غافل",
+            "meaningUrdu": "بے خبر"
+          },
+          {
+            "term": "صلاح کار",
+            "meaningUrdu": "مشورہ دینے والا"
+          }
+        ]
+      },
+      {
+        "verseIndex": 3,
+        "explanationUrdu": "یہاں ظاہری علم کے بجائے باطنی معرفت کی اہمیت بیان کی گئی ہے جو کسی سچے درویش کی صحبت سے حاصل ہو سکتی ہے۔",
+        "englishTranslation": "Ask the discourse of the heart from some dervish without a cloak; may God make you aware of your station.",
+        "difficultWords": [
+          {
+            "term": "حدیث دل",
+            "meaningUrdu": "دل کی بات"
+          },
+          {
+            "term": "بے گلیم",
+            "meaningUrdu": "بغیر کمبل کے، فقیر"
+          },
+          {
+            "term": "مقام",
+            "meaningUrdu": "درجہ، مرتبہ"
+          }
+        ]
+      },
+      {
+        "verseIndex": 4,
+        "explanationUrdu": "شاعر بلند حوصلہ پیدا کرنے کی ترغیب دے رہا ہے، کیونکہ عزت اور بلندی صرف ان کے لیے ہے جو شاہین جیسی ہمت رکھتے ہیں۔",
+        "englishTranslation": "You are bare-headed, develop a high resolve; here the crown is only for the head of the falcon.",
+        "difficultWords": [
+          {
+            "term": "برہنہ سر",
+            "meaningUrdu": "ننگے سر"
+          },
+          {
+            "term": "عزم بلند",
+            "meaningUrdu": "اونچا ارادہ"
+          },
+          {
+            "term": "شاہیں",
+            "meaningUrdu": "عقاب"
+          },
+          {
+            "term": "کلاہ",
+            "meaningUrdu": "ٹوپی، تاج"
+          }
+        ]
+      },
+      {
+        "verseIndex": 5,
+        "explanationUrdu": "انسان کی ناکامی کا سبب ستاروں کی گردش نہیں بلکہ اس کی اپنی خودی کا زوال ہے۔",
+        "englishTranslation": "It is neither the movement of stars nor the play of the heavens; your decline in wealth and status is the death of the self.",
+        "difficultWords": [
+          {
+            "term": "گردش",
+            "meaningUrdu": "پھرنا"
+          },
+          {
+            "term": "افلاک",
+            "meaningUrdu": "آسمان"
+          },
+          {
+            "term": "زوال",
+            "meaningUrdu": "گراوٹ"
+          }
+        ]
+      },
+      {
+        "verseIndex": 6,
+        "explanationUrdu": "یہاں روایتی مذہبی اداروں سے مایوسی کا اظہار ہے جہاں زندگی اور معرفت کی کمی محسوس کی گئی ہے۔",
+        "englishTranslation": "I rose from the school and the monastery sorrowful; no life, no love, no gnosis, no vision!",
+        "difficultWords": [
+          {
+            "term": "خانقاہ",
+            "meaningUrdu": "صوفیوں کا مرکز"
+          },
+          {
+            "term": "غم ناک",
+            "meaningUrdu": "غمگین"
+          },
+          {
+            "term": "معرفت",
+            "meaningUrdu": "شناخت، عرفان"
+          }
+        ]
+      }
+    ],
+    "reflectionQuestion": "How does the poet distinguish between external religious institutions and the internal realization of the self?",
+    "takeaway": "The poem emphasizes that true spiritual and worldly success stems from the strength of one's 'Khudi' (selfhood) rather than external circumstances or institutional dogma.",
+    "themes": [
+      "Khudi",
+      "Critique of traditional institutions",
+      "Spiritual awakening",
+      "Self-reliance"
+    ],
+    "historicalContext": {
+      "period": "Bal-e-Jibril (1935)",
+      "place": "Unknown",
+      "summaryUrdu": "یہ نظم بالِ جبریل کے دوسرے حصے میں شامل ہے جو اقبال کی پختہ فکری دور کی عکاس ہے۔",
+      "summaryEnglish": "This poem is part of the second section of Bal-e-Jibril, reflecting Iqbal's mature philosophical period.",
+      "confidence": "likely",
+      "sourceNote": "Context derived from the collection publication details provided in the metadata."
+    },
+    "editorialWarnings": [
+      "The interpretation of 'Khudi' as a philosophical concept is based on general Iqbalian studies and may vary.",
+      "The critique of 'Madrasa' and 'Khanqah' is specific to the poet's view on institutional stagnation and should not be generalized to all religious practices.",
+      "The historical context is based on the collection's publication date, as specific poem-level metadata is absent."
+    ]
+  }
+}

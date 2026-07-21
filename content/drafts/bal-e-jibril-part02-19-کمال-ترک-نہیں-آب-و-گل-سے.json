@@ -1,0 +1,325 @@
+{
+  "schemaVersion": 1,
+  "id": "bal-e-jibril-part02-19-کمال-ترک-نہیں-آب-و-گل-سے",
+  "status": "draft",
+  "generatedAt": "2026-07-21T12:30:28.181Z",
+  "generator": {
+    "provider": "google-gemini-ai-studio",
+    "model": "gemini-3.1-flash-lite"
+  },
+  "usage": {
+    "source": "generateContent.usageMetadata",
+    "inputTokens": 839,
+    "cachedInputTokens": 0,
+    "outputTokens": 2165,
+    "thinkingTokens": 0,
+    "totalTokens": 3004
+  },
+  "cost": {
+    "currency": "USD",
+    "tier": "paid-standard",
+    "inputUsd": 0.00020975,
+    "uncachedInputUsd": 0.00020975,
+    "cachedInputUsd": 0,
+    "outputUsd": 0.0032474999999999995,
+    "totalUsd": 0.0034572499999999994,
+    "rates": {
+      "inputPerMillionTokens": 0.25,
+      "cachedInputPerMillionTokens": 0.025,
+      "outputPerMillionTokens": 1.5,
+      "outputIncludesThinking": true
+    },
+    "pricingCheckedOn": "2026-06-25",
+    "pricingSourceUrl": "https://ai.google.dev/gemini-api/docs/pricing"
+  },
+  "source": {
+    "id": "bal-e-jibril-part02-19-کمال-ترک-نہیں-آب-و-گل-سے",
+    "title": "کمال ترک نہیں آب و گل سے مہجوری",
+    "sourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part02/19.htm",
+    "legacySourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part02/19.htm",
+    "sequence": 35,
+    "section": {
+      "key": "part02",
+      "kind": "ghazal",
+      "collection": "بالِ جبریل · حصہ دوم"
+    },
+    "collection": "بالِ جبریل · حصہ دوم",
+    "sourceChecked": true,
+    "importStatus": "reviewed_against_iqbal_academy_html",
+    "reviewNotes": [
+      "Promoted from full-book Academy import for batch generation.",
+      "Generated explanation, translation, context, and word meanings still require editorial review before public use."
+    ],
+    "verses": [
+      {
+        "lines": [
+          "کمال ترک نہیں آب و گل سے مہجوری",
+          "کمال ترک ہے تسخیر خاکی و نوری"
+        ]
+      },
+      {
+        "lines": [
+          "میں ایسے فقر سے اے اہل حلقہ باز آیا",
+          "تمھارا فقر ہے بے دولتی و رنجوری"
+        ]
+      },
+      {
+        "lines": [
+          "نہ فقر کے لیے موزوں، نہ سلطنت کے لیے",
+          "وہ قوم جس نے گنوایا متاع تیموری"
+        ]
+      },
+      {
+        "lines": [
+          "سنے نہ ساقی مہ وش تو اور بھی اچھا",
+          "عیار گرمی صحبت ہے حرف معذوری"
+        ]
+      },
+      {
+        "lines": [
+          "حکیم و عارف و صوفی، تمام مست ظہور",
+          "کسے خبر کہ تجلی ہے عین مستوری"
+        ]
+      },
+      {
+        "lines": [
+          "وہ ملتفت ہوں تو کنج قفس بھی آزادی",
+          "نہ ہوں تو صحن چمن بھی مقام مجبوری"
+        ]
+      },
+      {
+        "lines": [
+          "برا نہ مان، ذرا آزما کے دیکھ اسے",
+          "فرنگ دل کی خرابی، خرد کی معموری"
+        ]
+      }
+    ],
+    "verification": {
+      "source": "Iqbal Academy Pakistan Unicode HTML",
+      "checkedOn": "2026-07-21",
+      "note": "Promoted from the full-book Academy import for batch generation."
+    }
+  },
+  "annotations": {
+    "verseAnnotations": [
+      {
+        "verseIndex": 0,
+        "explanationUrdu": "اس شعر میں شاعر یہ سمجھانے کی کوشش کر رہے ہیں کہ دنیا سے کنارہ کشی اختیار کر لینا ہی کمال نہیں ہے، بلکہ اصل کمال مادی اور روحانی دنیا کو اپنی گرفت میں لانا ہے۔",
+        "englishTranslation": "Perfection is not being detached from the elements of earth and water; perfection is the conquest of the earthly and the luminous.",
+        "difficultWords": [
+          {
+            "term": "کمال",
+            "meaningUrdu": "انتہا، بلندی"
+          },
+          {
+            "term": "ترک",
+            "meaningUrdu": "چھوڑ دینا"
+          },
+          {
+            "term": "آب و گل",
+            "meaningUrdu": "مٹی اور پانی، دنیا"
+          },
+          {
+            "term": "مہجوری",
+            "meaningUrdu": "دوری، جدائی"
+          },
+          {
+            "term": "تسخیر",
+            "meaningUrdu": "قابو میں کرنا، فتح کرنا"
+          },
+          {
+            "term": "خاکی",
+            "meaningUrdu": "مٹی سے متعلق"
+          },
+          {
+            "term": "نوری",
+            "meaningUrdu": "نور سے متعلق"
+          }
+        ]
+      },
+      {
+        "verseIndex": 1,
+        "explanationUrdu": "شاعر یہاں اپنے فقر کے تصور کو دوسروں کے فقر سے الگ کر رہے ہیں، جہاں وہ دوسروں کے فقر کو غربت اور بیماری سے تعبیر کرتے ہیں۔",
+        "englishTranslation": "I am fed up with such poverty, O people of the circle; your poverty is nothing but destitution and misery.",
+        "difficultWords": [
+          {
+            "term": "فقر",
+            "meaningUrdu": "درویشی، فقیری"
+          },
+          {
+            "term": "اہل حلقہ",
+            "meaningUrdu": "گروہ کے لوگ"
+          },
+          {
+            "term": "باز آیا",
+            "meaningUrdu": "تنگ آ گیا، چھوڑ دیا"
+          },
+          {
+            "term": "بے دولتی",
+            "meaningUrdu": "غربت"
+          },
+          {
+            "term": "رنجوری",
+            "meaningUrdu": "بیماری، دکھ"
+          }
+        ]
+      },
+      {
+        "verseIndex": 2,
+        "explanationUrdu": "اس شعر میں اس قوم پر تنقید کی گئی ہے جس نے اپنے شاندار ماضی اور ورثے کو کھو دیا ہے، جس کی وجہ سے وہ نہ تو روحانیت کے قابل رہی اور نہ ہی دنیاوی حکمرانی کے۔",
+        "englishTranslation": "Neither fit for poverty, nor for sovereignty, is that nation which has lost the Timurid heritage.",
+        "difficultWords": [
+          {
+            "term": "موزوں",
+            "meaningUrdu": "مناسب"
+          },
+          {
+            "term": "سلطنت",
+            "meaningUrdu": "حکمرانی"
+          },
+          {
+            "term": "گنوایا",
+            "meaningUrdu": "کھو دیا"
+          },
+          {
+            "term": "متاع",
+            "meaningUrdu": "سرمایہ، اثاثہ"
+          },
+          {
+            "term": "تیموری",
+            "meaningUrdu": "تیمور سے منسوب، شاہی ورثہ"
+          }
+        ]
+      },
+      {
+        "verseIndex": 3,
+        "explanationUrdu": "شاعر یہاں ایک سماجی رویے کی طرف اشارہ کر رہے ہیں کہ جب کوئی آپ کی بات نہ سنے تو معذرت کر لینا ہی بہتر ہے تاکہ صحبت کا وقار برقرار رہے۔",
+        "englishTranslation": "If the moon-faced cupbearer does not listen, it is even better; the word of excuse is a test of the warmth of companionship.",
+        "difficultWords": [
+          {
+            "term": "ساقی",
+            "meaningUrdu": "شراب پلانے والا"
+          },
+          {
+            "term": "مہ وش",
+            "meaningUrdu": "چاند جیسا خوبصورت"
+          },
+          {
+            "term": "عیار",
+            "meaningUrdu": "پرکھ، معیار"
+          },
+          {
+            "term": "گرمی صحبت",
+            "meaningUrdu": "محفل کی رونق"
+          },
+          {
+            "term": "حرف معذوری",
+            "meaningUrdu": "معذرت کا لفظ"
+          }
+        ]
+      },
+      {
+        "verseIndex": 4,
+        "explanationUrdu": "یہاں اس فلسفے کو بیان کیا گیا ہے کہ ظاہری طور پر جو چیزیں نظر آتی ہیں، ان کے پیچھے چھپی ہوئی حقیقت کو سمجھنا ہر کسی کے بس کی بات نہیں۔",
+        "englishTranslation": "The sage, the mystic, and the sufi, all are intoxicated by manifestation; who knows that manifestation is the very essence of concealment?",
+        "difficultWords": [
+          {
+            "term": "حکیم",
+            "meaningUrdu": "دانشمند"
+          },
+          {
+            "term": "عارف",
+            "meaningUrdu": "شناسا، خدا شناس"
+          },
+          {
+            "term": "مست",
+            "meaningUrdu": "مدہوش"
+          },
+          {
+            "term": "ظہور",
+            "meaningUrdu": "ظاہر ہونا"
+          },
+          {
+            "term": "تجلی",
+            "meaningUrdu": "نور کا ظہور"
+          },
+          {
+            "term": "مستوری",
+            "meaningUrdu": "چھپا ہوا ہونا"
+          }
+        ]
+      },
+      {
+        "verseIndex": 5,
+        "explanationUrdu": "شاعر محبوب کی توجہ کی اہمیت کو بیان کر رہے ہیں کہ اگر محبوب ساتھ ہو تو قید بھی آزادی ہے، اور اگر وہ نہ ہو تو کھلی فضا بھی قید کے برابر ہے۔",
+        "englishTranslation": "If they are attentive, even the corner of a cage is freedom; if they are not, even the courtyard of a garden is a place of compulsion.",
+        "difficultWords": [
+          {
+            "term": "ملتفت",
+            "meaningUrdu": "توجہ دینے والا"
+          },
+          {
+            "term": "کنج قفس",
+            "meaningUrdu": "پنجرے کا کونا"
+          },
+          {
+            "term": "صحن چمن",
+            "meaningUrdu": "باغ کا صحن"
+          },
+          {
+            "term": "مقام مجبوری",
+            "meaningUrdu": "بے بسی کی جگہ"
+          }
+        ]
+      },
+      {
+        "verseIndex": 6,
+        "explanationUrdu": "اس شعر میں مغربی تہذیب پر تنقید کی گئی ہے کہ وہاں دل کی ویرانی ہے لیکن عقل کی بہت زیادہ ترقی اور تکلفات موجود ہیں۔",
+        "englishTranslation": "Do not take it ill, try testing it a little; the West is the ruin of the heart, and the cultivation of the intellect.",
+        "difficultWords": [
+          {
+            "term": "آزما",
+            "meaningUrdu": "پرکھ"
+          },
+          {
+            "term": "فرنگ",
+            "meaningUrdu": "مغربی دنیا"
+          },
+          {
+            "term": "خرابی",
+            "meaningUrdu": "ویرانی"
+          },
+          {
+            "term": "خرد",
+            "meaningUrdu": "عقل"
+          },
+          {
+            "term": "معموری",
+            "meaningUrdu": "آبادی، ترقی"
+          }
+        ]
+      }
+    ],
+    "reflectionQuestion": "How does the poet reconcile the concepts of worldly success and spiritual detachment in the opening verse?",
+    "takeaway": "The poem emphasizes that true perfection lies in active engagement with the world rather than passive withdrawal, while critiquing the imbalance between intellectual progress and spiritual decay.",
+    "themes": [
+      "Spiritual vs Material",
+      "Critique of Western Civilization",
+      "The Nature of Poverty (Faqr)",
+      "The Importance of Divine Attention"
+    ],
+    "historicalContext": {
+      "period": "Bal-e-Jibril (1935)",
+      "place": "Unknown",
+      "summaryUrdu": "یہ نظم علامہ اقبال کی کتاب بالِ جبریل کے دوسرے حصے میں شامل ہے۔",
+      "summaryEnglish": "This poem is included in the second part of Allama Iqbal's collection, Bal-e-Jibril.",
+      "confidence": "likely",
+      "sourceNote": "Context derived from the collection publication metadata."
+    },
+    "editorialWarnings": [
+      "The interpretation of 'Faqr' as a specific spiritual state is a common scholarly reading but remains an interpretation.",
+      "The identification of 'Farang' as Western civilization is widely accepted in Iqbalian studies but is an interpretive lens.",
+      "The poem's specific date and place of composition are not explicitly provided in the source metadata."
+    ]
+  }
+}

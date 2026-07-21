@@ -1,0 +1,282 @@
+{
+  "schemaVersion": 1,
+  "id": "bal-e-jibril-part02-20-عقل-گو-آستاں-سے-دور-نہیں",
+  "status": "draft",
+  "generatedAt": "2026-07-21T12:30:39.059Z",
+  "generator": {
+    "provider": "google-gemini-ai-studio",
+    "model": "gemini-3.1-flash-lite"
+  },
+  "usage": {
+    "source": "generateContent.usageMetadata",
+    "inputTokens": 827,
+    "cachedInputTokens": 0,
+    "outputTokens": 1711,
+    "thinkingTokens": 0,
+    "totalTokens": 2538
+  },
+  "cost": {
+    "currency": "USD",
+    "tier": "paid-standard",
+    "inputUsd": 0.00020675,
+    "uncachedInputUsd": 0.00020675,
+    "cachedInputUsd": 0,
+    "outputUsd": 0.0025665,
+    "totalUsd": 0.00277325,
+    "rates": {
+      "inputPerMillionTokens": 0.25,
+      "cachedInputPerMillionTokens": 0.025,
+      "outputPerMillionTokens": 1.5,
+      "outputIncludesThinking": true
+    },
+    "pricingCheckedOn": "2026-06-25",
+    "pricingSourceUrl": "https://ai.google.dev/gemini-api/docs/pricing"
+  },
+  "source": {
+    "id": "bal-e-jibril-part02-20-عقل-گو-آستاں-سے-دور-نہیں",
+    "title": "عقل گو آستاں سے دور نہیں",
+    "sourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part02/20.htm",
+    "legacySourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part02/20.htm",
+    "sequence": 36,
+    "section": {
+      "key": "part02",
+      "kind": "ghazal",
+      "collection": "بالِ جبریل · حصہ دوم"
+    },
+    "collection": "بالِ جبریل · حصہ دوم",
+    "sourceChecked": true,
+    "importStatus": "reviewed_against_iqbal_academy_html",
+    "reviewNotes": [
+      "Promoted from full-book Academy import for batch generation.",
+      "Generated explanation, translation, context, and word meanings still require editorial review before public use."
+    ],
+    "verses": [
+      {
+        "lines": [
+          "عقل گو آستاں سے دور نہیں",
+          "اس کی تقدیر میں حضور نہیں"
+        ]
+      },
+      {
+        "lines": [
+          "دل بینا بھی کر خدا سے طلب",
+          "آنکھ کا نور دل کا نور نہیں"
+        ]
+      },
+      {
+        "lines": [
+          "علم میں بھی سرور ہے لیکن",
+          "یہ وہ جنت ہے جس میں حور نہیں"
+        ]
+      },
+      {
+        "lines": [
+          "کیا غضب ہے کہ اس زمانے میں",
+          "ایک بھی صاحب سرور نہیں"
+        ]
+      },
+      {
+        "lines": [
+          "اک جنوں ہے کہ باشعور بھی ہے",
+          "اک جنوں ہے کہ باشعور نہیں"
+        ]
+      },
+      {
+        "lines": [
+          "ناصبوری ہے زندگی دل کی",
+          "آہ وہ دل کہ ناصبور نہیں"
+        ]
+      },
+      {
+        "lines": [
+          "بے حضوری ہے تیری موت کا راز",
+          "زندہ ہو تو تو بے حضور نہیں"
+        ]
+      },
+      {
+        "lines": [
+          "ہر گہر نے صدف کو توڑ دیا",
+          "تو ہی آمادہ ظہور نہیں"
+        ]
+      },
+      {
+        "lines": [
+          "ارنی میں بھی کہہ رہا ہوں، مگر",
+          "یہ حدیث کلیم و طور نہیں"
+        ]
+      }
+    ],
+    "verification": {
+      "source": "Iqbal Academy Pakistan Unicode HTML",
+      "checkedOn": "2026-07-21",
+      "note": "Promoted from the full-book Academy import for batch generation."
+    }
+  },
+  "annotations": {
+    "verseAnnotations": [
+      {
+        "verseIndex": 0,
+        "explanationUrdu": "اس شعر میں عقل کی محدودیت کی طرف اشارہ کیا گیا ہے۔ عقل انسان کو بارگاہِ الہی کے قریب تو لے جا سکتی ہے لیکن اس کی رسائی براہِ راست مشاہدہ یا حضوری تک ممکن نہیں معلوم ہوتی۔",
+        "englishTranslation": "Though intellect is not far from the threshold, in its destiny there is no presence.",
+        "difficultWords": [
+          {
+            "term": "عقل",
+            "meaningUrdu": "فہم و ادراک"
+          },
+          {
+            "term": "آستاں",
+            "meaningUrdu": "دروازہ یا دہلیز"
+          },
+          {
+            "term": "حضور",
+            "meaningUrdu": "بارگاہ میں حاضری"
+          }
+        ]
+      },
+      {
+        "verseIndex": 1,
+        "explanationUrdu": "شاعر یہاں ظاہری بصارت اور باطنی بصیرت کے فرق کو واضح کر رہے ہیں۔ آنکھ کا نور صرف دنیاوی اشیاء دیکھ سکتا ہے جبکہ دل کا نور حقیقت شناس ہوتا ہے۔",
+        "englishTranslation": "Seek also a discerning heart from God; the light of the eye is not the light of the heart.",
+        "difficultWords": [
+          {
+            "term": "دل بینا",
+            "meaningUrdu": "دیکھنے والا دل"
+          },
+          {
+            "term": "نور",
+            "meaningUrdu": "روشنی"
+          }
+        ]
+      },
+      {
+        "verseIndex": 2,
+        "explanationUrdu": "علم سے حاصل ہونے والی لذت کا ذکر ہے، مگر اسے ایک ایسی جنت سے تشبیہ دی گئی ہے جو روحانی تکمیل سے خالی ہے۔",
+        "englishTranslation": "There is pleasure in knowledge too, but this is a paradise in which there is no houri.",
+        "difficultWords": [
+          {
+            "term": "سرور",
+            "meaningUrdu": "لذت یا کیف"
+          },
+          {
+            "term": "حور",
+            "meaningUrdu": "جنت کی حور"
+          }
+        ]
+      },
+      {
+        "verseIndex": 3,
+        "explanationUrdu": "اس دور کے لوگوں کی کیفیت پر افسوس کا اظہار ہے کہ وہ حقیقی روحانی کیف و مستی سے محروم نظر آتے ہیں۔",
+        "englishTranslation": "What a calamity it is that in this age, there is not a single master of ecstasy.",
+        "difficultWords": [
+          {
+            "term": "غضب",
+            "meaningUrdu": "مصیبت یا آفت"
+          },
+          {
+            "term": "صاحب سرور",
+            "meaningUrdu": "کیف و مستی رکھنے والا"
+          }
+        ]
+      },
+      {
+        "verseIndex": 4,
+        "explanationUrdu": "یہاں جنون کی دو اقسام کا موازنہ ہے۔ ایک وہ جو شعور کے ساتھ ہے اور دوسرا وہ جو بے خبری میں ہے۔",
+        "englishTranslation": "There is a madness that is also conscious; there is a madness that is not conscious.",
+        "difficultWords": [
+          {
+            "term": "جنوں",
+            "meaningUrdu": "دیوانگی"
+          },
+          {
+            "term": "باشعور",
+            "meaningUrdu": "سمجھ بوجھ رکھنے والا"
+          }
+        ]
+      },
+      {
+        "verseIndex": 5,
+        "explanationUrdu": "دل کی زندگی اس کی بے چینی اور تڑپ میں مضمر ہے۔ جو دل بے چین نہیں وہ مردہ ہے۔",
+        "englishTranslation": "Restlessness is the life of the heart; alas for that heart which is not restless.",
+        "difficultWords": [
+          {
+            "term": "ناصبوری",
+            "meaningUrdu": "بے چینی"
+          }
+        ]
+      },
+      {
+        "verseIndex": 6,
+        "explanationUrdu": "انسان کی روحانی موت کا سبب غفلت اور بارگاہِ الہی سے دوری ہے۔ زندہ رہنے کے لیے حضوری ضروری ہے۔",
+        "englishTranslation": "Lack of presence is the secret of your death; if you are alive, you are not without presence.",
+        "difficultWords": [
+          {
+            "term": "بے حضوری",
+            "meaningUrdu": "غفلت یا دوری"
+          },
+          {
+            "term": "راز",
+            "meaningUrdu": "بھید"
+          }
+        ]
+      },
+      {
+        "verseIndex": 7,
+        "explanationUrdu": "ہر صلاحیت اپنے اظہار کے لیے تیار ہے، مگر انسان خود اپنی ذات کے ظہور کے لیے آمادہ نہیں ہے۔",
+        "englishTranslation": "Every pearl has broken its shell; you alone are not ready for manifestation.",
+        "difficultWords": [
+          {
+            "term": "گہر",
+            "meaningUrdu": "موتی"
+          },
+          {
+            "term": "صدف",
+            "meaningUrdu": "سیپی"
+          },
+          {
+            "term": "آمادہ",
+            "meaningUrdu": "تیار"
+          }
+        ]
+      },
+      {
+        "verseIndex": 8,
+        "explanationUrdu": "شاعر حضرت موسیٰ کے واقعے کا حوالہ دے کر اپنی کیفیت بیان کر رہے ہیں کہ ان کا مطالبہ دیدار، موسیٰ کے مطالبے جیسا نہیں ہے۔",
+        "englishTranslation": "I am also saying 'Arani' (show me), but this is not the discourse of Kalim and Tur.",
+        "difficultWords": [
+          {
+            "term": "ارنی",
+            "meaningUrdu": "مجھے دکھا (موسیٰ کی دعا)"
+          },
+          {
+            "term": "حدیث",
+            "meaningUrdu": "بات یا قصہ"
+          },
+          {
+            "term": "طور",
+            "meaningUrdu": "کوہِ طور"
+          }
+        ]
+      }
+    ],
+    "reflectionQuestion": "How does the poet distinguish between intellectual knowledge and the 'light of the heart' in the context of spiritual growth?",
+    "takeaway": "The poem emphasizes that true life and spiritual realization require a restless, conscious heart and a constant sense of divine presence, rather than mere intellectual pursuit.",
+    "themes": [
+      "Intellect vs. Intuition",
+      "Spiritual Awakening",
+      "Divine Presence",
+      "The Nature of the Heart"
+    ],
+    "historicalContext": {
+      "period": "Unknown",
+      "place": "Unknown",
+      "summaryUrdu": "یہ کلام بالِ جبریل کے حصہ دوم میں شامل ہے۔ اس مجموعے کی اشاعت کے علاوہ کسی مخصوص مقام یا وقت کا ذکر میٹا ڈیٹا میں موجود نہیں ہے۔",
+      "summaryEnglish": "This poem is included in the second part of Bal-e-Jibril. No specific writing location or date is provided in the metadata beyond the collection context.",
+      "confidence": "likely",
+      "sourceNote": "Metadata sourced from Iqbal Academy Pakistan Unicode HTML."
+    },
+    "editorialWarnings": [
+      "The interpretation of 'Arani' as a personal spiritual state is a common literary reading but remains an interpretation.",
+      "The historical context is limited to the collection level; no specific poem-level metadata exists."
+    ]
+  }
+}

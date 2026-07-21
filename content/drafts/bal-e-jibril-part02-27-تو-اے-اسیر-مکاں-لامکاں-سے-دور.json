@@ -1,0 +1,234 @@
+{
+  "schemaVersion": 1,
+  "id": "bal-e-jibril-part02-27-تو-اے-اسیر-مکاں-لامکاں-سے-دور",
+  "status": "draft",
+  "generatedAt": "2026-07-21T12:31:42.103Z",
+  "generator": {
+    "provider": "google-gemini-ai-studio",
+    "model": "gemini-3.1-flash-lite"
+  },
+  "usage": {
+    "source": "generateContent.usageMetadata",
+    "inputTokens": 792,
+    "cachedInputTokens": 0,
+    "outputTokens": 1545,
+    "thinkingTokens": 0,
+    "totalTokens": 2337
+  },
+  "cost": {
+    "currency": "USD",
+    "tier": "paid-standard",
+    "inputUsd": 0.000198,
+    "uncachedInputUsd": 0.000198,
+    "cachedInputUsd": 0,
+    "outputUsd": 0.0023175,
+    "totalUsd": 0.0025155,
+    "rates": {
+      "inputPerMillionTokens": 0.25,
+      "cachedInputPerMillionTokens": 0.025,
+      "outputPerMillionTokens": 1.5,
+      "outputIncludesThinking": true
+    },
+    "pricingCheckedOn": "2026-06-25",
+    "pricingSourceUrl": "https://ai.google.dev/gemini-api/docs/pricing"
+  },
+  "source": {
+    "id": "bal-e-jibril-part02-27-تو-اے-اسیر-مکاں-لامکاں-سے-دور",
+    "title": "تو اے اسیر مکاں! لامکاں سے دور نہیں",
+    "sourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part02/27.htm",
+    "legacySourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part02/27.htm",
+    "sequence": 43,
+    "section": {
+      "key": "part02",
+      "kind": "ghazal",
+      "collection": "بالِ جبریل · حصہ دوم"
+    },
+    "collection": "بالِ جبریل · حصہ دوم",
+    "sourceChecked": true,
+    "importStatus": "reviewed_against_iqbal_academy_html",
+    "reviewNotes": [
+      "Promoted from full-book Academy import for batch generation.",
+      "Generated explanation, translation, context, and word meanings still require editorial review before public use."
+    ],
+    "verses": [
+      {
+        "lines": [
+          "تو اے اسیر مکاں! لامکاں سے دور نہیں",
+          "وہ جلوہ گاہ ترے خاک داں سے دور نہیں"
+        ]
+      },
+      {
+        "lines": [
+          "وہ مرغزار کہ بیم خزاں نہیں جس میں",
+          "غمیں نہ ہو کہ ترے آشیاں سے دور نہیں"
+        ]
+      },
+      {
+        "lines": [
+          "یہ ہے خلاصہ علم قلندری کہ حیات",
+          "خدنگ جستہ ہے لیکن کماں سے دور نہیں"
+        ]
+      },
+      {
+        "lines": [
+          "فضا تری مہ و پرویں سے ہے ذرا آگے",
+          "قدم اٹھا، یہ مقام آسماں سے دور نہیں"
+        ]
+      },
+      {
+        "lines": [
+          "کہے نہ راہ نما سے کہ چھوڑ دے مجھ کو",
+          "یہ بات راہرو نکتہ داں سے دور نہیں"
+        ]
+      }
+    ],
+    "verification": {
+      "source": "Iqbal Academy Pakistan Unicode HTML",
+      "checkedOn": "2026-07-21",
+      "note": "Promoted from the full-book Academy import for batch generation."
+    }
+  },
+  "annotations": {
+    "verseAnnotations": [
+      {
+        "verseIndex": 0,
+        "explanationUrdu": "اس شعر میں انسان کو مخاطب کر کے کہا گیا ہے کہ وہ اگرچہ مادی دنیا کا قیدی ہے، لیکن حقیقت میں وہ اس لامحدود کائنات یا روحانی مقام سے دور نہیں ہے جو اس کی نظروں سے اوجھل ہے۔ خدا کا جلوہ انسان کے اپنے وجود اور اس دنیا میں موجود ہے۔",
+        "englishTranslation": "O you, prisoner of space! You are not far from the spaceless realm; that place of manifestation is not far from your earthly abode.",
+        "difficultWords": [
+          {
+            "term": "اسیر",
+            "meaningUrdu": "قیدی"
+          },
+          {
+            "term": "مکاں",
+            "meaningUrdu": "جگہ یا مادی دنیا"
+          },
+          {
+            "term": "لامکاں",
+            "meaningUrdu": "وہ مقام جہاں کوئی جگہ نہ ہو، روحانی عالم"
+          },
+          {
+            "term": "جلوہ گاہ",
+            "meaningUrdu": "وہ جگہ جہاں نظارہ کیا جائے"
+          },
+          {
+            "term": "خاک داں",
+            "meaningUrdu": "مٹی کا برتن، مراد دنیا"
+          }
+        ]
+      },
+      {
+        "verseIndex": 1,
+        "explanationUrdu": "شاعر تسلی دیتا ہے کہ وہ ابدی خوشیوں کا مقام جہاں خزاں کا کوئی ڈر نہیں، انسان کی پہنچ سے باہر نہیں ہے۔ یہ مقام انسان کے اپنے گھر یا وجود کے قریب ہی موجود ہے۔",
+        "englishTranslation": "That meadow where there is no fear of autumn, do not be sad, for it is not far from your nest.",
+        "difficultWords": [
+          {
+            "term": "مرغزار",
+            "meaningUrdu": "سبزہ زار، باغ"
+          },
+          {
+            "term": "بیم",
+            "meaningUrdu": "ڈر، خوف"
+          },
+          {
+            "term": "خزاں",
+            "meaningUrdu": "پت جھڑ کا موسم"
+          },
+          {
+            "term": "آشیاں",
+            "meaningUrdu": "گھونسلا، گھر"
+          }
+        ]
+      },
+      {
+        "verseIndex": 2,
+        "explanationUrdu": "قلندری علم کا نچوڑ یہ ہے کہ زندگی ایک تیر کی مانند ہے جو کمان سے نکل تو گیا ہے لیکن اپنی اصل سے دور نہیں ہوا۔ یہ انسان کے اپنے مرکز سے جڑے رہنے کی طرف اشارہ ہو سکتا ہے۔",
+        "englishTranslation": "This is the essence of Qalandari knowledge, that life is a released arrow, yet it is not far from the bow.",
+        "difficultWords": [
+          {
+            "term": "خلاصہ",
+            "meaningUrdu": "نچوڑ، لب لباب"
+          },
+          {
+            "term": "قلندری",
+            "meaningUrdu": "درویشی، بے نیازی"
+          },
+          {
+            "term": "خدنگ",
+            "meaningUrdu": "تیر"
+          },
+          {
+            "term": "جستہ",
+            "meaningUrdu": "چھوٹا ہوا، نکلا ہوا"
+          },
+          {
+            "term": "کماں",
+            "meaningUrdu": "دھنک، کمان"
+          }
+        ]
+      },
+      {
+        "verseIndex": 3,
+        "explanationUrdu": "انسان کی پرواز چاند اور ستاروں سے بھی آگے تک جا سکتی ہے۔ شاعر ہمت دلاتا ہے کہ آگے بڑھو، کیونکہ وہ بلند مقام تمہاری پہنچ سے دور نہیں ہے۔",
+        "englishTranslation": "Your sphere is a little beyond the moon and the Pleiades; take a step, this station is not far from the sky.",
+        "difficultWords": [
+          {
+            "term": "فضا",
+            "meaningUrdu": "آسمان، ماحول"
+          },
+          {
+            "term": "مہ",
+            "meaningUrdu": "چاند"
+          },
+          {
+            "term": "پرویں",
+            "meaningUrdu": "ستاروں کا جھرمٹ، ثریا"
+          },
+          {
+            "term": "مقام",
+            "meaningUrdu": "درجہ، ٹھکانہ"
+          }
+        ]
+      },
+      {
+        "verseIndex": 4,
+        "explanationUrdu": "ایک سمجھدار مسافر کو اپنے رہنما سے مایوس ہو کر ساتھ چھوڑنے کی بات نہیں کرنی چاہیے۔ یہ حقیقت ایک صاحبِ بصیرت انسان سے پوشیدہ نہیں ہے۔",
+        "englishTranslation": "Do not say to the guide to leave you; this matter is not far from the wise traveler.",
+        "difficultWords": [
+          {
+            "term": "راہ نما",
+            "meaningUrdu": "راستہ دکھانے والا"
+          },
+          {
+            "term": "راہرو",
+            "meaningUrdu": "مسافر"
+          },
+          {
+            "term": "نکتہ داں",
+            "meaningUrdu": "باریک بین، سمجھدار"
+          }
+        ]
+      }
+    ],
+    "reflectionQuestion": "How does the poet reconcile the physical limitations of human existence with the potential for spiritual transcendence?",
+    "takeaway": "The poem encourages the reader to recognize that the infinite and the divine are not distant, but are accessible through self-awareness and persistent effort.",
+    "themes": [
+      "Spiritual transcendence",
+      "Human potential",
+      "Self-awareness",
+      "Qalandari philosophy"
+    ],
+    "historicalContext": {
+      "period": "Unknown",
+      "place": "Unknown",
+      "summaryUrdu": "یہ نظم علامہ اقبال کی کتاب 'بالِ جبریل' کے دوسرے حصے میں شامل ہے۔ اس مجموعے کی اشاعت کا دور 1935ء کے قریب ہے۔",
+      "summaryEnglish": "This poem is included in the second part of Allama Iqbal's collection 'Bal-e-Jibril', which was published around 1935.",
+      "confidence": "likely",
+      "sourceNote": "The poem is verified as part of the Bal-e-Jibril collection, but specific composition date and location are not provided in the metadata."
+    },
+    "editorialWarnings": [
+      "The interpretation of 'Qalandari' as a specific philosophical state is a common literary reading but remains subjective.",
+      "The connection between the 'arrow' and 'bow' metaphor and the concept of 'life' is a philosophical abstraction and should not be taken as a literal scientific or theological definition."
+    ]
+  }
+}

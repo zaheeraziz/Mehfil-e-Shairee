@@ -1,0 +1,282 @@
+{
+  "schemaVersion": 1,
+  "id": "bal-e-jibril-part02-32-اعجاز-ہے-کسی-کا-یا-گردش-زمانہ",
+  "status": "draft",
+  "generatedAt": "2026-07-21T12:32:14.269Z",
+  "generator": {
+    "provider": "google-gemini-ai-studio",
+    "model": "gemini-3.1-flash-lite"
+  },
+  "usage": {
+    "source": "generateContent.usageMetadata",
+    "inputTokens": 826,
+    "cachedInputTokens": 0,
+    "outputTokens": 1808,
+    "thinkingTokens": 0,
+    "totalTokens": 2634
+  },
+  "cost": {
+    "currency": "USD",
+    "tier": "paid-standard",
+    "inputUsd": 0.0002065,
+    "uncachedInputUsd": 0.0002065,
+    "cachedInputUsd": 0,
+    "outputUsd": 0.002712,
+    "totalUsd": 0.0029185,
+    "rates": {
+      "inputPerMillionTokens": 0.25,
+      "cachedInputPerMillionTokens": 0.025,
+      "outputPerMillionTokens": 1.5,
+      "outputIncludesThinking": true
+    },
+    "pricingCheckedOn": "2026-06-25",
+    "pricingSourceUrl": "https://ai.google.dev/gemini-api/docs/pricing"
+  },
+  "source": {
+    "id": "bal-e-jibril-part02-32-اعجاز-ہے-کسی-کا-یا-گردش-زمانہ",
+    "title": "اعجاز ہے کسی کا یا گردش زمانہ!",
+    "sourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part02/32.htm",
+    "legacySourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part02/32.htm",
+    "sequence": 48,
+    "section": {
+      "key": "part02",
+      "kind": "ghazal",
+      "collection": "بالِ جبریل · حصہ دوم"
+    },
+    "collection": "بالِ جبریل · حصہ دوم",
+    "sourceChecked": true,
+    "importStatus": "reviewed_against_iqbal_academy_html",
+    "reviewNotes": [
+      "Promoted from full-book Academy import for batch generation.",
+      "Generated explanation, translation, context, and word meanings still require editorial review before public use."
+    ],
+    "verses": [
+      {
+        "lines": [
+          "اعجاز ہے کسی کا یا گردش زمانہ!",
+          "ٹوٹا ہے ایشیا میں سحر فرنگیانہ"
+        ]
+      },
+      {
+        "lines": [
+          "تعمیر آشیاں سے میں نے یہ راز پایا",
+          "اہل نوا کے حق میں بجلی ہے آشیانہ"
+        ]
+      },
+      {
+        "lines": [
+          "یہ بندگی خدائی، وہ بندگی گدائی",
+          "یا بندہ خدا بن یا بندہ زمانہ!"
+        ]
+      },
+      {
+        "lines": [
+          "غافل نہ ہو خودی سے، کر اپنی پاسبانی",
+          "شاید کسی حرم کا تو بھی ہے آستانہ"
+        ]
+      },
+      {
+        "lines": [
+          "اے لا الہ کے وارث! باقی نہیں ہے تجھ میں",
+          "گفتار دلبرانہ، کردار قاہرانہ"
+        ]
+      },
+      {
+        "lines": [
+          "تیری نگاہ سے دل سینوں میں کانپتے تھے",
+          "کھویا گیا ہے تیرا جذب قلندرانہ"
+        ]
+      },
+      {
+        "lines": [
+          "راز حرم سے شاید اقبال باخبر ہے",
+          "ہیں اس کی گفتگو کے انداز محرمانہ"
+        ]
+      }
+    ],
+    "verification": {
+      "source": "Iqbal Academy Pakistan Unicode HTML",
+      "checkedOn": "2026-07-21",
+      "note": "Promoted from the full-book Academy import for batch generation."
+    }
+  },
+  "annotations": {
+    "verseAnnotations": [
+      {
+        "verseIndex": 0,
+        "explanationUrdu": "اس شعر میں شاعر یہ سوال اٹھا رہے ہیں کہ کیا یہ کسی کا معجزہ ہے یا وقت کا بدلتا ہوا پہیہ ہے کہ ایشیا میں مغربی جادو یا اثر و رسوخ ختم ہو رہا ہے۔",
+        "englishTranslation": "Is it someone's miracle or the revolution of time! The Western spell has broken in Asia.",
+        "difficultWords": [
+          {
+            "term": "اعجاز",
+            "meaningUrdu": "معجزہ"
+          },
+          {
+            "term": "گردش زمانہ",
+            "meaningUrdu": "وقت کا بدلتا ہوا پہیہ"
+          },
+          {
+            "term": "سحر",
+            "meaningUrdu": "جادو"
+          },
+          {
+            "term": "فرنگیانہ",
+            "meaningUrdu": "مغربی"
+          }
+        ]
+      },
+      {
+        "verseIndex": 1,
+        "explanationUrdu": "شاعر کہتے ہیں کہ اپنا گھر بنانے کی کوشش سے انہیں یہ سمجھ آیا کہ جو لوگ حق کی بات کرتے ہیں، ان کے لیے ان کا اپنا گھر ہی مصیبت کا باعث بن سکتا ہے۔",
+        "englishTranslation": "From building a nest, I discovered this secret: for those who sing of truth, the nest itself is lightning.",
+        "difficultWords": [
+          {
+            "term": "تعمیر",
+            "meaningUrdu": "بنانا"
+          },
+          {
+            "term": "آشیاں",
+            "meaningUrdu": "گھر"
+          },
+          {
+            "term": "اہل نوا",
+            "meaningUrdu": "گانے والے یا حق بات کہنے والے"
+          },
+          {
+            "term": "بجلی",
+            "meaningUrdu": "آسمانی بجلی"
+          }
+        ]
+      },
+      {
+        "verseIndex": 2,
+        "explanationUrdu": "یہاں دو قسم کی غلامی کا موازنہ ہے۔ ایک خدا کی بندگی جو انسان کو بلندی دیتی ہے، اور دوسری دنیا کی بندگی جو انسان کو گداگر بنا دیتی ہے۔",
+        "englishTranslation": "This servitude is divinity, that servitude is beggary; either become a servant of God or a servant of the times!",
+        "difficultWords": [
+          {
+            "term": "بندگی",
+            "meaningUrdu": "غلامی یا عبادت"
+          },
+          {
+            "term": "خدائی",
+            "meaningUrdu": "خدا سے متعلق"
+          },
+          {
+            "term": "گدائی",
+            "meaningUrdu": "مانگنا"
+          }
+        ]
+      },
+      {
+        "verseIndex": 3,
+        "explanationUrdu": "شاعر انسان کو اپنی خودی کی حفاظت کرنے کا مشورہ دے رہے ہیں کیونکہ شاید وہ کسی مقدس مقام کی دہلیز بننے کے لائق ہے۔",
+        "englishTranslation": "Do not be heedless of your selfhood, guard your self; perhaps you too are the threshold of some sanctuary.",
+        "difficultWords": [
+          {
+            "term": "غافل",
+            "meaningUrdu": "بے خبر"
+          },
+          {
+            "term": "خودی",
+            "meaningUrdu": "ذات کا احساس"
+          },
+          {
+            "term": "پاسبانی",
+            "meaningUrdu": "حفاظت"
+          },
+          {
+            "term": "آستانہ",
+            "meaningUrdu": "دہلیز"
+          }
+        ]
+      },
+      {
+        "verseIndex": 4,
+        "explanationUrdu": "مسلمانوں کو مخاطب کر کے کہا جا رہا ہے کہ ان میں اب وہ دلکش گفتگو اور فاتحانہ کردار باقی نہیں رہا جو ان کی پہچان تھی۔",
+        "englishTranslation": "O heir to 'There is no god but God'! You no longer possess the charming speech and the conquering character.",
+        "difficultWords": [
+          {
+            "term": "وارث",
+            "meaningUrdu": "جانشین"
+          },
+          {
+            "term": "گفتار",
+            "meaningUrdu": "بات چیت"
+          },
+          {
+            "term": "دلبرانہ",
+            "meaningUrdu": "دلکش"
+          },
+          {
+            "term": "قاہرانہ",
+            "meaningUrdu": "غلبہ پانے والا"
+          }
+        ]
+      },
+      {
+        "verseIndex": 5,
+        "explanationUrdu": "شاعر افسوس کا اظہار کر رہے ہیں کہ مسلمانوں کی وہ رعب دار نگاہ اور قلندرانہ جذبہ اب ختم ہو چکا ہے جس سے دشمن خوفزدہ ہوتے تھے۔",
+        "englishTranslation": "Hearts used to tremble in chests at your gaze; your dervish-like passion has been lost.",
+        "difficultWords": [
+          {
+            "term": "نگاہ",
+            "meaningUrdu": "نظر"
+          },
+          {
+            "term": "کانپتے",
+            "meaningUrdu": "لرزنا"
+          },
+          {
+            "term": "جذب",
+            "meaningUrdu": "کیفیت یا جذبہ"
+          },
+          {
+            "term": "قلندرانہ",
+            "meaningUrdu": "درویشانہ"
+          }
+        ]
+      },
+      {
+        "verseIndex": 6,
+        "explanationUrdu": "آخری شعر میں اقبال اپنی شاعری کے بارے میں کہتے ہیں کہ شاید وہ حرم کے رازوں سے واقف ہیں، اسی لیے ان کی گفتگو میں ایک خاص گہرائی ہے۔",
+        "englishTranslation": "Perhaps Iqbal is aware of the secrets of the sanctuary; the style of his conversation is confidential.",
+        "difficultWords": [
+          {
+            "term": "راز",
+            "meaningUrdu": "بھید"
+          },
+          {
+            "term": "حرم",
+            "meaningUrdu": "مقدس مقام"
+          },
+          {
+            "term": "محرمانہ",
+            "meaningUrdu": "رازدارانہ"
+          }
+        ]
+      }
+    ],
+    "reflectionQuestion": "How does the poet contrast the concept of 'servitude to God' with 'servitude to the times' in the context of personal dignity?",
+    "takeaway": "The poem emphasizes the importance of self-respect (Khudi), the loss of historical spiritual vigor, and the necessity of aligning one's life with divine principles rather than worldly trends.",
+    "themes": [
+      "Khudi (Selfhood)",
+      "Spiritual decline",
+      "Anti-colonialism",
+      "Divine servitude",
+      "Historical consciousness"
+    ],
+    "historicalContext": {
+      "period": "Bal-e-Jibril (1935)",
+      "place": "Unknown",
+      "summaryUrdu": "یہ نظم بالِ جبریل کے دوسرے حصے میں شامل ہے جو علامہ اقبال کے پختہ فکری دور کی عکاس ہے۔",
+      "summaryEnglish": "This poem is part of the second section of Bal-e-Jibril, reflecting the mature intellectual period of Allama Iqbal.",
+      "confidence": "likely",
+      "sourceNote": "Context derived from the collection publication details provided in the metadata."
+    },
+    "editorialWarnings": [
+      "The interpretation of 'Western spell' (سحر فرنگیانہ) is a common historical reading but remains a subjective interpretation of the poet's intent.",
+      "The term 'Khudi' is a complex philosophical concept in Iqbal's work; the explanation provided is a simplified summary for educational purposes.",
+      "The historical context is based on the collection's publication date and does not specify the exact date of composition for this specific poem."
+    ]
+  }
+}

@@ -1,0 +1,249 @@
+{
+  "schemaVersion": 1,
+  "id": "bal-e-jibril-part02-18-یہ-دیر-کہن-کیا-ہے-انبار-خس",
+  "status": "draft",
+  "generatedAt": "2026-07-21T12:30:20.024Z",
+  "generator": {
+    "provider": "google-gemini-ai-studio",
+    "model": "gemini-3.1-flash-lite"
+  },
+  "usage": {
+    "source": "generateContent.usageMetadata",
+    "inputTokens": 851,
+    "cachedInputTokens": 0,
+    "outputTokens": 1629,
+    "thinkingTokens": 0,
+    "totalTokens": 2480
+  },
+  "cost": {
+    "currency": "USD",
+    "tier": "paid-standard",
+    "inputUsd": 0.00021275,
+    "uncachedInputUsd": 0.00021275,
+    "cachedInputUsd": 0,
+    "outputUsd": 0.0024435,
+    "totalUsd": 0.0026562499999999998,
+    "rates": {
+      "inputPerMillionTokens": 0.25,
+      "cachedInputPerMillionTokens": 0.025,
+      "outputPerMillionTokens": 1.5,
+      "outputIncludesThinking": true
+    },
+    "pricingCheckedOn": "2026-06-25",
+    "pricingSourceUrl": "https://ai.google.dev/gemini-api/docs/pricing"
+  },
+  "source": {
+    "id": "bal-e-jibril-part02-18-یہ-دیر-کہن-کیا-ہے-انبار-خس",
+    "title": "یہ دیر کہن کیا ہے، انبار خس و خاشاک",
+    "sourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part02/18.htm",
+    "legacySourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part02/18.htm",
+    "sequence": 34,
+    "section": {
+      "key": "part02",
+      "kind": "ghazal",
+      "collection": "بالِ جبریل · حصہ دوم"
+    },
+    "collection": "بالِ جبریل · حصہ دوم",
+    "sourceChecked": true,
+    "importStatus": "reviewed_against_iqbal_academy_html",
+    "reviewNotes": [
+      "Promoted from full-book Academy import for batch generation.",
+      "Generated explanation, translation, context, and word meanings still require editorial review before public use."
+    ],
+    "verses": [
+      {
+        "lines": [
+          "یہ دیر کہن کیا ہے، انبار خس و خاشاک",
+          "مشکل ہے گزر اس میں بے نالہ آتش ناک"
+        ]
+      },
+      {
+        "lines": [
+          "نخچیر محبت کا قصہ نہیں طولانی",
+          "لطف خلش پیکاں، آسودگی فتراک"
+        ]
+      },
+      {
+        "lines": [
+          "کھویا گیا جو مطلب ہفتاد و دو ملت میں",
+          "سمجھے گا نہ تو جب تک بے رنگ نہ ہو ادراک"
+        ]
+      },
+      {
+        "lines": [
+          "اک شرع مسلمانی، اک جذب مسلمانی",
+          "ہے جذب مسلمانی سر فلک الافلاک"
+        ]
+      },
+      {
+        "lines": [
+          "اے رہرو فرزانہ، بے جذب مسلمانی",
+          "نے راہ عمل پیدا نے شاخ یقیں نم ناک"
+        ]
+      },
+      {
+        "lines": [
+          "رمزیں ہیں محبت کی گستاخی و بے باکی",
+          "ہر شوق نہیں گستاخ، ہر جذب نہیں بے باک"
+        ]
+      },
+      {
+        "lines": [
+          "فارغ تو نہ بیٹھے گا محشر میں جنوں میرا",
+          "یا اپنا گریباں چاک یا دامن یزداں چاک!"
+        ]
+      }
+    ],
+    "verification": {
+      "source": "Iqbal Academy Pakistan Unicode HTML",
+      "checkedOn": "2026-07-21",
+      "note": "Promoted from the full-book Academy import for batch generation."
+    }
+  },
+  "annotations": {
+    "verseAnnotations": [
+      {
+        "verseIndex": 0,
+        "explanationUrdu": "شاعر اس دنیا کو ایک پرانی عمارت اور خس و خاشاک کے ڈھیر سے تشبیہ دے رہا ہے۔ یہاں سے گزرنے کے لیے سوز و گداز اور تڑپ کی ضرورت پر زور دیا گیا ہے۔",
+        "englishTranslation": "What is this ancient temple but a heap of straw and rubbish? It is difficult to pass through it without a fiery lament.",
+        "difficultWords": [
+          {
+            "term": "دیر کہن",
+            "meaningUrdu": "پرانا مندر یا قدیم دنیا"
+          },
+          {
+            "term": "انبار خس و خاشاک",
+            "meaningUrdu": "تنکوں اور کوڑے کرکٹ کا ڈھیر"
+          },
+          {
+            "term": "نالہ آتش ناک",
+            "meaningUrdu": "آگ برساتی فریاد"
+          }
+        ]
+      },
+      {
+        "verseIndex": 1,
+        "explanationUrdu": "محبت کے شکار ہونے کی کیفیت کو بیان کیا گیا ہے۔ یہاں تیر کی چبھن میں لذت اور شکار کے بندھن میں سکون کی کیفیت کا ذکر ہے۔",
+        "englishTranslation": "The tale of the prey of love is not long; there is pleasure in the prick of the arrow and comfort in the hunting-net.",
+        "difficultWords": [
+          {
+            "term": "نخچیر",
+            "meaningUrdu": "شکار"
+          },
+          {
+            "term": "خلش پیکاں",
+            "meaningUrdu": "تیر کی نوک کی چبھن"
+          },
+          {
+            "term": "فتراک",
+            "meaningUrdu": "شکار باندھنے کی رسی"
+          }
+        ]
+      },
+      {
+        "verseIndex": 2,
+        "explanationUrdu": "مختلف فرقوں اور گروہوں میں بٹ جانے کے بعد اصل مقصد کھو گیا ہے۔ شاعر کا خیال ہے کہ جب تک ادراک رنگ و بو کی قید سے آزاد نہ ہو، حقیقت سمجھ نہیں آتی۔",
+        "englishTranslation": "That which was lost in the seventy-two sects, you will not understand until your perception becomes colorless.",
+        "difficultWords": [
+          {
+            "term": "ہفتاد و دو ملت",
+            "meaningUrdu": "بہتر فرقے"
+          },
+          {
+            "term": "ادراک",
+            "meaningUrdu": "سمجھ بوجھ"
+          }
+        ]
+      },
+      {
+        "verseIndex": 3,
+        "explanationUrdu": "مسلمانی کی ظاہری شریعت اور باطنی جذب میں فرق کیا گیا ہے۔ جذبِ مسلمانی کو بلندیوں پر فائز قرار دیا گیا ہے۔",
+        "englishTranslation": "One is the law of Islam, the other is the passion of Islam; the passion of Islam is at the height of the celestial spheres.",
+        "difficultWords": [
+          {
+            "term": "شرع",
+            "meaningUrdu": "قانون یا شریعت"
+          },
+          {
+            "term": "جذب",
+            "meaningUrdu": "کشش یا روحانی تڑپ"
+          },
+          {
+            "term": "فلک الافلاک",
+            "meaningUrdu": "آسمانوں کا آسمان"
+          }
+        ]
+      },
+      {
+        "verseIndex": 4,
+        "explanationUrdu": "عقل مند مسافر کو مخاطب کر کے کہا گیا ہے کہ جذب کے بغیر نہ تو عمل کی راہ ملتی ہے اور نہ ہی یقین کی شاخ ہری ہوتی ہے۔",
+        "englishTranslation": "O wise traveler, without the passion of Islam, there is neither a path of action found nor is the branch of faith moist.",
+        "difficultWords": [
+          {
+            "term": "رہرو فرزانہ",
+            "meaningUrdu": "عقل مند مسافر"
+          },
+          {
+            "term": "نم ناک",
+            "meaningUrdu": "تر یا ہری بھری"
+          }
+        ]
+      },
+      {
+        "verseIndex": 5,
+        "explanationUrdu": "محبت کے آداب میں گستاخی اور بے باکی کو ایک خاص مقام حاصل ہے۔ ہر شوق یا جذب اس مقام تک نہیں پہنچتا۔",
+        "englishTranslation": "The secrets of love are audacity and boldness; not every longing is audacious, not every passion is bold.",
+        "difficultWords": [
+          {
+            "term": "رمزیں",
+            "meaningUrdu": "اشارے یا بھید"
+          },
+          {
+            "term": "گستاخی",
+            "meaningUrdu": "بے ادبی یا بے باکی"
+          }
+        ]
+      },
+      {
+        "verseIndex": 6,
+        "explanationUrdu": "شاعر اپنے جنون کی شدت کا اظہار کر رہا ہے کہ محشر میں بھی وہ خاموش نہیں بیٹھے گا، یا تو خود کو چاک کرے گا یا خدا کے دامن سے انصاف طلب کرے گا۔",
+        "englishTranslation": "My madness will not sit idle in the Resurrection; either my own collar will be torn, or the robe of the Divine will be torn!",
+        "difficultWords": [
+          {
+            "term": "جنوں",
+            "meaningUrdu": "دیوانگی"
+          },
+          {
+            "term": "گریباں چاک",
+            "meaningUrdu": "گریبان پھٹا ہوا"
+          },
+          {
+            "term": "یزداں",
+            "meaningUrdu": "خدا"
+          }
+        ]
+      }
+    ],
+    "reflectionQuestion": "How does the poet differentiate between the formal practice of religion and the internal passion of faith?",
+    "takeaway": "The poem emphasizes that true spiritual progress requires a deep, fiery passion that transcends mere formal adherence to rules or sectarian divisions.",
+    "themes": [
+      "Love and Passion",
+      "Spiritual Awakening",
+      "Critique of Formalism",
+      "The Nature of Faith"
+    ],
+    "historicalContext": {
+      "period": "1935 (Publication of Bal-e-Jibril)",
+      "place": "Unknown",
+      "summaryUrdu": "یہ نظم بالِ جبریل کے دوسرے حصے میں شامل ہے۔ بالِ جبریل علامہ اقبال کی اردو شاعری کا اہم مجموعہ ہے جو 1935 میں شائع ہوا۔",
+      "summaryEnglish": "This poem is part of the second section of Bal-e-Jibril, a significant collection of Allama Iqbal's Urdu poetry published in 1935.",
+      "confidence": "likely",
+      "sourceNote": "Context derived from the collection publication metadata provided."
+    },
+    "editorialWarnings": [
+      "The interpretation of 'seventy-two sects' is a common theological reference but may be subject to varying sectarian interpretations.",
+      "The final verse contains bold imagery regarding the Divine which requires careful theological contextualization.",
+      "The poem-specific writing date and location are not explicitly provided in the source metadata."
+    ]
+  }
+}

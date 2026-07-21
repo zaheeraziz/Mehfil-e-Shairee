@@ -1,0 +1,237 @@
+{
+  "schemaVersion": 1,
+  "id": "bal-e-jibril-part02-22-یہ-پیام-دے-گئی-ہے-مجھے-باد",
+  "status": "draft",
+  "generatedAt": "2026-07-21T12:30:53.071Z",
+  "generator": {
+    "provider": "google-gemini-ai-studio",
+    "model": "gemini-3.1-flash-lite"
+  },
+  "usage": {
+    "source": "generateContent.usageMetadata",
+    "inputTokens": 858,
+    "cachedInputTokens": 0,
+    "outputTokens": 1546,
+    "thinkingTokens": 0,
+    "totalTokens": 2404
+  },
+  "cost": {
+    "currency": "USD",
+    "tier": "paid-standard",
+    "inputUsd": 0.0002145,
+    "uncachedInputUsd": 0.0002145,
+    "cachedInputUsd": 0,
+    "outputUsd": 0.002319,
+    "totalUsd": 0.0025334999999999997,
+    "rates": {
+      "inputPerMillionTokens": 0.25,
+      "cachedInputPerMillionTokens": 0.025,
+      "outputPerMillionTokens": 1.5,
+      "outputIncludesThinking": true
+    },
+    "pricingCheckedOn": "2026-06-25",
+    "pricingSourceUrl": "https://ai.google.dev/gemini-api/docs/pricing"
+  },
+  "source": {
+    "id": "bal-e-jibril-part02-22-یہ-پیام-دے-گئی-ہے-مجھے-باد",
+    "title": "یہ پیام دے گئی ہے مجھے باد صبح گاہی",
+    "sourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part02/22.htm",
+    "legacySourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part02/22.htm",
+    "sequence": 38,
+    "section": {
+      "key": "part02",
+      "kind": "ghazal",
+      "collection": "بالِ جبریل · حصہ دوم"
+    },
+    "collection": "بالِ جبریل · حصہ دوم",
+    "sourceChecked": true,
+    "importStatus": "reviewed_against_iqbal_academy_html",
+    "reviewNotes": [
+      "Promoted from full-book Academy import for batch generation.",
+      "Generated explanation, translation, context, and word meanings still require editorial review before public use."
+    ],
+    "verses": [
+      {
+        "lines": [
+          "یہ پیام دے گئی ہے مجھے باد صبح گاہی",
+          "کہ خودی کے عارفوں کا ہے مقام پادشاہی"
+        ]
+      },
+      {
+        "lines": [
+          "تری زندگی اسی سے، تری آبرو اسی سے",
+          "جو رہی خودی تو شاہی، نہ رہی تو روسیاہی"
+        ]
+      },
+      {
+        "lines": [
+          "نہ دیا نشان منزل مجھے اے حکیم تو نے",
+          "مجھے کیا گلہ ہو تجھ سے، تو نہ رہ نشیں نہ راہی"
+        ]
+      },
+      {
+        "lines": [
+          "مرے حلقہ سخن میں ابھی زیر تربیت ہیں",
+          "وہ گدا کہ جانتے ہیں رہ و رسم کجکلاہی"
+        ]
+      },
+      {
+        "lines": [
+          "یہ معاملے ہیں نازک، جو تری رضا ہو تو کر",
+          "کہ مجھے تو خوش نہ آیا یہ طریق خانقاہی"
+        ]
+      },
+      {
+        "lines": [
+          "تو ہما کا ہے شکاری، ابھی ابتدا ہے تیری",
+          "نہیں مصلحت سے خالی یہ جہان مرغ و ماہی"
+        ]
+      },
+      {
+        "lines": [
+          "تو عرب ہو یا عجم ہو، ترا لا الہ الا",
+          "لغت غریب، جب تک ترا دل نہ دے گواہی"
+        ]
+      }
+    ],
+    "verification": {
+      "source": "Iqbal Academy Pakistan Unicode HTML",
+      "checkedOn": "2026-07-21",
+      "note": "Promoted from the full-book Academy import for batch generation."
+    }
+  },
+  "annotations": {
+    "verseAnnotations": [
+      {
+        "verseIndex": 0,
+        "explanationUrdu": "شاعر کہتا ہے کہ صبح کی ہوا ایک پیغام لائی ہے کہ جو لوگ اپنی خودی کو پہچان لیتے ہیں، وہ بادشاہوں جیسا مقام رکھتے ہیں۔",
+        "englishTranslation": "The morning breeze has brought me this message: that the station of those who know the self is that of kingship.",
+        "difficultWords": [
+          {
+            "term": "باد صبح گاہی",
+            "meaningUrdu": "صبح کے وقت چلنے والی ہوا"
+          },
+          {
+            "term": "عارفوں",
+            "meaningUrdu": "پہچاننے والے، جاننے والے"
+          }
+        ]
+      },
+      {
+        "verseIndex": 1,
+        "explanationUrdu": "خودی ہی زندگی کی اصل ہے اور اسی سے عزت قائم رہتی ہے۔ اگر خودی باقی رہے تو انسان بادشاہ ہے، ورنہ ذلت مقدر ہے۔",
+        "englishTranslation": "Your life is from it, your honor is from it; if the self remains, it is kingship, if it remains not, it is disgrace.",
+        "difficultWords": [
+          {
+            "term": "آبرو",
+            "meaningUrdu": "عزت"
+          },
+          {
+            "term": "روسیاہی",
+            "meaningUrdu": "ذلت، شرمندگی"
+          }
+        ]
+      },
+      {
+        "verseIndex": 2,
+        "explanationUrdu": "شاعر حکیم سے مخاطب ہے کہ اس نے منزل کا پتہ نہیں دیا، اور اس سے کیا شکایت کی جائے جو خود نہ تو منزل پر ہے اور نہ ہی مسافر ہے۔",
+        "englishTranslation": "You did not give me the sign of the destination, O wise one; what complaint can I have against you, you are neither a dweller of the path nor a traveler.",
+        "difficultWords": [
+          {
+            "term": "حکیم",
+            "meaningUrdu": "دانشمند، فلسفی"
+          },
+          {
+            "term": "رہ نشیں",
+            "meaningUrdu": "راستے پر بیٹھنے والا"
+          }
+        ]
+      },
+      {
+        "verseIndex": 3,
+        "explanationUrdu": "شاعر کہتا ہے کہ میرے حلقے میں ایسے لوگ تربیت پا رہے ہیں جو بظاہر فقیر ہیں لیکن بادشاہانہ انداز اور شان و شوکت سے واقف ہیں۔",
+        "englishTranslation": "In my circle of speech, there are still under training those beggars who know the ways and manners of kingship.",
+        "difficultWords": [
+          {
+            "term": "حلقہ سخن",
+            "meaningUrdu": "گفتگو کا دائرہ"
+          },
+          {
+            "term": "گدا",
+            "meaningUrdu": "فقیر"
+          },
+          {
+            "term": "کجکلاہی",
+            "meaningUrdu": "ٹیڑھی ٹوپی پہننا، بادشاہانہ انداز"
+          }
+        ]
+      },
+      {
+        "verseIndex": 4,
+        "explanationUrdu": "یہ معاملات بہت نازک ہیں، اگر تمہاری مرضی ہو تو کرو، کیونکہ مجھے خانقاہی طریقہ پسند نہیں آیا۔",
+        "englishTranslation": "These are delicate matters, if it be your will then do it; for the way of the monastery did not please me.",
+        "difficultWords": [
+          {
+            "term": "معاملے",
+            "meaningUrdu": "معاملات"
+          },
+          {
+            "term": "طریق خانقاہی",
+            "meaningUrdu": "صوفیانہ گوشہ نشینی کا طریقہ"
+          }
+        ]
+      },
+      {
+        "verseIndex": 5,
+        "explanationUrdu": "تم ابھی ابتدا میں ہو اور ہما جیسے بڑے شکار کے پیچھے ہو، یہ دنیا چھوٹی چیزوں (مرغ و ماہی) سے بھری ہے، اس میں حکمت عملی ضروری ہے۔",
+        "englishTranslation": "You are a hunter of the Huma, your beginning is still early; this world of birds and fish is not devoid of expediency.",
+        "difficultWords": [
+          {
+            "term": "ہما",
+            "meaningUrdu": "ایک افسانوی پرندہ جس کا سایہ بادشاہی کی علامت سمجھا جاتا ہے"
+          },
+          {
+            "term": "مصلحت",
+            "meaningUrdu": "حکمت عملی"
+          }
+        ]
+      },
+      {
+        "verseIndex": 6,
+        "explanationUrdu": "چاہے عرب ہو یا عجم، کلمہ توحید تب تک محض الفاظ ہیں جب تک دل اس کی گواہی نہ دے۔",
+        "englishTranslation": "Whether you are Arab or Ajam, your 'La Ilaha Illallah' is a strange vocabulary, as long as your heart does not bear witness.",
+        "difficultWords": [
+          {
+            "term": "عجم",
+            "meaningUrdu": "غیر عرب"
+          },
+          {
+            "term": "لغت",
+            "meaningUrdu": "الفاظ، زبان"
+          }
+        ]
+      }
+    ],
+    "reflectionQuestion": "How does the poet distinguish between the external appearance of a beggar and the internal state of 'Kajkulahi' (kingship)?",
+    "takeaway": "True power and identity are rooted in the 'Khudi' (self), which transcends external labels and requires internal conviction rather than mere verbal repetition.",
+    "themes": [
+      "Khudi",
+      "Self-realization",
+      "Spiritual authenticity",
+      "Critique of traditionalism"
+    ],
+    "historicalContext": {
+      "period": "1935 (Publication of Bal-e-Jibril)",
+      "place": "Unknown",
+      "summaryUrdu": "یہ نظم بالِ جبریل کے دوسرے حصے میں شامل ہے جو علامہ اقبال کی شاعری کا اہم مجموعہ ہے۔",
+      "summaryEnglish": "This poem is part of the second section of Bal-e-Jibril, a significant collection of Allama Iqbal's poetry.",
+      "confidence": "likely",
+      "sourceNote": "Context derived from the collection publication details provided in the metadata."
+    },
+    "editorialWarnings": [
+      "The interpretation of 'Huma' and 'Murgh-o-Mahi' is metaphorical and subject to varying literary analyses.",
+      "The term 'Hakim' is used in a general sense and does not necessarily refer to a specific historical philosopher.",
+      "The distinction between 'Khanqahi' and 'Kajkulahi' reflects the poet's personal philosophical stance rather than a universally accepted religious doctrine."
+    ]
+  }
+}

@@ -1,0 +1,305 @@
+{
+  "schemaVersion": 1,
+  "id": "bal-e-jibril-part02-31-ہر-چیز-ہے-محو-خود-نمائی",
+  "status": "draft",
+  "generatedAt": "2026-07-21T12:32:07.321Z",
+  "generator": {
+    "provider": "google-gemini-ai-studio",
+    "model": "gemini-3.1-flash-lite"
+  },
+  "usage": {
+    "source": "generateContent.usageMetadata",
+    "inputTokens": 804,
+    "cachedInputTokens": 0,
+    "outputTokens": 1898,
+    "thinkingTokens": 0,
+    "totalTokens": 2702
+  },
+  "cost": {
+    "currency": "USD",
+    "tier": "paid-standard",
+    "inputUsd": 0.000201,
+    "uncachedInputUsd": 0.000201,
+    "cachedInputUsd": 0,
+    "outputUsd": 0.0028469999999999997,
+    "totalUsd": 0.0030479999999999995,
+    "rates": {
+      "inputPerMillionTokens": 0.25,
+      "cachedInputPerMillionTokens": 0.025,
+      "outputPerMillionTokens": 1.5,
+      "outputIncludesThinking": true
+    },
+    "pricingCheckedOn": "2026-06-25",
+    "pricingSourceUrl": "https://ai.google.dev/gemini-api/docs/pricing"
+  },
+  "source": {
+    "id": "bal-e-jibril-part02-31-ہر-چیز-ہے-محو-خود-نمائی",
+    "title": "ہر چیز ہے محو خود نمائی .",
+    "sourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part02/31.htm",
+    "legacySourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part02/31.htm",
+    "sequence": 47,
+    "section": {
+      "key": "part02",
+      "kind": "ghazal",
+      "collection": "بالِ جبریل · حصہ دوم"
+    },
+    "collection": "بالِ جبریل · حصہ دوم",
+    "sourceChecked": true,
+    "importStatus": "reviewed_against_iqbal_academy_html",
+    "reviewNotes": [
+      "Promoted from full-book Academy import for batch generation.",
+      "Generated explanation, translation, context, and word meanings still require editorial review before public use."
+    ],
+    "verses": [
+      {
+        "lines": [
+          "ہر چیز ہے محو خود نمائی",
+          "ہر ذرہ شہید کبریائی"
+        ]
+      },
+      {
+        "lines": [
+          "بے ذوق نمود زندگی، موت",
+          "تعمیر خودی میں ہے خدائی"
+        ]
+      },
+      {
+        "lines": [
+          "رائی زور خودی سے پربت",
+          "پربت ضعف خودی سے رائی"
+        ]
+      },
+      {
+        "lines": [
+          "تارے آوارہ و کم آمیز",
+          "تقدیر وجود ہے جدائی"
+        ]
+      },
+      {
+        "lines": [
+          "یہ پچھلے پہر کا زرد رو چاند",
+          "بے راز و نیاز آشنائی"
+        ]
+      },
+      {
+        "lines": [
+          "تیری قندیل ہے ترا دل",
+          "تو آپ ہے اپنی روشنائی"
+        ]
+      },
+      {
+        "lines": [
+          "اک تو ہے کہ حق ہے اس جہاں میں",
+          "باقی ہے نمود سیمیائی"
+        ]
+      },
+      {
+        "lines": [
+          "ہیں عقدہ کشا یہ خار صحرا",
+          "کم کر گلہ برہنہ پائی"
+        ]
+      }
+    ],
+    "verification": {
+      "source": "Iqbal Academy Pakistan Unicode HTML",
+      "checkedOn": "2026-07-21",
+      "note": "Promoted from the full-book Academy import for batch generation."
+    }
+  },
+  "annotations": {
+    "verseAnnotations": [
+      {
+        "verseIndex": 0,
+        "explanationUrdu": "اس شعر میں شاعر کائنات کی ہر شے کے اپنے وجود کے اظہار میں مصروف ہونے کی طرف اشارہ کر رہے ہیں۔ ایسا لگتا ہے کہ ہر ذرہ اپنی عظمت اور شان دکھانے کی کوشش میں ہے۔",
+        "englishTranslation": "Everything is absorbed in self-display; every particle is a martyr to grandeur.",
+        "difficultWords": [
+          {
+            "term": "محو",
+            "meaningUrdu": "مشغول"
+          },
+          {
+            "term": "خود نمائی",
+            "meaningUrdu": "اپنے آپ کو دکھانا"
+          },
+          {
+            "term": "ذرہ",
+            "meaningUrdu": "چھوٹا سا ٹکڑا"
+          },
+          {
+            "term": "شہید",
+            "meaningUrdu": "قربان ہونے والا"
+          },
+          {
+            "term": "کبریائی",
+            "meaningUrdu": "بڑائی"
+          }
+        ]
+      },
+      {
+        "verseIndex": 1,
+        "explanationUrdu": "شاعر کے نزدیک زندگی کا مقصد اپنے آپ کو ظاہر کرنا ہے، اور اگر کوئی اس سے محروم ہے تو وہ موت کے مترادف ہے۔ خودی کی تعمیر میں ہی خدائی صفات کا عکس نظر آتا ہے۔",
+        "englishTranslation": "Life without the desire for manifestation is death; there is divinity in the construction of the self.",
+        "difficultWords": [
+          {
+            "term": "بے ذوق",
+            "meaningUrdu": "شوق سے خالی"
+          },
+          {
+            "term": "نمود",
+            "meaningUrdu": "ظاہر ہونا"
+          },
+          {
+            "term": "تعمیر",
+            "meaningUrdu": "بنانا"
+          },
+          {
+            "term": "خودی",
+            "meaningUrdu": "اپنی ذات کا احساس"
+          }
+        ]
+      },
+      {
+        "verseIndex": 2,
+        "explanationUrdu": "یہاں خودی کی طاقت کو بیان کیا گیا ہے کہ انسان اپنی ہمت سے معمولی چیز کو پہاڑ بنا سکتا ہے اور کمزوری کی صورت میں پہاڑ بھی رائی کے برابر ہو جاتا ہے۔",
+        "englishTranslation": "A mustard seed becomes a mountain through the strength of self; a mountain becomes a mustard seed through the weakness of self.",
+        "difficultWords": [
+          {
+            "term": "رائی",
+            "meaningUrdu": "سرصوں کا دانہ"
+          },
+          {
+            "term": "پربت",
+            "meaningUrdu": "پہاڑ"
+          },
+          {
+            "term": "ضعف",
+            "meaningUrdu": "کمزوری"
+          }
+        ]
+      },
+      {
+        "verseIndex": 3,
+        "explanationUrdu": "ستاروں کی مثال دے کر کائنات میں تنہائی اور جدائی کے پہلو کو اجاگر کیا گیا ہے، جیسے ہر وجود اپنی تقدیر میں تنہا ہے۔",
+        "englishTranslation": "The stars are wandering and unsociable; separation is the destiny of existence.",
+        "difficultWords": [
+          {
+            "term": "آوارہ",
+            "meaningUrdu": "بھٹکنے والا"
+          },
+          {
+            "term": "کم آمیز",
+            "meaningUrdu": "ملنے جلنے سے گریزاں"
+          },
+          {
+            "term": "تقدیر",
+            "meaningUrdu": "قسمت"
+          },
+          {
+            "term": "جدائی",
+            "meaningUrdu": "الگ ہونا"
+          }
+        ]
+      },
+      {
+        "verseIndex": 4,
+        "explanationUrdu": "چاند کی زردی اور اس کی خاموشی کو تنہائی اور کسی راز کے نہ ہونے سے تعبیر کیا گیا ہے۔",
+        "englishTranslation": "This pale moon of the late night is without secrets and without intimacy.",
+        "difficultWords": [
+          {
+            "term": "پچھلے پہر",
+            "meaningUrdu": "رات کا آخری حصہ"
+          },
+          {
+            "term": "زرد رو",
+            "meaningUrdu": "پیلے چہرے والا"
+          },
+          {
+            "term": "راز",
+            "meaningUrdu": "بھید"
+          },
+          {
+            "term": "آشنائی",
+            "meaningUrdu": "جان پہچان"
+          }
+        ]
+      },
+      {
+        "verseIndex": 5,
+        "explanationUrdu": "انسان کو اپنی روشنی کا ذریعہ خود بننے کی تلقین کی گئی ہے، یعنی انسان کا دل ہی اس کی اصل رہنمائی ہے۔",
+        "englishTranslation": "Your heart is your lamp; you are your own light.",
+        "difficultWords": [
+          {
+            "term": "قندیل",
+            "meaningUrdu": "چراغ"
+          },
+          {
+            "term": "روشنائی",
+            "meaningUrdu": "روشنی"
+          }
+        ]
+      },
+      {
+        "verseIndex": 6,
+        "explanationUrdu": "اس دنیا میں صرف خدا کی ذات ہی حقیقی ہے، باقی سب کچھ ایک دھوکا یا سراب کی طرح ہے۔",
+        "englishTranslation": "Only You are the Truth in this world; the rest is the appearance of a mirage.",
+        "difficultWords": [
+          {
+            "term": "حق",
+            "meaningUrdu": "سچ"
+          },
+          {
+            "term": "نمود",
+            "meaningUrdu": "ظاہری شکل"
+          },
+          {
+            "term": "سیمیائی",
+            "meaningUrdu": "جادوئی یا سراب جیسا"
+          }
+        ]
+      },
+      {
+        "verseIndex": 7,
+        "explanationUrdu": "صحرا کے کانٹوں کو مشکلات کی علامت کے طور پر پیش کیا گیا ہے، اور انسان کو مشورہ دیا گیا ہے کہ وہ اپنی تکالیف پر شکایت کم کرے۔",
+        "englishTranslation": "These desert thorns are solvers of knots; reduce your complaint about walking barefoot.",
+        "difficultWords": [
+          {
+            "term": "عقدہ کشا",
+            "meaningUrdu": "مشکل حل کرنے والا"
+          },
+          {
+            "term": "خار",
+            "meaningUrdu": "کانٹا"
+          },
+          {
+            "term": "گلہ",
+            "meaningUrdu": "شکایت"
+          },
+          {
+            "term": "برہنہ پائی",
+            "meaningUrdu": "ننگے پاؤں چلنا"
+          }
+        ]
+      }
+    ],
+    "reflectionQuestion": "How does the poet's emphasis on 'self-display' (khud-numai) reconcile with the idea of finding divinity within oneself?",
+    "takeaway": "The poem suggests that the strength of the self (khudi) is the defining factor in one's existence, transforming the mundane into the significant.",
+    "themes": [
+      "Khudi (Selfhood)",
+      "Existence",
+      "Divinity",
+      "Solitude"
+    ],
+    "historicalContext": {
+      "period": "Unknown",
+      "place": "Unknown",
+      "summaryUrdu": "یہ نظم بالِ جبریل کے حصہ دوم میں شامل ہے۔ اس کے لکھنے کے وقت اور مقام کے بارے میں کوئی حتمی معلومات دستیاب نہیں ہیں۔",
+      "summaryEnglish": "This poem is included in the second part of Bal-e-Jibril. No specific information regarding the time or place of its composition is available.",
+      "confidence": "likely",
+      "sourceNote": "Context is derived from the collection-level metadata provided by Iqbal Academy Pakistan."
+    },
+    "editorialWarnings": [
+      "The interpretation of 'khudi' as a philosophical concept is based on general Iqbalian studies and may not be explicitly defined within the text of this specific poem.",
+      "The historical context is limited to the collection publication and does not provide a specific date or location for the poem's composition."
+    ]
+  }
+}

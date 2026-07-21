@@ -37,7 +37,7 @@ The default schedule is around 7:00 AM in `America/Chicago`. Apps Script time tr
 - `removeWeeklyDigest`: stops the weekly digest schedule.
 - `resetDeliveryProgress`: allows the poem library to be sent again.
 
-The current approved queue contains 17 poems. Once all are delivered, the script deliberately sends no further poems until another reviewed poem is added; it will send the owner a queue-empty status report instead of repeating poems accidentally.
+The current approved queue contains 51 poems. Once all are delivered, the script deliberately sends no further poems until another reviewed poem is added; it will send the owner a queue-empty status report instead of repeating poems accidentally.
 
 ## Observability
 
@@ -62,9 +62,11 @@ Daily status reports now include low-queue warnings when 7 or fewer approved
 readings remain. If a delivery fails, the script writes a failed row in
 `Delivery Log` and attempts an owner-only failure alert.
 
-Run `setupReadingQueueSheet` after updating `Readings.gs` to seed or refresh the
-Drive queue. After that, daily delivery reads from the `Reading Queue` tab first
-and falls back to `Readings.gs` only if the queue tab is missing or empty.
+Daily delivery calls `ensureReadingQueueSheetCurrent_()` before sending, so
+new readings pushed to `Readings.gs` are automatically appended to the
+Drive-backed `Reading Queue`. After that, daily delivery reads from the
+`Reading Queue` tab first and falls back to `Readings.gs` only if the queue tab
+is missing or empty.
 
 Weekly digest support is available through `sendWeeklyDigest`. Run
 `setupWeeklyDigest` only when you want a separate weekly scheduled digest in

@@ -1,6 +1,6 @@
 # Poetry-App Context
 
-Last updated: 2026-07-05
+Last updated: 2026-07-21
 
 ## Project
 
@@ -20,14 +20,15 @@ This is the Iqbal / Mehfil-e-Shairee daily poem delivery project. Do not confuse
 - The live Apps Script project is `Roz-e-Iqbal Delivery`.
 - The local repo is linked to Apps Script through `.clasp.json`.
 - `gmail-delivery/Code.gs`, `gmail-delivery/Readings.gs`, and `gmail-delivery/appsscript.json` were pushed successfully with `clasp`.
-- Current approved delivery queue: 34 readings.
+- Current approved delivery queue: 51 readings.
 - Full Bal-e-Jibril import: 179 entries.
-- Remaining after current queue: 145 entries.
+- Remaining after current queue: 128 entries.
 
 ## Recent Commits
 
 - `d559ac8 Add next ordered Bal-e-Jibril delivery batch`
 - `809d3d1 Add Apps Script deployment link and queue auto-sync`
+- `1e08a7d Add AI Studio fallback for Vertex Gemini`
 
 ## Important Delivery Detail
 
@@ -70,11 +71,11 @@ npm run tokens
 
 ## Latest Batch
 
-The latest batch added sequences 18-34 from Bal-e-Jibril part 02.
+The latest batch added sequences 35-51 from Bal-e-Jibril part 02.
 
 Source sequence was preserved. The user explicitly wants poems delivered in book order because the order reflects topic/time/context of Iqbal's writing.
 
-Two import repairs were needed:
+Earlier import repairs were needed:
 
 - part02-01: moved Persian epigraph out of poem lines, removed footnote/separator artifacts, restored final line.
 - part02-13: removed duplicated title line and restored final line from the official Iqbal Academy page.
@@ -89,31 +90,31 @@ Validator improvements:
 
 ## Current Queue Boundary
 
-Sequence 17:
+Sequence 34:
 
 ```text
-یارب! یہ جہان گزراں خوب ہے لیکن
+یورپ میں لکھے گئے ( زمستانی ہوا میں گرچہ تھی شمشیر کی تیزی )
 ```
 
-Sequence 18:
+Sequence 35:
 
 ```text
-ا علےحضرت شہید امیرالمومنین نادر شاہ غازی رحمتہ اللہ علیہ کے لطف و کرم سے نومبر1933ء میں مصنف کو حکیم سنائی غزنوی رحمتہاللہ علیہ کے مزار مقدس کی زیارت نصیب ہوئی ...
+یہ دیر کہن کیا ہے، انبار خس و خاشاک
 ```
 
-Sequence 19:
+Sequence 51:
 
 ```text
-یہ کون غزل خواں ہے پرسوز و نشاط انگیز
+جب عشق سکھاتا ہے آداب خود آگاہی
 ```
 
 ## Remaining Book Count
 
-Remaining entries after the 34-reading queue: 145.
+Remaining entries after the 51-reading queue: 128.
 
 Breakdown:
 
-- `part02`: 43
+- `part02`: 26
 - `part03`: 1
 - `part04`: 39
 - `part05`: 1
@@ -124,7 +125,7 @@ Breakdown:
 Next remaining entry after the current queue:
 
 ```text
-یہ دیر کہن کیا ہے، انبار خس و خاشاک
+مجھے آہ و فغان نیم شب کا پھر پیام آیا
 ```
 
 ## Operational Notes
@@ -170,4 +171,3 @@ gmail-delivery/appsscript.json
 gmail-delivery/Code.gs
 gmail-delivery/Readings.gs
 ```
-

@@ -1,0 +1,256 @@
+{
+  "schemaVersion": 1,
+  "id": "bal-e-jibril-part02-25-نگاہ-فقر-میں-شان-سکندری-کیا-ہے",
+  "status": "draft",
+  "generatedAt": "2026-07-21T12:31:28.325Z",
+  "generator": {
+    "provider": "google-gemini-ai-studio",
+    "model": "gemini-3.1-flash-lite"
+  },
+  "usage": {
+    "source": "generateContent.usageMetadata",
+    "inputTokens": 844,
+    "cachedInputTokens": 0,
+    "outputTokens": 1648,
+    "thinkingTokens": 0,
+    "totalTokens": 2492
+  },
+  "cost": {
+    "currency": "USD",
+    "tier": "paid-standard",
+    "inputUsd": 0.000211,
+    "uncachedInputUsd": 0.000211,
+    "cachedInputUsd": 0,
+    "outputUsd": 0.002472,
+    "totalUsd": 0.0026829999999999996,
+    "rates": {
+      "inputPerMillionTokens": 0.25,
+      "cachedInputPerMillionTokens": 0.025,
+      "outputPerMillionTokens": 1.5,
+      "outputIncludesThinking": true
+    },
+    "pricingCheckedOn": "2026-06-25",
+    "pricingSourceUrl": "https://ai.google.dev/gemini-api/docs/pricing"
+  },
+  "source": {
+    "id": "bal-e-jibril-part02-25-نگاہ-فقر-میں-شان-سکندری-کیا-ہے",
+    "title": "نگاہ فقر میں شان سکندری کیا ہے",
+    "sourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part02/25.htm",
+    "legacySourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part02/25.htm",
+    "sequence": 41,
+    "section": {
+      "key": "part02",
+      "kind": "ghazal",
+      "collection": "بالِ جبریل · حصہ دوم"
+    },
+    "collection": "بالِ جبریل · حصہ دوم",
+    "sourceChecked": true,
+    "importStatus": "reviewed_against_iqbal_academy_html",
+    "reviewNotes": [
+      "Promoted from full-book Academy import for batch generation.",
+      "Generated explanation, translation, context, and word meanings still require editorial review before public use."
+    ],
+    "verses": [
+      {
+        "lines": [
+          "نگاہ فقر میں شان سکندری کیا ہے",
+          "خراج کی جو گدا ہو، وہ قیصری کیا ہے!"
+        ]
+      },
+      {
+        "lines": [
+          "بتوں سے تجھ کو امیدیں، خدا سے نومیدی",
+          "مجھے بتا تو سہی اور کافری کیا ہے!"
+        ]
+      },
+      {
+        "lines": [
+          "فلک نے ان کو عطا کی ہے خواجگی کہ جنھیں",
+          "خبر نہیں روش بندہ پروری کیا ہے"
+        ]
+      },
+      {
+        "lines": [
+          "فقط نگاہ سے ہوتا ہے فیصلہ دل کا",
+          "نہ ہو نگاہ میں شوخی تو دلبری کیا ہے"
+        ]
+      },
+      {
+        "lines": [
+          "اسی خطا سے عتاب ملوک ہے مجھ پر",
+          "کہ جانتا ہوں مآل سکندری کیا ہے"
+        ]
+      },
+      {
+        "lines": [
+          "کسے نہیں ہے تمنائے سروری، لیکن",
+          "خودی کی موت ہو جس میں وہ سروری کیا ہے!"
+        ]
+      },
+      {
+        "lines": [
+          "خوش آگئی ہے جہاں کو قلندری میری",
+          "وگرنہ شعر مرا کیا ہے، شاعری کیا ہے!"
+        ]
+      }
+    ],
+    "verification": {
+      "source": "Iqbal Academy Pakistan Unicode HTML",
+      "checkedOn": "2026-07-21",
+      "note": "Promoted from the full-book Academy import for batch generation."
+    }
+  },
+  "annotations": {
+    "verseAnnotations": [
+      {
+        "verseIndex": 0,
+        "explanationUrdu": "اس شعر میں شاعر فقر کی نظر سے دنیاوی بادشاہت کو حقیر قرار دے رہا ہے۔ ایسا لگتا ہے کہ وہ حکمرانی کو جو خراج یا ٹیکس پر منحصر ہو، حقیقی عظمت نہیں مانتے۔",
+        "englishTranslation": "In the eyes of the ascetic, what is the glory of Alexander? What is that kingship which is a beggar for tribute?",
+        "difficultWords": [
+          {
+            "term": "نگاہ فقر",
+            "meaningUrdu": "درویشانہ نظر"
+          },
+          {
+            "term": "شان سکندری",
+            "meaningUrdu": "سکندر جیسی بادشاہت"
+          },
+          {
+            "term": "خراج",
+            "meaningUrdu": "ٹیکس یا محصول"
+          },
+          {
+            "term": "گدا",
+            "meaningUrdu": "مانگنے والا"
+          }
+        ]
+      },
+      {
+        "verseIndex": 1,
+        "explanationUrdu": "یہاں شاعر انسان کے عقیدے پر سوال اٹھا رہے ہیں۔ بتوں سے امیدیں وابستہ کرنا اور خدا سے مایوس ہونا، شاعر کے نزدیک کفر کی ایک شکل معلوم ہوتی ہے۔",
+        "englishTranslation": "You have hopes from idols, and despair from God; tell me, what else is infidelity?",
+        "difficultWords": [
+          {
+            "term": "بتوں",
+            "meaningUrdu": "مورتیاں یا دنیاوی سہارے"
+          },
+          {
+            "term": "نومیدی",
+            "meaningUrdu": "مایوسی"
+          },
+          {
+            "term": "کافری",
+            "meaningUrdu": "کفر کا عمل"
+          }
+        ]
+      },
+      {
+        "verseIndex": 2,
+        "explanationUrdu": "شاعر کا کہنا ہے کہ جن لوگوں کو دنیاوی حکمرانی ملی ہے، وہ اکثر بندہ پروری کے اصولوں سے ناواقف ہوتے ہیں۔",
+        "englishTranslation": "The sky has granted lordship to those who have no knowledge of the ways of benevolence toward subjects.",
+        "difficultWords": [
+          {
+            "term": "فلک",
+            "meaningUrdu": "آسمان"
+          },
+          {
+            "term": "خواجگی",
+            "meaningUrdu": "حکمرانی"
+          },
+          {
+            "term": "بندہ پروری",
+            "meaningUrdu": "ماتحتوں کے ساتھ حسن سلوک"
+          }
+        ]
+      },
+      {
+        "verseIndex": 3,
+        "explanationUrdu": "اس شعر میں دل کے معاملات میں نظر کی اہمیت پر زور دیا گیا ہے۔ شاعر کے مطابق دلبری کے لیے نظر میں شوخی یا کشش کا ہونا ضروری ہے۔",
+        "englishTranslation": "The decision of the heart is made only by a glance; if there is no playfulness in the glance, what is charm?",
+        "difficultWords": [
+          {
+            "term": "فقط",
+            "meaningUrdu": "صرف"
+          },
+          {
+            "term": "شوخی",
+            "meaningUrdu": "چنچل پن یا کشش"
+          },
+          {
+            "term": "دلبری",
+            "meaningUrdu": "دلربائی"
+          }
+        ]
+      },
+      {
+        "verseIndex": 4,
+        "explanationUrdu": "شاعر بتاتے ہیں کہ حکمرانوں کی ناراضگی کی وجہ یہ ہے کہ وہ سکندری شان کے انجام سے واقف ہیں، جو شاید حکمرانوں کو ناگوار گزرتا ہے۔",
+        "englishTranslation": "It is because of this mistake that I face the wrath of kings, that I know what the end of Alexander's glory is.",
+        "difficultWords": [
+          {
+            "term": "خطا",
+            "meaningUrdu": "غلطی"
+          },
+          {
+            "term": "عتاب",
+            "meaningUrdu": "ناراضگی"
+          },
+          {
+            "term": "مآل",
+            "meaningUrdu": "انجام"
+          }
+        ]
+      },
+      {
+        "verseIndex": 5,
+        "explanationUrdu": "شاعر سروری یا سرداری کی خواہش کو برا نہیں کہتے، لیکن اگر وہ خودی کو ختم کر دے تو ایسی سرداری بے معنی ہے۔",
+        "englishTranslation": "Who does not desire lordship? But what is that lordship in which there is the death of the self?",
+        "difficultWords": [
+          {
+            "term": "تمنائے سروری",
+            "meaningUrdu": "سرداری کی خواہش"
+          },
+          {
+            "term": "خودی",
+            "meaningUrdu": "ذات کا احساس"
+          }
+        ]
+      },
+      {
+        "verseIndex": 6,
+        "explanationUrdu": "شاعر اپنی شاعری کو قلندری کا نام دیتے ہوئے کہتے ہیں کہ دنیا کو ان کا کلام اس لیے پسند آیا کیونکہ اس میں قلندرانہ انداز ہے۔",
+        "englishTranslation": "The world has taken a liking to my asceticism, otherwise what is my poetry, what is the art of poetry?",
+        "difficultWords": [
+          {
+            "term": "قلندری",
+            "meaningUrdu": "درویشی"
+          },
+          {
+            "term": "وگرنہ",
+            "meaningUrdu": "اگر ایسا نہ ہوتا"
+          }
+        ]
+      }
+    ],
+    "reflectionQuestion": "How does the poet distinguish between worldly power and the power of the self (Khudi)?",
+    "takeaway": "True greatness, according to the poet, lies in spiritual independence and the preservation of the self, rather than in the transient glory of worldly kingship.",
+    "themes": [
+      "Self-respect (Khudi)",
+      "Asceticism (Qalandari)",
+      "Critique of worldly power",
+      "Spiritual integrity"
+    ],
+    "historicalContext": {
+      "period": "Unknown",
+      "place": "Unknown",
+      "summaryUrdu": "یہ نظم بالِ جبریل کے دوسرے حصے میں شامل ہے۔ اس مجموعے کی اشاعت کے بارے میں عمومی معلومات دستیاب ہیں لیکن اس مخصوص نظم کے لکھنے کے وقت اور مقام کا تعین نہیں کیا جا سکتا۔",
+      "summaryEnglish": "This poem is included in the second part of Bal-e-Jibril. General information regarding the publication of this collection is available, but the specific time and place of writing for this poem cannot be determined.",
+      "confidence": "unknown",
+      "sourceNote": "The metadata provided confirms the collection as Bal-e-Jibril, Part 2, but does not specify a date or location for this individual poem."
+    },
+    "editorialWarnings": [
+      "The interpretation of 'Qalandari' and 'Khudi' is based on general Iqbalian philosophy and may vary depending on the reader's perspective.",
+      "The historical context is limited to the collection level; no specific date or location is provided for this poem."
+    ]
+  }
+}

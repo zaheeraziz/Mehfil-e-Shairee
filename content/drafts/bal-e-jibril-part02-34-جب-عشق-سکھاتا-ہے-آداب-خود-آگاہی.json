@@ -1,0 +1,221 @@
+{
+  "schemaVersion": 1,
+  "id": "bal-e-jibril-part02-34-جب-عشق-سکھاتا-ہے-آداب-خود-آگاہی",
+  "status": "draft",
+  "generatedAt": "2026-07-21T12:32:40.738Z",
+  "generator": {
+    "provider": "google-gemini-ai-studio",
+    "model": "gemini-3.1-flash-lite"
+  },
+  "usage": {
+    "source": "generateContent.usageMetadata",
+    "inputTokens": 828,
+    "cachedInputTokens": 0,
+    "outputTokens": 1498,
+    "thinkingTokens": 0,
+    "totalTokens": 2326
+  },
+  "cost": {
+    "currency": "USD",
+    "tier": "paid-standard",
+    "inputUsd": 0.000207,
+    "uncachedInputUsd": 0.000207,
+    "cachedInputUsd": 0,
+    "outputUsd": 0.002247,
+    "totalUsd": 0.002454,
+    "rates": {
+      "inputPerMillionTokens": 0.25,
+      "cachedInputPerMillionTokens": 0.025,
+      "outputPerMillionTokens": 1.5,
+      "outputIncludesThinking": true
+    },
+    "pricingCheckedOn": "2026-06-25",
+    "pricingSourceUrl": "https://ai.google.dev/gemini-api/docs/pricing"
+  },
+  "source": {
+    "id": "bal-e-jibril-part02-34-جب-عشق-سکھاتا-ہے-آداب-خود-آگاہی",
+    "title": "جب عشق سکھاتا ہے آداب خود آگاہی",
+    "sourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part02/34.htm",
+    "legacySourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part02/34.htm",
+    "sequence": 50,
+    "section": {
+      "key": "part02",
+      "kind": "ghazal",
+      "collection": "بالِ جبریل · حصہ دوم"
+    },
+    "collection": "بالِ جبریل · حصہ دوم",
+    "sourceChecked": true,
+    "importStatus": "reviewed_against_iqbal_academy_html",
+    "reviewNotes": [
+      "Promoted from full-book Academy import for batch generation.",
+      "Generated explanation, translation, context, and word meanings still require editorial review before public use."
+    ],
+    "verses": [
+      {
+        "lines": [
+          "جب عشق سکھاتا ہے آداب خود آگاہی",
+          "کھلتے ہیں غلاموں پر اسرار شہنشاہی"
+        ]
+      },
+      {
+        "lines": [
+          "عطار ہو، رومی ہو، رازی ہو، غزالی ہو",
+          "کچھ ہاتھ نہیں آتا بے آہ سحر گاہی"
+        ]
+      },
+      {
+        "lines": [
+          "نومید نہ ہو ان سے اے رہبر فرزانہ!",
+          "کم کوش تو ہیں لیکن بے ذوق نہیں راہی"
+        ]
+      },
+      {
+        "lines": [
+          "اے طائر لاہوتی! اس رزق سے موت اچھی",
+          "جس رزق سے آتی ہو پرواز میں کوتاہی"
+        ]
+      },
+      {
+        "lines": [
+          "دارا و سکندر سے وہ مرد فقیر اولی",
+          "ہو جس کی فقیری میں بوئے اسد اللہی"
+        ]
+      },
+      {
+        "lines": [
+          "آئین جوانمردں، حق گوئی و بے باکی",
+          "اللہ کے شیروں کو آتی نہیں روباہی"
+        ]
+      }
+    ],
+    "verification": {
+      "source": "Iqbal Academy Pakistan Unicode HTML",
+      "checkedOn": "2026-07-21",
+      "note": "Promoted from the full-book Academy import for batch generation."
+    }
+  },
+  "annotations": {
+    "verseAnnotations": [
+      {
+        "verseIndex": 0,
+        "explanationUrdu": "اس شعر میں شاعر کہتا ہے کہ جب انسان کو عشقِ حقیقی نصیب ہوتا ہے تو اسے اپنی ذات کی پہچان ہو جاتی ہے، اور یہ خود آگاہی ہی دراصل حکمرانی اور بلندی کے رازوں کو سمجھنے کی کنجی ہے۔",
+        "englishTranslation": "When love teaches the etiquette of self-awareness, the secrets of sovereignty are revealed to the slaves.",
+        "difficultWords": [
+          {
+            "term": "آداب",
+            "meaningUrdu": "طریقے، سلیقے"
+          },
+          {
+            "term": "خود آگاہی",
+            "meaningUrdu": "اپنی ذات کی پہچان"
+          },
+          {
+            "term": "شہنشاہی",
+            "meaningUrdu": "بادشاہت، حکمرانی"
+          }
+        ]
+      },
+      {
+        "verseIndex": 1,
+        "explanationUrdu": "شاعر کا خیال ہے کہ بڑے بڑے مفکرین اور صوفیائے کرام بھی بغیر صبح سویرے کی آہ و زاری اور اللہ سے گہرے تعلق کے بغیر کچھ حاصل نہیں کر سکتے۔",
+        "englishTranslation": "Be it Attar, Rumi, Razi, or Ghazali, nothing is attained without the sighs of the early dawn.",
+        "difficultWords": [
+          {
+            "term": "آہ سحر گاہی",
+            "meaningUrdu": "صبح کے وقت کی فریاد یا دعا"
+          }
+        ]
+      },
+      {
+        "verseIndex": 2,
+        "explanationUrdu": "یہاں رہبر کو نصیحت کی گئی ہے کہ وہ لوگوں سے مایوس نہ ہو، کیونکہ اگرچہ ان کی کوششیں کم ہیں، لیکن ان میں شوق اور جستجو ابھی باقی ہے۔",
+        "englishTranslation": "Do not despair of them, O wise guide! They are less industrious, but the travelers are not without taste.",
+        "difficultWords": [
+          {
+            "term": "نومید",
+            "meaningUrdu": "مایوس"
+          },
+          {
+            "term": "فرزانہ",
+            "meaningUrdu": "عقلمند، دانا"
+          },
+          {
+            "term": "کم کوش",
+            "meaningUrdu": "کم محنت کرنے والا"
+          }
+        ]
+      },
+      {
+        "verseIndex": 3,
+        "explanationUrdu": "شاعر بلند پرواز انسان کو مخاطب کر کے کہتا ہے کہ ایسا رزق جو انسان کی ہمت اور پرواز کو پست کر دے، اس سے موت بہتر ہے۔",
+        "englishTranslation": "O celestial bird! Death is better than that sustenance, from which comes a shortness in flight.",
+        "difficultWords": [
+          {
+            "term": "طائر لاہوتی",
+            "meaningUrdu": "بلند پرواز پرندہ، روحانیت کا حامل"
+          },
+          {
+            "term": "کوتاہی",
+            "meaningUrdu": "کمی، کوتاہی"
+          }
+        ]
+      },
+      {
+        "verseIndex": 4,
+        "explanationUrdu": "یہاں فقیر کی عظمت بیان کی گئی ہے کہ جس فقیر میں حضرت علی کرم اللہ وجہہ جیسی شان اور کردار کی جھلک ہو، وہ دنیا کے بڑے بادشاہوں سے بہتر ہے۔",
+        "englishTranslation": "That man of poverty is better than Dara and Sikandar, in whose poverty there is the scent of the Lion of God.",
+        "difficultWords": [
+          {
+            "term": "دارا و سکندر",
+            "meaningUrdu": "مشہور بادشاہ"
+          },
+          {
+            "term": "اسد اللہی",
+            "meaningUrdu": "حضرت علی کی صفت، شیرِ خدا جیسی شان"
+          }
+        ]
+      },
+      {
+        "verseIndex": 5,
+        "explanationUrdu": "شاعر کہتا ہے کہ سچے مومنوں کا شیوہ حق بات کہنا اور نڈر رہنا ہے، وہ کبھی بھی لومڑی جیسی چالاکی یا بزدلی اختیار نہیں کرتے۔",
+        "englishTranslation": "The code of the brave is speaking the truth and fearlessness; the lions of God do not know how to be foxes.",
+        "difficultWords": [
+          {
+            "term": "جوانمردں",
+            "meaningUrdu": "بہادر لوگ"
+          },
+          {
+            "term": "بے باکی",
+            "meaningUrdu": "نڈر پن"
+          },
+          {
+            "term": "روباہی",
+            "meaningUrdu": "لومڑی پن، مکاری"
+          }
+        ]
+      }
+    ],
+    "reflectionQuestion": "How does the poet redefine the concepts of 'sovereignty' and 'poverty' in the context of spiritual growth?",
+    "takeaway": "True power and self-realization are not found in material wealth or status, but in spiritual sincerity, courage, and the pursuit of truth.",
+    "themes": [
+      "Self-awareness",
+      "Spiritual struggle",
+      "Courage",
+      "Dignity of the individual",
+      "Critique of materialism"
+    ],
+    "historicalContext": {
+      "period": "Unknown",
+      "place": "Unknown",
+      "summaryUrdu": "یہ نظم علامہ اقبال کی کتاب 'بالِ جبریل' کے دوسرے حصے میں شامل ہے۔ اس مجموعے کی اشاعت کا دورانیہ بیسویں صدی کے اوائل کا ہے، تاہم اس مخصوص نظم کے لکھنے کا مقام اور وقت متعین نہیں ہے۔",
+      "summaryEnglish": "This poem is included in the second part of Allama Iqbal's collection 'Bal-e-Jibril'. While the collection was published in the early 20th century, the specific time and place of composition for this poem are not documented.",
+      "confidence": "likely",
+      "sourceNote": "The context is derived from the collection-level metadata of 'Bal-e-Jibril' provided by the Iqbal Academy Pakistan."
+    },
+    "editorialWarnings": [
+      "The historical context is based on the collection publication and not specific to the composition of this poem.",
+      "The interpretation of 'Asad-Allahi' as a reference to Hazrat Ali is a common literary convention in Iqbal's work but remains an interpretive choice.",
+      "The term 'Ta'ir-e-Lahooti' is a complex metaphor that may have multiple philosophical layers beyond the provided explanation."
+    ]
+  }
+}

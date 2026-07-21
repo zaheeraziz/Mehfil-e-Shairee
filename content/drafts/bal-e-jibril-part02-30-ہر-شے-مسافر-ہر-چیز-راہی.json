@@ -1,0 +1,219 @@
+{
+  "schemaVersion": 1,
+  "id": "bal-e-jibril-part02-30-ہر-شے-مسافر-ہر-چیز-راہی",
+  "status": "draft",
+  "generatedAt": "2026-07-21T12:32:00.955Z",
+  "generator": {
+    "provider": "google-gemini-ai-studio",
+    "model": "gemini-3.1-flash-lite"
+  },
+  "usage": {
+    "source": "generateContent.usageMetadata",
+    "inputTokens": 762,
+    "cachedInputTokens": 0,
+    "outputTokens": 1335,
+    "thinkingTokens": 0,
+    "totalTokens": 2097
+  },
+  "cost": {
+    "currency": "USD",
+    "tier": "paid-standard",
+    "inputUsd": 0.0001905,
+    "uncachedInputUsd": 0.0001905,
+    "cachedInputUsd": 0,
+    "outputUsd": 0.0020025,
+    "totalUsd": 0.002193,
+    "rates": {
+      "inputPerMillionTokens": 0.25,
+      "cachedInputPerMillionTokens": 0.025,
+      "outputPerMillionTokens": 1.5,
+      "outputIncludesThinking": true
+    },
+    "pricingCheckedOn": "2026-06-25",
+    "pricingSourceUrl": "https://ai.google.dev/gemini-api/docs/pricing"
+  },
+  "source": {
+    "id": "bal-e-jibril-part02-30-ہر-شے-مسافر-ہر-چیز-راہی",
+    "title": "ہر شے مسافر، ہر چیز راہی",
+    "sourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part02/30.htm",
+    "legacySourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part02/30.htm",
+    "sequence": 46,
+    "section": {
+      "key": "part02",
+      "kind": "ghazal",
+      "collection": "بالِ جبریل · حصہ دوم"
+    },
+    "collection": "بالِ جبریل · حصہ دوم",
+    "sourceChecked": true,
+    "importStatus": "reviewed_against_iqbal_academy_html",
+    "reviewNotes": [
+      "Promoted from full-book Academy import for batch generation.",
+      "Generated explanation, translation, context, and word meanings still require editorial review before public use."
+    ],
+    "verses": [
+      {
+        "lines": [
+          "ہر شے مسافر، ہر چیز راہی",
+          "کیا چاند تارے، کیا مرغ و ماہی"
+        ]
+      },
+      {
+        "lines": [
+          "تو مرد میداں، تو میر لشکر",
+          "نوری حضوری تیرے سپاہی"
+        ]
+      },
+      {
+        "lines": [
+          "کچھ قدر اپنی تو نے نہ جانی",
+          "یہ بے سوادی، یہ کم نگاہی!"
+        ]
+      },
+      {
+        "lines": [
+          "دنیائے دوں کی کب تک غلامی",
+          "یا راہبی کر یا پادشاہی"
+        ]
+      },
+      {
+        "lines": [
+          "پیر حرم کو دیکھا ہے میں نے",
+          "کردار بے سوز، گفتار واہی"
+        ]
+      }
+    ],
+    "verification": {
+      "source": "Iqbal Academy Pakistan Unicode HTML",
+      "checkedOn": "2026-07-21",
+      "note": "Promoted from the full-book Academy import for batch generation."
+    }
+  },
+  "annotations": {
+    "verseAnnotations": [
+      {
+        "verseIndex": 0,
+        "explanationUrdu": "اس شعر میں شاعر کائنات کی ہر چیز کے متحرک اور فانی ہونے کی طرف اشارہ کر رہا ہے۔ چاہے آسمانی اجسام ہوں یا زمین و سمندر کے جاندار، سب ایک سفر میں ہیں۔",
+        "englishTranslation": "Everything is a traveler, everything is a wayfarer; be it the moon and stars, or birds and fish.",
+        "difficultWords": [
+          {
+            "term": "مسافر",
+            "meaningUrdu": "سفر کرنے والا"
+          },
+          {
+            "term": "راہی",
+            "meaningUrdu": "راستہ چلنے والا"
+          },
+          {
+            "term": "مرغ",
+            "meaningUrdu": "پرندہ"
+          },
+          {
+            "term": "ماہی",
+            "meaningUrdu": "مچھلی"
+          }
+        ]
+      },
+      {
+        "verseIndex": 1,
+        "explanationUrdu": "یہاں مخاطب کو اس کی عظمت اور روحانی طاقت کا احساس دلایا گیا ہے۔ اسے میدانِ عمل کا مرد اور قائد قرار دیا گیا ہے جس کے ساتھ روحانی قوتیں ہیں۔",
+        "englishTranslation": "You are a man of the battlefield, you are a leader of the army; the celestial and the present are your soldiers.",
+        "difficultWords": [
+          {
+            "term": "مرد میداں",
+            "meaningUrdu": "بہادر انسان"
+          },
+          {
+            "term": "میر لشکر",
+            "meaningUrdu": "فوج کا سردار"
+          },
+          {
+            "term": "نوری",
+            "meaningUrdu": "نور سے متعلق"
+          },
+          {
+            "term": "حضوری",
+            "meaningUrdu": "حاضری دینے والا"
+          }
+        ]
+      },
+      {
+        "verseIndex": 2,
+        "explanationUrdu": "شاعر انسان کی اپنی قدر و قیمت سے ناواقفیت پر افسوس کا اظہار کر رہا ہے اور اسے بصیرت کی کمی قرار دے رہا ہے۔",
+        "englishTranslation": "You did not recognize your own worth; this is illiteracy, this is short-sightedness!",
+        "difficultWords": [
+          {
+            "term": "بے سوادی",
+            "meaningUrdu": "ناخواندگی"
+          },
+          {
+            "term": "کم نگاہی",
+            "meaningUrdu": "کم نظری"
+          }
+        ]
+      },
+      {
+        "verseIndex": 3,
+        "explanationUrdu": "اس شعر میں دنیا کی غلامی سے نکل کر یا تو مکمل ترکِ دنیا (راہبی) یا پھر حکمرانی (پادشاہی) کا انتخاب کرنے کی تلقین کی گئی ہے۔",
+        "englishTranslation": "How long will you remain a slave to this lowly world? Either choose asceticism or kingship.",
+        "difficultWords": [
+          {
+            "term": "دنیائے دوں",
+            "meaningUrdu": "پست دنیا"
+          },
+          {
+            "term": "راہبی",
+            "meaningUrdu": "ترکِ دنیا"
+          },
+          {
+            "term": "پادشاہی",
+            "meaningUrdu": "حکمرانی"
+          }
+        ]
+      },
+      {
+        "verseIndex": 4,
+        "explanationUrdu": "یہاں مذہبی پیشواؤں کے کردار پر تنقید کی گئی ہے کہ ان کی باتیں تو بہت ہیں لیکن ان کے عمل میں کوئی جوش یا تاثیر نہیں ہے۔",
+        "englishTranslation": "I have seen the elder of the sanctuary; his character is without passion, his speech is worthless.",
+        "difficultWords": [
+          {
+            "term": "پیر حرم",
+            "meaningUrdu": "مذہبی پیشوا"
+          },
+          {
+            "term": "بے سوز",
+            "meaningUrdu": "جذبے سے خالی"
+          },
+          {
+            "term": "گفتار",
+            "meaningUrdu": "بات چیت"
+          },
+          {
+            "term": "واہی",
+            "meaningUrdu": "بے معنی"
+          }
+        ]
+      }
+    ],
+    "reflectionQuestion": "How does the poet's call to choose between 'asceticism' and 'kingship' challenge the reader's perception of a balanced life?",
+    "takeaway": "The poem emphasizes self-realization, the rejection of worldly slavery, and the necessity of aligning one's actions with one's potential.",
+    "themes": [
+      "Self-realization",
+      "Action vs. Inaction",
+      "Critique of religious hypocrisy",
+      "Human potential"
+    ],
+    "historicalContext": {
+      "period": "Unknown",
+      "place": "Unknown",
+      "summaryUrdu": "یہ نظم بالِ جبریل کے دوسرے حصے میں شامل ہے۔ اس کے لکھنے کے مقام اور وقت کے بارے میں کوئی مخصوص معلومات فراہم نہیں کی گئی ہیں۔",
+      "summaryEnglish": "This poem is included in the second part of Bal-e-Jibril. No specific information regarding the time or place of its composition is provided.",
+      "confidence": "unknown",
+      "sourceNote": "The metadata provided does not contain specific historical or geographical details for this poem."
+    },
+    "editorialWarnings": [
+      "The interpretation of 'asceticism' vs 'kingship' is a common literary reading but may be subject to varying philosophical perspectives.",
+      "The identification of 'Pir-e-Haram' is metaphorical and should not be linked to any specific historical figure without further evidence.",
+      "Historical context is marked as unknown due to the lack of specific metadata in the source."
+    ]
+  }
+}

@@ -1,0 +1,261 @@
+{
+  "schemaVersion": 1,
+  "id": "bal-e-jibril-part02-29-افلاک-سے-آتا-ہے-نالوں-کا-جواب",
+  "status": "draft",
+  "generatedAt": "2026-07-21T12:31:55.224Z",
+  "generator": {
+    "provider": "google-gemini-ai-studio",
+    "model": "gemini-3.1-flash-lite"
+  },
+  "usage": {
+    "source": "generateContent.usageMetadata",
+    "inputTokens": 845,
+    "cachedInputTokens": 0,
+    "outputTokens": 1634,
+    "thinkingTokens": 0,
+    "totalTokens": 2479
+  },
+  "cost": {
+    "currency": "USD",
+    "tier": "paid-standard",
+    "inputUsd": 0.00021125,
+    "uncachedInputUsd": 0.00021125,
+    "cachedInputUsd": 0,
+    "outputUsd": 0.002451,
+    "totalUsd": 0.00266225,
+    "rates": {
+      "inputPerMillionTokens": 0.25,
+      "cachedInputPerMillionTokens": 0.025,
+      "outputPerMillionTokens": 1.5,
+      "outputIncludesThinking": true
+    },
+    "pricingCheckedOn": "2026-06-25",
+    "pricingSourceUrl": "https://ai.google.dev/gemini-api/docs/pricing"
+  },
+  "source": {
+    "id": "bal-e-jibril-part02-29-افلاک-سے-آتا-ہے-نالوں-کا-جواب",
+    "title": "افلاک سے آتا ہے نالوں کا جواب آخر",
+    "sourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part02/29.htm",
+    "legacySourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part02/29.htm",
+    "sequence": 45,
+    "section": {
+      "key": "part02",
+      "kind": "ghazal",
+      "collection": "بالِ جبریل · حصہ دوم"
+    },
+    "collection": "بالِ جبریل · حصہ دوم",
+    "sourceChecked": true,
+    "importStatus": "reviewed_against_iqbal_academy_html",
+    "reviewNotes": [
+      "Promoted from full-book Academy import for batch generation.",
+      "Generated explanation, translation, context, and word meanings still require editorial review before public use."
+    ],
+    "verses": [
+      {
+        "lines": [
+          "افلاک سے آتا ہے نالوں کا جواب آخر",
+          "کرتے ہیں خطاب آخر، اٹھتے ہیں حجاب آخر"
+        ]
+      },
+      {
+        "lines": [
+          "احوال محبت میں کچھ فرق نہیں ایسا",
+          "سوز و تب و تاب اول، سوزو تب و تاب آخر"
+        ]
+      },
+      {
+        "lines": [
+          "میں تجھ کو بتاتا ہوں، تقدیر امم کیا ہے",
+          "شمشیر و سناں اول، طاؤس و رباب آخر"
+        ]
+      },
+      {
+        "lines": [
+          "میخانہ یورپ کے دستور نرالے ہیں",
+          "لاتے ہیں سرور اول، دیتے ہیں شراب آخر"
+        ]
+      },
+      {
+        "lines": [
+          "کیا دبدبہ نادر، کیا شوکت تیموری",
+          "ہو جاتے ہیں سب دفتر غرق م ے ناب آخر"
+        ]
+      },
+      {
+        "lines": [
+          "خلوت کی گھڑی گزری، جلوت کی گھڑی آئی",
+          "چھٹنے کو ہے بجلی سے آغوش سحاب آخر"
+        ]
+      },
+      {
+        "lines": [
+          "تھا ضبط بہت مشکل اس سیل معانی کا",
+          "کہہ ڈالے قلندر نے اسرار کتاب آخر"
+        ]
+      }
+    ],
+    "verification": {
+      "source": "Iqbal Academy Pakistan Unicode HTML",
+      "checkedOn": "2026-07-21",
+      "note": "Promoted from the full-book Academy import for batch generation."
+    }
+  },
+  "annotations": {
+    "verseAnnotations": [
+      {
+        "verseIndex": 0,
+        "explanationUrdu": "شاعر کہتا ہے کہ انسان کی فریادیں بے اثر نہیں رہتیں، بلکہ آسمانوں سے ان کا جواب ملتا ہے اور حقیقت کے پردے ہٹ جاتے ہیں۔",
+        "englishTranslation": "The answer to laments comes from the heavens at last; they address us at last, the veils are lifted at last.",
+        "difficultWords": [
+          {
+            "term": "افلاک",
+            "meaningUrdu": "آسمان"
+          },
+          {
+            "term": "نالوں",
+            "meaningUrdu": "فریادیں"
+          },
+          {
+            "term": "حجاب",
+            "meaningUrdu": "پردے"
+          }
+        ]
+      },
+      {
+        "verseIndex": 1,
+        "explanationUrdu": "محبت کے جذبات میں شروع سے آخر تک ایک ہی کیفیت رہتی ہے، یعنی سوز و گداز کی شدت برقرار رہتی ہے۔",
+        "englishTranslation": "There is no such difference in the states of love; the burning, fever, and radiance are the same at the beginning and at the end.",
+        "difficultWords": [
+          {
+            "term": "احوال",
+            "meaningUrdu": "کیفیات"
+          },
+          {
+            "term": "سوز",
+            "meaningUrdu": "جلن"
+          },
+          {
+            "term": "تب و تاب",
+            "meaningUrdu": "گرمی اور چمک"
+          }
+        ]
+      },
+      {
+        "verseIndex": 2,
+        "explanationUrdu": "اقبال قوموں کے عروج و زوال کا فلسفہ بیان کرتے ہیں کہ قومیں پہلے طاقت اور جہاد سے بنتی ہیں اور زوال کے وقت عیش و عشرت میں پڑ جاتی ہیں۔",
+        "englishTranslation": "I tell you what the destiny of nations is; sword and spear at the beginning, peacock and lute at the end.",
+        "difficultWords": [
+          {
+            "term": "تقدیر امم",
+            "meaningUrdu": "قوموں کا مقدر"
+          },
+          {
+            "term": "شمشیر و سناں",
+            "meaningUrdu": "تلوار اور نیزہ"
+          },
+          {
+            "term": "طاؤس و رباب",
+            "meaningUrdu": "موسیقی کے ساز"
+          }
+        ]
+      },
+      {
+        "verseIndex": 3,
+        "explanationUrdu": "مغربی تہذیب کے بارے میں کہا گیا ہے کہ یہ پہلے وقتی نشہ اور سرور دیتی ہے لیکن انجام کار تباہی کا باعث بنتی ہے۔",
+        "englishTranslation": "The customs of the tavern of Europe are strange; they bring intoxication at first, they give wine at the end.",
+        "difficultWords": [
+          {
+            "term": "میخانہ",
+            "meaningUrdu": "شراب خانہ"
+          },
+          {
+            "term": "دستور",
+            "meaningUrdu": "طریقے"
+          },
+          {
+            "term": "سرور",
+            "meaningUrdu": "نشہ"
+          }
+        ]
+      },
+      {
+        "verseIndex": 4,
+        "explanationUrdu": "تاریخی سلطنتوں کا ذکر ہے کہ بڑی بڑی طاقتیں اور حکمران وقت کے دھارے میں ختم ہو جاتے ہیں۔",
+        "englishTranslation": "What of the grandeur of Nadir, what of the glory of Timur; all records are drowned in pure wine at the end.",
+        "difficultWords": [
+          {
+            "term": "دبدبہ",
+            "meaningUrdu": "رعب و دبدبہ"
+          },
+          {
+            "term": "شوکت",
+            "meaningUrdu": "شان و شوکت"
+          },
+          {
+            "term": "مے ناب",
+            "meaningUrdu": "خالص شراب"
+          }
+        ]
+      },
+      {
+        "verseIndex": 5,
+        "explanationUrdu": "یہاں تنہائی کے بعد اب عملی زندگی میں نکلنے کا اشارہ ہے، جیسے بادلوں سے بجلی کا ظہور ہوتا ہے۔",
+        "englishTranslation": "The moment of seclusion has passed, the moment of manifestation has come; the embrace of the cloud is about to be torn by lightning at last.",
+        "difficultWords": [
+          {
+            "term": "خلوت",
+            "meaningUrdu": "تنہائی"
+          },
+          {
+            "term": "جلوت",
+            "meaningUrdu": "محفل"
+          },
+          {
+            "term": "سحاب",
+            "meaningUrdu": "بادل"
+          }
+        ]
+      },
+      {
+        "verseIndex": 6,
+        "explanationUrdu": "شاعر کہتا ہے کہ یہ معانی کا سیلاب بہت گہرا تھا جسے ضبط کرنا مشکل تھا، آخرکار قلندر نے یہ راز کھول دیے۔",
+        "englishTranslation": "It was very difficult to restrain this flood of meanings; the Qalandar has uttered the secrets of the book at last.",
+        "difficultWords": [
+          {
+            "term": "ضبط",
+            "meaningUrdu": "قابو"
+          },
+          {
+            "term": "سیل معانی",
+            "meaningUrdu": "معانی کا سیلاب"
+          },
+          {
+            "term": "اسرار",
+            "meaningUrdu": "راز"
+          }
+        ]
+      }
+    ],
+    "reflectionQuestion": "How does the poet contrast the initial strength of nations with their eventual decline in the third verse?",
+    "takeaway": "The poem emphasizes that nations rise through struggle and discipline but often fall when they prioritize luxury and indulgence over their foundational values.",
+    "themes": [
+      "Destiny of nations",
+      "Spiritual awakening",
+      "Critique of Western materialism",
+      "Historical cycles"
+    ],
+    "historicalContext": {
+      "period": "Unknown",
+      "place": "Unknown",
+      "summaryUrdu": "یہ نظم بالِ جبریل کے دوسرے حصے میں شامل ہے۔ اس کے لکھنے کے مقام اور وقت کے بارے میں کوئی حتمی تاریخی ثبوت موجود نہیں ہے۔",
+      "summaryEnglish": "This poem is part of the second section of Bal-e-Jibril. There is no definitive historical evidence regarding the specific time or place of its composition.",
+      "confidence": "unknown",
+      "sourceNote": "The metadata provided does not specify the date or location of composition for this specific poem."
+    },
+    "editorialWarnings": [
+      "The interpretation of 'Qalandar' as a reference to the poet himself is a common literary assumption but not explicitly stated in the text.",
+      "The historical references to Nadir and Timur are used as symbols of past glory and are not intended as a detailed historical analysis.",
+      "The explanation of 'Europe's tavern' is a metaphorical reading of the poet's critique of Western civilization."
+    ]
+  }
+}

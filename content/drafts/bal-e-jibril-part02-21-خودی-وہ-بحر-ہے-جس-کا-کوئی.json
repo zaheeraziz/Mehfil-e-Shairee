@@ -1,0 +1,268 @@
+{
+  "schemaVersion": 1,
+  "id": "bal-e-jibril-part02-21-خودی-وہ-بحر-ہے-جس-کا-کوئی",
+  "status": "draft",
+  "generatedAt": "2026-07-21T12:30:45.874Z",
+  "generator": {
+    "provider": "google-gemini-ai-studio",
+    "model": "gemini-3.1-flash-lite"
+  },
+  "usage": {
+    "source": "generateContent.usageMetadata",
+    "inputTokens": 840,
+    "cachedInputTokens": 0,
+    "outputTokens": 1711,
+    "thinkingTokens": 0,
+    "totalTokens": 2551
+  },
+  "cost": {
+    "currency": "USD",
+    "tier": "paid-standard",
+    "inputUsd": 0.00021,
+    "uncachedInputUsd": 0.00021,
+    "cachedInputUsd": 0,
+    "outputUsd": 0.0025665,
+    "totalUsd": 0.0027765000000000003,
+    "rates": {
+      "inputPerMillionTokens": 0.25,
+      "cachedInputPerMillionTokens": 0.025,
+      "outputPerMillionTokens": 1.5,
+      "outputIncludesThinking": true
+    },
+    "pricingCheckedOn": "2026-06-25",
+    "pricingSourceUrl": "https://ai.google.dev/gemini-api/docs/pricing"
+  },
+  "source": {
+    "id": "bal-e-jibril-part02-21-خودی-وہ-بحر-ہے-جس-کا-کوئی",
+    "title": "خودی وہ بحر ہے جس کا کوئی کنارہ نہیں",
+    "sourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part02/21.htm",
+    "legacySourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part02/21.htm",
+    "sequence": 37,
+    "section": {
+      "key": "part02",
+      "kind": "ghazal",
+      "collection": "بالِ جبریل · حصہ دوم"
+    },
+    "collection": "بالِ جبریل · حصہ دوم",
+    "sourceChecked": true,
+    "importStatus": "reviewed_against_iqbal_academy_html",
+    "reviewNotes": [
+      "Promoted from full-book Academy import for batch generation.",
+      "Generated explanation, translation, context, and word meanings still require editorial review before public use."
+    ],
+    "verses": [
+      {
+        "lines": [
+          "خودی وہ بحر ہے جس کا کوئی کنارہ نہیں",
+          "تو آبجو اسے سمجھا اگر تو چارہ نہیں"
+        ]
+      },
+      {
+        "lines": [
+          "طلسم گنبد گردوں کو توڑ سکتے ہیں",
+          "زجاج کی یہ عمارت ہے، سنگ خارہ نہیں"
+        ]
+      },
+      {
+        "lines": [
+          "خودی میں ڈوبتے ہیں پھر ابھر بھی آتے ہیں",
+          "مگر یہ حوصلہ مرد ہیچ کارہ نہیں"
+        ]
+      },
+      {
+        "lines": [
+          "ترے مقام کو انجم شناس کیا جانے",
+          "کہ خاک زندہ ہے تو، تابع ستارہ نہیں"
+        ]
+      },
+      {
+        "lines": [
+          "یہیں بہشت بھی ہے، حور و جبرئیل بھی ہے",
+          "تری نگہ میں ابھی شوخی نظارہ نہیں"
+        ]
+      },
+      {
+        "lines": [
+          "مرے جنوں نے زمانے کو خوب پہچانا",
+          "وہ پیرہن مجھے بخشا کہ پارہ پارہ نہیں"
+        ]
+      },
+      {
+        "lines": [
+          "غضب ہے، عین کرم میں بخیل ہے فطرت",
+          "کہ لعل ناب میں آتش تو ہے، شرارہ نہیں"
+        ]
+      }
+    ],
+    "verification": {
+      "source": "Iqbal Academy Pakistan Unicode HTML",
+      "checkedOn": "2026-07-21",
+      "note": "Promoted from the full-book Academy import for batch generation."
+    }
+  },
+  "annotations": {
+    "verseAnnotations": [
+      {
+        "verseIndex": 0,
+        "explanationUrdu": "شاعر خودی کی وسعت کو سمندر سے تشبیہ دے رہا ہے۔ اس کا کہنا ہے کہ خودی ایک لامحدود حقیقت ہے، اسے کسی چھوٹی ندی یا محدود چیز سمجھنا انسان کی اپنی کوتاہ نظری ہے۔",
+        "englishTranslation": "Khudi is an ocean that has no shore; if you consider it a stream, you have no remedy.",
+        "difficultWords": [
+          {
+            "term": "بحر",
+            "meaningUrdu": "سمندر"
+          },
+          {
+            "term": "آبجو",
+            "meaningUrdu": "چھوٹی ندی"
+          },
+          {
+            "term": "چارہ",
+            "meaningUrdu": "علاج یا تدبیر"
+          }
+        ]
+      },
+      {
+        "verseIndex": 1,
+        "explanationUrdu": "یہاں آسمان کو ایک نازک شیشے کی عمارت قرار دیا گیا ہے جسے خودی کی طاقت سے توڑا جا سکتا ہے۔ یہ خودی کی قوتِ ارادی کی بلندی کی طرف اشارہ ہو سکتا ہے۔",
+        "englishTranslation": "One can break the spell of the sky's dome; it is a building of glass, not of hard stone.",
+        "difficultWords": [
+          {
+            "term": "طلسم",
+            "meaningUrdu": "جادو یا فریب"
+          },
+          {
+            "term": "گنبد گردوں",
+            "meaningUrdu": "آسمان"
+          },
+          {
+            "term": "زجاج",
+            "meaningUrdu": "شیشہ"
+          },
+          {
+            "term": "سنگ خارہ",
+            "meaningUrdu": "سخت پتھر"
+          }
+        ]
+      },
+      {
+        "verseIndex": 2,
+        "explanationUrdu": "خودی کی گہرائیوں میں اترنا اور پھر واپس آنا ایک ہمت کا کام ہے۔ شاعر کے نزدیک یہ کام کمزور انسانوں کے بس کی بات نہیں ہے۔",
+        "englishTranslation": "They dive into Khudi and then emerge again; but this is not the courage of a worthless man.",
+        "difficultWords": [
+          {
+            "term": "ابھر",
+            "meaningUrdu": "اوپر آنا"
+          },
+          {
+            "term": "حوصلہ",
+            "meaningUrdu": "ہمت"
+          },
+          {
+            "term": "ہیچ کارہ",
+            "meaningUrdu": "نکما یا بے کار"
+          }
+        ]
+      },
+      {
+        "verseIndex": 3,
+        "explanationUrdu": "انسان کی اہمیت ستاروں کی گردش سے بلند ہے۔ شاعر کہتا ہے کہ انسان مٹی سے بنا ہے مگر اس میں زندگی ہے، اس لیے وہ ستاروں کا محتاج نہیں ہے۔",
+        "englishTranslation": "What does the astronomer know of your station; you are living dust, not a follower of the star.",
+        "difficultWords": [
+          {
+            "term": "مقام",
+            "meaningUrdu": "درجہ یا مرتبہ"
+          },
+          {
+            "term": "انجم شناس",
+            "meaningUrdu": "ستاروں کو پہچاننے والا"
+          },
+          {
+            "term": "تابع",
+            "meaningUrdu": "پیروکار یا ماتحت"
+          }
+        ]
+      },
+      {
+        "verseIndex": 4,
+        "explanationUrdu": "جنت اور فرشتے انسان کی اپنی نگاہ میں موجود ہیں۔ اگر انسان کی نظر میں گہرائی ہو تو وہ دنیا میں ہی ان کا مشاہدہ کر سکتا ہے۔",
+        "englishTranslation": "Paradise is here, and so are the Houri and Gabriel; your vision lacks the playfulness of observation.",
+        "difficultWords": [
+          {
+            "term": "بہشت",
+            "meaningUrdu": "جنت"
+          },
+          {
+            "term": "شوخی نظارہ",
+            "meaningUrdu": "دیکھنے کا انداز یا ذوق"
+          }
+        ]
+      },
+      {
+        "verseIndex": 5,
+        "explanationUrdu": "شاعر اپنے جنون کی بدولت دنیا کی حقیقت کو سمجھ گیا ہے اور اسے ایسی شناخت ملی ہے جو کبھی ختم یا بوسیدہ نہیں ہو سکتی۔",
+        "englishTranslation": "My passion has recognized the world well; it bestowed upon me a garment that is not torn to pieces.",
+        "difficultWords": [
+          {
+            "term": "جنون",
+            "meaningUrdu": "دیوانگی یا عشق"
+          },
+          {
+            "term": "پیرہن",
+            "meaningUrdu": "لباس"
+          },
+          {
+            "term": "پارہ پارہ",
+            "meaningUrdu": "ٹکڑے ٹکڑے"
+          }
+        ]
+      },
+      {
+        "verseIndex": 6,
+        "explanationUrdu": "فطرت کی سخاوت میں بھی ایک عجیب کنجوسی ہے۔ لعل (قیمتی پتھر) میں گرمی تو ہے مگر وہ چنگاری نہیں جو آگ لگا سکے۔",
+        "englishTranslation": "It is a pity that nature is stingy even in its generosity; that in the pure ruby there is heat, but no spark.",
+        "difficultWords": [
+          {
+            "term": "غضب",
+            "meaningUrdu": "افسوس یا ظلم"
+          },
+          {
+            "term": "عین کرم",
+            "meaningUrdu": "اصل نوازش"
+          },
+          {
+            "term": "بخیل",
+            "meaningUrdu": "کنجوس"
+          },
+          {
+            "term": "لعل ناب",
+            "meaningUrdu": "خالص سرخ پتھر"
+          },
+          {
+            "term": "شرارہ",
+            "meaningUrdu": "چنگاری"
+          }
+        ]
+      }
+    ],
+    "reflectionQuestion": "How does the poet's description of 'Khudi' as an ocean challenge the reader's perception of their own limitations?",
+    "takeaway": "The poem emphasizes that human potential is vast and independent of external forces like fate or celestial bodies, provided one possesses the courage to explore their inner self.",
+    "themes": [
+      "Khudi (Selfhood)",
+      "Human Potential",
+      "Spiritual Insight",
+      "Courage"
+    ],
+    "historicalContext": {
+      "period": "Unknown",
+      "place": "Unknown",
+      "summaryUrdu": "یہ نظم بالِ جبریل کے دوسرے حصے میں شامل ہے۔ اس مجموعے کی اشاعت کے بارے میں کوئی مخصوص تاریخی مقام یا وقت نظم کے متن میں درج نہیں ہے۔",
+      "summaryEnglish": "This poem is included in the second part of Bal-e-Jibril. No specific historical place or time of composition is provided within the text of the poem.",
+      "confidence": "likely",
+      "sourceNote": "Context derived from the collection-level metadata provided in the source."
+    },
+    "editorialWarnings": [
+      "The interpretation of 'Khudi' as a philosophical concept is based on general literary consensus regarding Iqbal's work, but the specific poem text does not explicitly define the term.",
+      "The historical context is limited to the collection level as no specific date or location is provided for this individual poem."
+    ]
+  }
+}

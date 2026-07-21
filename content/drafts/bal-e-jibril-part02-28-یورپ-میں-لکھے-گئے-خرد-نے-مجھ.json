@@ -1,0 +1,253 @@
+{
+  "schemaVersion": 1,
+  "id": "bal-e-jibril-part02-28-یورپ-میں-لکھے-گئے-خرد-نے-مجھ",
+  "status": "draft",
+  "generatedAt": "2026-07-21T12:31:48.769Z",
+  "generator": {
+    "provider": "google-gemini-ai-studio",
+    "model": "gemini-3.1-flash-lite"
+  },
+  "usage": {
+    "source": "generateContent.usageMetadata",
+    "inputTokens": 849,
+    "cachedInputTokens": 0,
+    "outputTokens": 1535,
+    "thinkingTokens": 0,
+    "totalTokens": 2384
+  },
+  "cost": {
+    "currency": "USD",
+    "tier": "paid-standard",
+    "inputUsd": 0.00021225,
+    "uncachedInputUsd": 0.00021225,
+    "cachedInputUsd": 0,
+    "outputUsd": 0.0023025,
+    "totalUsd": 0.00251475,
+    "rates": {
+      "inputPerMillionTokens": 0.25,
+      "cachedInputPerMillionTokens": 0.025,
+      "outputPerMillionTokens": 1.5,
+      "outputIncludesThinking": true
+    },
+    "pricingCheckedOn": "2026-06-25",
+    "pricingSourceUrl": "https://ai.google.dev/gemini-api/docs/pricing"
+  },
+  "source": {
+    "id": "bal-e-jibril-part02-28-یورپ-میں-لکھے-گئے-خرد-نے-مجھ",
+    "title": ") یورپ میں لکھے گئے ( خرد نے مجھ کو عطا کی نظر حکیمانہ",
+    "sourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part02/28.htm",
+    "legacySourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part02/28.htm",
+    "sequence": 44,
+    "section": {
+      "key": "part02",
+      "kind": "ghazal",
+      "collection": "بالِ جبریل · حصہ دوم"
+    },
+    "collection": "بالِ جبریل · حصہ دوم",
+    "sourceChecked": true,
+    "importStatus": "reviewed_against_iqbal_academy_html",
+    "reviewNotes": [
+      "Promoted from full-book Academy import for batch generation.",
+      "Generated explanation, translation, context, and word meanings still require editorial review before public use."
+    ],
+    "verses": [
+      {
+        "lines": [
+          "خرد نے مجھ کو عطا کی نظر حکیمانہ",
+          "سکھائی عشق نے مجھ کو حدیث رندانہ"
+        ]
+      },
+      {
+        "lines": [
+          "نہ بادہ ہے، نہ صراحی، نہ دور پیمانہ",
+          "فقط نگاہ سے رنگیں ہے بزم جانانہ"
+        ]
+      },
+      {
+        "lines": [
+          "مری نوائے پریشاں کو شاعری نہ سمجھ",
+          "کہ میں ہوں محرم راز درون میخانہ"
+        ]
+      },
+      {
+        "lines": [
+          "کلی کو دیکھ کہ ہے تشنہ نسیم سحر",
+          "اسی میں ہے مرے دل کا تمام افسانہ"
+        ]
+      },
+      {
+        "lines": [
+          "کوئی بتائے مجھے یہ غیاب ہے کہ حضور",
+          "سب آشنا ہیں یہاں، ایک میں ہوں بیگانہ"
+        ]
+      },
+      {
+        "lines": [
+          "فرنگ میں کوئی دن اور بھی ٹھہر جاؤں",
+          "مرے جنوں کو سنبھالے اگر یہ ویرانہ"
+        ]
+      },
+      {
+        "lines": [
+          "مقام عقل سے آساں گزر گیا اقبال",
+          "مقام شوق میں کھویا گیا وہ فرزانہ"
+        ]
+      }
+    ],
+    "verification": {
+      "source": "Iqbal Academy Pakistan Unicode HTML",
+      "checkedOn": "2026-07-21",
+      "note": "Promoted from the full-book Academy import for batch generation."
+    }
+  },
+  "annotations": {
+    "verseAnnotations": [
+      {
+        "verseIndex": 0,
+        "explanationUrdu": "شاعر کہتا ہے کہ عقل نے اسے دنیا کو گہرائی سے دیکھنے کی صلاحیت دی ہے، جبکہ عشق نے اسے بے باک اور مستی بھرا اندازِ فکر سکھایا ہے۔",
+        "englishTranslation": "Intellect granted me a wise vision, while Love taught me the discourse of the libertine.",
+        "difficultWords": [
+          {
+            "term": "خرد",
+            "meaningUrdu": "عقل"
+          },
+          {
+            "term": "حکیمانہ",
+            "meaningUrdu": "دانشمندانہ"
+          },
+          {
+            "term": "حدیث رندانہ",
+            "meaningUrdu": "بے باک گفتگو"
+          }
+        ]
+      },
+      {
+        "verseIndex": 1,
+        "explanationUrdu": "یہاں بزمِ جانانہ کی کیفیت کا ذکر ہے جہاں ظاہری شراب یا سامانِ مے نوشی کے بغیر ہی نگاہوں کی تاثیر سے محفل رنگین ہے۔",
+        "englishTranslation": "There is neither wine, nor decanter, nor the passing of the cup; the gathering of the beloved is colorful merely by a glance.",
+        "difficultWords": [
+          {
+            "term": "بادہ",
+            "meaningUrdu": "شراب"
+          },
+          {
+            "term": "صراحی",
+            "meaningUrdu": "شراب کا برتن"
+          },
+          {
+            "term": "بزم",
+            "meaningUrdu": "محفل"
+          }
+        ]
+      },
+      {
+        "verseIndex": 2,
+        "explanationUrdu": "شاعر اپنی شاعری کو محض فن نہیں بلکہ میخانے کے باطنی رازوں کی ترجمانی قرار دیتا ہے۔",
+        "englishTranslation": "Do not consider my scattered melodies as mere poetry, for I am privy to the secrets within the tavern.",
+        "difficultWords": [
+          {
+            "term": "نوائے پریشاں",
+            "meaningUrdu": "بکھری ہوئی آوازیں"
+          },
+          {
+            "term": "محرم",
+            "meaningUrdu": "رازدار"
+          },
+          {
+            "term": "میخانہ",
+            "meaningUrdu": "شراب خانہ"
+          }
+        ]
+      },
+      {
+        "verseIndex": 3,
+        "explanationUrdu": "کلی کا صبح کی ہوا کا منتظر ہونا شاعر کے دل کی کیفیت اور اس کی تڑپ کی علامت معلوم ہوتا ہے۔",
+        "englishTranslation": "Look at the bud, it is thirsty for the morning breeze; in this lies the entire story of my heart.",
+        "difficultWords": [
+          {
+            "term": "تشنہ",
+            "meaningUrdu": "پیاسا"
+          },
+          {
+            "term": "نسیم سحر",
+            "meaningUrdu": "صبح کی ٹھنڈی ہوا"
+          }
+        ]
+      },
+      {
+        "verseIndex": 4,
+        "explanationUrdu": "شاعر اس کیفیت میں ہے جہاں اسے سمجھ نہیں آ رہا کہ وہ حقیقت کے قریب ہے یا دور، کیونکہ باقی سب واقف معلوم ہوتے ہیں اور وہ خود کو اجنبی محسوس کرتا ہے۔",
+        "englishTranslation": "Let someone tell me if this is absence or presence; everyone here is familiar, only I am a stranger.",
+        "difficultWords": [
+          {
+            "term": "غیاب",
+            "meaningUrdu": "غیر موجودگی"
+          },
+          {
+            "term": "حضور",
+            "meaningUrdu": "موجودگی"
+          },
+          {
+            "term": "آشنا",
+            "meaningUrdu": "واقف"
+          }
+        ]
+      },
+      {
+        "verseIndex": 5,
+        "explanationUrdu": "شاعر فرنگ (یورپ) میں قیام کے بارے میں سوچ رہا ہے کہ اگر وہاں کا ماحول اس کے جنون کو سنبھال سکے تو وہ کچھ دن اور ٹھہر جائے۔",
+        "englishTranslation": "I might stay a few more days in Europe, if this wilderness could sustain my madness.",
+        "difficultWords": [
+          {
+            "term": "فرنگ",
+            "meaningUrdu": "یورپ"
+          },
+          {
+            "term": "جنوں",
+            "meaningUrdu": "دیوانگی"
+          },
+          {
+            "term": "ویرانہ",
+            "meaningUrdu": "اجاڑ جگہ"
+          }
+        ]
+      },
+      {
+        "verseIndex": 6,
+        "explanationUrdu": "اقبال کہتا ہے کہ عقل کا مقام تو آسانی سے طے ہو گیا، لیکن شوق اور عشق کی منزل میں وہ دانشمند شخص کھو گیا ہے۔",
+        "englishTranslation": "I passed the station of intellect easily, Iqbal; that wise man was lost in the station of longing.",
+        "difficultWords": [
+          {
+            "term": "مقام",
+            "meaningUrdu": "درجہ یا منزل"
+          },
+          {
+            "term": "فرزانہ",
+            "meaningUrdu": "عقلمند"
+          }
+        ]
+      }
+    ],
+    "reflectionQuestion": "How does the poet contrast the roles of intellect (khirad) and longing (shauq) in his spiritual journey?",
+    "takeaway": "The poem explores the tension between rational wisdom and the intuitive, passionate insights gained through love and longing.",
+    "themes": [
+      "Intellect vs. Intuition",
+      "Spiritual Longing",
+      "Alienation",
+      "Self-Discovery"
+    ],
+    "historicalContext": {
+      "period": "Bal-e-Jibril (1935)",
+      "place": "Europe",
+      "summaryUrdu": "یہ نظم بالِ جبریل کے حصہ دوم میں شامل ہے، جس کا عنوان 'یورپ میں لکھے گئے' ہے۔",
+      "summaryEnglish": "This poem is part of the second section of Bal-e-Jibril, titled 'Written in Europe'.",
+      "confidence": "verified",
+      "sourceNote": "The title explicitly mentions the location as Europe, and the collection is Bal-e-Jibril."
+    },
+    "editorialWarnings": [
+      "The interpretation of 'Europe' as a physical location versus a metaphorical state of mind remains subjective.",
+      "The term 'Rindana' carries complex Sufi connotations that may not be fully captured in a simple lexical definition.",
+      "The poem's sequence and context are based on the Iqbal Academy Pakistan digital archive."
+    ]
+  }
+}

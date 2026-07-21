@@ -1,0 +1,250 @@
+{
+  "schemaVersion": 1,
+  "id": "bal-e-jibril-part02-33-خردمندوں-سے-کیا-پوچھوں-کہ-میری-ابتدا",
+  "status": "draft",
+  "generatedAt": "2026-07-21T12:32:35.261Z",
+  "generator": {
+    "provider": "google-gemini-ai-studio",
+    "model": "gemini-3.1-flash-lite"
+  },
+  "usage": {
+    "source": "generateContent.usageMetadata",
+    "inputTokens": 884,
+    "cachedInputTokens": 0,
+    "outputTokens": 1652,
+    "thinkingTokens": 0,
+    "totalTokens": 2536
+  },
+  "cost": {
+    "currency": "USD",
+    "tier": "paid-standard",
+    "inputUsd": 0.000221,
+    "uncachedInputUsd": 0.000221,
+    "cachedInputUsd": 0,
+    "outputUsd": 0.002478,
+    "totalUsd": 0.002699,
+    "rates": {
+      "inputPerMillionTokens": 0.25,
+      "cachedInputPerMillionTokens": 0.025,
+      "outputPerMillionTokens": 1.5,
+      "outputIncludesThinking": true
+    },
+    "pricingCheckedOn": "2026-06-25",
+    "pricingSourceUrl": "https://ai.google.dev/gemini-api/docs/pricing"
+  },
+  "source": {
+    "id": "bal-e-jibril-part02-33-خردمندوں-سے-کیا-پوچھوں-کہ-میری-ابتدا",
+    "title": "خردمندوں سے کیا پوچھوں کہ میری ابتدا کیا ہے",
+    "sourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part02/33.htm",
+    "legacySourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part02/33.htm",
+    "sequence": 49,
+    "section": {
+      "key": "part02",
+      "kind": "ghazal",
+      "collection": "بالِ جبریل · حصہ دوم"
+    },
+    "collection": "بالِ جبریل · حصہ دوم",
+    "sourceChecked": true,
+    "importStatus": "reviewed_against_iqbal_academy_html",
+    "reviewNotes": [
+      "Promoted from full-book Academy import for batch generation.",
+      "Generated explanation, translation, context, and word meanings still require editorial review before public use."
+    ],
+    "verses": [
+      {
+        "lines": [
+          "خردمندوں سے کیا پوچھوں کہ میری ابتدا کیا ہے",
+          "کہ میں اس فکر میں رہتا ہوں، میری انتہا کیا ہے"
+        ]
+      },
+      {
+        "lines": [
+          "خودی کو کر بلند اتنا کہ ہر تقدیر سے پہلے",
+          "خدا بندے سے خود پوچھے، بتا تیری رضا کیا ہے"
+        ]
+      },
+      {
+        "lines": [
+          "مقام گفتگو کیا ہے اگر میں کیمیا گرہوں",
+          "یہی سوز نفس ہے، اور میری کیمیا کیا ہے!"
+        ]
+      },
+      {
+        "lines": [
+          "نظر آئیں مجھے تقدیر کی گہرائیاں اس میں",
+          "نہ پوچھ اے ہم نشیں مجھ سے وہ چشم سرمہ سا کیا ہے"
+        ]
+      },
+      {
+        "lines": [
+          "اگر ہوتا وہ مجذوب فرنگی اس زمانے میں",
+          "تو اقبال اس کو سمجھاتا مقام کبریا کیا ہے"
+        ]
+      },
+      {
+        "lines": [
+          "نواے صبح گاہی نے جگر خوں کر دیا میرا",
+          "خدایا جس خطا کی یہ سزا ہے، وہ خطا کیا ہے!"
+        ]
+      },
+      {
+        "lines": [
+          "جرمنی کا مشہور محذوب فلسفی نطشہ جو اپنے قلبی واردات کا صحیح اندازہ نہ کرسکا",
+          "اوراس لیے اس کے فلسفیانہ افکار نے اسے غلط راستے پر ڈال دیا"
+        ]
+      }
+    ],
+    "verification": {
+      "source": "Iqbal Academy Pakistan Unicode HTML",
+      "checkedOn": "2026-07-21",
+      "note": "Promoted from the full-book Academy import for batch generation."
+    }
+  },
+  "annotations": {
+    "verseAnnotations": [
+      {
+        "verseIndex": 0,
+        "explanationUrdu": "شاعر یہاں یہ کہنا چاہ رہا ہے کہ دنیا دار اور عقل پرست لوگوں سے اپنی حقیقت پوچھنے کا کوئی فائدہ نہیں، کیونکہ اصل فکر تو یہ ہے کہ انسان کا انجام کیا ہوگا۔",
+        "englishTranslation": "Why should I ask the wise what my beginning is, for I remain occupied with the thought of what my end shall be.",
+        "difficultWords": [
+          {
+            "term": "خردمندوں",
+            "meaningUrdu": "عقل مند لوگ"
+          },
+          {
+            "term": "ابتدا",
+            "meaningUrdu": "شروعات"
+          },
+          {
+            "term": "انتہا",
+            "meaningUrdu": "انجام"
+          }
+        ]
+      },
+      {
+        "verseIndex": 1,
+        "explanationUrdu": "اس شعر میں خودی کی بلندی کا ذکر ہے۔ شاعر کا خیال ہے کہ جب انسان اپنی خودی کو اتنا بلند کر لے کہ وہ خدا کی مرضی کے قریب ہو جائے، تو خدا خود اس سے اس کی خواہش پوچھتا ہے۔",
+        "englishTranslation": "Elevate your selfhood to such heights that before every decree, God Himself asks the servant, 'Tell me, what is your will?'",
+        "difficultWords": [
+          {
+            "term": "خودی",
+            "meaningUrdu": "ذات کا احساس"
+          },
+          {
+            "term": "تقدیر",
+            "meaningUrdu": "مقدر"
+          },
+          {
+            "term": "رضا",
+            "meaningUrdu": "مرضی"
+          }
+        ]
+      },
+      {
+        "verseIndex": 2,
+        "explanationUrdu": "شاعر یہاں اپنی کیمیا گری یعنی روحانی تبدیلی کے عمل کا ذکر کر رہا ہے۔ وہ کہتا ہے کہ اس کا اصل کمال اس کے اندر کا سوز و گداز ہے۔",
+        "englishTranslation": "What is the point of discussion if I am an alchemist? This burning of the soul is all I have; what else is my alchemy?",
+        "difficultWords": [
+          {
+            "term": "کیمیا گر",
+            "meaningUrdu": "کیمیا بنانے والا"
+          },
+          {
+            "term": "سوزِ نفس",
+            "meaningUrdu": "دل کا درد یا تڑپ"
+          }
+        ]
+      },
+      {
+        "verseIndex": 3,
+        "explanationUrdu": "شاعر کسی خاص بصیرت یا نگاہ کا ذکر کر رہا ہے جس میں اسے تقدیر کے راز نظر آتے ہیں۔ وہ اپنے ساتھی کو اس کے بارے میں بتانے سے گریز کر رہا ہے۔",
+        "englishTranslation": "I see the depths of destiny in it; do not ask me, O companion, what that kohl-stained eye is.",
+        "difficultWords": [
+          {
+            "term": "گہرائیاں",
+            "meaningUrdu": "گہرائی"
+          },
+          {
+            "term": "ہم نشیں",
+            "meaningUrdu": "دوست"
+          },
+          {
+            "term": "چشم سرمہ سا",
+            "meaningUrdu": "سرمہ لگی آنکھ"
+          }
+        ]
+      },
+      {
+        "verseIndex": 4,
+        "explanationUrdu": "یہاں ایک مغربی فلسفی کا ذکر ہے جس کے بارے میں شاعر کا خیال ہے کہ اگر وہ اس کے سامنے ہوتا تو اسے کبریا کا صحیح مفہوم سمجھا سکتا تھا۔",
+        "englishTranslation": "If that ecstatic Westerner were in this era, then Iqbal would have explained to him what the status of Divine Majesty is.",
+        "difficultWords": [
+          {
+            "term": "مجذوب",
+            "meaningUrdu": "دیوانہ یا مست"
+          },
+          {
+            "term": "فرنگی",
+            "meaningUrdu": "مغربی"
+          },
+          {
+            "term": "کبریا",
+            "meaningUrdu": "بڑائی"
+          }
+        ]
+      },
+      {
+        "verseIndex": 5,
+        "explanationUrdu": "شاعر اپنی صبح کی دعاؤں اور آہ و زاری کا ذکر کر رہا ہے جو اس کے لیے تکلیف کا باعث بن رہی ہیں۔ وہ خدا سے اپنی اس خطا کے بارے میں پوچھ رہا ہے جس کی اسے یہ سزا مل رہی ہے۔",
+        "englishTranslation": "The song of the early morning has made my liver bleed; O God, what is the fault for which this is the punishment?",
+        "difficultWords": [
+          {
+            "term": "نواے صبح گاہی",
+            "meaningUrdu": "صبح کی آواز"
+          },
+          {
+            "term": "جگر خوں",
+            "meaningUrdu": "انتہائی دکھ"
+          }
+        ]
+      },
+      {
+        "verseIndex": 6,
+        "explanationUrdu": "یہ شعر ایک وضاحتی نوٹ ہے جس میں نطشے کے فلسفے کے بارے میں رائے دی گئی ہے کہ وہ اپنی قلبی کیفیات کو سمجھنے میں ناکام رہا۔",
+        "englishTranslation": "Nietzsche, the famous ecstatic philosopher of Germany, who could not correctly estimate his heart's experiences, and therefore his philosophical thoughts led him on the wrong path.",
+        "difficultWords": [
+          {
+            "term": "قلبی واردات",
+            "meaningUrdu": "دل کی کیفیات"
+          },
+          {
+            "term": "افکار",
+            "meaningUrdu": "خیالات"
+          }
+        ]
+      }
+    ],
+    "reflectionQuestion": "How does the poet's concept of 'Khudi' (selfhood) reconcile the tension between human free will and divine decree?",
+    "takeaway": "The poem emphasizes that true spiritual growth involves an internal burning (soz) and an elevation of the self that seeks alignment with the Divine will rather than mere intellectual inquiry.",
+    "themes": [
+      "Khudi (Selfhood)",
+      "Divine Majesty",
+      "Spiritual Inquiry",
+      "Destiny",
+      "Critique of Western Philosophy"
+    ],
+    "historicalContext": {
+      "period": "Bal-e-Jibril (1935)",
+      "place": "Unknown",
+      "summaryUrdu": "یہ نظم بالِ جبریل کے دوسرے حصے میں شامل ہے۔ اس مجموعے کی اشاعت 1935 میں ہوئی۔",
+      "summaryEnglish": "This poem is part of the second section of Bal-e-Jibril, which was published in 1935.",
+      "confidence": "likely",
+      "sourceNote": "Context derived from the collection publication metadata provided."
+    },
+    "editorialWarnings": [
+      "The interpretation of the 'ecstatic Westerner' as Nietzsche is based on the provided metadata note, which may be an interpretive addition rather than the poet's explicit text.",
+      "The explanation of 'Khudi' is a common literary interpretation and should not be taken as the only possible meaning.",
+      "The translation of 'Jigar khoon' is metaphorical and reflects the poetic intensity rather than a literal physiological state."
+    ]
+  }
+}

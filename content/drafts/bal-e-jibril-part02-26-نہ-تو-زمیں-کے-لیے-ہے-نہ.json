@@ -1,0 +1,262 @@
+{
+  "schemaVersion": 1,
+  "id": "bal-e-jibril-part02-26-نہ-تو-زمیں-کے-لیے-ہے-نہ",
+  "status": "draft",
+  "generatedAt": "2026-07-21T12:31:35.741Z",
+  "generator": {
+    "provider": "google-gemini-ai-studio",
+    "model": "gemini-3.1-flash-lite"
+  },
+  "usage": {
+    "source": "generateContent.usageMetadata",
+    "inputTokens": 876,
+    "cachedInputTokens": 0,
+    "outputTokens": 1773,
+    "thinkingTokens": 0,
+    "totalTokens": 2649
+  },
+  "cost": {
+    "currency": "USD",
+    "tier": "paid-standard",
+    "inputUsd": 0.000219,
+    "uncachedInputUsd": 0.000219,
+    "cachedInputUsd": 0,
+    "outputUsd": 0.0026595,
+    "totalUsd": 0.0028785,
+    "rates": {
+      "inputPerMillionTokens": 0.25,
+      "cachedInputPerMillionTokens": 0.025,
+      "outputPerMillionTokens": 1.5,
+      "outputIncludesThinking": true
+    },
+    "pricingCheckedOn": "2026-06-25",
+    "pricingSourceUrl": "https://ai.google.dev/gemini-api/docs/pricing"
+  },
+  "source": {
+    "id": "bal-e-jibril-part02-26-نہ-تو-زمیں-کے-لیے-ہے-نہ",
+    "title": "نہ تو زمیں کے لیے ہے نہ آسماں کے لیے",
+    "sourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part02/26.htm",
+    "legacySourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part02/26.htm",
+    "sequence": 42,
+    "section": {
+      "key": "part02",
+      "kind": "ghazal",
+      "collection": "بالِ جبریل · حصہ دوم"
+    },
+    "collection": "بالِ جبریل · حصہ دوم",
+    "sourceChecked": true,
+    "importStatus": "reviewed_against_iqbal_academy_html",
+    "reviewNotes": [
+      "Promoted from full-book Academy import for batch generation.",
+      "Generated explanation, translation, context, and word meanings still require editorial review before public use."
+    ],
+    "verses": [
+      {
+        "lines": [
+          "نہ تو زمیں کے لیے ہے نہ آسماں کے لیے",
+          "جہاں ہے تیرے لیے، تو نہیں جہاں کے لیے"
+        ]
+      },
+      {
+        "lines": [
+          "یہ عقل و دل ہیں شرر شعلہ محبت کے",
+          "وہ خار و خس کے لیے ہے، یہ نیستاں کے لیے"
+        ]
+      },
+      {
+        "lines": [
+          "مقام پرورش آہ و نالہ ہے یہ چمن",
+          "نہ سیر گل کے لیے ہے نہ آشیاں کے لیے"
+        ]
+      },
+      {
+        "lines": [
+          "رہے گا راوی و نیل و فرات میں کب تک",
+          "ترا سفینہ کہ ہے بحر بے کراں کے لیے!"
+        ]
+      },
+      {
+        "lines": [
+          "نشان راہ دکھاتے تھے جو ستاروں کو",
+          "ترس گئے ہیں کسی مرد راہ داں کے لیے"
+        ]
+      },
+      {
+        "lines": [
+          "نگہ بلند، سخن دل نواز، جاں پرسوز",
+          "یہی ہے رخت سفر میر کارواں کے لیے"
+        ]
+      },
+      {
+        "lines": [
+          "ذرا سی بات تھی، اندیشہ عجم نے اسے",
+          "بڑھا دیا ہے فقط زیب داستاں کے لیے"
+        ]
+      },
+      {
+        "lines": [
+          "مرے گلو میں ہے اک نغمہ جبرئیل آشوب",
+          "سنبھال کر جسے رکھا ہے لامکاں کے لیے"
+        ]
+      }
+    ],
+    "verification": {
+      "source": "Iqbal Academy Pakistan Unicode HTML",
+      "checkedOn": "2026-07-21",
+      "note": "Promoted from the full-book Academy import for batch generation."
+    }
+  },
+  "annotations": {
+    "verseAnnotations": [
+      {
+        "verseIndex": 0,
+        "explanationUrdu": "اس شعر میں انسان کی عظمت اور اس کے مقصدِ حیات کی طرف اشارہ کیا گیا ہے۔ شاعر کہتا ہے کہ انسان کی تخلیق محض دنیاوی زندگی گزارنے یا آسمانی حدود تک محدود رہنے کے لیے نہیں ہے، بلکہ پوری کائنات انسان کے لیے بنائی گئی ہے تاکہ وہ اس میں غور و فکر کرے۔",
+        "englishTranslation": "You are neither for the earth nor for the sky; the world is for you, you are not for the world.",
+        "difficultWords": [
+          {
+            "term": "زمیں",
+            "meaningUrdu": "زمین"
+          },
+          {
+            "term": "آسماں",
+            "meaningUrdu": "آسمان"
+          }
+        ]
+      },
+      {
+        "verseIndex": 1,
+        "explanationUrdu": "یہاں عقل اور دل کو محبت کے شعلے سے نکلنے والی چنگاریوں سے تشبیہ دی گئی ہے۔ شاعر کا خیال ہے کہ عقل دنیاوی معاملات (خار و خس) کے لیے ہے جبکہ دل عشقِ حقیقی کی آگ (نیستاں) کے لیے ہے۔",
+        "englishTranslation": "These intellect and heart are sparks of the flame of love; that is for thorns and straw, this is for the reed-bed.",
+        "difficultWords": [
+          {
+            "term": "شرر",
+            "meaningUrdu": "چنگاری"
+          },
+          {
+            "term": "خار و خس",
+            "meaningUrdu": "کانٹے اور تنکے"
+          },
+          {
+            "term": "نیستاں",
+            "meaningUrdu": "سرکنڈوں کا جنگل"
+          }
+        ]
+      },
+      {
+        "verseIndex": 2,
+        "explanationUrdu": "شاعر دنیا کو ایک ایسی جگہ قرار دیتا ہے جہاں انسان کو اپنے دکھوں اور آہ و فغاں کے ذریعے اپنی روح کی تربیت کرنی چاہیے۔ یہ جگہ محض تفریح یا سکون کے لیے نہیں ہے۔",
+        "englishTranslation": "This garden is a place for nurturing sighs and lamentations; it is neither for strolling among flowers nor for a nest.",
+        "difficultWords": [
+          {
+            "term": "پرورش",
+            "meaningUrdu": "پالنا"
+          },
+          {
+            "term": "آشیاں",
+            "meaningUrdu": "گھونسلا"
+          }
+        ]
+      },
+      {
+        "verseIndex": 3,
+        "explanationUrdu": "انسان کی ہمت اور اس کے عزم کو مخاطب کیا گیا ہے۔ شاعر کہتا ہے کہ انسان کا ظرف بہت وسیع ہے، اسے محدود دریاؤں تک محدود نہیں رہنا چاہیے بلکہ اسے لامتناہی سمندروں کی تلاش کرنی چاہیے۔",
+        "englishTranslation": "How long will your ship remain in the Ravi, the Nile, and the Euphrates; it is meant for the boundless ocean!",
+        "difficultWords": [
+          {
+            "term": "سفینہ",
+            "meaningUrdu": "کشتی"
+          },
+          {
+            "term": "بحر بے کراں",
+            "meaningUrdu": "بے کنار سمندر"
+          }
+        ]
+      },
+      {
+        "verseIndex": 4,
+        "explanationUrdu": "یہاں ایک ایسے دور کی عکاسی ہے جہاں رہنمائی کرنے والے افراد کی کمی ہے۔ جو لوگ کبھی ستاروں کو راستہ دکھاتے تھے، اب وہ خود کسی رہنما کی تلاش میں ہیں۔",
+        "englishTranslation": "Those who used to show the path to the stars are now longing for a guide.",
+        "difficultWords": [
+          {
+            "term": "نشان راہ",
+            "meaningUrdu": "راستے کی علامت"
+          },
+          {
+            "term": "مرد راہ داں",
+            "meaningUrdu": "راستہ جاننے والا"
+          }
+        ]
+      },
+      {
+        "verseIndex": 5,
+        "explanationUrdu": "ایک مثالی رہنما کی صفات بیان کی گئی ہیں۔ بلند نگاہی، دل کو چھو لینے والی گفتگو اور جذبے سے بھری ہوئی روح ہی وہ سامان ہے جو ایک قافلے کے سالار کے لیے ضروری ہے۔",
+        "englishTranslation": "High vision, heart-pleasing speech, and a soul filled with passion; this is the travel gear for the leader of the caravan.",
+        "difficultWords": [
+          {
+            "term": "نگہ بلند",
+            "meaningUrdu": "اونچی سوچ"
+          },
+          {
+            "term": "رخت سفر",
+            "meaningUrdu": "سفر کا سامان"
+          }
+        ]
+      },
+      {
+        "verseIndex": 6,
+        "explanationUrdu": "شاعر کہتا ہے کہ اصل بات سادہ تھی، لیکن عجمی فکر اور فلسفے نے اسے پیچیدہ بنا دیا ہے تاکہ اسے داستانوں میں دلچسپ بنایا جا سکے۔",
+        "englishTranslation": "It was a small matter, but the thought of Ajam has exaggerated it only for the beauty of the story.",
+        "difficultWords": [
+          {
+            "term": "اندیشہ عجم",
+            "meaningUrdu": "عجمی فکر"
+          },
+          {
+            "term": "زیب داستاں",
+            "meaningUrdu": "داستان کی زینت"
+          }
+        ]
+      },
+      {
+        "verseIndex": 7,
+        "explanationUrdu": "شاعر اپنے کلام کو ایک خاص امانت سمجھتا ہے جو جبرئیل کے لیے ایک اضطراب پیدا کرنے والا نغمہ ہے، جسے اس نے لامکاں (خدا کی بارگاہ) کے لیے محفوظ رکھا ہے۔",
+        "englishTranslation": "In my throat is a song that disturbs Gabriel, which I have kept safe for the placeless realm.",
+        "difficultWords": [
+          {
+            "term": "گلو",
+            "meaningUrdu": "گلا"
+          },
+          {
+            "term": "جبرئیل آشوب",
+            "meaningUrdu": "جبرئیل کو بے چین کرنے والا"
+          },
+          {
+            "term": "لامکاں",
+            "meaningUrdu": "وہ مقام جس کی کوئی جگہ نہ ہو"
+          }
+        ]
+      }
+    ],
+    "reflectionQuestion": "How does the poet's distinction between the 'intellect' and the 'heart' shape his view of human purpose in the universe?",
+    "takeaway": "The poem emphasizes that human potential is vast and meant for higher, spiritual pursuits rather than being confined to worldly or material limitations.",
+    "themes": [
+      "Human Potential",
+      "Spiritual Quest",
+      "Leadership",
+      "Critique of Intellectualism"
+    ],
+    "historicalContext": {
+      "period": "Unknown",
+      "place": "Unknown",
+      "summaryUrdu": "یہ کلام بالِ جبریل کے حصہ دوم میں شامل ہے۔ اس مجموعے کی اشاعت کا دور 1935 ہے۔",
+      "summaryEnglish": "This poem is included in the second part of Bal-e-Jibril, which was published in 1935.",
+      "confidence": "likely",
+      "sourceNote": "Context derived from the collection-level publication data provided in the source metadata."
+    },
+    "editorialWarnings": [
+      "The interpretation of 'Ajam' as 'Persian thought' is a common literary convention but remains an interpretation.",
+      "The term 'Lamakan' is a complex metaphysical concept; the explanation provided is a simplified approximation.",
+      "The historical context is based on the collection's publication date, not the specific date of the poem's composition."
+    ]
+  }
+}
