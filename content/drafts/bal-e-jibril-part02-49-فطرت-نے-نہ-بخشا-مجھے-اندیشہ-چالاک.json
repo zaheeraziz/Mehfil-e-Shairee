@@ -1,0 +1,173 @@
+{
+  "schemaVersion": 1,
+  "id": "bal-e-jibril-part02-49-فطرت-نے-نہ-بخشا-مجھے-اندیشہ-چالاک",
+  "status": "draft",
+  "generatedAt": "2026-08-08T13:51:18.699Z",
+  "generator": {
+    "provider": "google-gemini-ai-studio",
+    "model": "gemini-3.1-flash-lite"
+  },
+  "usage": {
+    "source": "generateContent.usageMetadata",
+    "inputTokens": 765,
+    "cachedInputTokens": 0,
+    "outputTokens": 1037,
+    "thinkingTokens": 0,
+    "totalTokens": 1802
+  },
+  "cost": {
+    "currency": "USD",
+    "tier": "paid-standard",
+    "inputUsd": 0.00019125,
+    "uncachedInputUsd": 0.00019125,
+    "cachedInputUsd": 0,
+    "outputUsd": 0.0015555,
+    "totalUsd": 0.00174675,
+    "rates": {
+      "inputPerMillionTokens": 0.25,
+      "cachedInputPerMillionTokens": 0.025,
+      "outputPerMillionTokens": 1.5,
+      "outputIncludesThinking": true
+    },
+    "pricingCheckedOn": "2026-06-25",
+    "pricingSourceUrl": "https://ai.google.dev/gemini-api/docs/pricing"
+  },
+  "source": {
+    "id": "bal-e-jibril-part02-49-فطرت-نے-نہ-بخشا-مجھے-اندیشہ-چالاک",
+    "title": "فطرت نے نہ بخشا مجھے اندیشہ چالاک",
+    "sourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part02/49.htm",
+    "legacySourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part02/49.htm",
+    "sequence": 65,
+    "section": {
+      "key": "part02",
+      "kind": "ghazal",
+      "collection": "بالِ جبریل · حصہ دوم"
+    },
+    "collection": "بالِ جبریل · حصہ دوم",
+    "sourceChecked": true,
+    "importStatus": "reviewed_against_iqbal_academy_html",
+    "reviewNotes": [
+      "Promoted from full-book Academy import for batch generation.",
+      "Generated explanation, translation, context, and word meanings still require editorial review before public use."
+    ],
+    "verses": [
+      {
+        "lines": [
+          "فطرت نے نہ بخشا مجھے اندیشہ چالاک",
+          "رکھتی ہے مگر طاقت پرواز مری خاک"
+        ]
+      },
+      {
+        "lines": [
+          "وہ خاک کہ ہے جس کا جنوں صیقل ادراک",
+          "وہ خاک کہ جبریل کی ہے جس سے قبا چاک"
+        ]
+      },
+      {
+        "lines": [
+          "وہ خاک کہ پروائے نشیمن نہیں رکھتی",
+          "چنتی نہیں پہنائے چمن سے خس و خاشاک"
+        ]
+      },
+      {
+        "lines": [
+          "اس خاک کو اللہ نے بخشے ہیں وہ آنسو",
+          "کرتی ہے چمک جن کی ستاروں کو عرق ناک"
+        ]
+      }
+    ],
+    "verification": {
+      "source": "Iqbal Academy Pakistan Unicode HTML",
+      "checkedOn": "2026-08-08",
+      "note": "Promoted from the full-book Academy import for batch generation."
+    }
+  },
+  "annotations": {
+    "verseAnnotations": [
+      {
+        "verseIndex": 0,
+        "explanationUrdu": "شاعر کہتا ہے کہ قدرت نے مجھے دنیاوی مکر و فریب یا بہت زیادہ سوچ بچار کی صلاحیت نہیں دی، لیکن میری مٹی میں بلندیوں تک پہنچنے کی ایک خاص قوت موجود ہے۔",
+        "englishTranslation": "Nature did not bestow upon me a cunning intellect, yet my dust possesses the power of flight.",
+        "difficultWords": [
+          {
+            "term": "اندیشہ چالاک",
+            "meaningUrdu": "مکارانہ سوچ یا ہوشیاری"
+          },
+          {
+            "term": "طاقت پرواز",
+            "meaningUrdu": "اڑنے کی قوت"
+          }
+        ]
+      },
+      {
+        "verseIndex": 1,
+        "explanationUrdu": "یہاں شاعر اپنی اس مٹی (انسانی حقیقت) کی تعریف کر رہا ہے جس کا جنون عقل کو چمکانے کا کام کرتا ہے اور جس کی عظمت کے سامنے فرشتوں کا مقام بھی ماند پڑ جاتا ہے۔",
+        "englishTranslation": "That dust whose passion is the polisher of perception, that dust by which the robe of Gabriel is torn.",
+        "difficultWords": [
+          {
+            "term": "جنوں",
+            "meaningUrdu": "دیوانگی یا شدید جذبہ"
+          },
+          {
+            "term": "صیقل",
+            "meaningUrdu": "چمکانے کا آلہ"
+          },
+          {
+            "term": "ادراک",
+            "meaningUrdu": "سمجھ بوجھ"
+          },
+          {
+            "term": "قبا چاک",
+            "meaningUrdu": "لباس پھٹا ہوا"
+          }
+        ]
+      },
+      {
+        "verseIndex": 2,
+        "explanationUrdu": "شاعر اپنی اس مٹی کی بے نیازی کا ذکر کر رہا ہے جسے دنیاوی گھر یا آرام کی پرواہ نہیں اور جو معمولی چیزوں میں الجھنے کے بجائے بلند مقاصد رکھتی ہے۔",
+        "englishTranslation": "That dust which has no concern for a nest, and does not pick straws and rubbish from the expanse of the garden.",
+        "difficultWords": [
+          {
+            "term": "پروائے نشیمن",
+            "meaningUrdu": "گھر کی فکر"
+          },
+          {
+            "term": "خس و خاشاک",
+            "meaningUrdu": "تنکے اور کوڑا کرکٹ"
+          }
+        ]
+      },
+      {
+        "verseIndex": 3,
+        "explanationUrdu": "اس آخری شعر میں شاعر اپنی اس مٹی کو ملنے والے آنسوؤں کی اہمیت بیان کرتا ہے جو اتنے قیمتی ہیں کہ ان کی چمک سے ستارے بھی پسینہ آلود ہو جاتے ہیں۔",
+        "englishTranslation": "God has bestowed upon this dust such tears, whose brightness makes the stars sweat.",
+        "difficultWords": [
+          {
+            "term": "عرق ناک",
+            "meaningUrdu": "پسینہ آلود"
+          }
+        ]
+      }
+    ],
+    "reflectionQuestion": "How does the poet contrast the 'cunning intellect' with the 'power of flight' inherent in human nature?",
+    "takeaway": "The poem emphasizes that true human greatness lies not in worldly cleverness, but in spiritual passion, detachment from material comforts, and the depth of one's emotional sincerity.",
+    "themes": [
+      "Human potential",
+      "Spiritual passion",
+      "Detachment",
+      "Divine grace"
+    ],
+    "historicalContext": {
+      "period": "Unknown",
+      "place": "Unknown",
+      "summaryUrdu": "یہ نظم علامہ اقبال کی کتاب 'بالِ جبریل' کے دوسرے حصے میں شامل ہے۔ اس کے لکھنے کے مخصوص وقت اور مقام کے بارے میں کوئی حتمی معلومات فراہم نہیں کی گئی ہیں۔",
+      "summaryEnglish": "This poem is included in the second part of Allama Iqbal's collection 'Bal-e-Jibril'. No specific information regarding the time or place of its composition is provided in the source metadata.",
+      "confidence": "unknown",
+      "sourceNote": "Source metadata provided by Iqbal Academy Pakistan does not specify the date or location of composition for this specific poem."
+    },
+    "editorialWarnings": [
+      "The interpretation of 'Gabriel's robe being torn' is metaphorical and requires careful theological contextualization.",
+      "The historical context is marked as unknown due to the lack of specific metadata in the provided source."
+    ]
+  }
+}

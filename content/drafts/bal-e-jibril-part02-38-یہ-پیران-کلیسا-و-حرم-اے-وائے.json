@@ -1,0 +1,246 @@
+{
+  "schemaVersion": 1,
+  "id": "bal-e-jibril-part02-38-یہ-پیران-کلیسا-و-حرم-اے-وائے",
+  "status": "draft",
+  "generatedAt": "2026-08-08T13:50:06.627Z",
+  "generator": {
+    "provider": "google-gemini-ai-studio",
+    "model": "gemini-3.1-flash-lite"
+  },
+  "usage": {
+    "source": "generateContent.usageMetadata",
+    "inputTokens": 874,
+    "cachedInputTokens": 0,
+    "outputTokens": 1667,
+    "thinkingTokens": 0,
+    "totalTokens": 2541
+  },
+  "cost": {
+    "currency": "USD",
+    "tier": "paid-standard",
+    "inputUsd": 0.0002185,
+    "uncachedInputUsd": 0.0002185,
+    "cachedInputUsd": 0,
+    "outputUsd": 0.0025005,
+    "totalUsd": 0.002719,
+    "rates": {
+      "inputPerMillionTokens": 0.25,
+      "cachedInputPerMillionTokens": 0.025,
+      "outputPerMillionTokens": 1.5,
+      "outputIncludesThinking": true
+    },
+    "pricingCheckedOn": "2026-06-25",
+    "pricingSourceUrl": "https://ai.google.dev/gemini-api/docs/pricing"
+  },
+  "source": {
+    "id": "bal-e-jibril-part02-38-یہ-پیران-کلیسا-و-حرم-اے-وائے",
+    "title": "یہ پیران کلیسا و حرم، اے وائے مجبوری!",
+    "sourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part02/38.htm",
+    "legacySourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part02/38.htm",
+    "sequence": 54,
+    "section": {
+      "key": "part02",
+      "kind": "ghazal",
+      "collection": "بالِ جبریل · حصہ دوم"
+    },
+    "collection": "بالِ جبریل · حصہ دوم",
+    "sourceChecked": true,
+    "importStatus": "reviewed_against_iqbal_academy_html",
+    "reviewNotes": [
+      "Promoted from full-book Academy import for batch generation.",
+      "Generated explanation, translation, context, and word meanings still require editorial review before public use."
+    ],
+    "verses": [
+      {
+        "lines": [
+          "یہ پیران کلیسا و حرم، اے وائے مجبوری!",
+          "صلہ ان کی کد و کاوش کا ہے سینوں کی بے نوری"
+        ]
+      },
+      {
+        "lines": [
+          "یقیں پیدا کر اے ناداں! یقیں سے ہاتھ آتی ہے",
+          "وہ درویشی، کہ جس کے سامنے جھکتی ہے فغفوری"
+        ]
+      },
+      {
+        "lines": [
+          "کبھی حیرت، کبھی مستی، کبھی آہ سحرگاہی",
+          "بدلتا ہے ہزاروں رنگ میرا درد مہجوری"
+        ]
+      },
+      {
+        "lines": [
+          "حد ادراک سے باہر ہیں باتیں عشق و مستی کی",
+          "سمجھ میں اس قدر آیا کہ دل کی موت ہے، دوری"
+        ]
+      },
+      {
+        "lines": [
+          "وہ اپنے حسن کی مستی سے ہیں مجبور پیدائی",
+          "مری آنکھوں کی بینائی میں ہیں اسباب مستوری"
+        ]
+      },
+      {
+        "lines": [
+          "کوئی تقدیر کی منطق سمجھ سکتا نہیں ورنہ",
+          "نہ تھے ترکان عثمانی سے کم ترکان تیموری"
+        ]
+      },
+      {
+        "lines": [
+          "فقیران حرم کے ہاتھ اقبال آگیا کیونکر",
+          "میسر میرو سلطاں کو نہیں شاہین کافوری"
+        ]
+      }
+    ],
+    "verification": {
+      "source": "Iqbal Academy Pakistan Unicode HTML",
+      "checkedOn": "2026-08-08",
+      "note": "Promoted from the full-book Academy import for batch generation."
+    }
+  },
+  "annotations": {
+    "verseAnnotations": [
+      {
+        "verseIndex": 0,
+        "explanationUrdu": "اس شعر میں شاعر کلیسا اور حرم کے مذہبی پیشواؤں کی حالت پر افسوس کا اظہار کر رہے ہیں۔ ان کا کہنا ہے کہ ان کی محنت اور کوششوں کا نتیجہ یہ نکلا ہے کہ ان کے دلوں سے نورِ ایمان ختم ہو چکا ہے۔",
+        "englishTranslation": "These elders of the church and the sanctuary, alas, the helplessness! The reward for their toil and effort is the darkness within their hearts.",
+        "difficultWords": [
+          {
+            "term": "پیران",
+            "meaningUrdu": "بزرگ، پیشوا"
+          },
+          {
+            "term": "کد و کاوش",
+            "meaningUrdu": "محنت، کوشش"
+          },
+          {
+            "term": "بے نوری",
+            "meaningUrdu": "روشنی کا نہ ہونا، تاریکی"
+          }
+        ]
+      },
+      {
+        "verseIndex": 1,
+        "explanationUrdu": "شاعر یہاں یقین کی طاقت پر زور دے رہے ہیں۔ ان کا ماننا ہے کہ سچا یقین ہی وہ درویشی عطا کرتا ہے جس کے سامنے دنیاوی بادشاہتیں بھی سر جھکانے پر مجبور ہو جاتی ہیں۔",
+        "englishTranslation": "Develop faith, O ignorant one! Through faith is attained that dervish-hood, before which the majesty of emperors bows down.",
+        "difficultWords": [
+          {
+            "term": "ناداں",
+            "meaningUrdu": "ناسمجھ، نادان"
+          },
+          {
+            "term": "درویشی",
+            "meaningUrdu": "فقیرانہ حالت، قلندری"
+          },
+          {
+            "term": "فغفوری",
+            "meaningUrdu": "چین کے بادشاہوں کی شان و شوکت، شہنشاہی"
+          }
+        ]
+      },
+      {
+        "verseIndex": 2,
+        "explanationUrdu": "شاعر اپنے دردِ دوری کی کیفیات بیان کر رہے ہیں کہ یہ درد کبھی حیرت، کبھی مستی اور کبھی صبح کے وقت کی آہ بن کر مختلف رنگ بدلتا رہتا ہے۔",
+        "englishTranslation": "Sometimes wonder, sometimes ecstasy, sometimes a sigh at dawn; my pain of separation changes into a thousand colors.",
+        "difficultWords": [
+          {
+            "term": "سحرگاہی",
+            "meaningUrdu": "صبح کے وقت کی"
+          },
+          {
+            "term": "مہجوری",
+            "meaningUrdu": "جدائی، دوری"
+          }
+        ]
+      },
+      {
+        "verseIndex": 3,
+        "explanationUrdu": "عشق اور مستی کی کیفیات انسانی عقل کی پہنچ سے باہر ہیں۔ شاعر کا کہنا ہے کہ اس کا صرف ایک پہلو سمجھ میں آیا ہے کہ محبوب سے دوری دراصل دل کی موت ہے۔",
+        "englishTranslation": "The matters of love and ecstasy are beyond the limits of perception; only this much was understood, that distance is the death of the heart.",
+        "difficultWords": [
+          {
+            "term": "حد ادراک",
+            "meaningUrdu": "سمجھ کی حد"
+          }
+        ]
+      },
+      {
+        "verseIndex": 4,
+        "explanationUrdu": "اس شعر میں شاعر محبوب کی خودی اور اپنی بصارت کے درمیان تعلق کو بیان کر رہے ہیں، جہاں محبوب کی جلوہ گری اور اپنی آنکھوں کی محدودیت کا ذکر ہے۔",
+        "englishTranslation": "They are compelled by the ecstasy of their own beauty; in the vision of my eyes are the causes of concealment.",
+        "difficultWords": [
+          {
+            "term": "پیدائی",
+            "meaningUrdu": "ظہور، ظاہر ہونا"
+          },
+          {
+            "term": "بینائی",
+            "meaningUrdu": "دیکھنے کی طاقت"
+          },
+          {
+            "term": "مستوری",
+            "meaningUrdu": "چھپا ہوا ہونا، پردہ نشینی"
+          }
+        ]
+      },
+      {
+        "verseIndex": 5,
+        "explanationUrdu": "شاعر تاریخ کے ایک پہلو کی طرف اشارہ کر رہے ہیں کہ تقدیر کے فیصلے سمجھ سے باہر ہیں، ورنہ تیموری حکمران کسی بھی طرح عثمانی حکمرانوں سے کم نہ تھے۔",
+        "englishTranslation": "No one can understand the logic of destiny, otherwise, the Timurid Turks were not less than the Ottoman Turks.",
+        "difficultWords": [
+          {
+            "term": "تقدیر",
+            "meaningUrdu": "قسمت"
+          },
+          {
+            "term": "منطق",
+            "meaningUrdu": "دلیل، استدلال"
+          }
+        ]
+      },
+      {
+        "verseIndex": 6,
+        "explanationUrdu": "یہاں اقبال اپنی شاعری کی تاثیر اور اس کی قدر و قیمت پر بات کر رہے ہیں کہ یہ کلام ان لوگوں تک کیسے پہنچ گیا جو اس کی اصل روح سے ناواقف ہیں۔",
+        "englishTranslation": "How did Iqbal come into the hands of the ascetics of the sanctuary? The royal falcon is not available to the kings and sultans.",
+        "difficultWords": [
+          {
+            "term": "فقیران حرم",
+            "meaningUrdu": "حرم کے فقیر"
+          },
+          {
+            "term": "میسر",
+            "meaningUrdu": "حاصل، دستیاب"
+          },
+          {
+            "term": "شاہین",
+            "meaningUrdu": "ایک شکاری پرندہ، باز"
+          }
+        ]
+      }
+    ],
+    "reflectionQuestion": "How does the poet contrast the spiritual state of religious leaders with the concept of true faith and dervish-hood?",
+    "takeaway": "The poem emphasizes that true spiritual insight and faith are not found in outward religious titles or positions, but in the inner state of the heart and the intensity of one's connection with the Divine.",
+    "themes": [
+      "Faith",
+      "Spiritual decay",
+      "The nature of love",
+      "Historical reflection",
+      "The value of poetry"
+    ],
+    "historicalContext": {
+      "period": "Unknown",
+      "place": "Unknown",
+      "summaryUrdu": "یہ نظم علامہ اقبال کی کتاب 'بالِ جبریل' کے دوسرے حصے میں شامل ہے۔ یہ مجموعہ کلام اقبال کے پختہ فکری دور کی عکاسی کرتا ہے۔",
+      "summaryEnglish": "This poem is included in the second part of Allama Iqbal's collection 'Bal-e-Jibril'. This collection reflects the mature intellectual period of Iqbal's work.",
+      "confidence": "likely",
+      "sourceNote": "Context derived from the collection 'Bal-e-Jibril' as provided in the metadata."
+    },
+    "editorialWarnings": [
+      "The explanation of the verses is based on general literary interpretation and should not be considered the only valid reading.",
+      "The historical context is limited to the collection-level information provided in the metadata.",
+      "The term 'Shahine' in the final verse is a recurring metaphor in Iqbal's work, but its specific application here requires careful contextual reading."
+    ]
+  }
+}

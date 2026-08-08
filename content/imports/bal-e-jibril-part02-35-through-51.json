@@ -1,0 +1,1068 @@
+{
+  "schemaVersion": 1,
+  "source": {
+    "publisher": "Iqbal Academy Pakistan",
+    "contentsUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/contents.htm",
+    "collection": "Bal-e-Jibril"
+  },
+  "reviewRequired": false,
+  "promotedAt": "2026-08-08T13:46:46.007Z",
+  "start": 51,
+  "count": 17,
+  "readings": [
+    {
+      "id": "bal-e-jibril-part02-35-مجھے-آہ-و-فغان-نیم-شب-کا",
+      "title": "مجھے آہ و فغان نیم شب کا پھر پیام آیا",
+      "sourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part02/35.htm",
+      "legacySourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part02/35.htm",
+      "sequence": 51,
+      "section": {
+        "key": "part02",
+        "kind": "ghazal",
+        "collection": "بالِ جبریل · حصہ دوم"
+      },
+      "collection": "بالِ جبریل · حصہ دوم",
+      "sourceChecked": true,
+      "importStatus": "reviewed_against_iqbal_academy_html",
+      "reviewNotes": [
+        "Promoted from full-book Academy import for batch generation.",
+        "Generated explanation, translation, context, and word meanings still require editorial review before public use."
+      ],
+      "verses": [
+        {
+          "lines": [
+            "مجھے آہ و فغان نیم شب کا پھر پیام آیا",
+            "تھم اے رہرو کہ شاید پھر کوئی مشکل مقام آیا"
+          ]
+        },
+        {
+          "lines": [
+            "ذرا تقدیر کی گہرائیوں میں ڈوب جا تو بھی",
+            "کہ اس جنگاہ سے میں بن کے تیغ بے نیام آیا"
+          ]
+        },
+        {
+          "lines": [
+            "یہ مصرع لکھ دیا کس شوخ نے محراب مسجد پر",
+            "یہ ناداں گر گئے سجدوں میں جب وقت قیام آیا"
+          ]
+        },
+        {
+          "lines": [
+            "چل، اے میری غریبی کا تماشا دیکھنے والے",
+            "وہ محفل اٹھ گئی جس دم تو مجھ تک دور جام آیا"
+          ]
+        },
+        {
+          "lines": [
+            "دیا اقبال نے ہندی مسلمانوں کو سوز اپنا",
+            "یہ اک مرد تن آساں تھا، تن آسانوں کے کام آیا"
+          ]
+        },
+        {
+          "lines": [
+            "اسی اقبال کی میں جستجو کرتا رہا برسوں",
+            "بڑی مدت کے بعد آخر وہ شاہیں زیر دام آیا"
+          ]
+        }
+      ],
+      "verification": {
+        "source": "Iqbal Academy Pakistan Unicode HTML",
+        "checkedOn": "2026-08-08",
+        "note": "Promoted from the full-book Academy import for batch generation."
+      }
+    },
+    {
+      "id": "bal-e-jibril-part02-36-نہ-ہو-طغیان-مشتاقی-تو-میں-رہتا",
+      "title": "نہ ہو طغیان مشتاقی تو میں رہتا نہیں باقی",
+      "sourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part02/36.htm",
+      "legacySourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part02/36.htm",
+      "sequence": 52,
+      "section": {
+        "key": "part02",
+        "kind": "ghazal",
+        "collection": "بالِ جبریل · حصہ دوم"
+      },
+      "collection": "بالِ جبریل · حصہ دوم",
+      "sourceChecked": true,
+      "importStatus": "reviewed_against_iqbal_academy_html",
+      "reviewNotes": [
+        "Promoted from full-book Academy import for batch generation.",
+        "Generated explanation, translation, context, and word meanings still require editorial review before public use."
+      ],
+      "verses": [
+        {
+          "lines": [
+            "نہ ہو طغیان مشتاقی تو میں رہتا نہیں باقی",
+            "کہ میری زندگی کیا ہے، یہی طغیان مشتاقی"
+          ]
+        },
+        {
+          "lines": [
+            "مجھے فطرت نوا پر پے بہ پے مجبور کرتی ہے",
+            "ابھی محفل میں ہے شاید کوئی درد آشنا باقی"
+          ]
+        },
+        {
+          "lines": [
+            "وہ آتش آج بھی تیرا نشیمن پھونک سکتی ہے",
+            "طلب صادق نہ ہو تیری تو پھر کیا شکوئہ ساقی!"
+          ]
+        },
+        {
+          "lines": [
+            "نہ کر افرنگ کا اندازہ اس کی تابناکی سے",
+            "کہ بجلی کے چراغوں سے ہے اس جوہر کی براقی"
+          ]
+        },
+        {
+          "lines": [
+            "دلوں میں ولولے آفاق گیری کے نہیں اٹھتے",
+            "نگاہوں میں اگر پیدا نہ ہو انداز آفاقی"
+          ]
+        },
+        {
+          "lines": [
+            "خزاں میں بھی کب آسکتا تھا میں صیاد کی زد میں",
+            "مری غماز تھی شاخ نشیمن کی کم اوراقی"
+          ]
+        },
+        {
+          "lines": [
+            "الٹ جائیں گی تدبیریں، بدل جائیں گی تقدیریں",
+            "حقیقت ہے، نہیں میرے تخیل کی یہ خلاقی"
+          ]
+        }
+      ],
+      "verification": {
+        "source": "Iqbal Academy Pakistan Unicode HTML",
+        "checkedOn": "2026-08-08",
+        "note": "Promoted from the full-book Academy import for batch generation."
+      }
+    },
+    {
+      "id": "bal-e-jibril-part02-37-فطرت-کو-خرد-کے-روبرو-کر",
+      "title": "فطرت کو خرد کے روبرو کر",
+      "sourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part02/37.htm",
+      "legacySourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part02/37.htm",
+      "sequence": 53,
+      "section": {
+        "key": "part02",
+        "kind": "ghazal",
+        "collection": "بالِ جبریل · حصہ دوم"
+      },
+      "collection": "بالِ جبریل · حصہ دوم",
+      "sourceChecked": true,
+      "importStatus": "reviewed_against_iqbal_academy_html",
+      "reviewNotes": [
+        "Promoted from full-book Academy import for batch generation.",
+        "Generated explanation, translation, context, and word meanings still require editorial review before public use."
+      ],
+      "verses": [
+        {
+          "lines": [
+            "فطرت کو خرد کے روبرو کر",
+            "تسخیر مقام رنگ و بو کر"
+          ]
+        },
+        {
+          "lines": [
+            "تو اپنی خودی کو کھو چکا ہے",
+            "کھوئی ہوئی شے کی جستجو کر"
+          ]
+        },
+        {
+          "lines": [
+            "تاروں کی فضا ہے بیکرانہ",
+            "تو بھی یہ مقام آرزو کر"
+          ]
+        },
+        {
+          "lines": [
+            "عریاں ہیں ترے چمن کی حوریں",
+            "چاک گل و لالہ کو رفو کر"
+          ]
+        },
+        {
+          "lines": [
+            "بے ذوق نہیں اگرچہ فطرت",
+            "جو اس سے نہ ہو سکا، وہ تو کر!"
+          ]
+        }
+      ],
+      "verification": {
+        "source": "Iqbal Academy Pakistan Unicode HTML",
+        "checkedOn": "2026-08-08",
+        "note": "Promoted from the full-book Academy import for batch generation."
+      }
+    },
+    {
+      "id": "bal-e-jibril-part02-38-یہ-پیران-کلیسا-و-حرم-اے-وائے",
+      "title": "یہ پیران کلیسا و حرم، اے وائے مجبوری!",
+      "sourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part02/38.htm",
+      "legacySourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part02/38.htm",
+      "sequence": 54,
+      "section": {
+        "key": "part02",
+        "kind": "ghazal",
+        "collection": "بالِ جبریل · حصہ دوم"
+      },
+      "collection": "بالِ جبریل · حصہ دوم",
+      "sourceChecked": true,
+      "importStatus": "reviewed_against_iqbal_academy_html",
+      "reviewNotes": [
+        "Promoted from full-book Academy import for batch generation.",
+        "Generated explanation, translation, context, and word meanings still require editorial review before public use."
+      ],
+      "verses": [
+        {
+          "lines": [
+            "یہ پیران کلیسا و حرم، اے وائے مجبوری!",
+            "صلہ ان کی کد و کاوش کا ہے سینوں کی بے نوری"
+          ]
+        },
+        {
+          "lines": [
+            "یقیں پیدا کر اے ناداں! یقیں سے ہاتھ آتی ہے",
+            "وہ درویشی، کہ جس کے سامنے جھکتی ہے فغفوری"
+          ]
+        },
+        {
+          "lines": [
+            "کبھی حیرت، کبھی مستی، کبھی آہ سحرگاہی",
+            "بدلتا ہے ہزاروں رنگ میرا درد مہجوری"
+          ]
+        },
+        {
+          "lines": [
+            "حد ادراک سے باہر ہیں باتیں عشق و مستی کی",
+            "سمجھ میں اس قدر آیا کہ دل کی موت ہے، دوری"
+          ]
+        },
+        {
+          "lines": [
+            "وہ اپنے حسن کی مستی سے ہیں مجبور پیدائی",
+            "مری آنکھوں کی بینائی میں ہیں اسباب مستوری"
+          ]
+        },
+        {
+          "lines": [
+            "کوئی تقدیر کی منطق سمجھ سکتا نہیں ورنہ",
+            "نہ تھے ترکان عثمانی سے کم ترکان تیموری"
+          ]
+        },
+        {
+          "lines": [
+            "فقیران حرم کے ہاتھ اقبال آگیا کیونکر",
+            "میسر میرو سلطاں کو نہیں شاہین کافوری"
+          ]
+        }
+      ],
+      "verification": {
+        "source": "Iqbal Academy Pakistan Unicode HTML",
+        "checkedOn": "2026-08-08",
+        "note": "Promoted from the full-book Academy import for batch generation."
+      }
+    },
+    {
+      "id": "bal-e-jibril-part02-39-تازہ-پھر-دانش-حاضر-نے-کیا-سحر",
+      "title": "تازہ پھر دانش حاضر نے کیا سحر قدیم",
+      "sourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part02/39.htm",
+      "legacySourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part02/39.htm",
+      "sequence": 55,
+      "section": {
+        "key": "part02",
+        "kind": "ghazal",
+        "collection": "بالِ جبریل · حصہ دوم"
+      },
+      "collection": "بالِ جبریل · حصہ دوم",
+      "sourceChecked": true,
+      "importStatus": "reviewed_against_iqbal_academy_html",
+      "reviewNotes": [
+        "Promoted from full-book Academy import for batch generation.",
+        "Generated explanation, translation, context, and word meanings still require editorial review before public use."
+      ],
+      "verses": [
+        {
+          "lines": [
+            "تازہ پھر دانش حاضر نے کیا سحر قدیم",
+            "گزر اس عہد میں ممکن نہیں بے چوب کلیم"
+          ]
+        },
+        {
+          "lines": [
+            "عقل عیار ہے، سو بھیس بنا لیتی ہے",
+            "عشق بے چارہ نہ ملا ہے نہ زاہد نہ حکیم!"
+          ]
+        },
+        {
+          "lines": [
+            "عیش منزل ہے غریبان محبت پہ حرام",
+            "سب مسافر ہیں، بظاہر نظر آتے ہیں مقیم"
+          ]
+        },
+        {
+          "lines": [
+            "ہے گراں سیر غم راحلہ و زاد سے تو",
+            "کوہ و دریا سے گزر سکتے ہیں مانند نسیم"
+          ]
+        },
+        {
+          "lines": [
+            "مرد درویش کا سرمایہ ہے آزادی و مرگ",
+            "ہے کسی اور کی خاطر یہ نصاب زر و سیم"
+          ]
+        }
+      ],
+      "verification": {
+        "source": "Iqbal Academy Pakistan Unicode HTML",
+        "checkedOn": "2026-08-08",
+        "note": "Promoted from the full-book Academy import for batch generation."
+      }
+    },
+    {
+      "id": "bal-e-jibril-part02-40-ستاروں-سے-آگے-جہاں-اور-بھی-ہیں",
+      "title": "ستاروں سے آگے جہاں اور بھی ہیں",
+      "sourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part02/40.htm",
+      "legacySourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part02/40.htm",
+      "sequence": 56,
+      "section": {
+        "key": "part02",
+        "kind": "ghazal",
+        "collection": "بالِ جبریل · حصہ دوم"
+      },
+      "collection": "بالِ جبریل · حصہ دوم",
+      "sourceChecked": true,
+      "importStatus": "reviewed_against_iqbal_academy_html",
+      "reviewNotes": [
+        "Promoted from full-book Academy import for batch generation.",
+        "Generated explanation, translation, context, and word meanings still require editorial review before public use."
+      ],
+      "verses": [
+        {
+          "lines": [
+            "ستاروں سے آگے جہاں اور بھی ہیں",
+            "ابھی عشق کے امتحاں اور بھی ہیں"
+          ]
+        },
+        {
+          "lines": [
+            "تہی، زندگی سے نہیں یہ فضائیں",
+            "یہاں سینکڑوں کارواں اور بھی ہیں"
+          ]
+        },
+        {
+          "lines": [
+            "قناعت نہ کر عالم رنگ و بو پر",
+            "چمن اور بھی آشیاں اور بھی ہیں"
+          ]
+        },
+        {
+          "lines": [
+            "اگر کھو گیا اک نشیمن تو کیا غم",
+            "مقامات آہ و فغاں اور بھی ہیں"
+          ]
+        },
+        {
+          "lines": [
+            "تو شاہیں ہے، پرواز ہے کام تیرا",
+            "ترے سامنے آسماں اور بھی ہیں"
+          ]
+        },
+        {
+          "lines": [
+            "اسی روز و شب میں الجھ کر نہ رہ جا",
+            "کہ تیرے زمان و مکاں اور بھی ہیں"
+          ]
+        },
+        {
+          "lines": [
+            "گئے دن کہ تنہا تھا میں انجمن میں",
+            "یہاں اب مرے رازداں اور بھی ہیں"
+          ]
+        }
+      ],
+      "verification": {
+        "source": "Iqbal Academy Pakistan Unicode HTML",
+        "checkedOn": "2026-08-08",
+        "note": "Promoted from the full-book Academy import for batch generation."
+      }
+    },
+    {
+      "id": "bal-e-jibril-part02-41-فرانس-میں-لکھے-گئے-ڈھونڈ-رہا-ہے",
+      "title": "فرانس میں لکھے گئے ( ڈھونڈ رہا ہے فرنگ عیش جہاں کا دوام )",
+      "sourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part02/41.htm",
+      "legacySourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part02/41.htm",
+      "sequence": 57,
+      "section": {
+        "key": "part02",
+        "kind": "ghazal",
+        "collection": "بالِ جبریل · حصہ دوم"
+      },
+      "collection": "بالِ جبریل · حصہ دوم",
+      "sourceChecked": true,
+      "importStatus": "reviewed_against_iqbal_academy_html",
+      "reviewNotes": [
+        "Promoted from full-book Academy import for batch generation.",
+        "Generated explanation, translation, context, and word meanings still require editorial review before public use."
+      ],
+      "verses": [
+        {
+          "lines": [
+            "ڈھونڈ رہا ہے فرنگ عیش جہاں کا دوام",
+            "وائے تمنائے خام، وائے تمنائے خام!"
+          ]
+        },
+        {
+          "lines": [
+            "پیر حرم نے کہا سن کے مری روئداد",
+            "پختہ ہے تیری فغاں، اب نہ اسے دل میں تھام"
+          ]
+        },
+        {
+          "lines": [
+            "تھا ارنی گو کلیم، میں ارنی گو نہیں",
+            "اس کو تقاضا روا، مجھ پہ تقاضا حرام"
+          ]
+        },
+        {
+          "lines": [
+            "گرچہ ہے افشائے راز، اہل نظر کی فغاں",
+            "ہو نہیں سکتا کبھی شیوہ رندانہ عام"
+          ]
+        },
+        {
+          "lines": [
+            "حلقہ صوفی میں ذکر، بے نم و بے سوز و ساز",
+            "میں بھی رہا تشنہ کام، تو بھی رہا تشنہ کام"
+          ]
+        },
+        {
+          "lines": [
+            "عشق تری انتہا، عشق مری انتہا",
+            "تو بھی ابھی ناتمام، میں بھی ابھی ناتمام"
+          ]
+        },
+        {
+          "lines": [
+            "آہ کہ کھویا گیا تجھ سے فقیری کا راز",
+            "ورنہ ہے مال فقیر سلطنت روم و شام"
+          ]
+        }
+      ],
+      "verification": {
+        "source": "Iqbal Academy Pakistan Unicode HTML",
+        "checkedOn": "2026-08-08",
+        "note": "Promoted from the full-book Academy import for batch generation."
+      }
+    },
+    {
+      "id": "bal-e-jibril-part02-42-خودی-ہو-علم-سے-محکم-تو-غیرت",
+      "title": "خودی ہو علم سے محکم تو غیرت جبریل",
+      "sourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part02/42.htm",
+      "legacySourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part02/42.htm",
+      "sequence": 58,
+      "section": {
+        "key": "part02",
+        "kind": "ghazal",
+        "collection": "بالِ جبریل · حصہ دوم"
+      },
+      "collection": "بالِ جبریل · حصہ دوم",
+      "sourceChecked": true,
+      "importStatus": "reviewed_against_iqbal_academy_html",
+      "reviewNotes": [
+        "Promoted from full-book Academy import for batch generation.",
+        "Generated explanation, translation, context, and word meanings still require editorial review before public use."
+      ],
+      "verses": [
+        {
+          "lines": [
+            "خودی ہو علم سے محکم تو غیرت جبریل",
+            "اگر ہو عشق سے محکم تو صور اسرافیل"
+          ]
+        },
+        {
+          "lines": [
+            "عذاب دانش حاضر سے باخبر ہوں میں",
+            "کہ میں اس آگ میں ڈالا گیا ہوں مثل خلیل"
+          ]
+        },
+        {
+          "lines": [
+            "فریب خوردہ منزل ہے کارواں ورنہ",
+            "زیادہ راحت منزل سے ہے نشاط رحیل"
+          ]
+        },
+        {
+          "lines": [
+            "نظر نہیں تو مرے حلقہ سخن میں نہ بیٹھ",
+            "کہ نکتہ ہائے خودی ہیں مثال تیغ اصیل"
+          ]
+        },
+        {
+          "lines": [
+            "مجھے وہ درس فرنگ آج یاد آتے ہیں",
+            "کہاں حضور کی لذت، کہاں حجاب دلیل!"
+          ]
+        },
+        {
+          "lines": [
+            "اندھیری شب ہے، جدا اپنے قافلے سے ہے تو",
+            "ترے لیے ہے مرا شعلہ نوا، قندیل"
+          ]
+        },
+        {
+          "lines": [
+            "غریب و سادہ و رنگیں ہے داستان حرم",
+            "نہایت اس کی حسین، ابتدا ہے اسمعیل"
+          ]
+        }
+      ],
+      "verification": {
+        "source": "Iqbal Academy Pakistan Unicode HTML",
+        "checkedOn": "2026-08-08",
+        "note": "Promoted from the full-book Academy import for batch generation."
+      }
+    },
+    {
+      "id": "bal-e-jibril-part02-43-مکتبوں-میں-کہیں-رعنائی-افکار-بھی-ہے",
+      "title": "مکتبوں میں کہیں رعنائی افکار بھی ہے؟",
+      "sourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part02/43.htm",
+      "legacySourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part02/43.htm",
+      "sequence": 59,
+      "section": {
+        "key": "part02",
+        "kind": "ghazal",
+        "collection": "بالِ جبریل · حصہ دوم"
+      },
+      "collection": "بالِ جبریل · حصہ دوم",
+      "sourceChecked": true,
+      "importStatus": "reviewed_against_iqbal_academy_html",
+      "reviewNotes": [
+        "Promoted from full-book Academy import for batch generation.",
+        "Generated explanation, translation, context, and word meanings still require editorial review before public use."
+      ],
+      "verses": [
+        {
+          "lines": [
+            "مکتبوں میں کہیں رعنائی افکار بھی ہے؟",
+            "خانقاہوں میں کہیں لذت اسرار بھی ہے؟"
+          ]
+        },
+        {
+          "lines": [
+            "منزل راہرواں دور بھی، دشوار بھی ہے",
+            "کوئی اس قافلے میں قافلہ سالار بھی ہے؟"
+          ]
+        },
+        {
+          "lines": [
+            "بڑھ کے خیبر سے ہے یہ معرکہ دین و وطن",
+            "اس زمانے میں کوئی حیدر کرار بھی ہے؟"
+          ]
+        },
+        {
+          "lines": [
+            "علم کی حد سے پرے، بندہ مومن کے لیے",
+            "لذت شوق بھی ہے، نعمت دیدار بھی ہے"
+          ]
+        },
+        {
+          "lines": [
+            "پیر میخانہ یہ کہتا ہے کہ ایوان فرنگ",
+            "سست بنیاد بھی ہے، آئنہ دیوار بھی ہے!"
+          ]
+        }
+      ],
+      "verification": {
+        "source": "Iqbal Academy Pakistan Unicode HTML",
+        "checkedOn": "2026-08-08",
+        "note": "Promoted from the full-book Academy import for batch generation."
+      }
+    },
+    {
+      "id": "bal-e-jibril-part02-44-حادثہ-وہ-جو-ابھی-پردہ-افلاک-میں",
+      "title": "حادثہ وہ جو ابھی پردہ افلاک میں ہے",
+      "sourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part02/44.htm",
+      "legacySourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part02/44.htm",
+      "sequence": 60,
+      "section": {
+        "key": "part02",
+        "kind": "ghazal",
+        "collection": "بالِ جبریل · حصہ دوم"
+      },
+      "collection": "بالِ جبریل · حصہ دوم",
+      "sourceChecked": true,
+      "importStatus": "reviewed_against_iqbal_academy_html",
+      "reviewNotes": [
+        "Promoted from full-book Academy import for batch generation.",
+        "Generated explanation, translation, context, and word meanings still require editorial review before public use."
+      ],
+      "verses": [
+        {
+          "lines": [
+            "حادثہ وہ جو ابھی پردہ افلاک میں ہے",
+            "عکس اس کا مرے آئینہ ادراک میں ہے"
+          ]
+        },
+        {
+          "lines": [
+            "نہ ستارے میں ہے، نے گردش افلاک میں ہے",
+            "تیری تقدیر مرے نالہ بے باک میں ہے"
+          ]
+        },
+        {
+          "lines": [
+            "یا مری آہ میں کوئی شرر زندہ نہیں",
+            "یا ذرا نم ابھی تیرے خس و خاشاک میں ہے"
+          ]
+        },
+        {
+          "lines": [
+            "کیا عجب میری نوا ہائے سحر گاہی سے",
+            "زندہ ہو جائے وہ آتش کہ تری خاک میں ہے"
+          ]
+        },
+        {
+          "lines": [
+            "توڑ ڈالے گی یہی خاک طلسم شب و روز",
+            "گرچہ الجھی ہوئی تقدیر کے پیچاک میں ہے"
+          ]
+        }
+      ],
+      "verification": {
+        "source": "Iqbal Academy Pakistan Unicode HTML",
+        "checkedOn": "2026-08-08",
+        "note": "Promoted from the full-book Academy import for batch generation."
+      }
+    },
+    {
+      "id": "bal-e-jibril-part02-45-رہا-نہ-حلقہ-صوفی-میں-سوز-مشتاقی",
+      "title": "رہا نہ حلقہ صوفی میں سوز مشتاقی",
+      "sourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part02/45.htm",
+      "legacySourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part02/45.htm",
+      "sequence": 61,
+      "section": {
+        "key": "part02",
+        "kind": "ghazal",
+        "collection": "بالِ جبریل · حصہ دوم"
+      },
+      "collection": "بالِ جبریل · حصہ دوم",
+      "sourceChecked": true,
+      "importStatus": "reviewed_against_iqbal_academy_html",
+      "reviewNotes": [
+        "Promoted from full-book Academy import for batch generation.",
+        "Generated explanation, translation, context, and word meanings still require editorial review before public use."
+      ],
+      "verses": [
+        {
+          "lines": [
+            "رہا نہ حلقہ صوفی میں سوز مشتاقی",
+            "فسانہ ہائے کرامات رہ گئے باقی"
+          ]
+        },
+        {
+          "lines": [
+            "خراب کوشک سلطان و خانقاہ فقیر",
+            "فغاں کہ تخت و مصلی کمال رزاقی"
+          ]
+        },
+        {
+          "lines": [
+            "کرے گی داور محشر کو شرمسار اک روز",
+            "کتاب صوفی و ملا کی سادہ اوراقی"
+          ]
+        },
+        {
+          "lines": [
+            "نہ چینی و عربی وہ، نہ رومی و شامی",
+            "سما سکا نہ دو عالم میں مرد آفاقی"
+          ]
+        },
+        {
+          "lines": [
+            "مے شبانہ کی مستی تو ہو چکی، لیکن",
+            "کھٹک رہا ہے دلوں میں کرشمہ ساقی"
+          ]
+        },
+        {
+          "lines": [
+            "چمن میں تلخ نوائی مری گوارا کر",
+            "کہ زہر بھی کبھی کرتا ہے کار تریاقی"
+          ]
+        },
+        {
+          "lines": [
+            "عزیز تر ہے متاع امیر و سلطاں سے",
+            "وہ شعر جس میں ہو بجلی کا سوز و براقی"
+          ]
+        }
+      ],
+      "verification": {
+        "source": "Iqbal Academy Pakistan Unicode HTML",
+        "checkedOn": "2026-08-08",
+        "note": "Promoted from the full-book Academy import for batch generation."
+      }
+    },
+    {
+      "id": "bal-e-jibril-part02-46-ہوا-نہ-زور-سے-اس-کے-کوئی",
+      "title": "ہوا نہ زور سے اس کے کوئی گریباں چاک",
+      "sourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part02/46.htm",
+      "legacySourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part02/46.htm",
+      "sequence": 62,
+      "section": {
+        "key": "part02",
+        "kind": "ghazal",
+        "collection": "بالِ جبریل · حصہ دوم"
+      },
+      "collection": "بالِ جبریل · حصہ دوم",
+      "sourceChecked": true,
+      "importStatus": "reviewed_against_iqbal_academy_html",
+      "reviewNotes": [
+        "Promoted from full-book Academy import for batch generation.",
+        "Generated explanation, translation, context, and word meanings still require editorial review before public use."
+      ],
+      "verses": [
+        {
+          "lines": [
+            "ہوا نہ زور سے اس کے کوئی گریباں چاک",
+            "اگرچہ مغربیوں کا جنوں بھی تھا چالاک"
+          ]
+        },
+        {
+          "lines": [
+            "مئے یقیں سے ضمیر حیات ہے پرسوز",
+            "نصیب مدرسہ یا رب یہ آب آتش ناک"
+          ]
+        },
+        {
+          "lines": [
+            "عروج آدم خاکی کے منتظر ہیں تمام",
+            "یہ کہکشاں، یہ ستارے، یہ نیلگوں افلاک"
+          ]
+        },
+        {
+          "lines": [
+            "یہی زمانہ حاضر کی کائنات ہے کیا",
+            "دماغ روشن و دل تیرہ و نگہ بے باک"
+          ]
+        },
+        {
+          "lines": [
+            "تو بے بصر ہو تو یہ مانع نگاہ بھی ہے",
+            "وگرنہ آگ ہے مومن، جہاں خس و خاشاک"
+          ]
+        },
+        {
+          "lines": [
+            "زمانہ عقل کو سمجھا ہوا ہے مشعل راہ",
+            "کسے خبر کہ جنوں بھی ہے صاحب ادراک"
+          ]
+        },
+        {
+          "lines": [
+            "جہاں تمام ہے میراث مرد مومن کی",
+            "میرے کلام پہ حجت ہے نکتہ لولاک"
+          ]
+        }
+      ],
+      "verification": {
+        "source": "Iqbal Academy Pakistan Unicode HTML",
+        "checkedOn": "2026-08-08",
+        "note": "Promoted from the full-book Academy import for batch generation."
+      }
+    },
+    {
+      "id": "bal-e-jibril-part02-47-یوں-ہاتھ-نہیں-آتا-وہ-گوہر-یک",
+      "title": "یوں ہاتھ نہیں آتا وہ گوہر یک دانہ",
+      "sourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part02/47.htm",
+      "legacySourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part02/47.htm",
+      "sequence": 63,
+      "section": {
+        "key": "part02",
+        "kind": "ghazal",
+        "collection": "بالِ جبریل · حصہ دوم"
+      },
+      "collection": "بالِ جبریل · حصہ دوم",
+      "sourceChecked": true,
+      "importStatus": "reviewed_against_iqbal_academy_html",
+      "reviewNotes": [
+        "Promoted from full-book Academy import for batch generation.",
+        "Generated explanation, translation, context, and word meanings still require editorial review before public use."
+      ],
+      "verses": [
+        {
+          "lines": [
+            "یوں ہاتھ نہیں آتا وہ گوہر یک دانہ",
+            "یک رنگی و آزادی اے ہمت مردانہ!"
+          ]
+        },
+        {
+          "lines": [
+            "یا سنجر و طغرل کا آئین جہاں گیری",
+            "یا مرد قلندر کے انداز ملوکانہ!"
+          ]
+        },
+        {
+          "lines": [
+            "یا حیرت فارابی یا تاب و تب رومی",
+            "یا فکر حکیمانہ یا جذب کلیمانہ!"
+          ]
+        },
+        {
+          "lines": [
+            "یا عقل کی روباہی یا عشق ید اللہی",
+            "یا حیلہ افرنگی یا حملہ ترکانہ!"
+          ]
+        },
+        {
+          "lines": [
+            "یا شرع مسلمانی یا دیر کی دربانی",
+            "یا نعرہ مستانہ، کعبہ ہو کہ بت خانہ!"
+          ]
+        },
+        {
+          "lines": [
+            "میری میں، فقیری میں، شاہی میں، غلامی میں",
+            "کچھ کام نہیں بنتا بے جرأت رندانہ"
+          ]
+        }
+      ],
+      "verification": {
+        "source": "Iqbal Academy Pakistan Unicode HTML",
+        "checkedOn": "2026-08-08",
+        "note": "Promoted from the full-book Academy import for batch generation."
+      }
+    },
+    {
+      "id": "bal-e-jibril-part02-48-نہ-تخت-و-تاج-میں-نے-لشکر",
+      "title": "نہ تخت و تاج میں، نے لشکر و سپاہ میں ہے",
+      "sourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part02/48.htm",
+      "legacySourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part02/48.htm",
+      "sequence": 64,
+      "section": {
+        "key": "part02",
+        "kind": "ghazal",
+        "collection": "بالِ جبریل · حصہ دوم"
+      },
+      "collection": "بالِ جبریل · حصہ دوم",
+      "sourceChecked": true,
+      "importStatus": "reviewed_against_iqbal_academy_html",
+      "reviewNotes": [
+        "Promoted from full-book Academy import for batch generation.",
+        "Generated explanation, translation, context, and word meanings still require editorial review before public use."
+      ],
+      "verses": [
+        {
+          "lines": [
+            "نہ تخت و تاج میں، نے لشکر و سپاہ میں ہے",
+            "جو بات مرد قلندر کی بارگاہ میں ہے"
+          ]
+        },
+        {
+          "lines": [
+            "صنم کدہ ہے جہاں اور مرد حق ہے خلیل",
+            "یہ نکتہ وہ ہے کہ پوشیدہ لاالہ میں ہے"
+          ]
+        },
+        {
+          "lines": [
+            "وہی جہاں ہے ترا جس کو تو کرے پیدا",
+            "یہ سنگ و خشت نہیں، جو تری نگاہ میں ہے"
+          ]
+        },
+        {
+          "lines": [
+            "مہ و ستارہ سے آگے مقام ہے جس کا",
+            "وہ مشت خاک ابھی آوارگان راہ میں ہے"
+          ]
+        },
+        {
+          "lines": [
+            "خبر ملی ہے خدایان بحر و بر سے مجھے",
+            "فرنگ رہ گزر سیل بے پناہ میں ہے"
+          ]
+        },
+        {
+          "lines": [
+            "تلاش اس کی فضاؤں میں کر نصیب اپنا",
+            "جہان تازہ مری آہ صبح گاہ میں ہے"
+          ]
+        },
+        {
+          "lines": [
+            "مرے کدو کو غنیمت سمجھ کہ بادہ ناب",
+            "نہ مدرسے میں ہے باقی نہ خانقاہ میں ہے"
+          ]
+        }
+      ],
+      "verification": {
+        "source": "Iqbal Academy Pakistan Unicode HTML",
+        "checkedOn": "2026-08-08",
+        "note": "Promoted from the full-book Academy import for batch generation."
+      }
+    },
+    {
+      "id": "bal-e-jibril-part02-49-فطرت-نے-نہ-بخشا-مجھے-اندیشہ-چالاک",
+      "title": "فطرت نے نہ بخشا مجھے اندیشہ چالاک",
+      "sourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part02/49.htm",
+      "legacySourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part02/49.htm",
+      "sequence": 65,
+      "section": {
+        "key": "part02",
+        "kind": "ghazal",
+        "collection": "بالِ جبریل · حصہ دوم"
+      },
+      "collection": "بالِ جبریل · حصہ دوم",
+      "sourceChecked": true,
+      "importStatus": "reviewed_against_iqbal_academy_html",
+      "reviewNotes": [
+        "Promoted from full-book Academy import for batch generation.",
+        "Generated explanation, translation, context, and word meanings still require editorial review before public use."
+      ],
+      "verses": [
+        {
+          "lines": [
+            "فطرت نے نہ بخشا مجھے اندیشہ چالاک",
+            "رکھتی ہے مگر طاقت پرواز مری خاک"
+          ]
+        },
+        {
+          "lines": [
+            "وہ خاک کہ ہے جس کا جنوں صیقل ادراک",
+            "وہ خاک کہ جبریل کی ہے جس سے قبا چاک"
+          ]
+        },
+        {
+          "lines": [
+            "وہ خاک کہ پروائے نشیمن نہیں رکھتی",
+            "چنتی نہیں پہنائے چمن سے خس و خاشاک"
+          ]
+        },
+        {
+          "lines": [
+            "اس خاک کو اللہ نے بخشے ہیں وہ آنسو",
+            "کرتی ہے چمک جن کی ستاروں کو عرق ناک"
+          ]
+        }
+      ],
+      "verification": {
+        "source": "Iqbal Academy Pakistan Unicode HTML",
+        "checkedOn": "2026-08-08",
+        "note": "Promoted from the full-book Academy import for batch generation."
+      }
+    },
+    {
+      "id": "bal-e-jibril-part02-50-کریں-گے-اہل-نظر-تازہ-بستیاں-آباد",
+      "title": "کریں گے اہل نظر تازہ بستیاں آباد",
+      "sourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part02/50.htm",
+      "legacySourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part02/50.htm",
+      "sequence": 66,
+      "section": {
+        "key": "part02",
+        "kind": "ghazal",
+        "collection": "بالِ جبریل · حصہ دوم"
+      },
+      "collection": "بالِ جبریل · حصہ دوم",
+      "sourceChecked": true,
+      "importStatus": "reviewed_against_iqbal_academy_html",
+      "reviewNotes": [
+        "Promoted from full-book Academy import for batch generation.",
+        "Generated explanation, translation, context, and word meanings still require editorial review before public use."
+      ],
+      "verses": [
+        {
+          "lines": [
+            "کریں گے اہل نظر تازہ بستیاں آباد",
+            "مری نگاہ نہیں سوئے کوفہ و بغداد"
+          ]
+        },
+        {
+          "lines": [
+            "یہ مدرسہ، یہ جواں، یہ سرور و رعنائی",
+            "انھی کے دم سے ہے میخانہ فرنگ آباد"
+          ]
+        },
+        {
+          "lines": [
+            "نہ فلسفی سے، نہ ملا سے ہے غرض مجھ کو",
+            "یہ دل کی موت، وہ اندیشہ و نظر کا فساد"
+          ]
+        },
+        {
+          "lines": [
+            "فقیہ شہر کی تحقیر! کیا مجال مری",
+            "مگر یہ بات کہ میں ڈھونڈتا ہوں دل کی کشاد"
+          ]
+        },
+        {
+          "lines": [
+            "خرید سکتے ہیں دنیا میں عشرت پرویز",
+            "خدا کی دین ہے سرمایہ غم فرہاد"
+          ]
+        },
+        {
+          "lines": [
+            "کیے ہیں فاش رموز قلندری میں نے",
+            "کہ فکر مدرسہ و خانقاہ ہو آزاد"
+          ]
+        },
+        {
+          "lines": [
+            "رشی کے فاقوں سے ٹوٹا نہ برہمن کا طلسم",
+            "عصا نہ ہو تو کلیمی ہے کار بے بنیاد"
+          ]
+        }
+      ],
+      "verification": {
+        "source": "Iqbal Academy Pakistan Unicode HTML",
+        "checkedOn": "2026-08-08",
+        "note": "Promoted from the full-book Academy import for batch generation."
+      }
+    },
+    {
+      "id": "bal-e-jibril-part02-51-کی-حق-سے-فرشتوں-نے-اقبال-کی",
+      "title": "کی حق سے فرشتوں نے اقبال کی غمازی",
+      "sourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part02/51.htm",
+      "legacySourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part02/51.htm",
+      "sequence": 67,
+      "section": {
+        "key": "part02",
+        "kind": "ghazal",
+        "collection": "بالِ جبریل · حصہ دوم"
+      },
+      "collection": "بالِ جبریل · حصہ دوم",
+      "sourceChecked": true,
+      "importStatus": "reviewed_against_iqbal_academy_html",
+      "reviewNotes": [
+        "Promoted from full-book Academy import for batch generation.",
+        "Generated explanation, translation, context, and word meanings still require editorial review before public use."
+      ],
+      "verses": [
+        {
+          "lines": [
+            "کی حق سے فرشتوں نے اقبال کی غمازی",
+            "گستاخ ہے، کرتا ہے فطرت کی حنا بندی"
+          ]
+        },
+        {
+          "lines": [
+            "خاکی ہے مگر اس کے انداز ہیں افلاکی",
+            "رومی ہے نہ شامی ہے، کاشی نہ سمرقندی"
+          ]
+        },
+        {
+          "lines": [
+            "سکھلائی فرشتوں کو آدم کی تڑپ اس نے",
+            "آدم کو سکھاتا ہے آداب خداوندی!"
+          ]
+        }
+      ],
+      "verification": {
+        "source": "Iqbal Academy Pakistan Unicode HTML",
+        "checkedOn": "2026-08-08",
+        "note": "Promoted from the full-book Academy import for batch generation."
+      }
+    }
+  ]
+}

@@ -1,0 +1,249 @@
+{
+  "schemaVersion": 1,
+  "id": "bal-e-jibril-part02-46-ہوا-نہ-زور-سے-اس-کے-کوئی",
+  "status": "draft",
+  "generatedAt": "2026-08-08T13:50:52.883Z",
+  "generator": {
+    "provider": "google-gemini-ai-studio",
+    "model": "gemini-3.1-flash-lite"
+  },
+  "usage": {
+    "source": "generateContent.usageMetadata",
+    "inputTokens": 843,
+    "cachedInputTokens": 0,
+    "outputTokens": 1560,
+    "thinkingTokens": 0,
+    "totalTokens": 2403
+  },
+  "cost": {
+    "currency": "USD",
+    "tier": "paid-standard",
+    "inputUsd": 0.00021075,
+    "uncachedInputUsd": 0.00021075,
+    "cachedInputUsd": 0,
+    "outputUsd": 0.00234,
+    "totalUsd": 0.00255075,
+    "rates": {
+      "inputPerMillionTokens": 0.25,
+      "cachedInputPerMillionTokens": 0.025,
+      "outputPerMillionTokens": 1.5,
+      "outputIncludesThinking": true
+    },
+    "pricingCheckedOn": "2026-06-25",
+    "pricingSourceUrl": "https://ai.google.dev/gemini-api/docs/pricing"
+  },
+  "source": {
+    "id": "bal-e-jibril-part02-46-ہوا-نہ-زور-سے-اس-کے-کوئی",
+    "title": "ہوا نہ زور سے اس کے کوئی گریباں چاک",
+    "sourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part02/46.htm",
+    "legacySourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part02/46.htm",
+    "sequence": 62,
+    "section": {
+      "key": "part02",
+      "kind": "ghazal",
+      "collection": "بالِ جبریل · حصہ دوم"
+    },
+    "collection": "بالِ جبریل · حصہ دوم",
+    "sourceChecked": true,
+    "importStatus": "reviewed_against_iqbal_academy_html",
+    "reviewNotes": [
+      "Promoted from full-book Academy import for batch generation.",
+      "Generated explanation, translation, context, and word meanings still require editorial review before public use."
+    ],
+    "verses": [
+      {
+        "lines": [
+          "ہوا نہ زور سے اس کے کوئی گریباں چاک",
+          "اگرچہ مغربیوں کا جنوں بھی تھا چالاک"
+        ]
+      },
+      {
+        "lines": [
+          "مئے یقیں سے ضمیر حیات ہے پرسوز",
+          "نصیب مدرسہ یا رب یہ آب آتش ناک"
+        ]
+      },
+      {
+        "lines": [
+          "عروج آدم خاکی کے منتظر ہیں تمام",
+          "یہ کہکشاں، یہ ستارے، یہ نیلگوں افلاک"
+        ]
+      },
+      {
+        "lines": [
+          "یہی زمانہ حاضر کی کائنات ہے کیا",
+          "دماغ روشن و دل تیرہ و نگہ بے باک"
+        ]
+      },
+      {
+        "lines": [
+          "تو بے بصر ہو تو یہ مانع نگاہ بھی ہے",
+          "وگرنہ آگ ہے مومن، جہاں خس و خاشاک"
+        ]
+      },
+      {
+        "lines": [
+          "زمانہ عقل کو سمجھا ہوا ہے مشعل راہ",
+          "کسے خبر کہ جنوں بھی ہے صاحب ادراک"
+        ]
+      },
+      {
+        "lines": [
+          "جہاں تمام ہے میراث مرد مومن کی",
+          "میرے کلام پہ حجت ہے نکتہ لولاک"
+        ]
+      }
+    ],
+    "verification": {
+      "source": "Iqbal Academy Pakistan Unicode HTML",
+      "checkedOn": "2026-08-08",
+      "note": "Promoted from the full-book Academy import for batch generation."
+    }
+  },
+  "annotations": {
+    "verseAnnotations": [
+      {
+        "verseIndex": 0,
+          "explanationUrdu": "شاعر مغرب کے اس جنون پر تنقید کرتے ہیں جو اپنی چالاکی اور زور کے باوجود وہ حقیقی وارفتگی پیدا نہ کر سکا جس کی علامت گریبان چاک کرنا ہے۔",
+        "englishTranslation": "No one's collar was torn by its force, although the madness of the Westerners was also cunning.",
+        "difficultWords": [
+          {
+            "term": "گریباں چاک",
+            "meaningUrdu": "گریبان پھٹا ہوا"
+          },
+          {
+            "term": "جنوں",
+            "meaningUrdu": "دیوانگی"
+          }
+        ]
+      },
+      {
+        "verseIndex": 1,
+        "explanationUrdu": "شاعر یہاں یقین کی کیفیت اور اس کے اثرات پر بات کر رہے ہیں۔ وہ دعا کرتے ہیں کہ یہ کیفیت مدرسے کے طلباء کو بھی نصیب ہو۔",
+        "englishTranslation": "The conscience of life is burning with the wine of certainty; O Lord, may this fiery water be the fate of the school.",
+        "difficultWords": [
+          {
+            "term": "مئے یقیں",
+            "meaningUrdu": "یقین کی شراب"
+          },
+          {
+            "term": "ضمیر حیات",
+            "meaningUrdu": "زندگی کا باطن"
+          },
+          {
+            "term": "آب آتش ناک",
+            "meaningUrdu": "آگ والا پانی"
+          }
+        ]
+      },
+      {
+        "verseIndex": 2,
+        "explanationUrdu": "یہاں انسان کے مقام اور کائنات کے اس کے منتظر ہونے کا ذکر ہے۔ یہ ایک پرامید نظریہ معلوم ہوتا ہے کہ پوری کائنات انسان کی بلندی کی منتظر ہے۔",
+        "englishTranslation": "All are waiting for the rise of the earthly man; these galaxies, these stars, these blue heavens.",
+        "difficultWords": [
+          {
+            "term": "عروج",
+            "meaningUrdu": "بلندی"
+          },
+          {
+            "term": "آدم خاکی",
+            "meaningUrdu": "مٹی سے بنا انسان"
+          },
+          {
+            "term": "نیلگوں افلاک",
+            "meaningUrdu": "نیلے آسمان"
+          }
+        ]
+      },
+      {
+        "verseIndex": 3,
+        "explanationUrdu": "شاعر موجودہ دور کی تضاد بھری کیفیت پر تنقید کر رہے ہیں جہاں علم تو ہے مگر دل کی روشنی مفقود ہے۔",
+        "englishTranslation": "Is this all that the present age's universe is? A bright mind, a dark heart, and a bold gaze.",
+        "difficultWords": [
+          {
+            "term": "زمانہ حاضر",
+            "meaningUrdu": "موجودہ دور"
+          },
+          {
+            "term": "دماغ روشن",
+            "meaningUrdu": "تیز ذہن"
+          },
+          {
+            "term": "دل تیرہ",
+            "meaningUrdu": "اندھیرا دل"
+          }
+        ]
+      },
+      {
+        "verseIndex": 4,
+        "explanationUrdu": "یہاں مومن کی طاقت اور اس کے سامنے دنیا کی بے وقعتی کا ذکر ہے۔ یہ ایک روحانی قوت کے اظہار کی طرف اشارہ ہو سکتا ہے۔",
+        "englishTranslation": "If you are blind, then this is also an obstacle to sight; otherwise, the believer is fire, and the world is straw and rubbish.",
+        "difficultWords": [
+          {
+            "term": "بے بصر",
+            "meaningUrdu": "اندھا"
+          },
+          {
+            "term": "مانع",
+            "meaningUrdu": "رکاوٹ"
+          },
+          {
+            "term": "خس و خاشاک",
+            "meaningUrdu": "تنکے اور کوڑا کرکٹ"
+          }
+        ]
+      },
+      {
+        "verseIndex": 5,
+        "explanationUrdu": "شاعر عقل اور جنون کے روایتی تصورات کو چیلنج کر رہے ہیں۔ ان کے نزدیک جنون بھی ایک قسم کی گہری سمجھ بوجھ رکھتا ہے۔",
+        "englishTranslation": "The world considers intellect to be the guiding light; who knows that madness also possesses perception.",
+        "difficultWords": [
+          {
+            "term": "مشعل راہ",
+            "meaningUrdu": "راستہ دکھانے والی روشنی"
+          },
+          {
+            "term": "صاحب ادراک",
+            "meaningUrdu": "سمجھ بوجھ رکھنے والا"
+          }
+        ]
+      },
+      {
+        "verseIndex": 6,
+        "explanationUrdu": "یہاں مردِ مومن کے مقام اور کلامِ اقبال کی حقانیت پر زور دیا گیا ہے۔",
+        "englishTranslation": "The whole world is the inheritance of the man of faith; the point of 'Lawlak' is proof of my speech.",
+        "difficultWords": [
+          {
+            "term": "میراث",
+            "meaningUrdu": "ورثہ"
+          },
+          {
+            "term": "حجت",
+            "meaningUrdu": "دلیل"
+          }
+        ]
+      }
+    ],
+    "reflectionQuestion": "How does the poet contrast the 'bright mind' with the 'dark heart' in the context of modern civilization?",
+    "takeaway": "The poem emphasizes that true human potential lies in a balance of spiritual certainty and intellect, rather than mere material or rational progress.",
+    "themes": [
+      "Human Potential",
+      "Faith vs Intellect",
+      "Spiritual Awakening",
+      "Critique of Modernity"
+    ],
+    "historicalContext": {
+      "period": "Unknown",
+      "place": "Unknown",
+      "summaryUrdu": "یہ نظم بالِ جبریل کے دوسرے حصے میں شامل ہے۔ اس کے لکھنے کے مخصوص وقت اور مقام کے بارے میں کوئی حتمی معلومات موجود نہیں ہیں۔",
+      "summaryEnglish": "This poem is included in the second part of Bal-e-Jibril. There is no specific information regarding the time or place of its composition.",
+      "confidence": "unknown",
+      "sourceNote": "Metadata provided only identifies the collection as Bal-e-Jibril Part 2."
+    },
+    "editorialWarnings": [
+      "The interpretation of 'Lawlak' is highly theological and requires deep contextual knowledge; the explanation provided is a simplified summary.",
+      "The poem's specific historical context is not provided in the source metadata, so any attempt to link it to specific events would be speculative.",
+      "The word meanings are lexical and do not capture the full philosophical depth intended by the poet."
+    ]
+  }
+}

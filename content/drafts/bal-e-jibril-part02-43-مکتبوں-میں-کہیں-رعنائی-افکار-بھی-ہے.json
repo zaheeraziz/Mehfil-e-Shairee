@@ -1,0 +1,223 @@
+{
+  "schemaVersion": 1,
+  "id": "bal-e-jibril-part02-43-مکتبوں-میں-کہیں-رعنائی-افکار-بھی-ہے",
+  "status": "draft",
+  "generatedAt": "2026-08-08T13:50:34.423Z",
+  "generator": {
+    "provider": "google-gemini-ai-studio",
+    "model": "gemini-3.1-flash-lite"
+  },
+  "usage": {
+    "source": "generateContent.usageMetadata",
+    "inputTokens": 799,
+    "cachedInputTokens": 0,
+    "outputTokens": 1413,
+    "thinkingTokens": 0,
+    "totalTokens": 2212
+  },
+  "cost": {
+    "currency": "USD",
+    "tier": "paid-standard",
+    "inputUsd": 0.00019975,
+    "uncachedInputUsd": 0.00019975,
+    "cachedInputUsd": 0,
+    "outputUsd": 0.0021195,
+    "totalUsd": 0.0023192499999999997,
+    "rates": {
+      "inputPerMillionTokens": 0.25,
+      "cachedInputPerMillionTokens": 0.025,
+      "outputPerMillionTokens": 1.5,
+      "outputIncludesThinking": true
+    },
+    "pricingCheckedOn": "2026-06-25",
+    "pricingSourceUrl": "https://ai.google.dev/gemini-api/docs/pricing"
+  },
+  "source": {
+    "id": "bal-e-jibril-part02-43-مکتبوں-میں-کہیں-رعنائی-افکار-بھی-ہے",
+    "title": "مکتبوں میں کہیں رعنائی افکار بھی ہے؟",
+    "sourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part02/43.htm",
+    "legacySourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part02/43.htm",
+    "sequence": 59,
+    "section": {
+      "key": "part02",
+      "kind": "ghazal",
+      "collection": "بالِ جبریل · حصہ دوم"
+    },
+    "collection": "بالِ جبریل · حصہ دوم",
+    "sourceChecked": true,
+    "importStatus": "reviewed_against_iqbal_academy_html",
+    "reviewNotes": [
+      "Promoted from full-book Academy import for batch generation.",
+      "Generated explanation, translation, context, and word meanings still require editorial review before public use."
+    ],
+    "verses": [
+      {
+        "lines": [
+          "مکتبوں میں کہیں رعنائی افکار بھی ہے؟",
+          "خانقاہوں میں کہیں لذت اسرار بھی ہے؟"
+        ]
+      },
+      {
+        "lines": [
+          "منزل راہرواں دور بھی، دشوار بھی ہے",
+          "کوئی اس قافلے میں قافلہ سالار بھی ہے؟"
+        ]
+      },
+      {
+        "lines": [
+          "بڑھ کے خیبر سے ہے یہ معرکہ دین و وطن",
+          "اس زمانے میں کوئی حیدر کرار بھی ہے؟"
+        ]
+      },
+      {
+        "lines": [
+          "علم کی حد سے پرے، بندہ مومن کے لیے",
+          "لذت شوق بھی ہے، نعمت دیدار بھی ہے"
+        ]
+      },
+      {
+        "lines": [
+          "پیر میخانہ یہ کہتا ہے کہ ایوان فرنگ",
+          "سست بنیاد بھی ہے، آئنہ دیوار بھی ہے!"
+        ]
+      }
+    ],
+    "verification": {
+      "source": "Iqbal Academy Pakistan Unicode HTML",
+      "checkedOn": "2026-08-08",
+      "note": "Promoted from the full-book Academy import for batch generation."
+    }
+  },
+  "annotations": {
+    "verseAnnotations": [
+      {
+        "verseIndex": 0,
+        "explanationUrdu": "شاعر اس شعر میں تعلیمی اداروں اور مذہبی مراکز کی موجودہ حالت پر سوال اٹھا رہے ہیں۔ وہ پوچھتے ہیں کہ کیا تعلیمی اداروں میں فکر کی تازگی اور روحانی مراکز میں معرفت کی لذت باقی ہے یا نہیں۔",
+        "englishTranslation": "Is there any beauty of thought in the schools? Is there any delight of mysteries in the monasteries?",
+        "difficultWords": [
+          {
+            "term": "مکتبوں",
+            "meaningUrdu": "تعلیمی ادارے"
+          },
+          {
+            "term": "رعنائی افکار",
+            "meaningUrdu": "خیالات کی خوبصورتی"
+          },
+          {
+            "term": "خانقاہوں",
+            "meaningUrdu": "صوفیائے کرام کے مراکز"
+          },
+          {
+            "term": "لذت اسرار",
+            "meaningUrdu": "رازوں کا مزہ"
+          }
+        ]
+      },
+      {
+        "verseIndex": 1,
+        "explanationUrdu": "یہاں زندگی کے سفر کی مشکلات کا ذکر ہے۔ شاعر پوچھتے ہیں کہ کیا اس مشکل راستے پر چلنے والوں کی رہنمائی کے لیے کوئی باصلاحیت رہنما موجود ہے؟",
+        "englishTranslation": "The destination of the travelers is both far and difficult; is there any caravan leader in this caravan?",
+        "difficultWords": [
+          {
+            "term": "راہرواں",
+            "meaningUrdu": "راستہ چلنے والے"
+          },
+          {
+            "term": "دشوار",
+            "meaningUrdu": "مشکل"
+          },
+          {
+            "term": "قافلہ سالار",
+            "meaningUrdu": "قافلے کا رہنما"
+          }
+        ]
+      },
+      {
+        "verseIndex": 2,
+        "explanationUrdu": "شاعر موجودہ دور کے چیلنجوں کو خیبر کی جنگ سے زیادہ مشکل قرار دیتے ہیں اور ایک ایسے بہادر رہنما کی تلاش میں ہیں جو اس دور میں حق کی سربلندی کر سکے۔",
+        "englishTranslation": "This battle of faith and nation is greater than Khyber; is there any Ali (the brave) in this era?",
+        "difficultWords": [
+          {
+            "term": "خیبر",
+            "meaningUrdu": "ایک تاریخی قلعہ جس کی فتح مشہور ہے"
+          },
+          {
+            "term": "معرکہ",
+            "meaningUrdu": "لڑائی"
+          },
+          {
+            "term": "حیدر کرار",
+            "meaningUrdu": "حضرت علی کا لقب"
+          }
+        ]
+      },
+      {
+        "verseIndex": 3,
+        "explanationUrdu": "یہاں علم کی ظاہری حدود سے آگے بڑھ کر روحانی تجربے کی بات کی گئی ہے۔ مومن کے لیے علم کے علاوہ شوق اور دیدارِ الہی کی نعمت بھی اہم ہے۔",
+        "englishTranslation": "Beyond the limits of knowledge, for the faithful servant, there is the delight of longing and the blessing of vision.",
+        "difficultWords": [
+          {
+            "term": "حد",
+            "meaningUrdu": "انتہا"
+          },
+          {
+            "term": "بندہ مومن",
+            "meaningUrdu": "ایمان والا شخص"
+          },
+          {
+            "term": "لذت شوق",
+            "meaningUrdu": "تڑپ کا مزہ"
+          },
+          {
+            "term": "نعمت دیدار",
+            "meaningUrdu": "دیکھنے کی نعمت"
+          }
+        ]
+      },
+      {
+        "verseIndex": 4,
+        "explanationUrdu": "شاعر مغربی تہذیب کے مراکز کی کمزوری کی طرف اشارہ کر رہے ہیں۔ ان کے نزدیک یہ نظام اندرونی طور پر کھوکھلا اور زوال پذیر ہے۔",
+        "englishTranslation": "The master of the tavern says that the palace of the West is weak in foundation and its walls are like mirrors!",
+        "difficultWords": [
+          {
+            "term": "پیر میخانہ",
+            "meaningUrdu": "شراب خانے کا بزرگ"
+          },
+          {
+            "term": "ایوان فرنگ",
+            "meaningUrdu": "مغربی طاقتوں کے مراکز"
+          },
+          {
+            "term": "سست بنیاد",
+            "meaningUrdu": "کمزور بنیاد"
+          },
+          {
+            "term": "آئنہ دیوار",
+            "meaningUrdu": "دیوار جو آئینے کی طرح نازک ہو"
+          }
+        ]
+      }
+    ],
+    "reflectionQuestion": "How does the poet contrast the intellectual and spiritual state of his time with the need for strong leadership?",
+    "takeaway": "The poem emphasizes that true progress requires both intellectual depth and spiritual vision, while warning that external power structures may be inherently fragile.",
+    "themes": [
+      "Spiritual decay",
+      "Leadership",
+      "Faith vs. Materialism",
+      "Critique of Western civilization"
+    ],
+    "historicalContext": {
+      "period": "Unknown",
+      "place": "Unknown",
+      "summaryUrdu": "یہ نظم بالِ جبریل کے حصہ دوم میں شامل ہے۔ اس مجموعے کی اشاعت کا تعلق اقبال کے دورِ پختگی سے ہے۔",
+      "summaryEnglish": "This poem is part of Bal-e-Jibril, Part II. The collection belongs to the mature period of Iqbal's work.",
+      "confidence": "likely",
+      "sourceNote": "Context is derived from the collection-level metadata provided in the source."
+    },
+    "editorialWarnings": [
+      "The interpretation of 'Haidar-e-Karrar' as a call for a specific type of leadership is a common literary reading but remains an interpretation.",
+      "The identification of 'Aivan-e-Farang' as Western civilization is a standard historical reading but requires careful nuance regarding the poet's specific intent.",
+      "The poem's exact date and place of composition are not provided in the source metadata."
+    ]
+  }
+}

@@ -1,0 +1,195 @@
+{
+  "schemaVersion": 1,
+  "id": "bal-e-jibril-part02-44-حادثہ-وہ-جو-ابھی-پردہ-افلاک-میں",
+  "status": "draft",
+  "generatedAt": "2026-08-08T13:50:39.800Z",
+  "generator": {
+    "provider": "google-gemini-ai-studio",
+    "model": "gemini-3.1-flash-lite"
+  },
+  "usage": {
+    "source": "generateContent.usageMetadata",
+    "inputTokens": 794,
+    "cachedInputTokens": 0,
+    "outputTokens": 1160,
+    "thinkingTokens": 0,
+    "totalTokens": 1954
+  },
+  "cost": {
+    "currency": "USD",
+    "tier": "paid-standard",
+    "inputUsd": 0.0001985,
+    "uncachedInputUsd": 0.0001985,
+    "cachedInputUsd": 0,
+    "outputUsd": 0.00174,
+    "totalUsd": 0.0019385000000000001,
+    "rates": {
+      "inputPerMillionTokens": 0.25,
+      "cachedInputPerMillionTokens": 0.025,
+      "outputPerMillionTokens": 1.5,
+      "outputIncludesThinking": true
+    },
+    "pricingCheckedOn": "2026-06-25",
+    "pricingSourceUrl": "https://ai.google.dev/gemini-api/docs/pricing"
+  },
+  "source": {
+    "id": "bal-e-jibril-part02-44-حادثہ-وہ-جو-ابھی-پردہ-افلاک-میں",
+    "title": "حادثہ وہ جو ابھی پردہ افلاک میں ہے",
+    "sourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part02/44.htm",
+    "legacySourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part02/44.htm",
+    "sequence": 60,
+    "section": {
+      "key": "part02",
+      "kind": "ghazal",
+      "collection": "بالِ جبریل · حصہ دوم"
+    },
+    "collection": "بالِ جبریل · حصہ دوم",
+    "sourceChecked": true,
+    "importStatus": "reviewed_against_iqbal_academy_html",
+    "reviewNotes": [
+      "Promoted from full-book Academy import for batch generation.",
+      "Generated explanation, translation, context, and word meanings still require editorial review before public use."
+    ],
+    "verses": [
+      {
+        "lines": [
+          "حادثہ وہ جو ابھی پردہ افلاک میں ہے",
+          "عکس اس کا مرے آئینہ ادراک میں ہے"
+        ]
+      },
+      {
+        "lines": [
+          "نہ ستارے میں ہے، نے گردش افلاک میں ہے",
+          "تیری تقدیر مرے نالہ بے باک میں ہے"
+        ]
+      },
+      {
+        "lines": [
+          "یا مری آہ میں کوئی شرر زندہ نہیں",
+          "یا ذرا نم ابھی تیرے خس و خاشاک میں ہے"
+        ]
+      },
+      {
+        "lines": [
+          "کیا عجب میری نوا ہائے سحر گاہی سے",
+          "زندہ ہو جائے وہ آتش کہ تری خاک میں ہے"
+        ]
+      },
+      {
+        "lines": [
+          "توڑ ڈالے گی یہی خاک طلسم شب و روز",
+          "گرچہ الجھی ہوئی تقدیر کے پیچاک میں ہے"
+        ]
+      }
+    ],
+    "verification": {
+      "source": "Iqbal Academy Pakistan Unicode HTML",
+      "checkedOn": "2026-08-08",
+      "note": "Promoted from the full-book Academy import for batch generation."
+    }
+  },
+  "annotations": {
+    "verseAnnotations": [
+      {
+        "verseIndex": 0,
+        "explanationUrdu": "شاعر کہتا ہے کہ آنے والے واقعات جو ابھی آسمان کے پردے میں چھپے ہوئے ہیں، ان کا عکس یا اثر میرے شعور کے آئینے میں پہلے ہی نظر آ رہا ہے۔",
+        "englishTranslation": "The event that is still behind the veil of the heavens, its reflection is in the mirror of my perception.",
+        "difficultWords": [
+          {
+            "term": "حادثہ",
+            "meaningUrdu": "واقعہ"
+          },
+          {
+            "term": "پردہ افلاک",
+            "meaningUrdu": "آسمان کا پردہ"
+          },
+          {
+            "term": "آئینہ ادراک",
+            "meaningUrdu": "سمجھ بوجھ کا آئینہ"
+          }
+        ]
+      },
+      {
+        "verseIndex": 1,
+        "explanationUrdu": "یہاں شاعر تقدیر کی تبدیلی کی بات کر رہا ہے، کہ انسان کی تقدیر ستاروں یا آسمانی گردشوں میں نہیں بلکہ اس کی اپنی بے باک اور سچی فریاد میں پوشیدہ ہے۔",
+        "englishTranslation": "It is neither in the star, nor in the revolution of the heavens; your destiny is in my bold lament.",
+        "difficultWords": [
+          {
+            "term": "گردش افلاک",
+            "meaningUrdu": "آسمانوں کا گھومنا"
+          },
+          {
+            "term": "نالہ بے باک",
+            "meaningUrdu": "بے خوف فریاد"
+          }
+        ]
+      },
+      {
+        "verseIndex": 2,
+        "explanationUrdu": "شاعر اپنی آہ کی تاثیر پر سوال اٹھاتا ہے یا پھر مخاطب کی فطرت میں موجود تھوڑی سی نمی (زندگی کی رمق) کو اس کی ناکامی کا سبب قرار دیتا ہے۔",
+        "englishTranslation": "Either there is no living spark in my sigh, or there is still a little moisture in your straw and debris.",
+        "difficultWords": [
+          {
+            "term": "شرر",
+            "meaningUrdu": "چنگاری"
+          },
+          {
+            "term": "خس و خاشاک",
+            "meaningUrdu": "تنکے اور کوڑا کرکٹ"
+          }
+        ]
+      },
+      {
+        "verseIndex": 3,
+        "explanationUrdu": "شاعر امید ظاہر کرتا ہے کہ اس کی صبح کے وقت کی دعائیں یا فریادیں شاید اس آگ کو دوبارہ بھڑکا دیں جو انسان کی مٹی میں دبی ہوئی ہے۔",
+        "englishTranslation": "What wonder if by my early morning cries, that fire which is in your dust becomes alive.",
+        "difficultWords": [
+          {
+            "term": "نوا ہائے سحر گاہی",
+            "meaningUrdu": "صبح کے وقت کی آوازیں"
+          },
+          {
+            "term": "خاک",
+            "meaningUrdu": "مٹی"
+          }
+        ]
+      },
+      {
+        "verseIndex": 4,
+        "explanationUrdu": "یہاں انسان کی صلاحیت پر یقین کا اظہار ہے کہ اگرچہ تقدیر الجھی ہوئی ہے، لیکن انسان کی اپنی مٹی (فطرت) اس طلسم کو توڑنے کی طاقت رکھتی ہے۔",
+        "englishTranslation": "This very dust will break the spell of night and day, even though it is entangled in the coils of destiny.",
+        "difficultWords": [
+          {
+            "term": "طلسم",
+            "meaningUrdu": "جادو"
+          },
+          {
+            "term": "پیچاک",
+            "meaningUrdu": "بل یا الجھاؤ"
+          }
+        ]
+      }
+    ],
+    "reflectionQuestion": "How does the poet redefine the concept of destiny in relation to human action and expression?",
+    "takeaway": "The poem emphasizes that human potential and the power of sincere expression are capable of influencing or overcoming what is traditionally perceived as fixed destiny.",
+    "themes": [
+      "Destiny",
+      "Human Potential",
+      "Perception",
+      "Spiritual Awakening"
+    ],
+    "historicalContext": {
+      "period": "Bal-e-Jibril (1935)",
+      "place": "Unknown",
+      "summaryUrdu": "یہ نظم علامہ اقبال کی کتاب بالِ جبریل کے دوسرے حصے میں شامل ہے۔",
+      "summaryEnglish": "This poem is included in the second part of Allama Iqbal's collection Bal-e-Jibril.",
+      "confidence": "likely",
+      "sourceNote": "Context derived from the collection publication details provided in the source metadata."
+    },
+    "editorialWarnings": [
+      "The interpretation of 'dust' as human nature is a common literary reading but remains an interpretation.",
+      "The poem's specific date and location of composition are not provided in the source metadata.",
+      "The philosophical link between 'nāla-e-bebāk' and destiny is subject to varying theological and literary perspectives."
+    ]
+  }
+}

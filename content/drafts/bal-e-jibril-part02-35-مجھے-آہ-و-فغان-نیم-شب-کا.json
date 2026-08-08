@@ -1,0 +1,237 @@
+{
+  "schemaVersion": 1,
+  "id": "bal-e-jibril-part02-35-مجھے-آہ-و-فغان-نیم-شب-کا",
+  "status": "draft",
+  "generatedAt": "2026-08-08T13:49:48.419Z",
+  "generator": {
+    "provider": "google-gemini-ai-studio",
+    "model": "gemini-3.1-flash-lite"
+  },
+  "usage": {
+    "source": "generateContent.usageMetadata",
+    "inputTokens": 824,
+    "cachedInputTokens": 0,
+    "outputTokens": 1565,
+    "thinkingTokens": 0,
+    "totalTokens": 2389
+  },
+  "cost": {
+    "currency": "USD",
+    "tier": "paid-standard",
+    "inputUsd": 0.000206,
+    "uncachedInputUsd": 0.000206,
+    "cachedInputUsd": 0,
+    "outputUsd": 0.0023474999999999998,
+    "totalUsd": 0.0025534999999999998,
+    "rates": {
+      "inputPerMillionTokens": 0.25,
+      "cachedInputPerMillionTokens": 0.025,
+      "outputPerMillionTokens": 1.5,
+      "outputIncludesThinking": true
+    },
+    "pricingCheckedOn": "2026-06-25",
+    "pricingSourceUrl": "https://ai.google.dev/gemini-api/docs/pricing"
+  },
+  "source": {
+    "id": "bal-e-jibril-part02-35-مجھے-آہ-و-فغان-نیم-شب-کا",
+    "title": "مجھے آہ و فغان نیم شب کا پھر پیام آیا",
+    "sourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part02/35.htm",
+    "legacySourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part02/35.htm",
+    "sequence": 51,
+    "section": {
+      "key": "part02",
+      "kind": "ghazal",
+      "collection": "بالِ جبریل · حصہ دوم"
+    },
+    "collection": "بالِ جبریل · حصہ دوم",
+    "sourceChecked": true,
+    "importStatus": "reviewed_against_iqbal_academy_html",
+    "reviewNotes": [
+      "Promoted from full-book Academy import for batch generation.",
+      "Generated explanation, translation, context, and word meanings still require editorial review before public use."
+    ],
+    "verses": [
+      {
+        "lines": [
+          "مجھے آہ و فغان نیم شب کا پھر پیام آیا",
+          "تھم اے رہرو کہ شاید پھر کوئی مشکل مقام آیا"
+        ]
+      },
+      {
+        "lines": [
+          "ذرا تقدیر کی گہرائیوں میں ڈوب جا تو بھی",
+          "کہ اس جنگاہ سے میں بن کے تیغ بے نیام آیا"
+        ]
+      },
+      {
+        "lines": [
+          "یہ مصرع لکھ دیا کس شوخ نے محراب مسجد پر",
+          "یہ ناداں گر گئے سجدوں میں جب وقت قیام آیا"
+        ]
+      },
+      {
+        "lines": [
+          "چل، اے میری غریبی کا تماشا دیکھنے والے",
+          "وہ محفل اٹھ گئی جس دم تو مجھ تک دور جام آیا"
+        ]
+      },
+      {
+        "lines": [
+          "دیا اقبال نے ہندی مسلمانوں کو سوز اپنا",
+          "یہ اک مرد تن آساں تھا، تن آسانوں کے کام آیا"
+        ]
+      },
+      {
+        "lines": [
+          "اسی اقبال کی میں جستجو کرتا رہا برسوں",
+          "بڑی مدت کے بعد آخر وہ شاہیں زیر دام آیا"
+        ]
+      }
+    ],
+    "verification": {
+      "source": "Iqbal Academy Pakistan Unicode HTML",
+      "checkedOn": "2026-08-08",
+      "note": "Promoted from the full-book Academy import for batch generation."
+    }
+  },
+  "annotations": {
+    "verseAnnotations": [
+      {
+        "verseIndex": 0,
+        "explanationUrdu": "شاعر یہاں نیم شب کی آہ و فغاں کو ایک پیغام سے تعبیر کر رہے ہیں، جو شاید کسی روحانی بیداری یا آزمائش کی طرف اشارہ ہے۔ رہرو کو رکنے کا مشورہ دیا گیا ہے کیونکہ آگے کوئی کٹھن مرحلہ ہو سکتا ہے۔",
+        "englishTranslation": "The message of the midnight sigh and lament has come to me again; stop, O traveler, for perhaps another difficult stage has arrived.",
+        "difficultWords": [
+          {
+            "term": "آہ و فغان",
+            "meaningUrdu": "رونا اور فریاد کرنا"
+          },
+          {
+            "term": "نیم شب",
+            "meaningUrdu": "آدھی رات"
+          },
+          {
+            "term": "رہرو",
+            "meaningUrdu": "راستہ چلنے والا"
+          }
+        ]
+      },
+      {
+        "verseIndex": 1,
+        "explanationUrdu": "اس شعر میں تقدیر کی گہرائیوں کو سمجھنے کی تلقین کی گئی ہے۔ شاعر خود کو ایک ایسی تلوار سے تشبیہ دے رہے ہیں جو نیام سے باہر آ چکی ہو، یعنی عمل کے لیے تیار۔",
+        "englishTranslation": "Do you also dive a little into the depths of destiny; for I have come from this battlefield like a sword unsheathed.",
+        "difficultWords": [
+          {
+            "term": "تقدیر",
+            "meaningUrdu": "نصیب"
+          },
+          {
+            "term": "جنگاہ",
+            "meaningUrdu": "لڑائی کا میدان"
+          },
+          {
+            "term": "تیغ بے نیام",
+            "meaningUrdu": "میان سے نکلی ہوئی تلوار"
+          }
+        ]
+      },
+      {
+        "verseIndex": 2,
+        "explanationUrdu": "یہاں ایک طنزیہ انداز ہے کہ جب قیام (کھڑے ہونے) کا وقت تھا تو لوگ سجدوں میں گر گئے۔ یہ شاید عمل کے وقت عبادت میں مشغول ہو کر فرائض سے غفلت برتنے کی طرف اشارہ ہے۔",
+        "englishTranslation": "Which playful one wrote this verse on the arch of the mosque; these ignorant ones fell into prostration when the time for standing arrived.",
+        "difficultWords": [
+          {
+            "term": "محراب",
+            "meaningUrdu": "مسجد کی دیوار کا محرابی حصہ"
+          },
+          {
+            "term": "ناداں",
+            "meaningUrdu": "نا سمجھ"
+          },
+          {
+            "term": "قیام",
+            "meaningUrdu": "کھڑے ہونا"
+          }
+        ]
+      },
+      {
+        "verseIndex": 3,
+        "explanationUrdu": "شاعر اپنی غربت یا حالت پر تماشا دیکھنے والے کو مخاطب کر کے کہہ رہے ہیں کہ جب ان کی باری آئی تو محفل ختم ہو چکی تھی۔",
+        "englishTranslation": "Go, O spectator of my poverty; that gathering dispersed the moment the cup reached me.",
+        "difficultWords": [
+          {
+            "term": "غریبی",
+            "meaningUrdu": "غربت یا مسکینی"
+          },
+          {
+            "term": "تماشا",
+            "meaningUrdu": "کھیل یا نظارہ"
+          },
+          {
+            "term": "دور جام",
+            "meaningUrdu": "شراب کا دور چلنا"
+          }
+        ]
+      },
+      {
+        "verseIndex": 4,
+          "explanationUrdu": "اقبال اپنے بارے میں طنزیہ انداز میں کہتے ہیں کہ انہوں نے ہندی مسلمانوں کو اپنا سوز دیا۔ وہ خود کو بھی تن آسان کہتے ہیں، مگر ان کا کلام دوسرے تن آسان لوگوں کے لیے بیداری کا وسیلہ بنا۔",
+          "englishTranslation": "Iqbal gave his inner fire to the Muslims of India; though himself a comfort-loving man, he proved useful to the comfort-loving.",
+        "difficultWords": [
+          {
+            "term": "سوز",
+            "meaningUrdu": "جلن یا جذبہ"
+          },
+          {
+            "term": "مرد تن آساں",
+              "meaningUrdu": "آرام پسند آدمی"
+          },
+          {
+            "term": "تن آسانوں",
+            "meaningUrdu": "آرام طلب لوگ"
+          }
+        ]
+      },
+      {
+        "verseIndex": 5,
+        "explanationUrdu": "شاعر اپنی ذات کی تلاش یا اپنی حقیقت کو پانے کے سفر کا ذکر کر رہے ہیں، جسے انہوں نے شاہین کے جال میں آنے سے تشبیہ دی ہے۔",
+        "englishTranslation": "I kept searching for this very Iqbal for years; after a long time, finally, that falcon came into the net.",
+        "difficultWords": [
+          {
+            "term": "جستجو",
+            "meaningUrdu": "تلاش"
+          },
+          {
+            "term": "شاہیں",
+            "meaningUrdu": "عقاب"
+          },
+          {
+            "term": "زیر دام",
+            "meaningUrdu": "جال کے نیچے"
+          }
+        ]
+      }
+    ],
+    "reflectionQuestion": "How does the poet's self-reference in the final verses change your understanding of the earlier, more abstract metaphors?",
+    "takeaway": "The poem reflects on the tension between spiritual awakening, the necessity of action, and the poet's own role in awakening a society.",
+    "themes": [
+      "Self-reflection",
+      "Spiritual awakening",
+      "Social critique",
+      "Action vs. Inaction",
+      "Identity"
+    ],
+    "historicalContext": {
+      "period": "Bal-e-Jibril (1935)",
+      "place": "Unknown",
+      "summaryUrdu": "یہ نظم بالِ جبریل کے دوسرے حصے میں شامل ہے۔ بالِ جبریل علامہ اقبال کی اردو شاعری کا ایک اہم مجموعہ ہے جو 1935 میں شائع ہوا۔",
+      "summaryEnglish": "This poem is included in the second part of Bal-e-Jibril. Bal-e-Jibril is a significant collection of Allama Iqbal's Urdu poetry, published in 1935.",
+      "confidence": "likely",
+      "sourceNote": "Context derived from the collection title provided in the metadata."
+    },
+    "editorialWarnings": [
+      "The interpretation of 'time for standing' (qayam) as a call to action is a common literary reading but remains an interpretation.",
+      "The identification of the 'falcon' (shaheen) as the poet's own self is a metaphorical reading and should not be taken as a literal biographical fact.",
+      "The historical context is based on the publication date of the collection, not specific archival evidence for this individual poem."
+    ]
+  }
+}

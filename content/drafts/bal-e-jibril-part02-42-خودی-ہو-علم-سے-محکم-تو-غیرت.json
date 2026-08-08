@@ -1,0 +1,250 @@
+{
+  "schemaVersion": 1,
+  "id": "bal-e-jibril-part02-42-خودی-ہو-علم-سے-محکم-تو-غیرت",
+  "status": "draft",
+  "generatedAt": "2026-08-08T13:50:28.243Z",
+  "generator": {
+    "provider": "google-gemini-ai-studio",
+    "model": "gemini-3.1-flash-lite"
+  },
+  "usage": {
+    "source": "generateContent.usageMetadata",
+    "inputTokens": 836,
+    "cachedInputTokens": 0,
+    "outputTokens": 1705,
+    "thinkingTokens": 0,
+    "totalTokens": 2541
+  },
+  "cost": {
+    "currency": "USD",
+    "tier": "paid-standard",
+    "inputUsd": 0.000209,
+    "uncachedInputUsd": 0.000209,
+    "cachedInputUsd": 0,
+    "outputUsd": 0.0025575,
+    "totalUsd": 0.0027665,
+    "rates": {
+      "inputPerMillionTokens": 0.25,
+      "cachedInputPerMillionTokens": 0.025,
+      "outputPerMillionTokens": 1.5,
+      "outputIncludesThinking": true
+    },
+    "pricingCheckedOn": "2026-06-25",
+    "pricingSourceUrl": "https://ai.google.dev/gemini-api/docs/pricing"
+  },
+  "source": {
+    "id": "bal-e-jibril-part02-42-خودی-ہو-علم-سے-محکم-تو-غیرت",
+    "title": "خودی ہو علم سے محکم تو غیرت جبریل",
+    "sourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part02/42.htm",
+    "legacySourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part02/42.htm",
+    "sequence": 58,
+    "section": {
+      "key": "part02",
+      "kind": "ghazal",
+      "collection": "بالِ جبریل · حصہ دوم"
+    },
+    "collection": "بالِ جبریل · حصہ دوم",
+    "sourceChecked": true,
+    "importStatus": "reviewed_against_iqbal_academy_html",
+    "reviewNotes": [
+      "Promoted from full-book Academy import for batch generation.",
+      "Generated explanation, translation, context, and word meanings still require editorial review before public use."
+    ],
+    "verses": [
+      {
+        "lines": [
+          "خودی ہو علم سے محکم تو غیرت جبریل",
+          "اگر ہو عشق سے محکم تو صور اسرافیل"
+        ]
+      },
+      {
+        "lines": [
+          "عذاب دانش حاضر سے باخبر ہوں میں",
+          "کہ میں اس آگ میں ڈالا گیا ہوں مثل خلیل"
+        ]
+      },
+      {
+        "lines": [
+          "فریب خوردہ منزل ہے کارواں ورنہ",
+          "زیادہ راحت منزل سے ہے نشاط رحیل"
+        ]
+      },
+      {
+        "lines": [
+          "نظر نہیں تو مرے حلقہ سخن میں نہ بیٹھ",
+          "کہ نکتہ ہائے خودی ہیں مثال تیغ اصیل"
+        ]
+      },
+      {
+        "lines": [
+          "مجھے وہ درس فرنگ آج یاد آتے ہیں",
+          "کہاں حضور کی لذت، کہاں حجاب دلیل!"
+        ]
+      },
+      {
+        "lines": [
+          "اندھیری شب ہے، جدا اپنے قافلے سے ہے تو",
+          "ترے لیے ہے مرا شعلہ نوا، قندیل"
+        ]
+      },
+      {
+        "lines": [
+          "غریب و سادہ و رنگیں ہے داستان حرم",
+          "نہایت اس کی حسین، ابتدا ہے اسمعیل"
+        ]
+      }
+    ],
+    "verification": {
+      "source": "Iqbal Academy Pakistan Unicode HTML",
+      "checkedOn": "2026-08-08",
+      "note": "Promoted from the full-book Academy import for batch generation."
+    }
+  },
+  "annotations": {
+    "verseAnnotations": [
+      {
+        "verseIndex": 0,
+        "explanationUrdu": "اس شعر میں اقبال خودی کی مضبوطی کے دو ذرائع بیان کر رہے ہیں۔ اگر خودی علم سے مستحکم ہو تو اس میں حضرت جبرائیل جیسی غیرت پیدا ہوتی ہے، اور اگر عشق سے مستحکم ہو تو اس میں حضرت اسرافیل کے صور جیسی قوت اور تاثیر پیدا ہوتی ہے۔",
+        "englishTranslation": "If the self is fortified by knowledge, it possesses the honor of Gabriel; if it is fortified by love, it possesses the trumpet of Israfil.",
+        "difficultWords": [
+          {
+            "term": "خودی",
+            "meaningUrdu": "انا، ذات"
+          },
+          {
+            "term": "محکم",
+            "meaningUrdu": "مضبوط"
+          },
+          {
+            "term": "غیرت",
+            "meaningUrdu": "حمیت، خودداری"
+          },
+          {
+            "term": "صور",
+            "meaningUrdu": "بگل، نرسنگا"
+          }
+        ]
+      },
+      {
+        "verseIndex": 1,
+        "explanationUrdu": "شاعر موجودہ دور کے علم و دانش کے نقصانات سے واقف ہیں اور خود کو اس تجربے سے گزرنے والا قرار دیتے ہیں، جیسے حضرت ابراہیم علیہ السلام کو آگ میں ڈالا گیا تھا۔",
+        "englishTranslation": "I am aware of the torment of modern knowledge, for I have been cast into this fire like Abraham.",
+        "difficultWords": [
+          {
+            "term": "دانش حاضر",
+            "meaningUrdu": "موجودہ دور کی عقل و علم"
+          },
+          {
+            "term": "مثل",
+            "meaningUrdu": "مانند، طرح"
+          }
+        ]
+      },
+      {
+        "verseIndex": 2,
+        "explanationUrdu": "یہاں سفر کی مشقت اور منزل کی طلب کا موازنہ ہے۔ شاعر کہتے ہیں کہ قافلہ منزل کے دھوکے میں ہے، ورنہ سفر کی اپنی ایک خوشی اور کیفیت ہوتی ہے جو منزل سے زیادہ پرسکون ہو سکتی ہے۔",
+        "englishTranslation": "The caravan is deceived by the destination, otherwise, the joy of the journey is greater than the comfort of the destination.",
+        "difficultWords": [
+          {
+            "term": "فریب خوردہ",
+            "meaningUrdu": "دھوکا کھایا ہوا"
+          },
+          {
+            "term": "نشاط",
+            "meaningUrdu": "خوشی، لطف"
+          },
+          {
+            "term": "رحیل",
+            "meaningUrdu": "کوچ، سفر"
+          }
+        ]
+      },
+      {
+        "verseIndex": 3,
+        "explanationUrdu": "شاعر اپنے کلام کی گہرائی کی طرف اشارہ کر رہے ہیں۔ وہ کہتے ہیں کہ اگر کسی میں بصیرت نہیں ہے تو وہ ان کی محفل میں نہ بیٹھے، کیونکہ ان کے خودی کے نکات تیز تلوار کی طرح کاٹ دار اور حقیقت پسند ہیں۔",
+        "englishTranslation": "If you lack insight, do not sit in my circle of discourse, for the points of the self are like a genuine, sharp sword.",
+        "difficultWords": [
+          {
+            "term": "حلقہ سخن",
+            "meaningUrdu": "گفتگو کی محفل"
+          },
+          {
+            "term": "نکتہ ہائے",
+            "meaningUrdu": "باریک باتیں"
+          },
+          {
+            "term": "تیغ اصیل",
+            "meaningUrdu": "خالص اور تیز تلوار"
+          }
+        ]
+      },
+      {
+        "verseIndex": 4,
+        "explanationUrdu": "مغربی تعلیم کے اثرات کا ذکر ہے جو براہِ راست مشاہدے اور روحانی لذت کے درمیان حجاب بن جاتے ہیں۔ دلیل اور منطق کی بحثیں اکثر دل کی کیفیت کو چھپا دیتی ہیں۔",
+        "englishTranslation": "Those lessons of the West come to my mind today; where is the pleasure of presence, and where is the veil of argument!",
+        "difficultWords": [
+          {
+            "term": "درس فرنگ",
+            "meaningUrdu": "مغربی تعلیم"
+          },
+          {
+            "term": "حجاب",
+            "meaningUrdu": "پردہ، رکاوٹ"
+          }
+        ]
+      },
+      {
+        "verseIndex": 5,
+        "explanationUrdu": "شاعر مخاطب کو تنہائی اور تاریکی میں روشنی دکھانے کی پیشکش کر رہے ہیں۔ وہ خود کو ایک ایسی شمع قرار دیتے ہیں جو بھٹکے ہوئے مسافر کے لیے رہنمائی کا کام دے سکتی ہے۔",
+        "englishTranslation": "The night is dark, and you are separated from your caravan; for you, my flame-voiced song is a lamp.",
+        "difficultWords": [
+          {
+            "term": "شعلہ نوا",
+            "meaningUrdu": "پرجوش آواز والا"
+          },
+          {
+            "term": "قندیل",
+            "meaningUrdu": "چراغ، فانوس"
+          }
+        ]
+      },
+      {
+        "verseIndex": 6,
+        "explanationUrdu": "حرم کی داستان کی ابتدا حضرت اسمعیل علیہ السلام کی قربانی سے ہوتی ہے، جو بظاہر سادہ مگر گہری اور حسین ہے، جس کی بنیاد ایثار پر ہے۔",
+        "englishTranslation": "The story of the sanctuary is strange, simple, and colorful; its end is beautiful, and its beginning is Ishmael.",
+        "difficultWords": [
+          {
+            "term": "غریب",
+            "meaningUrdu": "انوکھی، عجیب"
+          },
+          {
+            "term": "حرم",
+            "meaningUrdu": "مقدس مقام، کعبہ"
+          }
+        ]
+      }
+    ],
+    "reflectionQuestion": "How does the poet contrast the 'comfort of the destination' with the 'joy of the journey' in the context of personal growth?",
+    "takeaway": "The poem emphasizes that true strength of the self (Khudi) is derived from knowledge and love, and that deep spiritual insight requires moving beyond mere intellectual argumentation.",
+    "themes": [
+      "Khudi (Selfhood)",
+      "Knowledge vs. Love",
+      "Spiritual Insight",
+      "Sacrifice",
+      "Critique of Modernity"
+    ],
+    "historicalContext": {
+      "period": "Bal-e-Jibril (1935)",
+      "place": "Unknown",
+      "summaryUrdu": "یہ کلام بالِ جبریل کے دوسرے حصے میں شامل ہے جو علامہ اقبال کی شاعری کا ایک اہم مجموعہ ہے۔",
+      "summaryEnglish": "This poem is part of the second section of Bal-e-Jibril, a significant collection of Allama Iqbal's poetry.",
+      "confidence": "likely",
+      "sourceNote": "Context derived from the collection publication details provided in the metadata."
+    },
+    "editorialWarnings": [
+      "The interpretation of 'Danish-e-Hazir' as specifically Western knowledge is a common reading but remains an interpretation.",
+      "The connection between the 'caravan' and the 'destination' is metaphorical and subject to various philosophical readings.",
+      "The historical context is based on the collection's publication date and does not provide specific details regarding the composition of this individual poem."
+    ]
+  }
+}

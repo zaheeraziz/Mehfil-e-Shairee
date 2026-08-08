@@ -1,0 +1,249 @@
+{
+  "schemaVersion": 1,
+  "id": "bal-e-jibril-part02-41-فرانس-میں-لکھے-گئے-ڈھونڈ-رہا-ہے",
+  "status": "draft",
+  "generatedAt": "2026-08-08T13:50:21.364Z",
+  "generator": {
+    "provider": "google-gemini-ai-studio",
+    "model": "gemini-3.1-flash-lite"
+  },
+  "usage": {
+    "source": "generateContent.usageMetadata",
+    "inputTokens": 883,
+    "cachedInputTokens": 0,
+    "outputTokens": 1593,
+    "thinkingTokens": 0,
+    "totalTokens": 2476
+  },
+  "cost": {
+    "currency": "USD",
+    "tier": "paid-standard",
+    "inputUsd": 0.00022075,
+    "uncachedInputUsd": 0.00022075,
+    "cachedInputUsd": 0,
+    "outputUsd": 0.0023895,
+    "totalUsd": 0.00261025,
+    "rates": {
+      "inputPerMillionTokens": 0.25,
+      "cachedInputPerMillionTokens": 0.025,
+      "outputPerMillionTokens": 1.5,
+      "outputIncludesThinking": true
+    },
+    "pricingCheckedOn": "2026-06-25",
+    "pricingSourceUrl": "https://ai.google.dev/gemini-api/docs/pricing"
+  },
+  "source": {
+    "id": "bal-e-jibril-part02-41-فرانس-میں-لکھے-گئے-ڈھونڈ-رہا-ہے",
+    "title": "فرانس میں لکھے گئے ( ڈھونڈ رہا ہے فرنگ عیش جہاں کا دوام )",
+    "sourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part02/41.htm",
+    "legacySourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part02/41.htm",
+    "sequence": 57,
+    "section": {
+      "key": "part02",
+      "kind": "ghazal",
+      "collection": "بالِ جبریل · حصہ دوم"
+    },
+    "collection": "بالِ جبریل · حصہ دوم",
+    "sourceChecked": true,
+    "importStatus": "reviewed_against_iqbal_academy_html",
+    "reviewNotes": [
+      "Promoted from full-book Academy import for batch generation.",
+      "Generated explanation, translation, context, and word meanings still require editorial review before public use."
+    ],
+    "verses": [
+      {
+        "lines": [
+          "ڈھونڈ رہا ہے فرنگ عیش جہاں کا دوام",
+          "وائے تمنائے خام، وائے تمنائے خام!"
+        ]
+      },
+      {
+        "lines": [
+          "پیر حرم نے کہا سن کے مری روئداد",
+          "پختہ ہے تیری فغاں، اب نہ اسے دل میں تھام"
+        ]
+      },
+      {
+        "lines": [
+          "تھا ارنی گو کلیم، میں ارنی گو نہیں",
+          "اس کو تقاضا روا، مجھ پہ تقاضا حرام"
+        ]
+      },
+      {
+        "lines": [
+          "گرچہ ہے افشائے راز، اہل نظر کی فغاں",
+          "ہو نہیں سکتا کبھی شیوہ رندانہ عام"
+        ]
+      },
+      {
+        "lines": [
+          "حلقہ صوفی میں ذکر، بے نم و بے سوز و ساز",
+          "میں بھی رہا تشنہ کام، تو بھی رہا تشنہ کام"
+        ]
+      },
+      {
+        "lines": [
+          "عشق تری انتہا، عشق مری انتہا",
+          "تو بھی ابھی ناتمام، میں بھی ابھی ناتمام"
+        ]
+      },
+      {
+        "lines": [
+          "آہ کہ کھویا گیا تجھ سے فقیری کا راز",
+          "ورنہ ہے مال فقیر سلطنت روم و شام"
+        ]
+      }
+    ],
+    "verification": {
+      "source": "Iqbal Academy Pakistan Unicode HTML",
+      "checkedOn": "2026-08-08",
+      "note": "Promoted from the full-book Academy import for batch generation."
+    }
+  },
+  "annotations": {
+    "verseAnnotations": [
+      {
+        "verseIndex": 0,
+        "explanationUrdu": "اس شعر میں اقبال مغرب (فرنگ) کی اس کوشش پر تبصرہ کر رہے ہیں جس میں وہ دنیاوی عیش و آرام کو ہمیشہ کے لیے قائم رکھنا چاہتا ہے۔ شاعر اسے ایک خام خیالی قرار دیتے ہیں۔",
+        "englishTranslation": "The West is searching for the permanence of worldly pleasure; alas for the immature desire, alas for the immature desire!",
+        "difficultWords": [
+          {
+            "term": "فرنگ",
+            "meaningUrdu": "مغربی دنیا"
+          },
+          {
+            "term": "دوام",
+            "meaningUrdu": "ہمیشگی"
+          },
+          {
+            "term": "تمنائے خام",
+            "meaningUrdu": "ناپختہ خواہش"
+          }
+        ]
+      },
+      {
+        "verseIndex": 1,
+        "explanationUrdu": "پیرِ حرم نے شاعر کی داستان سن کر کہا کہ تمہاری فریاد میں پختگی ہے، اسے اپنے دل میں چھپا کر نہ رکھو بلکہ اسے ظاہر کرو۔",
+        "englishTranslation": "The elder of the sanctuary said upon hearing my tale: your lament is mature, do not hold it in your heart now.",
+        "difficultWords": [
+          {
+            "term": "پیر حرم",
+            "meaningUrdu": "روحانی پیشوا"
+          },
+          {
+            "term": "روئداد",
+            "meaningUrdu": "داستان"
+          },
+          {
+            "term": "فغاں",
+            "meaningUrdu": "فریاد"
+          }
+        ]
+      },
+      {
+        "verseIndex": 2,
+        "explanationUrdu": "شاعر حضرت موسیٰ (کلیم) کا حوالہ دے رہے ہیں کہ ان کا 'ارنی' (مجھے دکھا) کہنا ایک خاص مقام تھا، جبکہ شاعر خود اس مقام پر نہیں ہے، اس لیے اس کے لیے وہ تقاضا کرنا مناسب نہیں۔",
+        "englishTranslation": "Moses was one who said 'show me', I am not one who says 'show me'; for him the demand was permissible, for me the demand is forbidden.",
+        "difficultWords": [
+          {
+            "term": "ارنی گو",
+            "meaningUrdu": "مجھے دکھا کہنے والا"
+          },
+          {
+            "term": "کلیم",
+            "meaningUrdu": "حضرت موسیٰ کا لقب"
+          },
+          {
+            "term": "تقاضا",
+            "meaningUrdu": "مطالبہ"
+          }
+        ]
+      },
+      {
+        "verseIndex": 3,
+        "explanationUrdu": "اہلِ نظر کی فریاد اگرچہ راز کو ظاہر کر دیتی ہے، لیکن رندانہ طرزِ عمل ہر کسی کے لیے عام نہیں ہو سکتا۔",
+        "englishTranslation": "Although the lament of the people of insight reveals the secret, the way of the libertine can never become common.",
+        "difficultWords": [
+          {
+            "term": "افشائے راز",
+            "meaningUrdu": "راز کا ظاہر ہونا"
+          },
+          {
+            "term": "شیوہ رندانہ",
+            "meaningUrdu": "بے باک طریقہ"
+          }
+        ]
+      },
+      {
+        "verseIndex": 4,
+        "explanationUrdu": "صوفیوں کے حلقے میں ذکر تو ہے لیکن اس میں وہ سوز و گداز نہیں جو مطلوب ہے۔ شاعر کہتا ہے کہ ہم دونوں ہی اس کیفیت سے محروم رہے۔",
+        "englishTranslation": "In the circle of the Sufi, the mention is without moisture and without passion; I too remained thirsty, you too remained thirsty.",
+        "difficultWords": [
+          {
+            "term": "بے نم",
+            "meaningUrdu": "بغیر آنسو کے"
+          },
+          {
+            "term": "سوز و ساز",
+            "meaningUrdu": "جذبہ اور تڑپ"
+          },
+          {
+            "term": "تشنہ کام",
+            "meaningUrdu": "پیاسا"
+          }
+        ]
+      },
+      {
+        "verseIndex": 5,
+        "explanationUrdu": "عشق کی انتہا تک پہنچنے کے سفر میں شاعر اور مخاطب دونوں کو ابھی مزید تکمیل کی ضرورت ہے۔",
+        "englishTranslation": "Love is your limit, love is my limit; you are also still incomplete, I am also still incomplete.",
+        "difficultWords": [
+          {
+            "term": "انتہا",
+            "meaningUrdu": "آخری حد"
+          },
+          {
+            "term": "ناتمام",
+            "meaningUrdu": "نامکمل"
+          }
+        ]
+      },
+      {
+        "verseIndex": 6,
+        "explanationUrdu": "فقیر کی اصل دولت اس کا راز ہے، اگر وہ کھو جائے تو فقیر کی حیثیت ختم ہو جاتی ہے۔ ورنہ فقیر کی دولت سلطنتوں سے بڑھ کر ہے۔",
+        "englishTranslation": "Alas that the secret of poverty has been lost by you; otherwise, the wealth of the faqir is the empire of Rome and Syria.",
+        "difficultWords": [
+          {
+            "term": "فقیری",
+            "meaningUrdu": "درویشی"
+          },
+          {
+            "term": "سلطنت",
+            "meaningUrdu": "بادشاہت"
+          }
+        ]
+      }
+    ],
+    "reflectionQuestion": "How does the poet contrast the Western pursuit of worldly permanence with the spiritual ideal of 'faqiri'?",
+    "takeaway": "The poem emphasizes that true spiritual depth requires a sincerity and 'soz' (passion) that is often missing in formal or worldly pursuits.",
+    "themes": [
+      "Critique of Western Materialism",
+      "Spiritual Incompleteness",
+      "The Essence of Faqiri",
+      "The Nature of Divine Love"
+    ],
+    "historicalContext": {
+      "period": "Bal-e-Jibril (1935)",
+      "place": "France",
+      "summaryUrdu": "یہ نظم بالِ جبریل کے حصہ دوم میں شامل ہے اور اس کا عنوان 'فرانس میں لکھے گئے' ہے۔",
+      "summaryEnglish": "This poem is part of the second section of Bal-e-Jibril and is titled 'Written in France'.",
+      "confidence": "verified",
+      "sourceNote": "The title explicitly mentions the location of composition as France."
+    },
+    "editorialWarnings": [
+      "The interpretation of 'Pir-e-Haram' as a specific historical figure is not supported by the text.",
+      "The philosophical distinction between 'Arni-go' and the poet's state is a subjective reading.",
+      "The term 'Rindana' is used in a literary sense and should not be conflated with literal hedonism."
+    ]
+  }
+}

@@ -9174,5 +9174,2235 @@ window.READINGS = [
         ]
       }
     ]
+  },
+  {
+    "id": "bal-e-jibril-part02-35-مجھے-آہ-و-فغان-نیم-شب-کا",
+    "collection": "بالِ جبریل · حصہ دوم",
+    "title": "مجھے آہ و فغان نیم شب کا پھر پیام آیا",
+    "transliteration": "bal-e-jibril-part02-35-مجھے-آہ-و-فغان-نیم-شب-کا",
+    "sourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part02/35.htm",
+    "historicalContext": {
+      "period": "Published in Bal-e-Jibril, 1935",
+      "place": "Unknown",
+      "summaryUrdu": "یہ نظم بالِ جبریل میں شامل ہے، جو ۱۹۳۵ میں شائع ہوا۔ اس نظم کا خاص زمانہ اور مقامِ تحریر ابھی مقامی ماخذ میں verified نہیں، اس لیے اسے مجموعے کے عمومی تاریخی پس منظر کے طور پر پڑھیں، نہ کہ poem-specific دعوے کے طور پر۔",
+      "summaryEnglish": "This poem appears in Bal-e-Jibril, published in 1935. The exact writing date and place for this specific poem are not verified in the local source metadata, so this is collection-level context rather than a poem-specific claim.",
+      "confidence": "likely",
+      "sourceNote": "Collection-level publication context only; exact poem-specific writing date and place are unknown."
+    },
+    "reflection": "How does the poet's self-reference in the final verses change your understanding of the earlier, more abstract metaphors?",
+    "takeaway": "The poem reflects on the tension between spiritual awakening, the necessity of action, and the poet's own role in awakening a society.",
+    "verses": [
+      {
+        "urdu": [
+          "مجھے آہ و فغان نیم شب کا پھر پیام آیا",
+          "تھم اے رہرو کہ شاید پھر کوئی مشکل مقام آیا"
+        ],
+        "meaning": "شاعر یہاں نیم شب کی آہ و فغاں کو ایک پیغام سے تعبیر کر رہے ہیں، جو شاید کسی روحانی بیداری یا آزمائش کی طرف اشارہ ہے۔ رہرو کو رکنے کا مشورہ دیا گیا ہے کیونکہ آگے کوئی کٹھن مرحلہ ہو سکتا ہے۔",
+        "english": "The message of the midnight sigh and lament has come to me again; stop, O traveler, for perhaps another difficult stage has arrived.",
+        "words": [
+          {
+            "term": "آہ و فغان",
+            "meaning": "رونا اور فریاد کرنا"
+          },
+          {
+            "term": "نیم شب",
+            "meaning": "آدھی رات"
+          },
+          {
+            "term": "رہرو",
+            "meaning": "راستہ چلنے والا"
+          }
+        ]
+      },
+      {
+        "urdu": [
+          "ذرا تقدیر کی گہرائیوں میں ڈوب جا تو بھی",
+          "کہ اس جنگاہ سے میں بن کے تیغ بے نیام آیا"
+        ],
+        "meaning": "اس شعر میں تقدیر کی گہرائیوں کو سمجھنے کی تلقین کی گئی ہے۔ شاعر خود کو ایک ایسی تلوار سے تشبیہ دے رہے ہیں جو نیام سے باہر آ چکی ہو، یعنی عمل کے لیے تیار۔",
+        "english": "Do you also dive a little into the depths of destiny; for I have come from this battlefield like a sword unsheathed.",
+        "words": [
+          {
+            "term": "تقدیر",
+            "meaning": "نصیب"
+          },
+          {
+            "term": "جنگاہ",
+            "meaning": "لڑائی کا میدان"
+          },
+          {
+            "term": "تیغ بے نیام",
+            "meaning": "میان سے نکلی ہوئی تلوار"
+          }
+        ]
+      },
+      {
+        "urdu": [
+          "یہ مصرع لکھ دیا کس شوخ نے محراب مسجد پر",
+          "یہ ناداں گر گئے سجدوں میں جب وقت قیام آیا"
+        ],
+        "meaning": "یہاں ایک طنزیہ انداز ہے کہ جب قیام (کھڑے ہونے) کا وقت تھا تو لوگ سجدوں میں گر گئے۔ یہ شاید عمل کے وقت عبادت میں مشغول ہو کر فرائض سے غفلت برتنے کی طرف اشارہ ہے۔",
+        "english": "Which playful one wrote this verse on the arch of the mosque; these ignorant ones fell into prostration when the time for standing arrived.",
+        "words": [
+          {
+            "term": "محراب",
+            "meaning": "مسجد کی دیوار کا محرابی حصہ"
+          },
+          {
+            "term": "ناداں",
+            "meaning": "نا سمجھ"
+          },
+          {
+            "term": "قیام",
+            "meaning": "کھڑے ہونا"
+          }
+        ]
+      },
+      {
+        "urdu": [
+          "چل، اے میری غریبی کا تماشا دیکھنے والے",
+          "وہ محفل اٹھ گئی جس دم تو مجھ تک دور جام آیا"
+        ],
+        "meaning": "شاعر اپنی غربت یا حالت پر تماشا دیکھنے والے کو مخاطب کر کے کہہ رہے ہیں کہ جب ان کی باری آئی تو محفل ختم ہو چکی تھی۔",
+        "english": "Go, O spectator of my poverty; that gathering dispersed the moment the cup reached me.",
+        "words": [
+          {
+            "term": "غریبی",
+            "meaning": "غربت یا مسکینی"
+          },
+          {
+            "term": "تماشا",
+            "meaning": "کھیل یا نظارہ"
+          },
+          {
+            "term": "دور جام",
+            "meaning": "شراب کا دور چلنا"
+          }
+        ]
+      },
+      {
+        "urdu": [
+          "دیا اقبال نے ہندی مسلمانوں کو سوز اپنا",
+          "یہ اک مرد تن آساں تھا، تن آسانوں کے کام آیا"
+        ],
+        "meaning": "اقبال اپنے بارے میں طنزیہ انداز میں کہتے ہیں کہ انہوں نے ہندی مسلمانوں کو اپنا سوز دیا۔ وہ خود کو بھی تن آسان کہتے ہیں، مگر ان کا کلام دوسرے تن آسان لوگوں کے لیے بیداری کا وسیلہ بنا۔",
+        "english": "Iqbal gave his inner fire to the Muslims of India; though himself a comfort-loving man, he proved useful to the comfort-loving.",
+        "words": [
+          {
+            "term": "سوز",
+            "meaning": "جلن یا جذبہ"
+          },
+          {
+            "term": "مرد تن آساں",
+            "meaning": "آرام پسند آدمی"
+          },
+          {
+            "term": "تن آسانوں",
+            "meaning": "آرام طلب لوگ"
+          }
+        ]
+      },
+      {
+        "urdu": [
+          "اسی اقبال کی میں جستجو کرتا رہا برسوں",
+          "بڑی مدت کے بعد آخر وہ شاہیں زیر دام آیا"
+        ],
+        "meaning": "شاعر اپنی ذات کی تلاش یا اپنی حقیقت کو پانے کے سفر کا ذکر کر رہے ہیں، جسے انہوں نے شاہین کے جال میں آنے سے تشبیہ دی ہے۔",
+        "english": "I kept searching for this very Iqbal for years; after a long time, finally, that falcon came into the net.",
+        "words": [
+          {
+            "term": "جستجو",
+            "meaning": "تلاش"
+          },
+          {
+            "term": "شاہیں",
+            "meaning": "عقاب"
+          },
+          {
+            "term": "زیر دام",
+            "meaning": "جال کے نیچے"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "bal-e-jibril-part02-36-نہ-ہو-طغیان-مشتاقی-تو-میں-رہتا",
+    "collection": "بالِ جبریل · حصہ دوم",
+    "title": "نہ ہو طغیان مشتاقی تو میں رہتا نہیں باقی",
+    "transliteration": "bal-e-jibril-part02-36-نہ-ہو-طغیان-مشتاقی-تو-میں-رہتا",
+    "sourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part02/36.htm",
+    "historicalContext": {
+      "period": "Published in Bal-e-Jibril, 1935",
+      "place": "Unknown",
+      "summaryUrdu": "یہ نظم بالِ جبریل میں شامل ہے، جو ۱۹۳۵ میں شائع ہوا۔ اس نظم کا خاص زمانہ اور مقامِ تحریر ابھی مقامی ماخذ میں verified نہیں، اس لیے اسے مجموعے کے عمومی تاریخی پس منظر کے طور پر پڑھیں، نہ کہ poem-specific دعوے کے طور پر۔",
+      "summaryEnglish": "This poem appears in Bal-e-Jibril, published in 1935. The exact writing date and place for this specific poem are not verified in the local source metadata, so this is collection-level context rather than a poem-specific claim.",
+      "confidence": "likely",
+      "sourceNote": "Collection-level publication context only; exact poem-specific writing date and place are unknown."
+    },
+    "reflection": "How does the poet differentiate between superficial brilliance and the inner fire of sincere longing?",
+    "takeaway": "The poem emphasizes that true life is defined by the intensity of one's longing and that genuine change requires a shift in perspective rather than reliance on external appearances.",
+    "verses": [
+      {
+        "urdu": [
+          "نہ ہو طغیان مشتاقی تو میں رہتا نہیں باقی",
+          "کہ میری زندگی کیا ہے، یہی طغیان مشتاقی"
+        ],
+        "meaning": "شاعر کہتا ہے کہ میری زندگی کا دارومدار شوق کی شدت پر ہے۔ اگر یہ جوش اور تڑپ ختم ہو جائے تو میری ہستی بھی مٹ جائے گی۔",
+        "english": "If there were no flood of longing, I would not remain; for what is my life, but this very flood of longing.",
+        "words": [
+          {
+            "term": "طغیان",
+            "meaning": "سیلاب، حد سے بڑھ جانا"
+          },
+          {
+            "term": "مشتاقی",
+            "meaning": "شوق، تڑپ"
+          }
+        ]
+      },
+      {
+        "urdu": [
+          "مجھے فطرت نوا پر پے بہ پے مجبور کرتی ہے",
+          "ابھی محفل میں ہے شاید کوئی درد آشنا باقی"
+        ],
+        "meaning": "فطرت مجھے مسلسل نغمہ سرائی پر مجبور کرتی ہے، شاید اس لیے کہ محفل میں ابھی کوئی ایسا شخص موجود ہے جو میرے درد کو سمجھ سکتا ہے۔",
+        "english": "Nature compels me repeatedly to sing; perhaps there is still someone in the gathering who is familiar with pain.",
+        "words": [
+          {
+            "term": "فطرت نوا",
+            "meaning": "فطرت کا گیت گانا"
+          },
+          {
+            "term": "پے بہ پے",
+            "meaning": "لگاتار، مسلسل"
+          },
+          {
+            "term": "درد آشنا",
+            "meaning": "درد کو سمجھنے والا"
+          }
+        ]
+      },
+      {
+        "urdu": [
+          "وہ آتش آج بھی تیرا نشیمن پھونک سکتی ہے",
+          "طلب صادق نہ ہو تیری تو پھر کیا شکوئہ ساقی!"
+        ],
+        "meaning": "وہ عشق کی آگ آج بھی تمہارے گھر کو جلا سکتی ہے، لیکن اگر تمہاری طلب سچی نہیں ہے تو پھر ساقی سے شکایت کرنا بے معنی ہے۔",
+        "english": "That fire can still burn your nest today; if your desire is not sincere, then why complain of the cup-bearer?",
+        "words": [
+          {
+            "term": "آتش",
+            "meaning": "آگ"
+          },
+          {
+            "term": "نشیمن",
+            "meaning": "گھر، گھونسلا"
+          },
+          {
+            "term": "طلب صادق",
+            "meaning": "سچی خواہش"
+          }
+        ]
+      },
+      {
+        "urdu": [
+          "نہ کر افرنگ کا اندازہ اس کی تابناکی سے",
+          "کہ بجلی کے چراغوں سے ہے اس جوہر کی براقی"
+        ],
+        "meaning": "مغربی تہذیب کی ظاہری چمک دمک سے دھوکا نہ کھاؤ، یہ روشنی صرف مصنوعی بجلی کے چراغوں کی مرہونِ منت ہے۔",
+        "english": "Do not judge the West by its brilliance; for the brightness of this essence is merely from electric lamps.",
+        "words": [
+          {
+            "term": "افرنگ",
+            "meaning": "مغربی دنیا"
+          },
+          {
+            "term": "تابناکی",
+            "meaning": "چمک"
+          },
+          {
+            "term": "براقی",
+            "meaning": "چمک دمک"
+          }
+        ]
+      },
+      {
+        "urdu": [
+          "دلوں میں ولولے آفاق گیری کے نہیں اٹھتے",
+          "نگاہوں میں اگر پیدا نہ ہو انداز آفاقی"
+        ],
+        "meaning": "جب تک انسان کی نظر میں وسعت اور آفاقی انداز پیدا نہ ہو، تب تک دلوں میں دنیا کو بدلنے کے ولولے پیدا نہیں ہو سکتے۔",
+        "english": "Passions for conquering the horizons do not rise in hearts, if the style of the horizons is not born in the eyes.",
+        "words": [
+          {
+            "term": "ولولے",
+            "meaning": "جوش، جذبات"
+          },
+          {
+            "term": "آفاق گیری",
+            "meaning": "دنیا پر چھا جانا"
+          },
+          {
+            "term": "آفاقی",
+            "meaning": "عالمی، وسعت والا"
+          }
+        ]
+      },
+      {
+        "urdu": [
+          "خزاں میں بھی کب آسکتا تھا میں صیاد کی زد میں",
+          "مری غماز تھی شاخ نشیمن کی کم اوراقی"
+        ],
+        "meaning": "شاعر کہتا ہے کہ خزاں میں بھی شکاری آسانی سے اسے نہ پا سکتا، مگر گھونسلے کی شاخ پر پتوں کی کمی نے اس کا ٹھکانا ظاہر کر دیا اور وہ شکاری کی زد میں آ گیا۔",
+        "english": "How could I have come within the hunter's reach even in autumn? The sparseness of my nest's branch was my informant.",
+        "words": [
+          {
+            "term": "صیاد",
+            "meaning": "شکاری"
+          },
+          {
+            "term": "غماز",
+            "meaning": "نشاندہی کرنے والا"
+          },
+          {
+            "term": "کم اوراقی",
+            "meaning": "پتوں کا کم ہونا"
+          }
+        ]
+      },
+      {
+        "urdu": [
+          "الٹ جائیں گی تدبیریں، بدل جائیں گی تقدیریں",
+          "حقیقت ہے، نہیں میرے تخیل کی یہ خلاقی"
+        ],
+        "meaning": "یہ کوئی محض تخیل نہیں بلکہ حقیقت ہے کہ انسان کے ارادے بدلنے سے تدبیریں اور تقدیریں بھی بدل جاتی ہیں۔",
+        "english": "Plans will be overturned, destinies will change; this is reality, not the creativity of my imagination.",
+        "words": [
+          {
+            "term": "تدبیریں",
+            "meaning": "کوششیں، منصوبے"
+          },
+          {
+            "term": "تخیل",
+            "meaning": "سوچ، تصور"
+          },
+          {
+            "term": "خلاقی",
+            "meaning": "تخلیق کرنے کی صلاحیت"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "bal-e-jibril-part02-37-فطرت-کو-خرد-کے-روبرو-کر",
+    "collection": "بالِ جبریل · حصہ دوم",
+    "title": "فطرت کو خرد کے روبرو کر",
+    "transliteration": "bal-e-jibril-part02-37-فطرت-کو-خرد-کے-روبرو-کر",
+    "sourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part02/37.htm",
+    "historicalContext": {
+      "period": "Published in Bal-e-Jibril, 1935",
+      "place": "Unknown",
+      "summaryUrdu": "یہ نظم بالِ جبریل میں شامل ہے، جو ۱۹۳۵ میں شائع ہوا۔ اس نظم کا خاص زمانہ اور مقامِ تحریر ابھی مقامی ماخذ میں verified نہیں، اس لیے اسے مجموعے کے عمومی تاریخی پس منظر کے طور پر پڑھیں، نہ کہ poem-specific دعوے کے طور پر۔",
+      "summaryEnglish": "This poem appears in Bal-e-Jibril, published in 1935. The exact writing date and place for this specific poem are not verified in the local source metadata, so this is collection-level context rather than a poem-specific claim.",
+      "confidence": "likely",
+      "sourceNote": "Collection-level publication context only; exact poem-specific writing date and place are unknown."
+    },
+    "reflection": "How does the poet's call to 'conquer the realm of color and scent' align with the concept of self-discovery?",
+    "takeaway": "The poem emphasizes the active role of the human intellect and selfhood in shaping and perfecting the natural world.",
+    "verses": [
+      {
+        "urdu": [
+          "فطرت کو خرد کے روبرو کر",
+          "تسخیر مقام رنگ و بو کر"
+        ],
+        "meaning": "اس شعر میں شاعر فطرت (کائنات) کو عقل کے سامنے لانے اور اسے سمجھنے کی ترغیب دے رہا ہے۔ یہ مادی دنیا کی تسخیر کی طرف ایک اشارہ ہو سکتا ہے۔",
+        "english": "Bring nature face to face with intellect, and conquer the realm of color and scent.",
+        "words": [
+          {
+            "term": "فطرت",
+            "meaning": "قدرت، کائنات"
+          },
+          {
+            "term": "خرد",
+            "meaning": "عقل، دانش"
+          },
+          {
+            "term": "روبرو",
+            "meaning": "سامنے"
+          },
+          {
+            "term": "تسخیر",
+            "meaning": "فتح کرنا، قابو پانا"
+          },
+          {
+            "term": "رنگ و بو",
+            "meaning": "مادی دنیا، ظاہری کائنات"
+          }
+        ]
+      },
+      {
+        "urdu": [
+          "تو اپنی خودی کو کھو چکا ہے",
+          "کھوئی ہوئی شے کی جستجو کر"
+        ],
+        "meaning": "شاعر یہاں خودی کے کھو جانے پر افسوس کا اظہار کر رہا ہے اور اسے دوبارہ تلاش کرنے کی تلقین کر رہا ہے۔",
+        "english": "You have lost your selfhood; seek the thing that is lost.",
+        "words": [
+          {
+            "term": "خودی",
+            "meaning": "ذات، انا، خود شناسی"
+          },
+          {
+            "term": "شے",
+            "meaning": "چیز"
+          },
+          {
+            "term": "جستجو",
+            "meaning": "تلاش"
+          }
+        ]
+      },
+      {
+        "urdu": [
+          "تاروں کی فضا ہے بیکرانہ",
+          "تو بھی یہ مقام آرزو کر"
+        ],
+        "meaning": "یہاں کائنات کی وسعتوں کی طرف اشارہ ہے اور انسان کو اپنی خواہشات اور ہمت کو بلند کرنے کا مشورہ دیا گیا ہے۔",
+        "english": "The space of the stars is boundless; you too should make this a place of desire.",
+        "words": [
+          {
+            "term": "بیکرانہ",
+            "meaning": "بے حد، وسیع"
+          },
+          {
+            "term": "مقام آرزو",
+            "meaning": "خواہش کی جگہ، منزل"
+          }
+        ]
+      },
+      {
+        "urdu": [
+          "عریاں ہیں ترے چمن کی حوریں",
+          "چاک گل و لالہ کو رفو کر"
+        ],
+        "meaning": "یہ شعر اصلاحِ احوال کی بات کرتا ہے، جہاں چمن کی حالت کو بہتر بنانے اور بکھری ہوئی چیزوں کو جوڑنے کی ترغیب دی گئی ہے۔",
+        "english": "The houris of your garden are exposed; mend the tears of the rose and the tulip.",
+        "words": [
+          {
+            "term": "عریاں",
+            "meaning": "ننگا، بے پردہ"
+          },
+          {
+            "term": "چاک",
+            "meaning": "پھاڑ، شگاف"
+          },
+          {
+            "term": "رفو",
+            "meaning": "سلائی کرنا، مرمت کرنا"
+          }
+        ]
+      },
+      {
+        "urdu": [
+          "بے ذوق نہیں اگرچہ فطرت",
+          "جو اس سے نہ ہو سکا، وہ تو کر!"
+        ],
+        "meaning": "شاعر انسان کو ہمت دلاتا ہے کہ اگر فطرت میں کوئی کمی رہ گئی ہے تو انسان کو اپنی کوشش سے اسے پورا کرنا چاہیے۔",
+        "english": "Although nature is not without taste, do what it could not do!",
+        "words": [
+          {
+            "term": "بے ذوق",
+            "meaning": "ذوق سے خالی، بے حس"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "bal-e-jibril-part02-38-یہ-پیران-کلیسا-و-حرم-اے-وائے",
+    "collection": "بالِ جبریل · حصہ دوم",
+    "title": "یہ پیران کلیسا و حرم، اے وائے مجبوری!",
+    "transliteration": "bal-e-jibril-part02-38-یہ-پیران-کلیسا-و-حرم-اے-وائے",
+    "sourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part02/38.htm",
+    "historicalContext": {
+      "period": "Published in Bal-e-Jibril, 1935",
+      "place": "Unknown",
+      "summaryUrdu": "یہ نظم بالِ جبریل میں شامل ہے، جو ۱۹۳۵ میں شائع ہوا۔ اس نظم کا خاص زمانہ اور مقامِ تحریر ابھی مقامی ماخذ میں verified نہیں، اس لیے اسے مجموعے کے عمومی تاریخی پس منظر کے طور پر پڑھیں، نہ کہ poem-specific دعوے کے طور پر۔",
+      "summaryEnglish": "This poem appears in Bal-e-Jibril, published in 1935. The exact writing date and place for this specific poem are not verified in the local source metadata, so this is collection-level context rather than a poem-specific claim.",
+      "confidence": "likely",
+      "sourceNote": "Collection-level publication context only; exact poem-specific writing date and place are unknown."
+    },
+    "reflection": "How does the poet contrast the spiritual state of religious leaders with the concept of true faith and dervish-hood?",
+    "takeaway": "The poem emphasizes that true spiritual insight and faith are not found in outward religious titles or positions, but in the inner state of the heart and the intensity of one's connection with the Divine.",
+    "verses": [
+      {
+        "urdu": [
+          "یہ پیران کلیسا و حرم، اے وائے مجبوری!",
+          "صلہ ان کی کد و کاوش کا ہے سینوں کی بے نوری"
+        ],
+        "meaning": "اس شعر میں شاعر کلیسا اور حرم کے مذہبی پیشواؤں کی حالت پر افسوس کا اظہار کر رہے ہیں۔ ان کا کہنا ہے کہ ان کی محنت اور کوششوں کا نتیجہ یہ نکلا ہے کہ ان کے دلوں سے نورِ ایمان ختم ہو چکا ہے۔",
+        "english": "These elders of the church and the sanctuary, alas, the helplessness! The reward for their toil and effort is the darkness within their hearts.",
+        "words": [
+          {
+            "term": "پیران",
+            "meaning": "بزرگ، پیشوا"
+          },
+          {
+            "term": "کد و کاوش",
+            "meaning": "محنت، کوشش"
+          },
+          {
+            "term": "بے نوری",
+            "meaning": "روشنی کا نہ ہونا، تاریکی"
+          }
+        ]
+      },
+      {
+        "urdu": [
+          "یقیں پیدا کر اے ناداں! یقیں سے ہاتھ آتی ہے",
+          "وہ درویشی، کہ جس کے سامنے جھکتی ہے فغفوری"
+        ],
+        "meaning": "شاعر یہاں یقین کی طاقت پر زور دے رہے ہیں۔ ان کا ماننا ہے کہ سچا یقین ہی وہ درویشی عطا کرتا ہے جس کے سامنے دنیاوی بادشاہتیں بھی سر جھکانے پر مجبور ہو جاتی ہیں۔",
+        "english": "Develop faith, O ignorant one! Through faith is attained that dervish-hood, before which the majesty of emperors bows down.",
+        "words": [
+          {
+            "term": "ناداں",
+            "meaning": "ناسمجھ، نادان"
+          },
+          {
+            "term": "درویشی",
+            "meaning": "فقیرانہ حالت، قلندری"
+          },
+          {
+            "term": "فغفوری",
+            "meaning": "چین کے بادشاہوں کی شان و شوکت، شہنشاہی"
+          }
+        ]
+      },
+      {
+        "urdu": [
+          "کبھی حیرت، کبھی مستی، کبھی آہ سحرگاہی",
+          "بدلتا ہے ہزاروں رنگ میرا درد مہجوری"
+        ],
+        "meaning": "شاعر اپنے دردِ دوری کی کیفیات بیان کر رہے ہیں کہ یہ درد کبھی حیرت، کبھی مستی اور کبھی صبح کے وقت کی آہ بن کر مختلف رنگ بدلتا رہتا ہے۔",
+        "english": "Sometimes wonder, sometimes ecstasy, sometimes a sigh at dawn; my pain of separation changes into a thousand colors.",
+        "words": [
+          {
+            "term": "سحرگاہی",
+            "meaning": "صبح کے وقت کی"
+          },
+          {
+            "term": "مہجوری",
+            "meaning": "جدائی، دوری"
+          }
+        ]
+      },
+      {
+        "urdu": [
+          "حد ادراک سے باہر ہیں باتیں عشق و مستی کی",
+          "سمجھ میں اس قدر آیا کہ دل کی موت ہے، دوری"
+        ],
+        "meaning": "عشق اور مستی کی کیفیات انسانی عقل کی پہنچ سے باہر ہیں۔ شاعر کا کہنا ہے کہ اس کا صرف ایک پہلو سمجھ میں آیا ہے کہ محبوب سے دوری دراصل دل کی موت ہے۔",
+        "english": "The matters of love and ecstasy are beyond the limits of perception; only this much was understood, that distance is the death of the heart.",
+        "words": [
+          {
+            "term": "حد ادراک",
+            "meaning": "سمجھ کی حد"
+          }
+        ]
+      },
+      {
+        "urdu": [
+          "وہ اپنے حسن کی مستی سے ہیں مجبور پیدائی",
+          "مری آنکھوں کی بینائی میں ہیں اسباب مستوری"
+        ],
+        "meaning": "اس شعر میں شاعر محبوب کی خودی اور اپنی بصارت کے درمیان تعلق کو بیان کر رہے ہیں، جہاں محبوب کی جلوہ گری اور اپنی آنکھوں کی محدودیت کا ذکر ہے۔",
+        "english": "They are compelled by the ecstasy of their own beauty; in the vision of my eyes are the causes of concealment.",
+        "words": [
+          {
+            "term": "پیدائی",
+            "meaning": "ظہور، ظاہر ہونا"
+          },
+          {
+            "term": "بینائی",
+            "meaning": "دیکھنے کی طاقت"
+          },
+          {
+            "term": "مستوری",
+            "meaning": "چھپا ہوا ہونا، پردہ نشینی"
+          }
+        ]
+      },
+      {
+        "urdu": [
+          "کوئی تقدیر کی منطق سمجھ سکتا نہیں ورنہ",
+          "نہ تھے ترکان عثمانی سے کم ترکان تیموری"
+        ],
+        "meaning": "شاعر تاریخ کے ایک پہلو کی طرف اشارہ کر رہے ہیں کہ تقدیر کے فیصلے سمجھ سے باہر ہیں، ورنہ تیموری حکمران کسی بھی طرح عثمانی حکمرانوں سے کم نہ تھے۔",
+        "english": "No one can understand the logic of destiny, otherwise, the Timurid Turks were not less than the Ottoman Turks.",
+        "words": [
+          {
+            "term": "تقدیر",
+            "meaning": "قسمت"
+          },
+          {
+            "term": "منطق",
+            "meaning": "دلیل، استدلال"
+          }
+        ]
+      },
+      {
+        "urdu": [
+          "فقیران حرم کے ہاتھ اقبال آگیا کیونکر",
+          "میسر میرو سلطاں کو نہیں شاہین کافوری"
+        ],
+        "meaning": "یہاں اقبال اپنی شاعری کی تاثیر اور اس کی قدر و قیمت پر بات کر رہے ہیں کہ یہ کلام ان لوگوں تک کیسے پہنچ گیا جو اس کی اصل روح سے ناواقف ہیں۔",
+        "english": "How did Iqbal come into the hands of the ascetics of the sanctuary? The royal falcon is not available to the kings and sultans.",
+        "words": [
+          {
+            "term": "فقیران حرم",
+            "meaning": "حرم کے فقیر"
+          },
+          {
+            "term": "میسر",
+            "meaning": "حاصل، دستیاب"
+          },
+          {
+            "term": "شاہین",
+            "meaning": "ایک شکاری پرندہ، باز"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "bal-e-jibril-part02-39-تازہ-پھر-دانش-حاضر-نے-کیا-سحر",
+    "collection": "بالِ جبریل · حصہ دوم",
+    "title": "تازہ پھر دانش حاضر نے کیا سحر قدیم",
+    "transliteration": "bal-e-jibril-part02-39-تازہ-پھر-دانش-حاضر-نے-کیا-سحر",
+    "sourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part02/39.htm",
+    "historicalContext": {
+      "period": "Published in Bal-e-Jibril, 1935",
+      "place": "Unknown",
+      "summaryUrdu": "یہ نظم بالِ جبریل میں شامل ہے، جو ۱۹۳۵ میں شائع ہوا۔ اس نظم کا خاص زمانہ اور مقامِ تحریر ابھی مقامی ماخذ میں verified نہیں، اس لیے اسے مجموعے کے عمومی تاریخی پس منظر کے طور پر پڑھیں، نہ کہ poem-specific دعوے کے طور پر۔",
+      "summaryEnglish": "This poem appears in Bal-e-Jibril, published in 1935. The exact writing date and place for this specific poem are not verified in the local source metadata, so this is collection-level context rather than a poem-specific claim.",
+      "confidence": "likely",
+      "sourceNote": "Collection-level publication context only; exact poem-specific writing date and place are unknown."
+    },
+    "reflection": "How does the poet contrast the nature of 'Intellect' (Danish) with the nature of 'Love' (Ishq) in the context of modern challenges?",
+    "takeaway": "The poem emphasizes that true spiritual progress requires detachment from material burdens and a rejection of the deceptive nature of modern intellect in favor of the sincerity of love.",
+    "verses": [
+      {
+        "urdu": [
+          "تازہ پھر دانش حاضر نے کیا سحر قدیم",
+          "گزر اس عہد میں ممکن نہیں بے چوب کلیم"
+        ],
+        "meaning": "شاعر کہتا ہے کہ موجودہ دور کی مادی عقل نے پرانے جادو کو دوبارہ زندہ کر دیا ہے۔ اس دور میں کامیابی کے لیے حضرت موسیٰ علیہ السلام کے عصا (چوبِ کلیم) جیسی روحانی طاقت کی ضرورت ہے، ورنہ اس مادی سحر سے بچنا ممکن نہیں۔",
+        "english": "The modern intellect has once again revived the ancient magic; in this age, it is not possible to pass without the staff of Moses.",
+        "words": [
+          {
+            "term": "دانش حاضر",
+            "meaning": "موجودہ دور کی عقل"
+          },
+          {
+            "term": "سحر قدیم",
+            "meaning": "پرانا جادو"
+          },
+          {
+            "term": "چوب کلیم",
+            "meaning": "حضرت موسیٰ علیہ السلام کا عصا"
+          }
+        ]
+      },
+      {
+        "urdu": [
+          "عقل عیار ہے، سو بھیس بنا لیتی ہے",
+          "عشق بے چارہ نہ ملا ہے نہ زاہد نہ حکیم!"
+        ],
+        "meaning": "یہاں عقل کی مکاری کا ذکر ہے کہ وہ ہر روپ دھار سکتی ہے، جبکہ عشق اپنی فطرت میں سادہ اور بے ریا ہے، وہ نہ تو ملا، نہ زاہد اور نہ ہی حکیم کے روپ میں قید ہو سکتا ہے۔",
+        "english": "Intellect is cunning, it assumes a hundred disguises; poor Love is neither a priest, nor an ascetic, nor a philosopher.",
+        "words": [
+          {
+            "term": "عیار",
+            "meaning": "مکار، چالاک"
+          },
+          {
+            "term": "بھیس",
+            "meaning": "روپ، لباس"
+          }
+        ]
+      },
+      {
+        "urdu": [
+          "عیش منزل ہے غریبان محبت پہ حرام",
+          "سب مسافر ہیں، بظاہر نظر آتے ہیں مقیم"
+        ],
+        "meaning": "محبت کرنے والوں کے لیے دنیا میں کہیں ٹھہرنا یا سکون پانا ممکن نہیں۔ بظاہر لوگ یہاں مقیم نظر آتے ہیں لیکن حقیقت میں سب مسافر ہیں اور دنیا عارضی ہے۔",
+        "english": "Comfort of a destination is forbidden for the poor in love; all are travelers, though they appear to be residents.",
+        "words": [
+          {
+            "term": "عیش منزل",
+            "meaning": "منزل کا آرام"
+          },
+          {
+            "term": "مقیم",
+            "meaning": "رہنے والا"
+          }
+        ]
+      },
+      {
+        "urdu": [
+          "ہے گراں سیر غم راحلہ و زاد سے تو",
+          "کوہ و دریا سے گزر سکتے ہیں مانند نسیم"
+        ],
+        "meaning": "شاعر کہتا ہے کہ اگر انسان غم کے بوجھ اور دنیاوی ساز و سامان سے آزاد ہو جائے تو وہ ہوا کی طرح پہاڑوں اور دریاؤں کو بھی عبور کر سکتا ہے۔",
+        "english": "If you are burdened by the sorrow of travel and provisions, you are slow-moving; otherwise, one can pass through mountains and rivers like the breeze.",
+        "words": [
+          {
+            "term": "گراں سیر",
+            "meaning": "دھیمی رفتار والا"
+          },
+          {
+            "term": "راحلہ",
+            "meaning": "سواری کا اونٹ"
+          },
+          {
+            "term": "زاد",
+            "meaning": "سفر کا سامان"
+          }
+        ]
+      },
+      {
+        "urdu": [
+          "مرد درویش کا سرمایہ ہے آزادی و مرگ",
+          "ہے کسی اور کی خاطر یہ نصاب زر و سیم"
+        ],
+        "meaning": "درویش کی اصل دولت آزادی اور موت کا خوف نہ ہونا ہے۔ دنیاوی دولت (سونا چاندی) درویش کے لیے نہیں بلکہ کسی اور کے لیے ہے۔",
+        "english": "The capital of the dervish is freedom and death; this curriculum of gold and silver is for someone else.",
+        "words": [
+          {
+            "term": "سرمایہ",
+            "meaning": "دولت، پونجی"
+          },
+          {
+            "term": "زر و سیم",
+            "meaning": "سونا اور چاندی"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "bal-e-jibril-part02-41-فرانس-میں-لکھے-گئے-ڈھونڈ-رہا-ہے",
+    "collection": "بالِ جبریل · حصہ دوم",
+    "title": "فرانس میں لکھے گئے ( ڈھونڈ رہا ہے فرنگ عیش جہاں کا دوام )",
+    "transliteration": "bal-e-jibril-part02-41-فرانس-میں-لکھے-گئے-ڈھونڈ-رہا-ہے",
+    "sourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part02/41.htm",
+    "historicalContext": {
+      "period": "Published in Bal-e-Jibril, 1935",
+      "place": "Unknown",
+      "summaryUrdu": "یہ نظم بالِ جبریل میں شامل ہے، جو ۱۹۳۵ میں شائع ہوا۔ اس نظم کا خاص زمانہ اور مقامِ تحریر ابھی مقامی ماخذ میں verified نہیں، اس لیے اسے مجموعے کے عمومی تاریخی پس منظر کے طور پر پڑھیں، نہ کہ poem-specific دعوے کے طور پر۔",
+      "summaryEnglish": "This poem appears in Bal-e-Jibril, published in 1935. The exact writing date and place for this specific poem are not verified in the local source metadata, so this is collection-level context rather than a poem-specific claim.",
+      "confidence": "likely",
+      "sourceNote": "Collection-level publication context only; exact poem-specific writing date and place are unknown."
+    },
+    "reflection": "How does the poet contrast the Western pursuit of worldly permanence with the spiritual ideal of 'faqiri'?",
+    "takeaway": "The poem emphasizes that true spiritual depth requires a sincerity and 'soz' (passion) that is often missing in formal or worldly pursuits.",
+    "verses": [
+      {
+        "urdu": [
+          "ڈھونڈ رہا ہے فرنگ عیش جہاں کا دوام",
+          "وائے تمنائے خام، وائے تمنائے خام!"
+        ],
+        "meaning": "اس شعر میں اقبال مغرب (فرنگ) کی اس کوشش پر تبصرہ کر رہے ہیں جس میں وہ دنیاوی عیش و آرام کو ہمیشہ کے لیے قائم رکھنا چاہتا ہے۔ شاعر اسے ایک خام خیالی قرار دیتے ہیں۔",
+        "english": "The West is searching for the permanence of worldly pleasure; alas for the immature desire, alas for the immature desire!",
+        "words": [
+          {
+            "term": "فرنگ",
+            "meaning": "مغربی دنیا"
+          },
+          {
+            "term": "دوام",
+            "meaning": "ہمیشگی"
+          },
+          {
+            "term": "تمنائے خام",
+            "meaning": "ناپختہ خواہش"
+          }
+        ]
+      },
+      {
+        "urdu": [
+          "پیر حرم نے کہا سن کے مری روئداد",
+          "پختہ ہے تیری فغاں، اب نہ اسے دل میں تھام"
+        ],
+        "meaning": "پیرِ حرم نے شاعر کی داستان سن کر کہا کہ تمہاری فریاد میں پختگی ہے، اسے اپنے دل میں چھپا کر نہ رکھو بلکہ اسے ظاہر کرو۔",
+        "english": "The elder of the sanctuary said upon hearing my tale: your lament is mature, do not hold it in your heart now.",
+        "words": [
+          {
+            "term": "پیر حرم",
+            "meaning": "روحانی پیشوا"
+          },
+          {
+            "term": "روئداد",
+            "meaning": "داستان"
+          },
+          {
+            "term": "فغاں",
+            "meaning": "فریاد"
+          }
+        ]
+      },
+      {
+        "urdu": [
+          "تھا ارنی گو کلیم، میں ارنی گو نہیں",
+          "اس کو تقاضا روا، مجھ پہ تقاضا حرام"
+        ],
+        "meaning": "شاعر حضرت موسیٰ (کلیم) کا حوالہ دے رہے ہیں کہ ان کا 'ارنی' (مجھے دکھا) کہنا ایک خاص مقام تھا، جبکہ شاعر خود اس مقام پر نہیں ہے، اس لیے اس کے لیے وہ تقاضا کرنا مناسب نہیں۔",
+        "english": "Moses was one who said 'show me', I am not one who says 'show me'; for him the demand was permissible, for me the demand is forbidden.",
+        "words": [
+          {
+            "term": "ارنی گو",
+            "meaning": "مجھے دکھا کہنے والا"
+          },
+          {
+            "term": "کلیم",
+            "meaning": "حضرت موسیٰ کا لقب"
+          },
+          {
+            "term": "تقاضا",
+            "meaning": "مطالبہ"
+          }
+        ]
+      },
+      {
+        "urdu": [
+          "گرچہ ہے افشائے راز، اہل نظر کی فغاں",
+          "ہو نہیں سکتا کبھی شیوہ رندانہ عام"
+        ],
+        "meaning": "اہلِ نظر کی فریاد اگرچہ راز کو ظاہر کر دیتی ہے، لیکن رندانہ طرزِ عمل ہر کسی کے لیے عام نہیں ہو سکتا۔",
+        "english": "Although the lament of the people of insight reveals the secret, the way of the libertine can never become common.",
+        "words": [
+          {
+            "term": "افشائے راز",
+            "meaning": "راز کا ظاہر ہونا"
+          },
+          {
+            "term": "شیوہ رندانہ",
+            "meaning": "بے باک طریقہ"
+          }
+        ]
+      },
+      {
+        "urdu": [
+          "حلقہ صوفی میں ذکر، بے نم و بے سوز و ساز",
+          "میں بھی رہا تشنہ کام، تو بھی رہا تشنہ کام"
+        ],
+        "meaning": "صوفیوں کے حلقے میں ذکر تو ہے لیکن اس میں وہ سوز و گداز نہیں جو مطلوب ہے۔ شاعر کہتا ہے کہ ہم دونوں ہی اس کیفیت سے محروم رہے۔",
+        "english": "In the circle of the Sufi, the mention is without moisture and without passion; I too remained thirsty, you too remained thirsty.",
+        "words": [
+          {
+            "term": "بے نم",
+            "meaning": "بغیر آنسو کے"
+          },
+          {
+            "term": "سوز و ساز",
+            "meaning": "جذبہ اور تڑپ"
+          },
+          {
+            "term": "تشنہ کام",
+            "meaning": "پیاسا"
+          }
+        ]
+      },
+      {
+        "urdu": [
+          "عشق تری انتہا، عشق مری انتہا",
+          "تو بھی ابھی ناتمام، میں بھی ابھی ناتمام"
+        ],
+        "meaning": "عشق کی انتہا تک پہنچنے کے سفر میں شاعر اور مخاطب دونوں کو ابھی مزید تکمیل کی ضرورت ہے۔",
+        "english": "Love is your limit, love is my limit; you are also still incomplete, I am also still incomplete.",
+        "words": [
+          {
+            "term": "انتہا",
+            "meaning": "آخری حد"
+          },
+          {
+            "term": "ناتمام",
+            "meaning": "نامکمل"
+          }
+        ]
+      },
+      {
+        "urdu": [
+          "آہ کہ کھویا گیا تجھ سے فقیری کا راز",
+          "ورنہ ہے مال فقیر سلطنت روم و شام"
+        ],
+        "meaning": "فقیر کی اصل دولت اس کا راز ہے، اگر وہ کھو جائے تو فقیر کی حیثیت ختم ہو جاتی ہے۔ ورنہ فقیر کی دولت سلطنتوں سے بڑھ کر ہے۔",
+        "english": "Alas that the secret of poverty has been lost by you; otherwise, the wealth of the faqir is the empire of Rome and Syria.",
+        "words": [
+          {
+            "term": "فقیری",
+            "meaning": "درویشی"
+          },
+          {
+            "term": "سلطنت",
+            "meaning": "بادشاہت"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "bal-e-jibril-part02-42-خودی-ہو-علم-سے-محکم-تو-غیرت",
+    "collection": "بالِ جبریل · حصہ دوم",
+    "title": "خودی ہو علم سے محکم تو غیرت جبریل",
+    "transliteration": "bal-e-jibril-part02-42-خودی-ہو-علم-سے-محکم-تو-غیرت",
+    "sourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part02/42.htm",
+    "historicalContext": {
+      "period": "Published in Bal-e-Jibril, 1935",
+      "place": "Unknown",
+      "summaryUrdu": "یہ نظم بالِ جبریل میں شامل ہے، جو ۱۹۳۵ میں شائع ہوا۔ اس نظم کا خاص زمانہ اور مقامِ تحریر ابھی مقامی ماخذ میں verified نہیں، اس لیے اسے مجموعے کے عمومی تاریخی پس منظر کے طور پر پڑھیں، نہ کہ poem-specific دعوے کے طور پر۔",
+      "summaryEnglish": "This poem appears in Bal-e-Jibril, published in 1935. The exact writing date and place for this specific poem are not verified in the local source metadata, so this is collection-level context rather than a poem-specific claim.",
+      "confidence": "likely",
+      "sourceNote": "Collection-level publication context only; exact poem-specific writing date and place are unknown."
+    },
+    "reflection": "How does the poet contrast the 'comfort of the destination' with the 'joy of the journey' in the context of personal growth?",
+    "takeaway": "The poem emphasizes that true strength of the self (Khudi) is derived from knowledge and love, and that deep spiritual insight requires moving beyond mere intellectual argumentation.",
+    "verses": [
+      {
+        "urdu": [
+          "خودی ہو علم سے محکم تو غیرت جبریل",
+          "اگر ہو عشق سے محکم تو صور اسرافیل"
+        ],
+        "meaning": "اس شعر میں اقبال خودی کی مضبوطی کے دو ذرائع بیان کر رہے ہیں۔ اگر خودی علم سے مستحکم ہو تو اس میں حضرت جبرائیل جیسی غیرت پیدا ہوتی ہے، اور اگر عشق سے مستحکم ہو تو اس میں حضرت اسرافیل کے صور جیسی قوت اور تاثیر پیدا ہوتی ہے۔",
+        "english": "If the self is fortified by knowledge, it possesses the honor of Gabriel; if it is fortified by love, it possesses the trumpet of Israfil.",
+        "words": [
+          {
+            "term": "خودی",
+            "meaning": "انا، ذات"
+          },
+          {
+            "term": "محکم",
+            "meaning": "مضبوط"
+          },
+          {
+            "term": "غیرت",
+            "meaning": "حمیت، خودداری"
+          },
+          {
+            "term": "صور",
+            "meaning": "بگل، نرسنگا"
+          }
+        ]
+      },
+      {
+        "urdu": [
+          "عذاب دانش حاضر سے باخبر ہوں میں",
+          "کہ میں اس آگ میں ڈالا گیا ہوں مثل خلیل"
+        ],
+        "meaning": "شاعر موجودہ دور کے علم و دانش کے نقصانات سے واقف ہیں اور خود کو اس تجربے سے گزرنے والا قرار دیتے ہیں، جیسے حضرت ابراہیم علیہ السلام کو آگ میں ڈالا گیا تھا۔",
+        "english": "I am aware of the torment of modern knowledge, for I have been cast into this fire like Abraham.",
+        "words": [
+          {
+            "term": "دانش حاضر",
+            "meaning": "موجودہ دور کی عقل و علم"
+          },
+          {
+            "term": "مثل",
+            "meaning": "مانند، طرح"
+          }
+        ]
+      },
+      {
+        "urdu": [
+          "فریب خوردہ منزل ہے کارواں ورنہ",
+          "زیادہ راحت منزل سے ہے نشاط رحیل"
+        ],
+        "meaning": "یہاں سفر کی مشقت اور منزل کی طلب کا موازنہ ہے۔ شاعر کہتے ہیں کہ قافلہ منزل کے دھوکے میں ہے، ورنہ سفر کی اپنی ایک خوشی اور کیفیت ہوتی ہے جو منزل سے زیادہ پرسکون ہو سکتی ہے۔",
+        "english": "The caravan is deceived by the destination, otherwise, the joy of the journey is greater than the comfort of the destination.",
+        "words": [
+          {
+            "term": "فریب خوردہ",
+            "meaning": "دھوکا کھایا ہوا"
+          },
+          {
+            "term": "نشاط",
+            "meaning": "خوشی، لطف"
+          },
+          {
+            "term": "رحیل",
+            "meaning": "کوچ، سفر"
+          }
+        ]
+      },
+      {
+        "urdu": [
+          "نظر نہیں تو مرے حلقہ سخن میں نہ بیٹھ",
+          "کہ نکتہ ہائے خودی ہیں مثال تیغ اصیل"
+        ],
+        "meaning": "شاعر اپنے کلام کی گہرائی کی طرف اشارہ کر رہے ہیں۔ وہ کہتے ہیں کہ اگر کسی میں بصیرت نہیں ہے تو وہ ان کی محفل میں نہ بیٹھے، کیونکہ ان کے خودی کے نکات تیز تلوار کی طرح کاٹ دار اور حقیقت پسند ہیں۔",
+        "english": "If you lack insight, do not sit in my circle of discourse, for the points of the self are like a genuine, sharp sword.",
+        "words": [
+          {
+            "term": "حلقہ سخن",
+            "meaning": "گفتگو کی محفل"
+          },
+          {
+            "term": "نکتہ ہائے",
+            "meaning": "باریک باتیں"
+          },
+          {
+            "term": "تیغ اصیل",
+            "meaning": "خالص اور تیز تلوار"
+          }
+        ]
+      },
+      {
+        "urdu": [
+          "مجھے وہ درس فرنگ آج یاد آتے ہیں",
+          "کہاں حضور کی لذت، کہاں حجاب دلیل!"
+        ],
+        "meaning": "مغربی تعلیم کے اثرات کا ذکر ہے جو براہِ راست مشاہدے اور روحانی لذت کے درمیان حجاب بن جاتے ہیں۔ دلیل اور منطق کی بحثیں اکثر دل کی کیفیت کو چھپا دیتی ہیں۔",
+        "english": "Those lessons of the West come to my mind today; where is the pleasure of presence, and where is the veil of argument!",
+        "words": [
+          {
+            "term": "درس فرنگ",
+            "meaning": "مغربی تعلیم"
+          },
+          {
+            "term": "حجاب",
+            "meaning": "پردہ، رکاوٹ"
+          }
+        ]
+      },
+      {
+        "urdu": [
+          "اندھیری شب ہے، جدا اپنے قافلے سے ہے تو",
+          "ترے لیے ہے مرا شعلہ نوا، قندیل"
+        ],
+        "meaning": "شاعر مخاطب کو تنہائی اور تاریکی میں روشنی دکھانے کی پیشکش کر رہے ہیں۔ وہ خود کو ایک ایسی شمع قرار دیتے ہیں جو بھٹکے ہوئے مسافر کے لیے رہنمائی کا کام دے سکتی ہے۔",
+        "english": "The night is dark, and you are separated from your caravan; for you, my flame-voiced song is a lamp.",
+        "words": [
+          {
+            "term": "شعلہ نوا",
+            "meaning": "پرجوش آواز والا"
+          },
+          {
+            "term": "قندیل",
+            "meaning": "چراغ، فانوس"
+          }
+        ]
+      },
+      {
+        "urdu": [
+          "غریب و سادہ و رنگیں ہے داستان حرم",
+          "نہایت اس کی حسین، ابتدا ہے اسمعیل"
+        ],
+        "meaning": "حرم کی داستان کی ابتدا حضرت اسمعیل علیہ السلام کی قربانی سے ہوتی ہے، جو بظاہر سادہ مگر گہری اور حسین ہے، جس کی بنیاد ایثار پر ہے۔",
+        "english": "The story of the sanctuary is strange, simple, and colorful; its end is beautiful, and its beginning is Ishmael.",
+        "words": [
+          {
+            "term": "غریب",
+            "meaning": "انوکھی، عجیب"
+          },
+          {
+            "term": "حرم",
+            "meaning": "مقدس مقام، کعبہ"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "bal-e-jibril-part02-43-مکتبوں-میں-کہیں-رعنائی-افکار-بھی-ہے",
+    "collection": "بالِ جبریل · حصہ دوم",
+    "title": "مکتبوں میں کہیں رعنائی افکار بھی ہے؟",
+    "transliteration": "bal-e-jibril-part02-43-مکتبوں-میں-کہیں-رعنائی-افکار-بھی-ہے",
+    "sourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part02/43.htm",
+    "historicalContext": {
+      "period": "Published in Bal-e-Jibril, 1935",
+      "place": "Unknown",
+      "summaryUrdu": "یہ نظم بالِ جبریل میں شامل ہے، جو ۱۹۳۵ میں شائع ہوا۔ اس نظم کا خاص زمانہ اور مقامِ تحریر ابھی مقامی ماخذ میں verified نہیں، اس لیے اسے مجموعے کے عمومی تاریخی پس منظر کے طور پر پڑھیں، نہ کہ poem-specific دعوے کے طور پر۔",
+      "summaryEnglish": "This poem appears in Bal-e-Jibril, published in 1935. The exact writing date and place for this specific poem are not verified in the local source metadata, so this is collection-level context rather than a poem-specific claim.",
+      "confidence": "likely",
+      "sourceNote": "Collection-level publication context only; exact poem-specific writing date and place are unknown."
+    },
+    "reflection": "How does the poet contrast the intellectual and spiritual state of his time with the need for strong leadership?",
+    "takeaway": "The poem emphasizes that true progress requires both intellectual depth and spiritual vision, while warning that external power structures may be inherently fragile.",
+    "verses": [
+      {
+        "urdu": [
+          "مکتبوں میں کہیں رعنائی افکار بھی ہے؟",
+          "خانقاہوں میں کہیں لذت اسرار بھی ہے؟"
+        ],
+        "meaning": "شاعر اس شعر میں تعلیمی اداروں اور مذہبی مراکز کی موجودہ حالت پر سوال اٹھا رہے ہیں۔ وہ پوچھتے ہیں کہ کیا تعلیمی اداروں میں فکر کی تازگی اور روحانی مراکز میں معرفت کی لذت باقی ہے یا نہیں۔",
+        "english": "Is there any beauty of thought in the schools? Is there any delight of mysteries in the monasteries?",
+        "words": [
+          {
+            "term": "مکتبوں",
+            "meaning": "تعلیمی ادارے"
+          },
+          {
+            "term": "رعنائی افکار",
+            "meaning": "خیالات کی خوبصورتی"
+          },
+          {
+            "term": "خانقاہوں",
+            "meaning": "صوفیائے کرام کے مراکز"
+          },
+          {
+            "term": "لذت اسرار",
+            "meaning": "رازوں کا مزہ"
+          }
+        ]
+      },
+      {
+        "urdu": [
+          "منزل راہرواں دور بھی، دشوار بھی ہے",
+          "کوئی اس قافلے میں قافلہ سالار بھی ہے؟"
+        ],
+        "meaning": "یہاں زندگی کے سفر کی مشکلات کا ذکر ہے۔ شاعر پوچھتے ہیں کہ کیا اس مشکل راستے پر چلنے والوں کی رہنمائی کے لیے کوئی باصلاحیت رہنما موجود ہے؟",
+        "english": "The destination of the travelers is both far and difficult; is there any caravan leader in this caravan?",
+        "words": [
+          {
+            "term": "راہرواں",
+            "meaning": "راستہ چلنے والے"
+          },
+          {
+            "term": "دشوار",
+            "meaning": "مشکل"
+          },
+          {
+            "term": "قافلہ سالار",
+            "meaning": "قافلے کا رہنما"
+          }
+        ]
+      },
+      {
+        "urdu": [
+          "بڑھ کے خیبر سے ہے یہ معرکہ دین و وطن",
+          "اس زمانے میں کوئی حیدر کرار بھی ہے؟"
+        ],
+        "meaning": "شاعر موجودہ دور کے چیلنجوں کو خیبر کی جنگ سے زیادہ مشکل قرار دیتے ہیں اور ایک ایسے بہادر رہنما کی تلاش میں ہیں جو اس دور میں حق کی سربلندی کر سکے۔",
+        "english": "This battle of faith and nation is greater than Khyber; is there any Ali (the brave) in this era?",
+        "words": [
+          {
+            "term": "خیبر",
+            "meaning": "ایک تاریخی قلعہ جس کی فتح مشہور ہے"
+          },
+          {
+            "term": "معرکہ",
+            "meaning": "لڑائی"
+          },
+          {
+            "term": "حیدر کرار",
+            "meaning": "حضرت علی کا لقب"
+          }
+        ]
+      },
+      {
+        "urdu": [
+          "علم کی حد سے پرے، بندہ مومن کے لیے",
+          "لذت شوق بھی ہے، نعمت دیدار بھی ہے"
+        ],
+        "meaning": "یہاں علم کی ظاہری حدود سے آگے بڑھ کر روحانی تجربے کی بات کی گئی ہے۔ مومن کے لیے علم کے علاوہ شوق اور دیدارِ الہی کی نعمت بھی اہم ہے۔",
+        "english": "Beyond the limits of knowledge, for the faithful servant, there is the delight of longing and the blessing of vision.",
+        "words": [
+          {
+            "term": "حد",
+            "meaning": "انتہا"
+          },
+          {
+            "term": "بندہ مومن",
+            "meaning": "ایمان والا شخص"
+          },
+          {
+            "term": "لذت شوق",
+            "meaning": "تڑپ کا مزہ"
+          },
+          {
+            "term": "نعمت دیدار",
+            "meaning": "دیکھنے کی نعمت"
+          }
+        ]
+      },
+      {
+        "urdu": [
+          "پیر میخانہ یہ کہتا ہے کہ ایوان فرنگ",
+          "سست بنیاد بھی ہے، آئنہ دیوار بھی ہے!"
+        ],
+        "meaning": "شاعر مغربی تہذیب کے مراکز کی کمزوری کی طرف اشارہ کر رہے ہیں۔ ان کے نزدیک یہ نظام اندرونی طور پر کھوکھلا اور زوال پذیر ہے۔",
+        "english": "The master of the tavern says that the palace of the West is weak in foundation and its walls are like mirrors!",
+        "words": [
+          {
+            "term": "پیر میخانہ",
+            "meaning": "شراب خانے کا بزرگ"
+          },
+          {
+            "term": "ایوان فرنگ",
+            "meaning": "مغربی طاقتوں کے مراکز"
+          },
+          {
+            "term": "سست بنیاد",
+            "meaning": "کمزور بنیاد"
+          },
+          {
+            "term": "آئنہ دیوار",
+            "meaning": "دیوار جو آئینے کی طرح نازک ہو"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "bal-e-jibril-part02-44-حادثہ-وہ-جو-ابھی-پردہ-افلاک-میں",
+    "collection": "بالِ جبریل · حصہ دوم",
+    "title": "حادثہ وہ جو ابھی پردہ افلاک میں ہے",
+    "transliteration": "bal-e-jibril-part02-44-حادثہ-وہ-جو-ابھی-پردہ-افلاک-میں",
+    "sourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part02/44.htm",
+    "historicalContext": {
+      "period": "Published in Bal-e-Jibril, 1935",
+      "place": "Unknown",
+      "summaryUrdu": "یہ نظم بالِ جبریل میں شامل ہے، جو ۱۹۳۵ میں شائع ہوا۔ اس نظم کا خاص زمانہ اور مقامِ تحریر ابھی مقامی ماخذ میں verified نہیں، اس لیے اسے مجموعے کے عمومی تاریخی پس منظر کے طور پر پڑھیں، نہ کہ poem-specific دعوے کے طور پر۔",
+      "summaryEnglish": "This poem appears in Bal-e-Jibril, published in 1935. The exact writing date and place for this specific poem are not verified in the local source metadata, so this is collection-level context rather than a poem-specific claim.",
+      "confidence": "likely",
+      "sourceNote": "Collection-level publication context only; exact poem-specific writing date and place are unknown."
+    },
+    "reflection": "How does the poet redefine the concept of destiny in relation to human action and expression?",
+    "takeaway": "The poem emphasizes that human potential and the power of sincere expression are capable of influencing or overcoming what is traditionally perceived as fixed destiny.",
+    "verses": [
+      {
+        "urdu": [
+          "حادثہ وہ جو ابھی پردہ افلاک میں ہے",
+          "عکس اس کا مرے آئینہ ادراک میں ہے"
+        ],
+        "meaning": "شاعر کہتا ہے کہ آنے والے واقعات جو ابھی آسمان کے پردے میں چھپے ہوئے ہیں، ان کا عکس یا اثر میرے شعور کے آئینے میں پہلے ہی نظر آ رہا ہے۔",
+        "english": "The event that is still behind the veil of the heavens, its reflection is in the mirror of my perception.",
+        "words": [
+          {
+            "term": "حادثہ",
+            "meaning": "واقعہ"
+          },
+          {
+            "term": "پردہ افلاک",
+            "meaning": "آسمان کا پردہ"
+          },
+          {
+            "term": "آئینہ ادراک",
+            "meaning": "سمجھ بوجھ کا آئینہ"
+          }
+        ]
+      },
+      {
+        "urdu": [
+          "نہ ستارے میں ہے، نے گردش افلاک میں ہے",
+          "تیری تقدیر مرے نالہ بے باک میں ہے"
+        ],
+        "meaning": "یہاں شاعر تقدیر کی تبدیلی کی بات کر رہا ہے، کہ انسان کی تقدیر ستاروں یا آسمانی گردشوں میں نہیں بلکہ اس کی اپنی بے باک اور سچی فریاد میں پوشیدہ ہے۔",
+        "english": "It is neither in the star, nor in the revolution of the heavens; your destiny is in my bold lament.",
+        "words": [
+          {
+            "term": "گردش افلاک",
+            "meaning": "آسمانوں کا گھومنا"
+          },
+          {
+            "term": "نالہ بے باک",
+            "meaning": "بے خوف فریاد"
+          }
+        ]
+      },
+      {
+        "urdu": [
+          "یا مری آہ میں کوئی شرر زندہ نہیں",
+          "یا ذرا نم ابھی تیرے خس و خاشاک میں ہے"
+        ],
+        "meaning": "شاعر اپنی آہ کی تاثیر پر سوال اٹھاتا ہے یا پھر مخاطب کی فطرت میں موجود تھوڑی سی نمی (زندگی کی رمق) کو اس کی ناکامی کا سبب قرار دیتا ہے۔",
+        "english": "Either there is no living spark in my sigh, or there is still a little moisture in your straw and debris.",
+        "words": [
+          {
+            "term": "شرر",
+            "meaning": "چنگاری"
+          },
+          {
+            "term": "خس و خاشاک",
+            "meaning": "تنکے اور کوڑا کرکٹ"
+          }
+        ]
+      },
+      {
+        "urdu": [
+          "کیا عجب میری نوا ہائے سحر گاہی سے",
+          "زندہ ہو جائے وہ آتش کہ تری خاک میں ہے"
+        ],
+        "meaning": "شاعر امید ظاہر کرتا ہے کہ اس کی صبح کے وقت کی دعائیں یا فریادیں شاید اس آگ کو دوبارہ بھڑکا دیں جو انسان کی مٹی میں دبی ہوئی ہے۔",
+        "english": "What wonder if by my early morning cries, that fire which is in your dust becomes alive.",
+        "words": [
+          {
+            "term": "نوا ہائے سحر گاہی",
+            "meaning": "صبح کے وقت کی آوازیں"
+          },
+          {
+            "term": "خاک",
+            "meaning": "مٹی"
+          }
+        ]
+      },
+      {
+        "urdu": [
+          "توڑ ڈالے گی یہی خاک طلسم شب و روز",
+          "گرچہ الجھی ہوئی تقدیر کے پیچاک میں ہے"
+        ],
+        "meaning": "یہاں انسان کی صلاحیت پر یقین کا اظہار ہے کہ اگرچہ تقدیر الجھی ہوئی ہے، لیکن انسان کی اپنی مٹی (فطرت) اس طلسم کو توڑنے کی طاقت رکھتی ہے۔",
+        "english": "This very dust will break the spell of night and day, even though it is entangled in the coils of destiny.",
+        "words": [
+          {
+            "term": "طلسم",
+            "meaning": "جادو"
+          },
+          {
+            "term": "پیچاک",
+            "meaning": "بل یا الجھاؤ"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "bal-e-jibril-part02-45-رہا-نہ-حلقہ-صوفی-میں-سوز-مشتاقی",
+    "collection": "بالِ جبریل · حصہ دوم",
+    "title": "رہا نہ حلقہ صوفی میں سوز مشتاقی",
+    "transliteration": "bal-e-jibril-part02-45-رہا-نہ-حلقہ-صوفی-میں-سوز-مشتاقی",
+    "sourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part02/45.htm",
+    "historicalContext": {
+      "period": "Published in Bal-e-Jibril, 1935",
+      "place": "Unknown",
+      "summaryUrdu": "یہ نظم بالِ جبریل میں شامل ہے، جو ۱۹۳۵ میں شائع ہوا۔ اس نظم کا خاص زمانہ اور مقامِ تحریر ابھی مقامی ماخذ میں verified نہیں، اس لیے اسے مجموعے کے عمومی تاریخی پس منظر کے طور پر پڑھیں، نہ کہ poem-specific دعوے کے طور پر۔",
+      "summaryEnglish": "This poem appears in Bal-e-Jibril, published in 1935. The exact writing date and place for this specific poem are not verified in the local source metadata, so this is collection-level context rather than a poem-specific claim.",
+      "confidence": "likely",
+      "sourceNote": "Collection-level publication context only; exact poem-specific writing date and place are unknown."
+    },
+    "reflection": "How does the poet contrast the external symbols of religion (throne, prayer mat, books) with the internal state of spiritual longing?",
+    "takeaway": "The poem emphasizes that true spiritual vitality lies in inner fervor and universal vision rather than in institutionalized religion or material wealth.",
+    "verses": [
+      {
+        "urdu": [
+          "رہا نہ حلقہ صوفی میں سوز مشتاقی",
+          "فسانہ ہائے کرامات رہ گئے باقی"
+        ],
+        "meaning": "شاعر کہتا ہے کہ صوفیوں کی محفلوں میں اب وہ تڑپ اور عشق کی آگ باقی نہیں رہی، صرف کرامات کے قصے کہانیاں رہ گئے ہیں۔",
+        "english": "The fervor of longing no longer remains in the Sufi circle; only tales of miracles are left behind.",
+        "words": [
+          {
+            "term": "حلقہ",
+            "meaning": "گروہ یا محفل"
+          },
+          {
+            "term": "سوز مشتاقی",
+            "meaning": "تڑپ یا عشق کی آگ"
+          },
+          {
+            "term": "فسانہ ہائے کرامات",
+            "meaning": "کرشموں کی کہانیاں"
+          }
+        ]
+      },
+      {
+        "urdu": [
+          "خراب کوشک سلطان و خانقاہ فقیر",
+          "فغاں کہ تخت و مصلی کمال رزاقی"
+        ],
+        "meaning": "شاعر سلطان کے محل اور فقیر کی خانقاہ دونوں کی تباہی پر افسوس کا اظہار کرتا ہے اور کہتا ہے کہ یہ دونوں جگہ اب رزق کے حصول کا ذریعہ بن گئی ہیں۔",
+        "english": "The Sultan's palace and the dervish's monastery are in ruins; alas, the throne and the prayer mat have become means of livelihood.",
+        "words": [
+          {
+            "term": "کوشک",
+            "meaning": "محل"
+          },
+          {
+            "term": "فغاں",
+            "meaning": "افسوس یا فریاد"
+          },
+          {
+            "term": "مصلی",
+            "meaning": "جائے نماز"
+          }
+        ]
+      },
+      {
+        "urdu": [
+          "کرے گی داور محشر کو شرمسار اک روز",
+          "کتاب صوفی و ملا کی سادہ اوراقی"
+        ],
+        "meaning": "یہاں صوفی اور ملا کی کتابوں کی بے معنویت کی طرف اشارہ ہے، جو قیامت کے دن خدا کے سامنے شرمندگی کا باعث بنیں گی۔",
+        "english": "The books of the Sufi and the Mullah, with their blank pages, will one day put the Judge of the Day of Judgment to shame.",
+        "words": [
+          {
+            "term": "داور محشر",
+            "meaning": "قیامت کا منصف"
+          },
+          {
+            "term": "سادہ اوراقی",
+            "meaning": "خالی صفحات"
+          }
+        ]
+      },
+      {
+        "urdu": [
+          "نہ چینی و عربی وہ، نہ رومی و شامی",
+          "سما سکا نہ دو عالم میں مرد آفاقی"
+        ],
+        "meaning": "مردِ آفاقی کی تعریف کی گئی ہے کہ وہ کسی خاص جغرافیائی حدود یا قومیت کا پابند نہیں ہوتا، اس کی وسعتِ نظری دو عالم میں نہیں سما سکتی۔",
+        "english": "Neither Chinese nor Arab, nor Rumi nor Syrian; the man of universal vision could not be contained within the two worlds.",
+        "words": [
+          {
+            "term": "مرد آفاقی",
+            "meaning": "عالمی انسان"
+          }
+        ]
+      },
+      {
+        "urdu": [
+          "مے شبانہ کی مستی تو ہو چکی، لیکن",
+          "کھٹک رہا ہے دلوں میں کرشمہ ساقی"
+        ],
+        "meaning": "رات کی شراب کا نشہ تو اتر گیا ہے، لیکن ساقی کے کرشمے کی یاد اب بھی دلوں میں کھٹک رہی ہے۔",
+        "english": "The intoxication of the night's wine has passed, but the miracle of the cupbearer still pricks the hearts.",
+        "words": [
+          {
+            "term": "مے شبانہ",
+            "meaning": "رات کی شراب"
+          },
+          {
+            "term": "کرشمہ",
+            "meaning": "جادو یا اثر"
+          }
+        ]
+      },
+      {
+        "urdu": [
+          "چمن میں تلخ نوائی مری گوارا کر",
+          "کہ زہر بھی کبھی کرتا ہے کار تریاقی"
+        ],
+        "meaning": "شاعر اپنی تلخ باتوں کو برداشت کرنے کا مشورہ دیتا ہے، کیونکہ کبھی کبھی زہر بھی تریاق کا کام کر جاتا ہے۔",
+        "english": "Endure my bitter speech in the garden, for sometimes poison also acts as an antidote.",
+        "words": [
+          {
+            "term": "تلخ نوائی",
+            "meaning": "کڑوی باتیں"
+          },
+          {
+            "term": "تریاقی",
+            "meaning": "زہر کا توڑ"
+          }
+        ]
+      },
+      {
+        "urdu": [
+          "عزیز تر ہے متاع امیر و سلطاں سے",
+          "وہ شعر جس میں ہو بجلی کا سوز و براقی"
+        ],
+        "meaning": "وہ شعر جس میں بجلی جیسی تیزی اور سوز ہو، وہ امیروں اور بادشاہوں کی دولت سے زیادہ قیمتی ہے۔",
+        "english": "More precious than the wealth of kings and sultans is that poem which contains the fire and lightning of inspiration.",
+        "words": [
+          {
+            "term": "متاع",
+            "meaning": "دولت یا سرمایہ"
+          },
+          {
+            "term": "براقی",
+            "meaning": "بجلی جیسی چمک"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "bal-e-jibril-part02-46-ہوا-نہ-زور-سے-اس-کے-کوئی",
+    "collection": "بالِ جبریل · حصہ دوم",
+    "title": "ہوا نہ زور سے اس کے کوئی گریباں چاک",
+    "transliteration": "bal-e-jibril-part02-46-ہوا-نہ-زور-سے-اس-کے-کوئی",
+    "sourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part02/46.htm",
+    "historicalContext": {
+      "period": "Published in Bal-e-Jibril, 1935",
+      "place": "Unknown",
+      "summaryUrdu": "یہ نظم بالِ جبریل میں شامل ہے، جو ۱۹۳۵ میں شائع ہوا۔ اس نظم کا خاص زمانہ اور مقامِ تحریر ابھی مقامی ماخذ میں verified نہیں، اس لیے اسے مجموعے کے عمومی تاریخی پس منظر کے طور پر پڑھیں، نہ کہ poem-specific دعوے کے طور پر۔",
+      "summaryEnglish": "This poem appears in Bal-e-Jibril, published in 1935. The exact writing date and place for this specific poem are not verified in the local source metadata, so this is collection-level context rather than a poem-specific claim.",
+      "confidence": "likely",
+      "sourceNote": "Collection-level publication context only; exact poem-specific writing date and place are unknown."
+    },
+    "reflection": "How does the poet contrast the 'bright mind' with the 'dark heart' in the context of modern civilization?",
+    "takeaway": "The poem emphasizes that true human potential lies in a balance of spiritual certainty and intellect, rather than mere material or rational progress.",
+    "verses": [
+      {
+        "urdu": [
+          "ہوا نہ زور سے اس کے کوئی گریباں چاک",
+          "اگرچہ مغربیوں کا جنوں بھی تھا چالاک"
+        ],
+        "meaning": "شاعر مغرب کے اس جنون پر تنقید کرتے ہیں جو اپنی چالاکی اور زور کے باوجود وہ حقیقی وارفتگی پیدا نہ کر سکا جس کی علامت گریبان چاک کرنا ہے۔",
+        "english": "No one's collar was torn by its force, although the madness of the Westerners was also cunning.",
+        "words": [
+          {
+            "term": "گریباں چاک",
+            "meaning": "گریبان پھٹا ہوا"
+          },
+          {
+            "term": "جنوں",
+            "meaning": "دیوانگی"
+          }
+        ]
+      },
+      {
+        "urdu": [
+          "مئے یقیں سے ضمیر حیات ہے پرسوز",
+          "نصیب مدرسہ یا رب یہ آب آتش ناک"
+        ],
+        "meaning": "شاعر یہاں یقین کی کیفیت اور اس کے اثرات پر بات کر رہے ہیں۔ وہ دعا کرتے ہیں کہ یہ کیفیت مدرسے کے طلباء کو بھی نصیب ہو۔",
+        "english": "The conscience of life is burning with the wine of certainty; O Lord, may this fiery water be the fate of the school.",
+        "words": [
+          {
+            "term": "مئے یقیں",
+            "meaning": "یقین کی شراب"
+          },
+          {
+            "term": "ضمیر حیات",
+            "meaning": "زندگی کا باطن"
+          },
+          {
+            "term": "آب آتش ناک",
+            "meaning": "آگ والا پانی"
+          }
+        ]
+      },
+      {
+        "urdu": [
+          "عروج آدم خاکی کے منتظر ہیں تمام",
+          "یہ کہکشاں، یہ ستارے، یہ نیلگوں افلاک"
+        ],
+        "meaning": "یہاں انسان کے مقام اور کائنات کے اس کے منتظر ہونے کا ذکر ہے۔ یہ ایک پرامید نظریہ معلوم ہوتا ہے کہ پوری کائنات انسان کی بلندی کی منتظر ہے۔",
+        "english": "All are waiting for the rise of the earthly man; these galaxies, these stars, these blue heavens.",
+        "words": [
+          {
+            "term": "عروج",
+            "meaning": "بلندی"
+          },
+          {
+            "term": "آدم خاکی",
+            "meaning": "مٹی سے بنا انسان"
+          },
+          {
+            "term": "نیلگوں افلاک",
+            "meaning": "نیلے آسمان"
+          }
+        ]
+      },
+      {
+        "urdu": [
+          "یہی زمانہ حاضر کی کائنات ہے کیا",
+          "دماغ روشن و دل تیرہ و نگہ بے باک"
+        ],
+        "meaning": "شاعر موجودہ دور کی تضاد بھری کیفیت پر تنقید کر رہے ہیں جہاں علم تو ہے مگر دل کی روشنی مفقود ہے۔",
+        "english": "Is this all that the present age's universe is? A bright mind, a dark heart, and a bold gaze.",
+        "words": [
+          {
+            "term": "زمانہ حاضر",
+            "meaning": "موجودہ دور"
+          },
+          {
+            "term": "دماغ روشن",
+            "meaning": "تیز ذہن"
+          },
+          {
+            "term": "دل تیرہ",
+            "meaning": "اندھیرا دل"
+          }
+        ]
+      },
+      {
+        "urdu": [
+          "تو بے بصر ہو تو یہ مانع نگاہ بھی ہے",
+          "وگرنہ آگ ہے مومن، جہاں خس و خاشاک"
+        ],
+        "meaning": "یہاں مومن کی طاقت اور اس کے سامنے دنیا کی بے وقعتی کا ذکر ہے۔ یہ ایک روحانی قوت کے اظہار کی طرف اشارہ ہو سکتا ہے۔",
+        "english": "If you are blind, then this is also an obstacle to sight; otherwise, the believer is fire, and the world is straw and rubbish.",
+        "words": [
+          {
+            "term": "بے بصر",
+            "meaning": "اندھا"
+          },
+          {
+            "term": "مانع",
+            "meaning": "رکاوٹ"
+          },
+          {
+            "term": "خس و خاشاک",
+            "meaning": "تنکے اور کوڑا کرکٹ"
+          }
+        ]
+      },
+      {
+        "urdu": [
+          "زمانہ عقل کو سمجھا ہوا ہے مشعل راہ",
+          "کسے خبر کہ جنوں بھی ہے صاحب ادراک"
+        ],
+        "meaning": "شاعر عقل اور جنون کے روایتی تصورات کو چیلنج کر رہے ہیں۔ ان کے نزدیک جنون بھی ایک قسم کی گہری سمجھ بوجھ رکھتا ہے۔",
+        "english": "The world considers intellect to be the guiding light; who knows that madness also possesses perception.",
+        "words": [
+          {
+            "term": "مشعل راہ",
+            "meaning": "راستہ دکھانے والی روشنی"
+          },
+          {
+            "term": "صاحب ادراک",
+            "meaning": "سمجھ بوجھ رکھنے والا"
+          }
+        ]
+      },
+      {
+        "urdu": [
+          "جہاں تمام ہے میراث مرد مومن کی",
+          "میرے کلام پہ حجت ہے نکتہ لولاک"
+        ],
+        "meaning": "یہاں مردِ مومن کے مقام اور کلامِ اقبال کی حقانیت پر زور دیا گیا ہے۔",
+        "english": "The whole world is the inheritance of the man of faith; the point of 'Lawlak' is proof of my speech.",
+        "words": [
+          {
+            "term": "میراث",
+            "meaning": "ورثہ"
+          },
+          {
+            "term": "حجت",
+            "meaning": "دلیل"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "bal-e-jibril-part02-47-یوں-ہاتھ-نہیں-آتا-وہ-گوہر-یک",
+    "collection": "بالِ جبریل · حصہ دوم",
+    "title": "یوں ہاتھ نہیں آتا وہ گوہر یک دانہ",
+    "transliteration": "bal-e-jibril-part02-47-یوں-ہاتھ-نہیں-آتا-وہ-گوہر-یک",
+    "sourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part02/47.htm",
+    "historicalContext": {
+      "period": "Published in Bal-e-Jibril, 1935",
+      "place": "Unknown",
+      "summaryUrdu": "یہ نظم بالِ جبریل میں شامل ہے، جو ۱۹۳۵ میں شائع ہوا۔ اس نظم کا خاص زمانہ اور مقامِ تحریر ابھی مقامی ماخذ میں verified نہیں، اس لیے اسے مجموعے کے عمومی تاریخی پس منظر کے طور پر پڑھیں، نہ کہ poem-specific دعوے کے طور پر۔",
+      "summaryEnglish": "This poem appears in Bal-e-Jibril, published in 1935. The exact writing date and place for this specific poem are not verified in the local source metadata, so this is collection-level context rather than a poem-specific claim.",
+      "confidence": "likely",
+      "sourceNote": "Collection-level publication context only; exact poem-specific writing date and place are unknown."
+    },
+    "reflection": "How does the poet balance the tension between intellectual pursuit and spiritual passion in this poem?",
+    "takeaway": "The poem emphasizes that achieving high ideals requires a bold, unyielding spirit, regardless of the path one chooses.",
+    "verses": [
+      {
+        "urdu": [
+          "یوں ہاتھ نہیں آتا وہ گوہر یک دانہ",
+          "یک رنگی و آزادی اے ہمت مردانہ!"
+        ],
+        "meaning": "شاعر کہتا ہے کہ وہ قیمتی موتی (حقیقت یا مقصد) آسانی سے حاصل نہیں ہوتا۔ اس کے لیے یک رنگی یعنی اخلاص اور آزادی جیسی مردانہ ہمت کی ضرورت ہے۔",
+        "english": "That unique pearl does not come to hand so easily; it requires singleness of purpose and freedom, O manly courage!",
+        "words": [
+          {
+            "term": "گوہر یک دانہ",
+            "meaning": "اکلوتا موتی"
+          },
+          {
+            "term": "یک رنگی",
+            "meaning": "اخلاص، یکسوئی"
+          }
+        ]
+      },
+      {
+        "urdu": [
+          "یا سنجر و طغرل کا آئین جہاں گیری",
+          "یا مرد قلندر کے انداز ملوکانہ!"
+        ],
+        "meaning": "یہاں دنیا داری کے دو مختلف انداز کا موازنہ ہے۔ ایک طرف سلاطین کا جہاں گیرانہ نظام ہے اور دوسری طرف درویش کا بے نیازانہ انداز ہے۔",
+        "english": "Either the world-conquering code of Sanjar and Tughral, or the kingly style of the Qalandar (dervish).",
+        "words": [
+          {
+            "term": "آئین جہاں گیری",
+            "meaning": "دنیا فتح کرنے کا قانون"
+          },
+          {
+            "term": "مرد قلندر",
+            "meaning": "بے نیاز درویش"
+          }
+        ]
+      },
+      {
+        "urdu": [
+          "یا حیرت فارابی یا تاب و تب رومی",
+          "یا فکر حکیمانہ یا جذب کلیمانہ!"
+        ],
+        "meaning": "شاعر فلسفیانہ گہرائی اور روحانی جوش کے درمیان فرق کو بیان کر رہا ہے۔ فارابی کی حیرت اور رومی کے سوز و گداز کا ذکر ہے۔",
+        "english": "Either the wonder of Farabi or the heat and fervor of Rumi; either philosophical thought or the passion of Moses.",
+        "words": [
+          {
+            "term": "حیرت",
+            "meaning": "تعجب، غور و فکر"
+          },
+          {
+            "term": "جذب کلیمانہ",
+            "meaning": "حضرت موسیٰ جیسا روحانی جوش"
+          }
+        ]
+      },
+      {
+        "urdu": [
+          "یا عقل کی روباہی یا عشق ید اللہی",
+          "یا حیلہ افرنگی یا حملہ ترکانہ!"
+        ],
+        "meaning": "یہاں عقل کی مکاری اور عشق کی طاقت کا موازنہ ہے۔ افرنگی حیلوں کے مقابلے میں ترکانہ حملے کی جرات کا ذکر ہے۔",
+        "english": "Either the fox-like cunning of intellect or the God-given power of love; either Western trickery or the Turkish-like assault.",
+        "words": [
+          {
+            "term": "روباہی",
+            "meaning": "لومڑی جیسی مکاری"
+          },
+          {
+            "term": "ید اللہی",
+            "meaning": "اللہ کا ہاتھ (طاقت)"
+          }
+        ]
+      },
+      {
+        "urdu": [
+          "یا شرع مسلمانی یا دیر کی دربانی",
+          "یا نعرہ مستانہ، کعبہ ہو کہ بت خانہ!"
+        ],
+        "meaning": "شاعر کہتا ہے کہ چاہے مسلمانی کا راستہ ہو یا بت خانے کی دربانی، اصل چیز وہ مستانہ نعرہ ہے جو انسان کو ہر قید سے آزاد کر دے۔",
+        "english": "Either the Sharia of Islam or the guardianship of the temple; either the ecstatic cry, whether it be the Kaaba or the idol-house.",
+        "words": [
+          {
+            "term": "دیر",
+            "meaning": "بت خانہ"
+          },
+          {
+            "term": "مستانہ",
+            "meaning": "بے خودی والا"
+          }
+        ]
+      },
+      {
+        "urdu": [
+          "میری میں، فقیری میں، شاہی میں، غلامی میں",
+          "کچھ کام نہیں بنتا بے جرأت رندانہ"
+        ],
+        "meaning": "شاعر کہتا ہے کہ ملکیت کے احساس، فقیری، شاہی یا غلامی—ہر حالت میں بے باک اور آزاد منش جرأت کے بغیر کوئی حقیقی کام انجام نہیں پاتا۔",
+        "english": "In possessiveness, in poverty, in kingship, or in slavery, nothing is accomplished without the courage of a free spirit.",
+        "words": [
+          {
+            "term": "فقیری",
+            "meaning": "درویشی"
+          },
+          {
+            "term": "جرأت رندانہ",
+            "meaning": "بے باک ہمت"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "bal-e-jibril-part02-48-نہ-تخت-و-تاج-میں-نے-لشکر",
+    "collection": "بالِ جبریل · حصہ دوم",
+    "title": "نہ تخت و تاج میں، نے لشکر و سپاہ میں ہے",
+    "transliteration": "bal-e-jibril-part02-48-نہ-تخت-و-تاج-میں-نے-لشکر",
+    "sourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part02/48.htm",
+    "historicalContext": {
+      "period": "Published in Bal-e-Jibril, 1935",
+      "place": "Unknown",
+      "summaryUrdu": "یہ نظم بالِ جبریل میں شامل ہے، جو ۱۹۳۵ میں شائع ہوا۔ اس نظم کا خاص زمانہ اور مقامِ تحریر ابھی مقامی ماخذ میں verified نہیں، اس لیے اسے مجموعے کے عمومی تاریخی پس منظر کے طور پر پڑھیں، نہ کہ poem-specific دعوے کے طور پر۔",
+      "summaryEnglish": "This poem appears in Bal-e-Jibril, published in 1935. The exact writing date and place for this specific poem are not verified in the local source metadata, so this is collection-level context rather than a poem-specific claim.",
+      "confidence": "likely",
+      "sourceNote": "Collection-level publication context only; exact poem-specific writing date and place are unknown."
+    },
+    "reflection": "How does the poet redefine the concept of 'power' and 'success' in this poem compared to conventional societal standards?",
+    "takeaway": "True greatness lies in spiritual depth, individual agency, and the courage to challenge the status quo, rather than in material possessions or institutional authority.",
+    "verses": [
+      {
+        "urdu": [
+          "نہ تخت و تاج میں، نے لشکر و سپاہ میں ہے",
+          "جو بات مرد قلندر کی بارگاہ میں ہے"
+        ],
+        "meaning": "اس شعر میں شاعر کہتا ہے کہ حقیقی عظمت اور وقار مادی طاقت، بادشاہت یا فوج میں نہیں ہے، بلکہ ایک درویش صفت انسان کی صحبت اور اس کے روحانی مقام میں پوشیدہ ہے۔",
+        "english": "It is not in the throne and crown, nor in the army and soldiers; it is in the presence of the man of dervish-like spirit.",
+        "words": [
+          {
+            "term": "تخت و تاج",
+            "meaning": "بادشاہت"
+          },
+          {
+            "term": "لشکر و سپاہ",
+            "meaning": "فوج اور سپاہی"
+          },
+          {
+            "term": "مرد قلندر",
+            "meaning": "درویش صفت انسان"
+          }
+        ]
+      },
+      {
+        "urdu": [
+          "صنم کدہ ہے جہاں اور مرد حق ہے خلیل",
+          "یہ نکتہ وہ ہے کہ پوشیدہ لاالہ میں ہے"
+        ],
+        "meaning": "شاعر دنیا کو بت خانہ قرار دیتا ہے اور مومن کو حضرت ابراہیم علیہ السلام سے تشبیہ دیتا ہے جو بتوں کو توڑنے والے تھے۔ یہ حقیقت توحید کے کلمے میں چھپی ہوئی ہے۔",
+        "english": "The world is an idol-house and the man of truth is Khalil (Abraham); this is the point that is hidden in 'La Ilaha' (There is no god but God).",
+        "words": [
+          {
+            "term": "صنم کدہ",
+            "meaning": "بت خانہ"
+          },
+          {
+            "term": "مرد حق",
+            "meaning": "سچا انسان"
+          },
+          {
+            "term": "خلیل",
+            "meaning": "حضرت ابراہیم علیہ السلام کا لقب"
+          }
+        ]
+      },
+      {
+        "urdu": [
+          "وہی جہاں ہے ترا جس کو تو کرے پیدا",
+          "یہ سنگ و خشت نہیں، جو تری نگاہ میں ہے"
+        ],
+        "meaning": "یہاں انسان کو اپنی دنیا خود تخلیق کرنے کی ترغیب دی گئی ہے۔ حقیقی دنیا وہ نہیں جو مادی پتھروں سے بنی ہے، بلکہ وہ ہے جو انسان کے ارادے اور نظر سے بنتی ہے۔",
+        "english": "That world is yours which you create; it is not this stone and brick which is in your sight.",
+        "words": [
+          {
+            "term": "سنگ و خشت",
+            "meaning": "پتھر اور اینٹ"
+          },
+          {
+            "term": "نگاہ",
+            "meaning": "نظر"
+          }
+        ]
+      },
+      {
+        "urdu": [
+          "مہ و ستارہ سے آگے مقام ہے جس کا",
+          "وہ مشت خاک ابھی آوارگان راہ میں ہے"
+        ],
+        "meaning": "انسان کا مقام ستاروں سے بھی بلند ہے، لیکن فی الحال وہ اپنی حقیقت سے ناواقف ہو کر دنیا کی راہوں میں بھٹک رہا ہے۔",
+        "english": "He whose station is beyond the moon and stars, that handful of dust is still among the wanderers of the path.",
+        "words": [
+          {
+            "term": "مہ و ستارہ",
+            "meaning": "چاند اور ستارے"
+          },
+          {
+            "term": "مشت خاک",
+            "meaning": "مٹھی بھر مٹی (انسان)"
+          },
+          {
+            "term": "آوارگان راہ",
+            "meaning": "راستے کے بھٹکے ہوئے"
+          }
+        ]
+      },
+      {
+        "urdu": [
+          "خبر ملی ہے خدایان بحر و بر سے مجھے",
+          "فرنگ رہ گزر سیل بے پناہ میں ہے"
+        ],
+        "meaning": "شاعر کہتا ہے کہ اسے دنیا کے حکمرانوں سے معلوم ہوا ہے کہ مغربی تہذیب اب زوال کے قریب ہے اور ایک بڑے تغیر کے سیلاب میں گھری ہوئی ہے۔",
+        "english": "I have received news from the gods of land and sea; the West is in the path of a relentless flood.",
+        "words": [
+          {
+            "term": "خدایان بحر و بر",
+            "meaning": "سمندر اور خشکی کے حکمران"
+          },
+          {
+            "term": "فرنگ",
+            "meaning": "مغربی دنیا"
+          },
+          {
+            "term": "سیل بے پناہ",
+            "meaning": "نہ رکنے والا سیلاب"
+          }
+        ]
+      },
+      {
+        "urdu": [
+          "تلاش اس کی فضاؤں میں کر نصیب اپنا",
+          "جہان تازہ مری آہ صبح گاہ میں ہے"
+        ],
+        "meaning": "انسان کو اپنی تقدیر خود تلاش کرنی چاہیے۔ شاعر اپنی صبح کی دعاؤں اور آہ میں ایک نئی دنیا کے آثار دیکھ رہا ہے۔",
+        "english": "Seek your destiny in its spaces; a new world is in my early morning sigh.",
+        "words": [
+          {
+            "term": "نصیب",
+            "meaning": "قسمت"
+          },
+          {
+            "term": "آہ صبح گاہ",
+            "meaning": "صبح کے وقت کی دعا یا فریاد"
+          }
+        ]
+      },
+      {
+        "urdu": [
+          "مرے کدو کو غنیمت سمجھ کہ بادہ ناب",
+          "نہ مدرسے میں ہے باقی نہ خانقاہ میں ہے"
+        ],
+        "meaning": "شاعر کہتا ہے کہ اس کے کلام کو غنیمت جانو کیونکہ وہ روحانی فیض جو پہلے مدرسوں یا خانقاہوں میں ملتا تھا، اب وہاں نہیں رہا۔",
+        "english": "Consider my cup a blessing, for the pure wine is neither in the school nor in the monastery anymore.",
+        "words": [
+          {
+            "term": "کدو",
+            "meaning": "پیالہ"
+          },
+          {
+            "term": "بادہ ناب",
+            "meaning": "خالص شراب (روحانی فیض)"
+          },
+          {
+            "term": "خانقاہ",
+            "meaning": "صوفیوں کی عبادت گاہ"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "bal-e-jibril-part02-49-فطرت-نے-نہ-بخشا-مجھے-اندیشہ-چالاک",
+    "collection": "بالِ جبریل · حصہ دوم",
+    "title": "فطرت نے نہ بخشا مجھے اندیشہ چالاک",
+    "transliteration": "bal-e-jibril-part02-49-فطرت-نے-نہ-بخشا-مجھے-اندیشہ-چالاک",
+    "sourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part02/49.htm",
+    "historicalContext": {
+      "period": "Published in Bal-e-Jibril, 1935",
+      "place": "Unknown",
+      "summaryUrdu": "یہ نظم بالِ جبریل میں شامل ہے، جو ۱۹۳۵ میں شائع ہوا۔ اس نظم کا خاص زمانہ اور مقامِ تحریر ابھی مقامی ماخذ میں verified نہیں، اس لیے اسے مجموعے کے عمومی تاریخی پس منظر کے طور پر پڑھیں، نہ کہ poem-specific دعوے کے طور پر۔",
+      "summaryEnglish": "This poem appears in Bal-e-Jibril, published in 1935. The exact writing date and place for this specific poem are not verified in the local source metadata, so this is collection-level context rather than a poem-specific claim.",
+      "confidence": "likely",
+      "sourceNote": "Collection-level publication context only; exact poem-specific writing date and place are unknown."
+    },
+    "reflection": "How does the poet contrast the 'cunning intellect' with the 'power of flight' inherent in human nature?",
+    "takeaway": "The poem emphasizes that true human greatness lies not in worldly cleverness, but in spiritual passion, detachment from material comforts, and the depth of one's emotional sincerity.",
+    "verses": [
+      {
+        "urdu": [
+          "فطرت نے نہ بخشا مجھے اندیشہ چالاک",
+          "رکھتی ہے مگر طاقت پرواز مری خاک"
+        ],
+        "meaning": "شاعر کہتا ہے کہ قدرت نے مجھے دنیاوی مکر و فریب یا بہت زیادہ سوچ بچار کی صلاحیت نہیں دی، لیکن میری مٹی میں بلندیوں تک پہنچنے کی ایک خاص قوت موجود ہے۔",
+        "english": "Nature did not bestow upon me a cunning intellect, yet my dust possesses the power of flight.",
+        "words": [
+          {
+            "term": "اندیشہ چالاک",
+            "meaning": "مکارانہ سوچ یا ہوشیاری"
+          },
+          {
+            "term": "طاقت پرواز",
+            "meaning": "اڑنے کی قوت"
+          }
+        ]
+      },
+      {
+        "urdu": [
+          "وہ خاک کہ ہے جس کا جنوں صیقل ادراک",
+          "وہ خاک کہ جبریل کی ہے جس سے قبا چاک"
+        ],
+        "meaning": "یہاں شاعر اپنی اس مٹی (انسانی حقیقت) کی تعریف کر رہا ہے جس کا جنون عقل کو چمکانے کا کام کرتا ہے اور جس کی عظمت کے سامنے فرشتوں کا مقام بھی ماند پڑ جاتا ہے۔",
+        "english": "That dust whose passion is the polisher of perception, that dust by which the robe of Gabriel is torn.",
+        "words": [
+          {
+            "term": "جنوں",
+            "meaning": "دیوانگی یا شدید جذبہ"
+          },
+          {
+            "term": "صیقل",
+            "meaning": "چمکانے کا آلہ"
+          },
+          {
+            "term": "ادراک",
+            "meaning": "سمجھ بوجھ"
+          },
+          {
+            "term": "قبا چاک",
+            "meaning": "لباس پھٹا ہوا"
+          }
+        ]
+      },
+      {
+        "urdu": [
+          "وہ خاک کہ پروائے نشیمن نہیں رکھتی",
+          "چنتی نہیں پہنائے چمن سے خس و خاشاک"
+        ],
+        "meaning": "شاعر اپنی اس مٹی کی بے نیازی کا ذکر کر رہا ہے جسے دنیاوی گھر یا آرام کی پرواہ نہیں اور جو معمولی چیزوں میں الجھنے کے بجائے بلند مقاصد رکھتی ہے۔",
+        "english": "That dust which has no concern for a nest, and does not pick straws and rubbish from the expanse of the garden.",
+        "words": [
+          {
+            "term": "پروائے نشیمن",
+            "meaning": "گھر کی فکر"
+          },
+          {
+            "term": "خس و خاشاک",
+            "meaning": "تنکے اور کوڑا کرکٹ"
+          }
+        ]
+      },
+      {
+        "urdu": [
+          "اس خاک کو اللہ نے بخشے ہیں وہ آنسو",
+          "کرتی ہے چمک جن کی ستاروں کو عرق ناک"
+        ],
+        "meaning": "اس آخری شعر میں شاعر اپنی اس مٹی کو ملنے والے آنسوؤں کی اہمیت بیان کرتا ہے جو اتنے قیمتی ہیں کہ ان کی چمک سے ستارے بھی پسینہ آلود ہو جاتے ہیں۔",
+        "english": "God has bestowed upon this dust such tears, whose brightness makes the stars sweat.",
+        "words": [
+          {
+            "term": "عرق ناک",
+            "meaning": "پسینہ آلود"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "bal-e-jibril-part02-50-کریں-گے-اہل-نظر-تازہ-بستیاں-آباد",
+    "collection": "بالِ جبریل · حصہ دوم",
+    "title": "کریں گے اہل نظر تازہ بستیاں آباد",
+    "transliteration": "bal-e-jibril-part02-50-کریں-گے-اہل-نظر-تازہ-بستیاں-آباد",
+    "sourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part02/50.htm",
+    "historicalContext": {
+      "period": "Published in Bal-e-Jibril, 1935",
+      "place": "Unknown",
+      "summaryUrdu": "یہ نظم بالِ جبریل میں شامل ہے، جو ۱۹۳۵ میں شائع ہوا۔ اس نظم کا خاص زمانہ اور مقامِ تحریر ابھی مقامی ماخذ میں verified نہیں، اس لیے اسے مجموعے کے عمومی تاریخی پس منظر کے طور پر پڑھیں، نہ کہ poem-specific دعوے کے طور پر۔",
+      "summaryEnglish": "This poem appears in Bal-e-Jibril, published in 1935. The exact writing date and place for this specific poem are not verified in the local source metadata, so this is collection-level context rather than a poem-specific claim.",
+      "confidence": "likely",
+      "sourceNote": "Collection-level publication context only; exact poem-specific writing date and place are unknown."
+    },
+    "reflection": "How does the poet differentiate between material wealth and the 'capital of grief' in the context of personal growth?",
+    "takeaway": "True vision and spiritual freedom require moving beyond traditional institutional constraints and combining inner passion with active, practical effort.",
+    "verses": [
+      {
+        "urdu": [
+          "کریں گے اہل نظر تازہ بستیاں آباد",
+          "مری نگاہ نہیں سوئے کوفہ و بغداد"
+        ],
+        "meaning": "شاعر کہتا ہے کہ صاحبِ بصیرت لوگ نئی دنیا اور نئے معاشرے تعمیر کرنے کی صلاحیت رکھتے ہیں۔ ان کی نظر ماضی کے مراکز جیسے کوفہ و بغداد پر نہیں بلکہ مستقبل کی تعمیر پر ہے۔",
+        "english": "The people of vision will populate new settlements; my gaze is not towards Kufa and Baghdad.",
+        "words": [
+          {
+            "term": "اہل نظر",
+            "meaning": "صاحبِ بصیرت لوگ"
+          },
+          {
+            "term": "تازہ بستیاں",
+            "meaning": "نئی آبادیاں"
+          }
+        ]
+      },
+      {
+        "urdu": [
+          "یہ مدرسہ، یہ جواں، یہ سرور و رعنائی",
+          "انھی کے دم سے ہے میخانہ فرنگ آباد"
+        ],
+        "meaning": "یہاں مغرب کے تعلیمی اداروں اور وہاں کے نوجوانوں کی ظاہری رونق کا ذکر ہے۔ شاعر اشارہ کر رہا ہے کہ مغربی تہذیب کی یہ چمک دمک ان کے اپنے اداروں کی مرہونِ منت ہے۔",
+        "english": "This school, this youth, this joy and elegance; it is through them that the tavern of the West is populated.",
+        "words": [
+          {
+            "term": "سرور",
+            "meaning": "خوشی"
+          },
+          {
+            "term": "رعنائی",
+            "meaning": "خوبصورتی"
+          },
+          {
+            "term": "میخانہ فرنگ",
+            "meaning": "مغربی تہذیب کا مرکز"
+          }
+        ]
+      },
+      {
+        "urdu": [
+          "نہ فلسفی سے، نہ ملا سے ہے غرض مجھ کو",
+          "یہ دل کی موت، وہ اندیشہ و نظر کا فساد"
+        ],
+        "meaning": "شاعر روایتی فلسفی اور ملا کی سوچ سے بیزاری کا اظہار کر رہا ہے۔ اس کے نزدیک فلسفی کی سوچ اور ملا کا اندازِ فکر روحانی زندگی کے لیے نقصان دہ ہو سکتے ہیں۔",
+        "english": "I have no concern with the philosopher, nor with the mullah; this is the death of the heart, that is the corruption of thought and vision.",
+        "words": [
+          {
+            "term": "غرض",
+            "meaning": "واسطہ"
+          },
+          {
+            "term": "اندیشہ",
+            "meaning": "سوچ"
+          },
+          {
+            "term": "فساد",
+            "meaning": "بگاڑ"
+          }
+        ]
+      },
+      {
+        "urdu": [
+          "فقیہ شہر کی تحقیر! کیا مجال مری",
+          "مگر یہ بات کہ میں ڈھونڈتا ہوں دل کی کشاد"
+        ],
+        "meaning": "شاعر کہتا ہے کہ وہ شہر کے فقیہ کی توہین نہیں کرنا چاہتا، لیکن وہ اپنی روح کی وسعت اور قلبی سکون کی تلاش میں ہے جو شاید روایتی فقہ میں نہ ملے۔",
+        "english": "To despise the jurist of the city! What is my audacity? But the fact is that I am seeking the expansion of the heart.",
+        "words": [
+          {
+            "term": "فقیہ",
+            "meaning": "شرعی مسائل کا عالم"
+          },
+          {
+            "term": "تحقیر",
+            "meaning": "توہین"
+          },
+          {
+            "term": "کشاد",
+            "meaning": "وسعت"
+          }
+        ]
+      },
+      {
+        "urdu": [
+          "خرید سکتے ہیں دنیا میں عشرت پرویز",
+          "خدا کی دین ہے سرمایہ غم فرہاد"
+        ],
+        "meaning": "یہاں مادی آسائشوں اور روحانی درد کا موازنہ ہے۔ پرویز کی دولت دنیاوی عیش خرید سکتی ہے، لیکن فرہاد کا غمِ عشق خدا کی خاص عطا ہے۔",
+        "english": "One can buy the luxury of Parvez in the world; the capital of Farhad's grief is a gift from God.",
+        "words": [
+          {
+            "term": "عشرت",
+            "meaning": "عیش و آرام"
+          },
+          {
+            "term": "سرمایہ",
+            "meaning": "دولت"
+          }
+        ]
+      },
+      {
+        "urdu": [
+          "کیے ہیں فاش رموز قلندری میں نے",
+          "کہ فکر مدرسہ و خانقاہ ہو آزاد"
+        ],
+        "meaning": "شاعر کہتا ہے کہ اس نے قلندری کے راز اس لیے ظاہر کیے ہیں تاکہ لوگوں کی سوچ مدرسے اور خانقاہ کی محدود روایات سے آزاد ہو سکے۔",
+        "english": "I have revealed the secrets of Qalandari, so that the thought of the school and the monastery may become free.",
+        "words": [
+          {
+            "term": "فاش",
+            "meaning": "ظاہر"
+          },
+          {
+            "term": "رموز",
+            "meaning": "راز"
+          }
+        ]
+      },
+      {
+        "urdu": [
+          "رشی کے فاقوں سے ٹوٹا نہ برہمن کا طلسم",
+          "عصا نہ ہو تو کلیمی ہے کار بے بنیاد"
+        ],
+        "meaning": "شاعر کا کہنا ہے کہ صرف فاقہ کشی سے باطل کا طلسم نہیں ٹوٹتا۔ جب تک عمل کی قوت (عصا) نہ ہو، تب تک دعویٰ بے بنیاد رہتا ہے۔",
+        "english": "The spell of the Brahmin was not broken by the Rishi's fasts; if there is no staff, then the Moses-like power is a foundationless act.",
+        "words": [
+          {
+            "term": "طلسم",
+            "meaning": "جادو"
+          },
+          {
+            "term": "عصا",
+            "meaning": "لاٹھی"
+          },
+          {
+            "term": "کلیمی",
+            "meaning": "حضرت موسیٰ والا مقام"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "bal-e-jibril-part02-51-کی-حق-سے-فرشتوں-نے-اقبال-کی",
+    "collection": "بالِ جبریل · حصہ دوم",
+    "title": "کی حق سے فرشتوں نے اقبال کی غمازی",
+    "transliteration": "bal-e-jibril-part02-51-کی-حق-سے-فرشتوں-نے-اقبال-کی",
+    "sourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part02/51.htm",
+    "historicalContext": {
+      "period": "Published in Bal-e-Jibril, 1935",
+      "place": "Unknown",
+      "summaryUrdu": "یہ نظم بالِ جبریل میں شامل ہے، جو ۱۹۳۵ میں شائع ہوا۔ اس نظم کا خاص زمانہ اور مقامِ تحریر ابھی مقامی ماخذ میں verified نہیں، اس لیے اسے مجموعے کے عمومی تاریخی پس منظر کے طور پر پڑھیں، نہ کہ poem-specific دعوے کے طور پر۔",
+      "summaryEnglish": "This poem appears in Bal-e-Jibril, published in 1935. The exact writing date and place for this specific poem are not verified in the local source metadata, so this is collection-level context rather than a poem-specific claim.",
+      "confidence": "likely",
+      "sourceNote": "Collection-level publication context only; exact poem-specific writing date and place are unknown."
+    },
+    "reflection": "How does the poet use the perspective of angels to highlight the unique status of humanity?",
+    "takeaway": "The poem explores the tension between human limitations and the potential for spiritual and intellectual transcendence.",
+    "verses": [
+      {
+        "urdu": [
+          "کی حق سے فرشتوں نے اقبال کی غمازی",
+          "گستاخ ہے، کرتا ہے فطرت کی حنا بندی"
+        ],
+        "meaning": "اس شعر میں شاعر نے ایک تمثیلی انداز اختیار کیا ہے جس میں فرشتے بارگاہِ الٰہی میں اقبال کی شکایت کر رہے ہیں۔ ایسا معلوم ہوتا ہے کہ فرشتوں کو اقبال کا فطرت کو سنوارنے یا اسے نئے رنگ دینے کا انداز گستاخی محسوس ہوتا ہے۔",
+        "english": "The angels complained to God about Iqbal, saying: 'He is insolent, he adorns the nature of things.'",
+        "words": [
+          {
+            "term": "غمازی",
+            "meaning": "چغلی، شکایت"
+          },
+          {
+            "term": "گستاخ",
+            "meaning": "بے ادب"
+          },
+          {
+            "term": "حنا بندی",
+            "meaning": "مہندی لگانا، سجاوٹ"
+          }
+        ]
+      },
+      {
+        "urdu": [
+          "خاکی ہے مگر اس کے انداز ہیں افلاکی",
+          "رومی ہے نہ شامی ہے، کاشی نہ سمرقندی"
+        ],
+        "meaning": "فرشتے اقبال کی شخصیت کے تضاد کی طرف اشارہ کر رہے ہیں کہ وہ مٹی سے بنا انسان ہونے کے باوجود آسمانی بلندیوں والی سوچ رکھتا ہے اور کسی خاص جغرافیائی یا نسلی شناخت کا پابند نہیں ہے۔",
+        "english": "He is of dust, yet his ways are celestial; he is neither Rumi, nor Syrian, nor from Kashan, nor from Samarkand.",
+        "words": [
+          {
+            "term": "خاکی",
+            "meaning": "مٹی سے بنا ہوا، انسان"
+          },
+          {
+            "term": "افلاکی",
+            "meaning": "آسمانی، بلند"
+          }
+        ]
+      },
+      {
+        "urdu": [
+          "سکھلائی فرشتوں کو آدم کی تڑپ اس نے",
+          "آدم کو سکھاتا ہے آداب خداوندی!"
+        ],
+        "meaning": "یہاں فرشتے اقبال پر یہ الزام لگا رہے ہیں کہ اس نے نہ صرف فرشتوں کو انسانی تڑپ اور جذبات سے آگاہ کیا ہے بلکہ وہ انسانوں کو خدا کی صفات اور آدابِ بندگی سکھانے کی جسارت بھی کر رہا ہے۔",
+        "english": "He has taught the angels the yearning of Adam; he teaches Adam the etiquette of divinity.",
+        "words": [
+          {
+            "term": "تڑپ",
+            "meaning": "بے چینی، جذبہ"
+          },
+          {
+            "term": "آدابِ خداوندی",
+            "meaning": "خدا کے حضور پیش ہونے کے طریقے"
+          }
+        ]
+      }
+    ]
   }
 ];

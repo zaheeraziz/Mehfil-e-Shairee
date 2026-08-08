@@ -1,0 +1,207 @@
+{
+  "schemaVersion": 1,
+  "id": "bal-e-jibril-part02-37-فطرت-کو-خرد-کے-روبرو-کر",
+  "status": "draft",
+  "generatedAt": "2026-08-08T13:50:00.110Z",
+  "generator": {
+    "provider": "google-gemini-ai-studio",
+    "model": "gemini-3.1-flash-lite"
+  },
+  "usage": {
+    "source": "generateContent.usageMetadata",
+    "inputTokens": 762,
+    "cachedInputTokens": 0,
+    "outputTokens": 1206,
+    "thinkingTokens": 0,
+    "totalTokens": 1968
+  },
+  "cost": {
+    "currency": "USD",
+    "tier": "paid-standard",
+    "inputUsd": 0.0001905,
+    "uncachedInputUsd": 0.0001905,
+    "cachedInputUsd": 0,
+    "outputUsd": 0.001809,
+    "totalUsd": 0.0019995,
+    "rates": {
+      "inputPerMillionTokens": 0.25,
+      "cachedInputPerMillionTokens": 0.025,
+      "outputPerMillionTokens": 1.5,
+      "outputIncludesThinking": true
+    },
+    "pricingCheckedOn": "2026-06-25",
+    "pricingSourceUrl": "https://ai.google.dev/gemini-api/docs/pricing"
+  },
+  "source": {
+    "id": "bal-e-jibril-part02-37-فطرت-کو-خرد-کے-روبرو-کر",
+    "title": "فطرت کو خرد کے روبرو کر",
+    "sourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part02/37.htm",
+    "legacySourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part02/37.htm",
+    "sequence": 53,
+    "section": {
+      "key": "part02",
+      "kind": "ghazal",
+      "collection": "بالِ جبریل · حصہ دوم"
+    },
+    "collection": "بالِ جبریل · حصہ دوم",
+    "sourceChecked": true,
+    "importStatus": "reviewed_against_iqbal_academy_html",
+    "reviewNotes": [
+      "Promoted from full-book Academy import for batch generation.",
+      "Generated explanation, translation, context, and word meanings still require editorial review before public use."
+    ],
+    "verses": [
+      {
+        "lines": [
+          "فطرت کو خرد کے روبرو کر",
+          "تسخیر مقام رنگ و بو کر"
+        ]
+      },
+      {
+        "lines": [
+          "تو اپنی خودی کو کھو چکا ہے",
+          "کھوئی ہوئی شے کی جستجو کر"
+        ]
+      },
+      {
+        "lines": [
+          "تاروں کی فضا ہے بیکرانہ",
+          "تو بھی یہ مقام آرزو کر"
+        ]
+      },
+      {
+        "lines": [
+          "عریاں ہیں ترے چمن کی حوریں",
+          "چاک گل و لالہ کو رفو کر"
+        ]
+      },
+      {
+        "lines": [
+          "بے ذوق نہیں اگرچہ فطرت",
+          "جو اس سے نہ ہو سکا، وہ تو کر!"
+        ]
+      }
+    ],
+    "verification": {
+      "source": "Iqbal Academy Pakistan Unicode HTML",
+      "checkedOn": "2026-08-08",
+      "note": "Promoted from the full-book Academy import for batch generation."
+    }
+  },
+  "annotations": {
+    "verseAnnotations": [
+      {
+        "verseIndex": 0,
+        "explanationUrdu": "اس شعر میں شاعر فطرت (کائنات) کو عقل کے سامنے لانے اور اسے سمجھنے کی ترغیب دے رہا ہے۔ یہ مادی دنیا کی تسخیر کی طرف ایک اشارہ ہو سکتا ہے۔",
+        "englishTranslation": "Bring nature face to face with intellect, and conquer the realm of color and scent.",
+        "difficultWords": [
+          {
+            "term": "فطرت",
+            "meaningUrdu": "قدرت، کائنات"
+          },
+          {
+            "term": "خرد",
+            "meaningUrdu": "عقل، دانش"
+          },
+          {
+            "term": "روبرو",
+            "meaningUrdu": "سامنے"
+          },
+          {
+            "term": "تسخیر",
+            "meaningUrdu": "فتح کرنا، قابو پانا"
+          },
+          {
+            "term": "رنگ و بو",
+            "meaningUrdu": "مادی دنیا، ظاہری کائنات"
+          }
+        ]
+      },
+      {
+        "verseIndex": 1,
+        "explanationUrdu": "شاعر یہاں خودی کے کھو جانے پر افسوس کا اظہار کر رہا ہے اور اسے دوبارہ تلاش کرنے کی تلقین کر رہا ہے۔",
+        "englishTranslation": "You have lost your selfhood; seek the thing that is lost.",
+        "difficultWords": [
+          {
+            "term": "خودی",
+            "meaningUrdu": "ذات، انا، خود شناسی"
+          },
+          {
+            "term": "شے",
+            "meaningUrdu": "چیز"
+          },
+          {
+            "term": "جستجو",
+            "meaningUrdu": "تلاش"
+          }
+        ]
+      },
+      {
+        "verseIndex": 2,
+        "explanationUrdu": "یہاں کائنات کی وسعتوں کی طرف اشارہ ہے اور انسان کو اپنی خواہشات اور ہمت کو بلند کرنے کا مشورہ دیا گیا ہے۔",
+        "englishTranslation": "The space of the stars is boundless; you too should make this a place of desire.",
+        "difficultWords": [
+          {
+            "term": "بیکرانہ",
+            "meaningUrdu": "بے حد، وسیع"
+          },
+          {
+            "term": "مقام آرزو",
+            "meaningUrdu": "خواہش کی جگہ، منزل"
+          }
+        ]
+      },
+      {
+        "verseIndex": 3,
+        "explanationUrdu": "یہ شعر اصلاحِ احوال کی بات کرتا ہے، جہاں چمن کی حالت کو بہتر بنانے اور بکھری ہوئی چیزوں کو جوڑنے کی ترغیب دی گئی ہے۔",
+        "englishTranslation": "The houris of your garden are exposed; mend the tears of the rose and the tulip.",
+        "difficultWords": [
+          {
+            "term": "عریاں",
+            "meaningUrdu": "ننگا، بے پردہ"
+          },
+          {
+            "term": "چاک",
+            "meaningUrdu": "پھاڑ، شگاف"
+          },
+          {
+            "term": "رفو",
+            "meaningUrdu": "سلائی کرنا، مرمت کرنا"
+          }
+        ]
+      },
+      {
+        "verseIndex": 4,
+        "explanationUrdu": "شاعر انسان کو ہمت دلاتا ہے کہ اگر فطرت میں کوئی کمی رہ گئی ہے تو انسان کو اپنی کوشش سے اسے پورا کرنا چاہیے۔",
+        "englishTranslation": "Although nature is not without taste, do what it could not do!",
+        "difficultWords": [
+          {
+            "term": "بے ذوق",
+            "meaningUrdu": "ذوق سے خالی، بے حس"
+          }
+        ]
+      }
+    ],
+    "reflectionQuestion": "How does the poet's call to 'conquer the realm of color and scent' align with the concept of self-discovery?",
+    "takeaway": "The poem emphasizes the active role of the human intellect and selfhood in shaping and perfecting the natural world.",
+    "themes": [
+      "Selfhood (Khudi)",
+      "Intellect (Khirad)",
+      "Action",
+      "Nature"
+    ],
+    "historicalContext": {
+      "period": "Bal-e-Jibril (1935)",
+      "place": "Unknown",
+      "summaryUrdu": "یہ نظم بالِ جبریل کے حصہ دوم میں شامل ہے۔ اس مجموعے کی اشاعت 1935 میں ہوئی تھی۔",
+      "summaryEnglish": "This poem is part of the second section of Bal-e-Jibril, which was published in 1935.",
+      "confidence": "likely",
+      "sourceNote": "Context is derived from the collection-level publication data of Bal-e-Jibril."
+    },
+    "editorialWarnings": [
+      "The interpretation of 'Khudi' as selfhood is a standard Iqbalian reading but remains an interpretation.",
+      "The metaphorical link between 'houris' and 'garden' is subject to varying literary analyses.",
+      "No specific historical event is linked to this poem in the provided metadata."
+    ]
+  }
+}

@@ -1,0 +1,254 @@
+{
+  "schemaVersion": 1,
+  "id": "bal-e-jibril-part02-48-نہ-تخت-و-تاج-میں-نے-لشکر",
+  "status": "draft",
+  "generatedAt": "2026-08-08T13:51:12.970Z",
+  "generator": {
+    "provider": "google-gemini-ai-studio",
+    "model": "gemini-3.1-flash-lite"
+  },
+  "usage": {
+    "source": "generateContent.usageMetadata",
+    "inputTokens": 843,
+    "cachedInputTokens": 0,
+    "outputTokens": 1701,
+    "thinkingTokens": 0,
+    "totalTokens": 2544
+  },
+  "cost": {
+    "currency": "USD",
+    "tier": "paid-standard",
+    "inputUsd": 0.00021075,
+    "uncachedInputUsd": 0.00021075,
+    "cachedInputUsd": 0,
+    "outputUsd": 0.0025515,
+    "totalUsd": 0.00276225,
+    "rates": {
+      "inputPerMillionTokens": 0.25,
+      "cachedInputPerMillionTokens": 0.025,
+      "outputPerMillionTokens": 1.5,
+      "outputIncludesThinking": true
+    },
+    "pricingCheckedOn": "2026-06-25",
+    "pricingSourceUrl": "https://ai.google.dev/gemini-api/docs/pricing"
+  },
+  "source": {
+    "id": "bal-e-jibril-part02-48-نہ-تخت-و-تاج-میں-نے-لشکر",
+    "title": "نہ تخت و تاج میں، نے لشکر و سپاہ میں ہے",
+    "sourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part02/48.htm",
+    "legacySourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part02/48.htm",
+    "sequence": 64,
+    "section": {
+      "key": "part02",
+      "kind": "ghazal",
+      "collection": "بالِ جبریل · حصہ دوم"
+    },
+    "collection": "بالِ جبریل · حصہ دوم",
+    "sourceChecked": true,
+    "importStatus": "reviewed_against_iqbal_academy_html",
+    "reviewNotes": [
+      "Promoted from full-book Academy import for batch generation.",
+      "Generated explanation, translation, context, and word meanings still require editorial review before public use."
+    ],
+    "verses": [
+      {
+        "lines": [
+          "نہ تخت و تاج میں، نے لشکر و سپاہ میں ہے",
+          "جو بات مرد قلندر کی بارگاہ میں ہے"
+        ]
+      },
+      {
+        "lines": [
+          "صنم کدہ ہے جہاں اور مرد حق ہے خلیل",
+          "یہ نکتہ وہ ہے کہ پوشیدہ لاالہ میں ہے"
+        ]
+      },
+      {
+        "lines": [
+          "وہی جہاں ہے ترا جس کو تو کرے پیدا",
+          "یہ سنگ و خشت نہیں، جو تری نگاہ میں ہے"
+        ]
+      },
+      {
+        "lines": [
+          "مہ و ستارہ سے آگے مقام ہے جس کا",
+          "وہ مشت خاک ابھی آوارگان راہ میں ہے"
+        ]
+      },
+      {
+        "lines": [
+          "خبر ملی ہے خدایان بحر و بر سے مجھے",
+          "فرنگ رہ گزر سیل بے پناہ میں ہے"
+        ]
+      },
+      {
+        "lines": [
+          "تلاش اس کی فضاؤں میں کر نصیب اپنا",
+          "جہان تازہ مری آہ صبح گاہ میں ہے"
+        ]
+      },
+      {
+        "lines": [
+          "مرے کدو کو غنیمت سمجھ کہ بادہ ناب",
+          "نہ مدرسے میں ہے باقی نہ خانقاہ میں ہے"
+        ]
+      }
+    ],
+    "verification": {
+      "source": "Iqbal Academy Pakistan Unicode HTML",
+      "checkedOn": "2026-08-08",
+      "note": "Promoted from the full-book Academy import for batch generation."
+    }
+  },
+  "annotations": {
+    "verseAnnotations": [
+      {
+        "verseIndex": 0,
+        "explanationUrdu": "اس شعر میں شاعر کہتا ہے کہ حقیقی عظمت اور وقار مادی طاقت، بادشاہت یا فوج میں نہیں ہے، بلکہ ایک درویش صفت انسان کی صحبت اور اس کے روحانی مقام میں پوشیدہ ہے۔",
+        "englishTranslation": "It is not in the throne and crown, nor in the army and soldiers; it is in the presence of the man of dervish-like spirit.",
+        "difficultWords": [
+          {
+            "term": "تخت و تاج",
+            "meaningUrdu": "بادشاہت"
+          },
+          {
+            "term": "لشکر و سپاہ",
+            "meaningUrdu": "فوج اور سپاہی"
+          },
+          {
+            "term": "مرد قلندر",
+            "meaningUrdu": "درویش صفت انسان"
+          }
+        ]
+      },
+      {
+        "verseIndex": 1,
+        "explanationUrdu": "شاعر دنیا کو بت خانہ قرار دیتا ہے اور مومن کو حضرت ابراہیم علیہ السلام سے تشبیہ دیتا ہے جو بتوں کو توڑنے والے تھے۔ یہ حقیقت توحید کے کلمے میں چھپی ہوئی ہے۔",
+        "englishTranslation": "The world is an idol-house and the man of truth is Khalil (Abraham); this is the point that is hidden in 'La Ilaha' (There is no god but God).",
+        "difficultWords": [
+          {
+            "term": "صنم کدہ",
+            "meaningUrdu": "بت خانہ"
+          },
+          {
+            "term": "مرد حق",
+            "meaningUrdu": "سچا انسان"
+          },
+          {
+            "term": "خلیل",
+            "meaningUrdu": "حضرت ابراہیم علیہ السلام کا لقب"
+          }
+        ]
+      },
+      {
+        "verseIndex": 2,
+        "explanationUrdu": "یہاں انسان کو اپنی دنیا خود تخلیق کرنے کی ترغیب دی گئی ہے۔ حقیقی دنیا وہ نہیں جو مادی پتھروں سے بنی ہے، بلکہ وہ ہے جو انسان کے ارادے اور نظر سے بنتی ہے۔",
+        "englishTranslation": "That world is yours which you create; it is not this stone and brick which is in your sight.",
+        "difficultWords": [
+          {
+            "term": "سنگ و خشت",
+            "meaningUrdu": "پتھر اور اینٹ"
+          },
+          {
+            "term": "نگاہ",
+            "meaningUrdu": "نظر"
+          }
+        ]
+      },
+      {
+        "verseIndex": 3,
+        "explanationUrdu": "انسان کا مقام ستاروں سے بھی بلند ہے، لیکن فی الحال وہ اپنی حقیقت سے ناواقف ہو کر دنیا کی راہوں میں بھٹک رہا ہے۔",
+        "englishTranslation": "He whose station is beyond the moon and stars, that handful of dust is still among the wanderers of the path.",
+        "difficultWords": [
+          {
+            "term": "مہ و ستارہ",
+            "meaningUrdu": "چاند اور ستارے"
+          },
+          {
+            "term": "مشت خاک",
+            "meaningUrdu": "مٹھی بھر مٹی (انسان)"
+          },
+          {
+            "term": "آوارگان راہ",
+            "meaningUrdu": "راستے کے بھٹکے ہوئے"
+          }
+        ]
+      },
+      {
+        "verseIndex": 4,
+        "explanationUrdu": "شاعر کہتا ہے کہ اسے دنیا کے حکمرانوں سے معلوم ہوا ہے کہ مغربی تہذیب اب زوال کے قریب ہے اور ایک بڑے تغیر کے سیلاب میں گھری ہوئی ہے۔",
+        "englishTranslation": "I have received news from the gods of land and sea; the West is in the path of a relentless flood.",
+        "difficultWords": [
+          {
+            "term": "خدایان بحر و بر",
+            "meaningUrdu": "سمندر اور خشکی کے حکمران"
+          },
+          {
+            "term": "فرنگ",
+            "meaningUrdu": "مغربی دنیا"
+          },
+          {
+            "term": "سیل بے پناہ",
+            "meaningUrdu": "نہ رکنے والا سیلاب"
+          }
+        ]
+      },
+      {
+        "verseIndex": 5,
+        "explanationUrdu": "انسان کو اپنی تقدیر خود تلاش کرنی چاہیے۔ شاعر اپنی صبح کی دعاؤں اور آہ میں ایک نئی دنیا کے آثار دیکھ رہا ہے۔",
+        "englishTranslation": "Seek your destiny in its spaces; a new world is in my early morning sigh.",
+        "difficultWords": [
+          {
+            "term": "نصیب",
+            "meaningUrdu": "قسمت"
+          },
+          {
+            "term": "آہ صبح گاہ",
+            "meaningUrdu": "صبح کے وقت کی دعا یا فریاد"
+          }
+        ]
+      },
+      {
+        "verseIndex": 6,
+        "explanationUrdu": "شاعر کہتا ہے کہ اس کے کلام کو غنیمت جانو کیونکہ وہ روحانی فیض جو پہلے مدرسوں یا خانقاہوں میں ملتا تھا، اب وہاں نہیں رہا۔",
+        "englishTranslation": "Consider my cup a blessing, for the pure wine is neither in the school nor in the monastery anymore.",
+        "difficultWords": [
+          {
+            "term": "کدو",
+            "meaningUrdu": "پیالہ"
+          },
+          {
+            "term": "بادہ ناب",
+            "meaningUrdu": "خالص شراب (روحانی فیض)"
+          },
+          {
+            "term": "خانقاہ",
+            "meaningUrdu": "صوفیوں کی عبادت گاہ"
+          }
+        ]
+      }
+    ],
+    "reflectionQuestion": "How does the poet redefine the concept of 'power' and 'success' in this poem compared to conventional societal standards?",
+    "takeaway": "True greatness lies in spiritual depth, individual agency, and the courage to challenge the status quo, rather than in material possessions or institutional authority.",
+    "themes": [
+      "Self-realization",
+      "Spiritual authority",
+      "Critique of Western civilization",
+      "Human potential",
+      "Divine connection"
+    ],
+    "historicalContext": {
+      "period": "1935 (Publication of Bal-e-Jibril)",
+      "place": "Unknown",
+      "summaryUrdu": "یہ نظم علامہ اقبال کی کتاب 'بالِ جبریل' کے دوسرے حصے میں شامل ہے۔ یہ مجموعہ اقبال کے پختہ فکری دور کی عکاسی کرتا ہے۔",
+      "summaryEnglish": "This poem is part of the second section of Allama Iqbal's collection 'Bal-e-Jibril', which reflects his mature philosophical period.",
+      "confidence": "likely",
+      "sourceNote": "Context derived from the collection-level metadata provided in the source."
+    },
+    "editorialWarnings": [
+      "The interpretation of 'Farang' as Western civilization is a common scholarly consensus but remains an interpretation of the poet's intent.",
+      "The term 'Mard-e-Qalandar' is a complex archetype in Iqbal's poetry and should not be reduced to a single definition.",
+      "The historical context is based on the publication date of the collection, not specific archival evidence for this individual poem."
+    ]
+  }
+}

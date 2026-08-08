@@ -1,0 +1,257 @@
+{
+  "schemaVersion": 1,
+  "id": "bal-e-jibril-part02-36-نہ-ہو-طغیان-مشتاقی-تو-میں-رہتا",
+  "status": "draft",
+  "generatedAt": "2026-08-08T13:49:55.332Z",
+  "generator": {
+    "provider": "google-gemini-ai-studio",
+    "model": "gemini-3.1-flash-lite"
+  },
+  "usage": {
+    "source": "generateContent.usageMetadata",
+    "inputTokens": 872,
+    "cachedInputTokens": 0,
+    "outputTokens": 1584,
+    "thinkingTokens": 0,
+    "totalTokens": 2456
+  },
+  "cost": {
+    "currency": "USD",
+    "tier": "paid-standard",
+    "inputUsd": 0.000218,
+    "uncachedInputUsd": 0.000218,
+    "cachedInputUsd": 0,
+    "outputUsd": 0.0023759999999999996,
+    "totalUsd": 0.0025939999999999995,
+    "rates": {
+      "inputPerMillionTokens": 0.25,
+      "cachedInputPerMillionTokens": 0.025,
+      "outputPerMillionTokens": 1.5,
+      "outputIncludesThinking": true
+    },
+    "pricingCheckedOn": "2026-06-25",
+    "pricingSourceUrl": "https://ai.google.dev/gemini-api/docs/pricing"
+  },
+  "source": {
+    "id": "bal-e-jibril-part02-36-نہ-ہو-طغیان-مشتاقی-تو-میں-رہتا",
+    "title": "نہ ہو طغیان مشتاقی تو میں رہتا نہیں باقی",
+    "sourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part02/36.htm",
+    "legacySourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part02/36.htm",
+    "sequence": 52,
+    "section": {
+      "key": "part02",
+      "kind": "ghazal",
+      "collection": "بالِ جبریل · حصہ دوم"
+    },
+    "collection": "بالِ جبریل · حصہ دوم",
+    "sourceChecked": true,
+    "importStatus": "reviewed_against_iqbal_academy_html",
+    "reviewNotes": [
+      "Promoted from full-book Academy import for batch generation.",
+      "Generated explanation, translation, context, and word meanings still require editorial review before public use."
+    ],
+    "verses": [
+      {
+        "lines": [
+          "نہ ہو طغیان مشتاقی تو میں رہتا نہیں باقی",
+          "کہ میری زندگی کیا ہے، یہی طغیان مشتاقی"
+        ]
+      },
+      {
+        "lines": [
+          "مجھے فطرت نوا پر پے بہ پے مجبور کرتی ہے",
+          "ابھی محفل میں ہے شاید کوئی درد آشنا باقی"
+        ]
+      },
+      {
+        "lines": [
+          "وہ آتش آج بھی تیرا نشیمن پھونک سکتی ہے",
+          "طلب صادق نہ ہو تیری تو پھر کیا شکوئہ ساقی!"
+        ]
+      },
+      {
+        "lines": [
+          "نہ کر افرنگ کا اندازہ اس کی تابناکی سے",
+          "کہ بجلی کے چراغوں سے ہے اس جوہر کی براقی"
+        ]
+      },
+      {
+        "lines": [
+          "دلوں میں ولولے آفاق گیری کے نہیں اٹھتے",
+          "نگاہوں میں اگر پیدا نہ ہو انداز آفاقی"
+        ]
+      },
+      {
+        "lines": [
+          "خزاں میں بھی کب آسکتا تھا میں صیاد کی زد میں",
+          "مری غماز تھی شاخ نشیمن کی کم اوراقی"
+        ]
+      },
+      {
+        "lines": [
+          "الٹ جائیں گی تدبیریں، بدل جائیں گی تقدیریں",
+          "حقیقت ہے، نہیں میرے تخیل کی یہ خلاقی"
+        ]
+      }
+    ],
+    "verification": {
+      "source": "Iqbal Academy Pakistan Unicode HTML",
+      "checkedOn": "2026-08-08",
+      "note": "Promoted from the full-book Academy import for batch generation."
+    }
+  },
+  "annotations": {
+    "verseAnnotations": [
+      {
+        "verseIndex": 0,
+        "explanationUrdu": "شاعر کہتا ہے کہ میری زندگی کا دارومدار شوق کی شدت پر ہے۔ اگر یہ جوش اور تڑپ ختم ہو جائے تو میری ہستی بھی مٹ جائے گی۔",
+        "englishTranslation": "If there were no flood of longing, I would not remain; for what is my life, but this very flood of longing.",
+        "difficultWords": [
+          {
+            "term": "طغیان",
+            "meaningUrdu": "سیلاب، حد سے بڑھ جانا"
+          },
+          {
+            "term": "مشتاقی",
+            "meaningUrdu": "شوق، تڑپ"
+          }
+        ]
+      },
+      {
+        "verseIndex": 1,
+        "explanationUrdu": "فطرت مجھے مسلسل نغمہ سرائی پر مجبور کرتی ہے، شاید اس لیے کہ محفل میں ابھی کوئی ایسا شخص موجود ہے جو میرے درد کو سمجھ سکتا ہے۔",
+        "englishTranslation": "Nature compels me repeatedly to sing; perhaps there is still someone in the gathering who is familiar with pain.",
+        "difficultWords": [
+          {
+            "term": "فطرت نوا",
+            "meaningUrdu": "فطرت کا گیت گانا"
+          },
+          {
+            "term": "پے بہ پے",
+            "meaningUrdu": "لگاتار، مسلسل"
+          },
+          {
+            "term": "درد آشنا",
+            "meaningUrdu": "درد کو سمجھنے والا"
+          }
+        ]
+      },
+      {
+        "verseIndex": 2,
+        "explanationUrdu": "وہ عشق کی آگ آج بھی تمہارے گھر کو جلا سکتی ہے، لیکن اگر تمہاری طلب سچی نہیں ہے تو پھر ساقی سے شکایت کرنا بے معنی ہے۔",
+        "englishTranslation": "That fire can still burn your nest today; if your desire is not sincere, then why complain of the cup-bearer?",
+        "difficultWords": [
+          {
+            "term": "آتش",
+            "meaningUrdu": "آگ"
+          },
+          {
+            "term": "نشیمن",
+            "meaningUrdu": "گھر، گھونسلا"
+          },
+          {
+            "term": "طلب صادق",
+            "meaningUrdu": "سچی خواہش"
+          }
+        ]
+      },
+      {
+        "verseIndex": 3,
+        "explanationUrdu": "مغربی تہذیب کی ظاہری چمک دمک سے دھوکا نہ کھاؤ، یہ روشنی صرف مصنوعی بجلی کے چراغوں کی مرہونِ منت ہے۔",
+        "englishTranslation": "Do not judge the West by its brilliance; for the brightness of this essence is merely from electric lamps.",
+        "difficultWords": [
+          {
+            "term": "افرنگ",
+            "meaningUrdu": "مغربی دنیا"
+          },
+          {
+            "term": "تابناکی",
+            "meaningUrdu": "چمک"
+          },
+          {
+            "term": "براقی",
+            "meaningUrdu": "چمک دمک"
+          }
+        ]
+      },
+      {
+        "verseIndex": 4,
+        "explanationUrdu": "جب تک انسان کی نظر میں وسعت اور آفاقی انداز پیدا نہ ہو، تب تک دلوں میں دنیا کو بدلنے کے ولولے پیدا نہیں ہو سکتے۔",
+        "englishTranslation": "Passions for conquering the horizons do not rise in hearts, if the style of the horizons is not born in the eyes.",
+        "difficultWords": [
+          {
+            "term": "ولولے",
+            "meaningUrdu": "جوش، جذبات"
+          },
+          {
+            "term": "آفاق گیری",
+            "meaningUrdu": "دنیا پر چھا جانا"
+          },
+          {
+            "term": "آفاقی",
+            "meaningUrdu": "عالمی، وسعت والا"
+          }
+        ]
+      },
+      {
+        "verseIndex": 5,
+          "explanationUrdu": "شاعر کہتا ہے کہ خزاں میں بھی شکاری آسانی سے اسے نہ پا سکتا، مگر گھونسلے کی شاخ پر پتوں کی کمی نے اس کا ٹھکانا ظاہر کر دیا اور وہ شکاری کی زد میں آ گیا۔",
+        "englishTranslation": "How could I have come within the hunter's reach even in autumn? The sparseness of my nest's branch was my informant.",
+        "difficultWords": [
+          {
+            "term": "صیاد",
+            "meaningUrdu": "شکاری"
+          },
+          {
+            "term": "غماز",
+            "meaningUrdu": "نشاندہی کرنے والا"
+          },
+          {
+            "term": "کم اوراقی",
+            "meaningUrdu": "پتوں کا کم ہونا"
+          }
+        ]
+      },
+      {
+        "verseIndex": 6,
+        "explanationUrdu": "یہ کوئی محض تخیل نہیں بلکہ حقیقت ہے کہ انسان کے ارادے بدلنے سے تدبیریں اور تقدیریں بھی بدل جاتی ہیں۔",
+        "englishTranslation": "Plans will be overturned, destinies will change; this is reality, not the creativity of my imagination.",
+        "difficultWords": [
+          {
+            "term": "تدبیریں",
+            "meaningUrdu": "کوششیں، منصوبے"
+          },
+          {
+            "term": "تخیل",
+            "meaningUrdu": "سوچ، تصور"
+          },
+          {
+            "term": "خلاقی",
+            "meaningUrdu": "تخلیق کرنے کی صلاحیت"
+          }
+        ]
+      }
+    ],
+    "reflectionQuestion": "How does the poet differentiate between superficial brilliance and the inner fire of sincere longing?",
+    "takeaway": "The poem emphasizes that true life is defined by the intensity of one's longing and that genuine change requires a shift in perspective rather than reliance on external appearances.",
+    "themes": [
+      "Longing",
+      "Sincerity",
+      "Critique of Western Materialism",
+      "Human Agency",
+      "Spiritual Vision"
+    ],
+    "historicalContext": {
+      "period": "Unknown",
+      "place": "Unknown",
+      "summaryUrdu": "یہ کلام بالِ جبریل کے حصہ دوم میں شامل ہے۔",
+      "summaryEnglish": "This poem is included in the second part of the collection Bal-e-Jibril.",
+      "confidence": "likely",
+      "sourceNote": "The context is derived from the collection-level metadata provided."
+    },
+    "editorialWarnings": [
+      "The explanation of 'kam-auraqi' as a protective factor is a metaphorical reading and may be interpreted differently by other scholars.",
+      "The historical context is limited to the collection publication and does not provide specific dates or locations for the composition of this poem."
+    ]
+  }
+}

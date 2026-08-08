@@ -1,0 +1,211 @@
+{
+  "schemaVersion": 1,
+  "id": "bal-e-jibril-part02-47-یوں-ہاتھ-نہیں-آتا-وہ-گوہر-یک",
+  "status": "draft",
+  "generatedAt": "2026-08-08T13:51:00.853Z",
+  "generator": {
+    "provider": "google-gemini-ai-studio",
+    "model": "gemini-3.1-flash-lite"
+  },
+  "usage": {
+    "source": "generateContent.usageMetadata",
+    "inputTokens": 814,
+    "cachedInputTokens": 0,
+    "outputTokens": 1326,
+    "thinkingTokens": 0,
+    "totalTokens": 2140
+  },
+  "cost": {
+    "currency": "USD",
+    "tier": "paid-standard",
+    "inputUsd": 0.0002035,
+    "uncachedInputUsd": 0.0002035,
+    "cachedInputUsd": 0,
+    "outputUsd": 0.001989,
+    "totalUsd": 0.0021925,
+    "rates": {
+      "inputPerMillionTokens": 0.25,
+      "cachedInputPerMillionTokens": 0.025,
+      "outputPerMillionTokens": 1.5,
+      "outputIncludesThinking": true
+    },
+    "pricingCheckedOn": "2026-06-25",
+    "pricingSourceUrl": "https://ai.google.dev/gemini-api/docs/pricing"
+  },
+  "source": {
+    "id": "bal-e-jibril-part02-47-یوں-ہاتھ-نہیں-آتا-وہ-گوہر-یک",
+    "title": "یوں ہاتھ نہیں آتا وہ گوہر یک دانہ",
+    "sourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part02/47.htm",
+    "legacySourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part02/47.htm",
+    "sequence": 63,
+    "section": {
+      "key": "part02",
+      "kind": "ghazal",
+      "collection": "بالِ جبریل · حصہ دوم"
+    },
+    "collection": "بالِ جبریل · حصہ دوم",
+    "sourceChecked": true,
+    "importStatus": "reviewed_against_iqbal_academy_html",
+    "reviewNotes": [
+      "Promoted from full-book Academy import for batch generation.",
+      "Generated explanation, translation, context, and word meanings still require editorial review before public use."
+    ],
+    "verses": [
+      {
+        "lines": [
+          "یوں ہاتھ نہیں آتا وہ گوہر یک دانہ",
+          "یک رنگی و آزادی اے ہمت مردانہ!"
+        ]
+      },
+      {
+        "lines": [
+          "یا سنجر و طغرل کا آئین جہاں گیری",
+          "یا مرد قلندر کے انداز ملوکانہ!"
+        ]
+      },
+      {
+        "lines": [
+          "یا حیرت فارابی یا تاب و تب رومی",
+          "یا فکر حکیمانہ یا جذب کلیمانہ!"
+        ]
+      },
+      {
+        "lines": [
+          "یا عقل کی روباہی یا عشق ید اللہی",
+          "یا حیلہ افرنگی یا حملہ ترکانہ!"
+        ]
+      },
+      {
+        "lines": [
+          "یا شرع مسلمانی یا دیر کی دربانی",
+          "یا نعرہ مستانہ، کعبہ ہو کہ بت خانہ!"
+        ]
+      },
+      {
+        "lines": [
+            "میری میں، فقیری میں، شاہی میں، غلامی میں",
+          "کچھ کام نہیں بنتا بے جرأت رندانہ"
+        ]
+      }
+    ],
+    "verification": {
+      "source": "Iqbal Academy Pakistan Unicode HTML",
+      "checkedOn": "2026-08-08",
+      "note": "Promoted from the full-book Academy import for batch generation."
+    }
+  },
+  "annotations": {
+    "verseAnnotations": [
+      {
+        "verseIndex": 0,
+        "explanationUrdu": "شاعر کہتا ہے کہ وہ قیمتی موتی (حقیقت یا مقصد) آسانی سے حاصل نہیں ہوتا۔ اس کے لیے یک رنگی یعنی اخلاص اور آزادی جیسی مردانہ ہمت کی ضرورت ہے۔",
+        "englishTranslation": "That unique pearl does not come to hand so easily; it requires singleness of purpose and freedom, O manly courage!",
+        "difficultWords": [
+          {
+            "term": "گوہر یک دانہ",
+            "meaningUrdu": "اکلوتا موتی"
+          },
+          {
+            "term": "یک رنگی",
+            "meaningUrdu": "اخلاص، یکسوئی"
+          }
+        ]
+      },
+      {
+        "verseIndex": 1,
+        "explanationUrdu": "یہاں دنیا داری کے دو مختلف انداز کا موازنہ ہے۔ ایک طرف سلاطین کا جہاں گیرانہ نظام ہے اور دوسری طرف درویش کا بے نیازانہ انداز ہے۔",
+        "englishTranslation": "Either the world-conquering code of Sanjar and Tughral, or the kingly style of the Qalandar (dervish).",
+        "difficultWords": [
+          {
+            "term": "آئین جہاں گیری",
+            "meaningUrdu": "دنیا فتح کرنے کا قانون"
+          },
+          {
+            "term": "مرد قلندر",
+            "meaningUrdu": "بے نیاز درویش"
+          }
+        ]
+      },
+      {
+        "verseIndex": 2,
+        "explanationUrdu": "شاعر فلسفیانہ گہرائی اور روحانی جوش کے درمیان فرق کو بیان کر رہا ہے۔ فارابی کی حیرت اور رومی کے سوز و گداز کا ذکر ہے۔",
+        "englishTranslation": "Either the wonder of Farabi or the heat and fervor of Rumi; either philosophical thought or the passion of Moses.",
+        "difficultWords": [
+          {
+            "term": "حیرت",
+            "meaningUrdu": "تعجب، غور و فکر"
+          },
+          {
+            "term": "جذب کلیمانہ",
+            "meaningUrdu": "حضرت موسیٰ جیسا روحانی جوش"
+          }
+        ]
+      },
+      {
+        "verseIndex": 3,
+        "explanationUrdu": "یہاں عقل کی مکاری اور عشق کی طاقت کا موازنہ ہے۔ افرنگی حیلوں کے مقابلے میں ترکانہ حملے کی جرات کا ذکر ہے۔",
+        "englishTranslation": "Either the fox-like cunning of intellect or the God-given power of love; either Western trickery or the Turkish-like assault.",
+        "difficultWords": [
+          {
+            "term": "روباہی",
+            "meaningUrdu": "لومڑی جیسی مکاری"
+          },
+          {
+            "term": "ید اللہی",
+            "meaningUrdu": "اللہ کا ہاتھ (طاقت)"
+          }
+        ]
+      },
+      {
+        "verseIndex": 4,
+        "explanationUrdu": "شاعر کہتا ہے کہ چاہے مسلمانی کا راستہ ہو یا بت خانے کی دربانی، اصل چیز وہ مستانہ نعرہ ہے جو انسان کو ہر قید سے آزاد کر دے۔",
+        "englishTranslation": "Either the Sharia of Islam or the guardianship of the temple; either the ecstatic cry, whether it be the Kaaba or the idol-house.",
+        "difficultWords": [
+          {
+            "term": "دیر",
+            "meaningUrdu": "بت خانہ"
+          },
+          {
+            "term": "مستانہ",
+            "meaningUrdu": "بے خودی والا"
+          }
+        ]
+      },
+      {
+        "verseIndex": 5,
+          "explanationUrdu": "شاعر کہتا ہے کہ ملکیت کے احساس، فقیری، شاہی یا غلامی—ہر حالت میں بے باک اور آزاد منش جرأت کے بغیر کوئی حقیقی کام انجام نہیں پاتا۔",
+          "englishTranslation": "In possessiveness, in poverty, in kingship, or in slavery, nothing is accomplished without the courage of a free spirit.",
+        "difficultWords": [
+          {
+            "term": "فقیری",
+            "meaningUrdu": "درویشی"
+          },
+          {
+            "term": "جرأت رندانہ",
+            "meaningUrdu": "بے باک ہمت"
+          }
+        ]
+      }
+    ],
+    "reflectionQuestion": "How does the poet balance the tension between intellectual pursuit and spiritual passion in this poem?",
+    "takeaway": "The poem emphasizes that achieving high ideals requires a bold, unyielding spirit, regardless of the path one chooses.",
+    "themes": [
+      "Courage",
+      "Spirituality vs Intellect",
+      "Freedom",
+      "Duality of Life"
+    ],
+    "historicalContext": {
+      "period": "Bal-e-Jibril (1935)",
+      "place": "Unknown",
+      "summaryUrdu": "یہ نظم بالِ جبریل کے دوسرے حصے میں شامل ہے۔ یہ مجموعہ علامہ اقبال کی پختہ فکری دور کی عکاسی کرتا ہے۔",
+      "summaryEnglish": "This poem is part of the second section of Bal-e-Jibril, which reflects the mature philosophical period of Allama Iqbal's work.",
+      "confidence": "likely",
+      "sourceNote": "The poem is verified as part of the Bal-e-Jibril collection via Iqbal Academy Pakistan."
+    },
+    "editorialWarnings": [
+      "The interpretation of historical figures like Sanjar and Tughral is based on their traditional association with power, which may be subject to further literary analysis.",
+      "The term 'Rindana' carries multiple layers of Sufi connotation that cannot be fully captured in a single lexical definition."
+    ]
+  }
+}

@@ -1,0 +1,237 @@
+{
+  "schemaVersion": 1,
+  "id": "bal-e-jibril-part02-45-رہا-نہ-حلقہ-صوفی-میں-سوز-مشتاقی",
+  "status": "draft",
+  "generatedAt": "2026-08-08T13:50:45.769Z",
+  "generator": {
+    "provider": "google-gemini-ai-studio",
+    "model": "gemini-3.1-flash-lite"
+  },
+  "usage": {
+    "source": "generateContent.usageMetadata",
+    "inputTokens": 847,
+    "cachedInputTokens": 0,
+    "outputTokens": 1498,
+    "thinkingTokens": 0,
+    "totalTokens": 2345
+  },
+  "cost": {
+    "currency": "USD",
+    "tier": "paid-standard",
+    "inputUsd": 0.00021175,
+    "uncachedInputUsd": 0.00021175,
+    "cachedInputUsd": 0,
+    "outputUsd": 0.002247,
+    "totalUsd": 0.00245875,
+    "rates": {
+      "inputPerMillionTokens": 0.25,
+      "cachedInputPerMillionTokens": 0.025,
+      "outputPerMillionTokens": 1.5,
+      "outputIncludesThinking": true
+    },
+    "pricingCheckedOn": "2026-06-25",
+    "pricingSourceUrl": "https://ai.google.dev/gemini-api/docs/pricing"
+  },
+  "source": {
+    "id": "bal-e-jibril-part02-45-رہا-نہ-حلقہ-صوفی-میں-سوز-مشتاقی",
+    "title": "رہا نہ حلقہ صوفی میں سوز مشتاقی",
+    "sourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part02/45.htm",
+    "legacySourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part02/45.htm",
+    "sequence": 61,
+    "section": {
+      "key": "part02",
+      "kind": "ghazal",
+      "collection": "بالِ جبریل · حصہ دوم"
+    },
+    "collection": "بالِ جبریل · حصہ دوم",
+    "sourceChecked": true,
+    "importStatus": "reviewed_against_iqbal_academy_html",
+    "reviewNotes": [
+      "Promoted from full-book Academy import for batch generation.",
+      "Generated explanation, translation, context, and word meanings still require editorial review before public use."
+    ],
+    "verses": [
+      {
+        "lines": [
+          "رہا نہ حلقہ صوفی میں سوز مشتاقی",
+          "فسانہ ہائے کرامات رہ گئے باقی"
+        ]
+      },
+      {
+        "lines": [
+          "خراب کوشک سلطان و خانقاہ فقیر",
+          "فغاں کہ تخت و مصلی کمال رزاقی"
+        ]
+      },
+      {
+        "lines": [
+          "کرے گی داور محشر کو شرمسار اک روز",
+          "کتاب صوفی و ملا کی سادہ اوراقی"
+        ]
+      },
+      {
+        "lines": [
+          "نہ چینی و عربی وہ، نہ رومی و شامی",
+          "سما سکا نہ دو عالم میں مرد آفاقی"
+        ]
+      },
+      {
+        "lines": [
+          "مے شبانہ کی مستی تو ہو چکی، لیکن",
+          "کھٹک رہا ہے دلوں میں کرشمہ ساقی"
+        ]
+      },
+      {
+        "lines": [
+          "چمن میں تلخ نوائی مری گوارا کر",
+          "کہ زہر بھی کبھی کرتا ہے کار تریاقی"
+        ]
+      },
+      {
+        "lines": [
+          "عزیز تر ہے متاع امیر و سلطاں سے",
+          "وہ شعر جس میں ہو بجلی کا سوز و براقی"
+        ]
+      }
+    ],
+    "verification": {
+      "source": "Iqbal Academy Pakistan Unicode HTML",
+      "checkedOn": "2026-08-08",
+      "note": "Promoted from the full-book Academy import for batch generation."
+    }
+  },
+  "annotations": {
+    "verseAnnotations": [
+      {
+        "verseIndex": 0,
+        "explanationUrdu": "شاعر کہتا ہے کہ صوفیوں کی محفلوں میں اب وہ تڑپ اور عشق کی آگ باقی نہیں رہی، صرف کرامات کے قصے کہانیاں رہ گئے ہیں۔",
+        "englishTranslation": "The fervor of longing no longer remains in the Sufi circle; only tales of miracles are left behind.",
+        "difficultWords": [
+          {
+            "term": "حلقہ",
+            "meaningUrdu": "گروہ یا محفل"
+          },
+          {
+            "term": "سوز مشتاقی",
+            "meaningUrdu": "تڑپ یا عشق کی آگ"
+          },
+          {
+            "term": "فسانہ ہائے کرامات",
+            "meaningUrdu": "کرشموں کی کہانیاں"
+          }
+        ]
+      },
+      {
+        "verseIndex": 1,
+        "explanationUrdu": "شاعر سلطان کے محل اور فقیر کی خانقاہ دونوں کی تباہی پر افسوس کا اظہار کرتا ہے اور کہتا ہے کہ یہ دونوں جگہ اب رزق کے حصول کا ذریعہ بن گئی ہیں۔",
+        "englishTranslation": "The Sultan's palace and the dervish's monastery are in ruins; alas, the throne and the prayer mat have become means of livelihood.",
+        "difficultWords": [
+          {
+            "term": "کوشک",
+            "meaningUrdu": "محل"
+          },
+          {
+            "term": "فغاں",
+            "meaningUrdu": "افسوس یا فریاد"
+          },
+          {
+            "term": "مصلی",
+            "meaningUrdu": "جائے نماز"
+          }
+        ]
+      },
+      {
+        "verseIndex": 2,
+        "explanationUrdu": "یہاں صوفی اور ملا کی کتابوں کی بے معنویت کی طرف اشارہ ہے، جو قیامت کے دن خدا کے سامنے شرمندگی کا باعث بنیں گی۔",
+        "englishTranslation": "The books of the Sufi and the Mullah, with their blank pages, will one day put the Judge of the Day of Judgment to shame.",
+        "difficultWords": [
+          {
+            "term": "داور محشر",
+            "meaningUrdu": "قیامت کا منصف"
+          },
+          {
+            "term": "سادہ اوراقی",
+            "meaningUrdu": "خالی صفحات"
+          }
+        ]
+      },
+      {
+        "verseIndex": 3,
+        "explanationUrdu": "مردِ آفاقی کی تعریف کی گئی ہے کہ وہ کسی خاص جغرافیائی حدود یا قومیت کا پابند نہیں ہوتا، اس کی وسعتِ نظری دو عالم میں نہیں سما سکتی۔",
+        "englishTranslation": "Neither Chinese nor Arab, nor Rumi nor Syrian; the man of universal vision could not be contained within the two worlds.",
+        "difficultWords": [
+          {
+            "term": "مرد آفاقی",
+            "meaningUrdu": "عالمی انسان"
+          }
+        ]
+      },
+      {
+        "verseIndex": 4,
+        "explanationUrdu": "رات کی شراب کا نشہ تو اتر گیا ہے، لیکن ساقی کے کرشمے کی یاد اب بھی دلوں میں کھٹک رہی ہے۔",
+        "englishTranslation": "The intoxication of the night's wine has passed, but the miracle of the cupbearer still pricks the hearts.",
+        "difficultWords": [
+          {
+            "term": "مے شبانہ",
+            "meaningUrdu": "رات کی شراب"
+          },
+          {
+            "term": "کرشمہ",
+            "meaningUrdu": "جادو یا اثر"
+          }
+        ]
+      },
+      {
+        "verseIndex": 5,
+        "explanationUrdu": "شاعر اپنی تلخ باتوں کو برداشت کرنے کا مشورہ دیتا ہے، کیونکہ کبھی کبھی زہر بھی تریاق کا کام کر جاتا ہے۔",
+        "englishTranslation": "Endure my bitter speech in the garden, for sometimes poison also acts as an antidote.",
+        "difficultWords": [
+          {
+            "term": "تلخ نوائی",
+            "meaningUrdu": "کڑوی باتیں"
+          },
+          {
+            "term": "تریاقی",
+            "meaningUrdu": "زہر کا توڑ"
+          }
+        ]
+      },
+      {
+        "verseIndex": 6,
+        "explanationUrdu": "وہ شعر جس میں بجلی جیسی تیزی اور سوز ہو، وہ امیروں اور بادشاہوں کی دولت سے زیادہ قیمتی ہے۔",
+        "englishTranslation": "More precious than the wealth of kings and sultans is that poem which contains the fire and lightning of inspiration.",
+        "difficultWords": [
+          {
+            "term": "متاع",
+            "meaningUrdu": "دولت یا سرمایہ"
+          },
+          {
+            "term": "براقی",
+            "meaningUrdu": "بجلی جیسی چمک"
+          }
+        ]
+      }
+    ],
+    "reflectionQuestion": "How does the poet contrast the external symbols of religion (throne, prayer mat, books) with the internal state of spiritual longing?",
+    "takeaway": "The poem emphasizes that true spiritual vitality lies in inner fervor and universal vision rather than in institutionalized religion or material wealth.",
+    "themes": [
+      "Spiritual decay",
+      "Critique of institutional religion",
+      "Universalism",
+      "The power of poetry"
+    ],
+    "historicalContext": {
+      "period": "Bal-e-Jibril (1935)",
+      "place": "Unknown",
+      "summaryUrdu": "یہ نظم بالِ جبریل کے دوسرے حصے میں شامل ہے۔ اس مجموعے کی اشاعت 1935 میں ہوئی۔",
+      "summaryEnglish": "This poem is part of the second section of Bal-e-Jibril, which was published in 1935.",
+      "confidence": "likely",
+      "sourceNote": "Context derived from the collection publication details provided in the source metadata."
+    },
+    "editorialWarnings": [
+      "The interpretation of 'Mullah' and 'Sufi' as institutional critiques is a common literary reading but remains an interpretation.",
+      "The term 'Mard-e-Afaqi' is highly philosophical and its exact definition varies among Iqbal scholars.",
+      "The historical context is limited to the publication date of the collection; no specific date or location for this poem's composition is provided in the source."
+    ]
+  }
+}

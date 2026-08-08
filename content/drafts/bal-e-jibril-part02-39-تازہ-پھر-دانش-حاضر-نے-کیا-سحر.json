@@ -1,0 +1,199 @@
+{
+  "schemaVersion": 1,
+  "id": "bal-e-jibril-part02-39-تازہ-پھر-دانش-حاضر-نے-کیا-سحر",
+  "status": "draft",
+  "generatedAt": "2026-08-08T13:50:14.965Z",
+  "generator": {
+    "provider": "google-gemini-ai-studio",
+    "model": "gemini-3.1-flash-lite"
+  },
+  "usage": {
+    "source": "generateContent.usageMetadata",
+    "inputTokens": 790,
+    "cachedInputTokens": 0,
+    "outputTokens": 1292,
+    "thinkingTokens": 0,
+    "totalTokens": 2082
+  },
+  "cost": {
+    "currency": "USD",
+    "tier": "paid-standard",
+    "inputUsd": 0.0001975,
+    "uncachedInputUsd": 0.0001975,
+    "cachedInputUsd": 0,
+    "outputUsd": 0.001938,
+    "totalUsd": 0.0021355000000000002,
+    "rates": {
+      "inputPerMillionTokens": 0.25,
+      "cachedInputPerMillionTokens": 0.025,
+      "outputPerMillionTokens": 1.5,
+      "outputIncludesThinking": true
+    },
+    "pricingCheckedOn": "2026-06-25",
+    "pricingSourceUrl": "https://ai.google.dev/gemini-api/docs/pricing"
+  },
+  "source": {
+    "id": "bal-e-jibril-part02-39-تازہ-پھر-دانش-حاضر-نے-کیا-سحر",
+    "title": "تازہ پھر دانش حاضر نے کیا سحر قدیم",
+    "sourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part02/39.htm",
+    "legacySourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part02/39.htm",
+    "sequence": 55,
+    "section": {
+      "key": "part02",
+      "kind": "ghazal",
+      "collection": "بالِ جبریل · حصہ دوم"
+    },
+    "collection": "بالِ جبریل · حصہ دوم",
+    "sourceChecked": true,
+    "importStatus": "reviewed_against_iqbal_academy_html",
+    "reviewNotes": [
+      "Promoted from full-book Academy import for batch generation.",
+      "Generated explanation, translation, context, and word meanings still require editorial review before public use."
+    ],
+    "verses": [
+      {
+        "lines": [
+          "تازہ پھر دانش حاضر نے کیا سحر قدیم",
+          "گزر اس عہد میں ممکن نہیں بے چوب کلیم"
+        ]
+      },
+      {
+        "lines": [
+          "عقل عیار ہے، سو بھیس بنا لیتی ہے",
+          "عشق بے چارہ نہ ملا ہے نہ زاہد نہ حکیم!"
+        ]
+      },
+      {
+        "lines": [
+          "عیش منزل ہے غریبان محبت پہ حرام",
+          "سب مسافر ہیں، بظاہر نظر آتے ہیں مقیم"
+        ]
+      },
+      {
+        "lines": [
+          "ہے گراں سیر غم راحلہ و زاد سے تو",
+          "کوہ و دریا سے گزر سکتے ہیں مانند نسیم"
+        ]
+      },
+      {
+        "lines": [
+          "مرد درویش کا سرمایہ ہے آزادی و مرگ",
+          "ہے کسی اور کی خاطر یہ نصاب زر و سیم"
+        ]
+      }
+    ],
+    "verification": {
+      "source": "Iqbal Academy Pakistan Unicode HTML",
+      "checkedOn": "2026-08-08",
+      "note": "Promoted from the full-book Academy import for batch generation."
+    }
+  },
+  "annotations": {
+    "verseAnnotations": [
+      {
+        "verseIndex": 0,
+        "explanationUrdu": "شاعر کہتا ہے کہ موجودہ دور کی مادی عقل نے پرانے جادو کو دوبارہ زندہ کر دیا ہے۔ اس دور میں کامیابی کے لیے حضرت موسیٰ علیہ السلام کے عصا (چوبِ کلیم) جیسی روحانی طاقت کی ضرورت ہے، ورنہ اس مادی سحر سے بچنا ممکن نہیں۔",
+        "englishTranslation": "The modern intellect has once again revived the ancient magic; in this age, it is not possible to pass without the staff of Moses.",
+        "difficultWords": [
+          {
+            "term": "دانش حاضر",
+            "meaningUrdu": "موجودہ دور کی عقل"
+          },
+          {
+            "term": "سحر قدیم",
+            "meaningUrdu": "پرانا جادو"
+          },
+          {
+            "term": "چوب کلیم",
+            "meaningUrdu": "حضرت موسیٰ علیہ السلام کا عصا"
+          }
+        ]
+      },
+      {
+        "verseIndex": 1,
+        "explanationUrdu": "یہاں عقل کی مکاری کا ذکر ہے کہ وہ ہر روپ دھار سکتی ہے، جبکہ عشق اپنی فطرت میں سادہ اور بے ریا ہے، وہ نہ تو ملا، نہ زاہد اور نہ ہی حکیم کے روپ میں قید ہو سکتا ہے۔",
+        "englishTranslation": "Intellect is cunning, it assumes a hundred disguises; poor Love is neither a priest, nor an ascetic, nor a philosopher.",
+        "difficultWords": [
+          {
+            "term": "عیار",
+            "meaningUrdu": "مکار، چالاک"
+          },
+          {
+            "term": "بھیس",
+            "meaningUrdu": "روپ، لباس"
+          }
+        ]
+      },
+      {
+        "verseIndex": 2,
+        "explanationUrdu": "محبت کرنے والوں کے لیے دنیا میں کہیں ٹھہرنا یا سکون پانا ممکن نہیں۔ بظاہر لوگ یہاں مقیم نظر آتے ہیں لیکن حقیقت میں سب مسافر ہیں اور دنیا عارضی ہے۔",
+        "englishTranslation": "Comfort of a destination is forbidden for the poor in love; all are travelers, though they appear to be residents.",
+        "difficultWords": [
+          {
+            "term": "عیش منزل",
+            "meaningUrdu": "منزل کا آرام"
+          },
+          {
+            "term": "مقیم",
+            "meaningUrdu": "رہنے والا"
+          }
+        ]
+      },
+      {
+        "verseIndex": 3,
+        "explanationUrdu": "شاعر کہتا ہے کہ اگر انسان غم کے بوجھ اور دنیاوی ساز و سامان سے آزاد ہو جائے تو وہ ہوا کی طرح پہاڑوں اور دریاؤں کو بھی عبور کر سکتا ہے۔",
+        "englishTranslation": "If you are burdened by the sorrow of travel and provisions, you are slow-moving; otherwise, one can pass through mountains and rivers like the breeze.",
+        "difficultWords": [
+          {
+            "term": "گراں سیر",
+            "meaningUrdu": "دھیمی رفتار والا"
+          },
+          {
+            "term": "راحلہ",
+            "meaningUrdu": "سواری کا اونٹ"
+          },
+          {
+            "term": "زاد",
+            "meaningUrdu": "سفر کا سامان"
+          }
+        ]
+      },
+      {
+        "verseIndex": 4,
+        "explanationUrdu": "درویش کی اصل دولت آزادی اور موت کا خوف نہ ہونا ہے۔ دنیاوی دولت (سونا چاندی) درویش کے لیے نہیں بلکہ کسی اور کے لیے ہے۔",
+        "englishTranslation": "The capital of the dervish is freedom and death; this curriculum of gold and silver is for someone else.",
+        "difficultWords": [
+          {
+            "term": "سرمایہ",
+            "meaningUrdu": "دولت، پونجی"
+          },
+          {
+            "term": "زر و سیم",
+            "meaningUrdu": "سونا اور چاندی"
+          }
+        ]
+      }
+    ],
+    "reflectionQuestion": "How does the poet contrast the nature of 'Intellect' (Danish) with the nature of 'Love' (Ishq) in the context of modern challenges?",
+    "takeaway": "The poem emphasizes that true spiritual progress requires detachment from material burdens and a rejection of the deceptive nature of modern intellect in favor of the sincerity of love.",
+    "themes": [
+      "Modernity vs Spirituality",
+      "The nature of Intellect",
+      "Detachment",
+      "Dervishhood"
+    ],
+    "historicalContext": {
+      "period": "Bal-e-Jibril (1935)",
+      "place": "Unknown",
+      "summaryUrdu": "یہ نظم علامہ اقبال کی کتاب 'بالِ جبریل' کے دوسرے حصے میں شامل ہے۔ یہ مجموعہ 1935 میں شائع ہوا۔",
+      "summaryEnglish": "This poem is included in the second part of Allama Iqbal's collection 'Bal-e-Jibril', which was published in 1935.",
+      "confidence": "likely",
+      "sourceNote": "Context derived from the collection publication details provided in the metadata."
+    },
+    "editorialWarnings": [
+      "The interpretation of 'Chob-e-Kaleem' as a metaphor for spiritual strength is a common literary reading but remains an interpretation.",
+      "The distinction between 'Intellect' and 'Love' is based on Iqbal's broader philosophical framework and may not be exhaustive.",
+      "Historical context regarding the specific date and place of composition is not explicitly provided in the source metadata."
+    ]
+  }
+}

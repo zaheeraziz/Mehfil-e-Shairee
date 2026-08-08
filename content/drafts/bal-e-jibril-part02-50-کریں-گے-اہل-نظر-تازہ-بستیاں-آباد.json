@@ -1,0 +1,249 @@
+{
+  "schemaVersion": 1,
+  "id": "bal-e-jibril-part02-50-کریں-گے-اہل-نظر-تازہ-بستیاں-آباد",
+  "status": "draft",
+  "generatedAt": "2026-08-08T13:51:26.900Z",
+  "generator": {
+    "provider": "google-gemini-ai-studio",
+    "model": "gemini-3.1-flash-lite"
+  },
+  "usage": {
+    "source": "generateContent.usageMetadata",
+    "inputTokens": 848,
+    "cachedInputTokens": 0,
+    "outputTokens": 1605,
+    "thinkingTokens": 0,
+    "totalTokens": 2453
+  },
+  "cost": {
+    "currency": "USD",
+    "tier": "paid-standard",
+    "inputUsd": 0.000212,
+    "uncachedInputUsd": 0.000212,
+    "cachedInputUsd": 0,
+    "outputUsd": 0.0024075,
+    "totalUsd": 0.0026195,
+    "rates": {
+      "inputPerMillionTokens": 0.25,
+      "cachedInputPerMillionTokens": 0.025,
+      "outputPerMillionTokens": 1.5,
+      "outputIncludesThinking": true
+    },
+    "pricingCheckedOn": "2026-06-25",
+    "pricingSourceUrl": "https://ai.google.dev/gemini-api/docs/pricing"
+  },
+  "source": {
+    "id": "bal-e-jibril-part02-50-کریں-گے-اہل-نظر-تازہ-بستیاں-آباد",
+    "title": "کریں گے اہل نظر تازہ بستیاں آباد",
+    "sourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part02/50.htm",
+    "legacySourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part02/50.htm",
+    "sequence": 66,
+    "section": {
+      "key": "part02",
+      "kind": "ghazal",
+      "collection": "بالِ جبریل · حصہ دوم"
+    },
+    "collection": "بالِ جبریل · حصہ دوم",
+    "sourceChecked": true,
+    "importStatus": "reviewed_against_iqbal_academy_html",
+    "reviewNotes": [
+      "Promoted from full-book Academy import for batch generation.",
+      "Generated explanation, translation, context, and word meanings still require editorial review before public use."
+    ],
+    "verses": [
+      {
+        "lines": [
+          "کریں گے اہل نظر تازہ بستیاں آباد",
+          "مری نگاہ نہیں سوئے کوفہ و بغداد"
+        ]
+      },
+      {
+        "lines": [
+          "یہ مدرسہ، یہ جواں، یہ سرور و رعنائی",
+          "انھی کے دم سے ہے میخانہ فرنگ آباد"
+        ]
+      },
+      {
+        "lines": [
+          "نہ فلسفی سے، نہ ملا سے ہے غرض مجھ کو",
+          "یہ دل کی موت، وہ اندیشہ و نظر کا فساد"
+        ]
+      },
+      {
+        "lines": [
+          "فقیہ شہر کی تحقیر! کیا مجال مری",
+          "مگر یہ بات کہ میں ڈھونڈتا ہوں دل کی کشاد"
+        ]
+      },
+      {
+        "lines": [
+          "خرید سکتے ہیں دنیا میں عشرت پرویز",
+          "خدا کی دین ہے سرمایہ غم فرہاد"
+        ]
+      },
+      {
+        "lines": [
+          "کیے ہیں فاش رموز قلندری میں نے",
+          "کہ فکر مدرسہ و خانقاہ ہو آزاد"
+        ]
+      },
+      {
+        "lines": [
+          "رشی کے فاقوں سے ٹوٹا نہ برہمن کا طلسم",
+          "عصا نہ ہو تو کلیمی ہے کار بے بنیاد"
+        ]
+      }
+    ],
+    "verification": {
+      "source": "Iqbal Academy Pakistan Unicode HTML",
+      "checkedOn": "2026-08-08",
+      "note": "Promoted from the full-book Academy import for batch generation."
+    }
+  },
+  "annotations": {
+    "verseAnnotations": [
+      {
+        "verseIndex": 0,
+        "explanationUrdu": "شاعر کہتا ہے کہ صاحبِ بصیرت لوگ نئی دنیا اور نئے معاشرے تعمیر کرنے کی صلاحیت رکھتے ہیں۔ ان کی نظر ماضی کے مراکز جیسے کوفہ و بغداد پر نہیں بلکہ مستقبل کی تعمیر پر ہے۔",
+        "englishTranslation": "The people of vision will populate new settlements; my gaze is not towards Kufa and Baghdad.",
+        "difficultWords": [
+          {
+            "term": "اہل نظر",
+            "meaningUrdu": "صاحبِ بصیرت لوگ"
+          },
+          {
+            "term": "تازہ بستیاں",
+            "meaningUrdu": "نئی آبادیاں"
+          }
+        ]
+      },
+      {
+        "verseIndex": 1,
+        "explanationUrdu": "یہاں مغرب کے تعلیمی اداروں اور وہاں کے نوجوانوں کی ظاہری رونق کا ذکر ہے۔ شاعر اشارہ کر رہا ہے کہ مغربی تہذیب کی یہ چمک دمک ان کے اپنے اداروں کی مرہونِ منت ہے۔",
+        "englishTranslation": "This school, this youth, this joy and elegance; it is through them that the tavern of the West is populated.",
+        "difficultWords": [
+          {
+            "term": "سرور",
+            "meaningUrdu": "خوشی"
+          },
+          {
+            "term": "رعنائی",
+            "meaningUrdu": "خوبصورتی"
+          },
+          {
+            "term": "میخانہ فرنگ",
+            "meaningUrdu": "مغربی تہذیب کا مرکز"
+          }
+        ]
+      },
+      {
+        "verseIndex": 2,
+        "explanationUrdu": "شاعر روایتی فلسفی اور ملا کی سوچ سے بیزاری کا اظہار کر رہا ہے۔ اس کے نزدیک فلسفی کی سوچ اور ملا کا اندازِ فکر روحانی زندگی کے لیے نقصان دہ ہو سکتے ہیں۔",
+        "englishTranslation": "I have no concern with the philosopher, nor with the mullah; this is the death of the heart, that is the corruption of thought and vision.",
+        "difficultWords": [
+          {
+            "term": "غرض",
+            "meaningUrdu": "واسطہ"
+          },
+          {
+            "term": "اندیشہ",
+            "meaningUrdu": "سوچ"
+          },
+          {
+            "term": "فساد",
+            "meaningUrdu": "بگاڑ"
+          }
+        ]
+      },
+      {
+        "verseIndex": 3,
+        "explanationUrdu": "شاعر کہتا ہے کہ وہ شہر کے فقیہ کی توہین نہیں کرنا چاہتا، لیکن وہ اپنی روح کی وسعت اور قلبی سکون کی تلاش میں ہے جو شاید روایتی فقہ میں نہ ملے۔",
+        "englishTranslation": "To despise the jurist of the city! What is my audacity? But the fact is that I am seeking the expansion of the heart.",
+        "difficultWords": [
+          {
+            "term": "فقیہ",
+            "meaningUrdu": "شرعی مسائل کا عالم"
+          },
+          {
+            "term": "تحقیر",
+            "meaningUrdu": "توہین"
+          },
+          {
+            "term": "کشاد",
+            "meaningUrdu": "وسعت"
+          }
+        ]
+      },
+      {
+        "verseIndex": 4,
+        "explanationUrdu": "یہاں مادی آسائشوں اور روحانی درد کا موازنہ ہے۔ پرویز کی دولت دنیاوی عیش خرید سکتی ہے، لیکن فرہاد کا غمِ عشق خدا کی خاص عطا ہے۔",
+        "englishTranslation": "One can buy the luxury of Parvez in the world; the capital of Farhad's grief is a gift from God.",
+        "difficultWords": [
+          {
+            "term": "عشرت",
+            "meaningUrdu": "عیش و آرام"
+          },
+          {
+            "term": "سرمایہ",
+            "meaningUrdu": "دولت"
+          }
+        ]
+      },
+      {
+        "verseIndex": 5,
+        "explanationUrdu": "شاعر کہتا ہے کہ اس نے قلندری کے راز اس لیے ظاہر کیے ہیں تاکہ لوگوں کی سوچ مدرسے اور خانقاہ کی محدود روایات سے آزاد ہو سکے۔",
+        "englishTranslation": "I have revealed the secrets of Qalandari, so that the thought of the school and the monastery may become free.",
+        "difficultWords": [
+          {
+            "term": "فاش",
+            "meaningUrdu": "ظاہر"
+          },
+          {
+            "term": "رموز",
+            "meaningUrdu": "راز"
+          }
+        ]
+      },
+      {
+        "verseIndex": 6,
+        "explanationUrdu": "شاعر کا کہنا ہے کہ صرف فاقہ کشی سے باطل کا طلسم نہیں ٹوٹتا۔ جب تک عمل کی قوت (عصا) نہ ہو، تب تک دعویٰ بے بنیاد رہتا ہے۔",
+        "englishTranslation": "The spell of the Brahmin was not broken by the Rishi's fasts; if there is no staff, then the Moses-like power is a foundationless act.",
+        "difficultWords": [
+          {
+            "term": "طلسم",
+            "meaningUrdu": "جادو"
+          },
+          {
+            "term": "عصا",
+            "meaningUrdu": "لاٹھی"
+          },
+          {
+            "term": "کلیمی",
+            "meaningUrdu": "حضرت موسیٰ والا مقام"
+          }
+        ]
+      }
+    ],
+    "reflectionQuestion": "How does the poet differentiate between material wealth and the 'capital of grief' in the context of personal growth?",
+    "takeaway": "True vision and spiritual freedom require moving beyond traditional institutional constraints and combining inner passion with active, practical effort.",
+    "themes": [
+      "Self-reliance",
+      "Spiritual freedom",
+      "Critique of traditionalism",
+      "Action vs. Asceticism"
+    ],
+    "historicalContext": {
+      "period": "Bal-e-Jibril (1935)",
+      "place": "Unknown",
+      "summaryUrdu": "یہ نظم علامہ اقبال کی کتاب بالِ جبریل کے دوسرے حصے میں شامل ہے۔",
+      "summaryEnglish": "This poem is included in the second part of Allama Iqbal's collection Bal-e-Jibril.",
+      "confidence": "likely",
+      "sourceNote": "Context derived from the collection publication metadata."
+    },
+    "editorialWarnings": [
+      "The interpretation of 'Kufa and Baghdad' as symbols of past centers of power is a common literary reading but not explicitly defined in the text.",
+      "The reference to 'Rishi' and 'Brahmin' is metaphorical and requires careful handling to avoid misinterpretation of historical religious figures.",
+      "The distinction between 'school' and 'monastery' as symbols of institutional stagnation is an interpretive choice."
+    ]
+  }
+}

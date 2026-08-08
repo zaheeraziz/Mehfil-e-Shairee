@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-07-21T12:33:15.802Z",
+  "generatedAt": "2026-08-08T13:53:57.139Z",
   "source": "content/approved-readings.json",
-  "totalReadings": 51,
+  "totalReadings": 67,
   "readings": [
     {
       "sequence": 1,
@@ -461,6 +461,150 @@
       "transliteration": "",
       "collection": "بالِ جبریل · حصہ دوم",
       "sourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part02/34.htm",
+      "status": "planned"
+    },
+    {
+      "sequence": 52,
+      "id": "bal-e-jibril-part02-35-مجھے-آہ-و-فغان-نیم-شب-کا",
+      "title": "مجھے آہ و فغان نیم شب کا پھر پیام آیا",
+      "transliteration": "",
+      "collection": "بالِ جبریل · حصہ دوم",
+      "sourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part02/35.htm",
+      "status": "planned"
+    },
+    {
+      "sequence": 53,
+      "id": "bal-e-jibril-part02-36-نہ-ہو-طغیان-مشتاقی-تو-میں-رہتا",
+      "title": "نہ ہو طغیان مشتاقی تو میں رہتا نہیں باقی",
+      "transliteration": "",
+      "collection": "بالِ جبریل · حصہ دوم",
+      "sourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part02/36.htm",
+      "status": "planned"
+    },
+    {
+      "sequence": 54,
+      "id": "bal-e-jibril-part02-37-فطرت-کو-خرد-کے-روبرو-کر",
+      "title": "فطرت کو خرد کے روبرو کر",
+      "transliteration": "",
+      "collection": "بالِ جبریل · حصہ دوم",
+      "sourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part02/37.htm",
+      "status": "planned"
+    },
+    {
+      "sequence": 55,
+      "id": "bal-e-jibril-part02-38-یہ-پیران-کلیسا-و-حرم-اے-وائے",
+      "title": "یہ پیران کلیسا و حرم، اے وائے مجبوری!",
+      "transliteration": "",
+      "collection": "بالِ جبریل · حصہ دوم",
+      "sourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part02/38.htm",
+      "status": "planned"
+    },
+    {
+      "sequence": 56,
+      "id": "bal-e-jibril-part02-39-تازہ-پھر-دانش-حاضر-نے-کیا-سحر",
+      "title": "تازہ پھر دانش حاضر نے کیا سحر قدیم",
+      "transliteration": "",
+      "collection": "بالِ جبریل · حصہ دوم",
+      "sourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part02/39.htm",
+      "status": "planned"
+    },
+    {
+      "sequence": 57,
+      "id": "bal-e-jibril-part02-41-فرانس-میں-لکھے-گئے-ڈھونڈ-رہا-ہے",
+      "title": "فرانس میں لکھے گئے ( ڈھونڈ رہا ہے فرنگ عیش جہاں کا دوام )",
+      "transliteration": "",
+      "collection": "بالِ جبریل · حصہ دوم",
+      "sourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part02/41.htm",
+      "status": "planned"
+    },
+    {
+      "sequence": 58,
+      "id": "bal-e-jibril-part02-42-خودی-ہو-علم-سے-محکم-تو-غیرت",
+      "title": "خودی ہو علم سے محکم تو غیرت جبریل",
+      "transliteration": "",
+      "collection": "بالِ جبریل · حصہ دوم",
+      "sourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part02/42.htm",
+      "status": "planned"
+    },
+    {
+      "sequence": 59,
+      "id": "bal-e-jibril-part02-43-مکتبوں-میں-کہیں-رعنائی-افکار-بھی-ہے",
+      "title": "مکتبوں میں کہیں رعنائی افکار بھی ہے؟",
+      "transliteration": "",
+      "collection": "بالِ جبریل · حصہ دوم",
+      "sourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part02/43.htm",
+      "status": "planned"
+    },
+    {
+      "sequence": 60,
+      "id": "bal-e-jibril-part02-44-حادثہ-وہ-جو-ابھی-پردہ-افلاک-میں",
+      "title": "حادثہ وہ جو ابھی پردہ افلاک میں ہے",
+      "transliteration": "",
+      "collection": "بالِ جبریل · حصہ دوم",
+      "sourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part02/44.htm",
+      "status": "planned"
+    },
+    {
+      "sequence": 61,
+      "id": "bal-e-jibril-part02-45-رہا-نہ-حلقہ-صوفی-میں-سوز-مشتاقی",
+      "title": "رہا نہ حلقہ صوفی میں سوز مشتاقی",
+      "transliteration": "",
+      "collection": "بالِ جبریل · حصہ دوم",
+      "sourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part02/45.htm",
+      "status": "planned"
+    },
+    {
+      "sequence": 62,
+      "id": "bal-e-jibril-part02-46-ہوا-نہ-زور-سے-اس-کے-کوئی",
+      "title": "ہوا نہ زور سے اس کے کوئی گریباں چاک",
+      "transliteration": "",
+      "collection": "بالِ جبریل · حصہ دوم",
+      "sourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part02/46.htm",
+      "status": "planned"
+    },
+    {
+      "sequence": 63,
+      "id": "bal-e-jibril-part02-47-یوں-ہاتھ-نہیں-آتا-وہ-گوہر-یک",
+      "title": "یوں ہاتھ نہیں آتا وہ گوہر یک دانہ",
+      "transliteration": "",
+      "collection": "بالِ جبریل · حصہ دوم",
+      "sourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part02/47.htm",
+      "status": "planned"
+    },
+    {
+      "sequence": 64,
+      "id": "bal-e-jibril-part02-48-نہ-تخت-و-تاج-میں-نے-لشکر",
+      "title": "نہ تخت و تاج میں، نے لشکر و سپاہ میں ہے",
+      "transliteration": "",
+      "collection": "بالِ جبریل · حصہ دوم",
+      "sourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part02/48.htm",
+      "status": "planned"
+    },
+    {
+      "sequence": 65,
+      "id": "bal-e-jibril-part02-49-فطرت-نے-نہ-بخشا-مجھے-اندیشہ-چالاک",
+      "title": "فطرت نے نہ بخشا مجھے اندیشہ چالاک",
+      "transliteration": "",
+      "collection": "بالِ جبریل · حصہ دوم",
+      "sourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part02/49.htm",
+      "status": "planned"
+    },
+    {
+      "sequence": 66,
+      "id": "bal-e-jibril-part02-50-کریں-گے-اہل-نظر-تازہ-بستیاں-آباد",
+      "title": "کریں گے اہل نظر تازہ بستیاں آباد",
+      "transliteration": "",
+      "collection": "بالِ جبریل · حصہ دوم",
+      "sourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part02/50.htm",
+      "status": "planned"
+    },
+    {
+      "sequence": 67,
+      "id": "bal-e-jibril-part02-51-کی-حق-سے-فرشتوں-نے-اقبال-کی",
+      "title": "کی حق سے فرشتوں نے اقبال کی غمازی",
+      "transliteration": "",
+      "collection": "بالِ جبریل · حصہ دوم",
+      "sourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part02/51.htm",
       "status": "planned"
     }
   ]

@@ -1,6 +1,6 @@
 # Poetry-App Context
 
-Last updated: 2026-07-21
+Last updated: 2026-08-08
 
 ## Project
 
@@ -20,9 +20,9 @@ This is the Iqbal / Mehfil-e-Shairee daily poem delivery project. Do not confuse
 - The live Apps Script project is `Roz-e-Iqbal Delivery`.
 - The local repo is linked to Apps Script through `.clasp.json`.
 - `gmail-delivery/Code.gs`, `gmail-delivery/Readings.gs`, and `gmail-delivery/appsscript.json` were pushed successfully with `clasp`.
-- Current approved delivery queue: 51 readings.
+- Current approved delivery queue: 67 readings.
 - Full Bal-e-Jibril import: 179 entries.
-- Remaining after current queue: 128 entries.
+- Remaining after current queue: 112 entries.
 
 ## Recent Commits
 
@@ -71,7 +71,10 @@ npm run tokens
 
 ## Latest Batch
 
-The latest batch added sequences 35-51 from Bal-e-Jibril part 02.
+The latest batch added 16 unique readings from Bal-e-Jibril part 02, covering
+source entries 35-51 while skipping part02-40 because the same poem,
+`ستاروں سے آگے جہاں اور بھی ہیں`, was already delivered under its legacy ID.
+The new delivery sequences are 52-67.
 
 Source sequence was preserved. The user explicitly wants poems delivered in book order because the order reflects topic/time/context of Iqbal's writing.
 
@@ -90,31 +93,19 @@ Validator improvements:
 
 ## Current Queue Boundary
 
-Sequence 34:
+Sequence 67:
 
 ```text
-یورپ میں لکھے گئے ( زمستانی ہوا میں گرچہ تھی شمشیر کی تیزی )
-```
-
-Sequence 35:
-
-```text
-یہ دیر کہن کیا ہے، انبار خس و خاشاک
-```
-
-Sequence 51:
-
-```text
-جب عشق سکھاتا ہے آداب خود آگاہی
+کی حق سے فرشتوں نے اقبال کی غمازی
 ```
 
 ## Remaining Book Count
 
-Remaining entries after the 51-reading queue: 128.
+Remaining entries after the 67-reading queue: 112.
 
 Breakdown:
 
-- `part02`: 26
+- `part02`: 10
 - `part03`: 1
 - `part04`: 39
 - `part05`: 1
@@ -122,10 +113,10 @@ Breakdown:
 - `part07`: 1
 - `part08`: 1
 
-Next remaining entry after the current queue:
+Next book-order entry after the current queue:
 
 ```text
-مجھے آہ و فغان نیم شب کا پھر پیام آیا
+نے مہرہ باقی، نے مہرہ بازی
 ```
 
 ## Operational Notes

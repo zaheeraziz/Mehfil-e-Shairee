@@ -1,0 +1,152 @@
+{
+  "schemaVersion": 1,
+  "id": "bal-e-jibril-part02-51-کی-حق-سے-فرشتوں-نے-اقبال-کی",
+  "status": "draft",
+  "generatedAt": "2026-08-08T13:51:32.966Z",
+  "generator": {
+    "provider": "google-gemini-ai-studio",
+    "model": "gemini-3.1-flash-lite"
+  },
+  "usage": {
+    "source": "generateContent.usageMetadata",
+    "inputTokens": 738,
+    "cachedInputTokens": 0,
+    "outputTokens": 909,
+    "thinkingTokens": 0,
+    "totalTokens": 1647
+  },
+  "cost": {
+    "currency": "USD",
+    "tier": "paid-standard",
+    "inputUsd": 0.0001845,
+    "uncachedInputUsd": 0.0001845,
+    "cachedInputUsd": 0,
+    "outputUsd": 0.0013635,
+    "totalUsd": 0.001548,
+    "rates": {
+      "inputPerMillionTokens": 0.25,
+      "cachedInputPerMillionTokens": 0.025,
+      "outputPerMillionTokens": 1.5,
+      "outputIncludesThinking": true
+    },
+    "pricingCheckedOn": "2026-06-25",
+    "pricingSourceUrl": "https://ai.google.dev/gemini-api/docs/pricing"
+  },
+  "source": {
+    "id": "bal-e-jibril-part02-51-کی-حق-سے-فرشتوں-نے-اقبال-کی",
+    "title": "کی حق سے فرشتوں نے اقبال کی غمازی",
+    "sourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part02/51.htm",
+    "legacySourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part02/51.htm",
+    "sequence": 67,
+    "section": {
+      "key": "part02",
+      "kind": "ghazal",
+      "collection": "بالِ جبریل · حصہ دوم"
+    },
+    "collection": "بالِ جبریل · حصہ دوم",
+    "sourceChecked": true,
+    "importStatus": "reviewed_against_iqbal_academy_html",
+    "reviewNotes": [
+      "Promoted from full-book Academy import for batch generation.",
+      "Generated explanation, translation, context, and word meanings still require editorial review before public use."
+    ],
+    "verses": [
+      {
+        "lines": [
+          "کی حق سے فرشتوں نے اقبال کی غمازی",
+          "گستاخ ہے، کرتا ہے فطرت کی حنا بندی"
+        ]
+      },
+      {
+        "lines": [
+          "خاکی ہے مگر اس کے انداز ہیں افلاکی",
+          "رومی ہے نہ شامی ہے، کاشی نہ سمرقندی"
+        ]
+      },
+      {
+        "lines": [
+          "سکھلائی فرشتوں کو آدم کی تڑپ اس نے",
+          "آدم کو سکھاتا ہے آداب خداوندی!"
+        ]
+      }
+    ],
+    "verification": {
+      "source": "Iqbal Academy Pakistan Unicode HTML",
+      "checkedOn": "2026-08-08",
+      "note": "Promoted from the full-book Academy import for batch generation."
+    }
+  },
+  "annotations": {
+    "verseAnnotations": [
+      {
+        "verseIndex": 0,
+        "explanationUrdu": "اس شعر میں شاعر نے ایک تمثیلی انداز اختیار کیا ہے جس میں فرشتے بارگاہِ الٰہی میں اقبال کی شکایت کر رہے ہیں۔ ایسا معلوم ہوتا ہے کہ فرشتوں کو اقبال کا فطرت کو سنوارنے یا اسے نئے رنگ دینے کا انداز گستاخی محسوس ہوتا ہے۔",
+        "englishTranslation": "The angels complained to God about Iqbal, saying: 'He is insolent, he adorns the nature of things.'",
+        "difficultWords": [
+          {
+            "term": "غمازی",
+            "meaningUrdu": "چغلی، شکایت"
+          },
+          {
+            "term": "گستاخ",
+            "meaningUrdu": "بے ادب"
+          },
+          {
+            "term": "حنا بندی",
+            "meaningUrdu": "مہندی لگانا، سجاوٹ"
+          }
+        ]
+      },
+      {
+        "verseIndex": 1,
+        "explanationUrdu": "فرشتے اقبال کی شخصیت کے تضاد کی طرف اشارہ کر رہے ہیں کہ وہ مٹی سے بنا انسان ہونے کے باوجود آسمانی بلندیوں والی سوچ رکھتا ہے اور کسی خاص جغرافیائی یا نسلی شناخت کا پابند نہیں ہے۔",
+        "englishTranslation": "He is of dust, yet his ways are celestial; he is neither Rumi, nor Syrian, nor from Kashan, nor from Samarkand.",
+        "difficultWords": [
+          {
+            "term": "خاکی",
+            "meaningUrdu": "مٹی سے بنا ہوا، انسان"
+          },
+          {
+            "term": "افلاکی",
+            "meaningUrdu": "آسمانی، بلند"
+          }
+        ]
+      },
+      {
+        "verseIndex": 2,
+        "explanationUrdu": "یہاں فرشتے اقبال پر یہ الزام لگا رہے ہیں کہ اس نے نہ صرف فرشتوں کو انسانی تڑپ اور جذبات سے آگاہ کیا ہے بلکہ وہ انسانوں کو خدا کی صفات اور آدابِ بندگی سکھانے کی جسارت بھی کر رہا ہے۔",
+        "englishTranslation": "He has taught the angels the yearning of Adam; he teaches Adam the etiquette of divinity.",
+        "difficultWords": [
+          {
+            "term": "تڑپ",
+            "meaningUrdu": "بے چینی، جذبہ"
+          },
+          {
+            "term": "آدابِ خداوندی",
+            "meaningUrdu": "خدا کے حضور پیش ہونے کے طریقے"
+          }
+        ]
+      }
+    ],
+    "reflectionQuestion": "How does the poet use the perspective of angels to highlight the unique status of humanity?",
+    "takeaway": "The poem explores the tension between human limitations and the potential for spiritual and intellectual transcendence.",
+    "themes": [
+      "Human potential",
+      "Spiritual transcendence",
+      "Universal identity",
+      "Divine-human relationship"
+    ],
+    "historicalContext": {
+      "period": "Bal-e-Jibril (1935)",
+      "place": "Unknown",
+      "summaryUrdu": "یہ نظم اقبال کے مجموعہ کلام 'بالِ جبریل' کے دوسرے حصے میں شامل ہے۔ اس مجموعے کی اشاعت 1935 میں ہوئی۔",
+      "summaryEnglish": "This poem is included in the second part of Iqbal's collection 'Bal-e-Jibril', which was published in 1935.",
+      "confidence": "likely",
+      "sourceNote": "The collection context is verified, but specific poem composition date and location are not provided in the source metadata."
+    },
+    "editorialWarnings": [
+      "The interpretation of 'angels' as a literary device for societal or religious criticism is a common scholarly reading but remains an interpretation.",
+      "The poem uses specific geographical locations (Rumi, Shami, Kashi, Samarkandi) which may carry historical or cultural connotations not fully explored in this brief draft."
+    ]
+  }
+}

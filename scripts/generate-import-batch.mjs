@@ -8,6 +8,7 @@ const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const args = process.argv.slice(2);
 const importName = readArg("--import");
 const skipFirst = args.includes("--skip-first");
+const excludedIds = new Set(readArgs("--exclude"));
 
 if (!importName) {
   throw new Error("Pass --import with the promoted import file stem.");
@@ -15,7 +16,8 @@ if (!importName) {
 
 const importPath = path.join(root, "content", "imports", `${importName}.json`);
 const batch = JSON.parse(await readFile(importPath, "utf8"));
-const readings = skipFirst ? batch.readings.slice(1) : batch.readings;
+const selectedReadings = skipFirst ? batch.readings.slice(1) : batch.readings;
+const readings = selectedReadings.filter(reading => !excludedIds.has(reading.id));
 
 for (const reading of readings) {
   const draftPath = path.join(root, "content", "drafts", `${reading.id}.json`);
@@ -39,6 +41,10 @@ for (const reading of readings) {
 function readArg(name) {
   const index = args.indexOf(name);
   return index >= 0 ? args[index + 1] : null;
+}
+
+function readArgs(name) {
+  return args.flatMap((arg, index) => arg === name && args[index + 1] ? [args[index + 1]] : []);
 }
 
 async function exists(filePath) {
