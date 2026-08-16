@@ -2910,6 +2910,14 @@ const GENERATED_READINGS = [
         "englishTranslation": "You have given nothing to the wise, yet you bestow the harvest of roses and tulips upon a few donkeys.",
         "words": [
           [
+            "تو برگ گیا ہے ندہی اہل خرد را",
+            "تو عقل مندوں کو پتی بھر سامان بھی نہیں دیتا"
+          ],
+          [
+            "او کشت گل و لالہ بنجشد بہ خرے چند",
+            "اور گل و لالہ کی کھیتی چند گدھوں کو بخش دیتا ہے"
+          ],
+          [
             "برگ",
             "سامان"
           ],
@@ -3401,6 +3409,10 @@ const GENERATED_READINGS = [
         "englishTranslation": "The call came: 'What is this less than the turmoil of Resurrection? The Chinese have taken up the Ihram, while the people of Mecca sleep in the valley of Batha.'",
         "words": [
           [
+            "گرفتہ چینیاں احرام و مکی خفتہ در بطحا",
+            "چینیوں نے احرام باندھ لیا اور مکے والے بطحا میں سوئے ہوئے ہیں"
+          ],
+          [
             "آشوب",
             "ہنگامہ"
           ],
@@ -3598,6 +3610,10 @@ const GENERATED_READINGS = [
         "explanation": "اگر سورج اور ستارے میرے شکار ہو جائیں تو تعجب کیسا، کیونکہ میں نے خود کو صاحبِ دولت کے ساتھ باندھ لیا ہے۔",
         "englishTranslation": "What wonder if the sun and the Pleiades become my prey, 'for I have tied myself to the saddle-strap of a possessor of fortune'.",
         "words": [
+          [
+            "کہ برفتراک صاحب دولتے بستم سر خود را",
+            "کیونکہ میں نے اپنا سر ایک صاحبِ دولت کی فتراک سے باندھ لیا ہے"
+          ],
           [
             "رمہ",
             "سورج"
