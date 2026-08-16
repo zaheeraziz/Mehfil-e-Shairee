@@ -47,6 +47,33 @@ function sendPreviewEmailToFirstTwoFormRecipients() {
   sendReading_(getApprovedReadings_()[0], true, getFormRecipientEmails_().slice(0, 2));
 }
 
+/** Sends the Persian-gloss feature announcement to the owner only. */
+function sendPersianGlossUpdatePreview() {
+  const recipientCount = getRecipientEmails_().length;
+  sendPersianGlossUpdate_([getOwnerEmail_()], true, recipientCount);
+  console.log(`Preview sent to owner. Active recipient count: ${recipientCount}`);
+}
+
+/** Logs the active audience size without sending email or changing recipient state. */
+function logPersianGlossUpdateRecipientCount() {
+  console.log(`Persian-gloss update active recipients: ${getRecipientEmails_().length}`);
+}
+
+/** Sends the Persian-gloss feature announcement once to all active recipients. */
+function sendPersianGlossUpdateToRecipients() {
+  const properties = PropertiesService.getScriptProperties();
+  const sentProperty = "PERSIAN_GLOSS_UPDATE_SENT_AT";
+  const previousSend = properties.getProperty(sentProperty);
+  if (previousSend) {
+    throw new Error(`Persian-gloss update was already sent at ${previousSend}.`);
+  }
+
+  const recipients = getRecipientEmails_();
+  const result = sendPersianGlossUpdate_(recipients, false, recipients.length);
+  properties.setProperty(sentProperty, new Date().toISOString());
+  console.log(`Persian-gloss update sent to ${result.sentCount} active recipients.`);
+}
+
 /** Logs recipient counts without sending email. */
 function logRecipientSummary() {
   const formRecipients = getFormRecipientEmails_();
@@ -223,6 +250,52 @@ function sendReading_(reading, isPreview, recipients) {
 
   if (failures.length) {
     const error = new Error(`Failed to send to ${failures.length} of ${recipients.length} recipients.`);
+    error.failures = failures;
+    error.sentCount = sentCount;
+    throw error;
+  }
+
+  return { sentCount };
+}
+
+function sendPersianGlossUpdate_(recipients, isPreview, activeRecipientCount) {
+  if (!recipients.length) {
+    throw new Error("No recipient email addresses are configured.");
+  }
+
+  const subjectPrefix = isPreview ? "Preview · " : "";
+  const subject = `${subjectPrefix}${CONFIG.appName} update · Persian phrases now include Urdu meanings`;
+  const plainText = `${CONFIG.appName}\n\nA small improvement to your daily Iqbal reading\n\nبالِ جبریل کی موجودہ نظموں میں جہاں فارسی الفاظ یا عبارتیں آتی ہیں، اب ان کے ساتھ مختصر اردو معنی بھی شامل ہوں گے۔ نظموں کا اصل متن اور ترتیب تبدیل نہیں کی گئی۔\n\nWhere Persian words or phrases appear in the current Bal-e-Jibril readings, you will now see concise Urdu meanings alongside them. The original poem text and reading order remain unchanged.\n\nNo Persian poems were added, and no full poems were translated into Persian.\n\n${isPreview ? `Preview only · The live announcement will go to ${activeRecipientCount} active recipients.\n\n` : ""}${CONFIG.unsubscribeInstructions}\n${CONFIG.unsubscribeFormUrl}`;
+  const previewNote = isPreview
+    ? `<p style="margin:0 0 18px;padding:10px 12px;background:#fff4cc;color:#6b5311;border-radius:4px;font-family:Arial,sans-serif;font-size:13px"><b>Preview only.</b> The live announcement will go to ${activeRecipientCount} active recipients.</p>`
+    : "";
+  const htmlBody = `
+    <div style="max-width:640px;margin:0 auto;padding:28px;background:#f7f2e8;color:#17352d">
+      ${previewNote}
+      <p style="margin:0;color:#9b6b35;font-family:Arial,sans-serif;font-size:12px;letter-spacing:.12em;text-transform:uppercase">Feature update</p>
+      <h1 style="margin:8px 0 20px;font-family:Georgia,serif;font-size:27px">A small improvement to your daily Iqbal reading</h1>
+      <p dir="rtl" lang="ur" style="margin:0 0 18px;font-family:'Noto Nastaliq Urdu','Noto Naskh Arabic',serif;font-size:20px;line-height:2.1">بالِ جبریل کی موجودہ نظموں میں جہاں فارسی الفاظ یا عبارتیں آتی ہیں، اب ان کے ساتھ مختصر اردو معنی بھی شامل ہوں گے۔ نظموں کا اصل متن اور ترتیب تبدیل نہیں کی گئی۔</p>
+      <p style="margin:0 0 14px;font-family:Georgia,serif;font-size:17px;line-height:1.7">Where Persian words or phrases appear in the current Bal-e-Jibril readings, you will now see concise Urdu meanings alongside them. The original poem text and reading order remain unchanged.</p>
+      <p style="margin:0 0 24px;font-family:Georgia,serif;font-size:16px;line-height:1.7">No Persian poems were added, and no full poems were translated into Persian.</p>
+      <p style="margin:0;padding-top:18px;border-top:1px solid #ded3c2;color:#68716b;font-family:Arial,sans-serif;font-size:12px;line-height:1.6">To unsubscribe, use the <a href="${CONFIG.unsubscribeFormUrl}" style="color:#9b6b35">unsubscribe form</a> and enter the email you signed up with.</p>
+    </div>`;
+  const failures = [];
+  let sentCount = 0;
+
+  recipients.forEach(recipient => {
+    try {
+      GmailApp.sendEmail(recipient, subject, plainText, {
+        htmlBody,
+        name: CONFIG.senderName
+      });
+      sentCount += 1;
+    } catch (error) {
+      failures.push({ recipient, message: error.message });
+    }
+  });
+
+  if (failures.length) {
+    const error = new Error(`Failed to send update to ${failures.length} of ${recipients.length} recipients.`);
     error.failures = failures;
     error.sentCount = sentCount;
     throw error;
