@@ -103,19 +103,12 @@ function toVerses(lines, section) {
   const clean = lines.filter(Boolean);
   const notes = [];
 
-  if (section.kind === "rubai" && clean.length % 4 === 0) {
-    return {
-      items: Array.from({ length: clean.length / 4 }, (_, index) => clean.slice(index * 4, index * 4 + 4)),
-      notes
-    };
-  }
-
   if (clean.length % 2 !== 0) {
     notes.push(`Odd number of imported lines (${clean.length}); last line requires review.`);
   }
 
   return {
-    items: Array.from({ length: Math.floor(clean.length / 2) }, (_, index) => clean.slice(index * 2, index * 2 + 2)),
+    items: Array.from({ length: Math.ceil(clean.length / 2) }, (_, index) => clean.slice(index * 2, index * 2 + 2)),
     notes
   };
 }

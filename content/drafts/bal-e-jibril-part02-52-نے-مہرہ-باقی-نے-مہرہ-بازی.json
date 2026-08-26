@@ -1,0 +1,241 @@
+{
+  "schemaVersion": 1,
+  "id": "bal-e-jibril-part02-52-نے-مہرہ-باقی-نے-مہرہ-بازی",
+  "status": "draft",
+  "generatedAt": "2026-08-26T12:50:21.522Z",
+  "generator": {
+    "provider": "google-gemini-ai-studio",
+    "model": "gemini-3.1-flash-lite"
+  },
+  "usage": {
+    "source": "generateContent.usageMetadata",
+    "inputTokens": 804,
+    "cachedInputTokens": 0,
+    "outputTokens": 1548,
+    "thinkingTokens": 0,
+    "totalTokens": 2352
+  },
+  "cost": {
+    "currency": "USD",
+    "tier": "paid-standard",
+    "inputUsd": 0.000201,
+    "uncachedInputUsd": 0.000201,
+    "cachedInputUsd": 0,
+    "outputUsd": 0.002322,
+    "totalUsd": 0.002523,
+    "rates": {
+      "inputPerMillionTokens": 0.25,
+      "cachedInputPerMillionTokens": 0.025,
+      "outputPerMillionTokens": 1.5,
+      "outputIncludesThinking": true
+    },
+    "pricingCheckedOn": "2026-06-25",
+    "pricingSourceUrl": "https://ai.google.dev/gemini-api/docs/pricing"
+  },
+  "source": {
+    "id": "bal-e-jibril-part02-52-نے-مہرہ-باقی-نے-مہرہ-بازی",
+    "title": "نے مہرہ باقی، نے مہرہ بازی",
+    "sourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part02/52.htm",
+    "legacySourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part02/52.htm",
+    "sequence": 68,
+    "section": {
+      "key": "part02",
+      "kind": "ghazal",
+      "collection": "بالِ جبریل · حصہ دوم"
+    },
+    "collection": "بالِ جبریل · حصہ دوم",
+    "sourceChecked": true,
+    "importStatus": "reviewed_against_iqbal_academy_html",
+    "reviewNotes": [
+      "Promoted from full-book Academy import for batch generation.",
+      "Generated explanation, translation, context, and word meanings still require editorial review before public use."
+    ],
+    "verses": [
+      {
+        "lines": [
+          "نے مہرہ باقی، نے مہرہ بازی",
+          "جیتا ہے رومی، ہارا ہے رازی"
+        ]
+      },
+      {
+        "lines": [
+          "روشن ہے جام جمشید اب تک",
+          "شاہی نہیں ہے بے شیشہ بازی"
+        ]
+      },
+      {
+        "lines": [
+          "دل ہے مسلماں میرا نہ تیرا",
+          "تو بھی نمازی، میں بھی نمازی!"
+        ]
+      },
+      {
+        "lines": [
+          "میں جانتا ہوں انجام اس کا",
+          "جس معرکے میں ملا ہوں غازی"
+        ]
+      },
+      {
+        "lines": [
+          "ترکی بھی شیریں، تازی بھی شیریں",
+          "حرف محبت ترکی نہ تازی"
+        ]
+      },
+      {
+        "lines": [
+          "آزر کا پیشہ خارا تراشی",
+          "کار خلیلاں خارا گدازی"
+        ]
+      },
+      {
+        "lines": [
+          "تو زندگی ہے، پائندگی ہے",
+          "باقی ہے جو کچھ، سب خاک بازی"
+        ]
+      }
+    ],
+    "verification": {
+      "source": "Iqbal Academy Pakistan Unicode HTML",
+      "checkedOn": "2026-08-26",
+      "note": "Promoted from the full-book Academy import for batch generation."
+    }
+  },
+  "annotations": {
+    "verseAnnotations": [
+      {
+        "verseIndex": 0,
+        "explanationUrdu": "اس شعر میں شاعر دنیاوی کھیل تماشوں کی بے ثباتی کی طرف اشارہ کر رہے ہیں۔ رومی اور رازی کے حوالے سے یہ کہا جا سکتا ہے کہ روحانی بصیرت رکھنے والے کامیاب ہیں جبکہ محض عقلی بحثوں میں الجھنے والے ناکام ہیں۔",
+        "englishTranslation": "Neither the game piece remains, nor the game itself; Rumi has won, Razi has lost.",
+        "difficultWords": [
+          {
+            "term": "مہرہ",
+            "meaningUrdu": "شطرنج کا مہرہ"
+          },
+          {
+            "term": "مہرہ بازی",
+            "meaningUrdu": "کھیل تماشا"
+          }
+        ]
+      },
+      {
+        "verseIndex": 1,
+        "explanationUrdu": "شاعر یہاں بادشاہی اور اقتدار کے عارضی پن پر بات کر رہے ہیں۔ جامِ جمشید کی مثال سے مراد دنیاوی شان و شوکت ہے جو بظاہر تو روشن ہے مگر اس کے پیچھے مکر و فریب کا کھیل کارفرما ہے۔",
+        "englishTranslation": "The cup of Jamshid is still bright; kingship is not without the game of glass (deception).",
+        "difficultWords": [
+          {
+            "term": "جام جمشید",
+            "meaningUrdu": "قدیم ایرانی بادشاہ کا پیالہ"
+          },
+          {
+            "term": "شیشہ بازی",
+            "meaningUrdu": "دھوکہ دہی یا فریب"
+          }
+        ]
+      },
+      {
+        "verseIndex": 2,
+        "explanationUrdu": "یہاں ظاہری عبادت اور باطنی کیفیت کے فرق کو بیان کیا گیا ہے۔ شاعر کا کہنا ہے کہ محض نماز پڑھ لینا کافی نہیں، اصل چیز دل کی مسلمانی ہے۔",
+        "englishTranslation": "My heart is not Muslim, nor is yours; you are a prayer-performer, and I am a prayer-performer too!",
+        "difficultWords": [
+          {
+            "term": "مسلماں",
+            "meaningUrdu": "اسلام لانے والا"
+          },
+          {
+            "term": "نمازی",
+            "meaningUrdu": "نماز پڑھنے والا"
+          }
+        ]
+      },
+      {
+        "verseIndex": 3,
+        "explanationUrdu": "شاعر کسی خاص معرکے یا جدوجہد کے انجام کے بارے میں اپنی بصیرت کا اظہار کر رہے ہیں جہاں غازی شریک ہوں۔",
+        "englishTranslation": "I know the outcome of that battle in which a warrior has joined.",
+        "difficultWords": [
+          {
+            "term": "انجام",
+            "meaningUrdu": "نتیجہ"
+          },
+          {
+            "term": "معرکے",
+            "meaningUrdu": "لڑائی یا میدان جنگ"
+          },
+          {
+            "term": "غازی",
+            "meaningUrdu": "مجاہد"
+          }
+        ]
+      },
+      {
+        "verseIndex": 4,
+        "explanationUrdu": "اس شعر میں زبانوں کے فرق سے بالاتر ہو کر محبت کے جذبے کی اہمیت کو اجاگر کیا گیا ہے۔",
+        "englishTranslation": "Turkish is sweet, Arabic is sweet; the language of love is neither Turkish nor Arabic.",
+        "difficultWords": [
+          {
+            "term": "شیریں",
+            "meaningUrdu": "میٹھی"
+          },
+          {
+            "term": "تازی",
+            "meaningUrdu": "عربی"
+          }
+        ]
+      },
+      {
+        "verseIndex": 5,
+        "explanationUrdu": "آزر بت تراش تھا، جبکہ خلیل (حضرت ابراہیم علیہ السلام) کا کام پتھروں کو پگھلانا یعنی دلوں کو بدلنا تھا۔ شاعر یہاں ظاہری اور باطنی کاموں کا موازنہ کر رہے ہیں۔",
+        "englishTranslation": "Azar's profession is stone-carving; the work of the Khalil is stone-melting.",
+        "difficultWords": [
+          {
+            "term": "خارا",
+            "meaningUrdu": "سخت پتھر"
+          },
+          {
+            "term": "تراشی",
+            "meaningUrdu": "کاٹنا یا تراشنا"
+          },
+          {
+            "term": "گدازی",
+            "meaningUrdu": "پگھلانا"
+          }
+        ]
+      },
+      {
+        "verseIndex": 6,
+        "explanationUrdu": "شاعر زندگی اور پائندگی کو اصل قرار دیتے ہیں اور باقی تمام دنیاوی چیزوں کو محض کھیل تماشا سمجھتے ہیں۔",
+        "englishTranslation": "You are life, you are permanence; whatever else remains is all dust-play.",
+        "difficultWords": [
+          {
+            "term": "پائندگی",
+            "meaningUrdu": "ہمیشگی"
+          },
+          {
+            "term": "خاک بازی",
+            "meaningUrdu": "مٹی کا کھیل"
+          }
+        ]
+      }
+    ],
+    "reflectionQuestion": "How does the poet distinguish between superficial rituals and the essence of faith in this poem?",
+    "takeaway": "The poem emphasizes that true value lies in spiritual depth and love rather than in worldly games, linguistic pride, or mere outward religious performance.",
+    "themes": [
+      "Spirituality",
+      "Transience of the world",
+      "Essence of faith",
+      "Love vs. Ritual"
+    ],
+    "historicalContext": {
+      "period": "1935 (Publication of Bal-e-Jibril)",
+      "place": "Unknown",
+      "summaryUrdu": "یہ نظم علامہ اقبال کی کتاب بالِ جبریل کے دوسرے حصے میں شامل ہے۔ اس مجموعے کی اشاعت 1935 میں ہوئی۔",
+      "summaryEnglish": "This poem is part of the second section of Allama Iqbal's collection Bal-e-Jibril, which was published in 1935.",
+      "confidence": "likely",
+      "sourceNote": "The collection-level context is verified, but specific poem-level writing date and location are not explicitly provided in the source metadata."
+    },
+    "editorialWarnings": [
+      "The interpretation of 'Rumi' and 'Razi' as representing specific philosophical schools is a common academic reading but remains an interpretation.",
+      "The reference to 'Jamshid' is a mythological allusion and should be treated as a literary device rather than historical fact.",
+      "The distinction between 'Azar' and 'Khalil' is a religious metaphor and its application to modern contexts is subjective."
+    ]
+  }
+}

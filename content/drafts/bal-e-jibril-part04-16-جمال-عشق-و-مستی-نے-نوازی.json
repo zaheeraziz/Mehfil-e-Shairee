@@ -1,0 +1,143 @@
+{
+  "schemaVersion": 1,
+  "id": "bal-e-jibril-part04-16-جمال-عشق-و-مستی-نے-نوازی",
+  "status": "draft",
+  "generatedAt": "2026-08-26T12:56:11.121Z",
+  "generator": {
+    "provider": "google-gemini-ai-studio",
+    "model": "gemini-3.1-flash-lite"
+  },
+  "usage": {
+    "source": "generateContent.usageMetadata",
+    "inputTokens": 690,
+    "cachedInputTokens": 0,
+    "outputTokens": 861,
+    "thinkingTokens": 0,
+    "totalTokens": 1551
+  },
+  "cost": {
+    "currency": "USD",
+    "tier": "paid-standard",
+    "inputUsd": 0.0001725,
+    "uncachedInputUsd": 0.0001725,
+    "cachedInputUsd": 0,
+    "outputUsd": 0.0012915000000000001,
+    "totalUsd": 0.001464,
+    "rates": {
+      "inputPerMillionTokens": 0.25,
+      "cachedInputPerMillionTokens": 0.025,
+      "outputPerMillionTokens": 1.5,
+      "outputIncludesThinking": true
+    },
+    "pricingCheckedOn": "2026-06-25",
+    "pricingSourceUrl": "https://ai.google.dev/gemini-api/docs/pricing"
+  },
+  "source": {
+    "id": "bal-e-jibril-part04-16-جمال-عشق-و-مستی-نے-نوازی",
+    "title": "جمال عشق و مستی نے نوازی",
+    "sourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part04/16.htm",
+    "legacySourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part04/16.htm",
+    "sequence": 92,
+    "section": {
+      "key": "part04",
+      "kind": "rubai",
+      "collection": "بالِ جبریل · رباعیات"
+    },
+    "collection": "بالِ جبریل · رباعیات",
+    "sourceChecked": true,
+    "importStatus": "reviewed_against_iqbal_academy_html",
+    "reviewNotes": [
+      "Promoted from full-book Academy import for batch generation.",
+      "Generated explanation, translation, context, and word meanings still require editorial review before public use."
+    ],
+    "verses": [
+      {
+        "lines": [
+          "جمال عشق و مستی نے نوازی",
+          "جلال عشق و مستی بے نیازی"
+        ]
+      },
+      {
+        "lines": [
+          "کمال عشق و مستی ظرف حیدر",
+          "زوال عشق و مستی حرف رازی"
+        ]
+      }
+    ],
+    "verification": {
+      "source": "Iqbal Academy Pakistan Unicode HTML",
+      "checkedOn": "2026-08-26",
+      "note": "Promoted from the full-book Academy import for batch generation."
+    }
+  },
+  "annotations": {
+    "verseAnnotations": [
+      {
+        "verseIndex": 0,
+        "explanationUrdu": "اس شعر میں شاعر عشق اور مستی کی کیفیات کو بیان کر رہا ہے۔ یہاں جمال سے مراد حسن اور نوازی سے مراد نوازنا یا عطا کرنا ہے۔ ممکن ہے کہ شاعر یہ کہنا چاہ رہا ہو کہ عشق کی خوبصورتی انسان کو فیض بخشتی ہے، جبکہ اس کا جلال انسان کو دنیاوی خواہشات سے بے نیاز کر دیتا ہے۔",
+        "englishTranslation": "The beauty of love and ecstasy has bestowed favors; the majesty of love and ecstasy is self-sufficiency.",
+        "difficultWords": [
+          {
+            "term": "جمال",
+            "meaningUrdu": "خوبصورتی"
+          },
+          {
+            "term": "نوازی",
+            "meaningUrdu": "عطا کرنا یا نوازنا"
+          },
+          {
+            "term": "جلال",
+            "meaningUrdu": "شان و شوکت یا رعب"
+          },
+          {
+            "term": "بے نیازی",
+            "meaningUrdu": "پرواہ نہ ہونا یا خود کفالت"
+          }
+        ]
+      },
+      {
+        "verseIndex": 1,
+        "explanationUrdu": "یہاں عشق اور مستی کے کمال کو حضرت علی (حیدر) کے ظرف سے تشبیہ دی گئی ہے، جو ہمت اور حوصلے کی علامت ہے۔ اس کے برعکس، زوال کو رازی (امام فخر الدین رازی) کے حرف یا فلسفیانہ بحث سے جوڑا گیا ہے، جس سے شاید شاعر کا اشارہ علمی بحثوں کی محدودیت کی طرف ہو۔",
+        "englishTranslation": "The perfection of love and ecstasy is the capacity of Haider; the decline of love and ecstasy is the word of Razi.",
+        "difficultWords": [
+          {
+            "term": "کمال",
+            "meaningUrdu": "انتہائی درجہ یا تکمیل"
+          },
+          {
+            "term": "ظرف",
+            "meaningUrdu": "برتن یا حوصلہ"
+          },
+          {
+            "term": "زوال",
+            "meaningUrdu": "گراوٹ یا خاتمہ"
+          },
+          {
+            "term": "حرف",
+            "meaningUrdu": "لفظ یا بات"
+          }
+        ]
+      }
+    ],
+    "reflectionQuestion": "How does the poet contrast the practical manifestation of love in the character of Haider with the intellectual approach represented by Razi?",
+    "takeaway": "The poem suggests that true love and spiritual ecstasy find their highest expression in action and character rather than in abstract philosophical discourse.",
+    "themes": [
+      "Love",
+      "Ecstasy",
+      "Spiritual Perfection",
+      "Action vs Intellect"
+    ],
+    "historicalContext": {
+      "period": "Bal-e-Jibril (1935)",
+      "place": "Unknown",
+      "summaryUrdu": "یہ رباعی علامہ اقبال کی کتاب بالِ جبریل کے چوتھے حصے میں شامل ہے۔ اس مجموعے کی اشاعت 1935 میں ہوئی۔",
+      "summaryEnglish": "This rubai is part of the fourth section of Allama Iqbal's collection Bal-e-Jibril, which was published in 1935.",
+      "confidence": "likely",
+      "sourceNote": "Context is derived from the collection-level publication data of Bal-e-Jibril."
+    },
+    "editorialWarnings": [
+      "The interpretation of 'Harf-e-Razi' as a critique of philosophical discourse is a common literary reading but remains an interpretation rather than a verified fact.",
+      "The specific date and place of composition for this individual rubai are not explicitly stated in the source metadata."
+    ]
+  }
+}

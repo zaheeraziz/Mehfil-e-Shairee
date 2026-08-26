@@ -1,0 +1,312 @@
+{
+  "schemaVersion": 1,
+  "id": "bal-e-jibril-part06-04-عبد-الرحمن-اول-کا-بویا-ہوا-کھجور",
+  "status": "draft",
+  "generatedAt": "2026-08-26T13:10:26.240Z",
+  "generator": {
+    "provider": "google-gemini-ai-studio",
+    "model": "gemini-3.1-flash-lite"
+  },
+  "usage": {
+    "source": "generateContent.usageMetadata",
+    "inputTokens": 908,
+    "cachedInputTokens": 0,
+    "outputTokens": 1901,
+    "thinkingTokens": 0,
+    "totalTokens": 2809
+  },
+  "cost": {
+    "currency": "USD",
+    "tier": "paid-standard",
+    "inputUsd": 0.000227,
+    "uncachedInputUsd": 0.000227,
+    "cachedInputUsd": 0,
+    "outputUsd": 0.0028515,
+    "totalUsd": 0.0030784999999999996,
+    "rates": {
+      "inputPerMillionTokens": 0.25,
+      "cachedInputPerMillionTokens": 0.025,
+      "outputPerMillionTokens": 1.5,
+      "outputIncludesThinking": true
+    },
+    "pricingCheckedOn": "2026-06-25",
+    "pricingSourceUrl": "https://ai.google.dev/gemini-api/docs/pricing"
+  },
+  "source": {
+    "id": "bal-e-jibril-part06-04-عبد-الرحمن-اول-کا-بویا-ہوا-کھجور",
+    "title": "عبد الرحمن اول کا بویا ہوا کھجور کا پہلا درخت سرزمین اندلس میں یہ اشعار جو عبد الرحمن اول کی تصنیف سے ہیں، 'تاریخ المقری' میں درج ہیں مندرجہ ذیل اردو نظم ان کا آزاد ترجمہ ہے ( درخت مذکور مدینتہ الزہرا میں بویا گیا تھا (",
+    "sourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part06/04.htm",
+    "legacySourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part06/04.htm",
+    "sequence": 122,
+    "section": {
+      "key": "part06",
+      "kind": "poem",
+      "collection": "بالِ جبریل · منظومات"
+    },
+    "collection": "بالِ جبریل · منظومات",
+    "sourceChecked": true,
+    "importStatus": "reviewed_against_iqbal_academy_html",
+    "reviewNotes": [
+      "Promoted from full-book Academy import for batch generation.",
+      "Generated explanation, translation, context, and word meanings still require editorial review before public use."
+    ],
+    "verses": [
+      {
+        "lines": [
+          "میری آنکھوں کا نور ہے تو",
+          "میرے دل کا سرور ہے تو"
+        ]
+      },
+      {
+        "lines": [
+          "اپنی وادی سے دور ہوں میں",
+          "میرے لیے نخل طور ہے تو"
+        ]
+      },
+      {
+        "lines": [
+          "مغرب کی ہوا نے تجھ کو پالا",
+          "صحرائے عرب کی حور ہے تو"
+        ]
+      },
+      {
+        "lines": [
+          "پردیس میں ناصبور ہوں میں",
+          "پردیس میں ناصبور ہے تو"
+        ]
+      },
+      {
+        "lines": [
+          "غربت کی ہوا میں بارور ہو",
+          "ساقی تیرا نم سحر ہو"
+        ]
+      },
+      {
+        "lines": [
+          "عالم کا عجیب ہے نظارہ",
+          "دامان نگہ ہے پارہ پارہ"
+        ]
+      },
+      {
+        "lines": [
+          "ہمت کو شناوری مبارک!",
+          "پیدا نہیں بحر کا کنارہ"
+        ]
+      },
+      {
+        "lines": [
+          "ہے سوز دروں سے زندگانی",
+          "اٹھتا نہیں خاک سے شرارہ"
+        ]
+      },
+      {
+        "lines": [
+          "صبح غربت میں اور چمکا",
+          "ٹوٹا ہوا شام کا ستارہ"
+        ]
+      },
+      {
+        "lines": [
+          "مومن کے جہاں کی حد نہیں ہے",
+          "مومن کا مقام ہر کہیں ہے"
+        ]
+      }
+    ],
+    "verification": {
+      "source": "Iqbal Academy Pakistan Unicode HTML",
+      "checkedOn": "2026-08-26",
+      "note": "Promoted from the full-book Academy import for batch generation."
+    }
+  },
+  "annotations": {
+    "verseAnnotations": [
+      {
+        "verseIndex": 0,
+        "explanationUrdu": "اس شعر میں شاعر کھجور کے درخت کو مخاطب کر کے اپنی گہری جذباتی وابستگی کا اظہار کر رہا ہے۔ اسے اپنی آنکھوں کی روشنی اور دل کا سکون قرار دیا گیا ہے۔",
+        "englishTranslation": "You are the light of my eyes, you are the joy of my heart.",
+        "difficultWords": [
+          {
+            "term": "نور",
+            "meaningUrdu": "روشنی"
+          },
+          {
+            "term": "سرور",
+            "meaningUrdu": "خوشی، سکون"
+          }
+        ]
+      },
+      {
+        "verseIndex": 1,
+        "explanationUrdu": "شاعر خود کو اپنی اصل سرزمین سے دور محسوس کرتا ہے اور اس درخت کو اپنے لیے کوہِ طور کی طرح مقدس اور تسلی بخش مانتا ہے۔",
+        "englishTranslation": "I am far from my valley, for me you are the palm of Sinai.",
+        "difficultWords": [
+          {
+            "term": "وادی",
+            "meaningUrdu": "گھاٹی، سرزمین"
+          },
+          {
+            "term": "نخل",
+            "meaningUrdu": "کھجور کا درخت"
+          },
+          {
+            "term": "طور",
+            "meaningUrdu": "کوہِ طور"
+          }
+        ]
+      },
+      {
+        "verseIndex": 2,
+        "explanationUrdu": "یہاں مغرب کی آب و ہوا میں پلنے والے درخت کو عرب کے صحرا کی خوبصورتی اور یادگار سے تشبیہ دی گئی ہے۔",
+        "englishTranslation": "The wind of the West has nurtured you, you are the houri of the Arabian desert.",
+        "difficultWords": [
+          {
+            "term": "مغرب",
+            "meaningUrdu": "مغربی سمت"
+          },
+          {
+            "term": "صحرائے عرب",
+            "meaningUrdu": "عرب کا ریگستان"
+          },
+          {
+            "term": "حور",
+            "meaningUrdu": "حسین و جمیل ہستی"
+          }
+        ]
+      },
+      {
+        "verseIndex": 3,
+        "explanationUrdu": "شاعر اور درخت دونوں پردیس میں ہیں اور دونوں ہی بے چینی اور اضطراب کی کیفیت میں مبتلا معلوم ہوتے ہیں۔",
+        "englishTranslation": "I am restless in a foreign land, you are restless in a foreign land.",
+        "difficultWords": [
+          {
+            "term": "پردیس",
+            "meaningUrdu": "غیر ملک"
+          },
+          {
+            "term": "ناصبور",
+            "meaningUrdu": "بے چین، بے قرار"
+          }
+        ]
+      },
+      {
+        "verseIndex": 4,
+        "explanationUrdu": "شاعر درخت کے لیے دعا گو ہے کہ وہ پردیس کی ہوا میں بھی پھل پھول سکے اور اسے صبح کی شبنم نصیب ہو۔",
+        "englishTranslation": "May you be fruitful in the air of exile, may your cupbearer be the moisture of dawn.",
+        "difficultWords": [
+          {
+            "term": "غربت",
+            "meaningUrdu": "پردیس"
+          },
+          {
+            "term": "بارور",
+            "meaningUrdu": "پھل دینے والا"
+          },
+          {
+            "term": "نم سحر",
+            "meaningUrdu": "صبح کی نمی"
+          }
+        ]
+      },
+      {
+        "verseIndex": 5,
+        "explanationUrdu": "دنیا کے مناظر حیران کن ہیں اور شاعر کی نگاہ ان مناظر کو سمیٹنے کی کوشش میں بکھر رہی ہے۔",
+        "englishTranslation": "The spectacle of the world is strange, the skirt of my vision is torn to pieces.",
+        "difficultWords": [
+          {
+            "term": "عالم",
+            "meaningUrdu": "دنیا"
+          },
+          {
+            "term": "دامان نگہ",
+            "meaningUrdu": "نظر کا دامن"
+          },
+          {
+            "term": "پارہ پارہ",
+            "meaningUrdu": "ٹکڑے ٹکڑے"
+          }
+        ]
+      },
+      {
+        "verseIndex": 6,
+        "explanationUrdu": "شاعر ہمت کو سمندر میں تیرنے کی صلاحیت سے تشبیہ دیتا ہے اور کہتا ہے کہ اس سمندر کا کوئی کنارہ نہیں ہے۔",
+        "englishTranslation": "Congratulations to courage for its swimming! The ocean has no shore.",
+        "difficultWords": [
+          {
+            "term": "شناوری",
+            "meaningUrdu": "تیرنا"
+          },
+          {
+            "term": "بحر",
+            "meaningUrdu": "سمندر"
+          }
+        ]
+      },
+      {
+        "verseIndex": 7,
+        "explanationUrdu": "زندگی کا دارومدار اندرونی تڑپ اور جذبے پر ہے، جس کے بغیر مٹی سے کوئی چنگاری نہیں اٹھ سکتی۔",
+        "englishTranslation": "Life is through inner burning, no spark rises from the dust.",
+        "difficultWords": [
+          {
+            "term": "سوز دروں",
+            "meaningUrdu": "اندرونی جلن یا تڑپ"
+          },
+          {
+            "term": "شرارہ",
+            "meaningUrdu": "چنگاری"
+          }
+        ]
+      },
+      {
+        "verseIndex": 8,
+        "explanationUrdu": "پردیس کی صبح میں یہ درخت شام کے ٹوٹے ہوئے ستارے کی طرح چمک رہا ہے، جو اپنی اصلیت کی یاد دلاتا ہے۔",
+        "englishTranslation": "In the morning of exile, it shone even more, a broken star of the evening.",
+        "difficultWords": [
+          {
+            "term": "صبح غربت",
+            "meaningUrdu": "پردیس کی صبح"
+          },
+          {
+            "term": "ستارہ",
+            "meaningUrdu": "تارا"
+          }
+        ]
+      },
+      {
+        "verseIndex": 9,
+        "explanationUrdu": "مومن کی دنیا کی کوئی حد نہیں ہے اور اس کا مقام ہر جگہ موجود ہے، یعنی وہ ہر جگہ اپنی پہچان بنا سکتا ہے۔",
+        "englishTranslation": "There is no limit to the world of the believer, the believer's place is everywhere.",
+        "difficultWords": [
+          {
+            "term": "مومن",
+            "meaningUrdu": "ایمان والا"
+          },
+          {
+            "term": "حد",
+            "meaningUrdu": "سرحد، انتہا"
+          }
+        ]
+      }
+    ],
+    "reflectionQuestion": "How does the poet use the imagery of a palm tree in a foreign land to reflect on the human experience of exile and identity?",
+    "takeaway": "The poem uses the metaphor of a transplanted tree to explore themes of displacement, resilience, and the universal nature of the believer's spirit.",
+    "themes": [
+      "Exile",
+      "Identity",
+      "Resilience",
+      "Nature",
+      "Spirituality"
+    ],
+    "historicalContext": {
+      "period": "Unknown",
+      "place": "Unknown",
+      "summaryUrdu": "یہ نظم بالِ جبریل میں شامل ہے اور اس کا تعلق عبد الرحمن اول کی تاریخ سے منسوب ایک روایت سے ہے۔",
+      "summaryEnglish": "This poem is included in Bal-e-Jibril and is based on a tradition attributed to the history of Abd al-Rahman I.",
+      "confidence": "likely",
+      "sourceNote": "The poem is explicitly identified as an adaptation of verses attributed to Abd al-Rahman I in the provided metadata."
+    },
+    "editorialWarnings": [
+      "The poem is presented as an 'azad tarjuma' (free translation) of historical verses; therefore, it should not be treated as a literal historical document.",
+      "The attribution to Abd al-Rahman I is based on the provided source metadata and requires verification against historical texts for academic rigor."
+    ]
+  }
+}

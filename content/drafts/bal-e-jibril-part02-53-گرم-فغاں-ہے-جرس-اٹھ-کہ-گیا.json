@@ -1,0 +1,219 @@
+{
+  "schemaVersion": 1,
+  "id": "bal-e-jibril-part02-53-گرم-فغاں-ہے-جرس-اٹھ-کہ-گیا",
+  "status": "draft",
+  "generatedAt": "2026-08-26T12:52:37.835Z",
+  "generator": {
+    "provider": "google-gemini-ai-studio",
+    "model": "gemini-3.1-flash-lite"
+  },
+  "usage": {
+    "source": "generateContent.usageMetadata",
+    "inputTokens": 807,
+    "cachedInputTokens": 0,
+    "outputTokens": 1415,
+    "thinkingTokens": 0,
+    "totalTokens": 2222
+  },
+  "cost": {
+    "currency": "USD",
+    "tier": "paid-standard",
+    "inputUsd": 0.00020175,
+    "uncachedInputUsd": 0.00020175,
+    "cachedInputUsd": 0,
+    "outputUsd": 0.0021225000000000003,
+    "totalUsd": 0.0023242500000000004,
+    "rates": {
+      "inputPerMillionTokens": 0.25,
+      "cachedInputPerMillionTokens": 0.025,
+      "outputPerMillionTokens": 1.5,
+      "outputIncludesThinking": true
+    },
+    "pricingCheckedOn": "2026-06-25",
+    "pricingSourceUrl": "https://ai.google.dev/gemini-api/docs/pricing"
+  },
+  "source": {
+    "id": "bal-e-jibril-part02-53-گرم-فغاں-ہے-جرس-اٹھ-کہ-گیا",
+    "title": "گرم فغاں ہے جرس، اٹھ کہ گیا قافلہ",
+    "sourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part02/53.htm",
+    "legacySourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part02/53.htm",
+    "sequence": 69,
+    "section": {
+      "key": "part02",
+      "kind": "ghazal",
+      "collection": "بالِ جبریل · حصہ دوم"
+    },
+    "collection": "بالِ جبریل · حصہ دوم",
+    "sourceChecked": true,
+    "importStatus": "reviewed_against_iqbal_academy_html",
+    "reviewNotes": [
+      "Promoted from full-book Academy import for batch generation.",
+      "Generated explanation, translation, context, and word meanings still require editorial review before public use.",
+      "Importer repair: Replaced the Academy HTML encoding artifact راحuلہ with راحلہ."
+    ],
+    "verses": [
+      {
+        "lines": [
+          "گرم فغاں ہے جرس، اٹھ کہ گیا قافلہ",
+          "وائے وہ رہرو کہ ہے منتظر راحلہ!"
+        ]
+      },
+      {
+        "lines": [
+          "تیری طبیعت ہے اور، تیرا زمانہ ہے اور",
+          "تیرے موافق نہیں خانقہی سلسلہ"
+        ]
+      },
+      {
+        "lines": [
+          "دل ہو غلام خرد یا کہ امام خرد",
+          "سالک رہ، ہوشیار! سخت ہے یہ مرحلہ"
+        ]
+      },
+      {
+        "lines": [
+          "اس کی خودی ہے ابھی شام و سحر میں اسیر",
+          "گردش دوراں کا ہے جس کی زباں پر گلہ"
+        ]
+      },
+      {
+        "lines": [
+          "تیرے نفس سے ہوئی آتش گل تیز تر",
+          "مرغ چمن! ہے یہی تیری نوا کا صلہ"
+        ]
+      }
+    ],
+    "verification": {
+      "source": "Iqbal Academy Pakistan Unicode HTML",
+      "checkedOn": "2026-08-26",
+      "note": "Promoted from the full-book Academy import for batch generation."
+    }
+  },
+  "annotations": {
+    "verseAnnotations": [
+      {
+        "verseIndex": 0,
+        "explanationUrdu": "شاعر اس شعر میں وقت کے گزرنے اور زندگی کے سفر کی طرف اشارہ کر رہا ہے۔ جرس کی آواز قافلے کے روانہ ہونے کی علامت ہے، اور جو مسافر ابھی تک تیاری میں مصروف ہے، اس کی غفلت پر افسوس کا اظہار کیا گیا ہے۔",
+        "englishTranslation": "The bell is crying out, arise, for the caravan has departed; woe to the traveler who is still waiting for the camel.",
+        "difficultWords": [
+          {
+            "term": "گرم فغاں",
+            "meaningUrdu": "شور مچانا، فریاد کرنا"
+          },
+          {
+            "term": "جرس",
+            "meaningUrdu": "گھنٹی"
+          },
+          {
+            "term": "رہرو",
+            "meaningUrdu": "مسافر"
+          },
+          {
+            "term": "راحلہ",
+            "meaningUrdu": "سواری کا اونٹ"
+          }
+        ]
+      },
+      {
+        "verseIndex": 1,
+        "explanationUrdu": "یہاں اقبال موجودہ دور کے تقاضوں اور پرانے روایتی نظاموں کے درمیان فرق کو واضح کر رہے ہیں۔ ان کا کہنا ہے کہ آج کے دور کے لیے خانقاہی نظام موزوں نہیں رہا۔",
+        "englishTranslation": "Your nature is different, and your era is different; the monastic order is not in harmony with you.",
+        "difficultWords": [
+          {
+            "term": "طبیعت",
+            "meaningUrdu": "مزاج"
+          },
+          {
+            "term": "موافق",
+            "meaningUrdu": "مطابق"
+          },
+          {
+            "term": "خانقہی سلسلہ",
+            "meaningUrdu": "تصوف کا روایتی نظام"
+          }
+        ]
+      },
+      {
+        "verseIndex": 2,
+        "explanationUrdu": "اس شعر میں عقل اور دل کے تعلق پر بات کی گئی ہے۔ چاہے عقل دل کی تابع ہو یا دل عقل کا، راہِ سلوک میں ہر حال میں ہوشیار رہنے کی تلقین کی گئی ہے کیونکہ یہ راستہ مشکل ہے۔",
+        "englishTranslation": "Whether the heart is the slave of intellect or the leader of intellect, O traveler, be alert! This stage is difficult.",
+        "difficultWords": [
+          {
+            "term": "خرد",
+            "meaningUrdu": "عقل"
+          },
+          {
+            "term": "سالک",
+            "meaningUrdu": "راہ چلنے والا"
+          },
+          {
+            "term": "مرحلہ",
+            "meaningUrdu": "منزل، مقام"
+          }
+        ]
+      },
+      {
+        "verseIndex": 3,
+        "explanationUrdu": "یہاں خودی کی کمزوری کی نشاندہی کی گئی ہے۔ جو شخص ہر وقت زمانے کی گردش کا شکوہ کرتا ہے، اس کی خودی ابھی تک وقت کی قید سے آزاد نہیں ہو سکی۔",
+        "englishTranslation": "His selfhood is still captive in the evening and morning; he who has complaints of the turning of time on his tongue.",
+        "difficultWords": [
+          {
+            "term": "خودی",
+            "meaningUrdu": "انا، ذات"
+          },
+          {
+            "term": "اسیر",
+            "meaningUrdu": "قیدی"
+          },
+          {
+            "term": "گردش دوراں",
+            "meaningUrdu": "وقت کا بدلنا"
+          }
+        ]
+      },
+      {
+        "verseIndex": 4,
+        "explanationUrdu": "شاعر یہاں ایک تنبیہ کر رہے ہیں کہ انسان کے اپنے اعمال ہی اس کے لیے مشکلات پیدا کرتے ہیں۔ مرغِ چمن کو مخاطب کر کے کہا گیا ہے کہ تمہاری اپنی آواز ہی تمہارے لیے مصیبت کا سبب بنی ہے۔",
+        "englishTranslation": "Through your breath, the fire of the rose became more intense; O bird of the garden! This is the reward for your song.",
+        "difficultWords": [
+          {
+            "term": "نفس",
+            "meaningUrdu": "سانس"
+          },
+          {
+            "term": "آتش گل",
+            "meaningUrdu": "پھول کی آگ"
+          },
+          {
+            "term": "نوا",
+            "meaningUrdu": "آواز"
+          },
+          {
+            "term": "صلہ",
+            "meaningUrdu": "بدلہ، انعام"
+          }
+        ]
+      }
+    ],
+    "reflectionQuestion": "How does the poet's critique of the 'monastic order' (khanqahi silsila) reflect the changing demands of the modern era as perceived by Iqbal?",
+    "takeaway": "The poem emphasizes the necessity of self-awareness, the importance of adapting to the demands of one's time, and the dangers of remaining trapped in complaints or outdated traditions.",
+    "themes": [
+      "Selfhood (Khudi)",
+      "Time and Change",
+      "Intellect vs. Heart",
+      "Action vs. Complacency"
+    ],
+    "historicalContext": {
+      "period": "Bal-e-Jibril (1935)",
+      "place": "Unknown",
+      "summaryUrdu": "یہ نظم بالِ جبریل کے دوسرے حصے میں شامل ہے جو اقبال کی پختہ فکری دور کی نمائندگی کرتی ہے۔",
+      "summaryEnglish": "This poem is part of the second section of Bal-e-Jibril, representing Iqbal's mature philosophical period.",
+      "confidence": "likely",
+      "sourceNote": "The poem is verified as part of the Bal-e-Jibril collection via Iqbal Academy Pakistan."
+    },
+    "editorialWarnings": [
+      "The interpretation of 'khanqahi silsila' as a critique of institutionalized Sufism is a common scholarly view but remains an interpretation.",
+      "The metaphorical link between 'fire of the rose' and the 'bird's song' is subjective and may vary based on different literary perspectives."
+    ]
+  }
+}

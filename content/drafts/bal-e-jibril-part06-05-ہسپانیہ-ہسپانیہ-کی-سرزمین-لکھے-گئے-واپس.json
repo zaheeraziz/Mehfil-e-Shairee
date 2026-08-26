@@ -1,0 +1,229 @@
+{
+  "schemaVersion": 1,
+  "id": "bal-e-jibril-part06-05-ہسپانیہ-ہسپانیہ-کی-سرزمین-لکھے-گئے-واپس",
+  "status": "draft",
+  "generatedAt": "2026-08-26T13:10:32.685Z",
+  "generator": {
+    "provider": "google-gemini-ai-studio",
+    "model": "gemini-3.1-flash-lite"
+  },
+  "usage": {
+    "source": "generateContent.usageMetadata",
+    "inputTokens": 863,
+    "cachedInputTokens": 0,
+    "outputTokens": 1420,
+    "thinkingTokens": 0,
+    "totalTokens": 2283
+  },
+  "cost": {
+    "currency": "USD",
+    "tier": "paid-standard",
+    "inputUsd": 0.00021575,
+    "uncachedInputUsd": 0.00021575,
+    "cachedInputUsd": 0,
+    "outputUsd": 0.00213,
+    "totalUsd": 0.0023457499999999997,
+    "rates": {
+      "inputPerMillionTokens": 0.25,
+      "cachedInputPerMillionTokens": 0.025,
+      "outputPerMillionTokens": 1.5,
+      "outputIncludesThinking": true
+    },
+    "pricingCheckedOn": "2026-06-25",
+    "pricingSourceUrl": "https://ai.google.dev/gemini-api/docs/pricing"
+  },
+  "source": {
+    "id": "bal-e-jibril-part06-05-ہسپانیہ-ہسپانیہ-کی-سرزمین-لکھے-گئے-واپس",
+    "title": "ہسپانیہ ( ہسپانیہ کی سرزمین لکھے گئے ( ( واپس آتے ہوئے (",
+    "sourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part06/05.htm",
+    "legacySourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part06/05.htm",
+    "sequence": 123,
+    "section": {
+      "key": "part06",
+      "kind": "poem",
+      "collection": "بالِ جبریل · منظومات"
+    },
+    "collection": "بالِ جبریل · منظومات",
+    "sourceChecked": true,
+    "importStatus": "reviewed_against_iqbal_academy_html",
+    "reviewNotes": [
+      "Promoted from full-book Academy import for batch generation.",
+      "Generated explanation, translation, context, and word meanings still require editorial review before public use."
+    ],
+    "verses": [
+      {
+        "lines": [
+          "ہسپانیہ تو خون مسلماں کا امیں ہے",
+          "مانند حرم پاک ہے تو میری نظر میں"
+        ]
+      },
+      {
+        "lines": [
+          "پوشیدہ تری خاک میں سجدوں کے نشاں ہیں",
+          "خاموش اذانیں ہیں تری باد سحر میں"
+        ]
+      },
+      {
+        "lines": [
+          "روشن تھیں ستاروں کی طرح ان کی سنانیں",
+          "خیمے تھے کبھی جن کے ترے کوہ و کمر میں"
+        ]
+      },
+      {
+        "lines": [
+          "پھر تیرے حسینوں کو ضرورت ہے حنا کی؟",
+          "باقی ہے ابھی رنگ مرے خون جگر میں!"
+        ]
+      },
+      {
+        "lines": [
+          "کیونکر خس و خاشاک سے دب جائے مسلماں",
+          "مانا، وہ تب و تاب نہیں اس کے شرر میں"
+        ]
+      },
+      {
+        "lines": [
+          "غرناطہ بھی دیکھا مری آنکھوں نے و لیکن",
+          "تسکین مسافر نہ سفر میں نہ حضر میں"
+        ]
+      },
+      {
+        "lines": [
+          "دیکھا بھی دکھایا بھی، سنایا بھی سنا بھی",
+          "ہے دل کی تسلی نہ نظر میں، نہ خبر میں!"
+        ]
+      }
+    ],
+    "verification": {
+      "source": "Iqbal Academy Pakistan Unicode HTML",
+      "checkedOn": "2026-08-26",
+      "note": "Promoted from the full-book Academy import for batch generation."
+    }
+  },
+  "annotations": {
+    "verseAnnotations": [
+      {
+        "verseIndex": 0,
+        "explanationUrdu": "شاعر ہسپانیہ کی سرزمین کو مسلمانوں کی تاریخ اور قربانیوں کا امین قرار دے رہا ہے اور اسے ایک مقدس مقام کی حیثیت دیتا ہے۔",
+        "englishTranslation": "Spain, you are the trustee of Muslim blood; in my eyes, you are like the sacred Haram.",
+        "difficultWords": [
+          {
+            "term": "امیں",
+            "meaningUrdu": "امین، محافظ"
+          },
+          {
+            "term": "حرم",
+            "meaningUrdu": "مقدس جگہ، کعبہ"
+          }
+        ]
+      },
+      {
+        "verseIndex": 1,
+        "explanationUrdu": "یہاں اس بات کی طرف اشارہ ہے کہ ہسپانیہ کی مٹی میں مسلمانوں کی عبادت کے اثرات موجود ہیں اور وہاں کی ہواؤں میں ماضی کی اذانوں کی گونج محسوس ہوتی ہے۔",
+        "englishTranslation": "The marks of prostrations are hidden in your soil; there are silent calls to prayer in your morning breeze.",
+        "difficultWords": [
+          {
+            "term": "پوشیدہ",
+            "meaningUrdu": "چھپا ہوا"
+          },
+          {
+            "term": "باد سحر",
+            "meaningUrdu": "صبح کی ہوا"
+          }
+        ]
+      },
+      {
+        "verseIndex": 2,
+        "explanationUrdu": "شاعر ماضی کے ان مجاہدین کو یاد کر رہا ہے جن کے نیزے ستاروں کی طرح چمکتے تھے اور جن کے خیمے ہسپانیہ کے پہاڑوں اور میدانوں میں نصب تھے۔",
+        "englishTranslation": "Their spears were bright like stars; those who once had their tents in your mountains and plains.",
+        "difficultWords": [
+          {
+            "term": "سنانیں",
+            "meaningUrdu": "نیزوں کی نوکیں"
+          },
+          {
+            "term": "کوہ و کمر",
+            "meaningUrdu": "پہاڑ اور میدان"
+          }
+        ]
+      },
+      {
+        "verseIndex": 3,
+        "explanationUrdu": "شاعر سوال کرتا ہے کہ کیا آج بھی ہسپانیہ کے لوگوں کو ظاہری آرائش کی ضرورت ہے، جبکہ اس کے اپنے دل میں ابھی بھی ماضی کا جوش اور خونِ جگر باقی ہے۔",
+        "englishTranslation": "Do your beauties still need henna? The color still remains in my heart's blood!",
+        "difficultWords": [
+          {
+            "term": "حسینوں",
+            "meaningUrdu": "خوبصورت لوگ"
+          },
+          {
+            "term": "حنا",
+            "meaningUrdu": "مہندی"
+          }
+        ]
+      },
+      {
+        "verseIndex": 4,
+        "explanationUrdu": "شاعر کہتا ہے کہ اگرچہ آج مسلمانوں میں پہلے جیسی تڑپ نہیں رہی، لیکن وہ اتنے کمزور نہیں کہ معمولی رکاوٹوں سے دب جائیں۔",
+        "englishTranslation": "How can a Muslim be suppressed by mere straw and debris? Granted, that heat and glow is not in his spark anymore.",
+        "difficultWords": [
+          {
+            "term": "خس و خاشاک",
+            "meaningUrdu": "تنکے اور کوڑا کرکٹ"
+          },
+          {
+            "term": "تب و تاب",
+            "meaningUrdu": "گرمی اور چمک"
+          }
+        ]
+      },
+      {
+        "verseIndex": 5,
+        "explanationUrdu": "شاعر غرناطہ کے دورے کا ذکر کرتا ہے اور بتاتا ہے کہ وہاں جا کر بھی اس کے دل کو سکون نہیں ملا، نہ سفر میں اور نہ قیام میں۔",
+        "englishTranslation": "My eyes also saw Granada, but there is no solace for the traveler, neither in travel nor in staying.",
+        "difficultWords": [
+          {
+            "term": "تسکین",
+            "meaningUrdu": "اطمینان، سکون"
+          },
+          {
+            "term": "حضر",
+            "meaningUrdu": "قیام، ٹھہرنا"
+          }
+        ]
+      },
+      {
+        "verseIndex": 6,
+        "explanationUrdu": "شاعر اپنی بے چینی کا اظہار کرتا ہے کہ اس نے سب کچھ دیکھ لیا اور سنا دیا، مگر دل کی تسلی نہ تو دیکھنے سے ہوئی اور نہ ہی خبروں سے۔",
+        "englishTranslation": "I have seen, I have shown, I have heard, and I have made heard; there is no solace for the heart, neither in sight nor in news.",
+        "difficultWords": [
+          {
+            "term": "تسلی",
+            "meaningUrdu": "اطمینان"
+          }
+        ]
+      }
+    ],
+    "reflectionQuestion": "How does the poet use the landscape of Spain to reflect on the historical decline of Muslim civilization?",
+    "takeaway": "The poem serves as a melancholic reflection on the lost glory of Muslim Spain, emphasizing that physical travel to historical sites cannot replace the spiritual connection or the inner vitality of a community.",
+    "themes": [
+      "Historical Nostalgia",
+      "Muslim Heritage",
+      "Spiritual Disquiet",
+      "Loss and Decline"
+    ],
+    "historicalContext": {
+      "period": "Unknown",
+      "place": "Spain",
+      "summaryUrdu": "یہ نظم بالِ جبریل کا حصہ ہے جو علامہ اقبال کے ہسپانیہ کے سفر کے دوران یا اس سے واپسی پر لکھی گئی۔",
+      "summaryEnglish": "This poem is part of Bal-e-Jibril and was written during or upon returning from Allama Iqbal's visit to Spain.",
+      "confidence": "likely",
+      "sourceNote": "The title explicitly mentions the land of Spain and the context of returning."
+    },
+    "editorialWarnings": [
+      "The exact date of composition is not provided in the metadata.",
+      "The interpretation of 'blood of the Muslim' as a metaphor for history is a common literary reading but remains an interpretation.",
+      "The poem's specific emotional state is inferred from the text and may vary by reader."
+    ]
+  }
+}

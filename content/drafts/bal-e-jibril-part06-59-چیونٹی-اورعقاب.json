@@ -1,0 +1,138 @@
+{
+  "schemaVersion": 1,
+  "id": "bal-e-jibril-part06-59-چیونٹی-اورعقاب",
+  "status": "draft",
+  "generatedAt": "2026-08-26T13:43:04.413Z",
+  "generator": {
+    "provider": "google-gemini-ai-studio",
+    "model": "gemini-3.1-flash-lite"
+  },
+  "usage": {
+    "source": "generateContent.usageMetadata",
+    "inputTokens": 771,
+    "cachedInputTokens": 0,
+    "outputTokens": 780,
+    "thinkingTokens": 0,
+    "totalTokens": 1551
+  },
+  "cost": {
+    "currency": "USD",
+    "tier": "paid-standard",
+    "inputUsd": 0.00019275,
+    "uncachedInputUsd": 0.00019275,
+    "cachedInputUsd": 0,
+    "outputUsd": 0.00117,
+    "totalUsd": 0.00136275,
+    "rates": {
+      "inputPerMillionTokens": 0.25,
+      "cachedInputPerMillionTokens": 0.025,
+      "outputPerMillionTokens": 1.5,
+      "outputIncludesThinking": true
+    },
+    "pricingCheckedOn": "2026-06-25",
+    "pricingSourceUrl": "https://ai.google.dev/gemini-api/docs/pricing"
+  },
+  "source": {
+    "id": "bal-e-jibril-part06-59-چیونٹی-اورعقاب",
+    "title": "چیونٹی اورعقاب",
+    "sourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part06/59.htm",
+    "legacySourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part06/59.htm",
+    "sequence": 177,
+    "section": {
+      "key": "part06",
+      "kind": "poem",
+      "collection": "بالِ جبریل · منظومات"
+    },
+    "collection": "بالِ جبریل · منظومات",
+    "sourceChecked": true,
+    "importStatus": "reviewed_against_iqbal_academy_html",
+    "reviewNotes": [
+      "Promoted from full-book Academy import for batch generation.",
+      "Generated explanation, translation, context, and word meanings still require editorial review before public use.",
+      "Importer repair: Separated چیونٹی and عقاب speaker labels from 2 complete dialogue couplets and retained each speaker as verse metadata."
+    ],
+    "verses": [
+      {
+        "speaker": "چیونٹی",
+        "lines": [
+          "میں پائمال و خوار و پریشان و دردمند",
+          "تیرا مقام کیوں ہے ستاروں سے بھی بلند؟"
+        ]
+      },
+      {
+        "speaker": "عقاب",
+        "lines": [
+          "تو رزق اپنا ڈھونڈتی ہے خاک راہ میں",
+          "میں نہ سپہر کو نہیں لاتا نگاہ میں!"
+        ]
+      }
+    ],
+    "verification": {
+      "source": "Iqbal Academy Pakistan Unicode HTML",
+      "checkedOn": "2026-08-26",
+      "note": "Promoted from the full-book Academy import for batch generation."
+    }
+  },
+  "annotations": {
+    "verseAnnotations": [
+      {
+        "verseIndex": 0,
+        "explanationUrdu": "اس شعر میں چیونٹی اپنی کمزوری اور زمین پر رینگنے کی مجبوری کا ذکر کر رہی ہے اور عقاب سے سوال کرتی ہے کہ اس کا مقام اتنا بلند کیوں ہے۔ یہاں چیونٹی کی عاجزی اور عقاب کی بلندی کا موازنہ کیا گیا ہے۔",
+        "englishTranslation": "I am trampled, wretched, distressed, and full of pain; why is your station higher even than the stars?",
+        "difficultWords": [
+          {
+            "term": "پائمال",
+            "meaningUrdu": "پاؤں تلے کچلا ہوا"
+          },
+          {
+            "term": "خوار",
+            "meaningUrdu": "ذلیل یا بے وقعت"
+          },
+          {
+            "term": "دردمند",
+            "meaningUrdu": "دکھیا یا تکلیف میں مبتلا"
+          }
+        ]
+      },
+      {
+        "verseIndex": 1,
+        "explanationUrdu": "عقاب جواب میں اپنی خودداری اور بلند نظری کا اظہار کرتا ہے۔ وہ کہتا ہے کہ چیونٹی کا دھیان صرف زمین پر رزق تلاش کرنے پر ہے، جبکہ وہ خود آسمان کی وسعتوں کو بھی خاطر میں نہیں لاتا۔",
+        "englishTranslation": "You search for your sustenance in the dust of the path; I do not even bring the sky into my view!",
+        "difficultWords": [
+          {
+            "term": "رزق",
+            "meaningUrdu": "کھانے پینے کا سامان"
+          },
+          {
+            "term": "خاک راہ",
+            "meaningUrdu": "راستے کی مٹی"
+          },
+          {
+            "term": "سپہر",
+            "meaningUrdu": "آسمان"
+          }
+        ]
+      }
+    ],
+    "reflectionQuestion": "How does the contrast between the ant's focus on survival and the eagle's focus on the horizon reflect different philosophies of life?",
+    "takeaway": "The poem uses a dialogue between an ant and an eagle to illustrate the difference between a life constrained by material necessity and one defined by high ambition and detachment from worldly limitations.",
+    "themes": [
+      "Ambition",
+      "Perspective",
+      "Materialism vs Idealism",
+      "Nature"
+    ],
+    "historicalContext": {
+      "period": "Bal-e-Jibril (1935)",
+      "place": "Unknown",
+      "summaryUrdu": "یہ نظم علامہ اقبال کی کتاب بالِ جبریل کے چھٹے حصے میں شامل ہے۔ اس نظم کے لکھنے کے مقام کے بارے میں کوئی حتمی معلومات دستیاب نہیں ہیں۔",
+      "summaryEnglish": "This poem is included in the sixth section of Allama Iqbal's collection Bal-e-Jibril. No specific information regarding the place of composition is available.",
+      "confidence": "likely",
+      "sourceNote": "The collection context is verified via Iqbal Academy Pakistan, but poem-specific metadata for time and place is not provided."
+    },
+    "editorialWarnings": [
+      "The interpretation of the ant and eagle as symbols for specific human archetypes is a common literary reading but remains an interpretation rather than a literal translation.",
+      "The historical context is limited to the publication of the collection; specific composition dates for this individual poem are not provided in the source."
+    ]
+  }
+}

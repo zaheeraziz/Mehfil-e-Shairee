@@ -1,0 +1,187 @@
+{
+  "schemaVersion": 1,
+  "id": "bal-e-jibril-part06-36-خوشحال-خاں-کی-وصیت",
+  "status": "draft",
+  "generatedAt": "2026-08-26T13:38:11.109Z",
+  "generator": {
+    "provider": "google-gemini-ai-studio",
+    "model": "gemini-3.1-flash-lite"
+  },
+  "usage": {
+    "source": "generateContent.usageMetadata",
+    "inputTokens": 807,
+    "cachedInputTokens": 0,
+    "outputTokens": 1058,
+    "thinkingTokens": 0,
+    "totalTokens": 1865
+  },
+  "cost": {
+    "currency": "USD",
+    "tier": "paid-standard",
+    "inputUsd": 0.00020175,
+    "uncachedInputUsd": 0.00020175,
+    "cachedInputUsd": 0,
+    "outputUsd": 0.0015869999999999999,
+    "totalUsd": 0.00178875,
+    "rates": {
+      "inputPerMillionTokens": 0.25,
+      "cachedInputPerMillionTokens": 0.025,
+      "outputPerMillionTokens": 1.5,
+      "outputIncludesThinking": true
+    },
+    "pricingCheckedOn": "2026-06-25",
+    "pricingSourceUrl": "https://ai.google.dev/gemini-api/docs/pricing"
+  },
+  "source": {
+    "id": "bal-e-jibril-part06-36-خوشحال-خاں-کی-وصیت",
+    "title": "خوشحال خاں کی وصیت",
+    "sourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part06/36.htm",
+    "legacySourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part06/36.htm",
+    "sequence": 154,
+    "section": {
+      "key": "part06",
+      "kind": "poem",
+      "collection": "بالِ جبریل · منظومات"
+    },
+    "collection": "بالِ جبریل · منظومات",
+    "sourceChecked": true,
+    "importStatus": "reviewed_against_iqbal_academy_html",
+    "reviewNotes": [
+      "Promoted from full-book Academy import for batch generation.",
+      "Generated explanation, translation, context, and word meanings still require editorial review before public use.",
+      "Importer repair: Removed separator and biographical footnote."
+    ],
+    "verses": [
+      {
+        "lines": [
+          "قبائل ہوں ملت کی وحدت میں گم",
+          "کہ ہو نام افغانیوں کا بلند"
+        ]
+      },
+      {
+        "lines": [
+          "محبت مجھے ان جوانوں سے ہے",
+          "ستاروں پہ جو ڈالتے ہیں کمند"
+        ]
+      },
+      {
+        "lines": [
+          "مغل سے کسی طرح کمتر نہیں",
+          "قہستاں کا یہ بچہء ارجمند"
+        ]
+      },
+      {
+        "lines": [
+          "کہوں تجھ سے اے ہم نشیں دل کی بات",
+          "وہ مدفن ہے خوشحال خاں کو پسند"
+        ]
+      },
+      {
+        "lines": [
+          "اڑا کر نہ لائے جہاں باد کوہ",
+          "مغل شہسواروں کی گرد سمند!"
+        ]
+      }
+    ],
+    "verification": {
+      "source": "Iqbal Academy Pakistan Unicode HTML",
+      "checkedOn": "2026-08-26",
+      "note": "Promoted from the full-book Academy import for batch generation."
+    }
+  },
+  "annotations": {
+    "verseAnnotations": [
+      {
+        "verseIndex": 0,
+        "explanationUrdu": "اس شعر میں اتحاد کی اہمیت پر زور دیا گیا ہے۔ شاعر کا خیال ہے کہ قبائلی تقسیم کو ختم کر کے ایک قوم بننا ہی افغانوں کی بلندی کا سبب بن سکتا ہے۔",
+        "englishTranslation": "May the tribes be lost in the unity of the nation, so that the name of the Afghans may be exalted.",
+        "difficultWords": [
+          {
+            "term": "قبائل",
+            "meaningUrdu": "قبیلے کی جمع"
+          },
+          {
+            "term": "وحدت",
+            "meaningUrdu": "ایک ہونا"
+          }
+        ]
+      },
+      {
+        "verseIndex": 1,
+        "explanationUrdu": "یہاں ان نوجوانوں کی تعریف کی گئی ہے جو بلند حوصلہ رکھتے ہیں اور ناممکن کو ممکن بنانے کی صلاحیت رکھتے ہیں۔",
+        "englishTranslation": "I love those youths who cast their lasso upon the stars.",
+        "difficultWords": [
+          {
+            "term": "کمند",
+            "meaningUrdu": "رسی جو قلعہ یا بلندی پر چڑھنے کے لیے استعمال ہو"
+          }
+        ]
+      },
+      {
+        "verseIndex": 2,
+        "explanationUrdu": "شاعر پہاڑی علاقے کے نوجوانوں کی خودداری اور بہادری کو مغلوں کے مقابلے میں پیش کر رہے ہیں، جس سے ان کی عزتِ نفس کا اظہار ہوتا ہے۔",
+        "englishTranslation": "This noble child of the mountains is in no way inferior to the Mughal.",
+        "difficultWords": [
+          {
+            "term": "قہستاں",
+            "meaningUrdu": "پہاڑی علاقہ"
+          },
+          {
+            "term": "ارجمند",
+            "meaningUrdu": "عزت والا"
+          }
+        ]
+      },
+      {
+        "verseIndex": 3,
+        "explanationUrdu": "یہاں خوشحال خان خٹک کی وصیت کا ذکر ہے، جس میں وہ اپنی پسندیدہ آخری آرام گاہ کی خواہش کا اظہار کرتے ہیں۔",
+        "englishTranslation": "Let me tell you, O companion, a secret of the heart; that is the burial place desired by Khushal Khan.",
+        "difficultWords": [
+          {
+            "term": "ہم نشیں",
+            "meaningUrdu": "ساتھ بیٹھنے والا"
+          },
+          {
+            "term": "مدفن",
+            "meaningUrdu": "دفن ہونے کی جگہ"
+          }
+        ]
+      },
+      {
+        "verseIndex": 4,
+        "explanationUrdu": "اس شعر میں ایسی جگہ کا ذکر ہے جہاں مغلوں کی طاقت اور ان کے گھوڑوں کی گرد نہ پہنچ سکے، جو آزادی اور خود مختاری کی علامت ہے۔",
+        "englishTranslation": "Where the mountain wind does not blow the dust of the Mughal horsemen!",
+        "difficultWords": [
+          {
+            "term": "باد",
+            "meaningUrdu": "ہوا"
+          },
+          {
+            "term": "سمند",
+            "meaningUrdu": "گھوڑا"
+          }
+        ]
+      }
+    ],
+    "reflectionQuestion": "How does the poet use the historical figure of Khushal Khan to represent the ideals of Afghan identity and independence?",
+    "takeaway": "The poem emphasizes the necessity of national unity and the preservation of dignity against external dominance, using the legacy of Khushal Khan as a symbol of resistance.",
+    "themes": [
+      "National Unity",
+      "Youth Empowerment",
+      "Resistance",
+      "Historical Identity"
+    ],
+    "historicalContext": {
+      "period": "Unknown",
+      "place": "Unknown",
+      "summaryUrdu": "یہ نظم بالِ جبریل کے مجموعے میں شامل ہے۔ اس کے لکھنے کے مخصوص وقت اور مقام کے بارے میں مصدقہ معلومات دستیاب نہیں ہیں۔",
+      "summaryEnglish": "This poem is part of the collection Bal-e-Jibril. Specific information regarding the time and place of its composition is not available.",
+      "confidence": "unknown",
+      "sourceNote": "Source metadata provided by Iqbal Academy Pakistan does not specify the date or location of composition for this specific poem."
+    },
+    "editorialWarnings": [
+      "The interpretation of 'Mughal' as a symbol of external dominance is a common literary reading but requires further historical context to confirm the poet's specific intent.",
+      "The poem references a historical figure's will; the accuracy of this representation should be verified against the historical writings of Khushal Khan Khattak."
+    ]
+  }
+}

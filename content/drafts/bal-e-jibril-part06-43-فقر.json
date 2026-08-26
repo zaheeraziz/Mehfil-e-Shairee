@@ -1,0 +1,168 @@
+{
+  "schemaVersion": 1,
+  "id": "bal-e-jibril-part06-43-فقر",
+  "status": "draft",
+  "generatedAt": "2026-08-26T13:38:54.773Z",
+  "generator": {
+    "provider": "google-gemini-ai-studio",
+    "model": "gemini-3.1-flash-lite"
+  },
+  "usage": {
+    "source": "generateContent.usageMetadata",
+    "inputTokens": 752,
+    "cachedInputTokens": 0,
+    "outputTokens": 1064,
+    "thinkingTokens": 0,
+    "totalTokens": 1816
+  },
+  "cost": {
+    "currency": "USD",
+    "tier": "paid-standard",
+    "inputUsd": 0.000188,
+    "uncachedInputUsd": 0.000188,
+    "cachedInputUsd": 0,
+    "outputUsd": 0.0015960000000000002,
+    "totalUsd": 0.0017840000000000002,
+    "rates": {
+      "inputPerMillionTokens": 0.25,
+      "cachedInputPerMillionTokens": 0.025,
+      "outputPerMillionTokens": 1.5,
+      "outputIncludesThinking": true
+    },
+    "pricingCheckedOn": "2026-06-25",
+    "pricingSourceUrl": "https://ai.google.dev/gemini-api/docs/pricing"
+  },
+  "source": {
+    "id": "bal-e-jibril-part06-43-فقر",
+    "title": "فقر",
+    "sourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part06/43.htm",
+    "legacySourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part06/43.htm",
+    "sequence": 161,
+    "section": {
+      "key": "part06",
+      "kind": "poem",
+      "collection": "بالِ جبریل · منظومات"
+    },
+    "collection": "بالِ جبریل · منظومات",
+    "sourceChecked": true,
+    "importStatus": "reviewed_against_iqbal_academy_html",
+    "reviewNotes": [
+      "Promoted from full-book Academy import for batch generation.",
+      "Generated explanation, translation, context, and word meanings still require editorial review before public use."
+    ],
+    "verses": [
+      {
+        "lines": [
+          "اک فقر سکھاتا ہے صےاد کو نخچیری",
+          "اک فقر سے کھلتے ہیں اسرار جہاں گیری"
+        ]
+      },
+      {
+        "lines": [
+          "اک فقر سے قوموں میں مسکینی و دلگیری",
+          "اک فقر سے مٹی میں خاصیت اکسیری"
+        ]
+      },
+      {
+        "lines": [
+          "اک فقر ہے شبےری، اس فقر میں ہے میری",
+          "میراث مسلمانی، سرمایہء شبیری!"
+        ]
+      }
+    ],
+    "verification": {
+      "source": "Iqbal Academy Pakistan Unicode HTML",
+      "checkedOn": "2026-08-26",
+      "note": "Promoted from the full-book Academy import for batch generation."
+    }
+  },
+  "annotations": {
+    "verseAnnotations": [
+      {
+        "verseIndex": 0,
+        "explanationUrdu": "اس شعر میں اقبال فقر کی دو مختلف اقسام کی طرف اشارہ کر رہے ہیں۔ ایک فقر وہ ہے جو انسان کو دنیاوی شکار اور مادی کامیابیوں کی طرف مائل کرتا ہے، جبکہ دوسرا فقر وہ ہے جو انسان کو کائنات کے پوشیدہ رازوں سے آگاہ کرتا ہے اور اسے روحانی بلندی عطا کرتا ہے۔",
+        "englishTranslation": "One kind of poverty teaches the hunter the art of the chase; another kind of poverty reveals the secrets of world-conquest.",
+        "difficultWords": [
+          {
+            "term": "فقر",
+            "meaningUrdu": "درویشی یا بے نیازی"
+          },
+          {
+            "term": "نخچیری",
+            "meaningUrdu": "شکار کرنے کا عمل"
+          },
+          {
+            "term": "اسرار",
+            "meaningUrdu": "راز"
+          },
+          {
+            "term": "جہاں گیری",
+            "meaningUrdu": "دنیا پر حکمرانی"
+          }
+        ]
+      },
+      {
+        "verseIndex": 1,
+        "explanationUrdu": "شاعر یہاں بتاتے ہیں کہ فقر کی ایک قسم ایسی بھی ہے جو قوموں میں عاجزی اور اداسی پیدا کرتی ہے، مگر فقر کی دوسری قسم ایسی ہے جو عام مٹی جیسے انسان کو بھی کندن بنا دیتی ہے اور اس میں ایسی تاثیر پیدا کرتی ہے جو کسی کیمیا سے کم نہیں۔",
+        "englishTranslation": "From one kind of poverty comes humility and sorrow in nations; from another kind of poverty, the earth gains the property of alchemy.",
+        "difficultWords": [
+          {
+            "term": "مسکینی",
+            "meaningUrdu": "عاجزی یا غریبی"
+          },
+          {
+            "term": "دلگیری",
+            "meaningUrdu": "غمگینی"
+          },
+          {
+            "term": "خاصیت",
+            "meaningUrdu": "صفت"
+          },
+          {
+            "term": "اکسیری",
+            "meaningUrdu": "کیمیا گری والی صفت"
+          }
+        ]
+      },
+      {
+        "verseIndex": 2,
+        "explanationUrdu": "یہاں اقبال اس فقر کی تعریف کر رہے ہیں جو حضرت شبیر (امام حسین علیہ السلام) سے منسوب ہے۔ یہ فقر ہی اصل میں مسلمانوں کی میراث ہے اور یہی وہ سرمایہ ہے جو حق و باطل کے معرکے میں کام آتا ہے۔",
+        "englishTranslation": "There is one poverty that is 'Shabbiri' (Husaini); in this poverty lies the heritage of being a Muslim, the wealth of the Husaini spirit!",
+        "difficultWords": [
+          {
+            "term": "شبےری",
+            "meaningUrdu": "حضرت شبیر (امام حسین) سے منسوب"
+          },
+          {
+            "term": "میراث",
+            "meaningUrdu": "ورثہ"
+          },
+          {
+            "term": "سرمایہء",
+            "meaningUrdu": "دولت یا اثاثہ"
+          }
+        ]
+      }
+    ],
+    "reflectionQuestion": "How does the poet distinguish between a passive, sorrowful poverty and an active, transformative poverty?",
+    "takeaway": "The poem argues that true poverty (faqr) is not about material lack, but a spiritual state of strength and insight, exemplified by the legacy of the Husaini spirit.",
+    "themes": [
+      "Faqr (Spiritual Poverty)",
+      "Spiritual Strength",
+      "Islamic Heritage",
+      "Transformation of the Self"
+    ],
+    "historicalContext": {
+      "period": "Bal-e-Jibril (1935)",
+      "place": "Unknown",
+      "summaryUrdu": "یہ نظم بالِ جبریل کے مجموعے کا حصہ ہے جو 1935 میں شائع ہوا۔",
+      "summaryEnglish": "This poem is part of the collection Bal-e-Jibril, published in 1935.",
+      "confidence": "likely",
+      "sourceNote": "The poem is verified as part of the Bal-e-Jibril collection, but specific writing date and location are not provided in the source metadata."
+    },
+    "editorialWarnings": [
+      "The interpretation of 'Shabbiri' refers to the historical and spiritual legacy of Imam Hussain, which requires careful theological understanding.",
+      "The distinction between the two types of 'faqr' is a philosophical construct of the poet and should not be treated as a standard dictionary definition."
+    ]
+  }
+}

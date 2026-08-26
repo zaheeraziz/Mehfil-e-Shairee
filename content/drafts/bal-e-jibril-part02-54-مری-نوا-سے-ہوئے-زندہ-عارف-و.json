@@ -1,0 +1,224 @@
+{
+  "schemaVersion": 1,
+  "id": "bal-e-jibril-part02-54-مری-نوا-سے-ہوئے-زندہ-عارف-و",
+  "status": "draft",
+  "generatedAt": "2026-08-26T12:52:44.216Z",
+  "generator": {
+    "provider": "google-gemini-ai-studio",
+    "model": "gemini-3.1-flash-lite"
+  },
+  "usage": {
+    "source": "generateContent.usageMetadata",
+    "inputTokens": 814,
+    "cachedInputTokens": 0,
+    "outputTokens": 1475,
+    "thinkingTokens": 0,
+    "totalTokens": 2289
+  },
+  "cost": {
+    "currency": "USD",
+    "tier": "paid-standard",
+    "inputUsd": 0.0002035,
+    "uncachedInputUsd": 0.0002035,
+    "cachedInputUsd": 0,
+    "outputUsd": 0.0022125,
+    "totalUsd": 0.002416,
+    "rates": {
+      "inputPerMillionTokens": 0.25,
+      "cachedInputPerMillionTokens": 0.025,
+      "outputPerMillionTokens": 1.5,
+      "outputIncludesThinking": true
+    },
+    "pricingCheckedOn": "2026-06-25",
+    "pricingSourceUrl": "https://ai.google.dev/gemini-api/docs/pricing"
+  },
+  "source": {
+    "id": "bal-e-jibril-part02-54-مری-نوا-سے-ہوئے-زندہ-عارف-و",
+    "title": "مری نوا سے ہوئے زندہ عارف و عامی",
+    "sourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part02/54.htm",
+    "legacySourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part02/54.htm",
+    "sequence": 70,
+    "section": {
+      "key": "part02",
+      "kind": "ghazal",
+      "collection": "بالِ جبریل · حصہ دوم"
+    },
+    "collection": "بالِ جبریل · حصہ دوم",
+    "sourceChecked": true,
+    "importStatus": "reviewed_against_iqbal_academy_html",
+    "reviewNotes": [
+      "Promoted from full-book Academy import for batch generation.",
+      "Generated explanation, translation, context, and word meanings still require editorial review before public use."
+    ],
+    "verses": [
+      {
+        "lines": [
+          "مری نوا سے ہوئے زندہ عارف و عامی",
+          "دیا ہے میں نے انھیں ذوق آتش آشامی"
+        ]
+      },
+      {
+        "lines": [
+          "حرم کے پاس کوئی اعجمی ہے زمزمہ سنج",
+          "کہ تار تار ہوئے جامہ ہائے احرامی"
+        ]
+      },
+      {
+        "lines": [
+          "حقیقت ابدی ہے مقام شبیری",
+          "بدلتے رہتے ہیں انداز کوفی و شامی"
+        ]
+      },
+      {
+        "lines": [
+          "مجھے یہ ڈر ہے مقامر ہیں پختہ کار بہت",
+          "نہ رنگ لائے کہیں تیرے ہاتھ کی خامی"
+        ]
+      },
+      {
+        "lines": [
+          "عجب نہیں کہ مسلماں کو پھر عطا کر دیں",
+          "شکوہ سنجر و فقر جنید و بسطامی"
+        ]
+      },
+      {
+        "lines": [
+          "قبائے علم و ہنر لطف خاص ہے، ورنہ",
+          "تری نگاہ میں تھی میری ناخوش اندامی!"
+        ]
+      }
+    ],
+    "verification": {
+      "source": "Iqbal Academy Pakistan Unicode HTML",
+      "checkedOn": "2026-08-26",
+      "note": "Promoted from the full-book Academy import for batch generation."
+    }
+  },
+  "annotations": {
+    "verseAnnotations": [
+      {
+        "verseIndex": 0,
+        "explanationUrdu": "شاعر کہتا ہے کہ میری شاعری اور کلام نے عام لوگوں اور عارفوں دونوں میں ایک نئی روح پھونک دی ہے۔ میں نے ان کے اندر حق کی تلاش اور جدوجہد کا جذبہ پیدا کیا ہے۔",
+        "englishTranslation": "Through my voice, the mystic and the commoner have been brought to life; I have bestowed upon them the taste for drinking fire.",
+        "difficultWords": [
+          {
+            "term": "نوا",
+            "meaningUrdu": "آواز، کلام"
+          },
+          {
+            "term": "عارف",
+            "meaningUrdu": "خدا شناس، صوفی"
+          },
+          {
+            "term": "آتش آشامی",
+            "meaningUrdu": "آگ پینا، سخت مشکلات برداشت کرنا"
+          }
+        ]
+      },
+      {
+        "verseIndex": 1,
+        "explanationUrdu": "یہاں حرم کے قریب کسی غیر عربی بولنے والے کے نغمہ سرا ہونے کا ذکر ہے جس سے احرام پہننے والوں کے لباس کے تار تار ہونے کا اشارہ ملتا ہے، جو شاید کسی فکری انتشار کی طرف اشارہ ہو۔",
+        "englishTranslation": "Near the sanctuary, there is some non-Arab singing, such that the garments of the pilgrims have become torn to shreds.",
+        "difficultWords": [
+          {
+            "term": "اعجمی",
+            "meaningUrdu": "غیر عربی"
+          },
+          {
+            "term": "زمزمہ سنج",
+            "meaningUrdu": "گانے والا، نغمہ سرا"
+          },
+          {
+            "term": "جامہ ہائے احرامی",
+            "meaningUrdu": "احرام کے کپڑے"
+          }
+        ]
+      },
+      {
+        "verseIndex": 2,
+        "explanationUrdu": "شاعر کہتا ہے کہ حق اور سچائی کا مقام (شبیری) ہمیشہ قائم رہنے والی حقیقت ہے، جبکہ کوفی اور شامی جیسے سیاسی یا وقتی انداز بدلتے رہتے ہیں۔",
+        "englishTranslation": "The status of the Shabeeri (Husaini) path is an eternal truth; the styles of the Kufis and the Syrians keep changing.",
+        "difficultWords": [
+          {
+            "term": "ابدی",
+            "meaningUrdu": "ہمیشہ رہنے والی"
+          },
+          {
+            "term": "مقام شبیری",
+            "meaningUrdu": "حضرت امام حسین کا مقام، حق پرستی"
+          }
+        ]
+      },
+      {
+        "verseIndex": 3,
+        "explanationUrdu": "شاعر کو خدشہ ہے کہ مخالفین بہت تجربہ کار اور چالاک ہیں، کہیں ایسا نہ ہو کہ تمہاری اپنی کوتاہی کی وجہ سے کوئی نقصان ہو جائے۔",
+        "englishTranslation": "I fear that the gamblers are very experienced; may the flaw in your own hand not bring about a bad result.",
+        "difficultWords": [
+          {
+            "term": "مقامر",
+            "meaningUrdu": "جوا کھیلنے والے"
+          },
+          {
+            "term": "پختہ کار",
+            "meaningUrdu": "تجربہ کار"
+          },
+          {
+            "term": "خامی",
+            "meaningUrdu": "کمی، کوتاہی"
+          }
+        ]
+      },
+      {
+        "verseIndex": 4,
+        "explanationUrdu": "شاعر امید ظاہر کرتا ہے کہ اللہ مسلمانوں کو دوبارہ وہ شان و شوکت اور روحانی بلندی عطا کر سکتا ہے جو ماضی میں سنجر اور جنید و بسطامی کے پاس تھی۔",
+        "englishTranslation": "It is not strange if He grants the Muslim once again the majesty of Sanjar and the poverty of Junaid and Bastami.",
+        "difficultWords": [
+          {
+            "term": "شکوہ",
+            "meaningUrdu": "شان و شوکت"
+          },
+          {
+            "term": "فقر",
+            "meaningUrdu": "درویشی، استغنا"
+          }
+        ]
+      },
+      {
+        "verseIndex": 5,
+        "explanationUrdu": "علم و ہنر کا لباس ایک خاص نعمت ہے، ورنہ شاعر کہتا ہے کہ تمہاری نظر میں میری ظاہری حالت شاید ناپسندیدہ تھی۔",
+        "englishTranslation": "The robe of knowledge and art is a special favor, otherwise, in your sight, my appearance was unpleasing.",
+        "difficultWords": [
+          {
+            "term": "قبائے",
+            "meaningUrdu": "لباس، چوغہ"
+          },
+          {
+            "term": "ناخوش اندامی",
+            "meaningUrdu": "بدصورتی، ناموزوں حالت"
+          }
+        ]
+      }
+    ],
+    "reflectionQuestion": "How does the poet contrast the 'eternal truth' of the Shabeeri path with the changing political styles of his time?",
+    "takeaway": "The poem emphasizes the importance of spiritual depth, historical awareness, and the need for vigilance against experienced adversaries in the pursuit of truth.",
+    "themes": [
+      "Spiritual awakening",
+      "Historical consciousness",
+      "Truth vs. Political opportunism",
+      "Self-reflection"
+    ],
+    "historicalContext": {
+      "period": "Unknown",
+      "place": "Unknown",
+      "summaryUrdu": "یہ نظم بالِ جبریل کے حصہ دوم میں شامل ہے۔ اس کے لکھنے کے مخصوص وقت اور مقام کے بارے میں کوئی حتمی معلومات فراہم نہیں کی گئی ہیں۔",
+      "summaryEnglish": "This poem is included in the second part of Bal-e-Jibril. No specific information regarding the time or place of its composition is provided in the source metadata.",
+      "confidence": "unknown",
+      "sourceNote": "Metadata provided only identifies the collection as Bal-e-Jibril, Part 2."
+    },
+    "editorialWarnings": [
+      "The interpretation of 'Shabeeri' and 'Kufi/Shami' is based on historical and literary conventions associated with Iqbal's work, but the text itself remains open to multiple readings.",
+      "The historical context is limited to the collection level; no specific date or place of composition is available in the provided source.",
+      "The translation of 'gamblers' (مقامر) is metaphorical and requires careful contextual understanding."
+    ]
+  }
+}

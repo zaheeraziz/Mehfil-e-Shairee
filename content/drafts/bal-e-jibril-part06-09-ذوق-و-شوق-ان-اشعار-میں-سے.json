@@ -1,0 +1,758 @@
+{
+  "schemaVersion": 1,
+  "id": "bal-e-jibril-part06-09-ذوق-و-شوق-ان-اشعار-میں-سے",
+  "status": "draft",
+  "generatedAt": "2026-08-26T13:13:46.217Z",
+  "generator": {
+    "provider": "google-gemini-ai-studio",
+    "model": "gemini-3.1-flash-lite"
+  },
+  "usage": {
+    "source": "generateContent.usageMetadata",
+    "inputTokens": 1582,
+    "cachedInputTokens": 0,
+    "outputTokens": 5265,
+    "thinkingTokens": 0,
+    "totalTokens": 6847
+  },
+  "cost": {
+    "currency": "USD",
+    "tier": "paid-standard",
+    "inputUsd": 0.0003955,
+    "uncachedInputUsd": 0.0003955,
+    "cachedInputUsd": 0,
+    "outputUsd": 0.0078975,
+    "totalUsd": 0.008293,
+    "rates": {
+      "inputPerMillionTokens": 0.25,
+      "cachedInputPerMillionTokens": 0.025,
+      "outputPerMillionTokens": 1.5,
+      "outputIncludesThinking": true
+    },
+    "pricingCheckedOn": "2026-06-25",
+    "pricingSourceUrl": "https://ai.google.dev/gemini-api/docs/pricing"
+  },
+  "source": {
+    "id": "bal-e-jibril-part06-09-ذوق-و-شوق-ان-اشعار-میں-سے",
+    "title": "ذوق و شوق ( ان اشعار میں سے اکثر فلسطین میں لکھے گئے (",
+    "sourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part06/09.htm",
+    "legacySourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part06/09.htm",
+    "sequence": 127,
+    "section": {
+      "key": "part06",
+      "kind": "poem",
+      "collection": "بالِ جبریل · منظومات"
+    },
+    "collection": "بالِ جبریل · منظومات",
+    "sourceChecked": true,
+    "importStatus": "reviewed_against_iqbal_academy_html",
+    "reviewNotes": [
+      "Promoted from full-book Academy import for batch generation.",
+      "Generated explanation, translation, context, and word meanings still require editorial review before public use."
+    ],
+    "verses": [
+      {
+        "lines": [
+          "دریغ آمدم زاں ہمہ بوستاں",
+          "تہی دست رفتن سوئے دوستاں"
+        ]
+      },
+      {
+        "lines": [
+          "قلب و نظر کی زندگی دشت میں صبح کا سماں",
+          "چشمہ آفتاب سے نور کی ندیاں رواں"
+        ]
+      },
+      {
+        "lines": [
+          "حسن ازل کی ہے نمود، چاک ہے پردئہ وجود",
+          "دل کے لیے ہزار سود ایک نگاہ کا زیاں"
+        ]
+      },
+      {
+        "lines": [
+          "سرخ و کبود بدلیاں چھوڑ گیا سحاب شب",
+          "کوہ اضم کو دے گیا رنگ برنگ طیلساں"
+        ]
+      },
+      {
+        "lines": [
+          "گرد سے پاک ہے ہوا، برگ نخیل دھل گئے",
+          "ریگ نواح کاظمہ نرم ہے مثل پرنیاں"
+        ]
+      },
+      {
+        "lines": [
+          "آگ بجھی ہوئی ادھر، ٹوٹی ہوئی طناب ادھر",
+          "کیا خبر اس مقام سے گزرے ہیں کتنے کارواں"
+        ]
+      },
+      {
+        "lines": [
+          "آئی صدائے جبرئیل، تیرا مقام ہے یہی",
+          "اہل فراق کے لیے عیش دوام ہے یہی"
+        ]
+      },
+      {
+        "lines": [
+          "کس سے کہوں کہ زہر ہے میرے لیے م ے حیات",
+          "کہنہ ہے بزم کائنات، تازہ ہیں میرے واردات"
+        ]
+      },
+      {
+        "lines": [
+          "کیا نہیں اور غزنوی کارگہ حیات میں",
+          "بیٹھے ہیں کب سے منتظر اہل حرم کے سومنات"
+        ]
+      },
+      {
+        "lines": [
+          "ذکر عرب کے سوز میں، فکر عجم کے ساز میں",
+          "نے عربی مشاہدات، نے عجمی تخیلات"
+        ]
+      },
+      {
+        "lines": [
+          "قافلہء حجاز میں ایک حسین بھی نہیں",
+          "گرچہ ہے تاب دار ابھی گیسوئے دجلہ و فرات"
+        ]
+      },
+      {
+        "lines": [
+          "عقل و دل و نگاہ کا مرشد اولیں ہے عشق",
+          "عشق نہ ہو تو شرع و دیں بت کدئہ تصورات"
+        ]
+      },
+      {
+        "lines": [
+          "صدق خلیل بھی ہے عشق، صبر حسین بھی ہے عشق",
+          "معرکہء وجود میں بدر و حنین بھی ہے عشق"
+        ]
+      },
+      {
+        "lines": [
+          "آیہء کائنات کا معنی دیر یاب تو",
+          "نکلے تری تلاش میں قافلہ ہائے رنگ و بو"
+        ]
+      },
+      {
+        "lines": [
+          "جلوتیان مدرسہ کور نگاہ و مردہ ذوق",
+          "خلوتیان مے کدہ کم طلب و تہی کدو"
+        ]
+      },
+      {
+        "lines": [
+          "میں کہ مری غزل میں ہے آتش رفتہ کا سراغ",
+          "میری تمام سرگزشت کھوئے ہوؤں کی جستجو"
+        ]
+      },
+      {
+        "lines": [
+          "باد صبا کی موج سے نشوونمائے خار و خس",
+          "میرے نفس کی موج سے نشوونمائے آرزو"
+        ]
+      },
+      {
+        "lines": [
+          "خون دل و جگر سے ہے میری نوا کی پرورش",
+          "ہے رگ ساز میں رواں صاحب ساز کا لہو"
+        ]
+      },
+      {
+        "lines": [
+          "فرصت کشمکش مدہ ایں دل بے قرار را",
+          "یک دو شکن زیادہ کن گیسوے تابدار را"
+        ]
+      },
+      {
+        "lines": [
+          "لوح بھی تو، قلم بھی تو، تیرا وجود الکتاب",
+          "گنبد آبگینہ رنگ تیرے محیط میں حباب"
+        ]
+      },
+      {
+        "lines": [
+          "عالم آب و خاک میں تیرے ظہور سے فروغ",
+          "ذرہ ریگ کو دیا تو نے طلوع آفتاب"
+        ]
+      },
+      {
+        "lines": [
+          "شوکت سنجر و سلیم تیرے جلال کی نمود",
+          "فقر جنید و بایزید تیرا جمال بے نقاب"
+        ]
+      },
+      {
+        "lines": [
+          "شوق ترا اگر نہ ہو میری نماز کا امام",
+          "میرا قیام بھی حجاب، میرا سجود بھی حجاب"
+        ]
+      },
+      {
+        "lines": [
+          "تیری نگاہ ناز سے دونوں مراد پا گئے",
+          "عقل غیاب و جستجو، عشق حضور و اضطراب"
+        ]
+      },
+      {
+        "lines": [
+          "تیرہ و تار ہے جہاں گردش آفتاب سے",
+          "طبع زمانہ تازہ کر جلوئہ بے حجاب سے"
+        ]
+      },
+      {
+        "lines": [
+          "تیری نظر میں ہیں تمام میرے گزشتہ روز و شب",
+          "مجھ کو خبر نہ تھی کہ ہے علم نخیل بے رطب"
+        ]
+      },
+      {
+        "lines": [
+          "تازہ مرے ضمیر میں معرکہء کہن ہوا",
+          "عشق تمام مصطفی، عقل تمام بولہب"
+        ]
+      },
+      {
+        "lines": [
+          "گاہ بحیلہ می برد، گاہ بزور می کشد",
+          "عشق کی ابتدا عجب، عشق کی انتہا عجب"
+        ]
+      },
+      {
+        "lines": [
+          "عالم سوز و ساز میں وصل سے بڑھ کے ہے فراق",
+          "وصل میں مرگ آرزو، ہجر میں لذت طلب"
+        ]
+      },
+      {
+        "lines": [
+          "عین وصال میں مجھے حوصلہء نظر نہ تھا",
+          "گرچہ بہانہ جو رہی میری نگاہ بے ادب"
+        ]
+      },
+      {
+        "lines": [
+          "گرمی آرزو فراق، شورش ہاے و ہو فراق",
+          "موج کی جستجو فراق، قطرے کی آبرو فراق!"
+        ]
+      }
+    ],
+    "verification": {
+      "source": "Iqbal Academy Pakistan Unicode HTML",
+      "checkedOn": "2026-08-26",
+      "note": "Promoted from the full-book Academy import for batch generation."
+    }
+  },
+  "annotations": {
+    "verseAnnotations": [
+      {
+        "verseIndex": 0,
+        "explanationUrdu": "شاعر یہاں اپنے جذبات کا اظہار کر رہا ہے کہ اس خوبصورت باغ (دنیا یا تجربات) سے خالی ہاتھ دوستوں کے پاس جانا اسے گراں گزر رہا ہے۔",
+        "englishTranslation": "It felt difficult to leave such a garden, to go empty-handed towards the friends.",
+        "difficultWords": [
+          {
+            "term": "دریغ",
+            "meaningUrdu": "افسوس، گراں گزرنا"
+          },
+          {
+            "term": "بوستاں",
+            "meaningUrdu": "باغ"
+          },
+          {
+            "term": "تہی دست",
+            "meaningUrdu": "خالی ہاتھ"
+          }
+        ]
+      },
+      {
+        "verseIndex": 1,
+        "explanationUrdu": "یہاں دشت کے پرسکون ماحول اور صبح کے وقت سورج کی روشنی سے چمکتے چشموں کا منظر کشی کی گئی ہے جو دل و نظر کو تازگی بخشتے ہیں۔",
+        "englishTranslation": "The life of heart and sight is the scene of morning in the desert, streams of light flowing from the fountain of the sun.",
+        "difficultWords": [
+          {
+            "term": "دشت",
+            "meaningUrdu": "صحرا"
+          },
+          {
+            "term": "رواں",
+            "meaningUrdu": "بہتے ہوئے"
+          }
+        ]
+      },
+      {
+        "verseIndex": 2,
+        "explanationUrdu": "شاعر حسنِ ازل (خدا) کے ظہور کی بات کر رہا ہے، جہاں وجود کا پردہ چاک ہوتا ہے اور ایک نگاہ کے بدلے دل کو ہزاروں فائدے یا نقصانات کا سامنا ہو سکتا ہے۔",
+        "englishTranslation": "It is the manifestation of eternal beauty, the veil of existence is torn; for the heart, there are a thousand gains and the loss of one glance.",
+        "difficultWords": [
+          {
+            "term": "حسن ازل",
+            "meaningUrdu": "قدیمی حسن، خدا کا حسن"
+          },
+          {
+            "term": "نمود",
+            "meaningUrdu": "ظہور، دکھاوا"
+          },
+          {
+            "term": "زیاں",
+            "meaningUrdu": "نقصان"
+          }
+        ]
+      },
+      {
+        "verseIndex": 3,
+        "explanationUrdu": "رات کے بادلوں کے گزرنے کے بعد کا منظر بیان کیا گیا ہے جہاں کوہِ اضم پر رنگ برنگی چادر سی چھا گئی ہے۔",
+        "englishTranslation": "The night cloud left behind red and blue clouds, it gave the Mount Azam a colorful mantle.",
+        "difficultWords": [
+          {
+            "term": "سحاب",
+            "meaningUrdu": "بادل"
+          },
+          {
+            "term": "طیلساں",
+            "meaningUrdu": "چادر"
+          }
+        ]
+      },
+      {
+        "verseIndex": 4,
+        "explanationUrdu": "کاظمہ کے علاقے کی صفائی اور وہاں کی ریت کی نرمی کا ذکر ہے جو ریشم کی طرح محسوس ہوتی ہے۔",
+        "englishTranslation": "The air is free from dust, the palm leaves are washed, the sand of the vicinity of Kazima is soft like silk.",
+        "difficultWords": [
+          {
+            "term": "نخیل",
+            "meaningUrdu": "کھجور کے درخت"
+          },
+          {
+            "term": "پرنیاں",
+            "meaningUrdu": "ریشم"
+          }
+        ]
+      },
+      {
+        "verseIndex": 5,
+        "explanationUrdu": "یہاں ویرانی کے آثار دیکھ کر شاعر سوچتا ہے کہ یہاں سے کتنے قافلے گزر چکے ہوں گے جن کی نشانیاں اب مٹ رہی ہیں۔",
+        "englishTranslation": "The fire is extinguished here, the tent rope is broken there; who knows how many caravans have passed through this place.",
+        "difficultWords": [
+          {
+            "term": "طناب",
+            "meaningUrdu": "خیمے کی رسی"
+          },
+          {
+            "term": "کارواں",
+            "meaningUrdu": "قافلے"
+          }
+        ]
+      },
+      {
+        "verseIndex": 6,
+        "explanationUrdu": "شاعر کو ایک روحانی ندا سنائی دیتی ہے کہ یہی اس کا مقام ہے اور یہی اہل فراق کے لیے ابدی سکون کی جگہ ہے۔",
+        "englishTranslation": "The call of Gabriel came, this is your station; this is eternal comfort for the people of separation.",
+        "difficultWords": [
+          {
+            "term": "صدائے جبرئیل",
+            "meaningUrdu": "جبرئیل کی آواز"
+          },
+          {
+            "term": "عیش دوام",
+            "meaningUrdu": "ہمیشہ رہنے والی خوشی"
+          }
+        ]
+      },
+      {
+        "verseIndex": 7,
+        "explanationUrdu": "شاعر دنیا کی بزم کو پرانی اور اپنے تجربات کو نیا قرار دے کر ایک کشمکش کا اظہار کر رہا ہے۔",
+        "englishTranslation": "To whom should I say that the wine of life is poison for me; the assembly of the universe is old, my experiences are fresh.",
+        "difficultWords": [
+          {
+            "term": "مے حیات",
+            "meaningUrdu": "زندگی کی شراب"
+          },
+          {
+            "term": "کہنہ",
+            "meaningUrdu": "پرانی"
+          },
+          {
+            "term": "واردات",
+            "meaningUrdu": "تجربات"
+          }
+        ]
+      },
+      {
+        "verseIndex": 8,
+        "explanationUrdu": "شاعر امت کی موجودہ حالت پر سوال اٹھا رہا ہے کہ کیا اب کوئی غزنوی (غیرت مند) باقی نہیں رہا اور اہل حرم کے سومنات (بت) کب سے منتظر ہیں۔",
+        "englishTranslation": "Is there no Ghaznavi left in the workshop of life; how long have the idols of the Haram been waiting.",
+        "difficultWords": [
+          {
+            "term": "کارگہ حیات",
+            "meaningUrdu": "زندگی کا کارخانہ"
+          },
+          {
+            "term": "سومنات",
+            "meaningUrdu": "بت کدہ"
+          }
+        ]
+      },
+      {
+        "verseIndex": 9,
+        "explanationUrdu": "شاعر عرب کے سوز اور عجم کی فکر کے امتزاج کی کمی کا شکوہ کر رہا ہے کہ اب نہ وہ عربی مشاہدات رہے نہ عجمی تخیلات۔",
+        "englishTranslation": "In the passion of Arab, in the philosophy of Ajam; neither Arab observations, nor Ajam imaginations.",
+        "difficultWords": [
+          {
+            "term": "سوز",
+            "meaningUrdu": "جلن، تڑپ"
+          },
+          {
+            "term": "ساز",
+            "meaningUrdu": "آلہ موسیقی، نظام"
+          }
+        ]
+      },
+      {
+        "verseIndex": 10,
+        "explanationUrdu": "شاعر افسوس کر رہا ہے کہ حجاز کے قافلے میں اب کوئی حسین (کردار) نہیں رہا، حالانکہ دجلہ و فرات کی تہذیب ابھی باقی ہے۔",
+        "englishTranslation": "There is not even one Hussain in the caravan of Hijaz; although the locks of Tigris and Euphrates are still radiant.",
+        "difficultWords": [
+          {
+            "term": "تاب دار",
+            "meaningUrdu": "چمکدار"
+          },
+          {
+            "term": "گیسو",
+            "meaningUrdu": "بال"
+          }
+        ]
+      },
+      {
+        "verseIndex": 11,
+        "explanationUrdu": "عشق کو عقل و دل کا رہنما قرار دیا گیا ہے، اور کہا گیا ہے کہ عشق کے بغیر دین محض تصورات کا بت کدہ ہے۔",
+        "englishTranslation": "Love is the first guide of intellect, heart, and sight; if there is no love, then Sharia and religion are just an idol-house of imaginations.",
+        "difficultWords": [
+          {
+            "term": "مرشد اولیں",
+            "meaningUrdu": "پہلا رہنما"
+          },
+          {
+            "term": "بت کدہ",
+            "meaningUrdu": "مندر"
+          }
+        ]
+      },
+      {
+        "verseIndex": 12,
+        "explanationUrdu": "عشق کی عظمت بیان کی گئی ہے کہ یہ خلیل کی سچائی اور حسین کے صبر میں بھی شامل ہے اور تمام جنگوں میں بھی۔",
+        "englishTranslation": "Love is the truth of Khalil, love is the patience of Hussain; love is also Badr and Hunain in the battle of existence.",
+        "difficultWords": [
+          {
+            "term": "صدق",
+            "meaningUrdu": "سچائی"
+          },
+          {
+            "term": "معرکہ",
+            "meaningUrdu": "جنگ، میدان"
+          }
+        ]
+      },
+      {
+        "verseIndex": 13,
+        "explanationUrdu": "کائنات کی حقیقت کو سمجھنا مشکل ہے اور شاعر اس کی تلاش میں نکلا ہے۔",
+        "englishTranslation": "The meaning of the verse of the universe is hard to find; caravans of color and scent have set out in your search.",
+        "difficultWords": [
+          {
+            "term": "آیہ",
+            "meaningUrdu": "نشانی، آیت"
+          },
+          {
+            "term": "دیر یاب",
+            "meaningUrdu": "مشکل سے ملنے والا"
+          }
+        ]
+      },
+      {
+        "verseIndex": 14,
+        "explanationUrdu": "مدرسے کے لوگوں کی بصیرت اور مے کدے کے لوگوں کی طلب پر تنقید کی گئی ہے۔",
+        "englishTranslation": "The dwellers of the school are blind and dead in taste; the dwellers of the tavern are low in demand and empty-handed.",
+        "difficultWords": [
+          {
+            "term": "کور نگاہ",
+            "meaningUrdu": "اندھی نظر والے"
+          },
+          {
+            "term": "تہی کدو",
+            "meaningUrdu": "خالی برتن"
+          }
+        ]
+      },
+      {
+        "verseIndex": 15,
+        "explanationUrdu": "شاعر اپنی شاعری کو ماضی کی یادوں اور کھوئے ہوئے لوگوں کی تلاش قرار دیتا ہے۔",
+        "englishTranslation": "I, in whose poetry is the trace of the past fire; my entire life story is the search for those who are lost.",
+        "difficultWords": [
+          {
+            "term": "آتش رفتہ",
+            "meaningUrdu": "گزری ہوئی آگ"
+          },
+          {
+            "term": "سرگزشت",
+            "meaningUrdu": "کہانی"
+          }
+        ]
+      },
+      {
+        "verseIndex": 16,
+        "explanationUrdu": "بادِ صبا سے خار و خس بڑھتے ہیں، لیکن شاعر کے نفس کی موج سے آرزوئیں جنم لیتی ہیں۔",
+        "englishTranslation": "From the wave of the morning breeze is the growth of thorns and weeds; from the wave of my breath is the growth of desire.",
+        "difficultWords": [
+          {
+            "term": "نشوونما",
+            "meaningUrdu": "بڑھنا"
+          },
+          {
+            "term": "خار و خس",
+            "meaningUrdu": "کانٹے اور گھاس"
+          }
+        ]
+      },
+      {
+        "verseIndex": 17,
+        "explanationUrdu": "شاعر کہتا ہے کہ اس کی شاعری اس کے خونِ جگر کا نچوڑ ہے اور ساز میں صاحبِ ساز کا لہو شامل ہے۔",
+        "englishTranslation": "My melody is nurtured by the blood of heart and liver; the blood of the master of the instrument flows in the vein of the instrument.",
+        "difficultWords": [
+          {
+            "term": "پرورش",
+            "meaningUrdu": "پالنا"
+          },
+          {
+            "term": "رگ ساز",
+            "meaningUrdu": "ساز کی رگ"
+          }
+        ]
+      },
+      {
+        "verseIndex": 18,
+        "explanationUrdu": "یہ فارسی کا شعر ہے جس میں شاعر اپنے بے قرار دل کو کشمکش سے فرصت نہ دینے اور گیسوؤں میں مزید بل ڈالنے کی بات کر رہا ہے۔",
+        "englishTranslation": "Do not give respite from struggle to this restless heart; add one or two more curls to the twisted locks.",
+        "difficultWords": [
+          {
+            "term": "فرصت",
+            "meaningUrdu": "مہلت"
+          },
+          {
+            "term": "شکن",
+            "meaningUrdu": "بل"
+          }
+        ]
+      },
+      {
+        "verseIndex": 19,
+        "explanationUrdu": "خدا کے وجود کو لوح و قلم اور پوری کائنات کو اس کے محیط میں ایک بلبلے کی مانند قرار دیا گیا ہے۔",
+        "englishTranslation": "You are the tablet, you are the pen, your existence is the Book; the glass-colored dome is a bubble in your ocean.",
+        "difficultWords": [
+          {
+            "term": "لوح",
+            "meaningUrdu": "تختی"
+          },
+          {
+            "term": "گنبد آبگینہ",
+            "meaningUrdu": "آسمان"
+          },
+          {
+            "term": "محیط",
+            "meaningUrdu": "گھیرنے والا، سمندر"
+          }
+        ]
+      },
+      {
+        "verseIndex": 20,
+        "explanationUrdu": "دنیا میں جو بھی فروغ ہے وہ خدا کے ظہور سے ہے، یہاں تک کہ ایک ذرے کو بھی سورج کی روشنی اسی نے دی ہے۔",
+        "englishTranslation": "In the world of water and clay, there is radiance from your manifestation; you gave the sunrise of the sun to a grain of sand.",
+        "difficultWords": [
+          {
+            "term": "آب و خاک",
+            "meaningUrdu": "دنیا"
+          },
+          {
+            "term": "فروغ",
+            "meaningUrdu": "روشنی"
+          }
+        ]
+      },
+      {
+        "verseIndex": 21,
+        "explanationUrdu": "سنجر و سلیم کی شان خدا کے جلال کی اور جنید و بایزید کا فقر خدا کے جمال کی عکاسی کرتا ہے۔",
+        "englishTranslation": "The majesty of Sanjar and Salim is the manifestation of your glory; the poverty of Junaid and Bayazid is your unveiled beauty.",
+        "difficultWords": [
+          {
+            "term": "شوکت",
+            "meaningUrdu": "شان"
+          },
+          {
+            "term": "نمود",
+            "meaningUrdu": "ظہور"
+          },
+          {
+            "term": "بے نقاب",
+            "meaningUrdu": "بغیر پردے کے"
+          }
+        ]
+      },
+      {
+        "verseIndex": 22,
+        "explanationUrdu": "اگر نماز میں خدا کا شوق شامل نہ ہو تو قیام اور سجود سب حجاب بن جاتے ہیں۔",
+        "englishTranslation": "If your longing is not the Imam of my prayer; my standing is a veil, my prostration is a veil.",
+        "difficultWords": [
+          {
+            "term": "امام",
+            "meaningUrdu": "پیشوا"
+          },
+          {
+            "term": "حجاب",
+            "meaningUrdu": "پردہ"
+          }
+        ]
+      },
+      {
+        "verseIndex": 23,
+        "explanationUrdu": "خدا کی نظر سے عقل کو غیاب اور عشق کو حضور و اضطراب کی دولت ملی ہے۔",
+        "englishTranslation": "Both attained their desires from your graceful sight; intellect got absence and search, love got presence and restlessness.",
+        "difficultWords": [
+          {
+            "term": "نگاہ ناز",
+            "meaningUrdu": "پیاری نظر"
+          },
+          {
+            "term": "غیاب",
+            "meaningUrdu": "غیر موجودگی"
+          }
+        ]
+      },
+      {
+        "verseIndex": 24,
+        "explanationUrdu": "دنیا سورج کی گردش سے تاریک ہے، اسے خدا کے جلوے سے تازہ کیا جا سکتا ہے۔",
+        "englishTranslation": "The world is dark due to the rotation of the sun; refresh the nature of the age with the unveiled manifestation.",
+        "difficultWords": [
+          {
+            "term": "تیرہ و تار",
+            "meaningUrdu": "اندھیرا"
+          },
+          {
+            "term": "جلوہ بے حجاب",
+            "meaningUrdu": "کھلا ہوا نظارہ"
+          }
+        ]
+      },
+      {
+        "verseIndex": 25,
+        "explanationUrdu": "خدا کو سب معلوم ہے، لیکن شاعر کو اپنی غفلت کا علم نہ تھا۔",
+        "englishTranslation": "All my past days and nights are in your sight; I did not know that knowledge is a palm tree without fruit.",
+        "difficultWords": [
+          {
+            "term": "گزشتہ",
+            "meaningUrdu": "گزرے ہوئے"
+          },
+          {
+            "term": "نخیل",
+            "meaningUrdu": "کھجور کا درخت"
+          },
+          {
+            "term": "رطب",
+            "meaningUrdu": "پھل"
+          }
+        ]
+      },
+      {
+        "verseIndex": 26,
+        "explanationUrdu": "شاعر کے ضمیر میں عشقِ مصطفی اور عقلِ بولہب کی کشمکش تازہ ہو گئی ہے۔",
+        "englishTranslation": "An old battle became fresh in my conscience; love is entirely Mustafa, intellect is entirely Abu Lahab.",
+        "difficultWords": [
+          {
+            "term": "ضمیر",
+            "meaningUrdu": "اندرون"
+          },
+          {
+            "term": "معرکہ",
+            "meaningUrdu": "جنگ"
+          }
+        ]
+      },
+      {
+        "verseIndex": 27,
+        "explanationUrdu": "عشق کی ابتدا اور انتہا دونوں عجیب ہیں، کبھی یہ حیلے سے لے جاتا ہے تو کبھی زور سے۔",
+        "englishTranslation": "Sometimes it takes by trick, sometimes it pulls by force; the beginning of love is strange, the end of love is strange.",
+        "difficultWords": [
+          {
+            "term": "حیلہ",
+            "meaningUrdu": "بہانہ"
+          }
+        ]
+      },
+      {
+        "verseIndex": 28,
+        "explanationUrdu": "وصل میں آرزو ختم ہو جاتی ہے جبکہ ہجر میں طلب کی لذت باقی رہتی ہے۔",
+        "englishTranslation": "In the world of passion, separation is better than union; in union is the death of desire, in separation is the pleasure of seeking.",
+        "difficultWords": [
+          {
+            "term": "وصل",
+            "meaningUrdu": "ملاپ"
+          },
+          {
+            "term": "فراق",
+            "meaningUrdu": "جدائی"
+          }
+        ]
+      },
+      {
+        "verseIndex": 29,
+        "explanationUrdu": "وصل کے وقت شاعر میں دیکھنے کا حوصلہ نہ تھا، حالانکہ اس کی نگاہ بہانہ جو تھی۔",
+        "englishTranslation": "In the very moment of union, I did not have the courage to look; although my impudent sight remained seeking excuses.",
+        "difficultWords": [
+          {
+            "term": "عین وصال",
+            "meaningUrdu": "ملاپ کا عین وقت"
+          },
+          {
+            "term": "بہانہ جو",
+            "meaningUrdu": "بہانے ڈھونڈنے والی"
+          }
+        ]
+      },
+      {
+        "verseIndex": 30,
+        "explanationUrdu": "جدائی کو ہی آرزو کی گرمی، شورش اور قطرے کی آبرو قرار دیا گیا ہے۔",
+        "englishTranslation": "Separation is the heat of desire, separation is the noise of cries; separation is the search of the wave, separation is the honor of the drop!",
+        "difficultWords": [
+          {
+            "term": "شورش",
+            "meaningUrdu": "شور"
+          },
+          {
+            "term": "آبرو",
+            "meaningUrdu": "عزت"
+          }
+        ]
+      }
+    ],
+    "reflectionQuestion": "How does the poet's shifting perspective on 'separation' (firaq) versus 'union' (wasl) challenge conventional romantic or spiritual expectations?",
+    "takeaway": "The poem explores the tension between intellect and love, suggesting that true spiritual growth often requires the restlessness of longing rather than the static state of attainment.",
+    "themes": [
+      "Ishq (Divine Love)",
+      "Aql (Intellect)",
+      "Firaq vs Wasl",
+      "Spiritual longing",
+      "Historical decline of the Muslim world"
+    ],
+    "historicalContext": {
+      "period": "Bal-e-Jibril (1935)",
+      "place": "Palestine (as per poem title metadata)",
+      "summaryUrdu": "یہ منظومہ بالِ جبریل کا حصہ ہے، جس کے بارے میں اشارہ موجود ہے کہ اس کے اکثر اشعار فلسطین میں لکھے گئے۔",
+      "summaryEnglish": "This poem is part of Bal-e-Jibril. The metadata explicitly notes that most of these verses were written in Palestine.",
+      "confidence": "verified",
+      "sourceNote": "Metadata provided in the source title explicitly mentions Palestine."
+    },
+    "editorialWarnings": [
+      "The interpretation of 'Hussain' and 'Ghaznavi' as specific historical or symbolic figures is a common scholarly reading but remains an interpretation.",
+      "The distinction between 'Arab' and 'Ajam' in the poem is complex and should not be reduced to simple geographical or ethnic binaries.",
+      "The poem's structure suggests a progression of thought, but individual verses may be read as independent thematic units."
+    ]
+  }
+}

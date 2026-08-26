@@ -1,0 +1,227 @@
+{
+  "schemaVersion": 1,
+  "id": "bal-e-jibril-part06-21-فرشتے-آدم-کو-جنت-سے-رخصت-کرتے",
+  "status": "draft",
+  "generatedAt": "2026-08-26T13:24:11.839Z",
+  "generator": {
+    "provider": "google-gemini-ai-studio",
+    "model": "gemini-3.1-flash-lite"
+  },
+  "usage": {
+    "source": "generateContent.usageMetadata",
+    "inputTokens": 795,
+    "cachedInputTokens": 0,
+    "outputTokens": 1401,
+    "thinkingTokens": 0,
+    "totalTokens": 2196
+  },
+  "cost": {
+    "currency": "USD",
+    "tier": "paid-standard",
+    "inputUsd": 0.00019875,
+    "uncachedInputUsd": 0.00019875,
+    "cachedInputUsd": 0,
+    "outputUsd": 0.0021015,
+    "totalUsd": 0.00230025,
+    "rates": {
+      "inputPerMillionTokens": 0.25,
+      "cachedInputPerMillionTokens": 0.025,
+      "outputPerMillionTokens": 1.5,
+      "outputIncludesThinking": true
+    },
+    "pricingCheckedOn": "2026-06-25",
+    "pricingSourceUrl": "https://ai.google.dev/gemini-api/docs/pricing"
+  },
+  "source": {
+    "id": "bal-e-jibril-part06-21-فرشتے-آدم-کو-جنت-سے-رخصت-کرتے",
+    "title": "فرشتے آدم کو جنت سے رخصت کرتے ہیں",
+    "sourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part06/21.htm",
+    "legacySourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part06/21.htm",
+    "sequence": 139,
+    "section": {
+      "key": "part06",
+      "kind": "poem",
+      "collection": "بالِ جبریل · منظومات"
+    },
+    "collection": "بالِ جبریل · منظومات",
+    "sourceChecked": true,
+    "importStatus": "reviewed_against_iqbal_academy_html",
+    "reviewNotes": [
+      "Promoted from full-book Academy import for batch generation.",
+      "Generated explanation, translation, context, and word meanings still require editorial review before public use."
+    ],
+    "verses": [
+      {
+        "lines": [
+          "عطا ہوئی ہے تجھے روزوشب کی بیتابی",
+          "خبر نہیں کہ تو خاکی ہے یا کہ سیمابی"
+        ]
+      },
+      {
+        "lines": [
+          "سنا ہے، خاک سے تیری نمود ہے، لیکن",
+          "تری سرشت میں ہے کوکبی و مہ تابی"
+        ]
+      },
+      {
+        "lines": [
+          "جمال اپنا اگر خواب میں بھی تو دیکھے",
+          "ہزار ہوش سے خوشتر تری شکر خوابی"
+        ]
+      },
+      {
+        "lines": [
+          "گراں بہا ہے ترا گریہء سحر گاہی",
+          "اسی سے ہے ترے نخل کہن کی شادابی"
+        ]
+      },
+      {
+        "lines": [
+          "تری نوا سے ہے بے پردہ زندگی کا ضمیر",
+          "کہ تیرے ساز کی فطرت نے کی ہے مضرابی"
+        ]
+      }
+    ],
+    "verification": {
+      "source": "Iqbal Academy Pakistan Unicode HTML",
+      "checkedOn": "2026-08-26",
+      "note": "Promoted from the full-book Academy import for batch generation."
+    }
+  },
+  "annotations": {
+    "verseAnnotations": [
+      {
+        "verseIndex": 0,
+        "explanationUrdu": "اس شعر میں فرشتے انسان کی بے چینی کا ذکر کر رہے ہیں۔ یہ واضح نہیں کہ انسان کی یہ کیفیت اس کی مادی ساخت (خاکی) کی وجہ سے ہے یا اس کی فطرت میں موجود کسی تیز لہر (سیمابی) کی وجہ سے۔",
+        "englishTranslation": "You have been granted the restlessness of day and night; it is unknown whether you are of earth or of quicksilver.",
+        "difficultWords": [
+          {
+            "term": "روزوشب",
+            "meaningUrdu": "دن اور رات"
+          },
+          {
+            "term": "بیتابی",
+            "meaningUrdu": "بے چینی"
+          },
+          {
+            "term": "خاکی",
+            "meaningUrdu": "مٹی سے بنا ہوا"
+          },
+          {
+            "term": "سیمابی",
+            "meaningUrdu": "پارے کی طرح متحرک"
+          }
+        ]
+      },
+      {
+        "verseIndex": 1,
+        "explanationUrdu": "فرشتے حیرت کا اظہار کر رہے ہیں کہ اگرچہ انسان کی اصل مٹی ہے، مگر اس کی فطرت میں ستاروں اور چاند جیسی چمک موجود ہے۔",
+        "englishTranslation": "It is heard that your origin is from dust, yet in your nature there is the radiance of stars and the moon.",
+        "difficultWords": [
+          {
+            "term": "نمود",
+            "meaningUrdu": "ظہور یا پیدائش"
+          },
+          {
+            "term": "سرشت",
+            "meaningUrdu": "فطرت"
+          },
+          {
+            "term": "کوکبی",
+            "meaningUrdu": "ستاروں جیسی"
+          },
+          {
+            "term": "مہ تابی",
+            "meaningUrdu": "چاند کی روشنی"
+          }
+        ]
+      },
+      {
+        "verseIndex": 2,
+        "explanationUrdu": "یہاں انسان کی خوابیدہ حالت کی تعریف کی گئی ہے۔ کہا گیا ہے کہ انسان کا خواب میں خود کو دیکھنا بیداری کی حالت سے زیادہ بہتر ہو سکتا ہے۔",
+        "englishTranslation": "If you were to see your own beauty even in a dream, your sweet slumber would be more pleasant than a thousand states of consciousness.",
+        "difficultWords": [
+          {
+            "term": "جمال",
+            "meaningUrdu": "خوبصورتی"
+          },
+          {
+            "term": "خوشتر",
+            "meaningUrdu": "زیادہ بہتر"
+          },
+          {
+            "term": "شکر خوابی",
+            "meaningUrdu": "میٹھی نیند"
+          }
+        ]
+      },
+      {
+        "verseIndex": 3,
+        "explanationUrdu": "فرشتے انسان کے صبح کے وقت رونے (گریہ) کی اہمیت بیان کر رہے ہیں کہ اسی سے اس کی زندگی کے پرانے درخت کو تازگی ملتی ہے۔",
+        "englishTranslation": "Your weeping at dawn is precious; it is from this that the freshness of your ancient tree is derived.",
+        "difficultWords": [
+          {
+            "term": "گراں بہا",
+            "meaningUrdu": "قیمتی"
+          },
+          {
+            "term": "گریہء سحر گاہی",
+            "meaningUrdu": "صبح کے وقت رونا"
+          },
+          {
+            "term": "نخل کہن",
+            "meaningUrdu": "پرانا درخت"
+          },
+          {
+            "term": "شادابی",
+            "meaningUrdu": "تازگی"
+          }
+        ]
+      },
+      {
+        "verseIndex": 4,
+        "explanationUrdu": "اس شعر میں انسان کی آواز اور اس کے تخلیقی عمل کو زندگی کے راز کھولنے کا ذریعہ قرار دیا گیا ہے۔",
+        "englishTranslation": "Through your voice, the conscience of life is unveiled, for the nature of your instrument has provided the plectrum.",
+        "difficultWords": [
+          {
+            "term": "نوا",
+            "meaningUrdu": "آواز"
+          },
+          {
+            "term": "بے پردہ",
+            "meaningUrdu": "ظاہر"
+          },
+          {
+            "term": "ضمیر",
+            "meaningUrdu": "اندرونی حقیقت"
+          },
+          {
+            "term": "مضرابی",
+            "meaningUrdu": "ساز بجانے کا آلہ"
+          }
+        ]
+      }
+    ],
+    "reflectionQuestion": "How does the imagery of 'dust' versus 'starlight' reflect the dual nature of humanity as described by the angels?",
+    "takeaway": "The poem portrays human existence as a complex blend of physical limitations and spiritual potential, where even human vulnerability and longing serve a higher purpose.",
+    "themes": [
+      "Human nature",
+      "Spiritual potential",
+      "Duality of existence",
+      "Divine perspective"
+    ],
+    "historicalContext": {
+      "period": "Bal-e-Jibril (1935)",
+      "place": "Unknown",
+      "summaryUrdu": "یہ نظم علامہ اقبال کی کتاب 'بالِ جبریل' میں شامل ہے۔ اس کے لکھنے کے مقام کے بارے میں کوئی حتمی معلومات دستیاب نہیں ہیں۔",
+      "summaryEnglish": "This poem is part of Allama Iqbal's collection 'Bal-e-Jibril'. There is no specific information regarding the place of composition.",
+      "confidence": "likely",
+      "sourceNote": "Context derived from the collection publication metadata."
+    },
+    "editorialWarnings": [
+      "The interpretation of 'ancient tree' (nakh-e-kuhan) as a metaphor for human history or the soul is a common literary reading but remains an interpretation.",
+      "The poem's specific date of composition is not provided in the source metadata.",
+      "The philosophical implications of 'quicksilver' (simabi) are subject to varying scholarly interpretations."
+    ]
+  }
+}

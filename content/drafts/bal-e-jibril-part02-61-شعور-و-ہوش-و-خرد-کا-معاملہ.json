@@ -1,0 +1,203 @@
+{
+  "schemaVersion": 1,
+  "id": "bal-e-jibril-part02-61-شعور-و-ہوش-و-خرد-کا-معاملہ",
+  "status": "draft",
+  "generatedAt": "2026-08-26T12:53:36.765Z",
+  "generator": {
+    "provider": "google-gemini-ai-studio",
+    "model": "gemini-3.1-flash-lite"
+  },
+  "usage": {
+    "source": "generateContent.usageMetadata",
+    "inputTokens": 790,
+    "cachedInputTokens": 0,
+    "outputTokens": 1260,
+    "thinkingTokens": 0,
+    "totalTokens": 2050
+  },
+  "cost": {
+    "currency": "USD",
+    "tier": "paid-standard",
+    "inputUsd": 0.0001975,
+    "uncachedInputUsd": 0.0001975,
+    "cachedInputUsd": 0,
+    "outputUsd": 0.0018900000000000002,
+    "totalUsd": 0.0020875000000000004,
+    "rates": {
+      "inputPerMillionTokens": 0.25,
+      "cachedInputPerMillionTokens": 0.025,
+      "outputPerMillionTokens": 1.5,
+      "outputIncludesThinking": true
+    },
+    "pricingCheckedOn": "2026-06-25",
+    "pricingSourceUrl": "https://ai.google.dev/gemini-api/docs/pricing"
+  },
+  "source": {
+    "id": "bal-e-jibril-part02-61-شعور-و-ہوش-و-خرد-کا-معاملہ",
+    "title": "شعور و ہوش و خرد کا معاملہ ہے عجیب",
+    "sourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part02/61.htm",
+    "legacySourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part02/61.htm",
+    "sequence": 77,
+    "section": {
+      "key": "part02",
+      "kind": "ghazal",
+      "collection": "بالِ جبریل · حصہ دوم"
+    },
+    "collection": "بالِ جبریل · حصہ دوم",
+    "sourceChecked": true,
+    "importStatus": "reviewed_against_iqbal_academy_html",
+    "reviewNotes": [
+      "Promoted from full-book Academy import for batch generation.",
+      "Generated explanation, translation, context, and word meanings still require editorial review before public use."
+    ],
+    "verses": [
+      {
+        "lines": [
+          "شعور و ہوش و خرد کا معاملہ ہے عجیب",
+          "مقام شوق میں ہیں سب دل و نظر کے رقیب"
+        ]
+      },
+      {
+        "lines": [
+          "میں جانتا ہوں جماعت کا حشر کیا ہو گا",
+          "مسائل نظری میں الجھ گیا ہے خطیب"
+        ]
+      },
+      {
+        "lines": [
+          "اگرچہ میرے نشیمن کا کر رہا ہے طواف",
+          "مری نوا میں نہیں طائر چمن کا نصیب"
+        ]
+      },
+      {
+        "lines": [
+          "سنا ہے میں نے سخن رس ہے ترک عثمانی",
+          "سنائے کون اسے اقبال کا یہ شعر غریب"
+        ]
+      },
+      {
+        "lines": [
+          "سمجھ رہے ہیں وہ یورپ کو ہم جوار اپنا",
+          "ستارے جن کے نشیمن سے ہیں زیادہ قریب!"
+        ]
+      }
+    ],
+    "verification": {
+      "source": "Iqbal Academy Pakistan Unicode HTML",
+      "checkedOn": "2026-08-26",
+      "note": "Promoted from the full-book Academy import for batch generation."
+    }
+  },
+  "annotations": {
+    "verseAnnotations": [
+      {
+        "verseIndex": 0,
+        "explanationUrdu": "اس شعر میں شاعر انسانی شعور، ہوش اور عقل کی پیچیدگیوں کی طرف اشارہ کر رہا ہے۔ ایسا لگتا ہے کہ جب انسان جذبات اور شوق کی منزل میں داخل ہوتا ہے تو یہ عقل اور ہوش اس کے لیے رکاوٹ بن جاتے ہیں۔",
+        "englishTranslation": "The affair of consciousness, intellect, and reason is strange; in the station of longing, they are all rivals to the heart and sight.",
+        "difficultWords": [
+          {
+            "term": "شعور",
+            "meaningUrdu": "سمجھ بوجھ"
+          },
+          {
+            "term": "خرد",
+            "meaningUrdu": "عقل"
+          },
+          {
+            "term": "رقیب",
+            "meaningUrdu": "دشمن یا حریف"
+          }
+        ]
+      },
+      {
+        "verseIndex": 1,
+        "explanationUrdu": "شاعر یہاں خطیب یا مذہبی رہنماؤں پر تنقید کر رہا ہے کہ وہ عملی زندگی کے بجائے نظریاتی بحثوں میں الجھ کر رہ گئے ہیں، جس کا انجام اچھا نہیں ہوگا۔",
+        "englishTranslation": "I know what the fate of the congregation will be; the orator has become entangled in theoretical issues.",
+        "difficultWords": [
+          {
+            "term": "جماعت",
+            "meaningUrdu": "گروہ یا قوم"
+          },
+          {
+            "term": "حشر",
+            "meaningUrdu": "انجام"
+          },
+          {
+            "term": "نظری",
+            "meaningUrdu": "نظریاتی"
+          }
+        ]
+      },
+      {
+        "verseIndex": 2,
+        "explanationUrdu": "شاعر اپنے کلام کی تاثیر اور اپنی کیفیت کے بارے میں کہہ رہا ہے کہ اگرچہ لوگ اس کے گرد جمع ہوتے ہیں، لیکن اس کی شاعری میں وہ روایتی خوشی یا سکون نہیں جو عام باغ کے پرندوں کے نصیب میں ہوتا ہے۔",
+        "englishTranslation": "Although he is circling my nest, the fortune of the garden bird is not in my song.",
+        "difficultWords": [
+          {
+            "term": "نشیمن",
+            "meaningUrdu": "گھونسلا یا ٹھکانہ"
+          },
+          {
+            "term": "طواف",
+            "meaningUrdu": "گرد چکر لگانا"
+          },
+          {
+            "term": "نوا",
+            "meaningUrdu": "آواز یا گیت"
+          }
+        ]
+      },
+      {
+        "verseIndex": 3,
+        "explanationUrdu": "یہاں اقبال ترکوں کی ادبی ذوق کی تعریف کر رہے ہیں اور ایک طرح سے عاجزی کا اظہار کر رہے ہیں کہ ان کا کلام وہاں تک کیسے پہنچے گا۔",
+        "englishTranslation": "I have heard that the Ottoman Turk is a connoisseur of speech; who will recite this strange poem of Iqbal to him?",
+        "difficultWords": [
+          {
+            "term": "سخن رس",
+            "meaningUrdu": "شاعری کا سمجھنے والا"
+          },
+          {
+            "term": "غریب",
+            "meaningUrdu": "انوکھا یا مسکین"
+          }
+        ]
+      },
+      {
+        "verseIndex": 4,
+        "explanationUrdu": "شاعر ان لوگوں پر طنز کر رہا ہے جو یورپ کو اپنا پڑوسی یا آئیڈیل سمجھتے ہیں، حالانکہ ان کی اپنی بلندی اور روحانیت ستاروں تک پہنچنے کی صلاحیت رکھتی ہے۔",
+        "englishTranslation": "Those who consider Europe their neighbor are the ones whose dwellings are closer to the stars!",
+        "difficultWords": [
+          {
+            "term": "ہم جوار",
+            "meaningUrdu": "پڑوسی"
+          },
+          {
+            "term": "نشیمن",
+            "meaningUrdu": "ٹھکانہ"
+          }
+        ]
+      }
+    ],
+    "reflectionQuestion": "How does the poet contrast the limitations of intellectual discourse with the potential of human spiritual aspiration?",
+    "takeaway": "The poem highlights the tension between theoretical reasoning and the deeper, intuitive experience of longing, while also critiquing the imitation of foreign cultures.",
+    "themes": [
+      "Intellect vs. Intuition",
+      "Social Critique",
+      "Cultural Identity",
+      "Spiritual Longing"
+    ],
+    "historicalContext": {
+      "period": "Unknown",
+      "place": "Unknown",
+      "summaryUrdu": "یہ نظم بالِ جبریل کے حصہ دوم میں شامل ہے۔ اس کے لکھنے کے وقت اور مقام کے بارے میں کوئی حتمی معلومات فراہم نہیں کی گئی ہیں۔",
+      "summaryEnglish": "This poem is included in the second part of Bal-e-Jibril. No specific information regarding the time or place of composition is provided in the source metadata.",
+      "confidence": "unknown",
+      "sourceNote": "Source metadata from Iqbal Academy Pakistan does not specify the date or location of composition for this specific poem."
+    },
+    "editorialWarnings": [
+      "The interpretation of 'Ottoman Turk' as a specific historical reference requires further scholarly verification beyond the text.",
+      "The term 'ghareeb' in the fourth verse is polysemic and its translation as 'strange' is an interpretive choice.",
+      "The historical context is limited to the collection-level data provided by the source."
+    ]
+  }
+}

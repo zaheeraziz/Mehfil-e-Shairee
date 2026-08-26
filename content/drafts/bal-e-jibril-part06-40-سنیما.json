@@ -1,0 +1,173 @@
+{
+  "schemaVersion": 1,
+  "id": "bal-e-jibril-part06-40-سنیما",
+  "status": "draft",
+  "generatedAt": "2026-08-26T13:38:38.031Z",
+  "generator": {
+    "provider": "google-gemini-ai-studio",
+    "model": "gemini-3.1-flash-lite"
+  },
+  "usage": {
+    "source": "generateContent.usageMetadata",
+    "inputTokens": 768,
+    "cachedInputTokens": 0,
+    "outputTokens": 1068,
+    "thinkingTokens": 0,
+    "totalTokens": 1836
+  },
+  "cost": {
+    "currency": "USD",
+    "tier": "paid-standard",
+    "inputUsd": 0.000192,
+    "uncachedInputUsd": 0.000192,
+    "cachedInputUsd": 0,
+    "outputUsd": 0.001602,
+    "totalUsd": 0.001794,
+    "rates": {
+      "inputPerMillionTokens": 0.25,
+      "cachedInputPerMillionTokens": 0.025,
+      "outputPerMillionTokens": 1.5,
+      "outputIncludesThinking": true
+    },
+    "pricingCheckedOn": "2026-06-25",
+    "pricingSourceUrl": "https://ai.google.dev/gemini-api/docs/pricing"
+  },
+  "source": {
+    "id": "bal-e-jibril-part06-40-سنیما",
+    "title": "سنیما",
+    "sourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part06/40.htm",
+    "legacySourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part06/40.htm",
+    "sequence": 158,
+    "section": {
+      "key": "part06",
+      "kind": "poem",
+      "collection": "بالِ جبریل · منظومات"
+    },
+    "collection": "بالِ جبریل · منظومات",
+    "sourceChecked": true,
+    "importStatus": "reviewed_against_iqbal_academy_html",
+    "reviewNotes": [
+      "Promoted from full-book Academy import for batch generation.",
+      "Generated explanation, translation, context, and word meanings still require editorial review before public use."
+    ],
+    "verses": [
+      {
+        "lines": [
+          "وہی بت فروشی، وہی بت گری ہے",
+          "سنیما ہے یا صنعت آزری ہے"
+        ]
+      },
+      {
+        "lines": [
+          "وہ صنعت نہ تھی، شیوئہ کافری تھا",
+          "یہ صنعت نہیں، شیوئہ ساحری ہے"
+        ]
+      },
+      {
+        "lines": [
+          "وہ مذہب تھا اقوام عہد کہن کا",
+          "یہ تہذیب حاضر کی سوداگری ہے"
+        ]
+      },
+      {
+        "lines": [
+          "وہ دنیا کی مٹی، یہ دوزخ کی مٹی",
+          "وہ بت خانہ خاکی، یہ خاکستری ہے"
+        ]
+      }
+    ],
+    "verification": {
+      "source": "Iqbal Academy Pakistan Unicode HTML",
+      "checkedOn": "2026-08-26",
+      "note": "Promoted from the full-book Academy import for batch generation."
+    }
+  },
+  "annotations": {
+    "verseAnnotations": [
+      {
+        "verseIndex": 0,
+        "explanationUrdu": "شاعر اس شعر میں سنیما کو بت پرستی کی ایک جدید شکل قرار دے رہے ہیں۔ ان کا خیال ہے کہ جس طرح قدیم زمانے میں بت فروشی اور بت گری کا رواج تھا، آج کا سنیما بھی اسی طرح کی ایک مشغولی ہے۔",
+        "englishTranslation": "The same idol-selling, the same idol-making exists; is this cinema, or the craft of Azar?",
+        "difficultWords": [
+          {
+            "term": "بت فروشی",
+            "meaningUrdu": "بت بیچنا"
+          },
+          {
+            "term": "بت گری",
+            "meaningUrdu": "بت بنانا"
+          },
+          {
+            "term": "صنعت آزری",
+            "meaningUrdu": "آزر (حضرت ابراہیم علیہ السلام کے والد) کا ہنر"
+          }
+        ]
+      },
+      {
+        "verseIndex": 1,
+        "explanationUrdu": "یہاں شاعر قدیم بت پرستی اور جدید سنیما کے فرق کو بیان کرتے ہوئے کہتے ہیں کہ قدیم بت پرستی ایک عقیدہ تھی، جبکہ سنیما لوگوں کو سحر میں مبتلا کرنے کا ایک ذریعہ ہے۔",
+        "englishTranslation": "That was not art, it was the way of infidelity; this is not art, it is the way of sorcery.",
+        "difficultWords": [
+          {
+            "term": "شیوئہ کافری",
+            "meaningUrdu": "کفر کا طریقہ"
+          },
+          {
+            "term": "شیوئہ ساحری",
+            "meaningUrdu": "جادوگری کا طریقہ"
+          }
+        ]
+      },
+      {
+        "verseIndex": 2,
+        "explanationUrdu": "شاعر کا کہنا ہے کہ قدیم بت پرستی ایک مذہبی حیثیت رکھتی تھی، لیکن موجودہ دور کا سنیما صرف ایک تجارتی عمل اور منافع کمانے کا ذریعہ بن چکا ہے۔",
+        "englishTranslation": "That was the religion of the nations of the ancient age; this is the commerce of modern civilization.",
+        "difficultWords": [
+          {
+            "term": "اقوام عہد کہن",
+            "meaningUrdu": "پرانے زمانے کی قومیں"
+          },
+          {
+            "term": "سوداگری",
+            "meaningUrdu": "تجارت"
+          }
+        ]
+      },
+      {
+        "verseIndex": 3,
+        "explanationUrdu": "اس شعر میں شاعر قدیم بت خانوں اور جدید سنیما کے اثرات کا موازنہ کر رہے ہیں۔ وہ سنیما کو ایک ایسی چیز قرار دیتے ہیں جو انسانیت کو خاکستر کرنے والی ہے۔",
+        "englishTranslation": "That was earth of the world, this is earth of hell; that was an earthen idol-house, this is ash-colored.",
+        "difficultWords": [
+          {
+            "term": "بت خانہ خاکی",
+            "meaningUrdu": "مٹی سے بنا بت خانہ"
+          },
+          {
+            "term": "خاکستری",
+            "meaningUrdu": "راکھ کے رنگ کا"
+          }
+        ]
+      }
+    ],
+    "reflectionQuestion": "How does the poet's critique of cinema as 'commerce' compare to modern perspectives on the entertainment industry?",
+    "takeaway": "The poem presents a critical view of cinema, contrasting it with historical idol-worship by labeling it as a form of modern sorcery and commercialism.",
+    "themes": [
+      "Modernity",
+      "Critique of Civilization",
+      "Spirituality vs Materialism",
+      "Historical Comparison"
+    ],
+    "historicalContext": {
+      "period": "1935 (Publication of Bal-e-Jibril)",
+      "place": "Unknown",
+      "summaryUrdu": "یہ نظم علامہ اقبال کی کتاب 'بالِ جبریل' کے چھٹے حصے میں شامل ہے۔ یہ مجموعہ کلام 1935 میں شائع ہوا۔",
+      "summaryEnglish": "This poem is included in the sixth part of Allama Iqbal's collection 'Bal-e-Jibril', which was published in 1935.",
+      "confidence": "likely",
+      "sourceNote": "The collection-level context is verified via Iqbal Academy, but specific poem-level writing date and location are not explicitly provided in the source metadata."
+    },
+    "editorialWarnings": [
+      "The interpretation of 'cinema' as 'sorcery' is a subjective poetic critique and should not be taken as a technical definition.",
+      "The historical context is based on the publication date of the collection, not the specific date of composition for this poem."
+    ]
+  }
+}

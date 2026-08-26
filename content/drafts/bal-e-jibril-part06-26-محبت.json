@@ -1,0 +1,210 @@
+{
+  "schemaVersion": 1,
+  "id": "bal-e-jibril-part06-26-محبت",
+  "status": "draft",
+  "generatedAt": "2026-08-26T13:36:23.264Z",
+  "generator": {
+    "provider": "google-gemini-ai-studio",
+    "model": "gemini-3.1-flash-lite"
+  },
+  "usage": {
+    "source": "generateContent.usageMetadata",
+    "inputTokens": 782,
+    "cachedInputTokens": 0,
+    "outputTokens": 1160,
+    "thinkingTokens": 0,
+    "totalTokens": 1942
+  },
+  "cost": {
+    "currency": "USD",
+    "tier": "paid-standard",
+    "inputUsd": 0.0001955,
+    "uncachedInputUsd": 0.0001955,
+    "cachedInputUsd": 0,
+    "outputUsd": 0.00174,
+    "totalUsd": 0.0019355,
+    "rates": {
+      "inputPerMillionTokens": 0.25,
+      "cachedInputPerMillionTokens": 0.025,
+      "outputPerMillionTokens": 1.5,
+      "outputIncludesThinking": true
+    },
+    "pricingCheckedOn": "2026-06-25",
+    "pricingSourceUrl": "https://ai.google.dev/gemini-api/docs/pricing"
+  },
+  "source": {
+    "id": "bal-e-jibril-part06-26-محبت",
+    "title": "محبت",
+    "sourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part06/26.htm",
+    "legacySourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part06/26.htm",
+    "sequence": 144,
+    "section": {
+      "key": "part06",
+      "kind": "poem",
+      "collection": "بالِ جبریل · منظومات"
+    },
+    "collection": "بالِ جبریل · منظومات",
+    "sourceChecked": true,
+    "importStatus": "reviewed_against_iqbal_academy_html",
+    "reviewNotes": [
+      "Promoted from full-book Academy import for batch generation.",
+      "Generated explanation, translation, context, and word meanings still require editorial review before public use."
+    ],
+    "verses": [
+      {
+        "lines": [
+          "شہید محبت نہ کافر نہ غازی",
+          "محبت کی رسمیں نہ ترکی نہ تازی"
+        ]
+      },
+      {
+        "lines": [
+          "وہ کچھ اور شے ہے، محبت نہیں ہے",
+          "سکھاتی ہے جو غزنوی کو ایازی"
+        ]
+      },
+      {
+        "lines": [
+          "یہ جوہر اگر کار فرما نہیں ہے",
+          "تو ہیں علم و حکمت فقط شیشہ بازی"
+        ]
+      },
+      {
+        "lines": [
+          "نہ محتاج سلطاں، نہ مرعوب سلطاں",
+          "محبت ہے آزادی و بے نیازی"
+        ]
+      },
+      {
+        "lines": [
+          "مرا فقر بہتر ہے اسکندری سے",
+          "یہ آدم گری ہے، وہ آئینہ سازی"
+        ]
+      }
+    ],
+    "verification": {
+      "source": "Iqbal Academy Pakistan Unicode HTML",
+      "checkedOn": "2026-08-26",
+      "note": "Promoted from the full-book Academy import for batch generation."
+    }
+  },
+  "annotations": {
+    "verseAnnotations": [
+      {
+        "verseIndex": 0,
+        "explanationUrdu": "اس شعر میں شاعر محبت کی حقیقت بیان کر رہے ہیں کہ محبت کرنے والا کسی خاص مذہبی یا نسلی شناخت کا پابند نہیں ہوتا۔",
+        "englishTranslation": "The martyr of love is neither a disbeliever nor a warrior; the customs of love are neither Turkish nor Arabian.",
+        "difficultWords": [
+          {
+            "term": "شہید",
+            "meaningUrdu": "مارا جانے والا"
+          },
+          {
+            "term": "غازی",
+            "meaningUrdu": "دین کے لیے لڑنے والا"
+          },
+          {
+            "term": "رسمیں",
+            "meaningUrdu": "طریقے"
+          }
+        ]
+      },
+      {
+        "verseIndex": 1,
+        "explanationUrdu": "یہاں شاعر اس محبت کی نفی کر رہے ہیں جو انسانوں کے درمیان طبقاتی فرق پیدا کرے۔",
+        "englishTranslation": "That is something else, it is not love; which teaches the Ghaznavid to be like Ayaz.",
+        "difficultWords": [
+          {
+            "term": "شے",
+            "meaningUrdu": "چیز"
+          },
+          {
+            "term": "غزنوی",
+            "meaningUrdu": "سلطان محمود غزنوی کی طرف اشارہ"
+          },
+          {
+            "term": "ایازی",
+            "meaningUrdu": "ایاز جیسا غلامانہ رویہ"
+          }
+        ]
+      },
+      {
+        "verseIndex": 2,
+        "explanationUrdu": "شاعر کے نزدیک اگر علم و حکمت میں محبت کا جوہر شامل نہ ہو تو وہ محض دکھاوا بن کر رہ جاتے ہیں۔",
+        "englishTranslation": "If this essence is not at work, then knowledge and wisdom are merely glass-play.",
+        "difficultWords": [
+          {
+            "term": "جوہر",
+            "meaningUrdu": "اصل خوبی"
+          },
+          {
+            "term": "کار فرما",
+            "meaningUrdu": "کام کرنے والا"
+          },
+          {
+            "term": "شیشہ بازی",
+            "meaningUrdu": "شیشے کا تماشا"
+          }
+        ]
+      },
+      {
+        "verseIndex": 3,
+        "explanationUrdu": "محبت انسان کو دنیاوی طاقتوں سے بے نیاز اور آزاد کر دیتی ہے۔",
+        "englishTranslation": "Neither dependent on a sultan, nor intimidated by a sultan; love is freedom and self-sufficiency.",
+        "difficultWords": [
+          {
+            "term": "محتاج",
+            "meaningUrdu": "ضرورت مند"
+          },
+          {
+            "term": "مرعوب",
+            "meaningUrdu": "دب جانے والا"
+          },
+          {
+            "term": "بے نیازی",
+            "meaningUrdu": "بے پرواہی"
+          }
+        ]
+      },
+      {
+        "verseIndex": 4,
+        "explanationUrdu": "شاعر روحانی فقر کو دنیاوی بادشاہت پر ترجیح دیتے ہیں کیونکہ فقر انسان سازی کا کام کرتا ہے۔",
+        "englishTranslation": "My poverty is better than the majesty of Alexander; this is human-making, that is mirror-making.",
+        "difficultWords": [
+          {
+            "term": "فقر",
+            "meaningUrdu": "درویشی"
+          },
+          {
+            "term": "اسکندری",
+            "meaningUrdu": "سکندر کی بادشاہت"
+          },
+          {
+            "term": "آدم گری",
+            "meaningUrdu": "انسان بنانا"
+          }
+        ]
+      }
+    ],
+    "reflectionQuestion": "How does the poet distinguish between true love and the social hierarchies of his time?",
+    "takeaway": "The poem suggests that true love is a transformative force that transcends worldly power, status, and material knowledge, fostering genuine human dignity.",
+    "themes": [
+      "Love",
+      "Freedom",
+      "Humanity",
+      "Poverty vs Power"
+    ],
+    "historicalContext": {
+      "period": "Bal-e-Jibril (1935)",
+      "place": "Unknown",
+      "summaryUrdu": "یہ نظم علامہ اقبال کی کتاب بالِ جبریل میں شامل ہے۔",
+      "summaryEnglish": "This poem is included in Allama Iqbal's collection Bal-e-Jibril.",
+      "confidence": "likely",
+      "sourceNote": "The poem is sourced from the Iqbal Academy Pakistan digital archive of Bal-e-Jibril."
+    },
+    "editorialWarnings": [
+      "The interpretation of 'Ghaznavi' and 'Ayazi' as a critique of social hierarchy is a common literary reading but remains an interpretation.",
+      "The term 'Faqr' in Iqbal's philosophy is complex and cannot be fully captured by the simple lexical meaning provided."
+    ]
+  }
+}

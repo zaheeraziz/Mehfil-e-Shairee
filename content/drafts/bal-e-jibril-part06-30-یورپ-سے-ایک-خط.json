@@ -1,0 +1,208 @@
+{
+  "schemaVersion": 1,
+  "id": "bal-e-jibril-part06-30-یورپ-سے-ایک-خط",
+  "status": "draft",
+  "generatedAt": "2026-08-26T13:36:53.417Z",
+  "generator": {
+    "provider": "google-gemini-ai-studio",
+    "model": "gemini-3.1-flash-lite"
+  },
+  "usage": {
+    "source": "generateContent.usageMetadata",
+    "inputTokens": 842,
+    "cachedInputTokens": 0,
+    "outputTokens": 1260,
+    "thinkingTokens": 0,
+    "totalTokens": 2102
+  },
+  "cost": {
+    "currency": "USD",
+    "tier": "paid-standard",
+    "inputUsd": 0.0002105,
+    "uncachedInputUsd": 0.0002105,
+    "cachedInputUsd": 0,
+    "outputUsd": 0.0018900000000000002,
+    "totalUsd": 0.0021005000000000004,
+    "rates": {
+      "inputPerMillionTokens": 0.25,
+      "cachedInputPerMillionTokens": 0.025,
+      "outputPerMillionTokens": 1.5,
+      "outputIncludesThinking": true
+    },
+    "pricingCheckedOn": "2026-06-25",
+    "pricingSourceUrl": "https://ai.google.dev/gemini-api/docs/pricing"
+  },
+  "source": {
+    "id": "bal-e-jibril-part06-30-یورپ-سے-ایک-خط",
+    "title": "یورپ سے ایک خط",
+    "sourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part06/30.htm",
+    "legacySourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part06/30.htm",
+    "sequence": 148,
+    "section": {
+      "key": "part06",
+      "kind": "poem",
+      "collection": "بالِ جبریل · منظومات"
+    },
+    "collection": "بالِ جبریل · منظومات",
+    "sourceChecked": true,
+    "importStatus": "reviewed_against_iqbal_academy_html",
+    "reviewNotes": [
+      "Promoted from full-book Academy import for batch generation.",
+      "Generated explanation, translation, context, and word meanings still require editorial review before public use.",
+      "Odd number of imported lines (11); last line requires review.",
+      "Importer repair: Restored the final Persian line and preserved the جواب section heading separately."
+    ],
+    "verses": [
+      {
+        "lines": [
+          "ہم خوگر محسوس ہیں ساحل کے خریدار",
+          "اک بحر پر آشوب و پر اسرار ہے رومی"
+        ]
+      },
+      {
+        "lines": [
+          "تو بھی ہے اسی قافلہء شوق میں اقبال",
+          "جس قافلہء شوق کا سالار ہے رومی"
+        ]
+      },
+      {
+        "lines": [
+          "اس عصر کو بھی اس نے دیا ہے کوئی پیغام؟",
+          "کہتے ہیں چراغ رہ احرار ہے رومی"
+        ]
+      },
+      {
+        "lines": [
+          "جواب"
+        ]
+      },
+      {
+        "lines": [
+          "کہ نباید خورد و جو ہمچوں خراں",
+          "آہوانہ در ختن چر ارغواں"
+        ]
+      },
+      {
+        "lines": [
+          "ہر کہ کاہ و جو خورد قرباں شود",
+          "ہر کہ نور حق خورد قرآں شود"
+        ]
+      }
+    ],
+    "verification": {
+      "source": "Iqbal Academy Pakistan Unicode HTML",
+      "checkedOn": "2026-08-26",
+      "note": "Promoted from the full-book Academy import for batch generation."
+    }
+  },
+  "annotations": {
+    "verseAnnotations": [
+      {
+        "verseIndex": 0,
+        "explanationUrdu": "شاعر یہاں یہ کہنا چاہتے ہیں کہ ہم ظاہری اور مادی چیزوں کے عادی ہیں، جبکہ رومی کی فکر ایک گہرے اور پر اسرار سمندر کی طرح ہے جسے سمجھنا عام لوگوں کے لیے مشکل ہے۔",
+        "englishTranslation": "We are accustomed to the sensory, buyers of the shore; Rumi is a turbulent and mysterious ocean.",
+        "difficultWords": [
+          {
+            "term": "خوگر",
+            "meaningUrdu": "عادی"
+          },
+          {
+            "term": "محسوس",
+            "meaningUrdu": "ظاہری چیزیں"
+          },
+          {
+            "term": "پر آشوب",
+            "meaningUrdu": "ہنگامہ خیز"
+          }
+        ]
+      },
+      {
+        "verseIndex": 1,
+        "explanationUrdu": "اقبال خود کو بھی اسی روحانی قافلے کا حصہ قرار دیتے ہیں جس کے روحانی پیشوا مولانا رومی ہیں۔",
+        "englishTranslation": "You too, Iqbal, are in that same caravan of longing, of which Rumi is the leader.",
+        "difficultWords": [
+          {
+            "term": "قافلہء شوق",
+            "meaningUrdu": "محبت اور جستجو کرنے والوں کا گروہ"
+          },
+          {
+            "term": "سالار",
+            "meaningUrdu": "سردار یا رہنما"
+          }
+        ]
+      },
+      {
+        "verseIndex": 2,
+        "explanationUrdu": "یہاں سوال اٹھایا گیا ہے کہ کیا رومی کا پیغام آج کے دور کے لیے بھی کارآمد ہے، کیونکہ انہیں آزاد منش لوگوں کا رہنما مانا جاتا ہے۔",
+        "englishTranslation": "Has he given any message to this era as well? They say Rumi is the lamp for the path of the free.",
+        "difficultWords": [
+          {
+            "term": "عصر",
+            "meaningUrdu": "دور یا زمانہ"
+          },
+          {
+            "term": "احرار",
+            "meaningUrdu": "آزاد لوگ"
+          }
+        ]
+      },
+      {
+        "verseIndex": 3,
+        "explanationUrdu": "یہ حصہ جواب کے عنوان سے ہے، جس میں رومی کے فارسی کلام کا حوالہ دیا گیا ہے۔",
+        "englishTranslation": "Answer",
+        "difficultWords": []
+      },
+      {
+        "verseIndex": 4,
+        "explanationUrdu": "رومی کا یہ فارسی شعر نصیحت کرتا ہے کہ انسان کو گدھوں کی طرح صرف بھوسہ اور جو نہیں کھانا چاہیے، بلکہ اسے ہرن کی طرح خوبصورت اور پاکیزہ چیزوں کی تلاش کرنی چاہیے۔",
+        "englishTranslation": "One should not eat straw and barley like donkeys; graze like a deer among the Judas trees.",
+        "difficultWords": [
+          {
+            "term": "نباید",
+            "meaningUrdu": "نہیں چاہیے"
+          },
+          {
+            "term": "خراں",
+            "meaningUrdu": "گدھے"
+          }
+        ]
+      },
+      {
+        "verseIndex": 5,
+        "explanationUrdu": "اس شعر میں رومی فرماتے ہیں کہ جو صرف مادی غذا کھاتا ہے وہ قربانی کے لیے ہے، اور جو حق کا نور (علم و عرفان) حاصل کرتا ہے وہ قرآن (حقیقت) بن جاتا ہے۔",
+        "englishTranslation": "Whoever eats straw and barley becomes a sacrifice; whoever eats the light of Truth becomes the Quran.",
+        "difficultWords": [
+          {
+            "term": "کاہ",
+            "meaningUrdu": "بھوسہ"
+          },
+          {
+            "term": "قرباں",
+            "meaningUrdu": "ذبح ہونے والا"
+          }
+        ]
+      }
+    ],
+    "reflectionQuestion": "How does the poet contrast the 'shore' of sensory perception with the 'ocean' of Rumi's spiritual philosophy?",
+    "takeaway": "The poem suggests that true intellectual and spiritual growth requires moving beyond mere material sustenance toward higher, divine knowledge.",
+    "themes": [
+      "Spiritual Guidance",
+      "Materialism vs. Spirituality",
+      "Legacy of Rumi",
+      "Self-Actualization"
+    ],
+    "historicalContext": {
+      "period": "Bal-e-Jibril (1935)",
+      "place": "Unknown",
+      "summaryUrdu": "یہ نظم علامہ اقبال کی کتاب 'بالِ جبریل' کا حصہ ہے جو 1935 میں شائع ہوئی۔ نظم کے مخصوص مقامِ تحریر کے بارے میں کوئی حتمی معلومات موجود نہیں ہیں۔",
+      "summaryEnglish": "This poem is part of Allama Iqbal's collection 'Bal-e-Jibril', published in 1935. There is no specific information regarding the place of composition.",
+      "confidence": "likely",
+      "sourceNote": "Context derived from the collection publication date provided in the metadata."
+    },
+    "editorialWarnings": [
+      "The final section contains Persian verses which are attributed to Rumi; their translation is provided for context but requires scholarly verification.",
+      "The poem structure includes a 'Jawab' (Answer) section which shifts the language from Urdu to Persian; this transition should be noted by the reader.",
+      "The interpretation of 'straw and barley' as material sustenance is a common literary reading but remains an interpretation."
+    ]
+  }
+}

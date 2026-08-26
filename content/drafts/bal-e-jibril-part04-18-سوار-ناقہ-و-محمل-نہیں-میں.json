@@ -1,0 +1,143 @@
+{
+  "schemaVersion": 1,
+  "id": "bal-e-jibril-part04-18-سوار-ناقہ-و-محمل-نہیں-میں",
+  "status": "draft",
+  "generatedAt": "2026-08-26T12:58:30.605Z",
+  "generator": {
+    "provider": "google-gemini-ai-studio",
+    "model": "gemini-3.1-flash-lite"
+  },
+  "usage": {
+    "source": "generateContent.usageMetadata",
+    "inputTokens": 691,
+    "cachedInputTokens": 0,
+    "outputTokens": 846,
+    "thinkingTokens": 0,
+    "totalTokens": 1537
+  },
+  "cost": {
+    "currency": "USD",
+    "tier": "paid-standard",
+    "inputUsd": 0.00017275,
+    "uncachedInputUsd": 0.00017275,
+    "cachedInputUsd": 0,
+    "outputUsd": 0.001269,
+    "totalUsd": 0.0014417499999999999,
+    "rates": {
+      "inputPerMillionTokens": 0.25,
+      "cachedInputPerMillionTokens": 0.025,
+      "outputPerMillionTokens": 1.5,
+      "outputIncludesThinking": true
+    },
+    "pricingCheckedOn": "2026-06-25",
+    "pricingSourceUrl": "https://ai.google.dev/gemini-api/docs/pricing"
+  },
+  "source": {
+    "id": "bal-e-jibril-part04-18-سوار-ناقہ-و-محمل-نہیں-میں",
+    "title": "سوار ناقہ و محمل نہیں میں",
+    "sourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part04/18.htm",
+    "legacySourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part04/18.htm",
+    "sequence": 94,
+    "section": {
+      "key": "part04",
+      "kind": "rubai",
+      "collection": "بالِ جبریل · رباعیات"
+    },
+    "collection": "بالِ جبریل · رباعیات",
+    "sourceChecked": true,
+    "importStatus": "reviewed_against_iqbal_academy_html",
+    "reviewNotes": [
+      "Promoted from full-book Academy import for batch generation.",
+      "Generated explanation, translation, context, and word meanings still require editorial review before public use."
+    ],
+    "verses": [
+      {
+        "lines": [
+          "سوار ناقہ و محمل نہیں میں",
+          "نشان جادہ ہوں، منزل نہیں میں"
+        ]
+      },
+      {
+        "lines": [
+          "مری تقدیر ہے خاشاک سوزی",
+          "فقط بجلی ہوں میں، حاصل نہیں میں"
+        ]
+      }
+    ],
+    "verification": {
+      "source": "Iqbal Academy Pakistan Unicode HTML",
+      "checkedOn": "2026-08-26",
+      "note": "Promoted from the full-book Academy import for batch generation."
+    }
+  },
+  "annotations": {
+    "verseAnnotations": [
+      {
+        "verseIndex": 0,
+        "explanationUrdu": "اس شعر میں شاعر اپنی ذات کی نفی کرتے ہوئے خود کو کسی مخصوص منزل یا قافلے کا حصہ ماننے سے انکار کر رہا ہے۔ یہ ممکن ہے کہ شاعر یہاں اپنی حیثیت کو ایک رہنمائی کرنے والے نشان کے طور پر پیش کر رہا ہے جو خود منزل نہیں بلکہ منزل تک پہنچنے کا راستہ دکھاتا ہے۔",
+        "englishTranslation": "I am not a rider of the camel or the litter; I am the signpost of the path, not the destination.",
+        "difficultWords": [
+          {
+            "term": "سوار",
+            "meaningUrdu": "سواری کرنے والا"
+          },
+          {
+            "term": "ناقہ",
+            "meaningUrdu": "اونٹنی"
+          },
+          {
+            "term": "محمل",
+            "meaningUrdu": "اونٹ پر رکھا جانے والا کجاوہ یا پالکی"
+          },
+          {
+            "term": "جادہ",
+            "meaningUrdu": "راستہ"
+          }
+        ]
+      },
+      {
+        "verseIndex": 1,
+        "explanationUrdu": "شاعر یہاں اپنی فطرت کو بجلی کی طرح تیز اور جلانے والی قرار دیتا ہے۔ خاشاک سوزی سے مراد تنکوں کو جلا دینا ہے، جس سے یہ تاثر ملتا ہے کہ شاعر کا کام فرسودہ خیالات کو ختم کرنا ہے، نہ کہ کوئی مادی فائدہ حاصل کرنا۔",
+        "englishTranslation": "My destiny is the burning of straw; I am merely lightning, not the harvest.",
+        "difficultWords": [
+          {
+            "term": "تقدیر",
+            "meaningUrdu": "قسمت"
+          },
+          {
+            "term": "خاشاک",
+            "meaningUrdu": "تنکے، کوڑا کرکٹ"
+          },
+          {
+            "term": "سوزی",
+            "meaningUrdu": "جلانا"
+          },
+          {
+            "term": "حاصل",
+            "meaningUrdu": "نتیجہ، پھل"
+          }
+        ]
+      }
+    ],
+    "reflectionQuestion": "How does the poet's self-identification as a 'signpost' rather than a 'destination' change the reader's understanding of his role in society?",
+    "takeaway": "The poem emphasizes the role of the individual as a catalyst for change and a guide, rather than someone seeking personal comfort or material achievement.",
+    "themes": [
+      "Self-negation",
+      "Purpose of existence",
+      "Destructive power of truth",
+      "Guidance"
+    ],
+    "historicalContext": {
+      "period": "Bal-e-Jibril (1935)",
+      "place": "Unknown",
+      "summaryUrdu": "یہ رباعی علامہ اقبال کی کتاب بالِ جبریل کے چوتھے حصے میں شامل ہے۔ اس مجموعے کی اشاعت 1935 میں ہوئی۔",
+      "summaryEnglish": "This rubai is included in the fourth part of Allama Iqbal's collection Bal-e-Jibril, which was published in 1935.",
+      "confidence": "likely",
+      "sourceNote": "The collection-level context is verified, but specific poem-level writing date and location are not provided in the source metadata."
+    },
+    "editorialWarnings": [
+      "The interpretation of 'lightning' and 'signpost' as metaphors for revolutionary thought is a common literary reading but remains an interpretation.",
+      "The historical context is based on the collection's publication date; the specific date of composition for this rubai is not explicitly stated in the provided metadata."
+    ]
+  }
+}

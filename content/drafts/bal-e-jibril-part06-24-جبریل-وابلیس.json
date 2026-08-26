@@ -1,0 +1,386 @@
+{
+  "schemaVersion": 1,
+  "id": "bal-e-jibril-part06-24-جبریل-وابلیس",
+  "status": "draft",
+  "generatedAt": "2026-08-26T13:35:58.638Z",
+  "generator": {
+    "provider": "google-gemini-ai-studio",
+    "model": "gemini-3.1-flash-lite"
+  },
+  "usage": {
+    "source": "generateContent.usageMetadata",
+    "inputTokens": 1115,
+    "cachedInputTokens": 0,
+    "outputTokens": 2309,
+    "thinkingTokens": 0,
+    "totalTokens": 3424
+  },
+  "cost": {
+    "currency": "USD",
+    "tier": "paid-standard",
+    "inputUsd": 0.00027875,
+    "uncachedInputUsd": 0.00027875,
+    "cachedInputUsd": 0,
+    "outputUsd": 0.0034634999999999996,
+    "totalUsd": 0.0037422499999999995,
+    "rates": {
+      "inputPerMillionTokens": 0.25,
+      "cachedInputPerMillionTokens": 0.025,
+      "outputPerMillionTokens": 1.5,
+      "outputIncludesThinking": true
+    },
+    "pricingCheckedOn": "2026-06-25",
+    "pricingSourceUrl": "https://ai.google.dev/gemini-api/docs/pricing"
+  },
+  "source": {
+    "id": "bal-e-jibril-part06-24-جبریل-وابلیس",
+    "title": "جبریل وابلیس",
+    "sourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part06/24.htm",
+    "legacySourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part06/24.htm",
+    "sequence": 142,
+    "section": {
+      "key": "part06",
+      "kind": "poem",
+      "collection": "بالِ جبریل · منظومات"
+    },
+    "collection": "بالِ جبریل · منظومات",
+    "sourceChecked": true,
+    "importStatus": "reviewed_against_iqbal_academy_html",
+    "reviewNotes": [
+      "Promoted from full-book Academy import for batch generation.",
+      "Generated explanation, translation, context, and word meanings still require editorial review before public use.",
+      "Importer repair: Separated جبریل and ابلیس speaker labels from 12 complete dialogue couplets and retained each speaker as verse metadata."
+    ],
+    "verses": [
+      {
+        "speaker": "جبریل",
+        "lines": [
+          "ہمدم دیرینہ! کیسا ہے جہان رنگ و بو؟"
+        ]
+      },
+      {
+        "speaker": "ابلیس",
+        "lines": [
+          "سوز و ساز و درد و داغ و جستجوے و آرزو"
+        ]
+      },
+      {
+        "speaker": "جبریل",
+        "lines": [
+          "ہر گھڑی افلاک پر رہتی ہے تیری گفتگو",
+          "کیا نہیں ممکن کہ تیرا چاک دامن ہو رفو؟"
+        ]
+      },
+      {
+        "speaker": "ابلیس",
+        "lines": [
+          "آہ اے جبریل! تو واقف نہیں اس راز سے",
+          "کر گیا سرمست مجھ کو ٹوٹ کر میرا سبو"
+        ]
+      },
+      {
+        "speaker": "ابلیس",
+        "lines": [
+          "اب یہاں میری گزر ممکن نہیں، ممکن نہیں",
+          "کس قدر خاموش ہے یہ عالم بے کاخ و کو!"
+        ]
+      },
+      {
+        "speaker": "ابلیس",
+        "lines": [
+          "جس کی نومیدی سے ہو سوز درون کائنات",
+          "اس کے حق میں 'تقنطوا' اچھا ہے یا 'لاتقظوا'؟"
+        ]
+      },
+      {
+        "speaker": "جبریل",
+        "lines": [
+          "کھو دیے انکار سے تو نے مقامات بلند",
+          "چشم یزداں میں فرشتوں کی رہی کیا آبرو!"
+        ]
+      },
+      {
+        "speaker": "ابلیس",
+        "lines": [
+          "ہے مری جرأت سے مشت خاک میں ذوق نمو",
+          "میرے فتنے جامہء عقل و خرد کا تاروپو"
+        ]
+      },
+      {
+        "speaker": "ابلیس",
+        "lines": [
+          "دیکھتا ہے تو فقط ساحل سے رزم خیر و شر",
+          "کون طوفاں کے طمانچے کھا رہا ہے، میں کہ تو؟"
+        ]
+      },
+      {
+        "speaker": "ابلیس",
+        "lines": [
+          "خضر بھی بے دست و پا، الیاس بھی بے دست و پا",
+          "میرے طوفاں یم بہ یم، دریا بہ دریا، جو بہ جو"
+        ]
+      },
+      {
+        "speaker": "ابلیس",
+        "lines": [
+          "گر کبھی خلوت میسر ہو تو پوچھ اللہ سے",
+          "قصہء آدم کو رنگیں کر گیا کس کا لہو!"
+        ]
+      },
+      {
+        "speaker": "ابلیس",
+        "lines": [
+          "میں کھٹکتا ہوں دل یزداں میں کانٹے کی طرح",
+          "تو فقط اللہ ھو، اللہ ھو، اللہ ھو"
+        ]
+      }
+    ],
+    "verification": {
+      "source": "Iqbal Academy Pakistan Unicode HTML",
+      "checkedOn": "2026-08-26",
+      "note": "Promoted from the full-book Academy import for batch generation."
+    }
+  },
+  "annotations": {
+    "verseAnnotations": [
+      {
+        "verseIndex": 0,
+        "explanationUrdu": "جبریل ابلیس سے اس کی خیریت اور دنیا کی کیفیت دریافت کر رہے ہیں۔",
+        "englishTranslation": "O old companion! How is the world of color and scent?",
+        "difficultWords": [
+          {
+            "term": "ہمدم",
+            "meaningUrdu": "دوست"
+          },
+          {
+            "term": "دیرینہ",
+            "meaningUrdu": "پرانا"
+          },
+          {
+            "term": "جہان رنگ و بو",
+            "meaningUrdu": "دنیا"
+          }
+        ]
+      },
+      {
+        "verseIndex": 1,
+        "explanationUrdu": "ابلیس دنیا کی کیفیت بیان کرتے ہوئے بتاتا ہے کہ یہ دنیا جذبات اور مسلسل جدوجہد کا نام ہے۔",
+        "englishTranslation": "It is burning, creation, pain, scar, search, and desire.",
+        "difficultWords": [
+          {
+            "term": "سوز",
+            "meaningUrdu": "جلن"
+          },
+          {
+            "term": "ساز",
+            "meaningUrdu": "بنانا"
+          },
+          {
+            "term": "جستجو",
+            "meaningUrdu": "تلاش"
+          }
+        ]
+      },
+      {
+        "verseIndex": 2,
+        "explanationUrdu": "جبریل ابلیس سے پوچھتے ہیں کہ وہ ہر وقت آسمانوں پر اس کا ذکر کیوں کرتا ہے اور کیا اس کی اصلاح ممکن نہیں؟",
+        "englishTranslation": "Your talk remains on the heavens every moment; is it not possible that your torn garment be mended?",
+        "difficultWords": [
+          {
+            "term": "افلاک",
+            "meaningUrdu": "آسمان"
+          },
+          {
+            "term": "چاک دامن",
+            "meaningUrdu": "پھٹا ہوا دامن"
+          },
+          {
+            "term": "رفو",
+            "meaningUrdu": "مرمت"
+          }
+        ]
+      },
+      {
+        "verseIndex": 3,
+        "explanationUrdu": "ابلیس جواب دیتا ہے کہ جبریل اس کے اندرونی راز سے ناواقف ہیں، اس کا سب کچھ ٹوٹ چکا ہے۔",
+        "englishTranslation": "Ah, O Gabriel! You are unaware of this secret; the breaking of my cup has intoxicated me.",
+        "difficultWords": [
+          {
+            "term": "واقف",
+            "meaningUrdu": "جاننے والا"
+          },
+          {
+            "term": "سرمست",
+            "meaningUrdu": "نشے میں چور"
+          },
+          {
+            "term": "سبو",
+            "meaningUrdu": "پیالہ"
+          }
+        ]
+      },
+      {
+        "verseIndex": 4,
+        "explanationUrdu": "ابلیس کہتا ہے کہ اب اس کے لیے یہاں رہنا ممکن نہیں کیونکہ یہ دنیا بہت خاموش اور ویران ہے۔",
+        "englishTranslation": "Now my passing here is not possible, not possible; how silent is this world without palaces and streets!",
+        "difficultWords": [
+          {
+            "term": "گزر",
+            "meaningUrdu": "آمد و رفت"
+          },
+          {
+            "term": "کاخ",
+            "meaningUrdu": "محل"
+          },
+          {
+            "term": "کو",
+            "meaningUrdu": "گلی"
+          }
+        ]
+      },
+      {
+        "verseIndex": 5,
+        "explanationUrdu": "ابلیس ایک فلسفیانہ سوال اٹھاتا ہے کہ کیا مایوسی میں بھی کوئی خیر پوشیدہ ہے؟",
+        "englishTranslation": "For the one whose hopelessness causes the burning of the universe's heart, is 'do not despair' better for him or 'do not despair'?",
+        "difficultWords": [
+          {
+            "term": "نومیدی",
+            "meaningUrdu": "مایوسی"
+          },
+          {
+            "term": "سوز درون",
+            "meaningUrdu": "اندرونی جلن"
+          }
+        ]
+      },
+      {
+        "verseIndex": 6,
+        "explanationUrdu": "جبریل ابلیس کو یاد دلاتے ہیں کہ اس کے انکار نے اس کے بلند مقامات چھین لیے ہیں۔",
+        "englishTranslation": "You lost high stations through denial; what honor remained for angels in the eyes of God!",
+        "difficultWords": [
+          {
+            "term": "انکار",
+            "meaningUrdu": "نافرمانی"
+          },
+          {
+            "term": "مقامات بلند",
+            "meaningUrdu": "اونچے درجے"
+          },
+          {
+            "term": "یزداں",
+            "meaningUrdu": "خدا"
+          }
+        ]
+      },
+      {
+        "verseIndex": 7,
+        "explanationUrdu": "ابلیس دعویٰ کرتا ہے کہ اس کی وجہ سے ہی انسان میں ترقی کا ذوق پیدا ہوا ہے۔",
+        "englishTranslation": "Because of my courage, there is a desire for growth in the handful of dust; my mischief is the warp and woof of the garment of intellect and wisdom.",
+        "difficultWords": [
+          {
+            "term": "جرأت",
+            "meaningUrdu": "ہمت"
+          },
+          {
+            "term": "مشت خاک",
+            "meaningUrdu": "مٹھی بھر مٹی"
+          },
+          {
+            "term": "تاروپو",
+            "meaningUrdu": "بناوٹ"
+          }
+        ]
+      },
+      {
+        "verseIndex": 8,
+        "explanationUrdu": "ابلیس جبریل کو چیلنج کرتا ہے کہ وہ صرف تماشائی ہے جبکہ اصل جدوجہد ابلیس کر رہا ہے۔",
+        "englishTranslation": "You only watch the battle of good and evil from the shore; who is taking the slaps of the storm, I or you?",
+        "difficultWords": [
+          {
+            "term": "ساحل",
+            "meaningUrdu": "کنارہ"
+          },
+          {
+            "term": "رزم",
+            "meaningUrdu": "لڑائی"
+          },
+          {
+            "term": "طمانچے",
+            "meaningUrdu": "تھپڑ"
+          }
+        ]
+      },
+      {
+        "verseIndex": 9,
+        "explanationUrdu": "ابلیس اپنی وسعتِ عمل کا ذکر کرتے ہوئے کہتا ہے کہ وہ ہر جگہ موجود ہے۔",
+        "englishTranslation": "Khizr is also helpless, Ilyas is also helpless; my storms are sea by sea, river by river, stream by stream.",
+        "difficultWords": [
+          {
+            "term": "بے دست و پا",
+            "meaningUrdu": "بے بس"
+          },
+          {
+            "term": "یم",
+            "meaningUrdu": "سمندر"
+          },
+          {
+            "term": "جو",
+            "meaningUrdu": "ندی"
+          }
+        ]
+      },
+      {
+        "verseIndex": 10,
+        "explanationUrdu": "ابلیس جبریل کو مشورہ دیتا ہے کہ وہ اللہ سے آدم کے قصے کی حقیقت پوچھ لے۔",
+        "englishTranslation": "If you ever get privacy, then ask God; whose blood made the story of Adam colorful!",
+        "difficultWords": [
+          {
+            "term": "خلوت",
+            "meaningUrdu": "تنہائی"
+          },
+          {
+            "term": "رنگیں",
+            "meaningUrdu": "خوبصورت"
+          }
+        ]
+      },
+      {
+        "verseIndex": 11,
+        "explanationUrdu": "ابلیس کہتا ہے کہ وہ خدا کے دل میں کانٹے کی طرح کھٹکتا ہے جبکہ جبریل صرف تسبیح میں مصروف ہے۔",
+        "englishTranslation": "I prick in the heart of God like a thorn; you are only 'Allah is the only God', 'Allah is the only God', 'Allah is the only God'.",
+        "difficultWords": [
+          {
+            "term": "کھٹکتا",
+            "meaningUrdu": "چبھنا"
+          },
+          {
+            "term": "کانٹے",
+            "meaningUrdu": "خار"
+          }
+        ]
+      }
+    ],
+    "reflectionQuestion": "How does Iqbal use the dialogue between Gabriel and Iblis to explore the concepts of passive obedience versus active struggle?",
+    "takeaway": "The poem suggests that struggle and the presence of conflict are essential components of human existence and growth, contrasting the static nature of angelic obedience with the dynamic, albeit rebellious, nature of the human experience.",
+    "themes": [
+      "Good and Evil",
+      "Human Potential",
+      "Struggle",
+      "Divine Will",
+      "Obedience vs. Rebellion"
+    ],
+    "historicalContext": {
+      "period": "Unknown",
+      "place": "Unknown",
+      "summaryUrdu": "یہ نظم علامہ اقبال کی کتاب 'بالِ جبریل' میں شامل ہے۔",
+      "summaryEnglish": "This poem is included in Allama Iqbal's collection 'Bal-e-Jibril'.",
+      "confidence": "likely",
+      "sourceNote": "The poem is part of the published collection Bal-e-Jibril, but specific writing date and location are not provided in the metadata."
+    },
+    "editorialWarnings": [
+      "The interpretation of 'Allah hu' as mere repetition is a subjective reading of the speaker Iblis and should not be taken as the author's theological stance.",
+      "The dialogue format is a literary device and does not imply a literal conversation between these figures.",
+      "The translation of Quranic references within the poem requires careful theological consideration beyond a literal rendering."
+    ]
+  }
+}

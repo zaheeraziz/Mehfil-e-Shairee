@@ -1,0 +1,281 @@
+{
+  "schemaVersion": 1,
+  "id": "bal-e-jibril-part06-18-لالہ-صحرا",
+  "status": "draft",
+  "generatedAt": "2026-08-26T13:15:37.141Z",
+  "generator": {
+    "provider": "google-gemini-ai-studio",
+    "model": "gemini-3.1-flash-lite"
+  },
+  "usage": {
+    "source": "generateContent.usageMetadata",
+    "inputTokens": 911,
+    "cachedInputTokens": 0,
+    "outputTokens": 1858,
+    "thinkingTokens": 0,
+    "totalTokens": 2769
+  },
+  "cost": {
+    "currency": "USD",
+    "tier": "paid-standard",
+    "inputUsd": 0.00022775,
+    "uncachedInputUsd": 0.00022775,
+    "cachedInputUsd": 0,
+    "outputUsd": 0.002787,
+    "totalUsd": 0.00301475,
+    "rates": {
+      "inputPerMillionTokens": 0.25,
+      "cachedInputPerMillionTokens": 0.025,
+      "outputPerMillionTokens": 1.5,
+      "outputIncludesThinking": true
+    },
+    "pricingCheckedOn": "2026-06-25",
+    "pricingSourceUrl": "https://ai.google.dev/gemini-api/docs/pricing"
+  },
+  "source": {
+    "id": "bal-e-jibril-part06-18-لالہ-صحرا",
+    "title": "لالہ صحرا",
+    "sourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part06/18.htm",
+    "legacySourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part06/18.htm",
+    "sequence": 136,
+    "section": {
+      "key": "part06",
+      "kind": "poem",
+      "collection": "بالِ جبریل · منظومات"
+    },
+    "collection": "بالِ جبریل · منظومات",
+    "sourceChecked": true,
+    "importStatus": "reviewed_against_iqbal_academy_html",
+    "reviewNotes": [
+      "Promoted from full-book Academy import for batch generation.",
+      "Generated explanation, translation, context, and word meanings still require editorial review before public use.",
+      "Odd number of imported lines (33); last line requires review.",
+      "Importer repair: Removed a duplicated title and duplicated poem body from the Academy HTML."
+    ],
+    "verses": [
+      {
+        "lines": [
+          "یہ گنبد مینائی، یہ عالم تنہائی",
+          "مجھ کو تو ڈراتی ہے اس دشت کی پہنائی"
+        ]
+      },
+      {
+        "lines": [
+          "بھٹکا ہوا راہی میں، بھٹکا ہوا راہی تو",
+          "منزل ہے کہاں تیری اے لالہء صحرائی!"
+        ]
+      },
+      {
+        "lines": [
+          "خالی ہے کلیموں سے یہ کوہ و کمر ورنہ",
+          "تو شعلہء سینائی، میں شعلہء سینائی!"
+        ]
+      },
+      {
+        "lines": [
+          "تو شاخ سے کیوں پھوٹا، میں شاخ سے کیوں ٹوٹا",
+          "اک جذبہء پیدائی، اک لذت یکتائی!"
+        ]
+      },
+      {
+        "lines": [
+          "غواص محبت کا اللہ نگہباں ہو",
+          "ہر قطرئہ دریا میں دریا کی ہے گہرائی"
+        ]
+      },
+      {
+        "lines": [
+          "اس موج کے ماتم میں روتی ہے بھنور کی آنکھ",
+          "دریا سے اٹھی لیکن ساحل سے نہ ٹکرائی"
+        ]
+      },
+      {
+        "lines": [
+          "ہے گرمی آدم سے ہنگامہء عالم گرم",
+          "سورج بھی تماشائی، تارے بھی تماشائی"
+        ]
+      },
+      {
+        "lines": [
+          "اے باد بیابانی! مجھ کو بھی عنایت ہو",
+          "خاموشی و دل سوزی، سرمستی و رعنائی!"
+        ]
+      }
+    ],
+    "verification": {
+      "source": "Iqbal Academy Pakistan Unicode HTML",
+      "checkedOn": "2026-08-26",
+      "note": "Promoted from the full-book Academy import for batch generation."
+    }
+  },
+  "annotations": {
+    "verseAnnotations": [
+      {
+        "verseIndex": 0,
+        "explanationUrdu": "شاعر اس وسیع کائنات اور آسمان کی بلندی کو دیکھ کر تنہائی کا احساس کر رہا ہے۔ یہ دشت کی وسعت انسان کو اپنی بے بسی کا احساس دلاتی ہے۔",
+        "englishTranslation": "This azure dome, this world of solitude; the vastness of this wilderness frightens me.",
+        "difficultWords": [
+          {
+            "term": "گنبد مینائی",
+            "meaningUrdu": "نیلا آسمان"
+          },
+          {
+            "term": "دشت",
+            "meaningUrdu": "صحرا یا ویرانہ"
+          },
+          {
+            "term": "پہنائی",
+            "meaningUrdu": "وسعت"
+          }
+        ]
+      },
+      {
+        "verseIndex": 1,
+        "explanationUrdu": "شاعر خود کو اور صحرا کے لالہ کو ایک ہی طرح کا بھٹکا ہوا مسافر قرار دے رہا ہے، جس کی منزل کا تعین مشکل ہے۔",
+        "englishTranslation": "I am a wandering traveler, you are a wandering traveler; where is your destination, O desert tulip!",
+        "difficultWords": [
+          {
+            "term": "راہی",
+            "meaningUrdu": "مسافر"
+          },
+          {
+            "term": "لالہء صحرائی",
+            "meaningUrdu": "صحرا میں اگنے والا پھول"
+          }
+        ]
+      },
+      {
+        "verseIndex": 2,
+        "explanationUrdu": "شاعر کہتا ہے کہ اگر آج کے دور میں کوئی کلیم (موسیٰ) موجود ہوتا تو یہ پہاڑ اور وادیاں اس کے نور سے روشن ہوتیں۔ یہاں خود کو اور لالہ کو شعلہ سینائی سے تشبیہ دی گئی ہے۔",
+        "englishTranslation": "Otherwise these mountains and valleys are empty of Moses; you are a flame of Sinai, I am a flame of Sinai.",
+        "difficultWords": [
+          {
+            "term": "کلیموں",
+            "meaningUrdu": "حضرت موسیٰ علیہ السلام جیسے لوگ"
+          },
+          {
+            "term": "کوہ و کمر",
+            "meaningUrdu": "پہاڑ اور وادیاں"
+          },
+          {
+            "term": "شعلہء سینائی",
+            "meaningUrdu": "کوہِ طور پر چمکنے والی روشنی"
+          }
+        ]
+      },
+      {
+        "verseIndex": 3,
+        "explanationUrdu": "یہاں تخلیق اور تنہائی کے فلسفے پر بات کی گئی ہے۔ شاخ سے پھوٹنا تخلیق کا عمل ہے اور شاخ سے ٹوٹنا تنہائی کا تجربہ ہے۔",
+        "englishTranslation": "Why did you sprout from the branch, why did I break from the branch; one is the passion of creation, one is the pleasure of solitude.",
+        "difficultWords": [
+          {
+            "term": "جذبہء پیدائی",
+            "meaningUrdu": "پیدا ہونے کا شوق"
+          },
+          {
+            "term": "لذت یکتائی",
+            "meaningUrdu": "تنہا ہونے کا لطف"
+          }
+        ]
+      },
+      {
+        "verseIndex": 4,
+        "explanationUrdu": "محبت کے سفر کو سمندر میں غوطہ خوری سے تشبیہ دی گئی ہے۔ ہر چھوٹے قطرے میں سمندر کی گہرائی چھپی ہوتی ہے، اسی طرح انسان کے اندر کائنات پوشیدہ ہے۔",
+        "englishTranslation": "May God be the protector of the diver of love; in every drop of the ocean lies the depth of the ocean.",
+        "difficultWords": [
+          {
+            "term": "غواص",
+            "meaningUrdu": "غوطہ خور"
+          },
+          {
+            "term": "قطرہ",
+            "meaningUrdu": "بوند"
+          }
+        ]
+      },
+      {
+        "verseIndex": 5,
+        "explanationUrdu": "ایک موج جو دریا سے اٹھی لیکن ساحل تک نہ پہنچ سکی، اس کی ناکامی پر بھنور کی آنکھ رو رہی ہے۔ یہ زندگی کی نامکمل آرزوؤں کی طرف اشارہ ہو سکتا ہے۔",
+        "englishTranslation": "The eye of the whirlpool weeps in mourning for this wave; it rose from the river but did not strike the shore.",
+        "difficultWords": [
+          {
+            "term": "موج",
+            "meaningUrdu": "لہر"
+          },
+          {
+            "term": "بھنور",
+            "meaningUrdu": "پانی کا چکر"
+          },
+          {
+            "term": "ساحل",
+            "meaningUrdu": "کنارہ"
+          }
+        ]
+      },
+      {
+        "verseIndex": 6,
+        "explanationUrdu": "انسان کی موجودگی سے ہی یہ دنیا ہنگامہ خیز ہے۔ سورج اور ستارے بھی اس تماشے کو دیکھنے والے ہیں۔",
+        "englishTranslation": "The commotion of the world is warm due to the heat of man; the sun is also a spectator, the stars are also spectators.",
+        "difficultWords": [
+          {
+            "term": "گرمی آدم",
+            "meaningUrdu": "انسان کا جوش و خروش"
+          },
+          {
+            "term": "ہنگامہء عالم",
+            "meaningUrdu": "دنیا کی رونق"
+          },
+          {
+            "term": "تماشائی",
+            "meaningUrdu": "دیکھنے والا"
+          }
+        ]
+      },
+      {
+        "verseIndex": 7,
+        "explanationUrdu": "شاعر صحرا کی ہوا سے دعا کر رہا ہے کہ اسے بھی وہ خاموشی، دل سوزی اور سرمستی عطا ہو جو فطرت کا خاصہ ہے۔",
+        "englishTranslation": "O desert breeze! Grant me also; silence and heart-felt passion, ecstasy and elegance.",
+        "difficultWords": [
+          {
+            "term": "باد بیابانی",
+            "meaningUrdu": "صحرا کی ہوا"
+          },
+          {
+            "term": "دل سوزی",
+            "meaningUrdu": "دل کا درد"
+          },
+          {
+            "term": "سرمستی",
+            "meaningUrdu": "نشہ یا کیف"
+          },
+          {
+            "term": "رعنائی",
+            "meaningUrdu": "خوبصورتی"
+          }
+        ]
+      }
+    ],
+    "reflectionQuestion": "How does the poet use the metaphor of the 'desert tulip' to explore the themes of loneliness and the search for purpose in a vast universe?",
+    "takeaway": "The poem reflects on the human condition, balancing the pain of solitude with the passion of creation, and finding a connection between the individual soul and the vastness of the cosmos.",
+    "themes": [
+      "Loneliness",
+      "Creation",
+      "Human existence",
+      "Nature",
+      "Spiritual longing"
+    ],
+    "historicalContext": {
+      "period": "Unknown",
+      "place": "Unknown",
+      "summaryUrdu": "یہ نظم بالِ جبریل کے مجموعے کا حصہ ہے۔ اس کے لکھنے کے مخصوص وقت اور مقام کے بارے میں کوئی حتمی معلومات فراہم نہیں کی گئی ہیں۔",
+      "summaryEnglish": "This poem is part of the collection Bal-e-Jibril. No specific information regarding the time or place of its composition is provided in the source metadata.",
+      "confidence": "unknown",
+      "sourceNote": "The source metadata provides collection-level information but lacks poem-specific historical details."
+    },
+    "editorialWarnings": [
+      "The interpretation of 'شعلہء سینائی' as a reference to spiritual enlightenment is a common literary reading but remains an interpretation.",
+      "The poem-specific historical context is missing; therefore, the historicalContext section is marked as unknown.",
+      "The final verse's request to the desert breeze is metaphorical and should not be taken as a literal invocation."
+    ]
+  }
+}

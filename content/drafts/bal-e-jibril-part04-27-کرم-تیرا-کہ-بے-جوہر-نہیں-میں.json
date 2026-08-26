@@ -1,0 +1,143 @@
+{
+  "schemaVersion": 1,
+  "id": "bal-e-jibril-part04-27-کرم-تیرا-کہ-بے-جوہر-نہیں-میں",
+  "status": "draft",
+  "generatedAt": "2026-08-26T13:04:55.624Z",
+  "generator": {
+    "provider": "google-gemini-ai-studio",
+    "model": "gemini-3.1-flash-lite"
+  },
+  "usage": {
+    "source": "generateContent.usageMetadata",
+    "inputTokens": 694,
+    "cachedInputTokens": 0,
+    "outputTokens": 791,
+    "thinkingTokens": 0,
+    "totalTokens": 1485
+  },
+  "cost": {
+    "currency": "USD",
+    "tier": "paid-standard",
+    "inputUsd": 0.0001735,
+    "uncachedInputUsd": 0.0001735,
+    "cachedInputUsd": 0,
+    "outputUsd": 0.0011865,
+    "totalUsd": 0.00136,
+    "rates": {
+      "inputPerMillionTokens": 0.25,
+      "cachedInputPerMillionTokens": 0.025,
+      "outputPerMillionTokens": 1.5,
+      "outputIncludesThinking": true
+    },
+    "pricingCheckedOn": "2026-06-25",
+    "pricingSourceUrl": "https://ai.google.dev/gemini-api/docs/pricing"
+  },
+  "source": {
+    "id": "bal-e-jibril-part04-27-کرم-تیرا-کہ-بے-جوہر-نہیں-میں",
+    "title": "کرم تیرا کہ بے جوہر نہیں میں",
+    "sourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part04/27.htm",
+    "legacySourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part04/27.htm",
+    "sequence": 103,
+    "section": {
+      "key": "part04",
+      "kind": "rubai",
+      "collection": "بالِ جبریل · رباعیات"
+    },
+    "collection": "بالِ جبریل · رباعیات",
+    "sourceChecked": true,
+    "importStatus": "reviewed_against_iqbal_academy_html",
+    "reviewNotes": [
+      "Promoted from full-book Academy import for batch generation.",
+      "Generated explanation, translation, context, and word meanings still require editorial review before public use."
+    ],
+    "verses": [
+      {
+        "lines": [
+          "کرم تیرا کہ بے جوہر نہیں میں",
+          "غلام طغرل و سنجر نہیں میں"
+        ]
+      },
+      {
+        "lines": [
+          "جہاں بینی مری فطرت ہے لیکن",
+          "کسی جمشید کا ساغر نہیں میں"
+        ]
+      }
+    ],
+    "verification": {
+      "source": "Iqbal Academy Pakistan Unicode HTML",
+      "checkedOn": "2026-08-26",
+      "note": "Promoted from the full-book Academy import for batch generation."
+    }
+  },
+  "annotations": {
+    "verseAnnotations": [
+      {
+        "verseIndex": 0,
+        "explanationUrdu": "شاعر یہاں خدا کے فضل کا ذکر کر رہا ہے کہ اس نے اسے صلاحیتوں سے نوازا ہے۔ وہ خود کو کسی بادشاہ یا حکمران کا غلام نہیں سمجھتا بلکہ اپنی خودی اور آزادی پر فخر کرتا ہے۔",
+        "englishTranslation": "It is Your grace that I am not without merit; I am not a slave to Tughril or Sanjar.",
+        "difficultWords": [
+          {
+            "term": "کرم",
+            "meaningUrdu": "فضل، مہربانی"
+          },
+          {
+            "term": "بے جوہر",
+            "meaningUrdu": "صلاحیت سے خالی"
+          },
+          {
+            "term": "طغرل",
+            "meaningUrdu": "سلجوقی حکمران کا نام"
+          },
+          {
+            "term": "سنجر",
+            "meaningUrdu": "سلجوقی حکمران کا نام"
+          }
+        ]
+      },
+      {
+        "verseIndex": 1,
+        "explanationUrdu": "شاعر کہتا ہے کہ دنیا کو دیکھنا اور سمجھنا اس کی فطرت میں شامل ہے، لیکن وہ کسی بادشاہ کے جامِ جم کی طرح کسی کے تابع نہیں ہے کہ اس کی بصیرت کسی اور کی مرہونِ منت ہو۔",
+        "englishTranslation": "World-viewing is my nature, yet I am not the goblet of any Jamshid.",
+        "difficultWords": [
+          {
+            "term": "جہاں بینی",
+            "meaningUrdu": "دنیا کو دیکھنا، بصیرت"
+          },
+          {
+            "term": "فطرت",
+            "meaningUrdu": "مزاج، سرشت"
+          },
+          {
+            "term": "جمشید",
+            "meaningUrdu": "ایک قدیم ایرانی بادشاہ"
+          },
+          {
+            "term": "ساغر",
+            "meaningUrdu": "پیالہ، جام"
+          }
+        ]
+      }
+    ],
+    "reflectionQuestion": "How does the poet distinguish between his inherent nature and the influence of historical power figures?",
+    "takeaway": "The poem emphasizes the value of individual merit and intellectual independence over servitude to historical or material authorities.",
+    "themes": [
+      "Khudi (Selfhood)",
+      "Independence",
+      "Divine Grace",
+      "Intellectual Autonomy"
+    ],
+    "historicalContext": {
+      "period": "Bal-e-Jibril (1935)",
+      "place": "Unknown",
+      "summaryUrdu": "یہ رباعی علامہ اقبال کے مجموعہ کلام 'بالِ جبریل' کے چوتھے حصے میں شامل ہے۔ اس مجموعے کی اشاعت 1935 میں ہوئی۔",
+      "summaryEnglish": "This rubai is part of Allama Iqbal's collection 'Bal-e-Jibril', which was published in 1935.",
+      "confidence": "likely",
+      "sourceNote": "Context derived from the collection-level metadata provided in the source."
+    },
+    "editorialWarnings": [
+      "The interpretation of 'Jamshid ka saghar' as a symbol of intellectual dependence is a common literary reading but remains an interpretation.",
+      "The historical context is based on the collection publication date; the specific date and place of composition for this individual rubai are not explicitly stated in the source."
+    ]
+  }
+}

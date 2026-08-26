@@ -1,0 +1,136 @@
+{
+  "schemaVersion": 1,
+  "id": "bal-e-jibril-part04-38-کھلے-جاتے-ہیں-اسرار-نہانی",
+  "status": "draft",
+  "generatedAt": "2026-08-26T13:06:03.036Z",
+  "generator": {
+    "provider": "google-gemini-ai-studio",
+    "model": "gemini-3.1-flash-lite"
+  },
+  "usage": {
+    "source": "generateContent.usageMetadata",
+    "inputTokens": 687,
+    "cachedInputTokens": 0,
+    "outputTokens": 828,
+    "thinkingTokens": 0,
+    "totalTokens": 1515
+  },
+  "cost": {
+    "currency": "USD",
+    "tier": "paid-standard",
+    "inputUsd": 0.00017175,
+    "uncachedInputUsd": 0.00017175,
+    "cachedInputUsd": 0,
+    "outputUsd": 0.001242,
+    "totalUsd": 0.00141375,
+    "rates": {
+      "inputPerMillionTokens": 0.25,
+      "cachedInputPerMillionTokens": 0.025,
+      "outputPerMillionTokens": 1.5,
+      "outputIncludesThinking": true
+    },
+    "pricingCheckedOn": "2026-06-25",
+    "pricingSourceUrl": "https://ai.google.dev/gemini-api/docs/pricing"
+  },
+  "source": {
+    "id": "bal-e-jibril-part04-38-کھلے-جاتے-ہیں-اسرار-نہانی",
+    "title": "کھلے جاتے ہیں اسرار نہانی",
+    "sourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part04/38.htm",
+    "legacySourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part04/38.htm",
+    "sequence": 114,
+    "section": {
+      "key": "part04",
+      "kind": "rubai",
+      "collection": "بالِ جبریل · رباعیات"
+    },
+    "collection": "بالِ جبریل · رباعیات",
+    "sourceChecked": true,
+    "importStatus": "reviewed_against_iqbal_academy_html",
+    "reviewNotes": [
+      "Promoted from full-book Academy import for batch generation.",
+      "Generated explanation, translation, context, and word meanings still require editorial review before public use."
+    ],
+    "verses": [
+      {
+        "lines": [
+          "کھلے جاتے ہیں اسرار نہانی",
+          "گیا دور حدیث 'لن ترانی '"
+        ]
+      },
+      {
+        "lines": [
+          "ہوئی جس کی خودی پہلے نمودار",
+          "وہی مہدی، وہی آخر زمانی!"
+        ]
+      }
+    ],
+    "verification": {
+      "source": "Iqbal Academy Pakistan Unicode HTML",
+      "checkedOn": "2026-08-26",
+      "note": "Promoted from the full-book Academy import for batch generation."
+    }
+  },
+  "annotations": {
+    "verseAnnotations": [
+      {
+        "verseIndex": 0,
+        "explanationUrdu": "اس شعر میں شاعر اشارہ کر رہے ہیں کہ کائنات کے چھپے ہوئے بھید اب آشکار ہو رہے ہیں۔ 'لن ترانی' کا حوالہ حضرت موسیٰ علیہ السلام کے واقعے سے ہے، جس سے مراد وہ دور ہے جب حقیقت کا مشاہدہ ممکن نہ تھا۔ شاعر کا خیال ہے کہ اب وہ دور بدل چکا ہے۔",
+        "englishTranslation": "The hidden secrets are being revealed; the era of 'Lan Tarani' (thou shalt not see Me) has passed.",
+        "difficultWords": [
+          {
+            "term": "اسرار",
+            "meaningUrdu": "بھید، راز"
+          },
+          {
+            "term": "نہانی",
+            "meaningUrdu": "چھپے ہوئے"
+          },
+          {
+            "term": "لن ترانی",
+            "meaningUrdu": "تم مجھے ہرگز نہیں دیکھ سکتے"
+          }
+        ]
+      },
+      {
+        "verseIndex": 1,
+        "explanationUrdu": "یہاں خودی کی اہمیت پر زور دیا گیا ہے۔ شاعر کا ماننا ہے کہ جس شخص کی خودی بیدار ہو جائے، وہی اپنے دور کا مہدی اور آخری زمانے کا نمائندہ بننے کی صلاحیت رکھتا ہے۔ یہ ایک فکری اور روحانی مقام کی طرف اشارہ ہے۔",
+        "englishTranslation": "He whose self (Khudi) is manifested first, he is the Mahdi, he is the one for the end of times.",
+        "difficultWords": [
+          {
+            "term": "خودی",
+            "meaningUrdu": "ذات کا شعور، انا"
+          },
+          {
+            "term": "نمودار",
+            "meaningUrdu": "ظاہر"
+          },
+          {
+            "term": "آخر زمانی",
+            "meaningUrdu": "آخری زمانے کا"
+          }
+        ]
+      }
+    ],
+    "reflectionQuestion": "How does the poet redefine the concept of 'Mahdi' through the lens of individual self-realization (Khudi) rather than traditional eschatology?",
+    "takeaway": "The poem suggests that spiritual enlightenment and the arrival of a transformative figure are linked to the awakening of the human self, marking a shift from a state of hidden truth to revealed reality.",
+    "themes": [
+      "Khudi (Selfhood)",
+      "Spiritual Awakening",
+      "Metaphysics",
+      "Transformation of Time"
+    ],
+    "historicalContext": {
+      "period": "1935",
+      "place": "Unknown",
+      "summaryUrdu": "یہ رباعی علامہ اقبال کی کتاب 'بالِ جبریل' کے چوتھے حصے میں شامل ہے۔ کتاب کی اشاعت 1935 میں ہوئی۔",
+      "summaryEnglish": "This rubai is part of the fourth section of Allama Iqbal's collection 'Bal-e-Jibril', which was published in 1935.",
+      "confidence": "likely",
+      "sourceNote": "The collection-level context is verified as Bal-e-Jibril (1935), but the specific composition date and place for this individual rubai are not explicitly stated in the source metadata."
+    },
+    "editorialWarnings": [
+      "The interpretation of 'Mahdi' in this context is philosophical and should not be conflated with traditional theological definitions.",
+      "The term 'Lan Tarani' carries specific Quranic weight; the poet's usage here is metaphorical and requires careful handling.",
+      "The historical context is based on the collection's publication date, not the specific date of composition."
+    ]
+  }
+}

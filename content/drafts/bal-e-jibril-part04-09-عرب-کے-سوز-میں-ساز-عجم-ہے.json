@@ -1,0 +1,148 @@
+{
+  "schemaVersion": 1,
+  "id": "bal-e-jibril-part04-09-عرب-کے-سوز-میں-ساز-عجم-ہے",
+  "status": "draft",
+  "generatedAt": "2026-08-26T12:55:18.179Z",
+  "generator": {
+    "provider": "google-gemini-ai-studio",
+    "model": "gemini-3.1-flash-lite"
+  },
+  "usage": {
+    "source": "generateContent.usageMetadata",
+    "inputTokens": 691,
+    "cachedInputTokens": 0,
+    "outputTokens": 869,
+    "thinkingTokens": 0,
+    "totalTokens": 1560
+  },
+  "cost": {
+    "currency": "USD",
+    "tier": "paid-standard",
+    "inputUsd": 0.00017275,
+    "uncachedInputUsd": 0.00017275,
+    "cachedInputUsd": 0,
+    "outputUsd": 0.0013035,
+    "totalUsd": 0.00147625,
+    "rates": {
+      "inputPerMillionTokens": 0.25,
+      "cachedInputPerMillionTokens": 0.025,
+      "outputPerMillionTokens": 1.5,
+      "outputIncludesThinking": true
+    },
+    "pricingCheckedOn": "2026-06-25",
+    "pricingSourceUrl": "https://ai.google.dev/gemini-api/docs/pricing"
+  },
+  "source": {
+    "id": "bal-e-jibril-part04-09-عرب-کے-سوز-میں-ساز-عجم-ہے",
+    "title": "عرب کے سوز میں ساز عجم ہے",
+    "sourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part04/09.htm",
+    "legacySourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part04/09.htm",
+    "sequence": 85,
+    "section": {
+      "key": "part04",
+      "kind": "rubai",
+      "collection": "بالِ جبریل · رباعیات"
+    },
+    "collection": "بالِ جبریل · رباعیات",
+    "sourceChecked": true,
+    "importStatus": "reviewed_against_iqbal_academy_html",
+    "reviewNotes": [
+      "Promoted from full-book Academy import for batch generation.",
+      "Generated explanation, translation, context, and word meanings still require editorial review before public use."
+    ],
+    "verses": [
+      {
+        "lines": [
+          "عرب کے سوز میں ساز عجم ہے",
+          "حرم کا راز توحید امم ہے"
+        ]
+      },
+      {
+        "lines": [
+          "تہی وحدت سے ہے اندیشہ غرب",
+          "کہ تہذیب فرنگی بے حرم ہے"
+        ]
+      }
+    ],
+    "verification": {
+      "source": "Iqbal Academy Pakistan Unicode HTML",
+      "checkedOn": "2026-08-26",
+      "note": "Promoted from the full-book Academy import for batch generation."
+    }
+  },
+  "annotations": {
+    "verseAnnotations": [
+      {
+        "verseIndex": 0,
+        "explanationUrdu": "اس شعر میں شاعر عرب کے روحانی جوش اور عجم کے فنکارانہ انداز کے ملاپ کی طرف اشارہ کر رہے ہیں۔ ایسا لگتا ہے کہ اسلام کی اصل روح اور انسانی تہذیب کا حسین امتزاج ہی امتِ مسلمہ کی وحدت کا راز ہے۔",
+        "englishTranslation": "In the fervor of Arabia lies the instrument of Persia; the secret of the Sanctuary is the unity of the nations.",
+        "difficultWords": [
+          {
+            "term": "سوز",
+            "meaningUrdu": "جوش، تڑپ"
+          },
+          {
+            "term": "ساز",
+            "meaningUrdu": "آلہ موسیقی، انتظام"
+          },
+          {
+            "term": "حرم",
+            "meaningUrdu": "مقدس مقام، کعبہ"
+          },
+          {
+            "term": "توحید امم",
+            "meaningUrdu": "قوموں کا ایک ہونا"
+          }
+        ]
+      },
+      {
+        "verseIndex": 1,
+        "explanationUrdu": "یہاں مغربی فکر پر تنقید کی گئی ہے کہ وہ وحدتِ الہی سے خالی ہے۔ شاعر کے نزدیک ایسی تہذیب جس میں روحانی مرکزیت نہ ہو، وہ بے حرم یا بے بنیاد ہے۔",
+        "englishTranslation": "The thought of the West is devoid of unity, for the Frankish civilization is without a sanctuary.",
+        "difficultWords": [
+          {
+            "term": "تہی",
+            "meaningUrdu": "خالی"
+          },
+          {
+            "term": "وحدت",
+            "meaningUrdu": "ایک ہونا، توحید"
+          },
+          {
+            "term": "اندیشہ",
+            "meaningUrdu": "سوچ، فکر"
+          },
+          {
+            "term": "تہذیب فرنگی",
+            "meaningUrdu": "مغربی ثقافت"
+          },
+          {
+            "term": "بے حرم",
+            "meaningUrdu": "جس کا کوئی مقدس مرکز نہ ہو"
+          }
+        ]
+      }
+    ],
+    "reflectionQuestion": "How does the poet contrast the spiritual unity of the East with the perceived lack of central purpose in Western civilization?",
+    "takeaway": "The poem suggests that true cultural and spiritual strength arises from a unified belief system, contrasting this with a secularized Western worldview.",
+    "themes": [
+      "Unity of the Ummah",
+      "Critique of Western Materialism",
+      "Spiritual Centrality",
+      "Cultural Synthesis"
+    ],
+    "historicalContext": {
+      "period": "Bal-e-Jibril (1935)",
+      "place": "Unknown",
+      "summaryUrdu": "یہ رباعی علامہ اقبال کی کتاب بالِ جبریل کے چوتھے حصے میں شامل ہے۔ یہ مجموعہ کلام اقبال کے پختہ فکری دور کی عکاسی کرتا ہے۔",
+      "summaryEnglish": "This rubai is part of the fourth section of Allama Iqbal's collection 'Bal-e-Jibril', which represents his mature philosophical period.",
+      "confidence": "likely",
+      "sourceNote": "Context is derived from the collection publication data provided in the metadata."
+    },
+    "editorialWarnings": [
+      "The interpretation of 'Saz-e-Ajam' as a positive synthesis is a common reading but remains a subjective literary analysis.",
+      "The term 'Farangi' is used here as a broad cultural signifier; historical specificity regarding which Western nations are targeted is not provided in the text.",
+      "The philosophical link between 'Tawheed' and 'Umam' is complex and requires further study of Iqbal's broader political philosophy."
+    ]
+  }
+}

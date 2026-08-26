@@ -1,0 +1,139 @@
+{
+  "schemaVersion": 1,
+  "id": "bal-e-jibril-part06-33-سوال",
+  "status": "draft",
+  "generatedAt": "2026-08-26T13:37:29.421Z",
+  "generator": {
+    "provider": "google-gemini-ai-studio",
+    "model": "gemini-3.1-flash-lite"
+  },
+  "usage": {
+    "source": "generateContent.usageMetadata",
+    "inputTokens": 714,
+    "cachedInputTokens": 0,
+    "outputTokens": 726,
+    "thinkingTokens": 0,
+    "totalTokens": 1440
+  },
+  "cost": {
+    "currency": "USD",
+    "tier": "paid-standard",
+    "inputUsd": 0.0001785,
+    "uncachedInputUsd": 0.0001785,
+    "cachedInputUsd": 0,
+    "outputUsd": 0.001089,
+    "totalUsd": 0.0012675,
+    "rates": {
+      "inputPerMillionTokens": 0.25,
+      "cachedInputPerMillionTokens": 0.025,
+      "outputPerMillionTokens": 1.5,
+      "outputIncludesThinking": true
+    },
+    "pricingCheckedOn": "2026-06-25",
+    "pricingSourceUrl": "https://ai.google.dev/gemini-api/docs/pricing"
+  },
+  "source": {
+    "id": "bal-e-jibril-part06-33-سوال",
+    "title": "سوال",
+    "sourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part06/33.htm",
+    "legacySourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part06/33.htm",
+    "sequence": 151,
+    "section": {
+      "key": "part06",
+      "kind": "poem",
+      "collection": "بالِ جبریل · منظومات"
+    },
+    "collection": "بالِ جبریل · منظومات",
+    "sourceChecked": true,
+    "importStatus": "reviewed_against_iqbal_academy_html",
+    "reviewNotes": [
+      "Promoted from full-book Academy import for batch generation.",
+      "Generated explanation, translation, context, and word meanings still require editorial review before public use."
+    ],
+    "verses": [
+      {
+        "lines": [
+          "اک مفلس خود دار یہ کہتا تھا خدا سے",
+          "میں کر نہیں سکتا گلہء درد فقیری"
+        ]
+      },
+      {
+        "lines": [
+          "لیکن یہ بتا، تیری اجازت سے فرشتے",
+          "کرتے ہیں عطا مرد فرومایہ کو میری؟"
+        ]
+      }
+    ],
+    "verification": {
+      "source": "Iqbal Academy Pakistan Unicode HTML",
+      "checkedOn": "2026-08-26",
+      "note": "Promoted from the full-book Academy import for batch generation."
+    }
+  },
+  "annotations": {
+    "verseAnnotations": [
+      {
+        "verseIndex": 0,
+        "explanationUrdu": "اس شعر میں ایک خود دار غریب شخص خدا سے مخاطب ہے۔ وہ اپنی غربت اور فقیری پر کوئی شکایت نہیں کر رہا، بلکہ اپنی عزتِ نفس کو برقرار رکھنے کا اظہار کر رہا ہے۔",
+        "englishTranslation": "A self-respecting poor man was saying to God, 'I cannot complain about the pain of poverty.'",
+        "difficultWords": [
+          {
+            "term": "مفلس",
+            "meaningUrdu": "غریب"
+          },
+          {
+            "term": "خود دار",
+            "meaningUrdu": "غیرت مند"
+          },
+          {
+            "term": "گلہء",
+            "meaningUrdu": "شکایت"
+          },
+          {
+            "term": "فقیری",
+            "meaningUrdu": "غربت"
+          }
+        ]
+      },
+      {
+        "verseIndex": 1,
+        "explanationUrdu": "یہاں وہ شخص خدا سے ایک سوال پوچھتا ہے کہ کیا فرشتے خدا کے حکم سے ہی دولت ان لوگوں کو دیتے ہیں جو اس کے حقدار نہیں یا پست ہمت ہیں۔ یہ معاشرتی ناانصافی پر ایک سوالیہ نشان ہے۔",
+        "englishTranslation": "But tell me this, do the angels, with Your permission, bestow my share upon a base man?",
+        "difficultWords": [
+          {
+            "term": "اجازت",
+            "meaningUrdu": "حکم"
+          },
+          {
+            "term": "عطا",
+            "meaningUrdu": "دینا"
+          },
+          {
+            "term": "مرد فرومایہ",
+            "meaningUrdu": "پست ہمت انسان"
+          }
+        ]
+      }
+    ],
+    "reflectionQuestion": "How does the poet use the voice of a poor man to critique the distribution of wealth in society?",
+    "takeaway": "The poem highlights the tension between personal dignity in poverty and the perceived injustice in the worldly distribution of resources.",
+    "themes": [
+      "Self-respect",
+      "Poverty",
+      "Social Justice",
+      "Divine Inquiry"
+    ],
+    "historicalContext": {
+      "period": "Bal-e-Jibril (1935)",
+      "place": "Unknown",
+      "summaryUrdu": "یہ نظم علامہ اقبال کی کتاب 'بالِ جبریل' کے چھٹے حصے میں شامل ہے۔ اس مجموعے کی اشاعت 1935 میں ہوئی۔",
+      "summaryEnglish": "This poem is part of Allama Iqbal's collection 'Bal-e-Jibril', which was published in 1935.",
+      "confidence": "likely",
+      "sourceNote": "The collection-level context is verified, but specific poem-level writing date and location are not provided in the source metadata."
+    },
+    "editorialWarnings": [
+      "The interpretation of 'مرد فرومایہ' as a critique of social injustice is a common literary reading but remains an interpretation.",
+      "The poem does not explicitly state the historical or geographical setting of the speaker."
+    ]
+  }
+}

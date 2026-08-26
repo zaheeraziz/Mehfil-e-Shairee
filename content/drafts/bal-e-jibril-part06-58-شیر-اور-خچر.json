@@ -1,0 +1,140 @@
+{
+  "schemaVersion": 1,
+  "id": "bal-e-jibril-part06-58-شیر-اور-خچر",
+  "status": "draft",
+  "generatedAt": "2026-08-26T13:42:55.555Z",
+  "generator": {
+    "provider": "google-gemini-ai-studio",
+    "model": "gemini-3.1-flash-lite"
+  },
+  "usage": {
+    "source": "generateContent.usageMetadata",
+    "inputTokens": 788,
+    "cachedInputTokens": 0,
+    "outputTokens": 719,
+    "thinkingTokens": 0,
+    "totalTokens": 1507
+  },
+  "cost": {
+    "currency": "USD",
+    "tier": "paid-standard",
+    "inputUsd": 0.000197,
+    "uncachedInputUsd": 0.000197,
+    "cachedInputUsd": 0,
+    "outputUsd": 0.0010785,
+    "totalUsd": 0.0012755,
+    "rates": {
+      "inputPerMillionTokens": 0.25,
+      "cachedInputPerMillionTokens": 0.025,
+      "outputPerMillionTokens": 1.5,
+      "outputIncludesThinking": true
+    },
+    "pricingCheckedOn": "2026-06-25",
+    "pricingSourceUrl": "https://ai.google.dev/gemini-api/docs/pricing"
+  },
+  "source": {
+    "id": "bal-e-jibril-part06-58-شیر-اور-خچر",
+    "title": "شیر اور خچر",
+    "sourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part06/58.htm",
+    "legacySourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part06/58.htm",
+    "sequence": 176,
+    "section": {
+      "key": "part06",
+      "kind": "poem",
+      "collection": "بالِ جبریل · منظومات"
+    },
+    "collection": "بالِ جبریل · منظومات",
+    "sourceChecked": true,
+    "importStatus": "reviewed_against_iqbal_academy_html",
+    "reviewNotes": [
+      "Promoted from full-book Academy import for batch generation.",
+      "Generated explanation, translation, context, and word meanings still require editorial review before public use.",
+      "Odd number of imported lines (7); last line requires review.",
+      "Importer repair: Separated شیر and خچر speaker labels from 2 complete dialogue couplets and retained each speaker as verse metadata."
+    ],
+    "verses": [
+      {
+        "speaker": "شیر",
+        "lines": [
+          "ساکنان دشت و صحرا میں ہے تو سب سے الگ",
+          "کون ہیں تیرے اب و جد، کس قبیلے سے ہے تو؟"
+        ]
+      },
+      {
+        "speaker": "خچر",
+        "lines": [
+          "میرے ماموں کو نہیں پہچانتے شاید حضور",
+          "وہ صبا رفتار، شاہی اصطبل کی آبرو!"
+        ]
+      }
+    ],
+    "verification": {
+      "source": "Iqbal Academy Pakistan Unicode HTML",
+      "checkedOn": "2026-08-26",
+      "note": "Promoted from the full-book Academy import for batch generation."
+    }
+  },
+  "annotations": {
+    "verseAnnotations": [
+      {
+        "verseIndex": 0,
+        "explanationUrdu": "شیر خچر سے اس کے نسب اور پس منظر کے بارے میں پوچھ رہا ہے۔ یہ سوال خچر کی انفرادیت اور اس کی شناخت جاننے کے لیے کیا گیا ہے۔",
+        "englishTranslation": "Among the inhabitants of the plains and deserts, you are distinct; who are your ancestors, and from which tribe are you?",
+        "difficultWords": [
+          {
+            "term": "ساکنان",
+            "meaningUrdu": "رہنے والے"
+          },
+          {
+            "term": "دشت",
+            "meaningUrdu": "صحرا یا ویرانہ"
+          },
+          {
+            "term": "اب و جد",
+            "meaningUrdu": "آبا و اجداد"
+          }
+        ]
+      },
+      {
+        "verseIndex": 1,
+        "explanationUrdu": "خچر اپنے ماموں (گھوڑے) کا حوالہ دے کر اپنی خاندانی نسبت بیان کر رہا ہے اور اپنی پہچان کو شاہی اصطبل سے جوڑ رہا ہے۔",
+        "englishTranslation": "Perhaps you do not recognize my uncle, sir; he who is swift as the breeze, the pride of the royal stable!",
+        "difficultWords": [
+          {
+            "term": "صبا رفتار",
+            "meaningUrdu": "تیز رفتار"
+          },
+          {
+            "term": "اصطبل",
+            "meaningUrdu": "گھوڑے باندھنے کی جگہ"
+          },
+          {
+            "term": "آبرو",
+            "meaningUrdu": "عزت یا وقار"
+          }
+        ]
+      }
+    ],
+    "reflectionQuestion": "Why does the mule choose to define its identity through its uncle rather than its own characteristics?",
+    "takeaway": "The poem highlights the tendency of individuals to rely on borrowed prestige or lineage when their own identity is questioned.",
+    "themes": [
+      "Identity",
+      "Lineage",
+      "Social Status",
+      "Dialogue"
+    ],
+    "historicalContext": {
+      "period": "1935",
+      "place": "Unknown",
+      "summaryUrdu": "یہ نظم علامہ اقبال کی کتاب 'بالِ جبریل' کے چھٹے حصے میں شامل ہے۔ اس مجموعے کی اشاعت 1935 میں ہوئی۔",
+      "summaryEnglish": "This poem is included in the sixth part of Allama Iqbal's collection 'Bal-e-Jibril', which was published in 1935.",
+      "confidence": "likely",
+      "sourceNote": "The collection publication date is verified, but specific poem composition date and location are not explicitly stated in the provided metadata."
+    },
+    "editorialWarnings": [
+      "The poem consists of an odd number of lines in the source; this analysis covers only the first two couplets provided.",
+      "The interpretation of the mule's pride is a literary inference and should be reviewed for thematic consistency.",
+      "The speaker labels 'شیر' and 'خچر' are treated as part of the dialogue structure for clarity."
+    ]
+  }
+}

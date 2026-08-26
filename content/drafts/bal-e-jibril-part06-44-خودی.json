@@ -1,0 +1,184 @@
+{
+  "schemaVersion": 1,
+  "id": "bal-e-jibril-part06-44-خودی",
+  "status": "draft",
+  "generatedAt": "2026-08-26T13:39:03.011Z",
+  "generator": {
+    "provider": "google-gemini-ai-studio",
+    "model": "gemini-3.1-flash-lite"
+  },
+  "usage": {
+    "source": "generateContent.usageMetadata",
+    "inputTokens": 740,
+    "cachedInputTokens": 0,
+    "outputTokens": 1063,
+    "thinkingTokens": 0,
+    "totalTokens": 1803
+  },
+  "cost": {
+    "currency": "USD",
+    "tier": "paid-standard",
+    "inputUsd": 0.000185,
+    "uncachedInputUsd": 0.000185,
+    "cachedInputUsd": 0,
+    "outputUsd": 0.0015945,
+    "totalUsd": 0.0017795,
+    "rates": {
+      "inputPerMillionTokens": 0.25,
+      "cachedInputPerMillionTokens": 0.025,
+      "outputPerMillionTokens": 1.5,
+      "outputIncludesThinking": true
+    },
+    "pricingCheckedOn": "2026-06-25",
+    "pricingSourceUrl": "https://ai.google.dev/gemini-api/docs/pricing"
+  },
+  "source": {
+    "id": "bal-e-jibril-part06-44-خودی",
+    "title": "خودی",
+    "sourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part06/44.htm",
+    "legacySourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part06/44.htm",
+    "sequence": 162,
+    "section": {
+      "key": "part06",
+      "kind": "poem",
+      "collection": "بالِ جبریل · منظومات"
+    },
+    "collection": "بالِ جبریل · منظومات",
+    "sourceChecked": true,
+    "importStatus": "reviewed_against_iqbal_academy_html",
+    "reviewNotes": [
+      "Promoted from full-book Academy import for batch generation.",
+      "Generated explanation, translation, context, and word meanings still require editorial review before public use."
+    ],
+    "verses": [
+      {
+        "lines": [
+          "خودی کو نہ دے سیم و زر کے عوض",
+          "نہیں شعلہ دیتے شرر کے عوض"
+        ]
+      },
+      {
+        "lines": [
+          "یہ کہتا ہے فردوسی دیدہ ور",
+          "عجم جس کے سرمے سے روشن بصر"
+        ]
+      },
+      {
+        "lines": [
+          "'' ز بہر درم تند و بدخو مباش",
+          "تو باید کہ باشی، درم گو مباش ''"
+        ]
+      }
+    ],
+    "verification": {
+      "source": "Iqbal Academy Pakistan Unicode HTML",
+      "checkedOn": "2026-08-26",
+      "note": "Promoted from the full-book Academy import for batch generation."
+    }
+  },
+  "annotations": {
+    "verseAnnotations": [
+      {
+        "verseIndex": 0,
+        "explanationUrdu": "اس شعر میں شاعر نصیحت کر رہا ہے کہ انسان کو اپنی خودی یعنی اپنی ذات اور وقار کو دنیاوی دولت کے بدلے نہیں بیچنا چاہیے۔ جس طرح ایک شعلہ چنگاری کے بدلے نہیں دیا جا سکتا، اسی طرح خودی بھی کسی قیمت پر فروخت نہیں ہو سکتی۔",
+        "englishTranslation": "Do not trade your selfhood for silver and gold; one does not give away a flame in exchange for a spark.",
+        "difficultWords": [
+          {
+            "term": "خودی",
+            "meaningUrdu": "ذات، انا، خود شناسی"
+          },
+          {
+            "term": "سیم و زر",
+            "meaningUrdu": "چاندی اور سونا"
+          },
+          {
+            "term": "عوض",
+            "meaningUrdu": "بدلہ"
+          },
+          {
+            "term": "شعلہ",
+            "meaningUrdu": "آگ کی لپٹ"
+          },
+          {
+            "term": "شرر",
+            "meaningUrdu": "چنگاری"
+          }
+        ]
+      },
+      {
+        "verseIndex": 1,
+        "explanationUrdu": "یہاں شاعر فردوسی کا حوالہ دے رہا ہے، جو ایک عظیم فارسی شاعر تھے۔ ان کی بصیرت اور علم کی تعریف کی گئی ہے کہ ان کے کلام سے عجم کی آنکھیں روشن ہوئیں۔",
+        "englishTranslation": "This is what the insightful Ferdowsi says, he by whose kohl the eyes of Ajam were illuminated.",
+        "difficultWords": [
+          {
+            "term": "فردوسی",
+            "meaningUrdu": "فارسی کے مشہور شاعر"
+          },
+          {
+            "term": "دیدہ ور",
+            "meaningUrdu": "بصیرت رکھنے والا"
+          },
+          {
+            "term": "عجم",
+            "meaningUrdu": "غیر عرب ممالک، خاص طور پر ایران"
+          },
+          {
+            "term": "سرمے",
+            "meaningUrdu": "آنکھوں میں لگانے والی دوا"
+          },
+          {
+            "term": "بصر",
+            "meaningUrdu": "نظر، بینائی"
+          }
+        ]
+      },
+      {
+        "verseIndex": 2,
+        "explanationUrdu": "یہ فارسی اشعار فردوسی کے کلام سے لیے گئے ہیں۔ ان کا مفہوم یہ ہے کہ دولت کے حصول کے لیے بدخو اور تند مزاج نہ بنو۔ تم خود کو سنوارو اور دولت کی پروا نہ کرو۔",
+        "englishTranslation": "Do not be fierce and ill-tempered for the sake of money; you should exist, let money not be.",
+        "difficultWords": [
+          {
+            "term": "ز بہر",
+            "meaningUrdu": "کے لیے"
+          },
+          {
+            "term": "درم",
+            "meaningUrdu": "سکہ، دولت"
+          },
+          {
+            "term": "تند",
+            "meaningUrdu": "تیز مزاج"
+          },
+          {
+            "term": "بدخو",
+            "meaningUrdu": "بری عادت والا"
+          },
+          {
+            "term": "مباش",
+            "meaningUrdu": "مت ہو"
+          }
+        ]
+      }
+    ],
+    "reflectionQuestion": "How does the poet's reference to Ferdowsi reinforce the idea that self-respect is more valuable than material wealth?",
+    "takeaway": "The poem emphasizes that human dignity and selfhood are priceless and should not be compromised for financial gain.",
+    "themes": [
+      "Self-respect",
+      "Dignity",
+      "Materialism",
+      "Wisdom"
+    ],
+    "historicalContext": {
+      "period": "Bal-e-Jibril (1935)",
+      "place": "Unknown",
+      "summaryUrdu": "یہ نظم علامہ اقبال کی کتاب 'بالِ جبریل' کے چھٹے حصے میں شامل ہے۔",
+      "summaryEnglish": "This poem is included in the sixth part of Allama Iqbal's collection 'Bal-e-Jibril'.",
+      "confidence": "likely",
+      "sourceNote": "Context derived from the collection publication metadata."
+    },
+    "editorialWarnings": [
+      "The interpretation of the Persian verses relies on standard literary translations and may vary.",
+      "The historical context is based on the collection publication date rather than specific poem composition records."
+    ]
+  }
+}

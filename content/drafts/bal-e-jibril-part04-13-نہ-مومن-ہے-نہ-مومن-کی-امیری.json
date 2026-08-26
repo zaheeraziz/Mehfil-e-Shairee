@@ -1,0 +1,128 @@
+{
+  "schemaVersion": 1,
+  "id": "bal-e-jibril-part04-13-نہ-مومن-ہے-نہ-مومن-کی-امیری",
+  "status": "draft",
+  "generatedAt": "2026-08-26T12:55:52.299Z",
+  "generator": {
+    "provider": "google-gemini-ai-studio",
+    "model": "gemini-3.1-flash-lite"
+  },
+  "usage": {
+    "source": "generateContent.usageMetadata",
+    "inputTokens": 694,
+    "cachedInputTokens": 0,
+    "outputTokens": 761,
+    "thinkingTokens": 0,
+    "totalTokens": 1455
+  },
+  "cost": {
+    "currency": "USD",
+    "tier": "paid-standard",
+    "inputUsd": 0.0001735,
+    "uncachedInputUsd": 0.0001735,
+    "cachedInputUsd": 0,
+    "outputUsd": 0.0011415,
+    "totalUsd": 0.001315,
+    "rates": {
+      "inputPerMillionTokens": 0.25,
+      "cachedInputPerMillionTokens": 0.025,
+      "outputPerMillionTokens": 1.5,
+      "outputIncludesThinking": true
+    },
+    "pricingCheckedOn": "2026-06-25",
+    "pricingSourceUrl": "https://ai.google.dev/gemini-api/docs/pricing"
+  },
+  "source": {
+    "id": "bal-e-jibril-part04-13-نہ-مومن-ہے-نہ-مومن-کی-امیری",
+    "title": "نہ مومن ہے نہ مومن کی امیری",
+    "sourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part04/13.htm",
+    "legacySourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part04/13.htm",
+    "sequence": 89,
+    "section": {
+      "key": "part04",
+      "kind": "rubai",
+      "collection": "بالِ جبریل · رباعیات"
+    },
+    "collection": "بالِ جبریل · رباعیات",
+    "sourceChecked": true,
+    "importStatus": "reviewed_against_iqbal_academy_html",
+    "reviewNotes": [
+      "Promoted from full-book Academy import for batch generation.",
+      "Generated explanation, translation, context, and word meanings still require editorial review before public use."
+    ],
+    "verses": [
+      {
+        "lines": [
+          "نہ مومن ہے نہ مومن کی امیری",
+          "رہا صوفی، گئی روشن ضمیری"
+        ]
+      },
+      {
+        "lines": [
+          "خدا سے پھر وہی قلب و نظر مانگ",
+          "نہیں ممکن امیری بے فقیری"
+        ]
+      }
+    ],
+    "verification": {
+      "source": "Iqbal Academy Pakistan Unicode HTML",
+      "checkedOn": "2026-08-26",
+      "note": "Promoted from the full-book Academy import for batch generation."
+    }
+  },
+  "annotations": {
+    "verseAnnotations": [
+      {
+        "verseIndex": 0,
+        "explanationUrdu": "اس شعر میں شاعر موجودہ دور کے مسلمانوں کی روحانی حالت پر افسوس کا اظہار کر رہے ہیں۔ ان کا کہنا ہے کہ نہ تو اب وہ حقیقی مومن کی صفات باقی ہیں اور نہ ہی وہ روحانی دولت یا امیری جو ایمان کا خاصہ تھی۔ صوفی تو موجود ہیں لیکن ان کے اندر کی وہ بصیرت اور نور ختم ہو چکا ہے۔",
+        "englishTranslation": "Neither the believer remains, nor the believer's richness; the Sufi remains, but the enlightened conscience has departed.",
+        "difficultWords": [
+          {
+            "term": "امیری",
+            "meaningUrdu": "دولت مندی یا روحانی بلندی"
+          },
+          {
+            "term": "روشن ضمیری",
+            "meaningUrdu": "بصیرت یا باطنی نور"
+          }
+        ]
+      },
+      {
+        "verseIndex": 1,
+        "explanationUrdu": "شاعر یہاں ایک دعا یا تلقین کے انداز میں کہتے ہیں کہ اللہ سے دوبارہ وہی قلبِ سلیم اور بصیرت مانگنے کی ضرورت ہے۔ ان کے نزدیک حقیقی روحانی امیری فقیری یعنی استغنا اور اللہ پر توکل کے بغیر ممکن نہیں ہے۔",
+        "englishTranslation": "Ask again for that same heart and vision from God; richness without poverty (detachment) is not possible.",
+        "difficultWords": [
+          {
+            "term": "قلب و نظر",
+            "meaningUrdu": "دل اور دیکھنے کی صلاحیت"
+          },
+          {
+            "term": "فقیری",
+            "meaningUrdu": "درویشی یا دنیا سے بے نیازی"
+          }
+        ]
+      }
+    ],
+    "reflectionQuestion": "How does the poet define the relationship between 'richness' (Amiri) and 'poverty' (Faqiri) in the context of spiritual development?",
+    "takeaway": "The poem suggests that true spiritual authority or richness is inseparable from the quality of detachment and inner vision.",
+    "themes": [
+      "Spiritual decline",
+      "Inner vision",
+      "The essence of faith",
+      "Faqiri vs Amiri"
+    ],
+    "historicalContext": {
+      "period": "1935 (Publication of Bal-e-Jibril)",
+      "place": "Unknown",
+      "summaryUrdu": "یہ رباعی علامہ اقبال کی کتاب 'بالِ جبریل' کے چوتھے حصے میں شامل ہے۔ یہ مجموعہ 1935 میں شائع ہوا تھا۔",
+      "summaryEnglish": "This rubai is part of the fourth section of Allama Iqbal's collection 'Bal-e-Jibril', which was published in 1935.",
+      "confidence": "likely",
+      "sourceNote": "The collection-level context is verified, but specific poem-level writing date and location are not explicitly provided in the source metadata."
+    },
+    "editorialWarnings": [
+      "The interpretation of 'Faqiri' as detachment is a common scholarly reading but remains an interpretation.",
+      "The poem's specific date of composition is not provided in the source metadata; only the collection publication date is known.",
+      "The term 'Amiri' is used in a spiritual sense here, which may be confused with material wealth by some readers."
+    ]
+  }
+}

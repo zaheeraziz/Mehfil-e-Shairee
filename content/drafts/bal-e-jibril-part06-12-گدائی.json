@@ -1,0 +1,215 @@
+{
+  "schemaVersion": 1,
+  "id": "bal-e-jibril-part06-12-گدائی",
+  "status": "draft",
+  "generatedAt": "2026-08-26T13:14:07.070Z",
+  "generator": {
+    "provider": "google-gemini-ai-studio",
+    "model": "gemini-3.1-flash-lite"
+  },
+  "usage": {
+    "source": "generateContent.usageMetadata",
+    "inputTokens": 799,
+    "cachedInputTokens": 0,
+    "outputTokens": 1415,
+    "thinkingTokens": 0,
+    "totalTokens": 2214
+  },
+  "cost": {
+    "currency": "USD",
+    "tier": "paid-standard",
+    "inputUsd": 0.00019975,
+    "uncachedInputUsd": 0.00019975,
+    "cachedInputUsd": 0,
+    "outputUsd": 0.0021225000000000003,
+    "totalUsd": 0.00232225,
+    "rates": {
+      "inputPerMillionTokens": 0.25,
+      "cachedInputPerMillionTokens": 0.025,
+      "outputPerMillionTokens": 1.5,
+      "outputIncludesThinking": true
+    },
+    "pricingCheckedOn": "2026-06-25",
+    "pricingSourceUrl": "https://ai.google.dev/gemini-api/docs/pricing"
+  },
+  "source": {
+    "id": "bal-e-jibril-part06-12-گدائی",
+    "title": "گدائی",
+    "sourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part06/12.htm",
+    "legacySourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part06/12.htm",
+    "sequence": 130,
+    "section": {
+      "key": "part06",
+      "kind": "poem",
+      "collection": "بالِ جبریل · منظومات"
+    },
+    "collection": "بالِ جبریل · منظومات",
+    "sourceChecked": true,
+    "importStatus": "reviewed_against_iqbal_academy_html",
+    "reviewNotes": [
+      "Promoted from full-book Academy import for batch generation.",
+      "Generated explanation, translation, context, and word meanings still require editorial review before public use.",
+      "Odd number of imported lines (11); last line requires review."
+    ],
+    "verses": [
+      {
+        "lines": [
+          "مے کدے میں ایک دن اک رند زیرک نے کہا",
+          "ہے ہمارے شہر کا والی گدائے بے حیا"
+        ]
+      },
+      {
+        "lines": [
+          "تاج پہنایا ہے کس کی بے کلاہی نے اسے",
+          "کس کی عریانی نے بخشی ہے اسے زریں قبا"
+        ]
+      },
+      {
+        "lines": [
+          "اس کے آب لالہ گوں کی خون دہقاں سے کشید",
+          "تیرے میرے کھیت کی مٹی ہے اس کی کیمیا"
+        ]
+      },
+      {
+        "lines": [
+          "اس کے نعمت خانے کی ہر چیز ہے مانگی ہوئی",
+          "دینے والا کون ہے، مرد غریب و بے نوا"
+        ]
+      },
+      {
+        "lines": [
+          "مانگنے والا گدا ہے، صدقہ مانگے یا خراج",
+          "کوئی مانے یا نہ مانے، میرو سلطاں سب گدا!"
+        ]
+      }
+    ],
+    "verification": {
+      "source": "Iqbal Academy Pakistan Unicode HTML",
+      "checkedOn": "2026-08-26",
+      "note": "Promoted from the full-book Academy import for batch generation."
+    }
+  },
+  "annotations": {
+    "verseAnnotations": [
+      {
+        "verseIndex": 0,
+        "explanationUrdu": "اس شعر میں ایک سمجھدار رند (شرابی) کی زبانی شہر کے حکمران پر تنقید کی گئی ہے۔ یہاں حکمران کو ایک بے حیا مانگنے والے سے تشبیہ دی گئی ہے، جو شاید عوام کے حقوق یا وسائل پر قابض ہے۔",
+        "englishTranslation": "One day in the tavern, a wise drunkard said, 'The ruler of our city is a shameless beggar.'",
+        "difficultWords": [
+          {
+            "term": "مے کدے",
+            "meaningUrdu": "شراب خانہ"
+          },
+          {
+            "term": "رند زیرک",
+            "meaningUrdu": "سمجھدار یا ہوشیار شرابی"
+          },
+          {
+            "term": "والی",
+            "meaningUrdu": "حکمران یا حاکم"
+          },
+          {
+            "term": "گدائے بے حیا",
+            "meaningUrdu": "بے شرم مانگنے والا"
+          }
+        ]
+      },
+      {
+        "verseIndex": 1,
+        "explanationUrdu": "شاعر سوال اٹھاتا ہے کہ حکمران کی شان و شوکت دراصل عوام کی محرومیوں کا نتیجہ ہے۔ عوام کی غربت اور بے بسی ہی حکمران کے اقتدار اور لباس کا سبب بنی ہے۔",
+        "englishTranslation": "Whose lack of headgear has crowned him, whose nakedness has gifted him a golden robe?",
+        "difficultWords": [
+          {
+            "term": "بے کلاہی",
+            "meaningUrdu": "سر پر ٹوپی نہ ہونا یا مفلسی"
+          },
+          {
+            "term": "عریانی",
+            "meaningUrdu": "ننگا پن یا غربت"
+          },
+          {
+            "term": "زریں قبا",
+            "meaningUrdu": "سنہری لباس"
+          }
+        ]
+      },
+      {
+        "verseIndex": 2,
+        "explanationUrdu": "یہاں حکمران کے عیش و آرام کو کسانوں کے خون پسینے سے جوڑا گیا ہے۔ شاعر کہتا ہے کہ حکمران کی دولت دراصل محنت کشوں کی محنت کا نچوڑ ہے۔",
+        "englishTranslation": "His red wine is distilled from the blood of the peasant; the soil of your field and mine is his alchemy.",
+        "difficultWords": [
+          {
+            "term": "آب لالہ گوں",
+            "meaningUrdu": "سرخ رنگ کا پانی یا شراب"
+          },
+          {
+            "term": "خون دہقاں",
+            "meaningUrdu": "کسان کا خون"
+          },
+          {
+            "term": "کشید",
+            "meaningUrdu": "نچوڑ یا عرق"
+          },
+          {
+            "term": "کیمیا",
+            "meaningUrdu": "سونا بنانے کا عمل یا ذریعہ"
+          }
+        ]
+      },
+      {
+        "verseIndex": 3,
+        "explanationUrdu": "حکمران کے پاس جو کچھ بھی ہے وہ خود اس کی کمائی نہیں بلکہ دوسروں سے چھینا ہوا ہے۔ اصل دینے والے تو غریب اور بے سہارا لوگ ہیں جن کی محنت سے یہ سب جمع ہوا ہے۔",
+        "englishTranslation": "Everything in his storehouse of bounties is borrowed; who is the giver? The poor and destitute man.",
+        "difficultWords": [
+          {
+            "term": "نعمت خانے",
+            "meaningUrdu": "کھانے پینے یا نعمتوں کی جگہ"
+          },
+          {
+            "term": "بے نوا",
+            "meaningUrdu": "جس کے پاس کچھ نہ ہو"
+          }
+        ]
+      },
+      {
+        "verseIndex": 4,
+        "explanationUrdu": "شاعر اس نتیجے پر پہنچتا ہے کہ مانگنے والا چاہے صدقہ مانگے یا خراج (ٹیکس)، وہ بہرحال گدا ہی ہے۔ اس لحاظ سے حکمران اور عام مانگنے والے میں کوئی فرق نہیں، سب گدا ہیں۔",
+        "englishTranslation": "The one who asks is a beggar, whether he asks for alms or tribute; whether one accepts it or not, rulers and sultans are all beggars!",
+        "difficultWords": [
+          {
+            "term": "گدا",
+            "meaningUrdu": "مانگنے والا"
+          },
+          {
+            "term": "خراج",
+            "meaningUrdu": "ٹیکس یا محصول"
+          },
+          {
+            "term": "میر و سلطاں",
+            "meaningUrdu": "حکمران اور بادشاہ"
+          }
+        ]
+      }
+    ],
+    "reflectionQuestion": "How does the poet redefine the concept of 'begging' to challenge the legitimacy of political authority?",
+    "takeaway": "The poem argues that true power often relies on the exploitation of the marginalized, suggesting that those who live off the labor of others are fundamentally no different from beggars.",
+    "themes": [
+      "Social Justice",
+      "Critique of Authority",
+      "Exploitation",
+      "Economic Inequality"
+    ],
+    "historicalContext": {
+      "period": "Bal-e-Jibril (1935)",
+      "place": "Unknown",
+      "summaryUrdu": "یہ نظم علامہ اقبال کی کتاب 'بالِ جبریل' میں شامل ہے۔ اس کتاب کی اشاعت 1935 میں ہوئی تھی۔",
+      "summaryEnglish": "This poem is part of Allama Iqbal's collection 'Bal-e-Jibril', published in 1935.",
+      "confidence": "likely",
+      "sourceNote": "The collection context is verified, but specific poem-level writing date and location are not provided in the source metadata."
+    },
+    "editorialWarnings": [
+      "The interpretation of 'beggar' as a critique of political legitimacy is a thematic reading and should not be treated as the only possible meaning.",
+      "The poem's specific historical inspiration is not documented in the provided metadata; avoid attributing it to a specific political event."
+    ]
+  }
+}

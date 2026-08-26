@@ -1,0 +1,295 @@
+{
+  "schemaVersion": 1,
+  "id": "bal-e-jibril-part06-52-شاہیں",
+  "status": "draft",
+  "generatedAt": "2026-08-26T13:41:26.147Z",
+  "generator": {
+    "provider": "google-gemini-ai-studio",
+    "model": "gemini-3.1-flash-lite"
+  },
+  "usage": {
+    "source": "generateContent.usageMetadata",
+    "inputTokens": 892,
+    "cachedInputTokens": 0,
+    "outputTokens": 1815,
+    "thinkingTokens": 0,
+    "totalTokens": 2707
+  },
+  "cost": {
+    "currency": "USD",
+    "tier": "paid-standard",
+    "inputUsd": 0.000223,
+    "uncachedInputUsd": 0.000223,
+    "cachedInputUsd": 0,
+    "outputUsd": 0.0027225,
+    "totalUsd": 0.0029455,
+    "rates": {
+      "inputPerMillionTokens": 0.25,
+      "cachedInputPerMillionTokens": 0.025,
+      "outputPerMillionTokens": 1.5,
+      "outputIncludesThinking": true
+    },
+    "pricingCheckedOn": "2026-06-25",
+    "pricingSourceUrl": "https://ai.google.dev/gemini-api/docs/pricing"
+  },
+  "source": {
+    "id": "bal-e-jibril-part06-52-شاہیں",
+    "title": "شاہیں",
+    "sourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part06/52.htm",
+    "legacySourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part06/52.htm",
+    "sequence": 170,
+    "section": {
+      "key": "part06",
+      "kind": "poem",
+      "collection": "بالِ جبریل · منظومات"
+    },
+    "collection": "بالِ جبریل · منظومات",
+    "sourceChecked": true,
+    "importStatus": "reviewed_against_iqbal_academy_html",
+    "reviewNotes": [
+      "Promoted from full-book Academy import for batch generation.",
+      "Generated explanation, translation, context, and word meanings still require editorial review before public use."
+    ],
+    "verses": [
+      {
+        "lines": [
+          "کیا میں نے اس خاک داں سے کنارا",
+          "جہاں رزق کا نام ہے آب و دانہ"
+        ]
+      },
+      {
+        "lines": [
+          "بیاباں کی خلوت خوش آتی ہے مجھ کو",
+          "ازل سے ہے فطرت مری راہبانہ"
+        ]
+      },
+      {
+        "lines": [
+          "نہ باد بہاری، نہ گلچیں، نہ بلبل",
+          "نہ بیماری نغمہ عاشقانہ"
+        ]
+      },
+      {
+        "lines": [
+          "خیابانیوں سے ہے پرہیز لازم",
+          "ادائیں ہیں ان کی بہت دلبرانہ"
+        ]
+      },
+      {
+        "lines": [
+          "ہوائے بیاباں سے ہوتی ہے کاری",
+          "جواں مرد کی ضربت غازیانہ"
+        ]
+      },
+      {
+        "lines": [
+          "حمام و کبوتر کا بھوکا نہیں میں",
+          "کہ ہے زندگی باز کی زاہدانہ"
+        ]
+      },
+      {
+        "lines": [
+          "جھپٹنا، پلٹنا، پلٹ کر جھپٹنا",
+          "لہو گرم رکھنے کا ہے اک بہانہ"
+        ]
+      },
+      {
+        "lines": [
+          "یہ پورب، یہ پچھم چکوروں کی دنیا",
+          "مرا نیلگوں آسماں بیکرانہ"
+        ]
+      },
+      {
+        "lines": [
+          "پرندوں کی دنیا کا درویش ہوں میں",
+          "کہ شاہیں بناتا نہیں آشیانہ"
+        ]
+      }
+    ],
+    "verification": {
+      "source": "Iqbal Academy Pakistan Unicode HTML",
+      "checkedOn": "2026-08-26",
+      "note": "Promoted from the full-book Academy import for batch generation."
+    }
+  },
+  "annotations": {
+    "verseAnnotations": [
+      {
+        "verseIndex": 0,
+        "explanationUrdu": "شاعر اس شعر میں شاہین کی زبان سے کہتا ہے کہ اس نے دنیاوی آلائشوں سے دوری اختیار کر لی ہے، جہاں رزق کا مطلب صرف معمولی خوراک تک محدود ہے۔",
+        "englishTranslation": "I have distanced myself from this earthly abode, where the name of sustenance is merely water and grain.",
+        "difficultWords": [
+          {
+            "term": "خاک داں",
+            "meaningUrdu": "دنیا"
+          },
+          {
+            "term": "کنارا",
+            "meaningUrdu": "دوری"
+          }
+        ]
+      },
+      {
+        "verseIndex": 1,
+        "explanationUrdu": "شاہین اپنی فطرت بیان کر رہا ہے کہ اسے ویرانے کا تنہائی پسند ہے اور اس کا مزاج شروع سے ہی دنیا سے کٹا ہوا ہے۔",
+        "englishTranslation": "The solitude of the wilderness pleases me; my nature has been ascetic since the beginning of time.",
+        "difficultWords": [
+          {
+            "term": "بیاباں",
+            "meaningUrdu": "ویرانہ"
+          },
+          {
+            "term": "خلوت",
+            "meaningUrdu": "تنہائی"
+          },
+          {
+            "term": "راہبانہ",
+            "meaningUrdu": "ترکِ دنیا کرنے والا"
+          }
+        ]
+      },
+      {
+        "verseIndex": 2,
+        "explanationUrdu": "یہاں شاہین ان چیزوں سے بیزاری کا اظہار کر رہا ہے جو عام پرندوں یا شاعرانہ زندگی کا حصہ سمجھی جاتی ہیں۔",
+        "englishTranslation": "Neither the spring breeze, nor the flower-picker, nor the nightingale; nor the sickness of romantic melodies.",
+        "difficultWords": [
+          {
+            "term": "باد بہاری",
+            "meaningUrdu": "بہار کی ہوا"
+          },
+          {
+            "term": "گلچیں",
+            "meaningUrdu": "پھول توڑنے والا"
+          }
+        ]
+      },
+      {
+        "verseIndex": 3,
+        "explanationUrdu": "شاہین باغ میں رہنے والے پرندوں سے دور رہنے کو ترجیح دیتا ہے کیونکہ ان کی دلکش ادائیں اس کے بلند مقصد کے منافی ہیں۔",
+        "englishTranslation": "It is necessary to abstain from those who dwell in gardens; their ways are very alluring.",
+        "difficultWords": [
+          {
+            "term": "خیابانیوں",
+            "meaningUrdu": "باغ میں رہنے والے"
+          },
+          {
+            "term": "پرہیز",
+            "meaningUrdu": "دوری"
+          },
+          {
+            "term": "دلبرانہ",
+            "meaningUrdu": "دل کو لبھانے والی"
+          }
+        ]
+      },
+      {
+        "verseIndex": 4,
+        "explanationUrdu": "بیابان کی سخت ہوا شاہین کو مضبوط بناتی ہے، جس سے اس کے حملے میں غازیوں جیسی طاقت پیدا ہوتی ہے۔",
+        "englishTranslation": "The wind of the wilderness makes one effective; the strike of a brave man is like that of a warrior.",
+        "difficultWords": [
+          {
+            "term": "کاری",
+            "meaningUrdu": "موثر"
+          },
+          {
+            "term": "ضربت",
+            "meaningUrdu": "چوٹ"
+          },
+          {
+            "term": "غازیانہ",
+            "meaningUrdu": "مجاہدانہ"
+          }
+        ]
+      },
+      {
+        "verseIndex": 5,
+        "explanationUrdu": "شاہین اپنی خوراک کے لیے کمزور پرندوں کا محتاج نہیں، اس کی زندگی ایک خوددار اور زاہدانہ طرزِ عمل کی عکاس ہے۔",
+        "englishTranslation": "I am not hungry for pigeons and doves, for the life of a hawk is ascetic.",
+        "difficultWords": [
+          {
+            "term": "حمام",
+            "meaningUrdu": "کبوتر"
+          },
+          {
+            "term": "زاہدانہ",
+            "meaningUrdu": "پرہیزگارانہ"
+          }
+        ]
+      },
+      {
+        "verseIndex": 6,
+        "explanationUrdu": "یہ عمل شاہین کی مسلسل جدوجہد اور مستعدی کو ظاہر کرتا ہے، جو اس کے خون میں گرمجوشی برقرار رکھنے کا ذریعہ ہے۔",
+        "englishTranslation": "To swoop, to turn, to turn and swoop again; it is but a pretext to keep the blood warm.",
+        "difficultWords": [
+          {
+            "term": "جھپٹنا",
+            "meaningUrdu": "حملہ کرنا"
+          },
+          {
+            "term": "بہانہ",
+            "meaningUrdu": "ذریعہ"
+          }
+        ]
+      },
+      {
+        "verseIndex": 7,
+        "explanationUrdu": "شاہین محدود دنیا کے بجائے وسیع آسمان کو اپنا ٹھکانہ سمجھتا ہے، جو اس کی بلند پروازی کی علامت ہے۔",
+        "englishTranslation": "This East, this West, is a world for partridges; my blue sky is boundless.",
+        "difficultWords": [
+          {
+            "term": "پورب",
+            "meaningUrdu": "مشرق"
+          },
+          {
+            "term": "پچھم",
+            "meaningUrdu": "مغرب"
+          },
+          {
+            "term": "نیلگوں",
+            "meaningUrdu": "نیلے رنگ کا"
+          },
+          {
+            "term": "بیکرانہ",
+            "meaningUrdu": "بے حد"
+          }
+        ]
+      },
+      {
+        "verseIndex": 8,
+        "explanationUrdu": "شاہین پرندوں کی دنیا میں ایک درویش کی حیثیت رکھتا ہے جو کسی ایک جگہ گھر بنا کر نہیں رہتا۔",
+        "englishTranslation": "I am a dervish in the world of birds, for the hawk does not build a nest.",
+        "difficultWords": [
+          {
+            "term": "درویش",
+            "meaningUrdu": "فقیر"
+          },
+          {
+            "term": "آشیانہ",
+            "meaningUrdu": "گھر"
+          }
+        ]
+      }
+    ],
+    "reflectionQuestion": "How does the metaphor of the 'hawk' (Shaheen) reflect the poet's ideal of a self-reliant and spiritually detached individual?",
+    "takeaway": "The poem uses the imagery of the hawk to advocate for a life of independence, struggle, and detachment from worldly comforts, emphasizing a higher, ascetic purpose.",
+    "themes": [
+      "Self-reliance",
+      "Asceticism",
+      "Freedom",
+      "Struggle",
+      "Detachment"
+    ],
+    "historicalContext": {
+      "period": "Unknown",
+      "place": "Unknown",
+      "summaryUrdu": "یہ نظم علامہ اقبال کی کتاب 'بالِ جبریل' میں شامل ہے۔ اس مجموعے کی اشاعت کا دور 1935 ہے۔",
+      "summaryEnglish": "This poem is included in Allama Iqbal's collection 'Bal-e-Jibril', published in 1935.",
+      "confidence": "likely",
+      "sourceNote": "Context derived from the collection publication date provided in the metadata."
+    },
+    "editorialWarnings": [
+      "The interpretation of the hawk as a symbol for the 'perfect human' (Mard-e-Momin) is a common scholarly view but is not explicitly stated in the text.",
+      "The historical context is limited to the collection's publication date; specific composition details for this poem are not provided."
+    ]
+  }
+}

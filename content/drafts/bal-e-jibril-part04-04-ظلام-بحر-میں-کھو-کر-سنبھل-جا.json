@@ -1,0 +1,143 @@
+{
+  "schemaVersion": 1,
+  "id": "bal-e-jibril-part04-04-ظلام-بحر-میں-کھو-کر-سنبھل-جا",
+  "status": "draft",
+  "generatedAt": "2026-08-26T12:54:50.453Z",
+  "generator": {
+    "provider": "google-gemini-ai-studio",
+    "model": "gemini-3.1-flash-lite"
+  },
+  "usage": {
+    "source": "generateContent.usageMetadata",
+    "inputTokens": 703,
+    "cachedInputTokens": 0,
+    "outputTokens": 808,
+    "thinkingTokens": 0,
+    "totalTokens": 1511
+  },
+  "cost": {
+    "currency": "USD",
+    "tier": "paid-standard",
+    "inputUsd": 0.00017575,
+    "uncachedInputUsd": 0.00017575,
+    "cachedInputUsd": 0,
+    "outputUsd": 0.001212,
+    "totalUsd": 0.0013877499999999999,
+    "rates": {
+      "inputPerMillionTokens": 0.25,
+      "cachedInputPerMillionTokens": 0.025,
+      "outputPerMillionTokens": 1.5,
+      "outputIncludesThinking": true
+    },
+    "pricingCheckedOn": "2026-06-25",
+    "pricingSourceUrl": "https://ai.google.dev/gemini-api/docs/pricing"
+  },
+  "source": {
+    "id": "bal-e-jibril-part04-04-ظلام-بحر-میں-کھو-کر-سنبھل-جا",
+    "title": "ظلام بحر میں کھو کر سنبھل جا",
+    "sourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part04/04.htm",
+    "legacySourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part04/04.htm",
+    "sequence": 80,
+    "section": {
+      "key": "part04",
+      "kind": "rubai",
+      "collection": "بالِ جبریل · رباعیات"
+    },
+    "collection": "بالِ جبریل · رباعیات",
+    "sourceChecked": true,
+    "importStatus": "reviewed_against_iqbal_academy_html",
+    "reviewNotes": [
+      "Promoted from full-book Academy import for batch generation.",
+      "Generated explanation, translation, context, and word meanings still require editorial review before public use."
+    ],
+    "verses": [
+      {
+        "lines": [
+          "ظلام بحر میں کھو کر سنبھل جا",
+          "تڑپ جا، پیچ کھا کھا کر بدل جا"
+        ]
+      },
+      {
+        "lines": [
+          "نہیں ساحل تری قسمت میں اے موج",
+          "ابھر کر جس طرف چاہے نکل جا!"
+        ]
+      }
+    ],
+    "verification": {
+      "source": "Iqbal Academy Pakistan Unicode HTML",
+      "checkedOn": "2026-08-26",
+      "note": "Promoted from the full-book Academy import for batch generation."
+    }
+  },
+  "annotations": {
+    "verseAnnotations": [
+      {
+        "verseIndex": 0,
+        "explanationUrdu": "اس شعر میں شاعر سمندر کی تاریکیوں کا ذکر کرتے ہوئے مخاطب کو نصیحت کر رہا ہے کہ مشکلات اور گمراہی کے عالم میں خود کو سنبھالنا ضروری ہے۔ تڑپنے اور بدلنے سے مراد مسلسل جدوجہد اور اپنی حالت کو بہتر بنانے کی کوشش ہو سکتی ہے۔",
+        "englishTranslation": "Having lost your way in the darkness of the sea, steady yourself; struggle, twist, and transform yourself.",
+        "difficultWords": [
+          {
+            "term": "ظلام",
+            "meaningUrdu": "تاریکیاں"
+          },
+          {
+            "term": "بحر",
+            "meaningUrdu": "سمندر"
+          },
+          {
+            "term": "سنبھل جا",
+            "meaningUrdu": "خود کو قابو میں کر لو"
+          },
+          {
+            "term": "پیچ کھا کھا کر",
+            "meaningUrdu": "بل کھا کر یا جدوجہد کر کے"
+          }
+        ]
+      },
+      {
+        "verseIndex": 1,
+        "explanationUrdu": "یہاں موج کو مخاطب کر کے کہا گیا ہے کہ تمہاری تقدیر میں ساحل پر رک جانا نہیں ہے۔ یہ ایک استعارہ ہو سکتا ہے کہ انسان کو محدود دائروں میں قید ہونے کے بجائے اپنی منزل خود تلاش کرنی چاہیے۔",
+        "englishTranslation": "The shore is not in your destiny, O wave; rise up and move in whichever direction you desire!",
+        "difficultWords": [
+          {
+            "term": "ساحل",
+            "meaningUrdu": "کنارہ"
+          },
+          {
+            "term": "قسمت",
+            "meaningUrdu": "مقدر"
+          },
+          {
+            "term": "موج",
+            "meaningUrdu": "لہر"
+          },
+          {
+            "term": "ابھر کر",
+            "meaningUrdu": "اٹھ کر"
+          }
+        ]
+      }
+    ],
+    "reflectionQuestion": "How does the poet's use of the wave as a metaphor challenge the traditional concept of destiny?",
+    "takeaway": "The poem encourages proactive self-determination and resilience, suggesting that one should not be constrained by perceived limitations or fixed destinations.",
+    "themes": [
+      "Self-determination",
+      "Resilience",
+      "Struggle",
+      "Destiny"
+    ],
+    "historicalContext": {
+      "period": "Bal-e-Jibril (1935)",
+      "place": "Unknown",
+      "summaryUrdu": "یہ رباعی علامہ اقبال کی کتاب بالِ جبریل کے چوتھے حصے میں شامل ہے۔ اس مجموعے کی اشاعت 1935 میں ہوئی۔",
+      "summaryEnglish": "This rubai is included in the fourth part of Allama Iqbal's collection Bal-e-Jibril, published in 1935.",
+      "confidence": "likely",
+      "sourceNote": "The collection-level context is verified via Iqbal Academy Pakistan, but specific poem-level composition details are not provided in the source metadata."
+    },
+    "editorialWarnings": [
+      "The interpretation of the 'wave' as a symbol for human agency is a common literary reading but remains an interpretation.",
+      "The historical context is based on the collection publication date; the specific date of composition for this individual rubai is not explicitly stated in the provided metadata."
+    ]
+  }
+}

@@ -1,0 +1,144 @@
+{
+  "schemaVersion": 1,
+  "id": "bal-e-jibril-part04-12-ترا-اندیشہ-افلاکی-نہیں-ہے",
+  "status": "draft",
+  "generatedAt": "2026-08-26T12:55:45.682Z",
+  "generator": {
+    "provider": "google-gemini-ai-studio",
+    "model": "gemini-3.1-flash-lite"
+  },
+  "usage": {
+    "source": "generateContent.usageMetadata",
+    "inputTokens": 687,
+    "cachedInputTokens": 0,
+    "outputTokens": 828,
+    "thinkingTokens": 0,
+    "totalTokens": 1515
+  },
+  "cost": {
+    "currency": "USD",
+    "tier": "paid-standard",
+    "inputUsd": 0.00017175,
+    "uncachedInputUsd": 0.00017175,
+    "cachedInputUsd": 0,
+    "outputUsd": 0.001242,
+    "totalUsd": 0.00141375,
+    "rates": {
+      "inputPerMillionTokens": 0.25,
+      "cachedInputPerMillionTokens": 0.025,
+      "outputPerMillionTokens": 1.5,
+      "outputIncludesThinking": true
+    },
+    "pricingCheckedOn": "2026-06-25",
+    "pricingSourceUrl": "https://ai.google.dev/gemini-api/docs/pricing"
+  },
+  "source": {
+    "id": "bal-e-jibril-part04-12-ترا-اندیشہ-افلاکی-نہیں-ہے",
+    "title": "ترا اندیشہ افلاکی نہیں ہے",
+    "sourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part04/12.htm",
+    "legacySourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part04/12.htm",
+    "sequence": 88,
+    "section": {
+      "key": "part04",
+      "kind": "rubai",
+      "collection": "بالِ جبریل · رباعیات"
+    },
+    "collection": "بالِ جبریل · رباعیات",
+    "sourceChecked": true,
+    "importStatus": "reviewed_against_iqbal_academy_html",
+    "reviewNotes": [
+      "Promoted from full-book Academy import for batch generation.",
+      "Generated explanation, translation, context, and word meanings still require editorial review before public use."
+    ],
+    "verses": [
+      {
+        "lines": [
+          "ترا اندیشہ افلاکی نہیں ہے",
+          "تری پرواز لولاکی نہیں ہے"
+        ]
+      },
+      {
+        "lines": [
+          "یہ مانا اصل شاہینی ہے تیری",
+          "تری آنکھوں میں بے باکی نہیں ہے"
+        ]
+      }
+    ],
+    "verification": {
+      "source": "Iqbal Academy Pakistan Unicode HTML",
+      "checkedOn": "2026-08-26",
+      "note": "Promoted from the full-book Academy import for batch generation."
+    }
+  },
+  "annotations": {
+    "verseAnnotations": [
+      {
+        "verseIndex": 0,
+        "explanationUrdu": "اس شعر میں شاعر مخاطب کی سوچ اور اس کی ہمت کی بلندی پر بات کر رہا ہے۔ ایسا لگتا ہے کہ شاعر یہ کہنا چاہ رہا ہے کہ انسان کی فکر اور اس کی عملی کوششیں ابھی اس مقام تک نہیں پہنچیں جہاں اسے ہونا چاہیے تھا۔",
+        "englishTranslation": "Your thought is not celestial, your flight is not of the highest order.",
+        "difficultWords": [
+          {
+            "term": "اندیشہ",
+            "meaningUrdu": "سوچ، فکر"
+          },
+          {
+            "term": "افلاکی",
+            "meaningUrdu": "آسمانی، بلند"
+          },
+          {
+            "term": "پرواز",
+            "meaningUrdu": "اڑان"
+          },
+          {
+            "term": "لولاکی",
+            "meaningUrdu": "بلند ترین مقام سے متعلق"
+          }
+        ]
+      },
+      {
+        "verseIndex": 1,
+        "explanationUrdu": "یہاں شاہین کی مثال دی گئی ہے۔ شاعر تسلیم کرتا ہے کہ مخاطب کی فطرت میں شاہین جیسی صلاحیت موجود ہے، لیکن اس کی آنکھوں میں وہ بے خوفی اور جرات نظر نہیں آتی جو اس کی اصل پہچان ہونی چاہیے۔",
+        "englishTranslation": "It is admitted that your essence is that of a falcon, yet there is no fearlessness in your eyes.",
+        "difficultWords": [
+          {
+            "term": "مانا",
+            "meaningUrdu": "تسلیم کیا"
+          },
+          {
+            "term": "اصل",
+            "meaningUrdu": "بنیاد، حقیقت"
+          },
+          {
+            "term": "شاہینی",
+            "meaningUrdu": "شاہین جیسی صفت"
+          },
+          {
+            "term": "بے باکی",
+            "meaningUrdu": "بے خوفی، جرات"
+          }
+        ]
+      }
+    ],
+    "reflectionQuestion": "How does the poet use the metaphor of the falcon to critique the lack of ambition in the individual?",
+    "takeaway": "The poem suggests that possessing inherent potential is insufficient without the corresponding courage and high-mindedness to manifest it.",
+    "themes": [
+      "Self-actualization",
+      "Courage",
+      "Potential vs. Reality",
+      "Falcon metaphor"
+    ],
+    "historicalContext": {
+      "period": "1935 (Publication of Bal-e-Jibril)",
+      "place": "Unknown",
+      "summaryUrdu": "یہ رباعی علامہ اقبال کی کتاب بالِ جبریل کے چوتھے حصے میں شامل ہے۔ اس مجموعے کی اشاعت 1935 میں ہوئی۔",
+      "summaryEnglish": "This rubai is part of the fourth section of Allama Iqbal's collection Bal-e-Jibril, published in 1935.",
+      "confidence": "likely",
+      "sourceNote": "The collection-level context is verified via Iqbal Academy Pakistan, but specific poem-level composition date and place are not provided in the source metadata."
+    },
+    "editorialWarnings": [
+      "The interpretation of 'لولاکی' as 'highest order' is a contextual approximation and may vary in theological or literary discourse.",
+      "The attribution of the 'falcon' metaphor solely to the individual's lack of ambition is an interpretive reading and should be reviewed against broader Iqbalian scholarship.",
+      "The historical context is limited to the publication date of the collection; no specific date of composition for this individual rubai is provided."
+    ]
+  }
+}

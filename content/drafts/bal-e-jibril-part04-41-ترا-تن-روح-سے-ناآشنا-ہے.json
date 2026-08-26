@@ -1,0 +1,136 @@
+{
+  "schemaVersion": 1,
+  "id": "bal-e-jibril-part04-41-ترا-تن-روح-سے-ناآشنا-ہے",
+  "status": "draft",
+  "generatedAt": "2026-08-26T13:06:18.407Z",
+  "generator": {
+    "provider": "google-gemini-ai-studio",
+    "model": "gemini-3.1-flash-lite"
+  },
+  "usage": {
+    "source": "generateContent.usageMetadata",
+    "inputTokens": 689,
+    "cachedInputTokens": 0,
+    "outputTokens": 748,
+    "thinkingTokens": 0,
+    "totalTokens": 1437
+  },
+  "cost": {
+    "currency": "USD",
+    "tier": "paid-standard",
+    "inputUsd": 0.00017225,
+    "uncachedInputUsd": 0.00017225,
+    "cachedInputUsd": 0,
+    "outputUsd": 0.001122,
+    "totalUsd": 0.00129425,
+    "rates": {
+      "inputPerMillionTokens": 0.25,
+      "cachedInputPerMillionTokens": 0.025,
+      "outputPerMillionTokens": 1.5,
+      "outputIncludesThinking": true
+    },
+    "pricingCheckedOn": "2026-06-25",
+    "pricingSourceUrl": "https://ai.google.dev/gemini-api/docs/pricing"
+  },
+  "source": {
+    "id": "bal-e-jibril-part04-41-ترا-تن-روح-سے-ناآشنا-ہے",
+    "title": "ترا تن روح سے ناآشنا ہے",
+    "sourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part04/41.htm",
+    "legacySourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part04/41.htm",
+    "sequence": 117,
+    "section": {
+      "key": "part04",
+      "kind": "rubai",
+      "collection": "بالِ جبریل · رباعیات"
+    },
+    "collection": "بالِ جبریل · رباعیات",
+    "sourceChecked": true,
+    "importStatus": "reviewed_against_iqbal_academy_html",
+    "reviewNotes": [
+      "Promoted from full-book Academy import for batch generation.",
+      "Generated explanation, translation, context, and word meanings still require editorial review before public use."
+    ],
+    "verses": [
+      {
+        "lines": [
+          "ترا تن روح سے ناآشنا ہے",
+          "عجب کیا! آہ تیری نارسا ہے"
+        ]
+      },
+      {
+        "lines": [
+          "تن بے روح سے بیزار ہے حق",
+          "خدائے زندہ، زندوں کا خدا ہے"
+        ]
+      }
+    ],
+    "verification": {
+      "source": "Iqbal Academy Pakistan Unicode HTML",
+      "checkedOn": "2026-08-26",
+      "note": "Promoted from the full-book Academy import for batch generation."
+    }
+  },
+  "annotations": {
+    "verseAnnotations": [
+      {
+        "verseIndex": 0,
+        "explanationUrdu": "اس شعر میں شاعر انسان کے جسم اور روح کے باہمی تعلق پر بات کر رہے ہیں۔ ایسا معلوم ہوتا ہے کہ اگر جسم میں روح کی بیداری نہ ہو تو انسان کی آہ یا دعا میں وہ اثر نہیں رہتا جو اسے بارگاہِ الٰہی تک پہنچا سکے۔",
+        "englishTranslation": "Your body is unfamiliar with the soul; what wonder, then, that your sigh is unable to reach its destination.",
+        "difficultWords": [
+          {
+            "term": "تن",
+            "meaningUrdu": "جسم"
+          },
+          {
+            "term": "ناآشنا",
+            "meaningUrdu": "ناواقف"
+          },
+          {
+            "term": "نارسا",
+            "meaningUrdu": "جو پہنچ نہ سکے"
+          }
+        ]
+      },
+      {
+        "verseIndex": 1,
+        "explanationUrdu": "یہاں اس بات پر زور دیا گیا ہے کہ خدا کا تعلق صرف زندہ اور بیدار روح رکھنے والوں سے ہے۔ بے جان یا بے روح جسم سے خدا کا کوئی تعلق نہیں، کیونکہ وہ خود زندہ خدا ہے اور زندوں کا ہی رب ہے۔",
+        "englishTranslation": "God is weary of a soulless body; the Living God is the God of the living.",
+        "difficultWords": [
+          {
+            "term": "بے روح",
+            "meaningUrdu": "روح کے بغیر"
+          },
+          {
+            "term": "بیزار",
+            "meaningUrdu": "ناخوش"
+          },
+          {
+            "term": "خدائے زندہ",
+            "meaningUrdu": "حی و قیوم خدا"
+          }
+        ]
+      }
+    ],
+    "reflectionQuestion": "How does the poet define the relationship between spiritual vitality and the efficacy of one's prayers?",
+    "takeaway": "The poem suggests that spiritual awareness is a prerequisite for a meaningful connection with the Divine, as God is portrayed as the God of the living.",
+    "themes": [
+      "Spirituality",
+      "Divine Connection",
+      "Life and Soul",
+      "Prayer"
+    ],
+    "historicalContext": {
+      "period": "1935 (Publication of Bal-e-Jibril)",
+      "place": "Unknown",
+      "summaryUrdu": "یہ رباعی علامہ اقبال کی کتاب 'بالِ جبریل' کے چوتھے حصے میں شامل ہے۔ اس مجموعے کی اشاعت 1935 میں ہوئی۔",
+      "summaryEnglish": "This rubai is part of the fourth section of Allama Iqbal's collection 'Bal-e-Jibril', which was published in 1935.",
+      "confidence": "likely",
+      "sourceNote": "Context is derived from the collection-level publication data of Bal-e-Jibril."
+    },
+    "editorialWarnings": [
+      "The interpretation of 'living God' as a theological concept requires further scholarly verification.",
+      "The poem is categorized as a rubai, but the thematic depth suggests it could be analyzed through various philosophical lenses which are not explicitly stated in the text.",
+      "The specific date and location of composition for this individual poem are not provided in the source metadata."
+    ]
+  }
+}

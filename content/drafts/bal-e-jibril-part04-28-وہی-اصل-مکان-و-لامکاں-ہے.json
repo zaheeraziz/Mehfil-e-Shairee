@@ -1,0 +1,136 @@
+{
+  "schemaVersion": 1,
+  "id": "bal-e-jibril-part04-28-وہی-اصل-مکان-و-لامکاں-ہے",
+  "status": "draft",
+  "generatedAt": "2026-08-26T13:04:59.776Z",
+  "generator": {
+    "provider": "google-gemini-ai-studio",
+    "model": "gemini-3.1-flash-lite"
+  },
+  "usage": {
+    "source": "generateContent.usageMetadata",
+    "inputTokens": 693,
+    "cachedInputTokens": 0,
+    "outputTokens": 793,
+    "thinkingTokens": 0,
+    "totalTokens": 1486
+  },
+  "cost": {
+    "currency": "USD",
+    "tier": "paid-standard",
+    "inputUsd": 0.00017325,
+    "uncachedInputUsd": 0.00017325,
+    "cachedInputUsd": 0,
+    "outputUsd": 0.0011895,
+    "totalUsd": 0.00136275,
+    "rates": {
+      "inputPerMillionTokens": 0.25,
+      "cachedInputPerMillionTokens": 0.025,
+      "outputPerMillionTokens": 1.5,
+      "outputIncludesThinking": true
+    },
+    "pricingCheckedOn": "2026-06-25",
+    "pricingSourceUrl": "https://ai.google.dev/gemini-api/docs/pricing"
+  },
+  "source": {
+    "id": "bal-e-jibril-part04-28-وہی-اصل-مکان-و-لامکاں-ہے",
+    "title": "وہی اصل مکان و لامکاں ہے",
+    "sourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part04/28.htm",
+    "legacySourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part04/28.htm",
+    "sequence": 104,
+    "section": {
+      "key": "part04",
+      "kind": "rubai",
+      "collection": "بالِ جبریل · رباعیات"
+    },
+    "collection": "بالِ جبریل · رباعیات",
+    "sourceChecked": true,
+    "importStatus": "reviewed_against_iqbal_academy_html",
+    "reviewNotes": [
+      "Promoted from full-book Academy import for batch generation.",
+      "Generated explanation, translation, context, and word meanings still require editorial review before public use."
+    ],
+    "verses": [
+      {
+        "lines": [
+          "وہی اصل مکان و لامکاں ہے",
+          "مکاں کیا شے ہے، انداز بیاں ہے"
+        ]
+      },
+      {
+        "lines": [
+          "خضر کیونکر بتائے، کیا بتائے",
+          "اگر ماہی کہے دریا کہاں ہے"
+        ]
+      }
+    ],
+    "verification": {
+      "source": "Iqbal Academy Pakistan Unicode HTML",
+      "checkedOn": "2026-08-26",
+      "note": "Promoted from the full-book Academy import for batch generation."
+    }
+  },
+  "annotations": {
+    "verseAnnotations": [
+      {
+        "verseIndex": 0,
+        "explanationUrdu": "اس شعر میں شاعر یہ خیال پیش کر رہے ہیں کہ حقیقی وجود یا حقیقتِ مطلق ہی مکان اور لامکاں کی اصل ہے۔ مکان (جگہ) کا تصور محض انسانی بیان کا ایک انداز یا ذہنی ساخت ہو سکتا ہے۔",
+        "englishTranslation": "That alone is the essence of space and placelessness; what is space, but a mode of expression?",
+        "difficultWords": [
+          {
+            "term": "مکان",
+            "meaningUrdu": "جگہ، ٹھکانہ"
+          },
+          {
+            "term": "لامکاں",
+            "meaningUrdu": "وہ مقام جہاں کوئی جگہ نہ ہو، غیر مادی عالم"
+          },
+          {
+            "term": "اندازِ بیاں",
+            "meaningUrdu": "گفتگو کا طریقہ، اظہار کا ڈھنگ"
+          }
+        ]
+      },
+      {
+        "verseIndex": 1,
+        "explanationUrdu": "یہاں ایک تمثیل دی گئی ہے کہ جس طرح مچھلی دریا کے اندر رہ کر بھی دریا کی حقیقت سے ناواقف ہو سکتی ہے، اسی طرح انسان بھی کائنات کی حقیقت کو سمجھنے سے قاصر رہ سکتا ہے۔ خضر کا ذکر یہاں رہنمائی کی علامت کے طور پر آیا ہے۔",
+        "englishTranslation": "How could Khizr tell, what could he tell? If the fish were to ask, 'Where is the river?'",
+        "difficultWords": [
+          {
+            "term": "خضر",
+            "meaningUrdu": "حضرت خضر علیہ السلام، ایک رہبر"
+          },
+          {
+            "term": "ماہی",
+            "meaningUrdu": "مچھلی"
+          },
+          {
+            "term": "دریا",
+            "meaningUrdu": "ندی، پانی کا بڑا ذخیرہ"
+          }
+        ]
+      }
+    ],
+    "reflectionQuestion": "How does the metaphor of the fish in the river challenge our human perception of reality and space?",
+    "takeaway": "The poem suggests that fundamental truths may transcend human language and that our limited perspective often prevents us from perceiving the reality that surrounds us.",
+    "themes": [
+      "Metaphysics",
+      "Limitations of human perception",
+      "Nature of reality",
+      "Spiritual inquiry"
+    ],
+    "historicalContext": {
+      "period": "Bal-e-Jibril (1935)",
+      "place": "Unknown",
+      "summaryUrdu": "یہ رباعی علامہ اقبال کے مجموعہ کلام 'بالِ جبریل' کا حصہ ہے۔ اس مجموعے کی اشاعت 1935 میں ہوئی۔",
+      "summaryEnglish": "This rubai is part of Allama Iqbal's collection 'Bal-e-Jibril', which was published in 1935.",
+      "confidence": "likely",
+      "sourceNote": "The collection-level context is verified via Iqbal Academy Pakistan, but specific poem-level composition details are not provided in the source."
+    },
+    "editorialWarnings": [
+      "The interpretation of 'Khizr' as a symbol of limited guidance is a common literary reading but remains an interpretation.",
+      "The philosophical claim that space is merely a 'mode of expression' is a subjective reading of the text.",
+      "The historical context is based on the collection publication date; the specific date of composition for this rubai is not explicitly stated in the source."
+    ]
+  }
+}

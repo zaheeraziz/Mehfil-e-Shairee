@@ -1,0 +1,134 @@
+{
+  "schemaVersion": 1,
+  "id": "bal-e-jibril-part04-33-خرد-واقف-نہیں-ہے-نیک-و-بد",
+  "status": "draft",
+  "generatedAt": "2026-08-26T13:05:39.016Z",
+  "generator": {
+    "provider": "google-gemini-ai-studio",
+    "model": "gemini-3.1-flash-lite"
+  },
+  "usage": {
+    "source": "generateContent.usageMetadata",
+    "inputTokens": 695,
+    "cachedInputTokens": 0,
+    "outputTokens": 675,
+    "thinkingTokens": 0,
+    "totalTokens": 1370
+  },
+  "cost": {
+    "currency": "USD",
+    "tier": "paid-standard",
+    "inputUsd": 0.00017375,
+    "uncachedInputUsd": 0.00017375,
+    "cachedInputUsd": 0,
+    "outputUsd": 0.0010125,
+    "totalUsd": 0.00118625,
+    "rates": {
+      "inputPerMillionTokens": 0.25,
+      "cachedInputPerMillionTokens": 0.025,
+      "outputPerMillionTokens": 1.5,
+      "outputIncludesThinking": true
+    },
+    "pricingCheckedOn": "2026-06-25",
+    "pricingSourceUrl": "https://ai.google.dev/gemini-api/docs/pricing"
+  },
+  "source": {
+    "id": "bal-e-jibril-part04-33-خرد-واقف-نہیں-ہے-نیک-و-بد",
+    "title": "خرد واقف نہیں ہے نیک و بد سے",
+    "sourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part04/33.htm",
+    "legacySourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part04/33.htm",
+    "sequence": 109,
+    "section": {
+      "key": "part04",
+      "kind": "rubai",
+      "collection": "بالِ جبریل · رباعیات"
+    },
+    "collection": "بالِ جبریل · رباعیات",
+    "sourceChecked": true,
+    "importStatus": "reviewed_against_iqbal_academy_html",
+    "reviewNotes": [
+      "Promoted from full-book Academy import for batch generation.",
+      "Generated explanation, translation, context, and word meanings still require editorial review before public use."
+    ],
+    "verses": [
+      {
+        "lines": [
+          "خرد واقف نہیں ہے نیک و بد سے",
+          "بڑھی جاتی ہے ظالم اپنی حد سے"
+        ]
+      },
+      {
+        "lines": [
+          "خدا جانے مجھے کیا ہو گیا ہے",
+          "خرد بیزار دل سے، دل خرد سے!"
+        ]
+      }
+    ],
+    "verification": {
+      "source": "Iqbal Academy Pakistan Unicode HTML",
+      "checkedOn": "2026-08-26",
+      "note": "Promoted from the full-book Academy import for batch generation."
+    }
+  },
+  "annotations": {
+    "verseAnnotations": [
+      {
+        "verseIndex": 0,
+        "explanationUrdu": "اس شعر میں شاعر کہتا ہے کہ عقل انسانی اچھائی اور برائی کی تمیز کرنے میں ناکام ہے، اور اسی وجہ سے یہ اپنی حدود سے تجاوز کر رہی ہے۔",
+        "englishTranslation": "Intellect is not aware of good and evil; it keeps exceeding its limits, the oppressor.",
+        "difficultWords": [
+          {
+            "term": "خرد",
+            "meaningUrdu": "عقل"
+          },
+          {
+            "term": "واقف",
+            "meaningUrdu": "جاننے والا"
+          },
+          {
+            "term": "نیک و بد",
+            "meaningUrdu": "اچھائی اور برائی"
+          },
+          {
+            "term": "حد",
+            "meaningUrdu": "دائرہ کار"
+          }
+        ]
+      },
+      {
+        "verseIndex": 1,
+        "explanationUrdu": "شاعر اپنی داخلی کیفیت بیان کر رہا ہے جہاں عقل اور دل کے درمیان شدید کشمکش ہے، اور دونوں ایک دوسرے سے بیزار نظر آتے ہیں۔",
+        "englishTranslation": "God knows what has happened to me; intellect is weary of the heart, and the heart is weary of the intellect!",
+        "difficultWords": [
+          {
+            "term": "بیزار",
+            "meaningUrdu": "تنگ، ناراض"
+          },
+          {
+            "term": "دل",
+            "meaningUrdu": "قلب"
+          }
+        ]
+      }
+    ],
+    "reflectionQuestion": "How does the conflict between intellect and heart shape the speaker's perception of morality and self?",
+    "takeaway": "The poem highlights the inherent tension between rational intellect and emotional intuition, suggesting that intellect alone may lack the moral compass to define good and evil.",
+    "themes": [
+      "Intellect vs. Heart",
+      "Moral Confusion",
+      "Internal Conflict"
+    ],
+    "historicalContext": {
+      "period": "Bal-e-Jibril (1935)",
+      "place": "Unknown",
+      "summaryUrdu": "یہ رباعی علامہ اقبال کی کتاب 'بالِ جبریل' کے چوتھے حصے میں شامل ہے۔",
+      "summaryEnglish": "This rubai is included in the fourth section of Allama Iqbal's collection 'Bal-e-Jibril'.",
+      "confidence": "likely",
+      "sourceNote": "Context derived from the collection 'Bal-e-Jibril' as specified in the source metadata."
+    },
+    "editorialWarnings": [
+      "The interpretation of 'oppressor' (ظالم) as referring to intellect is a metaphorical reading and may be subject to different literary interpretations.",
+      "The specific circumstances of the poem's composition are not provided in the source metadata, so the historical context is limited to the publication collection."
+    ]
+  }
+}

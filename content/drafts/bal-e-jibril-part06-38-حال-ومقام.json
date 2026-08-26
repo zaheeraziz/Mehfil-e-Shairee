@@ -1,0 +1,177 @@
+{
+  "schemaVersion": 1,
+  "id": "bal-e-jibril-part06-38-حال-ومقام",
+  "status": "draft",
+  "generatedAt": "2026-08-26T13:38:24.973Z",
+  "generator": {
+    "provider": "google-gemini-ai-studio",
+    "model": "gemini-3.1-flash-lite"
+  },
+  "usage": {
+    "source": "generateContent.usageMetadata",
+    "inputTokens": 778,
+    "cachedInputTokens": 0,
+    "outputTokens": 1030,
+    "thinkingTokens": 0,
+    "totalTokens": 1808
+  },
+  "cost": {
+    "currency": "USD",
+    "tier": "paid-standard",
+    "inputUsd": 0.0001945,
+    "uncachedInputUsd": 0.0001945,
+    "cachedInputUsd": 0,
+    "outputUsd": 0.0015450000000000001,
+    "totalUsd": 0.0017395000000000002,
+    "rates": {
+      "inputPerMillionTokens": 0.25,
+      "cachedInputPerMillionTokens": 0.025,
+      "outputPerMillionTokens": 1.5,
+      "outputIncludesThinking": true
+    },
+    "pricingCheckedOn": "2026-06-25",
+    "pricingSourceUrl": "https://ai.google.dev/gemini-api/docs/pricing"
+  },
+  "source": {
+    "id": "bal-e-jibril-part06-38-حال-ومقام",
+    "title": "حال ومقام",
+    "sourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part06/38.htm",
+    "legacySourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part06/38.htm",
+    "sequence": 156,
+    "section": {
+      "key": "part06",
+      "kind": "poem",
+      "collection": "بالِ جبریل · منظومات"
+    },
+    "collection": "بالِ جبریل · منظومات",
+    "sourceChecked": true,
+    "importStatus": "reviewed_against_iqbal_academy_html",
+    "reviewNotes": [
+      "Promoted from full-book Academy import for batch generation.",
+      "Generated explanation, translation, context, and word meanings still require editorial review before public use."
+    ],
+    "verses": [
+      {
+        "lines": [
+          "دل زندہ و بیدار اگر ہو تو بتدریج",
+          "بندے کو عطا کرتے ہیں چشم نگراں اور"
+        ]
+      },
+      {
+        "lines": [
+          "احوال و مقامات پہ موقوف ہے سب کچھ",
+          "ہر لحظہ ہے سالک کا زماں اور مکاں اور"
+        ]
+      },
+      {
+        "lines": [
+          "الفاظ و معانی میں تفاوت نہیں لیکن",
+          "ملا کی اذاں اور مجاہد کی اذاں اور"
+        ]
+      },
+      {
+        "lines": [
+          "پرواز ہے دونوں کی اسی ایک فضا میں",
+          "کرگس کا جہاں اور ہے، شاہیں کا جہاں اور"
+        ]
+      }
+    ],
+    "verification": {
+      "source": "Iqbal Academy Pakistan Unicode HTML",
+      "checkedOn": "2026-08-26",
+      "note": "Promoted from the full-book Academy import for batch generation."
+    }
+  },
+  "annotations": {
+    "verseAnnotations": [
+      {
+        "verseIndex": 0,
+        "explanationUrdu": "اس شعر میں شاعر کہتا ہے کہ اگر انسان کا دل زندہ اور بیدار ہو جائے تو اسے آہستہ آہستہ ایسی بصیرت اور گہری نظر مل جاتی ہے جو عام لوگوں کو میسر نہیں ہوتی۔",
+        "englishTranslation": "If the heart is alive and awake, then gradually, one is granted a watchful eye.",
+        "difficultWords": [
+          {
+            "term": "بتدریج",
+            "meaningUrdu": "آہستہ آہستہ"
+          },
+          {
+            "term": "چشم نگراں",
+            "meaningUrdu": "دیکھنے والی آنکھ"
+          }
+        ]
+      },
+      {
+        "verseIndex": 1,
+        "explanationUrdu": "یہاں شاعر کا خیال ہے کہ روحانی سفر میں انسان کے حالات اور مقامات بدلتے رہتے ہیں، جس کی وجہ سے سالک کے لیے ہر لمحہ وقت اور جگہ کی اہمیت بدل جاتی ہے۔",
+        "englishTranslation": "Everything depends on states and stations; for the seeker, every moment brings a different time and space.",
+        "difficultWords": [
+          {
+            "term": "احوال و مقامات",
+            "meaningUrdu": "کیفیات اور روحانی درجے"
+          },
+          {
+            "term": "موقوف",
+            "meaningUrdu": "منحصر"
+          },
+          {
+            "term": "سالک",
+            "meaningUrdu": "راہِ حق کا مسافر"
+          }
+        ]
+      },
+      {
+        "verseIndex": 2,
+        "explanationUrdu": "شاعر اس شعر میں یہ فرق واضح کرتا ہے کہ الفاظ بظاہر ایک جیسے ہو سکتے ہیں لیکن کہنے والے کی نیت اور عمل کے لحاظ سے ان کا اثر مختلف ہوتا ہے۔",
+        "englishTranslation": "There is no difference in words and meanings, yet the call to prayer of the Mullah is one thing, and the call to prayer of the Mujahid is another.",
+        "difficultWords": [
+          {
+            "term": "تفاوت",
+            "meaningUrdu": "فرق"
+          },
+          {
+            "term": "اذاں",
+            "meaningUrdu": "نماز کے لیے پکار"
+          }
+        ]
+      },
+      {
+        "verseIndex": 3,
+        "explanationUrdu": "اس شعر میں کرگس اور شاہیں کی مثال سے یہ سمجھایا گیا ہے کہ ایک ہی دنیا میں رہتے ہوئے بھی انسان کی سوچ اور مقصد اسے دوسروں سے الگ کر دیتے ہیں۔",
+        "englishTranslation": "Both fly in the same space, yet the world of the vulture is one, and the world of the falcon is another.",
+        "difficultWords": [
+          {
+            "term": "پرواز",
+            "meaningUrdu": "اڑان"
+          },
+          {
+            "term": "کرگس",
+            "meaningUrdu": "گدھ"
+          },
+          {
+            "term": "شاہیں",
+            "meaningUrdu": "عقاب"
+          }
+        ]
+      }
+    ],
+    "reflectionQuestion": "How does the poet distinguish between the external appearance of an action and the internal state of the person performing it?",
+    "takeaway": "True perception and the value of one's actions are determined by the inner state of the heart and the sincerity of the individual, rather than mere outward form.",
+    "themes": [
+      "Spiritual Awakening",
+      "Inner State vs Outer Form",
+      "Vision",
+      "Action and Intent"
+    ],
+    "historicalContext": {
+      "period": "1935",
+      "place": "Unknown",
+      "summaryUrdu": "یہ نظم علامہ اقبال کی کتاب 'بالِ جبریل' میں شامل ہے جو 1935 میں شائع ہوئی۔",
+      "summaryEnglish": "This poem is part of Allama Iqbal's collection 'Bal-e-Jibril', published in 1935.",
+      "confidence": "likely",
+      "sourceNote": "The collection publication date is verified, but specific poem composition date and location are not explicitly provided in the source metadata."
+    },
+    "editorialWarnings": [
+      "The interpretation of 'Mullah' and 'Mujahid' as specific archetypes is a common literary reading but remains an interpretation rather than a literal definition.",
+      "The poem-specific date and location are not provided in the metadata; the date refers to the collection publication."
+    ]
+  }
+}

@@ -1,0 +1,234 @@
+{
+  "schemaVersion": 1,
+  "id": "bal-e-jibril-part02-59-فقر-کے-ہیں-معجزات-تاج-و-سریر",
+  "status": "draft",
+  "generatedAt": "2026-08-26T12:53:20.923Z",
+  "generator": {
+    "provider": "google-gemini-ai-studio",
+    "model": "gemini-3.1-flash-lite"
+  },
+  "usage": {
+    "source": "generateContent.usageMetadata",
+    "inputTokens": 866,
+    "cachedInputTokens": 0,
+    "outputTokens": 1490,
+    "thinkingTokens": 0,
+    "totalTokens": 2356
+  },
+  "cost": {
+    "currency": "USD",
+    "tier": "paid-standard",
+    "inputUsd": 0.0002165,
+    "uncachedInputUsd": 0.0002165,
+    "cachedInputUsd": 0,
+    "outputUsd": 0.002235,
+    "totalUsd": 0.0024515,
+    "rates": {
+      "inputPerMillionTokens": 0.25,
+      "cachedInputPerMillionTokens": 0.025,
+      "outputPerMillionTokens": 1.5,
+      "outputIncludesThinking": true
+    },
+    "pricingCheckedOn": "2026-06-25",
+    "pricingSourceUrl": "https://ai.google.dev/gemini-api/docs/pricing"
+  },
+  "source": {
+    "id": "bal-e-jibril-part02-59-فقر-کے-ہیں-معجزات-تاج-و-سریر",
+    "title": "فقر کے ہیں معجزات تاج و سریر و سپاہ",
+    "sourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part02/59.htm",
+    "legacySourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part02/59.htm",
+    "sequence": 75,
+    "section": {
+      "key": "part02",
+      "kind": "ghazal",
+      "collection": "بالِ جبریل · حصہ دوم"
+    },
+    "collection": "بالِ جبریل · حصہ دوم",
+    "sourceChecked": true,
+    "importStatus": "reviewed_against_iqbal_academy_html",
+    "reviewNotes": [
+      "Promoted from full-book Academy import for batch generation.",
+      "Generated explanation, translation, context, and word meanings still require editorial review before public use."
+    ],
+    "verses": [
+      {
+        "lines": [
+          "فقر کے ہیں معجزات تاج و سریر و سپاہ",
+          "فقر ہے میروں کا میر، فقر ہے شاہوں کا شاہ"
+        ]
+      },
+      {
+        "lines": [
+          "علم کا مقصود ہے پاکی عقل و خرد",
+          "فقر کا مقصود ہے عفت قلب و نگاہ"
+        ]
+      },
+      {
+        "lines": [
+          "علم فقیہ و حکیم، فقر مسیح و کلیم",
+          "علم ہے جویائے راہ، فقر ہے دانائے راہ"
+        ]
+      },
+      {
+        "lines": [
+          "فقر مقام نظر، علم مقام خبر",
+          "فقر میں مستی ثواب، علم میں مستی گناہ"
+        ]
+      },
+      {
+        "lines": [
+          "علم کا 'موجود' اور، فقر کا 'موجود' اور",
+          "اشھد ان لا الہ' اشھد ان لا الہ!"
+        ]
+      },
+      {
+        "lines": [
+          "چڑھتی ہے جب فقر کی سان پہ تیغ خودی",
+          "ایک سپاہی کی ضرب کرتی ہے کار سپاہ"
+        ]
+      },
+      {
+        "lines": [
+          "دل اگر اس خاک میں زندہ و بیدار ہو",
+          "تیری نگہ توڑ دے آئنہء مہروماہ"
+        ]
+      }
+    ],
+    "verification": {
+      "source": "Iqbal Academy Pakistan Unicode HTML",
+      "checkedOn": "2026-08-26",
+      "note": "Promoted from the full-book Academy import for batch generation."
+    }
+  },
+  "annotations": {
+    "verseAnnotations": [
+      {
+        "verseIndex": 0,
+        "explanationUrdu": "اس شعر میں فقر کی عظمت بیان کی گئی ہے کہ اس کے اثرات دنیاوی بادشاہت اور طاقت سے بڑھ کر ہیں۔ فقر کو مادی طاقتوں سے برتر مقام دیا گیا ہے۔",
+        "englishTranslation": "The miracles of Faqr are crowns, thrones, and armies; Faqr is the leader of leaders, Faqr is the king of kings.",
+        "difficultWords": [
+          {
+            "term": "فقر",
+            "meaningUrdu": "درویشی، استغنا"
+          },
+          {
+            "term": "معجزات",
+            "meaningUrdu": "کرشمے"
+          },
+          {
+            "term": "سریر",
+            "meaningUrdu": "تخت"
+          }
+        ]
+      },
+      {
+        "verseIndex": 1,
+        "explanationUrdu": "یہاں علم اور فقر کے مقاصد میں فرق واضح کیا گیا ہے۔ علم عقل کو درست کرتا ہے جبکہ فقر دل اور نظر کی پاکیزگی پر زور دیتا ہے۔",
+        "englishTranslation": "The purpose of knowledge is the purity of intellect and reason; the purpose of Faqr is the chastity of the heart and sight.",
+        "difficultWords": [
+          {
+            "term": "مقصود",
+            "meaningUrdu": "مقصد"
+          },
+          {
+            "term": "عفت",
+            "meaningUrdu": "پاکیزگی"
+          }
+        ]
+      },
+      {
+        "verseIndex": 2,
+        "explanationUrdu": "علم کو ایک جستجو کرنے والے کے طور پر اور فقر کو ایک صاحبِ بصیرت کے طور پر پیش کیا گیا ہے جو حقیقت کو جانتا ہے۔",
+        "englishTranslation": "Knowledge is the jurist and the philosopher, Faqr is the Messiah and Moses; knowledge is the seeker of the path, Faqr is the knower of the path.",
+        "difficultWords": [
+          {
+            "term": "جویائے راہ",
+            "meaningUrdu": "راستہ تلاش کرنے والا"
+          },
+          {
+            "term": "دانائے راہ",
+            "meaningUrdu": "راستہ جاننے والا"
+          }
+        ]
+      },
+      {
+        "verseIndex": 3,
+        "explanationUrdu": "علم خبروں اور معلومات تک محدود ہے جبکہ فقر مشاہدے اور بصیرت کا نام ہے۔ ان کے تجربات اور کیفیات بھی مختلف ہیں۔",
+        "englishTranslation": "Faqr is the station of vision, knowledge is the station of information; in Faqr there is the intoxication of reward, in knowledge there is the intoxication of sin.",
+        "difficultWords": [
+          {
+            "term": "مقام نظر",
+            "meaningUrdu": "دیکھنے کا درجہ"
+          },
+          {
+            "term": "مقام خبر",
+            "meaningUrdu": "اطلاع کا درجہ"
+          }
+        ]
+      },
+      {
+        "verseIndex": 4,
+        "explanationUrdu": "علم اور فقر کے نزدیک حقیقتِ وجود کے پیمانے الگ ہیں۔ فقر کا محور توحیدِ باری تعالیٰ ہے۔",
+        "englishTranslation": "The 'existence' of knowledge is one thing, the 'existence' of Faqr is another; I bear witness that there is no god but Allah, I bear witness that there is no god but Allah!",
+        "difficultWords": [
+          {
+            "term": "موجود",
+            "meaningUrdu": "ہستی"
+          }
+        ]
+      },
+      {
+        "verseIndex": 5,
+        "explanationUrdu": "جب خودی فقر کے ذریعے نکھرتی ہے تو ایک فرد کی طاقت پوری فوج کے برابر ہو جاتی ہے۔",
+        "englishTranslation": "When the sword of Khudi is sharpened on the whetstone of Faqr, the strike of a single soldier performs the work of an army.",
+        "difficultWords": [
+          {
+            "term": "سان",
+            "meaningUrdu": "تلوار تیز کرنے کا پتھر"
+          },
+          {
+            "term": "تیغ",
+            "meaningUrdu": "تلوار"
+          }
+        ]
+      },
+      {
+        "verseIndex": 6,
+        "explanationUrdu": "اگر انسان کا دل بیدار ہو جائے تو اس کی نگاہ میں اتنی طاقت آ جاتی ہے کہ وہ کائنات کے مظاہر کو بھی متاثر کر سکتی ہے۔",
+        "englishTranslation": "If the heart is alive and awake in this dust, your gaze can shatter the mirror of the sun and the moon.",
+        "difficultWords": [
+          {
+            "term": "بیدار",
+            "meaningUrdu": "جاگا ہوا"
+          },
+          {
+            "term": "مہروماہ",
+            "meaningUrdu": "سورج اور چاند"
+          }
+        ]
+      }
+    ],
+    "reflectionQuestion": "How does the poet differentiate between the intellectual pursuit of knowledge and the spiritual state of Faqr in terms of their impact on human action?",
+    "takeaway": "The poem emphasizes that true spiritual strength (Faqr) transcends material power and intellectual information, leading to a profound transformation of the self.",
+    "themes": [
+      "Faqr",
+      "Knowledge vs. Vision",
+      "Khudi",
+      "Spiritual Awakening",
+      "Tawheed"
+    ],
+    "historicalContext": {
+      "period": "1935 (Publication of Bal-e-Jibril)",
+      "place": "Unknown",
+      "summaryUrdu": "یہ نظم علامہ اقبال کی کتاب 'بالِ جبریل' کے دوسرے حصے میں شامل ہے۔ یہ مجموعہ 1935 میں شائع ہوا۔",
+      "summaryEnglish": "This poem is part of Allama Iqbal's collection 'Bal-e-Jibril', which was published in 1935.",
+      "confidence": "likely",
+      "sourceNote": "Context derived from the collection publication metadata provided in the source."
+    },
+    "editorialWarnings": [
+      "The interpretation of 'Faqr' as a specific spiritual state is based on common Iqbalian scholarship and may vary.",
+      "The distinction between 'knowledge' and 'Faqr' is presented as a rhetorical device and should not be taken as a rejection of knowledge itself.",
+      "The historical context is limited to the publication date of the collection."
+    ]
+  }
+}

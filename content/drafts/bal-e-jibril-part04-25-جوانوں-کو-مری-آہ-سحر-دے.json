@@ -1,0 +1,135 @@
+{
+  "schemaVersion": 1,
+  "id": "bal-e-jibril-part04-25-جوانوں-کو-مری-آہ-سحر-دے",
+  "status": "draft",
+  "generatedAt": "2026-08-26T13:04:47.951Z",
+  "generator": {
+    "provider": "google-gemini-ai-studio",
+    "model": "gemini-3.1-flash-lite"
+  },
+  "usage": {
+    "source": "generateContent.usageMetadata",
+    "inputTokens": 696,
+    "cachedInputTokens": 0,
+    "outputTokens": 803,
+    "thinkingTokens": 0,
+    "totalTokens": 1499
+  },
+  "cost": {
+    "currency": "USD",
+    "tier": "paid-standard",
+    "inputUsd": 0.000174,
+    "uncachedInputUsd": 0.000174,
+    "cachedInputUsd": 0,
+    "outputUsd": 0.0012045,
+    "totalUsd": 0.0013785,
+    "rates": {
+      "inputPerMillionTokens": 0.25,
+      "cachedInputPerMillionTokens": 0.025,
+      "outputPerMillionTokens": 1.5,
+      "outputIncludesThinking": true
+    },
+    "pricingCheckedOn": "2026-06-25",
+    "pricingSourceUrl": "https://ai.google.dev/gemini-api/docs/pricing"
+  },
+  "source": {
+    "id": "bal-e-jibril-part04-25-جوانوں-کو-مری-آہ-سحر-دے",
+    "title": "جوانوں کو مری آہ سحر دے",
+    "sourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part04/25.htm",
+    "legacySourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part04/25.htm",
+    "sequence": 101,
+    "section": {
+      "key": "part04",
+      "kind": "rubai",
+      "collection": "بالِ جبریل · رباعیات"
+    },
+    "collection": "بالِ جبریل · رباعیات",
+    "sourceChecked": true,
+    "importStatus": "reviewed_against_iqbal_academy_html",
+    "reviewNotes": [
+      "Promoted from full-book Academy import for batch generation.",
+      "Generated explanation, translation, context, and word meanings still require editorial review before public use."
+    ],
+    "verses": [
+      {
+        "lines": [
+          "جوانوں کو مری آہ سحر دے",
+          "پھر ان شاہیں بچوں کو بال و پر دے"
+        ]
+      },
+      {
+        "lines": [
+          "خدایا! آرزو میری یہی ہے",
+          "مرا نور بصیرت عام کر دے"
+        ]
+      }
+    ],
+    "verification": {
+      "source": "Iqbal Academy Pakistan Unicode HTML",
+      "checkedOn": "2026-08-26",
+      "note": "Promoted from the full-book Academy import for batch generation."
+    }
+  },
+  "annotations": {
+    "verseAnnotations": [
+      {
+        "verseIndex": 0,
+        "explanationUrdu": "اس شعر میں شاعر خدا سے التجا کر رہا ہے کہ نوجوان نسل کو وہ سوز و گداز اور تڑپ عطا کرے جو صبح کے وقت کی دعا میں ہوتی ہے۔ شاہیں بچوں سے مراد وہ نوجوان ہیں جن میں بلندیوں کو چھونے کی صلاحیت موجود ہے، اور بال و پر دینے سے مراد ان کی صلاحیتوں کو نکھارنا اور انہیں پرواز کے قابل بنانا ہے۔",
+        "englishTranslation": "Grant the youth my morning sigh, and give these eaglets wings and feathers once again.",
+        "difficultWords": [
+          {
+            "term": "آہ سحر",
+            "meaningUrdu": "صبح کے وقت کی دعا یا فریاد"
+          },
+          {
+            "term": "شاہیں",
+            "meaningUrdu": "عقاب، ایک شکاری پرندہ"
+          },
+          {
+            "term": "بال و پر",
+            "meaningUrdu": "پر اور بازو"
+          }
+        ]
+      },
+      {
+        "verseIndex": 1,
+        "explanationUrdu": "شاعر خدا سے دعا گو ہے کہ اس کی بصیرت کا نور، یعنی حق و باطل میں تمیز کرنے کی صلاحیت، عام ہو جائے تاکہ دوسرے لوگ بھی اس سے فیض یاب ہو سکیں۔ یہ ایک اجتماعی بہتری کی خواہش کا اظہار ہے۔",
+        "englishTranslation": "O God! This is my only desire, make my light of insight common to all.",
+        "difficultWords": [
+          {
+            "term": "آرزو",
+            "meaningUrdu": "خواہش"
+          },
+          {
+            "term": "نور بصیرت",
+            "meaningUrdu": "بصیرت کی روشنی، دیکھنے اور سمجھنے کی صلاحیت"
+          },
+          {
+            "term": "عام",
+            "meaningUrdu": "سب کے لیے، پھیلا ہوا"
+          }
+        ]
+      }
+    ],
+    "reflectionQuestion": "How does the metaphor of the 'eaglet' (shaheen) reflect the poet's expectations for the youth of his time?",
+    "takeaway": "The poem emphasizes the importance of spiritual fervor and intellectual clarity as essential tools for the empowerment of the younger generation.",
+    "themes": [
+      "Youth empowerment",
+      "Spiritual insight",
+      "Divine guidance",
+      "Aspiration"
+    ],
+    "historicalContext": {
+      "period": "1935 (Publication of Bal-e-Jibril)",
+      "place": "Unknown",
+      "summaryUrdu": "یہ رباعی علامہ اقبال کے مجموعہ کلام 'بالِ جبریل' کا حصہ ہے جو 1935 میں شائع ہوا۔ اس نظم کے مخصوص مقامِ تحریر کے بارے میں کوئی حتمی معلومات دستیاب نہیں ہیں۔",
+      "summaryEnglish": "This rubai is part of Allama Iqbal's collection 'Bal-e-Jibril', published in 1935. There is no specific information available regarding the exact place of composition for this poem.",
+      "confidence": "likely",
+      "sourceNote": "Context derived from the publication history of Bal-e-Jibril as per Iqbal Academy Pakistan records."
+    },
+    "editorialWarnings": [
+      "The interpretation of 'shaheen' as a symbol for youth is a common literary reading but remains an interpretation.",
+      "The specific date and place of composition for this individual rubai are not explicitly documented in the source metadata."
+    ]
+  }
+}

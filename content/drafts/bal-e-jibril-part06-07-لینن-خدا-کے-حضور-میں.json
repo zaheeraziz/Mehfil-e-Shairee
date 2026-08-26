@@ -1,0 +1,596 @@
+{
+  "schemaVersion": 1,
+  "id": "bal-e-jibril-part06-07-لینن-خدا-کے-حضور-میں",
+  "status": "draft",
+  "generatedAt": "2026-08-26T13:12:27.988Z",
+  "generator": {
+    "provider": "google-gemini-ai-studio",
+    "model": "gemini-3.1-flash-lite"
+  },
+  "usage": {
+    "source": "generateContent.usageMetadata",
+    "inputTokens": 1236,
+    "cachedInputTokens": 0,
+    "outputTokens": 3468,
+    "thinkingTokens": 0,
+    "totalTokens": 4704
+  },
+  "cost": {
+    "currency": "USD",
+    "tier": "paid-standard",
+    "inputUsd": 0.000309,
+    "uncachedInputUsd": 0.000309,
+    "cachedInputUsd": 0,
+    "outputUsd": 0.005202,
+    "totalUsd": 0.005511,
+    "rates": {
+      "inputPerMillionTokens": 0.25,
+      "cachedInputPerMillionTokens": 0.025,
+      "outputPerMillionTokens": 1.5,
+      "outputIncludesThinking": true
+    },
+    "pricingCheckedOn": "2026-06-25",
+    "pricingSourceUrl": "https://ai.google.dev/gemini-api/docs/pricing"
+  },
+  "source": {
+    "id": "bal-e-jibril-part06-07-لینن-خدا-کے-حضور-میں",
+    "title": "لینن ( خدا کے حضور میں (",
+    "sourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part06/07.htm",
+    "legacySourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part06/07.htm",
+    "sequence": 125,
+    "section": {
+      "key": "part06",
+      "kind": "poem",
+      "collection": "بالِ جبریل · منظومات"
+    },
+    "collection": "بالِ جبریل · منظومات",
+    "sourceChecked": true,
+    "importStatus": "reviewed_against_iqbal_academy_html",
+    "reviewNotes": [
+      "Promoted from full-book Academy import for batch generation.",
+      "Generated explanation, translation, context, and word meanings still require editorial review before public use."
+    ],
+    "verses": [
+      {
+        "lines": [
+          "اے انفس و آفاق میں پیدا ترے آیات",
+          "حق یہ ہے کہ ہے زندہ و پائندہ تری ذات"
+        ]
+      },
+      {
+        "lines": [
+          "میں کیسے سمجھتا کہ تو ہے یا کہ نہیں ہے",
+          "ہر دم متغیر تھے خرد کے نظریات"
+        ]
+      },
+      {
+        "lines": [
+          "محرم نہیں فطرت کے سرود ازلی سے",
+          "بینائے کواکب ہو کہ دانائے نباتات"
+        ]
+      },
+      {
+        "lines": [
+          "آج آنکھ نے دیکھا تو وہ عالم ہوا ثابت",
+          "میں جس کو سمجھتا تھا کلیسا کے خرافات"
+        ]
+      },
+      {
+        "lines": [
+          "ہم بند شب و روز میں جکڑے ہوئے بندے",
+          "تو خالق اعصار و نگارندہ آنات!"
+        ]
+      },
+      {
+        "lines": [
+          "اک بات اگر مجھ کو اجازت ہو تو پوچھوں",
+          "حل کر نہ سکے جس کو حکیموں کے مقالات"
+        ]
+      },
+      {
+        "lines": [
+          "جب تک میں جیا خیمہ افلاک کے نیچے",
+          "کانٹے کی طرح دل میں کھٹکتی رہی یہ بات"
+        ]
+      },
+      {
+        "lines": [
+          "گفتار کے اسلوب پہ قابو نہیں رہتا",
+          "جب روح کے اندر متلاطم ہوں خیالات"
+        ]
+      },
+      {
+        "lines": [
+          "وہ کون سا آدم ہے کہ تو جس کا ہے معبود",
+          "وہ آدم خاکی کہ جو ہے زیر سماوات؟"
+        ]
+      },
+      {
+        "lines": [
+          "مشرق کے خداوند سفیدان فرنگی",
+          "مغرب کے خداوند درخشندہ فلزات"
+        ]
+      },
+      {
+        "lines": [
+          "یورپ میں بہت روشنی علم و ہنر ہے",
+          "حق یہ ہے کہ بے چشمہ حیواں ہے یہ ظلمات"
+        ]
+      },
+      {
+        "lines": [
+          "رعنائی تعمیر میں، رونق میں، صفا میں",
+          "گرجوں سے کہیں بڑھ کے ہیں بنکوں کی عمارات"
+        ]
+      },
+      {
+        "lines": [
+          "ظاہر میں تجارت ہے، حقیقت میں جوا ہے",
+          "سود ایک کا لاکھوں کے لیے مرگ مفاجات"
+        ]
+      },
+      {
+        "lines": [
+          "یہ علم، یہ حکمت، یہ تدبر، یہ حکومت",
+          "پیتے ہیں لہو، دیتے ہیں تعلیم مساوات"
+        ]
+      },
+      {
+        "lines": [
+          "بے کاری و عریانی و مے خواری و افلاس",
+          "کیا کم ہیں فرنگی مدنیت کے فتوحات"
+        ]
+      },
+      {
+        "lines": [
+          "وہ قوم کہ فیضان سماوی سے ہو محروم",
+          "حد اس کے کمالات کی ہے برق و بخارات"
+        ]
+      },
+      {
+        "lines": [
+          "ہے دل کے لیے موت مشینوں کی حکومت",
+          "احساس مروت کو کچل دیتے ہیں آلات"
+        ]
+      },
+      {
+        "lines": [
+          "آثار تو کچھ کچھ نظر آتے ہیں کہ آخر",
+          "تدبیر کو تقدیر کے شاطر نے کیا مات"
+        ]
+      },
+      {
+        "lines": [
+          "میخانے کی بنیاد میں آیا ہے تزلزل",
+          "بیٹھے ہیں اسی فکر میں پیران خرابات"
+        ]
+      },
+      {
+        "lines": [
+          "چہروں پہ جو سرخی نظر آتی ہے سر شام",
+          "یا غازہ ہے یا ساغر و مینا کی کرامات"
+        ]
+      },
+      {
+        "lines": [
+          "تو قادر و عادل ہے مگر تیرے جہاں میں",
+          "ہیں تلخ بہت بندہ مزدور کے اوقات"
+        ]
+      },
+      {
+        "lines": [
+          "کب ڈوبے گا سرمایہ پرستی کا سفینہ؟",
+          "دنیا ہے تری منتظر روز مکافات"
+        ]
+      }
+    ],
+    "verification": {
+      "source": "Iqbal Academy Pakistan Unicode HTML",
+      "checkedOn": "2026-08-26",
+      "note": "Promoted from the full-book Academy import for batch generation."
+    }
+  },
+  "annotations": {
+    "verseAnnotations": [
+      {
+        "verseIndex": 0,
+        "explanationUrdu": "شاعر خدا سے مخاطب ہو کر کہتا ہے کہ کائنات کی ہر چیز میں تیری نشانیاں موجود ہیں اور تیری ذات ہمیشہ قائم رہنے والی ہے۔",
+        "englishTranslation": "O You, whose signs are manifest in the souls and the horizons; the truth is that Your Being is living and eternal.",
+        "difficultWords": [
+          {
+            "term": "انفس",
+            "meaningUrdu": "انسان کی اپنی ذات"
+          },
+          {
+            "term": "آفاق",
+            "meaningUrdu": "کائنات"
+          },
+          {
+            "term": "آیات",
+            "meaningUrdu": "نشانیاں"
+          },
+          {
+            "term": "پائندہ",
+            "meaningUrdu": "قائم رہنے والا"
+          }
+        ]
+      },
+      {
+        "verseIndex": 1,
+        "explanationUrdu": "یہاں شک و یقین کی کشمکش کا ذکر ہے کہ انسانی عقل کے نظریات بدلتے رہتے ہیں جس کی وجہ سے خدا کے وجود کو سمجھنا مشکل تھا۔",
+        "englishTranslation": "How could I have understood whether You exist or not; the theories of intellect were changing every moment.",
+        "difficultWords": [
+          {
+            "term": "متغیر",
+            "meaningUrdu": "بدلنے والا"
+          },
+          {
+            "term": "خرد",
+            "meaningUrdu": "عقل"
+          }
+        ]
+      },
+      {
+        "verseIndex": 2,
+        "explanationUrdu": "شاعر کہتا ہے کہ دنیاوی علوم کے ماہرین کائنات کے اصل مقصد اور اس کی گہرائیوں سے ناواقف ہیں۔",
+        "englishTranslation": "Neither the observer of stars nor the knower of plants is privy to the eternal melody of nature.",
+        "difficultWords": [
+          {
+            "term": "محرم",
+            "meaningUrdu": "واقف"
+          },
+          {
+            "term": "سرود ازلی",
+            "meaningUrdu": "ابدی نغمہ"
+          },
+          {
+            "term": "بینائے کواکب",
+            "meaningUrdu": "ستاروں کو دیکھنے والا"
+          },
+          {
+            "term": "دانائے نباتات",
+            "meaningUrdu": "پودوں کا جاننے والا"
+          }
+        ]
+      },
+      {
+        "verseIndex": 3,
+        "explanationUrdu": "شاعر اپنی سابقہ سوچ پر تبصرہ کر رہا ہے کہ جن باتوں کو وہ مذہبی خرافات سمجھتا تھا، اب وہ حقیقت معلوم ہوتی ہیں۔",
+        "englishTranslation": "Today, when the eye saw, that reality became proven; which I used to consider as superstitions of the church.",
+        "difficultWords": [
+          {
+            "term": "کلیسا",
+            "meaningUrdu": "چرچ"
+          },
+          {
+            "term": "خرافات",
+            "meaningUrdu": "بے بنیاد باتیں"
+          }
+        ]
+      },
+      {
+        "verseIndex": 4,
+        "explanationUrdu": "انسان وقت کی قید میں ہے جبکہ خدا وقت اور زمانے کا خالق ہے۔",
+        "englishTranslation": "We are servants bound in the shackles of night and day; You are the Creator of eras and the fashioner of moments.",
+        "difficultWords": [
+          {
+            "term": "اعصار",
+            "meaningUrdu": "زمانے"
+          },
+          {
+            "term": "نگارندہ",
+            "meaningUrdu": "بنانے والا"
+          },
+          {
+            "term": "آنات",
+            "meaningUrdu": "لمحات"
+          }
+        ]
+      },
+      {
+        "verseIndex": 5,
+        "explanationUrdu": "شاعر خدا سے ایک سوال پوچھنے کی اجازت مانگتا ہے جو بڑے بڑے مفکرین کے لیے بھی ایک معمہ رہا ہے۔",
+        "englishTranslation": "If I have permission, I would like to ask one question; which the philosophers could not solve with their discourses.",
+        "difficultWords": [
+          {
+            "term": "حکیموں",
+            "meaningUrdu": "دانشوروں"
+          },
+          {
+            "term": "مقالات",
+            "meaningUrdu": "بحثیں"
+          }
+        ]
+      },
+      {
+        "verseIndex": 6,
+        "explanationUrdu": "شاعر اپنی زندگی کے تجربے کا ذکر کر رہا ہے کہ یہ سوال اس کے دل میں کانٹے کی طرح چبھتا رہا۔",
+        "englishTranslation": "As long as I lived under the canopy of the heavens; this matter pricked my heart like a thorn.",
+        "difficultWords": [
+          {
+            "term": "خیمہ افلاک",
+            "meaningUrdu": "آسمان کا گنبد"
+          },
+          {
+            "term": "کھٹکتی",
+            "meaningUrdu": "چبھتی"
+          }
+        ]
+      },
+      {
+        "verseIndex": 7,
+        "explanationUrdu": "جب انسان کے اندر خیالات کا طوفان ہو تو الفاظ پر قابو پانا مشکل ہو جاتا ہے۔",
+        "englishTranslation": "One cannot control the style of speech; when thoughts are turbulent within the soul.",
+        "difficultWords": [
+          {
+            "term": "اسلوب",
+            "meaningUrdu": "طریقہ"
+          },
+          {
+            "term": "متلاطم",
+            "meaningUrdu": "طوفانی"
+          }
+        ]
+      },
+      {
+        "verseIndex": 8,
+        "explanationUrdu": "یہاں انسان کی حقیقت اور اس کے مقام کے بارے میں سوال اٹھایا گیا ہے۔",
+        "englishTranslation": "Who is that man of whom You are the Lord; that earthly man who is beneath the skies?",
+        "difficultWords": [
+          {
+            "term": "معبود",
+            "meaningUrdu": "عبادت کے لائق"
+          },
+          {
+            "term": "خاکی",
+            "meaningUrdu": "مٹی سے بنا ہوا"
+          },
+          {
+            "term": "سماوات",
+            "meaningUrdu": "آسمان"
+          }
+        ]
+      },
+      {
+        "verseIndex": 9,
+        "explanationUrdu": "مشرق اور مغرب کے مادی خداؤں کا موازنہ کیا گیا ہے۔",
+        "englishTranslation": "The gods of the East are the white-skinned Westerners; the gods of the West are shining metals.",
+        "difficultWords": [
+          {
+            "term": "سفیدان فرنگی",
+            "meaningUrdu": "گورے یورپی"
+          },
+          {
+            "term": "درخشندہ فلزات",
+            "meaningUrdu": "چمکتی دھاتیں"
+          }
+        ]
+      },
+      {
+        "verseIndex": 10,
+        "explanationUrdu": "یورپ کی ظاہری ترقی کے باوجود وہاں روحانیت کی کمی کا ذکر ہے۔",
+        "englishTranslation": "There is much light of knowledge and art in Europe; the truth is that this is darkness without the fountain of life.",
+        "difficultWords": [
+          {
+            "term": "چشمہ حیواں",
+            "meaningUrdu": "آبِ حیات"
+          },
+          {
+            "term": "ظلمات",
+            "meaningUrdu": "اندھیرے"
+          }
+        ]
+      },
+      {
+        "verseIndex": 11,
+        "explanationUrdu": "مادی ترقی کی علامت کے طور پر بنکوں کی عمارتوں کو گرجا گھروں سے زیادہ اہم دکھایا گیا ہے۔",
+        "englishTranslation": "In the beauty of construction, in splendor, in purity; the buildings of banks are far greater than churches.",
+        "difficultWords": [
+          {
+            "term": "رعنائی",
+            "meaningUrdu": "خوبصورتی"
+          },
+          {
+            "term": "صفا",
+            "meaningUrdu": "پاکیزگی"
+          }
+        ]
+      },
+      {
+        "verseIndex": 12,
+        "explanationUrdu": "سرمایہ دارانہ نظام کی تجارت کو جوا قرار دیا گیا ہے جہاں ایک کا فائدہ لاکھوں کی تباہی کا باعث بنتا ہے۔",
+        "englishTranslation": "In appearance it is trade, in reality it is gambling; interest for one is sudden death for millions.",
+        "difficultWords": [
+          {
+            "term": "سود",
+            "meaningUrdu": "بیاج"
+          },
+          {
+            "term": "مرگ مفاجات",
+            "meaningUrdu": "اچانک موت"
+          }
+        ]
+      },
+      {
+        "verseIndex": 13,
+        "explanationUrdu": "مغربی تہذیب کے تضاد کو بیان کیا گیا ہے کہ وہ مساوات کا درس دیتے ہیں مگر دوسروں کا خون چوستے ہیں۔",
+        "englishTranslation": "This knowledge, this wisdom, this prudence, this governance; they drink blood and teach equality.",
+        "difficultWords": [
+          {
+            "term": "تدبر",
+            "meaningUrdu": "سوچ بچار"
+          },
+          {
+            "term": "مساوات",
+            "meaningUrdu": "برابری"
+          }
+        ]
+      },
+      {
+        "verseIndex": 14,
+        "explanationUrdu": "مغربی تہذیب کی برائیوں اور اخلاقی گراوٹ کا ذکر ہے۔",
+        "englishTranslation": "Unemployment, nudity, alcoholism, and poverty; are these few as the conquests of Western civilization?",
+        "difficultWords": [
+          {
+            "term": "بے کاری",
+            "meaningUrdu": "بے روزگاری"
+          },
+          {
+            "term": "عریانی",
+            "meaningUrdu": "ننگا پن"
+          },
+          {
+            "term": "افلاس",
+            "meaningUrdu": "غربت"
+          },
+          {
+            "term": "فتوحات",
+            "meaningUrdu": "کامیابیاں"
+          }
+        ]
+      },
+      {
+        "verseIndex": 15,
+        "explanationUrdu": "جو قوم روحانی فیض سے محروم ہو، اس کی ترقی صرف مادی ایجادات تک محدود رہ جاتی ہے۔",
+        "englishTranslation": "That nation which is deprived of heavenly grace; the limit of its achievements is electricity and steam.",
+        "difficultWords": [
+          {
+            "term": "فیضان سماوی",
+            "meaningUrdu": "آسمانی فیض"
+          },
+          {
+            "term": "برق",
+            "meaningUrdu": "بجلی"
+          },
+          {
+            "term": "بخارات",
+            "meaningUrdu": "بھاپ"
+          }
+        ]
+      },
+      {
+        "verseIndex": 16,
+        "explanationUrdu": "مشینوں کی حکومت انسانی احساسات کو ختم کر دیتی ہے۔",
+        "englishTranslation": "The rule of machines is death for the heart; the instruments crush the sense of compassion.",
+        "difficultWords": [
+          {
+            "term": "مروت",
+            "meaningUrdu": "انسانیت"
+          },
+          {
+            "term": "آلات",
+            "meaningUrdu": "مشینیں"
+          }
+        ]
+      },
+      {
+        "verseIndex": 17,
+        "explanationUrdu": "انسان کی تدبیریں خدا کی تقدیر کے سامنے ناکام ہو رہی ہیں۔",
+        "englishTranslation": "Signs are appearing that finally; the player of destiny has defeated human planning.",
+        "difficultWords": [
+          {
+            "term": "تدبیر",
+            "meaningUrdu": "منصوبہ بندی"
+          },
+          {
+            "term": "تقدیر",
+            "meaningUrdu": "قسمت"
+          },
+          {
+            "term": "شاطر",
+            "meaningUrdu": "چالاک کھلاڑی"
+          }
+        ]
+      },
+      {
+        "verseIndex": 18,
+        "explanationUrdu": "مغربی نظام میں کمزوری کے آثار پیدا ہو چکے ہیں اور اس کے حامی پریشان ہیں۔",
+        "englishTranslation": "A tremor has come into the foundation of the tavern; the elders of the tavern are sitting in this very thought.",
+        "difficultWords": [
+          {
+            "term": "تزلزل",
+            "meaningUrdu": "لرزہ"
+          },
+          {
+            "term": "پیران خرابات",
+            "meaningUrdu": "مے خانے کے بزرگ"
+          }
+        ]
+      },
+      {
+        "verseIndex": 19,
+        "explanationUrdu": "مغربی معاشرے کی ظاہری رونقیں مصنوعی ہیں۔",
+        "englishTranslation": "The redness that appears on faces at evening; is either makeup or the miracle of the cup and goblet.",
+        "difficultWords": [
+          {
+            "term": "غازہ",
+            "meaningUrdu": "سرخی"
+          },
+          {
+            "term": "ساغر و مینا",
+            "meaningUrdu": "شراب کے برتن"
+          }
+        ]
+      },
+      {
+        "verseIndex": 20,
+        "explanationUrdu": "خدا کے عادل ہونے کے باوجود دنیا میں مزدور طبقہ بہت مشکلات کا شکار ہے۔",
+        "englishTranslation": "You are Powerful and Just, but in Your world; the times of the laboring servant are very bitter.",
+        "difficultWords": [
+          {
+            "term": "قادر",
+            "meaningUrdu": "طاقتور"
+          },
+          {
+            "term": "عادل",
+            "meaningUrdu": "انصاف کرنے والا"
+          },
+          {
+            "term": "بندہ مزدور",
+            "meaningUrdu": "محنت کش انسان"
+          }
+        ]
+      },
+      {
+        "verseIndex": 21,
+        "explanationUrdu": "سرمایہ پرستی کے خاتمے اور انصاف کے دن کا انتظار ہے۔",
+        "englishTranslation": "When will the ship of capitalism sink? The world is waiting for the day of retribution.",
+        "difficultWords": [
+          {
+            "term": "سرمایہ پرستی",
+            "meaningUrdu": "سرمایہ دارانہ نظام"
+          },
+          {
+            "term": "سفینہ",
+            "meaningUrdu": "کشتی"
+          },
+          {
+            "term": "روز مکافات",
+            "meaningUrdu": "بدلے کا دن"
+          }
+        ]
+      }
+    ],
+    "reflectionQuestion": "How does the poet contrast the material progress of the West with the spiritual and human cost of its societal structure?",
+    "takeaway": "The poem serves as a critique of unchecked capitalism and materialism, emphasizing that true progress requires a balance between technological advancement and human/spiritual values.",
+    "themes": [
+      "Critique of Capitalism",
+      "Spiritual vs Material",
+      "Social Justice",
+      "The Nature of Divine Justice"
+    ],
+    "historicalContext": {
+      "period": "Unknown",
+      "place": "Unknown",
+      "summaryUrdu": "یہ نظم بالِ جبریل کا حصہ ہے، جو علامہ اقبال کی شاعری کا مجموعہ ہے۔",
+      "summaryEnglish": "This poem is part of Bal-e-Jibril, a collection of poetry by Allama Iqbal.",
+      "confidence": "likely",
+      "sourceNote": "Context is derived from the collection title provided in the metadata."
+    },
+    "editorialWarnings": [
+      "The interpretation of 'Lenin' as a character in the poem is a literary device and should not be confused with historical biographical accounts.",
+      "The poem uses metaphorical language regarding 'God's presence' which is a stylistic choice of the poet and subject to various theological interpretations.",
+      "The critique of Western civilization reflects the poet's specific philosophical perspective during the early 20th century."
+    ]
+  }
+}

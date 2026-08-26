@@ -52,6 +52,7 @@
   elements.fullPoem.innerHTML = reading.verses.map((verse, index) => `
     <article class="poem-couplet">
       <span class="couplet-number">${index + 1}</span>
+      ${verse.speaker ? `<p class="verse-speaker">${verse.speaker}</p>` : ""}
       <blockquote>${verse.urdu.join("\n")}</blockquote>
       <div class="couplet-guide">
         <p class="couplet-explanation">${verse.meaning}</p>

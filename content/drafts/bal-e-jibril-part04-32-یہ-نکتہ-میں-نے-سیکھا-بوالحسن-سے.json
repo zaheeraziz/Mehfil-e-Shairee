@@ -1,0 +1,131 @@
+{
+  "schemaVersion": 1,
+  "id": "bal-e-jibril-part04-32-یہ-نکتہ-میں-نے-سیکھا-بوالحسن-سے",
+  "status": "draft",
+  "generatedAt": "2026-08-26T13:05:35.788Z",
+  "generator": {
+    "provider": "google-gemini-ai-studio",
+    "model": "gemini-3.1-flash-lite"
+  },
+  "usage": {
+    "source": "generateContent.usageMetadata",
+    "inputTokens": 699,
+    "cachedInputTokens": 0,
+    "outputTokens": 769,
+    "thinkingTokens": 0,
+    "totalTokens": 1468
+  },
+  "cost": {
+    "currency": "USD",
+    "tier": "paid-standard",
+    "inputUsd": 0.00017475,
+    "uncachedInputUsd": 0.00017475,
+    "cachedInputUsd": 0,
+    "outputUsd": 0.0011535,
+    "totalUsd": 0.00132825,
+    "rates": {
+      "inputPerMillionTokens": 0.25,
+      "cachedInputPerMillionTokens": 0.025,
+      "outputPerMillionTokens": 1.5,
+      "outputIncludesThinking": true
+    },
+    "pricingCheckedOn": "2026-06-25",
+    "pricingSourceUrl": "https://ai.google.dev/gemini-api/docs/pricing"
+  },
+  "source": {
+    "id": "bal-e-jibril-part04-32-یہ-نکتہ-میں-نے-سیکھا-بوالحسن-سے",
+    "title": "یہ نکتہ میں نے سیکھا بوالحسن سے",
+    "sourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part04/32.htm",
+    "legacySourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part04/32.htm",
+    "sequence": 108,
+    "section": {
+      "key": "part04",
+      "kind": "rubai",
+      "collection": "بالِ جبریل · رباعیات"
+    },
+    "collection": "بالِ جبریل · رباعیات",
+    "sourceChecked": true,
+    "importStatus": "reviewed_against_iqbal_academy_html",
+    "reviewNotes": [
+      "Promoted from full-book Academy import for batch generation.",
+      "Generated explanation, translation, context, and word meanings still require editorial review before public use."
+    ],
+    "verses": [
+      {
+        "lines": [
+          "یہ نکتہ میں نے سیکھا بوالحسن سے",
+          "کہ جاں مرتی نہیں مرگ بدن سے"
+        ]
+      },
+      {
+        "lines": [
+          "چمک سورج میں کیا باقی رہے گی",
+          "اگر بیزار ہو اپنی کرن سے!"
+        ]
+      }
+    ],
+    "verification": {
+      "source": "Iqbal Academy Pakistan Unicode HTML",
+      "checkedOn": "2026-08-26",
+      "note": "Promoted from the full-book Academy import for batch generation."
+    }
+  },
+  "annotations": {
+    "verseAnnotations": [
+      {
+        "verseIndex": 0,
+        "explanationUrdu": "شاعر یہاں بوالحسن (شیخ ابوالحسن خرقانی) کے حوالے سے ایک فلسفیانہ نکتہ بیان کر رہے ہیں کہ انسانی روح جسم کی موت کے ساتھ ختم نہیں ہوتی۔ یہ خیال زندگی کی بقا اور روح کی لافانیت کی طرف اشارہ کرتا ہے۔",
+        "englishTranslation": "I learned this subtle point from Abul-Hasan, that the soul does not die with the death of the body.",
+        "difficultWords": [
+          {
+            "term": "نکتہ",
+            "meaningUrdu": "باریک بات"
+          },
+          {
+            "term": "بوالحسن",
+            "meaningUrdu": "شیخ ابوالحسن خرقانی کا نام"
+          },
+          {
+            "term": "مرگ",
+            "meaningUrdu": "موت"
+          }
+        ]
+      },
+      {
+        "verseIndex": 1,
+        "explanationUrdu": "اس شعر میں سورج اور کرن کی مثال دی گئی ہے۔ جس طرح سورج اپنی کرنوں کے بغیر بے معنی ہے، اسی طرح زندگی کا جوہر روح سے وابستہ ہے۔ اگر روح اپنی فعالیت سے دستبردار ہو جائے تو زندگی کی چمک ختم ہو جاتی ہے۔",
+        "englishTranslation": "What brilliance would remain in the sun, if it were weary of its own rays!",
+        "difficultWords": [
+          {
+            "term": "بیزار",
+            "meaningUrdu": "تنگ، اکتایا ہوا"
+          },
+          {
+            "term": "کرن",
+            "meaningUrdu": "شعاع"
+          }
+        ]
+      }
+    ],
+    "reflectionQuestion": "How does the metaphor of the sun and its rays help explain the relationship between the soul and the body in this poem?",
+    "takeaway": "The poem suggests that the essence of life (the soul) is independent of physical death and that vitality depends on the soul's active engagement with its existence.",
+    "themes": [
+      "Immortality of the soul",
+      "Spiritual vitality",
+      "Philosophical wisdom"
+    ],
+    "historicalContext": {
+      "period": "Bal-e-Jibril (1935)",
+      "place": "Unknown",
+      "summaryUrdu": "یہ رباعی اقبال کے مجموعہ کلام 'بالِ جبریل' کا حصہ ہے۔ اس مخصوص نظم کے لکھنے کے مقام یا تاریخ کے بارے میں کوئی حتمی معلومات دستیاب نہیں ہیں۔",
+      "summaryEnglish": "This rubai is part of Iqbal's collection 'Bal-e-Jibril'. There is no specific information available regarding the exact place or date of composition for this poem.",
+      "confidence": "likely",
+      "sourceNote": "Context is derived from the publication of the collection Bal-e-Jibril (1935) as verified by Iqbal Academy Pakistan."
+    },
+    "editorialWarnings": [
+      "The reference to 'Abul-Hasan' is traditionally associated with Sheikh Abul-Hasan Kharaqani, but the poem does not explicitly detail the historical figure.",
+      "The interpretation of the sun metaphor as 'soul' is a common literary reading but remains an interpretation rather than a literal translation.",
+      "No specific date or location of composition is provided in the source metadata."
+    ]
+  }
+}

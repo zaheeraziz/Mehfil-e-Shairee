@@ -1,0 +1,241 @@
+{
+  "schemaVersion": 1,
+  "id": "bal-e-jibril-part06-22-روح-ارضی-آدم-کا-استقبال-کرتی-ہے",
+  "status": "draft",
+  "generatedAt": "2026-08-26T13:24:19.514Z",
+  "generator": {
+    "provider": "google-gemini-ai-studio",
+    "model": "gemini-3.1-flash-lite"
+  },
+  "usage": {
+    "source": "generateContent.usageMetadata",
+    "inputTokens": 1040,
+    "cachedInputTokens": 0,
+    "outputTokens": 1692,
+    "thinkingTokens": 0,
+    "totalTokens": 2732
+  },
+  "cost": {
+    "currency": "USD",
+    "tier": "paid-standard",
+    "inputUsd": 0.00026,
+    "uncachedInputUsd": 0.00026,
+    "cachedInputUsd": 0,
+    "outputUsd": 0.002538,
+    "totalUsd": 0.0027979999999999997,
+    "rates": {
+      "inputPerMillionTokens": 0.25,
+      "cachedInputPerMillionTokens": 0.025,
+      "outputPerMillionTokens": 1.5,
+      "outputIncludesThinking": true
+    },
+    "pricingCheckedOn": "2026-06-25",
+    "pricingSourceUrl": "https://ai.google.dev/gemini-api/docs/pricing"
+  },
+  "source": {
+    "id": "bal-e-jibril-part06-22-روح-ارضی-آدم-کا-استقبال-کرتی-ہے",
+    "title": "روح ارضی آدم کا استقبال کرتی ہے",
+    "sourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part06/22.htm",
+    "legacySourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part06/22.htm",
+    "sequence": 140,
+    "section": {
+      "key": "part06",
+      "kind": "poem",
+      "collection": "بالِ جبریل · منظومات"
+    },
+    "collection": "بالِ جبریل · منظومات",
+    "sourceChecked": true,
+    "importStatus": "reviewed_against_iqbal_academy_html",
+    "reviewNotes": [
+      "Promoted from full-book Academy import for batch generation.",
+      "Generated explanation, translation, context, and word meanings still require editorial review before public use.",
+      "Odd number of imported lines (25); last line requires review.",
+      "Importer repair: Restored the official final line and preserved the poem's five-line stanza structure."
+    ],
+    "verses": [
+      {
+        "lines": [
+          "کھول آنکھ، زمیں دیکھ، فلک دیکھ، فضا دیکھ",
+          "مشرق سے ابھرتے ہوئے سورج کو ذرا دیکھ",
+          "اس جلوئہ بے پردہ کو پردوں میں چھپا دیکھ",
+          "ایام جدائی کے ستم دیکھ، جفا دیکھ",
+          "بے تاب نہ ہو معرکہء بیم و رجا دیکھ!"
+        ]
+      },
+      {
+        "lines": [
+          "ہیں تیرے تصرف میں یہ بادل، یہ گھٹائیں",
+          "یہ گنبد افلاک، یہ خاموش فضائیں",
+          "یہ کوہ یہ صحرا، یہ سمندر یہ ہوائیں",
+          "تھیں پیش نظر کل تو فرشتوں کی ادائیں",
+          "آئینہء ایام میں آج اپنی ادا دیکھ!"
+        ]
+      },
+      {
+        "lines": [
+          "سمجھے گا زمانہ تری آنکھوں کے اشارے",
+          "دیکھیں گے تجھے دور سے گردوں کے ستارے",
+          "ناپید ترے بحر تخیل کے کنارے",
+          "پہنچیں گے فلک تک تری آہوں کے شرارے",
+          "تعمیر خودی کر، اثر آہ رسا دیکھ!"
+        ]
+      },
+      {
+        "lines": [
+          "خورشید جہاں تاب کی ضو تیرے شرر میں",
+          "آباد ہے اک تازہ جہاں تیرے ہنر میں",
+          "جچتے نہیں بخشے ہوئے فردوس نظر میں",
+          "جنت تری پنہاں ہے ترے خون جگر میں",
+          "اے پیکر گل کوشش پیہم کی جزا دیکھ!"
+        ]
+      },
+      {
+        "lines": [
+          "نالندہ ترے عود کا ہر تار ازل سے",
+          "تو جنس محبت کا خریدار ازل سے",
+          "تو پیر صنم خانہء اسرار ازل سے",
+          "محنت کش و خوں ریز و کم آزار ازل سے",
+          "ہے راکب تقدیر جہاں تیری رضا، دیکھ!"
+        ]
+      }
+    ],
+    "verification": {
+      "source": "Iqbal Academy Pakistan Unicode HTML",
+      "checkedOn": "2026-08-26",
+      "note": "Promoted from the full-book Academy import for batch generation."
+    }
+  },
+  "annotations": {
+    "verseAnnotations": [
+      {
+        "verseIndex": 0,
+        "explanationUrdu": "اس شعر میں روحِ ارضی انسان کو کائنات کے مشاہدے کی دعوت دے رہی ہے۔ یہ کہا جا رہا ہے کہ انسان اپنی بصیرت کو بیدار کرے اور دنیا کے بدلتے ہوئے حالات اور قدرت کے مظاہر پر غور کرے۔",
+        "englishTranslation": "Open your eyes, behold the earth, the sky, and the atmosphere; look at the sun rising from the East. See this unveiled splendor hidden behind veils, and observe the cruelty and oppression of the days of separation; do not be restless, witness the struggle between fear and hope.",
+        "difficultWords": [
+          {
+            "term": "فلک",
+            "meaningUrdu": "آسمان"
+          },
+          {
+            "term": "جلوئہ بے پردہ",
+            "meaningUrdu": "ظاہر منظر"
+          },
+          {
+            "term": "ایام جدائی",
+            "meaningUrdu": "دوری کے دن"
+          },
+          {
+            "term": "معرکہء بیم و رجا",
+            "meaningUrdu": "خوف اور امید کی کشمکش"
+          }
+        ]
+      },
+      {
+        "verseIndex": 1,
+        "explanationUrdu": "یہاں انسان کو کائنات پر اپنی حاکمیت اور اختیار کا احساس دلایا گیا ہے۔ روحِ ارضی اسے یاد دلا رہی ہے کہ قدرت کی تمام چیزیں اس کے تصرف میں ہیں اور اب اسے اپنی صلاحیتوں کو پہچاننا چاہیے۔",
+        "englishTranslation": "These clouds and rain-bearing mists are under your control; these celestial domes and silent atmospheres, these mountains, deserts, oceans, and winds. Yesterday, the ways of the angels were before you; today, see your own way in the mirror of time.",
+        "difficultWords": [
+          {
+            "term": "تصرف",
+            "meaningUrdu": "اختیار"
+          },
+          {
+            "term": "گنبد افلاک",
+            "meaningUrdu": "آسمانی گنبد"
+          },
+          {
+            "term": "آئینہء ایام",
+            "meaningUrdu": "وقت کا آئینہ"
+          }
+        ]
+      },
+      {
+        "verseIndex": 2,
+        "explanationUrdu": "اس بند میں انسان کی تخلیقی قوت اور اس کی آہ کی تاثیر کا ذکر ہے۔ یہ اشارہ ہے کہ انسان کی خودی جب بیدار ہوتی ہے تو کائنات اس کے اشاروں پر چلنے لگتی ہے۔",
+        "englishTranslation": "The world will understand the signals of your eyes; the stars of the heavens will watch you from afar. The shores of your ocean of imagination are boundless; the sparks of your sighs will reach the sky. Build your selfhood and see the effect of your far-reaching sigh.",
+        "difficultWords": [
+          {
+            "term": "گردوں",
+            "meaningUrdu": "آسمان"
+          },
+          {
+            "term": "ناپید",
+            "meaningUrdu": "جس کا کوئی سرا نہ ہو"
+          },
+          {
+            "term": "آہ رسا",
+            "meaningUrdu": "پہنچنے والی آہ"
+          }
+        ]
+      },
+      {
+        "verseIndex": 3,
+        "explanationUrdu": "یہاں انسان کی محنت اور اس کے خونِ جگر کی اہمیت کو اجاگر کیا گیا ہے۔ یہ بتایا گیا ہے کہ حقیقی جنت انسان کو باہر سے نہیں بلکہ اپنی محنت اور جدوجہد سے خود تخلیق کرنی پڑتی ہے۔",
+        "englishTranslation": "The light of the world-illuminating sun is in your spark; a fresh world is inhabited within your craft. Bestowed paradises do not appeal to the sight; your paradise is hidden in your heart's blood. O embodiment of clay, see the reward of constant struggle.",
+        "difficultWords": [
+          {
+            "term": "خورشید جہاں تاب",
+            "meaningUrdu": "دنیا کو روشن کرنے والا سورج"
+          },
+          {
+            "term": "ضو",
+            "meaningUrdu": "روشنی"
+          },
+          {
+            "term": "خون جگر",
+            "meaningUrdu": "سخت محنت"
+          },
+          {
+            "term": "پیکر گل",
+            "meaningUrdu": "مٹی کا پتلا"
+          }
+        ]
+      },
+      {
+        "verseIndex": 4,
+        "explanationUrdu": "آخری بند میں انسان کی ازلی حیثیت اور اس کی تقدیر سازی کی صلاحیت کا ذکر ہے۔ انسان کو کائنات کا راکب اور اپنی رضا سے تقدیر بدلنے والا قرار دیا گیا ہے۔",
+        "englishTranslation": "Every string of your lute has been wailing since eternity; you have been a seeker of the commodity of love since eternity. You are the elder of the temple of mysteries since eternity; hardworking, blood-shedding, and gentle since eternity. The destiny of the world is riding on your will, behold!",
+        "difficultWords": [
+          {
+            "term": "نالندہ",
+            "meaningUrdu": "نالہ کرنے والا"
+          },
+          {
+            "term": "عود",
+            "meaningUrdu": "ایک ساز"
+          },
+          {
+            "term": "صنم خانہء اسرار",
+            "meaningUrdu": "رازوں کا مرکز"
+          },
+          {
+            "term": "راکب",
+            "meaningUrdu": "سوار"
+          }
+        ]
+      }
+    ],
+    "reflectionQuestion": "How does the poet's portrayal of the 'earth spirit' redefine the relationship between humanity and the natural world?",
+    "takeaway": "The poem emphasizes that human potential is limitless, and true achievement comes from self-reliance, constant struggle, and the creative power of the individual.",
+    "themes": [
+      "Khudi (Selfhood)",
+      "Human Potential",
+      "Nature and Humanity",
+      "Constant Struggle",
+      "Destiny"
+    ],
+    "historicalContext": {
+      "period": "1935",
+      "place": "Unknown",
+      "summaryUrdu": "یہ نظم علامہ اقبال کی کتاب 'بالِ جبریل' میں شامل ہے جو 1935 میں شائع ہوئی۔ یہ مجموعہ اقبال کی پختہ فکری اور فلسفیانہ شاعری کا عکاس ہے۔",
+      "summaryEnglish": "This poem is part of Allama Iqbal's collection 'Bal-e-Jibril', published in 1935. This collection reflects the mature philosophical and intellectual phase of Iqbal's poetry.",
+      "confidence": "likely",
+      "sourceNote": "The collection 'Bal-e-Jibril' is verified, but specific poem-level composition details are not provided in the metadata."
+    },
+    "editorialWarnings": [
+      "The interpretation of 'Earth Spirit' as a literal entity is a poetic device and should not be taken as a theological claim.",
+      "The translation of 'Khudi' as 'selfhood' is a standard academic convention but may not capture the full depth of Iqbal's philosophical terminology.",
+      "The final line's structure was restored based on the Iqbal Academy source, but the interpretation of 'رضا' (will) in the context of 'تقدیر' (destiny) remains a subject of philosophical debate."
+    ]
+  }
+}

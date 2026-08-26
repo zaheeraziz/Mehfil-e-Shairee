@@ -1,0 +1,232 @@
+{
+  "schemaVersion": 1,
+  "id": "bal-e-jibril-part06-11-جاوید-کے-نام",
+  "status": "draft",
+  "generatedAt": "2026-08-26T13:14:01.182Z",
+  "generator": {
+    "provider": "google-gemini-ai-studio",
+    "model": "gemini-3.1-flash-lite"
+  },
+  "usage": {
+    "source": "generateContent.usageMetadata",
+    "inputTokens": 771,
+    "cachedInputTokens": 0,
+    "outputTokens": 1545,
+    "thinkingTokens": 0,
+    "totalTokens": 2316
+  },
+  "cost": {
+    "currency": "USD",
+    "tier": "paid-standard",
+    "inputUsd": 0.00019275,
+    "uncachedInputUsd": 0.00019275,
+    "cachedInputUsd": 0,
+    "outputUsd": 0.0023175,
+    "totalUsd": 0.0025102500000000003,
+    "rates": {
+      "inputPerMillionTokens": 0.25,
+      "cachedInputPerMillionTokens": 0.025,
+      "outputPerMillionTokens": 1.5,
+      "outputIncludesThinking": true
+    },
+    "pricingCheckedOn": "2026-06-25",
+    "pricingSourceUrl": "https://ai.google.dev/gemini-api/docs/pricing"
+  },
+  "source": {
+    "id": "bal-e-jibril-part06-11-جاوید-کے-نام",
+    "title": "جاوید کے نام",
+    "sourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part06/11.htm",
+    "legacySourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part06/11.htm",
+    "sequence": 129,
+    "section": {
+      "key": "part06",
+      "kind": "poem",
+      "collection": "بالِ جبریل · منظومات"
+    },
+    "collection": "بالِ جبریل · منظومات",
+    "sourceChecked": true,
+    "importStatus": "reviewed_against_iqbal_academy_html",
+    "reviewNotes": [
+      "Promoted from full-book Academy import for batch generation.",
+      "Generated explanation, translation, context, and word meanings still require editorial review before public use."
+    ],
+    "verses": [
+      {
+        "lines": [
+          "خودی کے ساز میں ہے عمر جاوداں کا سراغ",
+          "خودی کے سوز سے روشن ہیں امتوں کے چراغ"
+        ]
+      },
+      {
+        "lines": [
+          "یہ ایک بات کہ آدم ہے صاحب مقصود",
+          "ہزار گونہ فروغ و ہزار گونہ فراغ!"
+        ]
+      },
+      {
+        "lines": [
+          "ہوئی نہ زاغ میں پیدا بلند پروازی",
+          "خراب کر گئی شاہیں بچے کو صحبت زاغ"
+        ]
+      },
+      {
+        "lines": [
+          "حیا نہیں ہے زمانے کی آنکھ میں باقی",
+          "خدا کرے کہ جوانی تری رہے بے داغ"
+        ]
+      },
+      {
+        "lines": [
+          "ٹھہر سکا نہ کسی خانقاہ میں اقبال",
+          "کہ ہے ظریف و خوش اندیشہ و شگفتہ دماغ"
+        ]
+      }
+    ],
+    "verification": {
+      "source": "Iqbal Academy Pakistan Unicode HTML",
+      "checkedOn": "2026-08-26",
+      "note": "Promoted from the full-book Academy import for batch generation."
+    }
+  },
+  "annotations": {
+    "verseAnnotations": [
+      {
+        "verseIndex": 0,
+        "explanationUrdu": "اس شعر میں اقبال خودی کی اہمیت بیان کر رہے ہیں۔ ان کا کہنا ہے کہ انسان کی اپنی ذات کی پہچان ہی اسے ہمیشہ زندہ رکھنے کا ذریعہ ہے، اور یہی وہ طاقت ہے جس سے قوموں کی تاریخ روشن ہوتی ہے۔",
+        "englishTranslation": "In the instrument of the self lies the clue to eternal life; by the fervor of the self are the lamps of nations illuminated.",
+        "difficultWords": [
+          {
+            "term": "خودی",
+            "meaningUrdu": "ذات کا شعور"
+          },
+          {
+            "term": "ساز",
+            "meaningUrdu": "آلہ موسیقی"
+          },
+          {
+            "term": "عمر جاوداں",
+            "meaningUrdu": "ہمیشہ کی زندگی"
+          },
+          {
+            "term": "سراغ",
+            "meaningUrdu": "پتہ یا نشان"
+          },
+          {
+            "term": "سوز",
+            "meaningUrdu": "تپش یا جذبہ"
+          }
+        ]
+      },
+      {
+        "verseIndex": 1,
+        "explanationUrdu": "یہاں انسان کی فضیلت کا ذکر ہے۔ شاعر کہتا ہے کہ کائنات میں انسان ہی وہ ہستی ہے جس کے لیے سب کچھ تخلیق کیا گیا، چاہے دنیا میں کتنی ہی ترقی یا وسعت کیوں نہ آ جائے۔",
+        "englishTranslation": "This is one truth, that man is the possessor of the purpose; despite a thousand kinds of progress and a thousand kinds of abundance!",
+        "difficultWords": [
+          {
+            "term": "آدم",
+            "meaningUrdu": "انسان"
+          },
+          {
+            "term": "صاحب مقصود",
+            "meaningUrdu": "مقصد رکھنے والا"
+          },
+          {
+            "term": "ہزار گونہ",
+            "meaningUrdu": "ہزار قسم کا"
+          },
+          {
+            "term": "فروغ",
+            "meaningUrdu": "ترقی"
+          },
+          {
+            "term": "فراغ",
+            "meaningUrdu": "وسعت یا آسودگی"
+          }
+        ]
+      },
+      {
+        "verseIndex": 2,
+        "explanationUrdu": "اقبال نصیحت کر رہے ہیں کہ انسان کو اپنی صحبت کا خیال رکھنا چاہیے۔ جس طرح کوے کی صحبت میں رہ کر شاہین اپنی فطری بلندی کھو دیتا ہے، اسی طرح بری صحبت انسان کی صلاحیتوں کو تباہ کر دیتی ہے۔",
+        "englishTranslation": "High-flying nature was not born in the crow; the company of the crow ruined the eagle's child.",
+        "difficultWords": [
+          {
+            "term": "زاغ",
+            "meaningUrdu": "کوا"
+          },
+          {
+            "term": "بلند پروازی",
+            "meaningUrdu": "اونچی اڑان"
+          },
+          {
+            "term": "شاہیں",
+            "meaningUrdu": "عقاب"
+          },
+          {
+            "term": "صحبت",
+            "meaningUrdu": "ساتھ"
+          }
+        ]
+      },
+      {
+        "verseIndex": 3,
+        "explanationUrdu": "شاعر اپنے بیٹے جاوید کو مخاطب کر کے کہتا ہے کہ موجودہ دور میں اخلاقی اقدار کمزور ہو گئی ہیں۔ وہ دعا کرتے ہیں کہ جاوید کی جوانی ان برائیوں سے پاک اور بے داغ رہے۔",
+        "englishTranslation": "Modesty no longer remains in the eye of the age; may God grant that your youth remains unblemished.",
+        "difficultWords": [
+          {
+            "term": "حیا",
+            "meaningUrdu": "شرم"
+          },
+          {
+            "term": "بے داغ",
+            "meaningUrdu": "پاک صاف"
+          }
+        ]
+      },
+      {
+        "verseIndex": 4,
+        "explanationUrdu": "اقبال اپنی شخصیت کے بارے میں بتاتے ہیں کہ وہ کسی ایک محدود نظریے یا خانقاہی نظام میں قید نہیں رہ سکے۔ ان کا مزاج زندہ دل، گہری سوچ رکھنے والا اور خوش باش ہے۔",
+        "englishTranslation": "Iqbal could not stay in any monastery; for he is witty, of pleasant thought, and of a cheerful mind.",
+        "difficultWords": [
+          {
+            "term": "خانقاہ",
+            "meaningUrdu": "صوفیوں کا مرکز"
+          },
+          {
+            "term": "ظریف",
+            "meaningUrdu": "حاضر جواب"
+          },
+          {
+            "term": "خوش اندیشہ",
+            "meaningUrdu": "اچھی سوچ رکھنے والا"
+          },
+          {
+            "term": "شگفتہ دماغ",
+            "meaningUrdu": "خوش مزاج"
+          }
+        ]
+      }
+    ],
+    "reflectionQuestion": "How does the poet's advice regarding 'company' (sohbat) apply to the modern digital age?",
+    "takeaway": "The poem emphasizes the importance of self-realization, maintaining high moral standards in a changing world, and the necessity of choosing one's influences carefully to preserve one's potential.",
+    "themes": [
+      "Khudi (Selfhood)",
+      "Parental Advice",
+      "Human Potential",
+      "Moral Integrity",
+      "Intellectual Independence"
+    ],
+    "historicalContext": {
+      "period": "Bal-e-Jibril (1935)",
+      "place": "Unknown",
+      "summaryUrdu": "یہ نظم علامہ اقبال کے مجموعہ کلام 'بالِ جبریل' کا حصہ ہے جو 1935 میں شائع ہوا۔ یہ نظم خاص طور پر ان کے بیٹے جاوید اقبال کے نام لکھی گئی ہے۔",
+      "summaryEnglish": "This poem is part of Allama Iqbal's collection 'Bal-e-Jibril', published in 1935. It is specifically addressed to his son, Javed Iqbal.",
+      "confidence": "likely",
+      "sourceNote": "The collection context is verified via Iqbal Academy Pakistan, but the specific date and place of composition for this individual poem are not explicitly stated in the metadata."
+    },
+    "editorialWarnings": [
+      "The interpretation of 'Khudi' is complex and varies among scholars; this draft provides a simplified educational overview.",
+      "The biographical reference in the final verse is a subjective self-description by the poet and should be treated as such.",
+      "The historical context is based on the collection publication date; specific composition details are not provided in the source."
+    ]
+  }
+}

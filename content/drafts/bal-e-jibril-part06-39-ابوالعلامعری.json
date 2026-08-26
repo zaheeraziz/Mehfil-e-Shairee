@@ -1,0 +1,226 @@
+{
+  "schemaVersion": 1,
+  "id": "bal-e-jibril-part06-39-ابوالعلامعری",
+  "status": "draft",
+  "generatedAt": "2026-08-26T13:38:33.126Z",
+  "generator": {
+    "provider": "google-gemini-ai-studio",
+    "model": "gemini-3.1-flash-lite"
+  },
+  "usage": {
+    "source": "generateContent.usageMetadata",
+    "inputTokens": 868,
+    "cachedInputTokens": 0,
+    "outputTokens": 1369,
+    "thinkingTokens": 0,
+    "totalTokens": 2237
+  },
+  "cost": {
+    "currency": "USD",
+    "tier": "paid-standard",
+    "inputUsd": 0.000217,
+    "uncachedInputUsd": 0.000217,
+    "cachedInputUsd": 0,
+    "outputUsd": 0.0020534999999999998,
+    "totalUsd": 0.0022705,
+    "rates": {
+      "inputPerMillionTokens": 0.25,
+      "cachedInputPerMillionTokens": 0.025,
+      "outputPerMillionTokens": 1.5,
+      "outputIncludesThinking": true
+    },
+    "pricingCheckedOn": "2026-06-25",
+    "pricingSourceUrl": "https://ai.google.dev/gemini-api/docs/pricing"
+  },
+  "source": {
+    "id": "bal-e-jibril-part06-39-ابوالعلامعری",
+    "title": "ابوالعلامعری",
+    "sourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part06/39.htm",
+    "legacySourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part06/39.htm",
+    "sequence": 157,
+    "section": {
+      "key": "part06",
+      "kind": "poem",
+      "collection": "بالِ جبریل · منظومات"
+    },
+    "collection": "بالِ جبریل · منظومات",
+    "sourceChecked": true,
+    "importStatus": "reviewed_against_iqbal_academy_html",
+    "reviewNotes": [
+      "Promoted from full-book Academy import for batch generation.",
+      "Generated explanation, translation, context, and word meanings still require editorial review before public use.",
+      "Odd number of imported lines (15); last line requires review.",
+      "Importer repair: Removed separator and lexical footnotes."
+    ],
+    "verses": [
+      {
+        "lines": [
+          "کہتے ہیں کبھی گوشت نہ کھاتا تھا معری",
+          "پھل پھول پہ کرتا تھا ہمیشہ گزر اوقات"
+        ]
+      },
+      {
+        "lines": [
+          "اک دوست نے بھونا ہوا تیتر اسے بھیجا",
+          "شاید کہ وہ شاطر اسی ترکیب سے ہو مات"
+        ]
+      },
+      {
+        "lines": [
+          "یہ خوان تر و تازہ معری نے جو دیکھا",
+          "کہنے لگا وہ صاحب غفران و لزومات"
+        ]
+      },
+      {
+        "lines": [
+          "اے مرغک بیچارہ! ذرا یہ تو بتا تو",
+          "تیرا وہ گنہ کیا تھا یہ ہے جس کی مکافات؟"
+        ]
+      },
+      {
+        "lines": [
+          "افسوس، صد افسوس کہ شاہیں نہ بنا تو",
+          "دیکھے نہ تری آنکھ نے فطرت کے اشارات"
+        ]
+      },
+      {
+        "lines": [
+          "تقدیر کے قاضی کا یہ فتوی ہے ازل سے",
+          "ہے جرم ضعیفی کی سزا مرگ مفاجات!"
+        ]
+      }
+    ],
+    "verification": {
+      "source": "Iqbal Academy Pakistan Unicode HTML",
+      "checkedOn": "2026-08-26",
+      "note": "Promoted from the full-book Academy import for batch generation."
+    }
+  },
+  "annotations": {
+    "verseAnnotations": [
+      {
+        "verseIndex": 0,
+        "explanationUrdu": "اس شعر میں شاعر ابوالعلا معری کی پرہیزگاری کا ذکر کر رہے ہیں کہ وہ گوشت خوری سے اجتناب کرتے تھے اور صرف نباتاتی غذا پر اکتفا کرتے تھے۔",
+        "englishTranslation": "They say Ma'arri never used to eat meat, he always spent his life on fruits and flowers.",
+        "difficultWords": [
+          {
+            "term": "گوشت",
+            "meaningUrdu": "لحم"
+          },
+          {
+            "term": "گزر اوقات",
+            "meaningUrdu": "زندگی بسر کرنا"
+          }
+        ]
+      },
+      {
+        "verseIndex": 1,
+        "explanationUrdu": "یہاں ایک دوست کی چالاکی کا ذکر ہے جس نے معری کو گوشت بھیجا تاکہ ان کی پرہیزگاری کو آزمایا جا سکے۔",
+        "englishTranslation": "A friend sent him a roasted partridge, perhaps that clever person would be defeated by this method.",
+        "difficultWords": [
+          {
+            "term": "تیتر",
+            "meaningUrdu": "ایک پرندہ"
+          },
+          {
+            "term": "شاطر",
+            "meaningUrdu": "چالاک"
+          },
+          {
+            "term": "مات",
+            "meaningUrdu": "شکست"
+          }
+        ]
+      },
+      {
+        "verseIndex": 2,
+        "explanationUrdu": "معری نے جب گوشت کا خوان دیکھا تو ان کی علمی حیثیت کا حوالہ دیا گیا ہے جو ان کی کتابوں کے ناموں سے ظاہر ہے۔",
+        "englishTranslation": "When Ma'arri saw this fresh tray, he, the author of Ghufran and Luzumat, began to speak.",
+        "difficultWords": [
+          {
+            "term": "خوان",
+            "meaningUrdu": "تھال"
+          },
+          {
+            "term": "صاحب غفران و لزومات",
+            "meaningUrdu": "کتابوں کے مصنف"
+          }
+        ]
+      },
+      {
+        "verseIndex": 3,
+        "explanationUrdu": "معری پرندے سے مخاطب ہو کر اس کے قتل کی وجہ پوچھ رہے ہیں، جو ان کی ہمدردی اور فلسفیانہ سوچ کی عکاسی کرتا ہے۔",
+        "englishTranslation": "O poor little bird! Just tell me this, what was your sin for which this is the retribution?",
+        "difficultWords": [
+          {
+            "term": "مرغک",
+            "meaningUrdu": "چھوٹا پرندہ"
+          },
+          {
+            "term": "مکافات",
+            "meaningUrdu": "بدلہ"
+          }
+        ]
+      },
+      {
+        "verseIndex": 4,
+        "explanationUrdu": "یہاں شاعر کمزوری پر تنقید کر رہے ہیں اور شاہین کی علامت کے ذریعے طاقت اور بصیرت کی اہمیت کو اجاگر کر رہے ہیں۔",
+        "englishTranslation": "Alas, a hundred times alas, that you did not become a falcon, your eyes did not see the signs of nature.",
+        "difficultWords": [
+          {
+            "term": "شاہیں",
+            "meaningUrdu": "باز"
+          },
+          {
+            "term": "فطرت",
+            "meaningUrdu": "قدرت"
+          }
+        ]
+      },
+      {
+        "verseIndex": 5,
+        "explanationUrdu": "یہ شعر اقبال کا مشہور فلسفہ ہے کہ کمزور ہونا ہی جرم ہے جس کی سزا اچانک موت ہے۔",
+        "englishTranslation": "This is the decree of the judge of destiny from eternity, the punishment for the crime of weakness is sudden death!",
+        "difficultWords": [
+          {
+            "term": "تقدیر",
+            "meaningUrdu": "قسمت"
+          },
+          {
+            "term": "قاضی",
+            "meaningUrdu": "فیصلہ کرنے والا"
+          },
+          {
+            "term": "ضعیفی",
+            "meaningUrdu": "کمزوری"
+          },
+          {
+            "term": "مرگ مفاجات",
+            "meaningUrdu": "اچانک موت"
+          }
+        ]
+      }
+    ],
+    "reflectionQuestion": "How does the poet bridge the gap between the historical anecdote of Ma'arri and the universal philosophical conclusion about weakness?",
+    "takeaway": "The poem transitions from a specific historical observation about vegetarianism to a broader critique of weakness, suggesting that in the struggle for existence, lack of strength is a fatal flaw.",
+    "themes": [
+      "Philosophy of Power",
+      "Historical Anecdote",
+      "Nature of Destiny",
+      "Critique of Weakness"
+    ],
+    "historicalContext": {
+      "period": "Unknown",
+      "place": "Unknown",
+      "summaryUrdu": "یہ نظم بالِ جبریل کے چھٹے حصے میں شامل ہے، جس کا تعلق اقبال کی شاعری کے مجموعی دور سے ہے۔",
+      "summaryEnglish": "This poem is included in the sixth part of Bal-e-Jibril, which belongs to the general period of Iqbal's poetry collection.",
+      "confidence": "likely",
+      "sourceNote": "The poem is part of the Bal-e-Jibril collection, but specific writing date and location are not provided in the source metadata."
+    },
+    "editorialWarnings": [
+      "The poem contains an odd number of lines (15) in the source, but only 12 lines (6 couplets) were provided for annotation.",
+      "The philosophical interpretation of the final couplet as a universal law is a common reading but remains an interpretation.",
+      "The connection between Ma'arri's vegetarianism and the final verdict on weakness is a thematic leap by the poet."
+    ]
+  }
+}

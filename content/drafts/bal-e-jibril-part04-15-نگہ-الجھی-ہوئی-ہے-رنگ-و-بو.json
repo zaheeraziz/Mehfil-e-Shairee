@@ -1,0 +1,147 @@
+{
+  "schemaVersion": 1,
+  "id": "bal-e-jibril-part04-15-نگہ-الجھی-ہوئی-ہے-رنگ-و-بو",
+  "status": "draft",
+  "generatedAt": "2026-08-26T12:56:06.951Z",
+  "generator": {
+    "provider": "google-gemini-ai-studio",
+    "model": "gemini-3.1-flash-lite"
+  },
+  "usage": {
+    "source": "generateContent.usageMetadata",
+    "inputTokens": 697,
+    "cachedInputTokens": 0,
+    "outputTokens": 826,
+    "thinkingTokens": 0,
+    "totalTokens": 1523
+  },
+  "cost": {
+    "currency": "USD",
+    "tier": "paid-standard",
+    "inputUsd": 0.00017425,
+    "uncachedInputUsd": 0.00017425,
+    "cachedInputUsd": 0,
+    "outputUsd": 0.001239,
+    "totalUsd": 0.00141325,
+    "rates": {
+      "inputPerMillionTokens": 0.25,
+      "cachedInputPerMillionTokens": 0.025,
+      "outputPerMillionTokens": 1.5,
+      "outputIncludesThinking": true
+    },
+    "pricingCheckedOn": "2026-06-25",
+    "pricingSourceUrl": "https://ai.google.dev/gemini-api/docs/pricing"
+  },
+  "source": {
+    "id": "bal-e-jibril-part04-15-نگہ-الجھی-ہوئی-ہے-رنگ-و-بو",
+    "title": "نگہ الجھی ہوئی ہے رنگ و بو میں",
+    "sourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part04/15.htm",
+    "legacySourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part04/15.htm",
+    "sequence": 91,
+    "section": {
+      "key": "part04",
+      "kind": "rubai",
+      "collection": "بالِ جبریل · رباعیات"
+    },
+    "collection": "بالِ جبریل · رباعیات",
+    "sourceChecked": true,
+    "importStatus": "reviewed_against_iqbal_academy_html",
+    "reviewNotes": [
+      "Promoted from full-book Academy import for batch generation.",
+      "Generated explanation, translation, context, and word meanings still require editorial review before public use."
+    ],
+    "verses": [
+      {
+        "lines": [
+          "نگہ الجھی ہوئی ہے رنگ و بو میں",
+          "خرد کھوئی گئی ہے چار سو میں"
+        ]
+      },
+      {
+        "lines": [
+          "نہ چھوڑ اے دل فغان صبح گاہی",
+          "اماں شاید ملے، اللہ ھو میں!"
+        ]
+      }
+    ],
+    "verification": {
+      "source": "Iqbal Academy Pakistan Unicode HTML",
+      "checkedOn": "2026-08-26",
+      "note": "Promoted from the full-book Academy import for batch generation."
+    }
+  },
+  "annotations": {
+    "verseAnnotations": [
+      {
+        "verseIndex": 0,
+        "explanationUrdu": "اس شعر میں شاعر انسانی توجہ کے بھٹکنے کی طرف اشارہ کر رہے ہیں۔ ایسا لگتا ہے کہ انسان ظاہری دنیا کی خوبصورتی اور مادی اشیاء میں اس قدر کھو گیا ہے کہ اس کی عقل اور بصیرت اپنی اصل سمت کھو بیٹھی ہے۔",
+        "englishTranslation": "The gaze is entangled in color and scent; the intellect has been lost in the four directions.",
+        "difficultWords": [
+          {
+            "term": "نگہ",
+            "meaningUrdu": "نظر"
+          },
+          {
+            "term": "الجھی ہوئی",
+            "meaningUrdu": "پھنسی ہوئی"
+          },
+          {
+            "term": "رنگ و بو",
+            "meaningUrdu": "ظاہری حسن و جمال"
+          },
+          {
+            "term": "خرد",
+            "meaningUrdu": "عقل"
+          },
+          {
+            "term": "چار سو",
+            "meaningUrdu": "چاروں طرف"
+          }
+        ]
+      },
+      {
+        "verseIndex": 1,
+        "explanationUrdu": "یہاں شاعر دل کو نصیحت کر رہے ہیں کہ صبح کے وقت کی آہ و زاری اور اللہ کی یاد کو ترک نہ کرے۔ یہ ممکن ہے کہ سکون اور پناہ صرف اللہ کے ذکر میں ہی مل سکے۔",
+        "englishTranslation": "Do not abandon, O heart, the lamentation of the early morning; perhaps refuge may be found in the remembrance of God!",
+        "difficultWords": [
+          {
+            "term": "فغان",
+            "meaningUrdu": "آہ و زاری"
+          },
+          {
+            "term": "صبح گاہی",
+            "meaningUrdu": "صبح کا وقت"
+          },
+          {
+            "term": "اماں",
+            "meaningUrdu": "پناہ"
+          },
+          {
+            "term": "اللہ ھو",
+            "meaningUrdu": "اللہ کا ذکر"
+          }
+        ]
+      }
+    ],
+    "reflectionQuestion": "How does the poet contrast the distraction of the material world with the potential peace found in spiritual remembrance?",
+    "takeaway": "The poem suggests that intellectual and sensory preoccupation with the physical world leads to confusion, while spiritual focus offers a path to inner refuge.",
+    "themes": [
+      "Spiritual Awakening",
+      "Materialism vs. Spirituality",
+      "Remembrance of God",
+      "The limitations of human intellect"
+    ],
+    "historicalContext": {
+      "period": "1935 (Publication of Bal-e-Jibril)",
+      "place": "Unknown",
+      "summaryUrdu": "یہ رباعی علامہ اقبال کی کتاب 'بالِ جبریل' کے چوتھے حصے میں شامل ہے۔ اس مجموعے کی اشاعت 1935 میں ہوئی۔",
+      "summaryEnglish": "This rubai is part of the fourth section of Allama Iqbal's collection 'Bal-e-Jibril', which was published in 1935.",
+      "confidence": "likely",
+      "sourceNote": "Context is derived from the collection-level metadata provided for Bal-e-Jibril."
+    },
+    "editorialWarnings": [
+      "The interpretation of 'Allah Hu' as a specific meditative practice is a common literary reading but remains an interpretation.",
+      "The poem-specific date and place of composition are not explicitly provided in the source metadata, so collection-level publication data is used as a proxy."
+    ]
+  }
+}

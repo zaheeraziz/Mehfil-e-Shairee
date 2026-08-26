@@ -1,0 +1,256 @@
+{
+  "schemaVersion": 1,
+  "id": "bal-e-jibril-part06-25-اذان",
+  "status": "draft",
+  "generatedAt": "2026-08-26T13:36:06.001Z",
+  "generator": {
+    "provider": "google-gemini-ai-studio",
+    "model": "gemini-3.1-flash-lite"
+  },
+  "usage": {
+    "source": "generateContent.usageMetadata",
+    "inputTokens": 863,
+    "cachedInputTokens": 0,
+    "outputTokens": 1601,
+    "thinkingTokens": 0,
+    "totalTokens": 2464
+  },
+  "cost": {
+    "currency": "USD",
+    "tier": "paid-standard",
+    "inputUsd": 0.00021575,
+    "uncachedInputUsd": 0.00021575,
+    "cachedInputUsd": 0,
+    "outputUsd": 0.0024015,
+    "totalUsd": 0.00261725,
+    "rates": {
+      "inputPerMillionTokens": 0.25,
+      "cachedInputPerMillionTokens": 0.025,
+      "outputPerMillionTokens": 1.5,
+      "outputIncludesThinking": true
+    },
+    "pricingCheckedOn": "2026-06-25",
+    "pricingSourceUrl": "https://ai.google.dev/gemini-api/docs/pricing"
+  },
+  "source": {
+    "id": "bal-e-jibril-part06-25-اذان",
+    "title": "اذان",
+    "sourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part06/25.htm",
+    "legacySourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part06/25.htm",
+    "sequence": 143,
+    "section": {
+      "key": "part06",
+      "kind": "poem",
+      "collection": "بالِ جبریل · منظومات"
+    },
+    "collection": "بالِ جبریل · منظومات",
+    "sourceChecked": true,
+    "importStatus": "reviewed_against_iqbal_academy_html",
+    "reviewNotes": [
+      "Promoted from full-book Academy import for batch generation.",
+      "Generated explanation, translation, context, and word meanings still require editorial review before public use."
+    ],
+    "verses": [
+      {
+        "lines": [
+          "اک رات ستاروں سے کہا نجم سحر نے",
+          "آدم کو بھی دیکھا ہے کسی نے کبھی بیدار؟"
+        ]
+      },
+      {
+        "lines": [
+          "کہنے لگا مریخ، ادا فہم ہے تقدیر",
+          "ہے نیند ہی اس چھوٹے سے فتنے کو سزاوار"
+        ]
+      },
+      {
+        "lines": [
+          "زہرہ نے کہا، اور کوئی بات نہیں کیا؟",
+          "اس کرمک شب کور سے کیا ہم کو سروکار!"
+        ]
+      },
+      {
+        "lines": [
+          "بولا مہ کامل کہ وہ کوکب ہے زمینی",
+          "تم شب کو نمودار ہو، وہ دن کو نمودار"
+        ]
+      },
+      {
+        "lines": [
+          "واقف ہو اگر لذت بیداری شب سے",
+          "اونچی ہے ثریا سے بھی یہ خاک پر اسرار"
+        ]
+      },
+      {
+        "lines": [
+          "آغوش میں اس کی وہ تجلی ہے کہ جس میں",
+          "کھو جائیں گے افلاک کے سب ثابت و سیار"
+        ]
+      },
+      {
+        "lines": [
+          "ناگاہ فضا بانگ اذاں سے ہوئی لبریز",
+          "وہ نعرہ کہ ہل جاتا ہے جس سے دل کہسار!"
+        ]
+      }
+    ],
+    "verification": {
+      "source": "Iqbal Academy Pakistan Unicode HTML",
+      "checkedOn": "2026-08-26",
+      "note": "Promoted from the full-book Academy import for batch generation."
+    }
+  },
+  "annotations": {
+    "verseAnnotations": [
+      {
+        "verseIndex": 0,
+        "explanationUrdu": "صبح کے ستارے نے دوسرے ستاروں سے سوال کیا کہ کیا انہوں نے کبھی انسان کو بیدار دیکھا ہے۔ یہ سوال انسان کی غفلت اور اس کی بیداری کی صلاحیت کے بارے میں ایک تجسس پیدا کرتا ہے۔",
+        "englishTranslation": "One night the morning star asked the stars, 'Has anyone ever seen man awake?'",
+        "difficultWords": [
+          {
+            "term": "نجم سحر",
+            "meaningUrdu": "صبح کا ستارہ"
+          },
+          {
+            "term": "بیدار",
+            "meaningUrdu": "جاگا ہوا"
+          }
+        ]
+      },
+      {
+        "verseIndex": 1,
+        "explanationUrdu": "مریخ کا جواب ہے کہ انسان کی تقدیر اسے بیدار رہنے نہیں دیتی اور اس کے لیے نیند ہی مناسب ہے۔ یہاں انسان کو ایک چھوٹا فتنہ کہا گیا ہے۔",
+        "englishTranslation": "Mars began to say, 'Fate is discerning; sleep is what this little troublemaker deserves.'",
+        "difficultWords": [
+          {
+            "term": "مریخ",
+            "meaningUrdu": "ایک سیارہ"
+          },
+          {
+            "term": "ادا فہم",
+            "meaningUrdu": "سمجھ بوجھ رکھنے والا"
+          },
+          {
+            "term": "سزاوار",
+            "meaningUrdu": "لائق"
+          }
+        ]
+      },
+      {
+        "verseIndex": 2,
+        "explanationUrdu": "زہرہ ستارے نے انسان کی اہمیت کو رد کرتے ہوئے اسے ایک معمولی کیڑے سے تشبیہ دی ہے جس سے ستاروں کا کوئی تعلق نہیں ہے۔",
+        "englishTranslation": "Venus said, 'Is there nothing else to talk about? What concern have we with this night-blind worm!'",
+        "difficultWords": [
+          {
+            "term": "زہرہ",
+            "meaningUrdu": "ایک سیارہ"
+          },
+          {
+            "term": "کرمک شب کور",
+            "meaningUrdu": "رات کا اندھا کیڑا"
+          },
+          {
+            "term": "سروکار",
+            "meaningUrdu": "تعلق"
+          }
+        ]
+      },
+      {
+        "verseIndex": 3,
+        "explanationUrdu": "چاند نے انسان کا دفاع کرتے ہوئے کہا کہ وہ زمین کا ستارہ ہے جو دن میں اپنی صلاحیتیں ظاہر کرتا ہے جبکہ باقی ستارے رات کو نمودار ہوتے ہیں۔",
+        "englishTranslation": "The full moon spoke, 'He is an earthly star; you appear at night, he appears by day.'",
+        "difficultWords": [
+          {
+            "term": "مہ کامل",
+            "meaningUrdu": "پورا چاند"
+          },
+          {
+            "term": "کوکب",
+            "meaningUrdu": "ستارہ"
+          },
+          {
+            "term": "نمودار",
+            "meaningUrdu": "ظاہر ہونے والا"
+          }
+        ]
+      },
+      {
+        "verseIndex": 4,
+        "explanationUrdu": "چاند مزید کہتا ہے کہ اگر انسان شب بیداری کی لذت سے واقف ہو جائے تو یہ مٹی کا بنا ہوا انسان ثریا جیسے بلند ستاروں سے بھی اونچا مقام پا سکتا ہے۔",
+        "englishTranslation": "If you are aware of the pleasure of night-vigil, this mysterious dust is higher even than the Pleiades.",
+        "difficultWords": [
+          {
+            "term": "لذت بیداری شب",
+            "meaningUrdu": "رات کو جاگنے کا مزہ"
+          },
+          {
+            "term": "ثریا",
+            "meaningUrdu": "ستاروں کا ایک جھرمٹ"
+          },
+          {
+            "term": "خاک",
+            "meaningUrdu": "مٹی"
+          }
+        ]
+      },
+      {
+        "verseIndex": 5,
+        "explanationUrdu": "انسان کے اندر ایک ایسی روحانی تجلی پوشیدہ ہے جس کے سامنے آسمانی ستارے اور سیارے اپنی اہمیت کھو دیتے ہیں۔",
+        "englishTranslation": "In his embrace is such a radiance that all the fixed stars and planets of the heavens would be lost.",
+        "difficultWords": [
+          {
+            "term": "آغوش",
+            "meaningUrdu": "گود"
+          },
+          {
+            "term": "تجلی",
+            "meaningUrdu": "روشنی"
+          },
+          {
+            "term": "افلاک",
+            "meaningUrdu": "آسمان"
+          }
+        ]
+      },
+      {
+        "verseIndex": 6,
+        "explanationUrdu": "اچانک اذان کی آواز گونجتی ہے جو اس بات کی دلیل ہے کہ انسان بیدار ہے اور اس کی پکار پہاڑوں کو بھی ہلا دینے کی طاقت رکھتی ہے۔",
+        "englishTranslation": "Suddenly the atmosphere was filled with the call to prayer, that cry which makes the heart of the mountains tremble!",
+        "difficultWords": [
+          {
+            "term": "ناگاہ",
+            "meaningUrdu": "اچانک"
+          },
+          {
+            "term": "بانگ اذاں",
+            "meaningUrdu": "اذان کی آواز"
+          },
+          {
+            "term": "کہسار",
+            "meaningUrdu": "پہاڑ"
+          }
+        ]
+      }
+    ],
+    "reflectionQuestion": "How does the poet use the dialogue between celestial bodies to elevate the status of humanity?",
+    "takeaway": "The poem suggests that human potential, particularly through spiritual awakening and devotion, transcends the physical limitations of the material world.",
+    "themes": [
+      "Human potential",
+      "Spiritual awakening",
+      "Celestial dialogue",
+      "The power of faith"
+    ],
+    "historicalContext": {
+      "period": "Unknown",
+      "place": "Unknown",
+      "summaryUrdu": "یہ نظم علامہ اقبال کی کتاب 'بالِ جبریل' میں شامل ہے۔ کتاب کی سطح پر یہ مجموعہ اقبال کے دورِ پختگی کی عکاسی کرتا ہے۔",
+      "summaryEnglish": "This poem is included in Allama Iqbal's collection 'Bal-e-Jibril'. At the collection level, this work reflects Iqbal's mature period of thought.",
+      "confidence": "likely",
+      "sourceNote": "Context is derived from the collection-level metadata provided for Bal-e-Jibril."
+    },
+    "editorialWarnings": [
+      "The interpretation of 'humanity' as a metaphor for the 'perfect man' (Insan-e-Kamil) is a common scholarly reading but is not explicitly stated in the text.",
+      "The specific timing or location of the poem's composition is not provided in the source metadata."
+    ]
+  }
+}

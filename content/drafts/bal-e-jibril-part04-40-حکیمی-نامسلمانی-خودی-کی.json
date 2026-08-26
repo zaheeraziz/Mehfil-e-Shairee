@@ -1,0 +1,147 @@
+{
+  "schemaVersion": 1,
+  "id": "bal-e-jibril-part04-40-حکیمی-نامسلمانی-خودی-کی",
+  "status": "draft",
+  "generatedAt": "2026-08-26T13:06:14.570Z",
+  "generator": {
+    "provider": "google-gemini-ai-studio",
+    "model": "gemini-3.1-flash-lite"
+  },
+  "usage": {
+    "source": "generateContent.usageMetadata",
+    "inputTokens": 695,
+    "cachedInputTokens": 0,
+    "outputTokens": 885,
+    "thinkingTokens": 0,
+    "totalTokens": 1580
+  },
+  "cost": {
+    "currency": "USD",
+    "tier": "paid-standard",
+    "inputUsd": 0.00017375,
+    "uncachedInputUsd": 0.00017375,
+    "cachedInputUsd": 0,
+    "outputUsd": 0.0013275000000000001,
+    "totalUsd": 0.0015012500000000002,
+    "rates": {
+      "inputPerMillionTokens": 0.25,
+      "cachedInputPerMillionTokens": 0.025,
+      "outputPerMillionTokens": 1.5,
+      "outputIncludesThinking": true
+    },
+    "pricingCheckedOn": "2026-06-25",
+    "pricingSourceUrl": "https://ai.google.dev/gemini-api/docs/pricing"
+  },
+  "source": {
+    "id": "bal-e-jibril-part04-40-حکیمی-نامسلمانی-خودی-کی",
+    "title": "حکیمی، نامسلمانی خودی کی",
+    "sourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part04/40.htm",
+    "legacySourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part04/40.htm",
+    "sequence": 116,
+    "section": {
+      "key": "part04",
+      "kind": "rubai",
+      "collection": "بالِ جبریل · رباعیات"
+    },
+    "collection": "بالِ جبریل · رباعیات",
+    "sourceChecked": true,
+    "importStatus": "reviewed_against_iqbal_academy_html",
+    "reviewNotes": [
+      "Promoted from full-book Academy import for batch generation.",
+      "Generated explanation, translation, context, and word meanings still require editorial review before public use."
+    ],
+    "verses": [
+      {
+        "lines": [
+          "حکیمی، نامسلمانی خودی کی",
+          "کلیمی، رمز پنہانی خودی کی"
+        ]
+      },
+      {
+        "lines": [
+          "تجھے گر فقر و شاہی کا بتا دوں",
+          "غریبی میں نگہبانی خودی کی!"
+        ]
+      }
+    ],
+    "verification": {
+      "source": "Iqbal Academy Pakistan Unicode HTML",
+      "checkedOn": "2026-08-26",
+      "note": "Promoted from the full-book Academy import for batch generation."
+    }
+  },
+  "annotations": {
+    "verseAnnotations": [
+      {
+        "verseIndex": 0,
+        "explanationUrdu": "اس شعر میں شاعر خودی کے دو پہلوؤں کی طرف اشارہ کر رہے ہیں۔ حکیمی کو نامسلمانی اور کلیمی کو خودی کا پوشیدہ راز قرار دیا گیا ہے، جس سے مراد یہ ہو سکتی ہے کہ خودی کی حقیقت کو سمجھنے کے لیے ظاہری علم کے بجائے باطنی بصیرت کی ضرورت ہے۔",
+        "englishTranslation": "Wisdom is the un-Muslimness of the self, Moses-like speech is the hidden secret of the self.",
+        "difficultWords": [
+          {
+            "term": "حکیمی",
+            "meaningUrdu": "دانائی، فلسفہ"
+          },
+          {
+            "term": "نامسلمانی",
+            "meaningUrdu": "غیر اسلامی، ظاہری عقل پرستی"
+          },
+          {
+            "term": "کلیمی",
+            "meaningUrdu": "حضرت موسیٰ علیہ السلام جیسی صفت، کلامِ الٰہی کا شرف"
+          },
+          {
+            "term": "رمز",
+            "meaningUrdu": "راز، بھید"
+          },
+          {
+            "term": "پنہانی",
+            "meaningUrdu": "چھپا ہوا"
+          }
+        ]
+      },
+      {
+        "verseIndex": 1,
+        "explanationUrdu": "شاعر یہاں فقر اور شاہی کے درمیان تعلق کو خودی کی حفاظت سے جوڑ رہے ہیں۔ یہ خیال پیش کیا گیا ہے کہ انسان چاہے غریب ہو یا امیر، خودی کی نگہبانی ہی اصل جوہر ہے۔",
+        "englishTranslation": "If I were to tell you the secret of poverty and kingship, it is the guarding of the self in poverty!",
+        "difficultWords": [
+          {
+            "term": "فقر",
+            "meaningUrdu": "درویشی، بے نیازی"
+          },
+          {
+            "term": "شاہی",
+            "meaningUrdu": "بادشاہت، اقتدار"
+          },
+          {
+            "term": "غریبی",
+            "meaningUrdu": "تنگ دستی، مفلسی"
+          },
+          {
+            "term": "نگہبانی",
+            "meaningUrdu": "حفاظت، پاسداری"
+          }
+        ]
+      }
+    ],
+    "reflectionQuestion": "How does the poet distinguish between intellectual wisdom and the spiritual essence of the self?",
+    "takeaway": "The poem suggests that the true strength of the self lies in its preservation, regardless of one's material status of poverty or power.",
+    "themes": [
+      "Khudi (Selfhood)",
+      "Faqr (Spiritual Poverty)",
+      "Wisdom vs. Intuition"
+    ],
+    "historicalContext": {
+      "period": "Bal-e-Jibril (1935)",
+      "place": "Unknown",
+      "summaryUrdu": "یہ رباعی علامہ اقبال کی کتاب 'بالِ جبریل' کے چوتھے حصے میں شامل ہے۔ اس مجموعے کی اشاعت 1935 میں ہوئی۔",
+      "summaryEnglish": "This rubai is included in the fourth part of Allama Iqbal's collection 'Bal-e-Jibril', which was published in 1935.",
+      "confidence": "likely",
+      "sourceNote": "Context is derived from the collection-level publication data of Bal-e-Jibril."
+    },
+    "editorialWarnings": [
+      "The interpretation of 'Namusalmani' as 'apparent rationalism' is a subjective reading and may vary among scholars.",
+      "The connection between 'Kalimi' and the secret of the self is metaphorical and requires further theological study.",
+      "The poem-specific writing date and location are not explicitly provided in the source metadata."
+    ]
+  }
+}

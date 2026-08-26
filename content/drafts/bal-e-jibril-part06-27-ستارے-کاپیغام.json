@@ -1,0 +1,128 @@
+{
+  "schemaVersion": 1,
+  "id": "bal-e-jibril-part06-27-ستارے-کاپیغام",
+  "status": "draft",
+  "generatedAt": "2026-08-26T13:36:26.793Z",
+  "generator": {
+    "provider": "google-gemini-ai-studio",
+    "model": "gemini-3.1-flash-lite"
+  },
+  "usage": {
+    "source": "generateContent.usageMetadata",
+    "inputTokens": 724,
+    "cachedInputTokens": 0,
+    "outputTokens": 726,
+    "thinkingTokens": 0,
+    "totalTokens": 1450
+  },
+  "cost": {
+    "currency": "USD",
+    "tier": "paid-standard",
+    "inputUsd": 0.000181,
+    "uncachedInputUsd": 0.000181,
+    "cachedInputUsd": 0,
+    "outputUsd": 0.001089,
+    "totalUsd": 0.0012699999999999999,
+    "rates": {
+      "inputPerMillionTokens": 0.25,
+      "cachedInputPerMillionTokens": 0.025,
+      "outputPerMillionTokens": 1.5,
+      "outputIncludesThinking": true
+    },
+    "pricingCheckedOn": "2026-06-25",
+    "pricingSourceUrl": "https://ai.google.dev/gemini-api/docs/pricing"
+  },
+  "source": {
+    "id": "bal-e-jibril-part06-27-ستارے-کاپیغام",
+    "title": "ستارے کاپیغام",
+    "sourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part06/27.htm",
+    "legacySourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part06/27.htm",
+    "sequence": 145,
+    "section": {
+      "key": "part06",
+      "kind": "poem",
+      "collection": "بالِ جبریل · منظومات"
+    },
+    "collection": "بالِ جبریل · منظومات",
+    "sourceChecked": true,
+    "importStatus": "reviewed_against_iqbal_academy_html",
+    "reviewNotes": [
+      "Promoted from full-book Academy import for batch generation.",
+      "Generated explanation, translation, context, and word meanings still require editorial review before public use."
+    ],
+    "verses": [
+      {
+        "lines": [
+          "مجھے ڈرا نہیں سکتی فضا کی تاریکی",
+          "مری سرشت میں ہے پاکی و درخشانی"
+        ]
+      },
+      {
+        "lines": [
+          "تو اے مسافر شب! خود چراغ بن اپنا",
+          "کر اپنی رات کو داغ جگر سے نورانی"
+        ]
+      }
+    ],
+    "verification": {
+      "source": "Iqbal Academy Pakistan Unicode HTML",
+      "checkedOn": "2026-08-26",
+      "note": "Promoted from the full-book Academy import for batch generation."
+    }
+  },
+  "annotations": {
+    "verseAnnotations": [
+      {
+        "verseIndex": 0,
+        "explanationUrdu": "اس شعر میں ستارہ اپنی فطرت کا ذکر کر رہا ہے۔ ستارے کا کہنا ہے کہ اسے آسمان کے اندھیرے سے خوف نہیں آتا کیونکہ اس کی اصل ساخت اور فطرت میں ہی روشنی اور پاکیزگی شامل ہے۔",
+        "englishTranslation": "The darkness of the atmosphere cannot frighten me; purity and radiance are in my nature.",
+        "difficultWords": [
+          {
+            "term": "سرشت",
+            "meaningUrdu": "فطرت، خمیر"
+          },
+          {
+            "term": "درخشانی",
+            "meaningUrdu": "چمک، روشنی"
+          }
+        ]
+      },
+      {
+        "verseIndex": 1,
+        "explanationUrdu": "یہاں ستارہ انسان کو مخاطب کر رہا ہے۔ انسان کو مشورہ دیا جا رہا ہے کہ وہ دوسروں کی مدد کا انتظار کرنے کے بجائے خود اپنی ہمت اور اپنے دل کے درد (محبت یا تڑپ) سے اپنی زندگی کی تاریکیوں کو روشن کرے۔",
+        "englishTranslation": "So, O traveler of the night! Become your own lamp; illuminate your night with the mark of your heart.",
+        "difficultWords": [
+          {
+            "term": "مسافر شب",
+            "meaningUrdu": "رات کا مسافر"
+          },
+          {
+            "term": "داغ جگر",
+            "meaningUrdu": "دل کا زخم، تڑپ"
+          }
+        ]
+      }
+    ],
+    "reflectionQuestion": "How does the metaphor of becoming one's own lamp change the way we perceive personal challenges?",
+    "takeaway": "The poem suggests that inner strength and self-reliance are the primary tools for overcoming external darkness or adversity.",
+    "themes": [
+      "Self-reliance",
+      "Inner light",
+      "Resilience",
+      "Nature of the soul"
+    ],
+    "historicalContext": {
+      "period": "Bal-e-Jibril (1935)",
+      "place": "Unknown",
+      "summaryUrdu": "یہ نظم علامہ اقبال کے مجموعہ کلام 'بالِ جبریل' کا حصہ ہے۔ اس مجموعے کی اشاعت 1935 میں ہوئی۔ نظم کے مخصوص مقامِ تحریر کے بارے میں کوئی حتمی معلومات دستیاب نہیں ہیں۔",
+      "summaryEnglish": "This poem is part of Allama Iqbal's collection 'Bal-e-Jibril', published in 1935. There is no specific information available regarding the exact place of composition for this poem.",
+      "confidence": "likely",
+      "sourceNote": "Context is derived from the publication history of the collection Bal-e-Jibril as provided by the Iqbal Academy."
+    },
+    "editorialWarnings": [
+      "The interpretation of 'dagh-e-jigar' as 'inner passion' is a common literary reading but remains subjective.",
+      "The poem is presented as a dialogue, but the identity of the 'traveler' is an interpretive assumption.",
+      "Historical context is based on the collection's publication date, not the specific date of the poem's composition."
+    ]
+  }
+}

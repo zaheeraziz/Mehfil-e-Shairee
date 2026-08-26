@@ -1,0 +1,252 @@
+{
+  "schemaVersion": 1,
+  "id": "bal-e-jibril-part06-14-دین-وسیاست",
+  "status": "draft",
+  "generatedAt": "2026-08-26T13:15:01.470Z",
+  "generator": {
+    "provider": "google-gemini-ai-studio",
+    "model": "gemini-3.1-flash-lite"
+  },
+  "usage": {
+    "source": "generateContent.usageMetadata",
+    "inputTokens": 796,
+    "cachedInputTokens": 0,
+    "outputTokens": 1475,
+    "thinkingTokens": 0,
+    "totalTokens": 2271
+  },
+  "cost": {
+    "currency": "USD",
+    "tier": "paid-standard",
+    "inputUsd": 0.000199,
+    "uncachedInputUsd": 0.000199,
+    "cachedInputUsd": 0,
+    "outputUsd": 0.0022125,
+    "totalUsd": 0.0024115,
+    "rates": {
+      "inputPerMillionTokens": 0.25,
+      "cachedInputPerMillionTokens": 0.025,
+      "outputPerMillionTokens": 1.5,
+      "outputIncludesThinking": true
+    },
+    "pricingCheckedOn": "2026-06-25",
+    "pricingSourceUrl": "https://ai.google.dev/gemini-api/docs/pricing"
+  },
+  "source": {
+    "id": "bal-e-jibril-part06-14-دین-وسیاست",
+    "title": "دین وسیاست",
+    "sourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part06/14.htm",
+    "legacySourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part06/14.htm",
+    "sequence": 132,
+    "section": {
+      "key": "part06",
+      "kind": "poem",
+      "collection": "بالِ جبریل · منظومات"
+    },
+    "collection": "بالِ جبریل · منظومات",
+    "sourceChecked": true,
+    "importStatus": "reviewed_against_iqbal_academy_html",
+    "reviewNotes": [
+      "Promoted from full-book Academy import for batch generation.",
+      "Generated explanation, translation, context, and word meanings still require editorial review before public use."
+    ],
+    "verses": [
+      {
+        "lines": [
+          "کلیسا کی بنیاد رہبانیت تھی",
+          "سماتی کہاں اس فقیری میں میری"
+        ]
+      },
+      {
+        "lines": [
+          "خصومت تھی سلطانی و راہبی میں",
+          "کہ وہ سربلندی ہے یہ سربزیری"
+        ]
+      },
+      {
+        "lines": [
+          "سیاست نے مذہب سے پیچھا چھٹرایا",
+          "چلی کچھ نہ پیر کلیسا کی پیری"
+        ]
+      },
+      {
+        "lines": [
+          "ہوئی دین و دولت میں جس دم جدائی",
+          "ہوس کی امیری، ہوس کی وزیری"
+        ]
+      },
+      {
+        "lines": [
+          "دوئی ملک و دیں کے لیے نامرادی",
+          "دوئی چشم تہذیب کی نابصیری"
+        ]
+      },
+      {
+        "lines": [
+          "یہ اعجاز ہے ایک صحرا نشیں کا",
+          "بشیری ہے آئینہ دار نذیری!"
+        ]
+      },
+      {
+        "lines": [
+          "اسی میں حفاظت ہے انسانیت کی",
+          "کہ ہوں ایک جنےدی و اردشیری"
+        ]
+      }
+    ],
+    "verification": {
+      "source": "Iqbal Academy Pakistan Unicode HTML",
+      "checkedOn": "2026-08-26",
+      "note": "Promoted from the full-book Academy import for batch generation."
+    }
+  },
+  "annotations": {
+    "verseAnnotations": [
+      {
+        "verseIndex": 0,
+        "explanationUrdu": "اس شعر میں اقبال کلیسا کی بنیاد کو رہبانیت پر مبنی قرار دیتے ہیں اور کہتے ہیں کہ اسلام کی فقیری اس رہبانیت سے مختلف ہے۔",
+        "englishTranslation": "The foundation of the Church was monasticism; how could my kind of asceticism fit into that?",
+        "difficultWords": [
+          {
+            "term": "کلیسا",
+            "meaningUrdu": "چرچ"
+          },
+          {
+            "term": "رہبانیت",
+            "meaningUrdu": "ترکِ دنیا"
+          },
+          {
+            "term": "فقیری",
+            "meaningUrdu": "درویشی"
+          }
+        ]
+      },
+      {
+        "verseIndex": 1,
+        "explanationUrdu": "شاعر کے نزدیک سلطانی (حکمرانی) اور راہبی (رہبانیت) میں تضاد ہے، کیونکہ ایک بلندی کا متقاضی ہے اور دوسرا عاجزی کا۔",
+        "englishTranslation": "There was hostility between kingship and monasticism, for one is about high status and the other about submission.",
+        "difficultWords": [
+          {
+            "term": "خصومت",
+            "meaningUrdu": "دشمنی"
+          },
+          {
+            "term": "سلطانی",
+            "meaningUrdu": "بادشاہت"
+          },
+          {
+            "term": "سربزیری",
+            "meaningUrdu": "سر جھکانا"
+          }
+        ]
+      },
+      {
+        "verseIndex": 2,
+        "explanationUrdu": "یہاں سیاست اور مذہب کی علیحدگی کا ذکر ہے، جس کے بعد مذہبی پیشواؤں کا اثر و رسوخ ختم ہو گیا۔",
+        "englishTranslation": "Politics freed itself from religion; the spiritual authority of the Church leader no longer prevailed.",
+        "difficultWords": [
+          {
+            "term": "سیاست",
+            "meaningUrdu": "حکومتی امور"
+          },
+          {
+            "term": "پیر کلیسا",
+            "meaningUrdu": "چرچ کا پیشوا"
+          }
+        ]
+      },
+      {
+        "verseIndex": 3,
+        "explanationUrdu": "دین اور دنیا کی علیحدگی کے نتائج پر تبصرہ ہے کہ اس سے ہوس پرستی کو فروغ ملا۔",
+        "englishTranslation": "The moment religion and state were separated, leadership and ministry became driven by greed.",
+        "difficultWords": [
+          {
+            "term": "دین و دولت",
+            "meaningUrdu": "مذہب اور حکومت"
+          },
+          {
+            "term": "ہوس",
+            "meaningUrdu": "لالچ"
+          }
+        ]
+      },
+      {
+        "verseIndex": 4,
+        "explanationUrdu": "شاعر کے مطابق ملک (سیاست) اور دین کی دوری انسانی تہذیب کے لیے نقصان دہ ہے۔",
+        "englishTranslation": "The duality of state and religion is a failure; this duality is the blindness of the eye of civilization.",
+        "difficultWords": [
+          {
+            "term": "دوئی",
+            "meaningUrdu": "جدائی"
+          },
+          {
+            "term": "نامرادی",
+            "meaningUrdu": "ناکامی"
+          },
+          {
+            "term": "نابصیری",
+            "meaningUrdu": "بصیرت کی کمی"
+          }
+        ]
+      },
+      {
+        "verseIndex": 5,
+        "explanationUrdu": "یہاں ایک صحرا نشیں (حضرت محمد ﷺ) کے پیغام کی تاثیر کا ذکر ہے جو بشارت اور تنبیہ دونوں پر مشتمل ہے۔",
+        "englishTranslation": "This is the miracle of a desert-dweller; the bearer of good news is the mirror of the warner.",
+        "difficultWords": [
+          {
+            "term": "اعجاز",
+            "meaningUrdu": "معجزہ"
+          },
+          {
+            "term": "بشیری",
+            "meaningUrdu": "خوشخبری سنانا"
+          },
+          {
+            "term": "نذیری",
+            "meaningUrdu": "ڈرانا"
+          }
+        ]
+      },
+      {
+        "verseIndex": 6,
+        "explanationUrdu": "انسانیت کی حفاظت کے لیے دین اور سیاست کے امتزاج کی ضرورت پر زور دیا گیا ہے۔",
+        "englishTranslation": "In this lies the protection of humanity, that the rule of Jamshed and Ardashir be one.",
+        "difficultWords": [
+          {
+            "term": "حفاظت",
+            "meaningUrdu": "تحفظ"
+          },
+          {
+            "term": "جنےدی",
+            "meaningUrdu": "جمشید کا دور"
+          },
+          {
+            "term": "اردشیری",
+            "meaningUrdu": "اردشیر کا دور"
+          }
+        ]
+      }
+    ],
+    "reflectionQuestion": "How does the poet define the relationship between political power and spiritual guidance in this poem?",
+    "takeaway": "The poem argues that the separation of religion and state leads to moral decay and that true human welfare requires their integration.",
+    "themes": [
+      "Religion and Politics",
+      "Secularism",
+      "Humanity",
+      "Leadership"
+    ],
+    "historicalContext": {
+      "period": "Unknown",
+      "place": "Unknown",
+      "summaryUrdu": "یہ نظم بالِ جبریل کے چھٹے حصے میں شامل ہے۔ اس کے لکھنے کے مقام اور وقت کے بارے میں کوئی حتمی معلومات فراہم نہیں کی گئیں۔",
+      "summaryEnglish": "This poem is part of the collection Bal-e-Jibril. No specific information regarding the time or place of composition is provided in the source metadata.",
+      "confidence": "unknown",
+      "sourceNote": "Metadata only confirms inclusion in Bal-e-Jibril."
+    },
+    "editorialWarnings": [
+      "The interpretation of 'Jenedi' and 'Ardashiri' as symbols of historical governance requires further academic verification.",
+      "The poem's specific historical context is not provided in the source metadata; therefore, the historical context section remains generic."
+    ]
+  }
+}

@@ -1,0 +1,142 @@
+{
+  "schemaVersion": 1,
+  "id": "bal-e-jibril-part05-01-قطعہ-اقبال-نے-کل-اہل-خیاباں-کو",
+  "status": "draft",
+  "generatedAt": "2026-08-26T13:06:23.136Z",
+  "generator": {
+    "provider": "google-gemini-ai-studio",
+    "model": "gemini-3.1-flash-lite"
+  },
+  "usage": {
+    "source": "generateContent.usageMetadata",
+    "inputTokens": 705,
+    "cachedInputTokens": 0,
+    "outputTokens": 823,
+    "thinkingTokens": 0,
+    "totalTokens": 1528
+  },
+  "cost": {
+    "currency": "USD",
+    "tier": "paid-standard",
+    "inputUsd": 0.00017625,
+    "uncachedInputUsd": 0.00017625,
+    "cachedInputUsd": 0,
+    "outputUsd": 0.0012345,
+    "totalUsd": 0.00141075,
+    "rates": {
+      "inputPerMillionTokens": 0.25,
+      "cachedInputPerMillionTokens": 0.025,
+      "outputPerMillionTokens": 1.5,
+      "outputIncludesThinking": true
+    },
+    "pricingCheckedOn": "2026-06-25",
+    "pricingSourceUrl": "https://ai.google.dev/gemini-api/docs/pricing"
+  },
+  "source": {
+    "id": "bal-e-jibril-part05-01-قطعہ-اقبال-نے-کل-اہل-خیاباں-کو",
+    "title": "قطعہ اقبال نے کل اہل خیاباں کو سنایا",
+    "sourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part05/01.htm",
+    "legacySourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part05/01.htm",
+    "sequence": 118,
+    "section": {
+      "key": "part05",
+      "kind": "qita",
+      "collection": "بالِ جبریل · قطعہ"
+    },
+    "collection": "بالِ جبریل · قطعہ",
+    "sourceChecked": true,
+    "importStatus": "reviewed_against_iqbal_academy_html",
+    "reviewNotes": [
+      "Promoted from full-book Academy import for batch generation.",
+      "Generated explanation, translation, context, and word meanings still require editorial review before public use."
+    ],
+    "verses": [
+      {
+        "lines": [
+          "اقبال نے کل اہل خیاباں کو سنایا",
+          "یہ شعر نشاط آور و پر سوز طرب ناک"
+        ]
+      },
+      {
+        "lines": [
+          "میں صورت گل دست صبا کا نہیں محتاج",
+          "کرتا ہے مرا جوش جنوں میری قبا چاک"
+        ]
+      }
+    ],
+    "verification": {
+      "source": "Iqbal Academy Pakistan Unicode HTML",
+      "checkedOn": "2026-08-26",
+      "note": "Promoted from the full-book Academy import for batch generation."
+    }
+  },
+  "annotations": {
+    "verseAnnotations": [
+      {
+        "verseIndex": 0,
+        "explanationUrdu": "اس شعر میں شاعر نے اپنے کلام کی کیفیت کا ذکر کیا ہے۔ اقبال نے کل اہل خیاباں (باغ میں سیر کرنے والوں) کو ایک ایسا شعر سنایا جو خوشی اور سوز و گداز کا ایک ملا جلا اثر رکھتا تھا۔",
+        "englishTranslation": "Yesterday, Iqbal recited to the people of the garden, a verse that was joy-inducing, full of pathos, and spirited.",
+        "difficultWords": [
+          {
+            "term": "اہل خیاباں",
+            "meaningUrdu": "باغ میں سیر کرنے والے لوگ"
+          },
+          {
+            "term": "نشاط آور",
+            "meaningUrdu": "خوشی پیدا کرنے والا"
+          },
+          {
+            "term": "پر سوز",
+            "meaningUrdu": "درد یا جذبے سے بھرا ہوا"
+          },
+          {
+            "term": "طرب ناک",
+            "meaningUrdu": "خوشی سے معمور"
+          }
+        ]
+      },
+      {
+        "verseIndex": 1,
+        "explanationUrdu": "شاعر یہاں اپنی خودی اور جذبے کی شدت کو بیان کر رہے ہیں۔ وہ کہتے ہیں کہ میں کسی بیرونی سہارے کا محتاج نہیں ہوں، بلکہ میرے اندر کا جوشِ جنون ہی میری قبا (لباس) کو چاک کر دیتا ہے، یعنی میری کیفیت خود بخود ظاہر ہو جاتی ہے۔",
+        "englishTranslation": "I am not like a flower, dependent on the morning breeze; my own intensity of passion tears my garment apart.",
+        "difficultWords": [
+          {
+            "term": "صورت گل",
+            "meaningUrdu": "پھول کی طرح"
+          },
+          {
+            "term": "دست صبا",
+            "meaningUrdu": "صبح کی ہوا کا ہاتھ"
+          },
+          {
+            "term": "جوش جنوں",
+            "meaningUrdu": "دیوانگی کی شدت"
+          },
+          {
+            "term": "قبا چاک",
+            "meaningUrdu": "لباس پھٹا ہوا"
+          }
+        ]
+      }
+    ],
+    "reflectionQuestion": "How does the poet contrast the external influence of the 'morning breeze' with the internal 'intensity of passion'?",
+    "takeaway": "The poem emphasizes self-reliance and the power of internal passion over external circumstances.",
+    "themes": [
+      "Self-reliance",
+      "Passion",
+      "Poetic expression"
+    ],
+    "historicalContext": {
+      "period": "Bal-e-Jibril (1935)",
+      "place": "Unknown",
+      "summaryUrdu": "یہ قطعہ اقبال کی کتاب 'بالِ جبریل' کے پانچویں حصے میں شامل ہے۔ اس کے لکھنے کے مقام کے بارے میں کوئی حتمی معلومات دستیاب نہیں ہیں۔",
+      "summaryEnglish": "This qita is included in the fifth part of Iqbal's collection 'Bal-e-Jibril'. No specific information regarding the place of composition is available.",
+      "confidence": "likely",
+      "sourceNote": "Context derived from the publication collection 'Bal-e-Jibril'."
+    },
+    "editorialWarnings": [
+      "The term 'اہل خیاباں' is interpreted as garden-goers, but could potentially carry metaphorical weight regarding a specific social group which is not explicitly defined in the text.",
+      "The interpretation of 'قبا چاک' as a manifestation of internal state is a common literary reading but remains an interpretation of the metaphor."
+    ]
+  }
+}

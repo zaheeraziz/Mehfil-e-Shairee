@@ -1,0 +1,154 @@
+{
+  "schemaVersion": 1,
+  "id": "bal-e-jibril-part02-58-ہے-یاد-مجھے-نکتہ-سلمان-خوش-آہنگ",
+  "status": "draft",
+  "generatedAt": "2026-08-26T12:53:14.472Z",
+  "generator": {
+    "provider": "google-gemini-ai-studio",
+    "model": "gemini-3.1-flash-lite"
+  },
+  "usage": {
+    "source": "generateContent.usageMetadata",
+    "inputTokens": 749,
+    "cachedInputTokens": 0,
+    "outputTokens": 873,
+    "thinkingTokens": 0,
+    "totalTokens": 1622
+  },
+  "cost": {
+    "currency": "USD",
+    "tier": "paid-standard",
+    "inputUsd": 0.00018725,
+    "uncachedInputUsd": 0.00018725,
+    "cachedInputUsd": 0,
+    "outputUsd": 0.0013095,
+    "totalUsd": 0.0014967499999999998,
+    "rates": {
+      "inputPerMillionTokens": 0.25,
+      "cachedInputPerMillionTokens": 0.025,
+      "outputPerMillionTokens": 1.5,
+      "outputIncludesThinking": true
+    },
+    "pricingCheckedOn": "2026-06-25",
+    "pricingSourceUrl": "https://ai.google.dev/gemini-api/docs/pricing"
+  },
+  "source": {
+    "id": "bal-e-jibril-part02-58-ہے-یاد-مجھے-نکتہ-سلمان-خوش-آہنگ",
+    "title": "ہے یاد مجھے نکتہ سلمان خوش آہنگ",
+    "sourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part02/58.htm",
+    "legacySourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part02/58.htm",
+    "sequence": 74,
+    "section": {
+      "key": "part02",
+      "kind": "ghazal",
+      "collection": "بالِ جبریل · حصہ دوم"
+    },
+    "collection": "بالِ جبریل · حصہ دوم",
+    "sourceChecked": true,
+    "importStatus": "reviewed_against_iqbal_academy_html",
+    "reviewNotes": [
+      "Promoted from full-book Academy import for batch generation.",
+      "Generated explanation, translation, context, and word meanings still require editorial review before public use.",
+      "Odd number of imported lines (7); last line requires review."
+    ],
+    "verses": [
+      {
+        "lines": [
+          "ہے یاد مجھے نکتہ سلمان خوش آہنگ",
+          "دنیا نہیں مردان جفاکش کے لیے تنگ"
+        ]
+      },
+      {
+        "lines": [
+          "چیتے کا جگر چاہیے، شاہیں کا تجسس",
+          "جی سکتے ہیں بے روشنی دانش و فرہنگ"
+        ]
+      },
+      {
+        "lines": [
+          "کر بلبل و طاؤس کی تقلید سے توبہ",
+          "بلبل فقط آواز ہے، طاؤس فقط رنگ!"
+        ]
+      }
+    ],
+    "verification": {
+      "source": "Iqbal Academy Pakistan Unicode HTML",
+      "checkedOn": "2026-08-26",
+      "note": "Promoted from the full-book Academy import for batch generation."
+    }
+  },
+  "annotations": {
+    "verseAnnotations": [
+      {
+        "verseIndex": 0,
+        "explanationUrdu": "اس شعر میں اقبال سلمان فارسی کے ایک قول کی طرف اشارہ کر رہے ہیں کہ دنیا ان لوگوں کے لیے تنگ نہیں ہے جو محنت اور جدوجہد کرنے والے ہیں۔ یہ حوصلہ افزائی کا پیغام ہے۔",
+        "englishTranslation": "I remember the point of the sweet-toned Salman; the world is not narrow for those who are hard-working.",
+        "difficultWords": [
+          {
+            "term": "نکتہ",
+            "meaningUrdu": "بات، قول"
+          },
+          {
+            "term": "جفاکش",
+            "meaningUrdu": "محنت کرنے والا"
+          }
+        ]
+      },
+      {
+        "verseIndex": 1,
+        "explanationUrdu": "شاعر کہتا ہے کہ زندگی میں کامیابی کے لیے ہمت اور جستجو ضروری ہے۔ اقبال کے نزدیک ظاہری علم و دانش کے بغیر بھی جیا جا سکتا ہے اگر انسان میں جرات ہو۔",
+        "englishTranslation": "One needs the heart of a leopard and the curiosity of a falcon; one can live without the light of worldly wisdom and culture.",
+        "difficultWords": [
+          {
+            "term": "شاہیں",
+            "meaningUrdu": "عقاب"
+          },
+          {
+            "term": "تجسس",
+            "meaningUrdu": "کھوج، جستجو"
+          },
+          {
+            "term": "فرہنگ",
+            "meaningUrdu": "علم و ادب، تہذیب"
+          }
+        ]
+      },
+      {
+        "verseIndex": 2,
+        "explanationUrdu": "یہاں اقبال دوسروں کی اندھی تقلید سے منع کر رہے ہیں۔ بلبل صرف آواز اور طاؤس صرف رنگ کا نام ہے، یعنی ان میں کوئی گہرائی یا مقصد نہیں ہے۔",
+        "englishTranslation": "Repent from imitating the nightingale and the peacock; the nightingale is but a voice, the peacock is but a color!",
+        "difficultWords": [
+          {
+            "term": "تقلید",
+            "meaningUrdu": "پیروی کرنا"
+          },
+          {
+            "term": "طاؤس",
+            "meaningUrdu": "مور"
+          }
+        ]
+      }
+    ],
+    "reflectionQuestion": "How does Iqbal's rejection of mere 'imitation' (taqleed) challenge the way we define success in modern society?",
+    "takeaway": "True strength lies in hard work, courage, and original purpose rather than superficial imitation of others.",
+    "themes": [
+      "Self-reliance",
+      "Courage",
+      "Critique of imitation",
+      "Action over intellect"
+    ],
+    "historicalContext": {
+      "period": "1935 (Publication of Bal-e-Jibril)",
+      "place": "Unknown",
+      "summaryUrdu": "یہ نظم بالِ جبریل کے دوسرے حصے میں شامل ہے جو 1935 میں شائع ہوئی۔",
+      "summaryEnglish": "This poem is part of the second section of Bal-e-Jibril, published in 1935.",
+      "confidence": "likely",
+      "sourceNote": "Context derived from the collection publication date provided in the metadata."
+    },
+    "editorialWarnings": [
+      "The poem contains an odd number of lines in the source; the final verse is a single line in the provided structure, which may be a fragment or a distinct stylistic choice.",
+      "The interpretation of 'Salman' refers to Salman Farsi, but the specific 'point' (nukta) is a literary allusion that requires further historical verification.",
+      "The translation of 'Farhang' as 'culture' is contextual; it can also mean 'dictionary' or 'wisdom'."
+    ]
+  }
+}

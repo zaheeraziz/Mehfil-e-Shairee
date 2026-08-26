@@ -1,0 +1,227 @@
+{
+  "schemaVersion": 1,
+  "id": "bal-e-jibril-part02-56-کھو-نہ-جا-اس-سحروشام-میں-اے",
+  "status": "draft",
+  "generatedAt": "2026-08-26T12:52:56.714Z",
+  "generator": {
+    "provider": "google-gemini-ai-studio",
+    "model": "gemini-3.1-flash-lite"
+  },
+  "usage": {
+    "source": "generateContent.usageMetadata",
+    "inputTokens": 802,
+    "cachedInputTokens": 0,
+    "outputTokens": 1419,
+    "thinkingTokens": 0,
+    "totalTokens": 2221
+  },
+  "cost": {
+    "currency": "USD",
+    "tier": "paid-standard",
+    "inputUsd": 0.0002005,
+    "uncachedInputUsd": 0.0002005,
+    "cachedInputUsd": 0,
+    "outputUsd": 0.0021284999999999997,
+    "totalUsd": 0.002329,
+    "rates": {
+      "inputPerMillionTokens": 0.25,
+      "cachedInputPerMillionTokens": 0.025,
+      "outputPerMillionTokens": 1.5,
+      "outputIncludesThinking": true
+    },
+    "pricingCheckedOn": "2026-06-25",
+    "pricingSourceUrl": "https://ai.google.dev/gemini-api/docs/pricing"
+  },
+  "source": {
+    "id": "bal-e-jibril-part02-56-کھو-نہ-جا-اس-سحروشام-میں-اے",
+    "title": "کھو نہ جا اس سحروشام میں اے صاحب ہوش!",
+    "sourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part02/56.htm",
+    "legacySourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part02/56.htm",
+    "sequence": 72,
+    "section": {
+      "key": "part02",
+      "kind": "ghazal",
+      "collection": "بالِ جبریل · حصہ دوم"
+    },
+    "collection": "بالِ جبریل · حصہ دوم",
+    "sourceChecked": true,
+    "importStatus": "reviewed_against_iqbal_academy_html",
+    "reviewNotes": [
+      "Promoted from full-book Academy import for batch generation.",
+      "Generated explanation, translation, context, and word meanings still require editorial review before public use."
+    ],
+    "verses": [
+      {
+        "lines": [
+          "کھو نہ جا اس سحروشام میں اے صاحب ہوش!",
+          "اک جہاں اور بھی ہے جس میں نہ فردا ہے نہ دوش"
+        ]
+      },
+      {
+        "lines": [
+          "کس کو معلوم ہے ہنگامہ فردا کا مقام",
+          "مسجد و مکتب و میخانہ ہیں مدت سے خموش"
+        ]
+      },
+      {
+        "lines": [
+          "میں نے پایا ہے اسے اشک سحر گاہی میں",
+          "جس در ناب سے خالی ہے صدف کی آغوش"
+        ]
+      },
+      {
+        "lines": [
+          "نئی تہذیب تکلف کے سوا کچھ بھی نہیں",
+          "چہرہ روشن ہو تو کیا حاجت گلگونہ فروش!"
+        ]
+      },
+      {
+        "lines": [
+          "صاحب ساز کو لازم ہے کہ غافل نہ رہے",
+          "گاہے گاہے غلط آہنگ بھی ہوتا ہے سروش"
+        ]
+      }
+    ],
+    "verification": {
+      "source": "Iqbal Academy Pakistan Unicode HTML",
+      "checkedOn": "2026-08-26",
+      "note": "Promoted from the full-book Academy import for batch generation."
+    }
+  },
+  "annotations": {
+    "verseAnnotations": [
+      {
+        "verseIndex": 0,
+        "explanationUrdu": "شاعر مخاطب کو نصیحت کر رہا ہے کہ وہ ظاہری دنیا کے وقت کے چکر میں گم نہ ہو جائے، کیونکہ ایک ایسی حقیقت بھی موجود ہے جو وقت کی قید سے آزاد ہے۔",
+        "englishTranslation": "Do not get lost in this morning and evening, O man of wisdom! There is another world in which there is neither tomorrow nor yesterday.",
+        "difficultWords": [
+          {
+            "term": "سحروشام",
+            "meaningUrdu": "صبح اور شام"
+          },
+          {
+            "term": "صاحب ہوش",
+            "meaningUrdu": "عقل مند"
+          },
+          {
+            "term": "فردا",
+            "meaningUrdu": "آنے والا کل"
+          },
+          {
+            "term": "دوش",
+            "meaningUrdu": "گزرا ہوا کل"
+          }
+        ]
+      },
+      {
+        "verseIndex": 1,
+        "explanationUrdu": "یہاں اس بات کی طرف اشارہ ہے کہ مستقبل کی فکر میں انسان اپنی روحانی اور فکری مراکز سے دور ہو چکا ہے، جہاں اب خاموشی چھائی ہوئی ہے۔",
+        "englishTranslation": "Who knows the status of the tumult of tomorrow? The mosque, the school, and the tavern have been silent for a long time.",
+        "difficultWords": [
+          {
+            "term": "ہنگامہ",
+            "meaningUrdu": "شور و غل"
+          },
+          {
+            "term": "مکتب",
+            "meaningUrdu": "اسکول یا مدرسہ"
+          },
+          {
+            "term": "میخانہ",
+            "meaningUrdu": "شراب خانہ"
+          },
+          {
+            "term": "خموش",
+            "meaningUrdu": "خاموش"
+          }
+        ]
+      },
+      {
+        "verseIndex": 2,
+        "explanationUrdu": "شاعر کہتا ہے کہ وہ قیمتی حقیقت (درِ ناب) اسے صبح کے وقت بہنے والے آنسوؤں میں ملی ہے، جو عام دنیا کی دسترس سے باہر ہے۔",
+        "englishTranslation": "I have found it in the tears of the early morning, that precious pearl with which the lap of the oyster is empty.",
+        "difficultWords": [
+          {
+            "term": "اشک سحر گاہی",
+            "meaningUrdu": "صبح کے وقت کے آنسو"
+          },
+          {
+            "term": "در ناب",
+            "meaningUrdu": "خالص موتی"
+          },
+          {
+            "term": "صدف",
+            "meaningUrdu": "سیپی"
+          },
+          {
+            "term": "آغوش",
+            "meaningUrdu": "گود"
+          }
+        ]
+      },
+      {
+        "verseIndex": 3,
+        "explanationUrdu": "جدید تہذیب پر تنقید کرتے ہوئے کہا گیا ہے کہ یہ صرف بناوٹ ہے، اگر انسان کی اپنی ذات میں نور ہو تو اسے مصنوعی آرائش کی ضرورت نہیں۔",
+        "englishTranslation": "The new civilization is nothing but affectation; if the face is bright, what is the need for a seller of rouge?",
+        "difficultWords": [
+          {
+            "term": "تہذیب",
+            "meaningUrdu": "ثقافت"
+          },
+          {
+            "term": "تکلف",
+            "meaningUrdu": "بناوٹ"
+          },
+          {
+            "term": "گلگونہ فروش",
+            "meaningUrdu": "سرخی بیچنے والا"
+          }
+        ]
+      },
+      {
+        "verseIndex": 4,
+        "explanationUrdu": "یہاں فنکار یا صاحبِ نظر کو متنبہ کیا گیا ہے کہ اسے ہمیشہ ہوشیار رہنا چاہیے کیونکہ کبھی کبھی الہامی آواز بھی غلط فہمی کا باعث بن سکتی ہے۔",
+        "englishTranslation": "It is necessary for the master of the instrument not to be negligent; sometimes the angel's message is also wrongly tuned.",
+        "difficultWords": [
+          {
+            "term": "صاحب ساز",
+            "meaningUrdu": "ساز بجانے والا"
+          },
+          {
+            "term": "غافل",
+            "meaningUrdu": "بے خبر"
+          },
+          {
+            "term": "غلط آہنگ",
+            "meaningUrdu": "بے سر"
+          },
+          {
+            "term": "سروش",
+            "meaningUrdu": "فرشتہ یا غیبی آواز"
+          }
+        ]
+      }
+    ],
+    "reflectionQuestion": "How does the poet contrast the 'new civilization' with the 'tears of early morning' in terms of finding truth?",
+    "takeaway": "The poem emphasizes looking beyond the superficiality of time and modern affectations to find deeper, spiritual truths through introspection.",
+    "themes": [
+      "Spirituality",
+      "Critique of Modernity",
+      "Self-awareness",
+      "Transience of time"
+    ],
+    "historicalContext": {
+      "period": "Unknown",
+      "place": "Unknown",
+      "summaryUrdu": "یہ نظم بالِ جبریل کے دوسرے حصے میں شامل ہے۔ اس کے لکھنے کے مخصوص وقت اور مقام کے بارے میں کوئی حتمی معلومات موجود نہیں ہیں۔",
+      "summaryEnglish": "This poem is included in the second part of Bal-e-Jibril. There is no specific information available regarding the time and place of its composition.",
+      "confidence": "unknown",
+      "sourceNote": "The source metadata provides the collection context (Bal-e-Jibril) but does not specify a date or location for this individual poem."
+    },
+    "editorialWarnings": [
+      "The interpretation of 'Surosh' as an angelic message is a common literary reading but remains an interpretation.",
+      "The critique of 'new civilization' is contextual to the poet's era and should not be treated as a universal definition.",
+      "The meanings provided are lexical; the philosophical depth of the poem is subject to varying scholarly interpretations."
+    ]
+  }
+}

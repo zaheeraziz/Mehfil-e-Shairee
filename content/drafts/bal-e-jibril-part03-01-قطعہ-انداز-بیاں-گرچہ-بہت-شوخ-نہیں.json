@@ -1,0 +1,164 @@
+{
+  "schemaVersion": 1,
+  "id": "bal-e-jibril-part03-01-قطعہ-انداز-بیاں-گرچہ-بہت-شوخ-نہیں",
+  "status": "draft",
+  "generatedAt": "2026-08-26T12:53:43.489Z",
+  "generator": {
+    "provider": "google-gemini-ai-studio",
+    "model": "gemini-3.1-flash-lite"
+  },
+  "usage": {
+    "source": "generateContent.usageMetadata",
+    "inputTokens": 731,
+    "cachedInputTokens": 0,
+    "outputTokens": 981,
+    "thinkingTokens": 0,
+    "totalTokens": 1712
+  },
+  "cost": {
+    "currency": "USD",
+    "tier": "paid-standard",
+    "inputUsd": 0.00018275,
+    "uncachedInputUsd": 0.00018275,
+    "cachedInputUsd": 0,
+    "outputUsd": 0.0014715000000000002,
+    "totalUsd": 0.0016542500000000001,
+    "rates": {
+      "inputPerMillionTokens": 0.25,
+      "cachedInputPerMillionTokens": 0.025,
+      "outputPerMillionTokens": 1.5,
+      "outputIncludesThinking": true
+    },
+    "pricingCheckedOn": "2026-06-25",
+    "pricingSourceUrl": "https://ai.google.dev/gemini-api/docs/pricing"
+  },
+  "source": {
+    "id": "bal-e-jibril-part03-01-قطعہ-انداز-بیاں-گرچہ-بہت-شوخ-نہیں",
+    "title": "قطعہ انداز بیاں گرچہ بہت شوخ نہیں ہے",
+    "sourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part03/01.htm",
+    "legacySourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part03/01.htm",
+    "sequence": 78,
+    "section": {
+      "key": "part03",
+      "kind": "qita",
+      "collection": "بالِ جبریل · قطعہ"
+    },
+    "collection": "بالِ جبریل · قطعہ",
+    "sourceChecked": true,
+    "importStatus": "reviewed_against_iqbal_academy_html",
+    "reviewNotes": [
+      "Promoted from full-book Academy import for batch generation.",
+      "Generated explanation, translation, context, and word meanings still require editorial review before public use."
+    ],
+    "verses": [
+      {
+        "lines": [
+          "انداز بیاں گرچہ بہت شوخ نہیں ہے",
+          "شاید کہ اتر جائے ترے دل میں مری بات"
+        ]
+      },
+      {
+        "lines": [
+          "یا وسعت افلاک میں تکبیر مسلسل",
+          "یا خاک کے آغوش میں تسبیح و مناجات"
+        ]
+      },
+      {
+        "lines": [
+          "وہ مذہب مردان خود آگاہ و خدا مست",
+          "یہ مذہب ملا و جمادات و نباتات"
+        ]
+      }
+    ],
+    "verification": {
+      "source": "Iqbal Academy Pakistan Unicode HTML",
+      "checkedOn": "2026-08-26",
+      "note": "Promoted from the full-book Academy import for batch generation."
+    }
+  },
+  "annotations": {
+    "verseAnnotations": [
+      {
+        "verseIndex": 0,
+        "explanationUrdu": "شاعر کہتا ہے کہ اگرچہ میرا اندازِ گفتگو بہت پرجوش یا دلکش نہیں ہے، لیکن ممکن ہے کہ میری سادگی کی وجہ سے میری بات تمہارے دل میں اتر جائے۔",
+        "englishTranslation": "Although my style of expression is not very lively, perhaps my words might descend into your heart.",
+        "difficultWords": [
+          {
+            "term": "انداز بیاں",
+            "meaningUrdu": "گفتگو کا طریقہ"
+          },
+          {
+            "term": "شوخ",
+            "meaningUrdu": "پرجوش، دلکش"
+          }
+        ]
+      },
+      {
+        "verseIndex": 1,
+        "explanationUrdu": "یہاں دو مختلف کیفیات کا ذکر ہے۔ ایک طرف کائنات کی وسعتوں میں اللہ کی بڑائی کا مسلسل اقرار ہے، اور دوسری طرف زمین پر انسان کی عاجزانہ عبادت اور دعائیں ہیں۔",
+        "englishTranslation": "Either a continuous proclamation of greatness in the vastness of the heavens, or prayer and supplication in the embrace of the earth.",
+        "difficultWords": [
+          {
+            "term": "وسعت افلاک",
+            "meaningUrdu": "آسمانوں کی کشادگی"
+          },
+          {
+            "term": "تکبیر مسلسل",
+            "meaningUrdu": "لگاتار اللہ اکبر کہنا"
+          },
+          {
+            "term": "خاک",
+            "meaningUrdu": "مٹی، زمین"
+          },
+          {
+            "term": "مناجات",
+            "meaningUrdu": "سرگوشی میں کی گئی دعا"
+          }
+        ]
+      },
+      {
+        "verseIndex": 2,
+        "explanationUrdu": "شاعر خود آگاہ اور خدا مست لوگوں کے دین اور عام ملاؤں یا بے جان چیزوں کے دین میں فرق واضح کر رہا ہے، جہاں ایک طرف شعوری بیداری ہے اور دوسری طرف تقلید۔",
+        "englishTranslation": "That is the religion of self-aware and God-intoxicated men; this is the religion of the cleric and of inanimate objects and plants.",
+        "difficultWords": [
+          {
+            "term": "خود آگاہ",
+            "meaningUrdu": "اپنی حقیقت کو پہچاننے والا"
+          },
+          {
+            "term": "خدا مست",
+            "meaningUrdu": "اللہ کی محبت میں مگن"
+          },
+          {
+            "term": "جمادات",
+            "meaningUrdu": "بے جان چیزیں"
+          },
+          {
+            "term": "نباتات",
+            "meaningUrdu": "پودے"
+          }
+        ]
+      }
+    ],
+    "reflectionQuestion": "How does the poet contrast the 'religion of self-aware men' with the 'religion of the cleric' in the final verse?",
+    "takeaway": "The poem suggests that true spiritual depth lies in self-awareness and a direct connection with the Divine, rather than in mere ritualistic or static forms of belief.",
+    "themes": [
+      "Spiritual Awakening",
+      "Nature of Faith",
+      "Self-Realization",
+      "Critique of Formalism"
+    ],
+    "historicalContext": {
+      "period": "Unknown",
+      "place": "Unknown",
+      "summaryUrdu": "یہ قطعہ علامہ اقبال کی کتاب 'بالِ جبریل' کے تیسرے حصے میں شامل ہے۔ کتاب کی اشاعت کے حوالے سے مخصوص تاریخی مقام یا وقت کا تعین اس متن میں موجود نہیں ہے۔",
+      "summaryEnglish": "This qita is included in the third part of Allama Iqbal's collection 'Bal-e-Jibril'. The provided metadata does not specify a particular historical time or place of composition.",
+      "confidence": "likely",
+      "sourceNote": "The context is derived from the collection-level publication data provided in the source metadata."
+    },
+    "editorialWarnings": [
+      "The interpretation of 'religion of the cleric' as a critique of formalism is a common literary reading but remains an interpretation rather than an explicit statement.",
+      "No specific date or location of composition is provided in the source metadata; therefore, historical context is limited to the collection level."
+    ]
+  }
+}

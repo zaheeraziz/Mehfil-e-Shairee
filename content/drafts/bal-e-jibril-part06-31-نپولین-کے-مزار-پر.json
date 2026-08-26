@@ -1,0 +1,227 @@
+{
+  "schemaVersion": 1,
+  "id": "bal-e-jibril-part06-31-نپولین-کے-مزار-پر",
+  "status": "draft",
+  "generatedAt": "2026-08-26T13:37:01.378Z",
+  "generator": {
+    "provider": "google-gemini-ai-studio",
+    "model": "gemini-3.1-flash-lite"
+  },
+  "usage": {
+    "source": "generateContent.usageMetadata",
+    "inputTokens": 844,
+    "cachedInputTokens": 0,
+    "outputTokens": 1484,
+    "thinkingTokens": 0,
+    "totalTokens": 2328
+  },
+  "cost": {
+    "currency": "USD",
+    "tier": "paid-standard",
+    "inputUsd": 0.000211,
+    "uncachedInputUsd": 0.000211,
+    "cachedInputUsd": 0,
+    "outputUsd": 0.002226,
+    "totalUsd": 0.002437,
+    "rates": {
+      "inputPerMillionTokens": 0.25,
+      "cachedInputPerMillionTokens": 0.025,
+      "outputPerMillionTokens": 1.5,
+      "outputIncludesThinking": true
+    },
+    "pricingCheckedOn": "2026-06-25",
+    "pricingSourceUrl": "https://ai.google.dev/gemini-api/docs/pricing"
+  },
+  "source": {
+    "id": "bal-e-jibril-part06-31-نپولین-کے-مزار-پر",
+    "title": "نپولین کے مزار پر",
+    "sourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part06/31.htm",
+    "legacySourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part06/31.htm",
+    "sequence": 149,
+    "section": {
+      "key": "part06",
+      "kind": "poem",
+      "collection": "بالِ جبریل · منظومات"
+    },
+    "collection": "بالِ جبریل · منظومات",
+    "sourceChecked": true,
+    "importStatus": "reviewed_against_iqbal_academy_html",
+    "reviewNotes": [
+      "Promoted from full-book Academy import for batch generation.",
+      "Generated explanation, translation, context, and word meanings still require editorial review before public use."
+    ],
+    "verses": [
+      {
+        "lines": [
+          "راز ہے، راز ہے تقدیر جہان تگ و تاز",
+          "جوش کردار سے کھل جاتے ہیں تقدیر کے راز"
+        ]
+      },
+      {
+        "lines": [
+          "جوش کردار سے شمشیر سکندر کا طلوع",
+          "کوہ الوند ہوا جس کی حرارت سے گداز"
+        ]
+      },
+      {
+        "lines": [
+          "جوش کردار سے تیمور کا سیل ہمہ گیر",
+          "سیل کے سامنے کیا شے ہے نشیب اور فراز"
+        ]
+      },
+      {
+        "lines": [
+          "صف جنگاہ میں مردان خدا کی تکبیر",
+          "جوش کردار سے بنتی ہے خدا کی آواز"
+        ]
+      },
+      {
+        "lines": [
+          "ہے مگر فرصت کردار نفس یا دو نفس",
+          "عوض یک دو نفس قبر کی شب ہائے دراز!"
+        ]
+      },
+      {
+        "lines": [
+          "'' عاقبت منزل ما وادی خاموشان است",
+          "حالیا غلغلہ در گنبد افلاک انداز ''!"
+        ]
+      }
+    ],
+    "verification": {
+      "source": "Iqbal Academy Pakistan Unicode HTML",
+      "checkedOn": "2026-08-26",
+      "note": "Promoted from the full-book Academy import for batch generation."
+    }
+  },
+  "annotations": {
+    "verseAnnotations": [
+      {
+        "verseIndex": 0,
+        "explanationUrdu": "اس شعر میں اقبال تقدیر کو ایک راز قرار دیتے ہیں اور یہ بتاتے ہیں کہ انسان اپنے عمل اور کردار کی قوت سے اس راز کو پا سکتا ہے۔",
+        "englishTranslation": "The destiny of this world of struggle is a mystery; yet the secrets of destiny are revealed through the passion of action.",
+        "difficultWords": [
+          {
+            "term": "تقدیر",
+            "meaningUrdu": "مقدر، نصیب"
+          },
+          {
+            "term": "جہان تگ و تاز",
+            "meaningUrdu": "جدوجہد کی دنیا"
+          },
+          {
+            "term": "جوش کردار",
+            "meaningUrdu": "عمل کا جذبہ"
+          }
+        ]
+      },
+      {
+        "verseIndex": 1,
+        "explanationUrdu": "یہاں سکندرِ اعظم کی مثال دی گئی ہے کہ کس طرح اس کے عمل کی حرارت نے پہاڑوں کو بھی پگھلا دیا، یعنی عزمِ عمل ناممکن کو ممکن بنا دیتا ہے۔",
+        "englishTranslation": "Through the passion of action rose the sword of Alexander, by whose heat the Alvand mountain was melted.",
+        "difficultWords": [
+          {
+            "term": "شمشیر سکندر",
+            "meaningUrdu": "سکندر کی تلوار"
+          },
+          {
+            "term": "کوہ الوند",
+            "meaningUrdu": "ایک پہاڑ کا نام"
+          },
+          {
+            "term": "گداز",
+            "meaningUrdu": "پگھلا ہوا"
+          }
+        ]
+      },
+      {
+        "verseIndex": 2,
+        "explanationUrdu": "تیمور کے سیلابِ بلا کی مثال دے کر یہ سمجھایا گیا ہے کہ جب انسان کا عمل طوفانی ہو تو راستے کی رکاوٹیں ختم ہو جاتی ہیں۔",
+        "englishTranslation": "Through the passion of action came the all-encompassing flood of Timur; what are high and low grounds before such a flood?",
+        "difficultWords": [
+          {
+            "term": "سیل ہمہ گیر",
+            "meaningUrdu": "ہر طرف پھیل جانے والا سیلاب"
+          },
+          {
+            "term": "نشیب اور فراز",
+            "meaningUrdu": "نشیب و فراز، اونچ نیچ"
+          }
+        ]
+      },
+      {
+        "verseIndex": 3,
+        "explanationUrdu": "میدانِ جنگ میں اللہ والوں کی تکبیر کی گونج کو کردار کی بلندی سے تعبیر کیا گیا ہے، جو ایک الہیٰ طاقت کا اظہار معلوم ہوتی ہے۔",
+        "englishTranslation": "The Takbir of the men of God in the ranks of battle; through the passion of action, it becomes the voice of God.",
+        "difficultWords": [
+          {
+            "term": "صف جنگاہ",
+            "meaningUrdu": "جنگ کی صفیں"
+          },
+          {
+            "term": "مردان خدا",
+            "meaningUrdu": "اللہ کے نیک بندے"
+          }
+        ]
+      },
+      {
+        "verseIndex": 4,
+        "explanationUrdu": "یہاں زندگی کی مختصر مہلت اور قبر کی طویل تنہائی کا موازنہ کیا گیا ہے، جس سے عمل کی اہمیت واضح ہوتی ہے۔",
+        "englishTranslation": "Yet the opportunity for action is but a breath or two; in exchange for a breath or two, the long nights of the grave!",
+        "difficultWords": [
+          {
+            "term": "فرصت کردار",
+            "meaningUrdu": "عمل کرنے کا وقت"
+          },
+          {
+            "term": "نفس",
+            "meaningUrdu": "سانس"
+          },
+          {
+            "term": "شب ہائے دراز",
+            "meaningUrdu": "لمبی راتیں"
+          }
+        ]
+      },
+      {
+        "verseIndex": 5,
+        "explanationUrdu": "آخری شعر میں دنیا کی خاموشی اور آخرت کی منزل کا ذکر ہے، ساتھ ہی یہ پیغام ہے کہ جب تک زندگی ہے، اپنے عمل کا غلغلہ بلند رکھو۔",
+        "englishTranslation": "Our final destination is the valley of the silent; for now, cast a clamor into the dome of the heavens.",
+        "difficultWords": [
+          {
+            "term": "عاقبت",
+            "meaningUrdu": "انجام، آخرت"
+          },
+          {
+            "term": "وادی خاموشان",
+            "meaningUrdu": "قبرستان"
+          },
+          {
+            "term": "گنبد افلاک",
+            "meaningUrdu": "آسمان کا گنبد"
+          }
+        ]
+      }
+    ],
+    "reflectionQuestion": "How does Iqbal's concept of 'Josh-e-Kirdar' (passion for action) reconcile the brevity of human life with the magnitude of historical achievements?",
+    "takeaway": "The poem emphasizes that destiny is not a static fate but a dynamic process shaped by human action, urging the reader to utilize their limited time on earth to leave a lasting impact.",
+    "themes": [
+      "Action and Destiny",
+      "Historical Greatness",
+      "Transience of Life",
+      "Spiritual Power"
+    ],
+    "historicalContext": {
+      "period": "Bal-e-Jibril (1935)",
+      "place": "Unknown",
+      "summaryUrdu": "یہ نظم اقبال کے مجموعہ کلام 'بالِ جبریل' کا حصہ ہے جو 1935 میں شائع ہوا۔ نظم کا مخصوص تاریخی پس منظر یا مقامِ تحریر نامعلوم ہے۔",
+      "summaryEnglish": "This poem is part of Iqbal's collection 'Bal-e-Jibril', published in 1935. The specific historical context or place of composition for this poem is unknown.",
+      "confidence": "likely",
+      "sourceNote": "Context derived from the collection publication date; poem-specific metadata is not provided in the source."
+    },
+    "editorialWarnings": [
+      "The interpretation of 'Takbir' as the 'voice of God' is a poetic metaphor and should not be taken as a literal theological claim.",
+      "The historical context is limited to the collection's publication; no specific date or location for the composition of this poem is verified."
+    ]
+  }
+}

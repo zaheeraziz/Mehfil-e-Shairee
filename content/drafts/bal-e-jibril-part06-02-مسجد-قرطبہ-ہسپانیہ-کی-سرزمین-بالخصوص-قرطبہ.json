@@ -1,0 +1,1453 @@
+{
+  "schemaVersion": 1,
+  "id": "bal-e-jibril-part06-02-مسجد-قرطبہ-ہسپانیہ-کی-سرزمین-بالخصوص-قرطبہ",
+  "status": "draft",
+  "generatedAt": "2026-08-26T13:08:56.119Z",
+  "generator": {
+    "provider": "google-gemini-ai-studio",
+    "model": "gemini-3.1-flash-lite"
+  },
+  "usage": {
+    "source": "generateContent.usageMetadata",
+    "inputTokens": 2525,
+    "cachedInputTokens": 0,
+    "outputTokens": 10016,
+    "thinkingTokens": 0,
+    "totalTokens": 12541
+  },
+  "cost": {
+    "currency": "USD",
+    "tier": "paid-standard",
+    "inputUsd": 0.00063125,
+    "uncachedInputUsd": 0.00063125,
+    "cachedInputUsd": 0,
+    "outputUsd": 0.015024000000000001,
+    "totalUsd": 0.015655250000000002,
+    "rates": {
+      "inputPerMillionTokens": 0.25,
+      "cachedInputPerMillionTokens": 0.025,
+      "outputPerMillionTokens": 1.5,
+      "outputIncludesThinking": true
+    },
+    "pricingCheckedOn": "2026-06-25",
+    "pricingSourceUrl": "https://ai.google.dev/gemini-api/docs/pricing"
+  },
+  "source": {
+    "id": "bal-e-jibril-part06-02-مسجد-قرطبہ-ہسپانیہ-کی-سرزمین-بالخصوص-قرطبہ",
+    "title": "مسجد قرطبہ ( ہسپانیہ کی سرزمین، بالخصوص قرطبہ میں لکھی گئی (",
+    "sourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part06/02.htm",
+    "legacySourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part06/02.htm",
+    "sequence": 120,
+    "section": {
+      "key": "part06",
+      "kind": "poem",
+      "collection": "بالِ جبریل · منظومات"
+    },
+    "collection": "بالِ جبریل · منظومات",
+    "sourceChecked": true,
+    "importStatus": "reviewed_against_iqbal_academy_html",
+    "reviewNotes": [
+      "Promoted from full-book Academy import for batch generation.",
+      "Generated explanation, translation, context, and word meanings still require editorial review before public use.",
+      "Odd number of imported lines (129); last line requires review.",
+      "Importer repair: Removed an inline river footnote and restored the official final line."
+    ],
+    "verses": [
+      {
+        "lines": [
+          "سلسلہ روز و شب، نقش گر حادثات",
+          "سلسلہ روز و شب، اصل حیات و ممات"
+        ]
+      },
+      {
+        "lines": [
+          "سلسلہ روز و شب، تار حریر دو رنگ",
+          "جس سے بناتی ہے ذات اپنی قبائے صفات"
+        ]
+      },
+      {
+        "lines": [
+          "سلسلہ روز و شب، ساز ازل کی فغاں",
+          "جس سے دکھاتی ہے ذات زیروبم ممکنات"
+        ]
+      },
+      {
+        "lines": [
+          "تجھ کو پرکھتا ہے یہ، مجھ کو پرکھتا ہے یہ",
+          "سلسلہ روز و شب، صیرفی کائنات"
+        ]
+      },
+      {
+        "lines": [
+          "تو ہو اگر کم عیار، میں ہوں اگر کم عیار",
+          "موت ہے تیری برات، موت ہے میری برات"
+        ]
+      },
+      {
+        "lines": [
+          "تیرے شب وروز کی اور حقیقت ہے کیا",
+          "ایک زمانے کی رو جس میں نہ دن ہے نہ رات"
+        ]
+      },
+      {
+        "lines": [
+          "آنی و فانی تمام معجزہ ہائے ہنر",
+          "کار جہاں بے ثبات، کار جہاں بے ثبات!"
+        ]
+      },
+      {
+        "lines": [
+          "اول و آخر فنا، باطن و ظاہر فنا",
+          "نقش کہن ہو کہ نو، منزل آخر فنا"
+        ]
+      },
+      {
+        "lines": [
+          "ہے مگر اس نقش میں رنگ ثبات دوام",
+          "جس کو کیا ہو کسی مرد خدا نے تمام"
+        ]
+      },
+      {
+        "lines": [
+          "مرد خدا کا عمل عشق سے صاحب فروغ",
+          "عشق ہے اصل حیات، موت ہے اس پر حرام"
+        ]
+      },
+      {
+        "lines": [
+          "تند و سبک سیر ہے گرچہ زمانے کی رو",
+          "عشق خود اک سیل ہے، سیل کو لیتاہے تھام"
+        ]
+      },
+      {
+        "lines": [
+          "عشق کی تقویم میں عصررواں کے سوا",
+          "اور زمانے بھی ہیں جن کا نہیں کوئی نام"
+        ]
+      },
+      {
+        "lines": [
+          "عشق دم جبرئیل، عشق دل مصطفی",
+          "عشق خدا کا رسول، عشق خدا کا کلام"
+        ]
+      },
+      {
+        "lines": [
+          "عشق کی مستی سے ہے پیکر گل تابناک",
+          "عشق ہے صہبائے خام، عشق ہے کاس الکرام"
+        ]
+      },
+      {
+        "lines": [
+          "عشق فقیہ حرم، عشق امیر جنود",
+          "عشق ہے ابن السبیل، اس کے ہزاروں مقام"
+        ]
+      },
+      {
+        "lines": [
+          "عشق کے مضراب سے نغمہ تار حیات",
+          "عشق سے نور حیات، عشق سے نار حیات"
+        ]
+      },
+      {
+        "lines": [
+          "اے حرم قرطبہ! عشق سے تیرا وجود",
+          "عشق سراپا دوام، جس میں نہیں رفت و بود"
+        ]
+      },
+      {
+        "lines": [
+          "رنگ ہو یا خشت و سنگ، چنگ ہو یا حرف و صوت",
+          "معجزہ فن کی ہے خون جگر سے نمود"
+        ]
+      },
+      {
+        "lines": [
+          "قطرہ خون جگر، سل کو بناتا ہے دل",
+          "خون جگر سے صدا سوز و سرور و سرود"
+        ]
+      },
+      {
+        "lines": [
+          "تیری فضا دل فروز، میری نوا سینہ سوز",
+          "تجھ سے دلوں کا حضور، مجھ سے دلوں کی کشود"
+        ]
+      },
+      {
+        "lines": [
+          "عرش معلی سے کم سینہ آدم نہیں",
+          "گرچہ کف خاک کی حد ہے سپہر کبود"
+        ]
+      },
+      {
+        "lines": [
+          "پیکر نوری کو ہے سجدہ میسر تو کیا",
+          "اس کو میسر نہیں سوز و گداز سجود"
+        ]
+      },
+      {
+        "lines": [
+          "کافر ہندی ہوں میں، دیکھ مرا ذوق و شوق",
+          "دل میں صلوہ و درود، لب پہ صلوہ و درود"
+        ]
+      },
+      {
+        "lines": [
+          "شوق مری لے میں ہے، شوق مری نے میں ہے",
+          "نغمہ ' اللہ ھو' میرے رگ و پے میں ہے"
+        ]
+      },
+      {
+        "lines": [
+          "تیرا جلال و جمال، مرد خدا کی دلیل",
+          "وہ بھی جلیل و جمیل، تو بھی جلیل و جمیل"
+        ]
+      },
+      {
+        "lines": [
+          "تیری بنا پائدار، تیرے ستوں بے شمار",
+          "شام کے صحرا میں ہو جیسے ہجوم نخیل"
+        ]
+      },
+      {
+        "lines": [
+          "تیرے در و بام پر وادی ایمن کا نور",
+          "تیرا منار بلند جلوہ گہ جبرئیل"
+        ]
+      },
+      {
+        "lines": [
+          "مٹ نہیں سکتا کبھی مرد مسلماں کہ ہے",
+          "اس کی اذانوں سے فاش سر کلیم و خلیل"
+        ]
+      },
+      {
+        "lines": [
+          "اس کی زمیں بے حدود، اس کا افق بے ثغور",
+          "اس کے سمندر کی موج، دجلہ و دنیوب و نیل"
+        ]
+      },
+      {
+        "lines": [
+          "اس کے زمانے عجیب، اس کے فسانے غریب",
+          "عہد کہن کو دیا اس نے پیام رحیل"
+        ]
+      },
+      {
+        "lines": [
+          "ساقی ارباب ذوق، فارس میدان شوق",
+          "بادہ ہے اس کا رحیق، تیغ ہے اس کی اصیل"
+        ]
+      },
+      {
+        "lines": [
+          "مرد سپاہی ہے وہ اس کی زرہ 'لا الہ '",
+          "سایہ شمشیر میں اس کہ پنہ 'لا الہ '"
+        ]
+      },
+      {
+        "lines": [
+          "تجھ سے ہوا آشکار بندہ مومن کا راز",
+          "اس کے دنوں کی تپش، اس کی شبوں کا گداز"
+        ]
+      },
+      {
+        "lines": [
+          "اس کا مقام بلند، اس کا خیال عظیم",
+          "اس کا سرور اس کا شوق، اس کا نیاز اس کا ناز"
+        ]
+      },
+      {
+        "lines": [
+          "ہاتھ ہے اللہ کا بندئہ مومن کا ہاتھ",
+          "غالب و کار آفریں، کارکشا، کارساز"
+        ]
+      },
+      {
+        "lines": [
+          "خاکی و نوری نہاد، بندہ مولا صفات",
+          "ہر دو جہاں سے غنی اس کا دل بے نیاز"
+        ]
+      },
+      {
+        "lines": [
+          "اس کی امیدیں قلیل، اس کے مقاصد جلیل",
+          "اس کی ادا دل فریب، اس کی نگہ دل نواز"
+        ]
+      },
+      {
+        "lines": [
+          "نرم دم گفتگو، گرم دم جستجو",
+          "رزم ہو یا بزم ہو، پاک دل و پاک باز"
+        ]
+      },
+      {
+        "lines": [
+          "نقطہ پرکار حق، مرد خدا کا یقیں",
+          "اور یہ عالم تمام وہم و طلسم و مجاز"
+        ]
+      },
+      {
+        "lines": [
+          "عقل کی منزل ہے وہ، عشق کا حاصل ہے وہ",
+          "حلقہ آفاق میں گرمی محفل ہے وہ"
+        ]
+      },
+      {
+        "lines": [
+          "کعبہ ارباب فن! سطوت دین مبیں",
+          "تجھ سے حرم مرتبت اندلسیوں کی زمیں"
+        ]
+      },
+      {
+        "lines": [
+          "ہے تہ گردوں اگر حسن میں تیری نظیر",
+          "قلب مسلماں میں ہے، اور نہیں ہے کہیں"
+        ]
+      },
+      {
+        "lines": [
+          "آہ وہ مردان حق! وہ عربی شہسوار",
+          "حامل ' خلق عظیم'، صاحب صدق و یقیں"
+        ]
+      },
+      {
+        "lines": [
+          "جن کی حکومت سے ہے فاش یہ رمز غریب",
+          "سلطنت اہل دل فقر ہے، شاہی نہیں"
+        ]
+      },
+      {
+        "lines": [
+          "جن کی نگاہوں نے کی تربیت شرق و غرب",
+          "ظلمت یورپ میں تھی جن کی خرد راہ بیں"
+        ]
+      },
+      {
+        "lines": [
+          "جن کے لہو کے طفیل آج بھی ہیں اندلسی",
+          "خوش دل و گرم اختلاط، سادہ و روشن جبیں"
+        ]
+      },
+      {
+        "lines": [
+          "آج بھی اس دیس میں عام ہے چشم غزال",
+          "اور نگاہوں کے تیر آج بھی ہیں دل نشیں"
+        ]
+      },
+      {
+        "lines": [
+          "بوئے یمن آج بھی اس کی ہواؤں میں ہے",
+          "رنگ حجاز آج بھی اس کی نواؤں میں ہے"
+        ]
+      },
+      {
+        "lines": [
+          "دیدہ انجم میں ہے تیری زمیں، آسماں",
+          "آہ کہ صدیوں سے ہے تیری فضا بے اذاں"
+        ]
+      },
+      {
+        "lines": [
+          "کون سی وادی میں ہے، کون سی منزل میں ہے",
+          "عشق بلا خیز کا قافلہ سخت جاں!"
+        ]
+      },
+      {
+        "lines": [
+          "دیکھ چکا المنی، شورش اصلاح دیں",
+          "جس نے نہ چھوڑے کہیں نقش کہن کے نشاں"
+        ]
+      },
+      {
+        "lines": [
+          "حرف غلط بن گئی عصمت پیر کنشت",
+          "اور ہوئی فکر کی کشتی نازک رواں"
+        ]
+      },
+      {
+        "lines": [
+          "چشم فرانسیس بھی دیکھ چکی انقلاب",
+          "جس سے دگرگوں ہوا مغربیوں کا جہاں"
+        ]
+      },
+      {
+        "lines": [
+          "ملت رومی نژاد کہنہ پرستی سے پیر",
+          "لذت تجدید سے وہ بھی ہوئی پھر جواں"
+        ]
+      },
+      {
+        "lines": [
+          "روح مسلماں میں ہے آج وہی اضطراب",
+          "راز خدائی ہے یہ، کہہ نہیں سکتی زباں"
+        ]
+      },
+      {
+        "lines": [
+          "دیکھیے اس بحر کی تہ سے اچھلتا ہے کیا",
+          "گنبد نیلو فری رنگ بدلتا ہے کیا!"
+        ]
+      },
+      {
+        "lines": [
+          "وادی کہسار میں غرق شفق ہے سحاب",
+          "لعل بدخشاں کے ڈھیر چھوڑ گیا آفتاب"
+        ]
+      },
+      {
+        "lines": [
+          "سادہ و پرسوز ہے دختر دہقاں کا گیت",
+          "کشتی دل کے لیے سیل ہے عہد شباب"
+        ]
+      },
+      {
+        "lines": [
+          "آب روان کبیر! تیرے کنارے کوئی",
+          "دیکھ رہا ہے کسی اور زمانے کا خواب"
+        ]
+      },
+      {
+        "lines": [
+          "عالم نو ہے ابھی پردہ تقدیر میں",
+          "میری نگاہوں میں ہے اس کی سحر بے حجاب"
+        ]
+      },
+      {
+        "lines": [
+          "پردہ اٹھا دوں اگر چہرئہ افکار سے",
+          "لا نہ سکے گا فرنگ میری نواؤں کی تاب"
+        ]
+      },
+      {
+        "lines": [
+          "جس میں نہ ہو انقلاب، موت ہے وہ زندگی",
+          "روح امم کی حیات کشمکش انقلاب"
+        ]
+      },
+      {
+        "lines": [
+          "صورت شمشیر ہے دست قضا میں وہ قوم",
+          "کرتی ہے جو ہر زماں اپنے عمل کا حساب"
+        ]
+      },
+      {
+        "lines": [
+          "نقش ہیں سب ناتمام خون جگر کے بغیر",
+          "نغمہ ہے سودائے خام خون جگر کے بغیر"
+        ]
+      }
+    ],
+    "verification": {
+      "source": "Iqbal Academy Pakistan Unicode HTML",
+      "checkedOn": "2026-08-26",
+      "note": "Promoted from the full-book Academy import for batch generation."
+    }
+  },
+  "annotations": {
+    "verseAnnotations": [
+      {
+        "verseIndex": 0,
+        "explanationUrdu": "یہاں دن اور رات کے مسلسل گزرنے کو زندگی اور موت کی بنیاد قرار دیا گیا ہے، جو واقعات کو جنم دینے والا ایک عمل ہے۔",
+        "englishTranslation": "The sequence of day and night is the sculptor of events; the sequence of day and night is the essence of life and death.",
+        "difficultWords": [
+          {
+            "term": "سلسلہ روز و شب",
+            "meaningUrdu": "دن اور رات کا تسلسل"
+          },
+          {
+            "term": "نقش گر",
+            "meaningUrdu": "تصویر بنانے والا"
+          },
+          {
+            "term": "حادثات",
+            "meaningUrdu": "واقعات"
+          }
+        ]
+      },
+      {
+        "verseIndex": 1,
+        "explanationUrdu": "دن اور رات کے گزرنے کو ایک رنگین دھاگے سے تشبیہ دی گئی ہے جس سے ذاتِ باری تعالیٰ اپنی صفات کا اظہار کرتی ہے۔",
+        "englishTranslation": "The sequence of day and night is a two-colored silk thread, with which the Essence weaves the garment of Its attributes.",
+        "difficultWords": [
+          {
+            "term": "تار حریر",
+            "meaningUrdu": "ریشم کا دھاگہ"
+          },
+          {
+            "term": "قبائے صفات",
+            "meaningUrdu": "صفات کا لباس"
+          }
+        ]
+      },
+      {
+        "verseIndex": 2,
+        "explanationUrdu": "یہاں کائنات کے نظام کو ازل کی ایک آواز قرار دیا گیا ہے جس کے ذریعے ممکنات کی حقیقتیں ظاہر ہوتی ہیں۔",
+        "englishTranslation": "The sequence of day and night is the lament of the eternal instrument, through which the Essence reveals the ups and downs of possibilities.",
+        "difficultWords": [
+          {
+            "term": "ساز ازل",
+            "meaningUrdu": "ابتدا کا ساز"
+          },
+          {
+            "term": "فغاں",
+            "meaningUrdu": "فریاد یا آواز"
+          },
+          {
+            "term": "زیروبم",
+            "meaningUrdu": "اونچ نیچ"
+          }
+        ]
+      },
+      {
+        "verseIndex": 3,
+        "explanationUrdu": "دن اور رات کا گزرنا ایک صراف (پرکھنے والے) کی طرح ہے جو انسانوں کے عمل اور کردار کو جانچتا ہے۔",
+        "englishTranslation": "It tests you, it tests me; the sequence of day and night is the assayer of the universe.",
+        "difficultWords": [
+          {
+            "term": "پرکھتا",
+            "meaningUrdu": "جانچنا"
+          },
+          {
+            "term": "صیرفی",
+            "meaningUrdu": "کھرا کھوٹا پرکھنے والا"
+          }
+        ]
+      },
+      {
+        "verseIndex": 4,
+        "explanationUrdu": "اگر انسان کا عمل کمزور ہو تو موت اس کے لیے ایک سزا یا انجام کی طرح ہے۔",
+        "englishTranslation": "If you are of low worth, if I am of low worth, then death is your end, death is my end.",
+        "difficultWords": [
+          {
+            "term": "کم عیار",
+            "meaningUrdu": "کم قیمت یا ناقص"
+          },
+          {
+            "term": "برات",
+            "meaningUrdu": "بیزاری یا انجام"
+          }
+        ]
+      },
+      {
+        "verseIndex": 5,
+        "explanationUrdu": "وقت کی حقیقت ایک ایسے دریا کی طرح ہے جس میں دن اور رات کا فرق مٹ جاتا ہے۔",
+        "englishTranslation": "What else is the reality of your days and nights? A river of time in which there is neither day nor night.",
+        "difficultWords": [
+          {
+            "term": "حقیقت",
+            "meaningUrdu": "اصل"
+          },
+          {
+            "term": "رو",
+            "meaningUrdu": "بہاؤ"
+          }
+        ]
+      },
+      {
+        "verseIndex": 6,
+        "explanationUrdu": "دنیاوی فن پارے اور کام عارضی ہیں اور ان میں کوئی پائیداری نہیں ہے۔",
+        "englishTranslation": "All miracles of art are momentary and fleeting; the work of the world is unstable, the work of the world is unstable!",
+        "difficultWords": [
+          {
+            "term": "آنی و فانی",
+            "meaningUrdu": "عارضی اور ختم ہونے والا"
+          },
+          {
+            "term": "بے ثبات",
+            "meaningUrdu": "غیر پائیدار"
+          }
+        ]
+      },
+      {
+        "verseIndex": 7,
+        "explanationUrdu": "ہر چیز کا آغاز اور انجام فنا ہے، چاہے وہ پرانی ہو یا نئی۔",
+        "englishTranslation": "Beginning and end are destruction, inner and outer are destruction; whether the design be old or new, the final destination is destruction.",
+        "difficultWords": [
+          {
+            "term": "فنا",
+            "meaningUrdu": "مٹ جانا"
+          },
+          {
+            "term": "نقش کہن",
+            "meaningUrdu": "پرانی تصویر یا نشان"
+          }
+        ]
+      },
+      {
+        "verseIndex": 8,
+        "explanationUrdu": "صرف وہ کام پائیدار ہے جسے کسی مردِ خدا نے عشق کی بدولت مکمل کیا ہو۔",
+        "englishTranslation": "But there is a color of eternal stability in that design, which a man of God has perfected.",
+        "difficultWords": [
+          {
+            "term": "ثبات دوام",
+            "meaningUrdu": "ہمیشہ رہنے والی پائیداری"
+          },
+          {
+            "term": "مرد خدا",
+            "meaningUrdu": "اللہ کا نیک بندہ"
+          }
+        ]
+      },
+      {
+        "verseIndex": 9,
+        "explanationUrdu": "مردِ خدا کا عمل عشق سے روشن ہوتا ہے اور عشق ہی اصل زندگی ہے جس پر موت کا اثر نہیں ہوتا۔",
+        "englishTranslation": "The action of a man of God is illuminated by love; love is the essence of life, death is forbidden to it.",
+        "difficultWords": [
+          {
+            "term": "صاحب فروغ",
+            "meaningUrdu": "روشن"
+          },
+          {
+            "term": "حرام",
+            "meaningUrdu": "ممنوع"
+          }
+        ]
+      },
+      {
+        "verseIndex": 10,
+        "explanationUrdu": "اگرچہ زمانے کا بہاؤ تیز ہے، لیکن عشق خود ایک سیلاب کی طرح ہے جو وقت کے بہاؤ کو روکنے کی طاقت رکھتا ہے۔",
+        "englishTranslation": "Though the river of time is swift and fast-moving, love itself is a flood; it holds the flood in check.",
+        "difficultWords": [
+          {
+            "term": "تند و سبک سیر",
+            "meaningUrdu": "تیز رفتار"
+          },
+          {
+            "term": "سیل",
+            "meaningUrdu": "سیلاب"
+          }
+        ]
+      },
+      {
+        "verseIndex": 11,
+        "explanationUrdu": "عشق کے پیمانے میں موجودہ دور کے علاوہ بھی ایسے زمانے ہیں جن کا کوئی نام نہیں ہے۔",
+        "englishTranslation": "In the calendar of love, apart from the current era, there are other times which have no name.",
+        "difficultWords": [
+          {
+            "term": "تقویم",
+            "meaningUrdu": "کیلنڈر یا حساب"
+          },
+          {
+            "term": "عصررواں",
+            "meaningUrdu": "موجودہ دور"
+          }
+        ]
+      },
+      {
+        "verseIndex": 12,
+        "explanationUrdu": "عشق کو جبرئیل کی طاقت، مصطفیٰ کا دل اور خدا کا کلام قرار دیا گیا ہے۔",
+        "englishTranslation": "Love is the breath of Gabriel, love is the heart of the Chosen One; love is the messenger of God, love is the word of God.",
+        "difficultWords": [
+          {
+            "term": "دم",
+            "meaningUrdu": "سانس یا روح"
+          },
+          {
+            "term": "کلام",
+            "meaningUrdu": "بات یا پیغام"
+          }
+        ]
+      },
+      {
+        "verseIndex": 13,
+        "explanationUrdu": "عشق کی مستی سے ہی کائنات کا ذرہ ذرہ روشن ہے، یہ ایک ایسی شراب ہے جو سب سے اعلیٰ ہے۔",
+        "englishTranslation": "The body of the flower is radiant from the intoxication of love; love is the raw wine, love is the cup of the noble.",
+        "difficultWords": [
+          {
+            "term": "پیکر گل",
+            "meaningUrdu": "پھول کا جسم"
+          },
+          {
+            "term": "صہبائے خام",
+            "meaningUrdu": "کچی شراب"
+          },
+          {
+            "term": "کاس الکرام",
+            "meaningUrdu": "بزرگوں کا پیالہ"
+          }
+        ]
+      },
+      {
+        "verseIndex": 14,
+        "explanationUrdu": "عشق کے مختلف پہلو اور مقامات ہیں، یہ دین کا محافظ اور لشکروں کا سردار ہے۔",
+        "englishTranslation": "Love is the jurist of the sanctuary, love is the commander of armies; love is the traveler, it has thousands of stations.",
+        "difficultWords": [
+          {
+            "term": "فقیہ حرم",
+            "meaningUrdu": "حرم کا عالم"
+          },
+          {
+            "term": "امیر جنود",
+            "meaningUrdu": "لشکروں کا سردار"
+          },
+          {
+            "term": "ابن السبیل",
+            "meaningUrdu": "مسافر"
+          }
+        ]
+      },
+      {
+        "verseIndex": 15,
+        "explanationUrdu": "عشق ہی زندگی کے تاروں سے نغمہ پیدا کرتا ہے اور زندگی کو روشنی اور حرارت بخشتا ہے۔",
+        "englishTranslation": "From the plectrum of love comes the melody of the string of life; from love is the light of life, from love is the fire of life.",
+        "difficultWords": [
+          {
+            "term": "مضراب",
+            "meaningUrdu": "تار چھیڑنے کا آلہ"
+          },
+          {
+            "term": "نور",
+            "meaningUrdu": "روشنی"
+          },
+          {
+            "term": "نار",
+            "meaningUrdu": "آگ"
+          }
+        ]
+      },
+      {
+        "verseIndex": 16,
+        "explanationUrdu": "قرطبہ کی مسجد کا وجود عشق کی بدولت ہے، جو ہمیشہ رہنے والی حقیقت ہے۔",
+        "englishTranslation": "O Mosque of Cordoba! Your existence is from love; love is the embodiment of eternity, in which there is no coming and going.",
+        "difficultWords": [
+          {
+            "term": "سراپا دوام",
+            "meaningUrdu": "ہمیشہ رہنے والا"
+          },
+          {
+            "term": "رفت و بود",
+            "meaningUrdu": "آنا اور ہونا"
+          }
+        ]
+      },
+      {
+        "verseIndex": 17,
+        "explanationUrdu": "فن کا ہر معجزہ خونِ جگر (محنت اور لگن) سے ہی وجود میں آتا ہے۔",
+        "englishTranslation": "Whether it be color or brick and stone, harp or word and sound; the miracle of art is manifested through the blood of the heart.",
+        "difficultWords": [
+          {
+            "term": "خشت و سنگ",
+            "meaningUrdu": "اینٹ اور پتھر"
+          },
+          {
+            "term": "نمود",
+            "meaningUrdu": "ظاہر ہونا"
+          }
+        ]
+      },
+      {
+        "verseIndex": 18,
+        "explanationUrdu": "خونِ جگر کا ایک قطرہ بے جان پتھر کو دل بنا دیتا ہے اور اسی سے سوز و سرور پیدا ہوتا ہے۔",
+        "englishTranslation": "A drop of heart's blood makes a stone a heart; from heart's blood comes passion, joy, and song.",
+        "difficultWords": [
+          {
+            "term": "سل",
+            "meaningUrdu": "بڑا پتھر"
+          },
+          {
+            "term": "سوز و سرور",
+            "meaningUrdu": "تڑپ اور خوشی"
+          }
+        ]
+      },
+      {
+        "verseIndex": 19,
+        "explanationUrdu": "شاعر کہتا ہے کہ مسجد کی فضا دل کو روشن کرتی ہے اور اس کی اپنی شاعری دلوں کو کھولنے کا سبب بنتی ہے۔",
+        "englishTranslation": "Your atmosphere is heart-illuminating, my song is breast-burning; from you is the presence of hearts, from me is the opening of hearts.",
+        "difficultWords": [
+          {
+            "term": "دل فروز",
+            "meaningUrdu": "دل روشن کرنے والا"
+          },
+          {
+            "term": "کشود",
+            "meaningUrdu": "کھلنا"
+          }
+        ]
+      },
+      {
+        "verseIndex": 20,
+        "explanationUrdu": "انسان کا دل عرشِ معلیٰ سے کم نہیں، اگرچہ اس کی جسمانی حد مٹی تک ہے۔",
+        "englishTranslation": "The breast of man is not less than the exalted throne, even though the limit of this handful of dust is the blue sky.",
+        "difficultWords": [
+          {
+            "term": "عرش معلی",
+            "meaningUrdu": "بلند آسمان"
+          },
+          {
+            "term": "کف خاک",
+            "meaningUrdu": "مٹھی بھر مٹی"
+          },
+          {
+            "term": "سپہر کبود",
+            "meaningUrdu": "نیلا آسمان"
+          }
+        ]
+      },
+      {
+        "verseIndex": 21,
+        "explanationUrdu": "فرشتوں کو سجدہ تو میسر ہے لیکن انہیں انسان جیسی سوز و گداز والی عبادت نصیب نہیں۔",
+        "englishTranslation": "If the luminous being has the opportunity to prostrate, so what? It does not have the passion and melting of prostration.",
+        "difficultWords": [
+          {
+            "term": "پیکر نوری",
+            "meaningUrdu": "فرشتہ"
+          },
+          {
+            "term": "سوز و گداز",
+            "meaningUrdu": "تڑپ اور پگھلاؤ"
+          }
+        ]
+      },
+      {
+        "verseIndex": 22,
+        "explanationUrdu": "شاعر خود کو کافرِ ہندی کہتا ہے لیکن اس کے دل و لب پر اللہ کی یاد ہے۔",
+        "englishTranslation": "I am an Indian infidel, look at my zeal and longing; in my heart is prayer and salutation, on my lips is prayer and salutation.",
+        "difficultWords": [
+          {
+            "term": "کافر ہندی",
+            "meaningUrdu": "ہندوستان کا رہنے والا (شاعر کا عاجزانہ انداز)"
+          },
+          {
+            "term": "صلوہ و درود",
+            "meaningUrdu": "نماز اور درود"
+          }
+        ]
+      },
+      {
+        "verseIndex": 23,
+        "explanationUrdu": "شاعر کے ہر نغمے اور رگ و پے میں اللہ کی یاد بسی ہوئی ہے۔",
+        "englishTranslation": "Longing is in my melody, longing is in my flute; the song of 'Allah Hu' is in my veins and fibers.",
+        "difficultWords": [
+          {
+            "term": "لے",
+            "meaningUrdu": "آواز"
+          },
+          {
+            "term": "رگ و پے",
+            "meaningUrdu": "رگوں اور جسم کے اندر"
+          }
+        ]
+      },
+      {
+        "verseIndex": 24,
+        "explanationUrdu": "مسجد کا جلال و جمال مردِ خدا کی نشانی ہے، جیسے وہ خود جلیل و جمیل ہے۔",
+        "englishTranslation": "Your majesty and beauty are the proof of a man of God; he too is majestic and beautiful, you too are majestic and beautiful.",
+        "difficultWords": [
+          {
+            "term": "جلال و جمال",
+            "meaningUrdu": "شان اور خوبصورتی"
+          },
+          {
+            "term": "جلیل و جمیل",
+            "meaningUrdu": "بزرگ اور خوبصورت"
+          }
+        ]
+      },
+      {
+        "verseIndex": 25,
+        "explanationUrdu": "مسجد کے ستونوں کی کثرت صحرا میں کھجور کے درختوں کے ہجوم جیسی ہے۔",
+        "englishTranslation": "Your foundation is stable, your pillars are countless; as if there is a crowd of palm trees in the desert of Syria.",
+        "difficultWords": [
+          {
+            "term": "پائدار",
+            "meaningUrdu": "مضبوط"
+          },
+          {
+            "term": "ہجوم نخیل",
+            "meaningUrdu": "کھجور کے درختوں کا ہجوم"
+          }
+        ]
+      },
+      {
+        "verseIndex": 26,
+        "explanationUrdu": "مسجد کے در و بام پر وادیِ ایمن جیسا نور ہے اور اس کا منار جبرئیل کی جلوہ گاہ ہے۔",
+        "englishTranslation": "On your doors and roofs is the light of the Valley of Sinai; your high minaret is the place of manifestation for Gabriel.",
+        "difficultWords": [
+          {
+            "term": "وادی ایمن",
+            "meaningUrdu": "موسیٰ علیہ السلام والی وادی"
+          },
+          {
+            "term": "جلوہ گہ",
+            "meaningUrdu": "ظاہر ہونے کی جگہ"
+          }
+        ]
+      },
+      {
+        "verseIndex": 27,
+        "explanationUrdu": "مسلمان کبھی مٹ نہیں سکتا کیونکہ اس کی اذانیں کلیم اور خلیل کے رازوں کو ظاہر کرتی ہیں۔",
+        "englishTranslation": "The Muslim man can never be erased, for from his calls to prayer is revealed the secret of Moses and Abraham.",
+        "difficultWords": [
+          {
+            "term": "فاش",
+            "meaningUrdu": "ظاہر"
+          },
+          {
+            "term": "سر",
+            "meaningUrdu": "راز"
+          }
+        ]
+      },
+      {
+        "verseIndex": 28,
+        "explanationUrdu": "مسلمان کی وسعت کا اندازہ اس کے سمندروں اور دریاؤں سے لگایا جا سکتا ہے۔",
+        "englishTranslation": "His earth is without limits, his horizon is without boundaries; the wave of his sea is the Tigris, the Danube, and the Nile.",
+        "difficultWords": [
+          {
+            "term": "بے حدود",
+            "meaningUrdu": "حد کے بغیر"
+          },
+          {
+            "term": "بے ثغور",
+            "meaningUrdu": "سرحدوں کے بغیر"
+          }
+        ]
+      },
+      {
+        "verseIndex": 29,
+        "explanationUrdu": "مسلمان کے زمانے اور فسانے عجیب ہیں، اس نے پرانے عہد کو کوچ کا پیغام دیا ہے۔",
+        "englishTranslation": "His times are strange, his stories are unique; he has given the message of departure to the old era.",
+        "difficultWords": [
+          {
+            "term": "پیام رحیل",
+            "meaningUrdu": "کوچ کا پیغام"
+          }
+        ]
+      },
+      {
+        "verseIndex": 30,
+        "explanationUrdu": "مسلمان ذوق والوں کا ساقی اور میدانِ شوق کا شہسوار ہے۔",
+        "englishTranslation": "The cupbearer of the people of taste, the knight of the field of longing; his wine is pure, his sword is authentic.",
+        "difficultWords": [
+          {
+            "term": "ارباب ذوق",
+            "meaningUrdu": "ذوق رکھنے والے"
+          },
+          {
+            "term": "رحیق",
+            "meaningUrdu": "خالص شراب"
+          },
+          {
+            "term": "اصیل",
+            "meaningUrdu": "خالص یا اصلی"
+          }
+        ]
+      },
+      {
+        "verseIndex": 31,
+        "explanationUrdu": "وہ ایک سپاہی ہے جس کی ڈھال 'لا الہ' ہے اور تلوار کے سائے میں بھی اس کا پناہ گاہ یہی کلمہ ہے۔",
+        "englishTranslation": "He is a soldier, his armor is 'There is no god but God'; in the shadow of the sword, his refuge is 'There is no god but God'.",
+        "difficultWords": [
+          {
+            "term": "زرہ",
+            "meaningUrdu": "جنگی لباس"
+          },
+          {
+            "term": "پنہ",
+            "meaningUrdu": "پناہ"
+          }
+        ]
+      },
+      {
+        "verseIndex": 32,
+        "explanationUrdu": "مسجد کے ذریعے بندہ مومن کے دنوں کی تپش اور راتوں کے گداز کا راز آشکار ہوتا ہے۔",
+        "englishTranslation": "From you was revealed the secret of the believer; the heat of his days, the melting of his nights.",
+        "difficultWords": [
+          {
+            "term": "آشکار",
+            "meaningUrdu": "ظاہر"
+          },
+          {
+            "term": "تپش",
+            "meaningUrdu": "گرمی"
+          },
+          {
+            "term": "گداز",
+            "meaningUrdu": "پگھلاؤ"
+          }
+        ]
+      },
+      {
+        "verseIndex": 33,
+        "explanationUrdu": "بندہ مومن کا مقام بلند اور خیال عظیم ہے، اس کا سرور اور شوق سب سے الگ ہے۔",
+        "englishTranslation": "His station is high, his thought is great; his joy, his longing, his humility, his pride.",
+        "difficultWords": [
+          {
+            "term": "نیاز",
+            "meaningUrdu": "عاجزی"
+          },
+          {
+            "term": "ناز",
+            "meaningUrdu": "فخر"
+          }
+        ]
+      },
+      {
+        "verseIndex": 34,
+        "explanationUrdu": "بندہ مومن کا ہاتھ اللہ کا ہاتھ ہے، وہ غالب اور کام بنانے والا ہے۔",
+        "englishTranslation": "The hand of the believer is the hand of God; dominant, creator of work, solver of problems, maker of affairs.",
+        "difficultWords": [
+          {
+            "term": "کار آفریں",
+            "meaningUrdu": "کام پیدا کرنے والا"
+          },
+          {
+            "term": "کارساز",
+            "meaningUrdu": "کام بنانے والا"
+          }
+        ]
+      },
+      {
+        "verseIndex": 35,
+        "explanationUrdu": "وہ مٹی سے بنا ہے لیکن اس کی صفات نوری ہیں، وہ دونوں جہانوں سے بے نیاز ہے۔",
+        "englishTranslation": "Of earthly and heavenly nature, a servant with the attributes of the Master; his heart is indifferent to both worlds.",
+        "difficultWords": [
+          {
+            "term": "خاکی و نوری نہاد",
+            "meaningUrdu": "مٹی اور نور کی فطرت والا"
+          },
+          {
+            "term": "غنی",
+            "meaningUrdu": "بے پروا"
+          }
+        ]
+      },
+      {
+        "verseIndex": 36,
+        "explanationUrdu": "اس کی امیدیں کم اور مقاصد بڑے ہیں، اس کی ادا دل فریب ہے۔",
+        "englishTranslation": "His hopes are few, his purposes are great; his manner is heart-captivating, his gaze is heart-soothing.",
+        "difficultWords": [
+          {
+            "term": "قلیل",
+            "meaningUrdu": "تھوڑی"
+          },
+          {
+            "term": "جلیل",
+            "meaningUrdu": "بڑے"
+          }
+        ]
+      },
+      {
+        "verseIndex": 37,
+        "explanationUrdu": "وہ گفتگو میں نرم اور جستجو میں گرم ہے، ہر حال میں پاک دل ہے۔",
+        "englishTranslation": "Soft in speech, warm in search; whether it be war or gathering, he is pure-hearted and pure-natured.",
+        "difficultWords": [
+          {
+            "term": "رزم",
+            "meaningUrdu": "جنگ"
+          },
+          {
+            "term": "بزم",
+            "meaningUrdu": "محفل"
+          },
+          {
+            "term": "پاک باز",
+            "meaningUrdu": "پاک کردار"
+          }
+        ]
+      },
+      {
+        "verseIndex": 38,
+        "explanationUrdu": "مردِ خدا کا یقین حق کا نقطہ ہے، جبکہ باقی دنیا وہم و گمان ہے۔",
+        "englishTranslation": "The certainty of the man of God is the point of the compass of Truth; and this whole world is illusion, magic, and metaphor.",
+        "difficultWords": [
+          {
+            "term": "نقطہ پرکار",
+            "meaningUrdu": "پرکار کا مرکز"
+          },
+          {
+            "term": "وہم و طلسم و مجاز",
+            "meaningUrdu": "خیالی اور عارضی چیزیں"
+          }
+        ]
+      },
+      {
+        "verseIndex": 39,
+        "explanationUrdu": "وہ عقل کی آخری منزل اور عشق کا حاصل ہے، دنیا کی محفل میں وہی گرمی پیدا کرتا ہے۔",
+        "englishTranslation": "He is the destination of intellect, he is the achievement of love; in the circle of the horizons, he is the warmth of the gathering.",
+        "difficultWords": [
+          {
+            "term": "حلقہ آفاق",
+            "meaningUrdu": "دنیا کا دائرہ"
+          }
+        ]
+      },
+      {
+        "verseIndex": 40,
+        "explanationUrdu": "مسجد قرطبہ فن والوں کا کعبہ اور دین کی شان ہے۔",
+        "englishTranslation": "O Kaaba of the people of art! The majesty of the true religion; because of you, the land of Andalusia is honorable.",
+        "difficultWords": [
+          {
+            "term": "سطوت",
+            "meaningUrdu": "شان و شوکت"
+          },
+          {
+            "term": "حرم مرتبت",
+            "meaningUrdu": "حرم جیسی عزت والی"
+          }
+        ]
+      },
+      {
+        "verseIndex": 41,
+        "explanationUrdu": "اگر دنیا میں تیری کوئی مثال ہے تو وہ صرف مسلمان کے دل میں ہے۔",
+        "englishTranslation": "If there is a parallel to you in beauty under the sky, it is in the heart of the Muslim, and nowhere else.",
+        "difficultWords": [
+          {
+            "term": "گردوں",
+            "meaningUrdu": "آسمان"
+          },
+          {
+            "term": "نظیر",
+            "meaningUrdu": "مثال"
+          }
+        ]
+      },
+      {
+        "verseIndex": 42,
+        "explanationUrdu": "وہ عربی شہسوار جو خلقِ عظیم اور صدق و یقین کے حامل تھے۔",
+        "englishTranslation": "Ah, those men of Truth! Those Arab knights; possessors of 'great character', masters of truth and certainty.",
+        "difficultWords": [
+          {
+            "term": "شہسوار",
+            "meaningUrdu": "گھڑ سوار"
+          },
+          {
+            "term": "حامل",
+            "meaningUrdu": "اٹھانے والے"
+          }
+        ]
+      },
+      {
+        "verseIndex": 43,
+        "explanationUrdu": "ان کی حکومت سے یہ راز کھلتا ہے کہ اہل دل کی سلطنت فقر ہے، شاہی نہیں۔",
+        "englishTranslation": "From whose rule this strange secret is revealed; the kingdom of the people of heart is poverty, not kingship.",
+        "difficultWords": [
+          {
+            "term": "رمز غریب",
+            "meaningUrdu": "انوکھا راز"
+          },
+          {
+            "term": "فقر",
+            "meaningUrdu": "درویشی"
+          }
+        ]
+      },
+      {
+        "verseIndex": 44,
+        "explanationUrdu": "ان کی نگاہوں نے مشرق و مغرب کی تربیت کی اور یورپ کی تاریکی میں ان کی عقل راہ دکھانے والی تھی۔",
+        "englishTranslation": "Whose eyes trained the East and the West; in the darkness of Europe, their intellect was the path-seeing guide.",
+        "difficultWords": [
+          {
+            "term": "ظلمت",
+            "meaningUrdu": "اندھیرا"
+          },
+          {
+            "term": "خرد",
+            "meaningUrdu": "عقل"
+          }
+        ]
+      },
+      {
+        "verseIndex": 45,
+        "explanationUrdu": "ان کے خون کی بدولت آج بھی اندلسی خوش دل اور روشن جبیں ہیں۔",
+        "englishTranslation": "Due to whose blood, even today the Andalusians are; happy-hearted and sociable, simple and bright-faced.",
+        "difficultWords": [
+          {
+            "term": "طفیل",
+            "meaningUrdu": "بدولت"
+          },
+          {
+            "term": "گرم اختلاط",
+            "meaningUrdu": "ملنسار"
+          }
+        ]
+      },
+      {
+        "verseIndex": 46,
+        "explanationUrdu": "آج بھی اس دیس میں خوبصورت آنکھیں اور دل نشیں تیر موجود ہیں۔",
+        "englishTranslation": "Even today in this land, the gazelle-like eye is common; and the arrows of the eyes are still heart-piercing.",
+        "difficultWords": [
+          {
+            "term": "چشم غزال",
+            "meaningUrdu": "ہرن جیسی آنکھ"
+          },
+          {
+            "term": "دل نشیں",
+            "meaningUrdu": "دل میں اتر جانے والے"
+          }
+        ]
+      },
+      {
+        "verseIndex": 47,
+        "explanationUrdu": "اس کی ہواؤں میں یمن کی خوشبو اور نواؤں میں حجاز کا رنگ ہے۔",
+        "englishTranslation": "The scent of Yemen is still in its winds; the color of Hejaz is still in its melodies.",
+        "difficultWords": [
+          {
+            "term": "بوئے یمن",
+            "meaningUrdu": "یمن کی خوشبو"
+          }
+        ]
+      },
+      {
+        "verseIndex": 48,
+        "explanationUrdu": "ستارے تیری زمین کو دیکھ رہے ہیں، افسوس کہ صدیوں سے یہاں اذان کی آواز نہیں آئی۔",
+        "englishTranslation": "In the eyes of the stars, your earth is the sky; alas, for centuries your atmosphere has been without the call to prayer.",
+        "difficultWords": [
+          {
+            "term": "دیدہ انجم",
+            "meaningUrdu": "ستاروں کی آنکھ"
+          },
+          {
+            "term": "بے اذاں",
+            "meaningUrdu": "اذان کے بغیر"
+          }
+        ]
+      },
+      {
+        "verseIndex": 49,
+        "explanationUrdu": "عشق کا قافلہ کہاں ہے جو سخت جان ہے؟",
+        "englishTranslation": "In which valley is it, in which destination is it; the caravan of love, the hard-lived!",
+        "difficultWords": [
+          {
+            "term": "بلا خیز",
+            "meaningUrdu": "مصیبت پیدا کرنے والا"
+          },
+          {
+            "term": "سخت جاں",
+            "meaningUrdu": "مشکلات برداشت کرنے والا"
+          }
+        ]
+      },
+      {
+        "verseIndex": 50,
+        "explanationUrdu": "جرمنی نے اصلاحِ دین کی شورش دیکھی جس نے پرانے نشان مٹا دیے۔",
+        "englishTranslation": "Germany has seen the turmoil of religious reform; which did not leave the signs of the old anywhere.",
+        "difficultWords": [
+          {
+            "term": "شورش",
+            "meaningUrdu": "ہنگامہ"
+          },
+          {
+            "term": "نقش کہن",
+            "meaningUrdu": "پرانے نشان"
+          }
+        ]
+      },
+      {
+        "verseIndex": 51,
+        "explanationUrdu": "پادریوں کی عصمت حرفِ غلط بن گئی اور فکر کی کشتی رواں ہو گئی۔",
+        "englishTranslation": "The sanctity of the priest became a wrong word; and the boat of thought became moving.",
+        "difficultWords": [
+          {
+            "term": "عصمت",
+            "meaningUrdu": "پاکیزگی"
+          },
+          {
+            "term": "پیر کنشت",
+            "meaningUrdu": "چرچ کا پادری"
+          }
+        ]
+      },
+      {
+        "verseIndex": 52,
+        "explanationUrdu": "فرانس نے بھی انقلاب دیکھا جس سے مغربی دنیا بدل گئی۔",
+        "englishTranslation": "The eye of France has also seen a revolution; by which the world of the Westerners was transformed.",
+        "difficultWords": [
+          {
+            "term": "دگرگوں",
+            "meaningUrdu": "بدل جانا"
+          }
+        ]
+      },
+      {
+        "verseIndex": 53,
+        "explanationUrdu": "رومی ملت بھی پرانی روش چھوڑ کر تجدید سے جوان ہو گئی۔",
+        "englishTranslation": "The Roman-descended nation, old through traditionalism; became young again through the pleasure of renewal.",
+        "difficultWords": [
+          {
+            "term": "کہنہ پرستی",
+            "meaningUrdu": "پرانی چیزوں کی پرستش"
+          },
+          {
+            "term": "لذت تجدید",
+            "meaningUrdu": "نئی چیزوں کا مزہ"
+          }
+        ]
+      },
+      {
+        "verseIndex": 54,
+        "explanationUrdu": "آج مسلمان کی روح میں وہی بے چینی ہے، یہ خدا کا راز ہے جسے زبان بیان نہیں کر سکتی۔",
+        "englishTranslation": "In the soul of the Muslim is the same restlessness today; this is a divine secret, the tongue cannot say it.",
+        "difficultWords": [
+          {
+            "term": "اضطراب",
+            "meaningUrdu": "بے چینی"
+          },
+          {
+            "term": "راز خدائی",
+            "meaningUrdu": "اللہ کا راز"
+          }
+        ]
+      },
+      {
+        "verseIndex": 55,
+        "explanationUrdu": "دیکھنا یہ ہے کہ اس سمندر کی تہہ سے کیا نکلتا ہے اور آسمان کیا رنگ بدلتا ہے۔",
+        "englishTranslation": "Let us see what jumps from the bottom of this sea; what color the blue dome changes!",
+        "difficultWords": [
+          {
+            "term": "بحر",
+            "meaningUrdu": "سمندر"
+          },
+          {
+            "term": "گنبد نیلو فری",
+            "meaningUrdu": "نیلا آسمان"
+          }
+        ]
+      },
+      {
+        "verseIndex": 56,
+        "explanationUrdu": "پہاڑوں میں سورج غروب ہو رہا ہے اور بادلوں پر سرخی چھائی ہوئی ہے۔",
+        "englishTranslation": "In the valley of the mountains, the cloud is drowned in twilight; the sun has left behind heaps of Badakhshan rubies.",
+        "difficultWords": [
+          {
+            "term": "شفق",
+            "meaningUrdu": "غروب کے وقت کی سرخی"
+          },
+          {
+            "term": "سحاب",
+            "meaningUrdu": "بادل"
+          },
+          {
+            "term": "لعل بدخشاں",
+            "meaningUrdu": "قیمتی پتھر"
+          }
+        ]
+      },
+      {
+        "verseIndex": 57,
+        "explanationUrdu": "دیہاتی لڑکی کا گیت سادہ اور پر سوز ہے، جوانی کا دور دل کے لیے سیلاب کی طرح ہے۔",
+        "englishTranslation": "Simple and full of passion is the song of the peasant girl; for the boat of the heart, the era of youth is a flood.",
+        "difficultWords": [
+          {
+            "term": "دختر دہقاں",
+            "meaningUrdu": "کسان کی بیٹی"
+          },
+          {
+            "term": "عہد شباب",
+            "meaningUrdu": "جوانی کا دور"
+          }
+        ]
+      },
+      {
+        "verseIndex": 58,
+        "explanationUrdu": "دریا کے کنارے کوئی کسی اور زمانے کا خواب دیکھ رہا ہے۔",
+        "englishTranslation": "O great flowing river! On your bank, someone; is dreaming of another era.",
+        "difficultWords": [
+          {
+            "term": "آب روان کبیر",
+            "meaningUrdu": "بڑا بہتا ہوا دریا"
+          }
+        ]
+      },
+      {
+        "verseIndex": 59,
+        "explanationUrdu": "نئی دنیا ابھی تقدیر کے پردے میں ہے، لیکن شاعر کو اس کی صبح صاف نظر آ رہی ہے۔",
+        "englishTranslation": "The new world is still in the veil of destiny; in my eyes, its dawn is unveiled.",
+        "difficultWords": [
+          {
+            "term": "عالم نو",
+            "meaningUrdu": "نئی دنیا"
+          },
+          {
+            "term": "سحر",
+            "meaningUrdu": "صبح"
+          }
+        ]
+      },
+      {
+        "verseIndex": 60,
+        "explanationUrdu": "اگر میں اپنے افکار کا پردہ اٹھا دوں تو مغرب میری آواز کی تاب نہ لا سکے گا۔",
+        "englishTranslation": "If I lift the veil from the face of thoughts; the West will not be able to bear the heat of my melodies.",
+        "difficultWords": [
+          {
+            "term": "چہرئہ افکار",
+            "meaningUrdu": "خیالات کا چہرہ"
+          },
+          {
+            "term": "فرنگ",
+            "meaningUrdu": "مغرب"
+          }
+        ]
+      },
+      {
+        "verseIndex": 61,
+        "explanationUrdu": "جس زندگی میں انقلاب نہ ہو وہ موت ہے، قوموں کی روح کشمکشِ انقلاب سے زندہ رہتی ہے۔",
+        "englishTranslation": "That life which has no revolution is death; the life of nations is the struggle of revolution.",
+        "difficultWords": [
+          {
+            "term": "انقلاب",
+            "meaningUrdu": "تبدیلی"
+          },
+          {
+            "term": "روح امم",
+            "meaningUrdu": "قوموں کی روح"
+          }
+        ]
+      },
+      {
+        "verseIndex": 62,
+        "explanationUrdu": "وہ قوم تلوار کی طرح ہے جو ہر وقت اپنے عمل کا حساب رکھتی ہے۔",
+        "englishTranslation": "That nation is like a sword in the hand of destiny; which takes account of its actions every moment.",
+        "difficultWords": [
+          {
+            "term": "دست قضا",
+            "meaningUrdu": "تقدیر کا ہاتھ"
+          },
+          {
+            "term": "حساب",
+            "meaningUrdu": "شمار"
+          }
+        ]
+      },
+      {
+        "verseIndex": 63,
+        "explanationUrdu": "خونِ جگر کے بغیر سب نقش ناتمام ہیں اور نغمہ بھی بے اثر ہے۔",
+        "englishTranslation": "All designs are incomplete without heart's blood; the melody is a raw desire without heart's blood.",
+        "difficultWords": [
+          {
+            "term": "ناتمام",
+            "meaningUrdu": "ادھورا"
+          },
+          {
+            "term": "سودائے خام",
+            "meaningUrdu": "کچا خیال"
+          }
+        ]
+      }
+    ],
+    "reflectionQuestion": "How does the poet use the metaphor of the 'river of time' to contrast the fleeting nature of worldly achievements with the eternal quality of love?",
+    "takeaway": "The poem emphasizes that true permanence in human history is achieved not through material power, but through the 'blood of the heart'—the passion, sincerity, and spiritual dedication that define the 'man of God'.",
+    "themes": [
+      "Time and Eternity",
+      "The Power of Love",
+      "Islamic History and Identity",
+      "The Necessity of Revolution",
+      "Spiritual vs Material Achievement"
+    ],
+    "historicalContext": {
+      "period": "1932",
+      "place": "Cordoba, Spain",
+      "summaryUrdu": "یہ نظم علامہ اقبال کے دورہ ہسپانیہ کے دوران 1932 میں لکھی گئی، جب انہوں نے مسجد قرطبہ کا دورہ کیا۔",
+      "summaryEnglish": "This poem was written during Allama Iqbal's visit to Spain in 1932, specifically inspired by his visit to the Mosque of Cordoba.",
+      "confidence": "verified",
+      "sourceNote": "The title and metadata explicitly state the poem was written in the land of Spain, specifically Cordoba."
+    },
+    "editorialWarnings": [
+      "The interpretation of 'Kafir-e-Hindi' is a poetic self-reference and should not be taken literally as a religious classification.",
+      "The historical references to Germany, France, and Rome are used as philosophical examples of national renewal and should not be treated as a comprehensive political history.",
+      "The final line of the poem was restored based on editorial repair notes; ensure the text matches the intended critical edition."
+    ]
+  }
+}

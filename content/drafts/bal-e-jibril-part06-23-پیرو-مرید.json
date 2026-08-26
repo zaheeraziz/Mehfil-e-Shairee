@@ -1,0 +1,1564 @@
+{
+  "schemaVersion": 1,
+  "id": "bal-e-jibril-part06-23-پیرو-مرید",
+  "status": "draft",
+  "generatedAt": "2026-08-26T13:29:26.283Z",
+  "generator": {
+    "provider": "google-gemini-ai-studio",
+    "model": "gemini-3.1-flash-lite"
+  },
+  "usage": {
+    "source": "summed generateContent.usageMetadata",
+    "inputTokens": 6562,
+    "cachedInputTokens": 0,
+    "outputTokens": 10848,
+    "thinkingTokens": 0,
+    "totalTokens": 17410
+  },
+  "cost": {
+    "currency": "USD",
+    "tier": "paid-standard",
+    "inputUsd": 0.0016405,
+    "uncachedInputUsd": 0.0016405,
+    "cachedInputUsd": 0,
+    "outputUsd": 0.016272000000000002,
+    "totalUsd": 0.0179125,
+    "rates": {
+      "inputPerMillionTokens": 0.25,
+      "cachedInputPerMillionTokens": 0.025,
+      "outputPerMillionTokens": 1.5,
+      "outputIncludesThinking": true
+    },
+    "pricingCheckedOn": "2026-06-25",
+    "pricingSourceUrl": "https://ai.google.dev/gemini-api/docs/pricing"
+  },
+  "source": {
+    "id": "bal-e-jibril-part06-23-پیرو-مرید",
+    "title": "پیرو مرید",
+    "sourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part06/23.htm",
+    "legacySourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part06/23.htm",
+    "sequence": 141,
+    "section": {
+      "key": "part06",
+      "kind": "poem",
+      "collection": "بالِ جبریل · منظومات"
+    },
+    "collection": "بالِ جبریل · منظومات",
+    "sourceChecked": true,
+    "importStatus": "reviewed_against_iqbal_academy_html",
+    "reviewNotes": [
+      "Promoted from full-book Academy import for batch generation.",
+      "Generated explanation, translation, context, and word meanings still require editorial review before public use.",
+      "Importer repair: Separated مرید ہندی and پیر رومی speaker labels from 58 complete dialogue couplets and retained each speaker as verse metadata."
+    ],
+    "verses": [
+      {
+        "speaker": "مرید ہندی",
+        "lines": [
+          "چشم بینا سے ہے جاری جوئے خوں",
+          "علم حاضر سے ہے دیں زار و زبوں!"
+        ]
+      },
+      {
+        "speaker": "پیر رومی",
+        "lines": [
+          "علم را بر تن زنی مارے بود",
+          "علم را بر دل زنی یارے بود"
+        ]
+      },
+      {
+        "speaker": "مرید ہندی",
+        "lines": [
+          "اے امام عاشقان دردمند!",
+          "یاد ہے مجھ کو ترا حرف بلند"
+        ]
+      },
+      {
+        "speaker": "مرید ہندی",
+        "lines": [
+          "خشک مغز و خشک تار و خشک پوست",
+          "از کجا می آید ایں آواز دوست،"
+        ]
+      },
+      {
+        "speaker": "مرید ہندی",
+        "lines": [
+          "دور حاضر مست چنگ و بے سرور",
+          "بے ثبات و بے یقین و بے حضور"
+        ]
+      },
+      {
+        "speaker": "مرید ہندی",
+        "lines": [
+          "کیا خبر اس کو کہ ہے یہ راز کیا",
+          "دوست کیا ہے، دوست کی آواز کیا"
+        ]
+      },
+      {
+        "speaker": "مرید ہندی",
+        "lines": [
+          "آہ، یورپ با فروغ و تاب ناک",
+          "نغمہ اس کو کھینچتا ہے سوئے خاک"
+        ]
+      },
+      {
+        "speaker": "پیر رومی",
+        "lines": [
+          "بر سماع راست ہر کس چیر نیست",
+          "طعمہء ہر مرغکے انجیر نیست"
+        ]
+      },
+      {
+        "speaker": "مرید ہندی",
+        "lines": [
+          "پڑھ لیے میں نے علوم شرق و غرب",
+          "روح میں باقی ہے اب تک درد و کرب"
+        ]
+      },
+      {
+        "speaker": "پیر رومی",
+        "lines": [
+          "دست ہر نا اہل بیمارت کند",
+          "سوئے مادر آکہ تیمارت کند"
+        ]
+      },
+      {
+        "speaker": "مرید ہندی",
+        "lines": [
+          "اے نگہ تیری مرے دل کی کشاد",
+          "کھول مجھ پر نکتہء حکم جہاد"
+        ]
+      },
+      {
+        "speaker": "پیر رومی",
+        "lines": [
+          "نقش حق را ہم بہ امر حق شکن",
+          "بر زجاج دوست سنگ دوست زن"
+        ]
+      },
+      {
+        "speaker": "مرید ہندی",
+        "lines": [
+          "ہے نگاہ خاوراں مسحور غرب",
+          "حور جنت سے ہے خوشتر حور غرب"
+        ]
+      },
+      {
+        "speaker": "پیر رومی",
+        "lines": [
+          "ظاہر نقرہ گر اسپید است و نو",
+          "دست و جامہ ہم سیہ گردو ازو!"
+        ]
+      },
+      {
+        "speaker": "مرید ہندی",
+        "lines": [
+          "آہ مکتب کا جوان گرم خوں!",
+          "ساحر افرنگ کا صید زبوں!"
+        ]
+      },
+      {
+        "speaker": "پیر رومی",
+        "lines": [
+          "مرغ پر نارستہ چوں پراں شود",
+          "طعمہء ہر گربہء دراں شود"
+        ]
+      },
+      {
+        "speaker": "مرید ہندی",
+        "lines": [
+          "تا کجا آویزش دین و وطن",
+          "جوہر جاں پر مقدم ہے بدن!"
+        ]
+      },
+      {
+        "speaker": "پیر رومی",
+        "lines": [
+          "قلب پہلو می زندہ با زر بشب",
+          "انتظار روز می دارد ذہب"
+        ]
+      },
+      {
+        "speaker": "مرید ہندی",
+        "lines": [
+          "سر آدم سے مجھے آگاہ کر",
+          "خاک کے ذرے کو مہر و ماہ کر!"
+        ]
+      },
+      {
+        "speaker": "پیر رومی",
+        "lines": [
+          "ظاہرش را پشہء آرد بچرخ",
+          "باطنش آمد محیط ہفت چرخ"
+        ]
+      },
+      {
+        "speaker": "مرید ہندی",
+        "lines": [
+          "خاک تیرے نور سے روشن بصر",
+          "غایت آدم خبر ہے یا نظر؟"
+        ]
+      },
+      {
+        "speaker": "پیر رومی",
+        "lines": [
+          "آدمی دید است، باقی پوست است",
+          "دید آں باشد کہ دید دوست است"
+        ]
+      },
+      {
+        "speaker": "مرید ہندی",
+        "lines": [
+          "زندہ ہے مشرق تری گفتار سے",
+          "امتےں مرتی ہیں کس آزار سے؟"
+        ]
+      },
+      {
+        "speaker": "پیر رومی",
+        "lines": [
+          "ہر ہلاک امت پیشیں کہ بود",
+          "زانکہ بر جندل گماں بردند عود"
+        ]
+      },
+      {
+        "speaker": "مرید ہندی",
+        "lines": [
+          "اب مسلماں میں نہیں وہ رنگ و بو",
+          "سرد کیونکر ہو گیا اس کا لہو؟"
+        ]
+      },
+      {
+        "speaker": "پیر رومی",
+        "lines": [
+          "تا دل صاحبدلے نامد بہ درد",
+          "ہیچ قومے را خدا رسوا نہ کرد"
+        ]
+      },
+      {
+        "speaker": "مرید ہندی",
+        "lines": [
+          "گرچہ بے رونق ہے بازار وجود",
+          "کون سے سودے میں ہے مردوں کا سود؟"
+        ]
+      },
+      {
+        "speaker": "پیر رومی",
+        "lines": [
+          "زیرکی بفروش و حیرانی بخر",
+          "زیرکی ظن است و حیرانی نظر"
+        ]
+      },
+      {
+        "speaker": "مرید ہندی",
+        "lines": [
+          "ہم نفس میرے سلاطیں کے ندیم",
+          "میں فقیر بے کلاہ و بے گلیم!"
+        ]
+      },
+      {
+        "speaker": "پیر رومی",
+        "lines": [
+          "بندئہ یک مرد روشن دل شوی",
+          "بہ کہ بر فرق سر شاہاں روی"
+        ]
+      },
+      {
+        "speaker": "مرید ہندی",
+        "lines": [
+          "اے شریک مستی خاصان بدر",
+          "میں نہیں سمجھا حدیث جبر و قدر!"
+        ]
+      },
+      {
+        "speaker": "پیر رومی",
+        "lines": [
+          "بال بازاں را سوے سلطاں برد",
+          "بال زاغاں را بگورستاں برد"
+        ]
+      },
+      {
+        "speaker": "مرید ہندی",
+        "lines": [
+          "کاروبار خسروی یا راہبی",
+          "کیا ہے آخر غایت دین نبی؟"
+        ]
+      },
+      {
+        "speaker": "پیر رومی",
+        "lines": [
+          "مصلحت در دین ما جنگ و شکوہ",
+          "مصلحت در دین عیسی غار و کوہ"
+        ]
+      },
+      {
+        "speaker": "مرید ہندی",
+        "lines": [
+          "کس طرح قابو میں آئے آب و گل",
+          "کس طرح بیدار ہو سینے میں دل؟"
+        ]
+      },
+      {
+        "speaker": "پیر رومی",
+        "lines": [
+          "بندہ باش و بر زمیں رو چوں سمند",
+          "چوں جنازہ نے کہ بر گردن برند"
+        ]
+      },
+      {
+        "speaker": "مرید ہندی",
+        "lines": [
+          "سر دیں ادراک میں آتا نہیں",
+          "کس طرح آئے قیامت کا یقیں؟"
+        ]
+      },
+      {
+        "speaker": "پیر رومی",
+        "lines": [
+          "پس قیامت شو قیامت را ببیں",
+          "دیدن ہر چیز را شرط است ایں"
+        ]
+      },
+      {
+        "speaker": "مرید ہندی",
+        "lines": [
+          "آسماں میں راہ کرتی ہے خودی",
+          "صید مہر و ماہ کرتی ہے خودی"
+        ]
+      },
+      {
+        "speaker": "مرید ہندی",
+        "lines": [
+          "بے حضور و با فروغ و بے فراغ",
+          "اپنے نخچیروں کے ہاتھوں داغ داغ!"
+        ]
+      },
+      {
+        "speaker": "پیر رومی",
+        "lines": [
+          "آں کہ ارزد صید را عشق است و بس",
+          "لیکن او کے گنجد اندر دام کس!"
+        ]
+      },
+      {
+        "speaker": "مرید ہندی",
+        "lines": [
+          "تجھ پہ روشن ہے ضمیر کائنات",
+          "کس طرح محکم ہو ملت کی حیات؟"
+        ]
+      },
+      {
+        "speaker": "پیر رومی",
+        "lines": [
+          "دانہ باشی مرغکانت برچنند",
+          "غنچہ باشی کود کانت برکنند"
+        ]
+      },
+      {
+        "speaker": "پیر رومی",
+        "lines": [
+          "دانہ پنہاں کن سراپا دام شو",
+          "غنچہ پنہاں کن گیاہ بام شو"
+        ]
+      },
+      {
+        "speaker": "مرید ہندی",
+        "lines": [
+          "تو یہ کہتا ہے کہ دل کی کر تلاش",
+          "طالب دل باش و در پیکار باش"
+        ]
+      },
+      {
+        "speaker": "مرید ہندی",
+        "lines": [
+          "جو مرا دل ہے، مرے سینے میں ہے",
+          "میرا جوہر میرے آئینے میں ہے"
+        ]
+      },
+      {
+        "speaker": "پیر رومی",
+        "lines": [
+          "تو ہمی گوئی مرا دل نیز ہست",
+          "دل فراز عرش باشد نے بہ پست"
+        ]
+      },
+      {
+        "speaker": "پیر رومی",
+        "lines": [
+          "تو دل خود را دلے پنداشتی",
+          "جستجوے اہل دل بگذاشتی"
+        ]
+      },
+      {
+        "speaker": "مرید ہندی",
+        "lines": [
+          "آسمانوں پر مرا فکر بلند",
+          "میں زمیں پر خوار و زار و دردمند"
+        ]
+      },
+      {
+        "speaker": "مرید ہندی",
+        "lines": [
+          "کار دنیا میں رہا جاتا ہوں میں",
+          "ٹھوکریں اس راہ میں کھاتا ہوں میں"
+        ]
+      },
+      {
+        "speaker": "مرید ہندی",
+        "lines": [
+          "کیوں مرے بس کا نہیں کار زمیں",
+          "ابلہ دنیا ہے کیوں دانائے دیں؟"
+        ]
+      },
+      {
+        "speaker": "پیر رومی",
+        "lines": [
+          "آں کہ بر افلاک رفتارش بود",
+          "بر زمیں رفتن چہ دشوارش بود"
+        ]
+      },
+      {
+        "speaker": "مرید ہندی",
+        "lines": [
+          "علم و حکمت کا ملے کیونکر سراغ",
+          "کس طرح ہاتھ آئے سوز و درد و داغ"
+        ]
+      },
+      {
+        "speaker": "پیر رومی",
+        "lines": [
+          "علم و حکمت زاید نان حلال",
+          "عشق و رقت آید از نان حلال"
+        ]
+      },
+      {
+        "speaker": "مرید ہندی",
+        "lines": [
+          "ہے زمانے کا تقاضا انجمن",
+          "اور بے خلوت نہیں سوز سخن!"
+        ]
+      },
+      {
+        "speaker": "پیر رومی",
+        "lines": [
+          "خلوت از اغیار باید، نے ز یار",
+          "پوستیں بہر دے آمد، نے بہار"
+        ]
+      },
+      {
+        "speaker": "مرید ہندی",
+        "lines": [
+          "ہند میں اب نور ہے باقی نہ سوز",
+          "اہل دل اس دیس میں ہیں تیرہ روز!"
+        ]
+      },
+      {
+        "speaker": "پیر رومی",
+        "lines": [
+          "کار مرداں روشنی و گرمی است",
+          "کار دوناں حیلہ و بے شرمی است"
+        ]
+      }
+    ],
+    "verification": {
+      "source": "Iqbal Academy Pakistan Unicode HTML",
+      "checkedOn": "2026-08-26",
+      "note": "Promoted from the full-book Academy import for batch generation."
+    }
+  },
+  "annotations": {
+    "reflectionQuestion": "How does the dialogue between the 'Indian Disciple' and 'Rumi' challenge the modern seeker to balance intellectual pursuit with spiritual intuition?",
+    "takeaway": "True wisdom is not merely the accumulation of secular knowledge, but the cultivation of a heart that perceives the divine, requiring both internal discipline and a rejection of superficial worldly values.",
+    "themes": [
+      "Spiritual guidance",
+      "Critique of modernity",
+      "The nature of the heart (Qalb)",
+      "Intellectual vs. intuitive knowledge",
+      "The legacy of Rumi"
+    ],
+    "historicalContext": {
+      "period": "1935",
+      "place": "Lahore, British India",
+      "summaryUrdu": "یہ نظم بالِ جبریل کا حصہ ہے جو اقبال کے فکری ارتقاء کے پختہ دور کی عکاس ہے۔ اس میں رومی کو مرشد کے طور پر پیش کر کے اقبال نے اپنے فلسفہ خودی اور عشق کی وضاحت کی ہے۔",
+      "summaryEnglish": "This poem is part of Bal-e-Jibril, reflecting the mature phase of Iqbal's intellectual development. By presenting Rumi as a spiritual guide, Iqbal articulates his philosophy of Khudi (Selfhood) and Ishq (Divine Love).",
+      "confidence": "verified",
+      "sourceNote": "The poem is included in the 1935 collection Bal-e-Jibril. Historical context is based on the publication date of the collection."
+    },
+    "editorialWarnings": [
+      "The poem is a complex philosophical dialogue; translations should be approached with caution regarding the technical Sufi terminology used by Rumi.",
+      "The speaker labels 'Murid-e-Hindi' and 'Pir-e-Rumi' are structural devices and should not be interpreted as a literal historical encounter.",
+      "The Persian verses attributed to Rumi are Iqbal's own compositions in the style of Rumi, not direct quotes from the Masnavi."
+    ],
+    "verseAnnotations": [
+      {
+        "verseIndex": 0,
+        "explanationUrdu": "مرید ہندی کہتا ہے کہ بصیرت رکھنے والی آنکھوں سے خون کے آنسو بہہ رہے ہیں اور موجودہ دور کا علم دین کو کمزور اور خستہ حال کر رہا ہے۔",
+        "englishTranslation": "From the insightful eye flows a stream of blood; by the science of the present, the faith is wretched and weak.",
+        "difficultWords": [
+          {
+            "term": "چشم بینا",
+            "meaningUrdu": "بصیرت والی آنکھ"
+          },
+          {
+            "term": "جوئے خوں",
+            "meaningUrdu": "خون کی ندی"
+          },
+          {
+            "term": "علم حاضر",
+            "meaningUrdu": "موجودہ دور کا علم"
+          },
+          {
+            "term": "زار و زبوں",
+            "meaningUrdu": "کمزور اور خستہ حال"
+          }
+        ]
+      },
+      {
+        "verseIndex": 1,
+        "explanationUrdu": "پیر رومی جواب دیتے ہیں کہ اگر علم کو صرف جسم پر لاگو کرو تو وہ سانپ کی طرح نقصان دہ ہے، لیکن اگر اسے دل میں اتار لو تو وہ دوست بن جاتا ہے۔",
+        "englishTranslation": "If you strike science upon the body, it is a snake; if you strike science upon the heart, it is a friend.",
+        "difficultWords": [
+          {
+            "term": "علم",
+            "meaningUrdu": "جانکاری"
+          },
+          {
+            "term": "مارے",
+            "meaningUrdu": "سانپ"
+          },
+          {
+            "term": "یارے",
+            "meaningUrdu": "دوست"
+          }
+        ]
+      },
+      {
+        "verseIndex": 2,
+        "explanationUrdu": "مرید ہندی کہتا ہے کہ اے دردمند عاشقوں کے پیشوا، مجھے آپ کا وہ بلند پایہ قول یاد ہے۔",
+        "englishTranslation": "O leader of the suffering lovers! I remember your lofty word.",
+        "difficultWords": [
+          {
+            "term": "امام عاشقان",
+            "meaningUrdu": "عاشقوں کا پیشوا"
+          },
+          {
+            "term": "دردمند",
+            "meaningUrdu": "تکلیف اٹھانے والا"
+          },
+          {
+            "term": "حرف بلند",
+            "meaningUrdu": "اونچی بات"
+          }
+        ]
+      },
+      {
+        "verseIndex": 3,
+        "explanationUrdu": "مرید کہتا ہے کہ جب انسان کا ظاہر اور باطن خشک ہو چکا ہو تو اسے دوست کی آواز کہاں سے سنائی دے سکتی ہے۔",
+        "englishTranslation": "Dry brain, dry string, and dry skin; from where does this voice of the Friend come?",
+        "difficultWords": [
+          {
+            "term": "خشک مغز",
+            "meaningUrdu": "بے کیف دماغ"
+          },
+          {
+            "term": "خشک تار",
+            "meaningUrdu": "بے اثر ساز"
+          },
+          {
+            "term": "خشک پوست",
+            "meaningUrdu": "بے جان جسم"
+          }
+        ]
+      },
+      {
+        "verseIndex": 4,
+        "explanationUrdu": "مرید کہتا ہے کہ موجودہ دور موسیقی میں تو مست ہے لیکن اس میں روحانی سرور نہیں ہے، یہ دور بے ثبات اور یقین سے خالی ہے۔",
+        "englishTranslation": "The present age is intoxicated with music but without spiritual joy; unstable, without certainty, and without presence.",
+        "difficultWords": [
+          {
+            "term": "مست چنگ",
+            "meaningUrdu": "موسیقی میں ڈوبا ہوا"
+          },
+          {
+            "term": "بے سرور",
+            "meaningUrdu": "روحانی خوشی سے خالی"
+          },
+          {
+            "term": "بے ثبات",
+            "meaningUrdu": "غیر مستقل"
+          },
+          {
+            "term": "بے حضور",
+            "meaningUrdu": "غفلت میں ڈوبا ہوا"
+          }
+        ]
+      },
+      {
+        "verseIndex": 5,
+        "explanationUrdu": "مرید کہتا ہے کہ اس دور کو کیا خبر کہ یہ راز کیا ہے، اور دوست اور اس کی آواز کی حقیقت کیا ہے۔",
+        "englishTranslation": "What does it know what this secret is; what is the Friend, and what is the voice of the Friend?",
+        "difficultWords": [
+          {
+            "term": "راز",
+            "meaningUrdu": "بھید"
+          }
+        ]
+      },
+      {
+        "verseIndex": 6,
+        "explanationUrdu": "مرید کہتا ہے کہ یورپ بظاہر بہت روشن اور تابناک ہے، لیکن اس کا نغمہ انسان کو مادی دنیا کی طرف کھینچتا ہے۔",
+        "englishTranslation": "Ah, Europe is bright and radiant, but its melody pulls it towards the dust.",
+        "difficultWords": [
+          {
+            "term": "فروغ",
+            "meaningUrdu": "روشنی"
+          },
+          {
+            "term": "تاب ناک",
+            "meaningUrdu": "چمکدار"
+          },
+          {
+            "term": "سوئے خاک",
+            "meaningUrdu": "مٹی کی طرف"
+          }
+        ]
+      },
+      {
+        "verseIndex": 7,
+        "explanationUrdu": "پیر رومی جواب دیتے ہیں کہ ہر کوئی سچے سماع کو سمجھنے کی صلاحیت نہیں رکھتا، ہر پرندے کی خوراک انجیر نہیں ہوتی۔",
+        "englishTranslation": "Not everyone is capable of true listening; the food of every little bird is not the fig.",
+        "difficultWords": [
+          {
+            "term": "سماع راست",
+            "meaningUrdu": "سچا روحانی سننا"
+          },
+          {
+            "term": "چیر",
+            "meaningUrdu": "قابل"
+          },
+          {
+            "term": "طعمہ",
+            "meaningUrdu": "خوراک"
+          },
+          {
+            "term": "مرغکے",
+            "meaningUrdu": "چھوٹا پرندہ"
+          }
+        ]
+      },
+      {
+        "verseIndex": 8,
+        "explanationUrdu": "مرید کہتا ہے کہ میں نے مشرق و مغرب کے تمام علوم پڑھ لیے ہیں، لیکن میری روح میں اب بھی درد اور کرب باقی ہے۔",
+        "englishTranslation": "I have read the sciences of the East and West; yet in my soul, there remains pain and anguish.",
+        "difficultWords": [
+          {
+            "term": "علوم",
+            "meaningUrdu": "علم کی جمع"
+          },
+          {
+            "term": "درد و کرب",
+            "meaningUrdu": "تکلیف اور بے چینی"
+          }
+        ]
+      },
+      {
+        "verseIndex": 9,
+        "explanationUrdu": "پیر رومی نصیحت کرتے ہیں کہ ہر نا اہل شخص کا ساتھ تمہیں بیمار کر دے گا، اس لیے اپنی اصل کی طرف لوٹ آؤ تاکہ وہ تمہارا علاج کر سکے۔",
+        "englishTranslation": "The hand of every unworthy person will make you sick; come towards the mother so that she may nurse you.",
+        "difficultWords": [
+          {
+            "term": "نا اہل",
+            "meaningUrdu": "ناکام یا غیر مستحق"
+          },
+          {
+            "term": "بیمارت",
+            "meaningUrdu": "تمہیں بیمار"
+          },
+          {
+            "term": "تیمارت",
+            "meaningUrdu": "تمہاری دیکھ بھال"
+          }
+        ]
+      },
+      {
+        "verseIndex": 10,
+        "explanationUrdu": "مرید ہندی اپنے پیر سے درخواست کرتا ہے کہ آپ کی نظر میرے دل کے لیے کشادگی کا باعث ہے، لہذا مجھے جہاد کے حکم کا پوشیدہ نکتہ سمجھا دیں۔",
+        "englishTranslation": "O you whose gaze is the opening of my heart, reveal to me the point of the command of Jihad.",
+        "difficultWords": [
+          {
+            "term": "نگہ",
+            "meaningUrdu": "نظر"
+          },
+          {
+            "term": "کشاد",
+            "meaningUrdu": "کھلاؤ، وسعت"
+          },
+          {
+            "term": "نکتہ",
+            "meaningUrdu": "باریک بات"
+          }
+        ]
+      },
+      {
+        "verseIndex": 11,
+        "explanationUrdu": "پیر رومی جواب دیتے ہیں کہ اللہ کے حکم سے قائم کردہ چیز کو اللہ ہی کے حکم سے توڑنا چاہیے، یعنی دوست کے شیشے پر دوست کا ہی پتھر مارنا چاہیے۔",
+        "englishTranslation": "Break the impression of Truth only by the command of Truth; strike the stone of the Friend upon the glass of the Friend.",
+        "difficultWords": [
+          {
+            "term": "نقش",
+            "meaningUrdu": "تصویر، اثر"
+          },
+          {
+            "term": "زجاج",
+            "meaningUrdu": "شیشہ"
+          }
+        ]
+      },
+      {
+        "verseIndex": 12,
+        "explanationUrdu": "مرید کہتا ہے کہ مشرق کے لوگوں کی نظریں مغرب کی تہذیب سے متاثر ہو چکی ہیں، انہیں جنت کی حوروں سے زیادہ مغرب کی عورتیں پسند ہیں۔",
+        "englishTranslation": "The gaze of the Easterners is enchanted by the West; the houris of the West are more pleasing than the houris of Paradise.",
+        "difficultWords": [
+          {
+            "term": "خاوراں",
+            "meaningUrdu": "مشرق کے لوگ"
+          },
+          {
+            "term": "مسحور",
+            "meaningUrdu": "جادو زدہ"
+          },
+          {
+            "term": "خوشتر",
+            "meaningUrdu": "زیادہ بہتر"
+          }
+        ]
+      },
+      {
+        "verseIndex": 13,
+        "explanationUrdu": "پیر رومی فرماتے ہیں کہ مغربی تہذیب بظاہر چمکدار اور نئی معلوم ہوتی ہے، لیکن اس کے ساتھ رہنے سے انسان کے ہاتھ اور لباس بھی کالے ہو جاتے ہیں۔",
+        "englishTranslation": "Outwardly, silver is white and new, but the hand and the garment also become black from it!",
+        "difficultWords": [
+          {
+            "term": "نقرہ",
+            "meaningUrdu": "چاندی"
+          },
+          {
+            "term": "اسپید",
+            "meaningUrdu": "سفید"
+          }
+        ]
+      },
+      {
+        "verseIndex": 14,
+        "explanationUrdu": "مرید افسوس کا اظہار کرتا ہے کہ مکتب کا نوجوان جوشیلے خون والا ہے، مگر وہ مغربی جادوگروں کا کمزور شکار بن چکا ہے۔",
+        "englishTranslation": "Alas for the hot-blooded youth of the school! The helpless prey of the magician of the West!",
+        "difficultWords": [
+          {
+            "term": "مکتب",
+            "meaningUrdu": "اسکول، مدرسہ"
+          },
+          {
+            "term": "ساحر",
+            "meaningUrdu": "جادوگر"
+          },
+          {
+            "term": "صید",
+            "meaningUrdu": "شکار"
+          },
+          {
+            "term": "زبوں",
+            "meaningUrdu": "کمزور، عاجز"
+          }
+        ]
+      },
+      {
+        "verseIndex": 15,
+        "explanationUrdu": "پیر رومی مثال دیتے ہیں کہ جس پرندے کے پر ابھی پورے نہ نکلے ہوں، اگر وہ اڑنے کی کوشش کرے تو ہر گلی کی بلی کا شکار بن جاتا ہے۔",
+        "englishTranslation": "When a bird with undeveloped wings flies, it becomes the prey of every cat in the alley.",
+        "difficultWords": [
+          {
+            "term": "پر نارستہ",
+            "meaningUrdu": "جس کے پر ابھی نہ نکلے ہوں"
+          },
+          {
+            "term": "طعمہ",
+            "meaningUrdu": "خوراک، شکار"
+          },
+          {
+            "term": "گربہ",
+            "meaningUrdu": "بلی"
+          }
+        ]
+      },
+      {
+        "verseIndex": 16,
+        "explanationUrdu": "مرید پوچھتا ہے کہ دین اور وطن کی کشمکش کب تک رہے گی، آج کل لوگ روح کے جوہر پر جسم کو ترجیح دیتے ہیں۔",
+        "englishTranslation": "How long will the conflict between religion and homeland last? The body is given precedence over the essence of the soul!",
+        "difficultWords": [
+          {
+            "term": "آویزش",
+            "meaningUrdu": "کشمکش، لڑائی"
+          },
+          {
+            "term": "جوہر",
+            "meaningUrdu": "اصل، حقیقت"
+          },
+          {
+            "term": "مقدم",
+            "meaningUrdu": "پہلے، ترجیح"
+          }
+        ]
+      },
+      {
+        "verseIndex": 17,
+        "explanationUrdu": "پیر رومی کہتے ہیں کہ جس کا دل رات بھر سونے کی محبت میں زندہ رہے، وہ سونا (دولت) حاصل کرنے کے لیے دن بھر انتظار کرتا رہتا ہے۔",
+        "englishTranslation": "The heart that remains alive with gold at night, keeps waiting for the day to acquire gold.",
+        "difficultWords": [
+          {
+            "term": "قلب",
+            "meaningUrdu": "دل"
+          },
+          {
+            "term": "زر",
+            "meaningUrdu": "سونا، دولت"
+          },
+          {
+            "term": "ذہب",
+            "meaningUrdu": "سونا"
+          }
+        ]
+      },
+      {
+        "verseIndex": 18,
+        "explanationUrdu": "مرید کہتا ہے کہ مجھے انسان کی حقیقت سے آگاہ کریں، تاکہ میں مٹی کے ذرے کو سورج اور چاند کی طرح روشن کر سکوں۔",
+        "englishTranslation": "Make me aware of the secret of Adam, and make the particle of dust into a sun and moon!",
+        "difficultWords": [
+          {
+            "term": "سر",
+            "meaningUrdu": "راز"
+          },
+          {
+            "term": "مہر",
+            "meaningUrdu": "سورج"
+          },
+          {
+            "term": "ماہ",
+            "meaningUrdu": "چاند"
+          }
+        ]
+      },
+      {
+        "verseIndex": 19,
+        "explanationUrdu": "پیر رومی جواب دیتے ہیں کہ انسان کی ظاہری حالت تو ایک مچھر جیسی ہے جو ہوا میں اڑتا ہے، لیکن اس کا باطن ساتوں آسمانوں کا احاطہ کیے ہوئے ہے۔",
+        "englishTranslation": "Outwardly, a gnat lifts him to the sky, but inwardly he has come to encompass the seven heavens.",
+        "difficultWords": [
+          {
+            "term": "پشہ",
+            "meaningUrdu": "مچھر"
+          },
+          {
+            "term": "باطن",
+            "meaningUrdu": "اندرونی حالت"
+          },
+          {
+            "term": "محیط",
+            "meaningUrdu": "گھیرنے والا"
+          }
+        ]
+      },
+      {
+        "verseIndex": 20,
+        "explanationUrdu": "مرید ہندی کہتا ہے کہ اے پیر، آپ کے نورِ معرفت سے میری آنکھیں روشن ہو گئی ہیں۔ اب یہ بتائیں کہ انسان کی انتہا صرف خبر (معلومات) حاصل کرنا ہے یا حقیقت کا مشاہدہ (نظر) کرنا؟",
+        "englishTranslation": "The earth is illuminated by your light, O master; is the ultimate goal of man information or vision?",
+        "difficultWords": [
+          {
+            "term": "بصر",
+            "meaningUrdu": "آنکھ، بصارت"
+          },
+          {
+            "term": "غایت",
+            "meaningUrdu": "انتہا، مقصد"
+          }
+        ]
+      },
+      {
+        "verseIndex": 21,
+        "explanationUrdu": "پیر رومی جواب دیتے ہیں کہ انسان کی اصل حقیقت اس کا مشاہدہ (دید) ہے، باقی سب کچھ تو محض ظاہری جسم یا چھلکا ہے۔ حقیقی دید وہی ہے جس میں محبوبِ حقیقی کا دیدار ہو۔",
+        "englishTranslation": "Man is vision, the rest is but skin; vision is that which is the vision of the Friend.",
+        "difficultWords": [
+          {
+            "term": "دید",
+            "meaningUrdu": "مشاہدہ، دیکھنا"
+          },
+          {
+            "term": "پوست",
+            "meaningUrdu": "کھال، چھلکا"
+          }
+        ]
+      },
+      {
+        "verseIndex": 22,
+        "explanationUrdu": "مرید کہتا ہے کہ آپ کی باتوں سے مشرق میں زندگی کی لہر دوڑ گئی ہے۔ پھر یہ بتائیں کہ امتیں کس بیماری یا سبب سے ہلاک ہو جاتی ہیں؟",
+        "englishTranslation": "The East is alive with your speech; from what malady do nations die?",
+        "difficultWords": [
+          {
+            "term": "گفتار",
+            "meaningUrdu": "بات چیت، کلام"
+          },
+          {
+            "term": "آزار",
+            "meaningUrdu": "بیماری، تکلیف"
+          }
+        ]
+      },
+      {
+        "verseIndex": 23,
+        "explanationUrdu": "پیر رومی فرماتے ہیں کہ گزشتہ امتوں کی ہلاکت کی وجہ یہ تھی کہ انہوں نے پتھر کو عود (خوشبودار لکڑی) سمجھ لیا، یعنی انہوں نے غیر حقیقی چیزوں کو قیمتی سمجھ لیا۔",
+        "englishTranslation": "Every destruction of a past nation was such, that they mistook stone for incense.",
+        "difficultWords": [
+          {
+            "term": "ہلاک",
+            "meaningUrdu": "تباہی، بربادی"
+          },
+          {
+            "term": "پیشیں",
+            "meaningUrdu": "پہلے گزرے ہوئے"
+          },
+          {
+            "term": "جندل",
+            "meaningUrdu": "پتھر"
+          },
+          {
+            "term": "عود",
+            "meaningUrdu": "خوشبودار لکڑی"
+          }
+        ]
+      },
+      {
+        "verseIndex": 24,
+        "explanationUrdu": "مرید پوچھتا ہے کہ اب مسلمانوں میں وہ پہلے جیسا جوش و خروش نہیں رہا۔ ان کا خون (جذبہ) ٹھنڈا کیوں پڑ گیا ہے؟",
+        "englishTranslation": "Now there is no such color and scent in the Muslims; how did their blood become cold?",
+        "difficultWords": [
+          {
+            "term": "رنگ و بو",
+            "meaningUrdu": "کیفیت، اثر"
+          },
+          {
+            "term": "لہو",
+            "meaningUrdu": "خون، جذبہ"
+          }
+        ]
+      },
+      {
+        "verseIndex": 25,
+        "explanationUrdu": "پیر رومی جواب دیتے ہیں کہ جب تک کسی صاحبِ دل انسان کا دل درد سے معمور نہ ہو، خدا کسی قوم کو رسوا نہیں کرتا۔ یعنی دل کا درد ختم ہونا ہی زوال کی وجہ ہے۔",
+        "englishTranslation": "Until the heart of a man of heart comes to pain, God has not disgraced any nation.",
+        "difficultWords": [
+          {
+            "term": "صاحبدلے",
+            "meaningUrdu": "صاحبِ دل، باخبر انسان"
+          },
+          {
+            "term": "رسوا",
+            "meaningUrdu": "بدنام، ذلیل"
+          }
+        ]
+      },
+      {
+        "verseIndex": 26,
+        "explanationUrdu": "مرید کہتا ہے کہ اگرچہ دنیا کا بازار بے رونق ہو چکا ہے، تو پھر وہ کون سا سودا (تجارت) ہے جس میں مردانِ حق کا فائدہ ہے؟",
+        "englishTranslation": "Although the market of existence is lusterless, in which trade is the profit of the men of truth?",
+        "difficultWords": [
+          {
+            "term": "بے رونق",
+            "meaningUrdu": "پھیکا، بے کیف"
+          },
+          {
+            "term": "سودے",
+            "meaningUrdu": "تجارت، معاملہ"
+          }
+        ]
+      },
+      {
+        "verseIndex": 27,
+        "explanationUrdu": "پیر رومی نصیحت کرتے ہیں کہ عقل پرستی کو بیچ ڈالو اور حیرانی (عشق کی کیفیت) کو خرید لو۔ عقل صرف گمان ہے جبکہ حیرانی ہی اصل بصیرت ہے۔",
+        "englishTranslation": "Sell cleverness and buy bewilderment; cleverness is conjecture and bewilderment is vision.",
+        "difficultWords": [
+          {
+            "term": "زیرکی",
+            "meaningUrdu": "عقلمندی، ہوشیاری"
+          },
+          {
+            "term": "حیرانی",
+            "meaningUrdu": "عشق کی کیفیت، استغراق"
+          },
+          {
+            "term": "ظن",
+            "meaningUrdu": "گمان، شک"
+          }
+        ]
+      },
+      {
+        "verseIndex": 28,
+        "explanationUrdu": "مرید کہتا ہے کہ میرے ہم عصر لوگ بادشاہوں کے درباری ہیں، جبکہ میں ایک فقیر ہوں جس کے پاس نہ کلاہ ہے اور نہ ہی اوڑھنے کے لیے گلیم۔",
+        "englishTranslation": "My contemporaries are companions of kings, I am a beggar without a cap and without a cloak!",
+        "difficultWords": [
+          {
+            "term": "ہم نفس",
+            "meaningUrdu": "ساتھی، ہم عصر"
+          },
+          {
+            "term": "سلاطیں",
+            "meaningUrdu": "بادشاہ"
+          },
+          {
+            "term": "ندیم",
+            "meaningUrdu": "دوست، درباری"
+          },
+          {
+            "term": "کلاہ",
+            "meaningUrdu": "ٹوپی"
+          },
+          {
+            "term": "گلیم",
+            "meaningUrdu": "کمبل، چادر"
+          }
+        ]
+      },
+      {
+        "verseIndex": 29,
+        "explanationUrdu": "پیر رومی فرماتے ہیں کہ کسی روشن دل انسان کا غلام بن جانا، بادشاہوں کے سر پر سوار ہونے (حکمرانی کرنے) سے بہتر ہے۔",
+        "englishTranslation": "To become the slave of one enlightened man is better than walking upon the heads of kings.",
+        "difficultWords": [
+          {
+            "term": "بندئہ",
+            "meaningUrdu": "غلام، بندہ"
+          },
+          {
+            "term": "روشن دل",
+            "meaningUrdu": "صاحبِ بصیرت"
+          },
+          {
+            "term": "فرق",
+            "meaningUrdu": "سر"
+          }
+        ]
+      },
+      {
+        "verseIndex": 30,
+        "explanationUrdu": "مرید ہندی اپنے پیر سے مخاطب ہو کر کہتا ہے کہ اے وہ شخص جو جنگِ بدر کے مجاہدین کی روحانی کیفیت میں شریک ہے، مجھے تقدیر اور انسان کے اختیار کے مسئلے کی سمجھ نہیں آ رہی۔",
+        "englishTranslation": "O you who share in the ecstasy of the chosen ones of Badr, I do not understand the discourse on predestination and free will.",
+        "difficultWords": [
+          {
+            "term": "شریک",
+            "meaningUrdu": "حصہ دار"
+          },
+          {
+            "term": "مستی",
+            "meaningUrdu": "وجد"
+          },
+          {
+            "term": "خاصان",
+            "meaningUrdu": "منتخب لوگ"
+          },
+          {
+            "term": "حدیث",
+            "meaningUrdu": "بات"
+          },
+          {
+            "term": "جبر",
+            "meaningUrdu": "مجبوری"
+          },
+          {
+            "term": "قدر",
+            "meaningUrdu": "اختیار"
+          }
+        ]
+      },
+      {
+        "verseIndex": 31,
+        "explanationUrdu": "پیر رومی جواب دیتے ہیں کہ باز کے پر اسے بادشاہ کی طرف لے جاتے ہیں، جبکہ کوے کے پر اسے قبرستان کی طرف لے جاتے ہیں۔ یعنی انسان کی ہمت اور نیت اس کی منزل کا تعین کرتی ہے۔",
+        "englishTranslation": "The wings of a falcon carry it towards the Sultan, the wings of a crow carry it to the graveyard.",
+        "difficultWords": [
+          {
+            "term": "بال",
+            "meaningUrdu": "پر"
+          },
+          {
+            "term": "بازاں",
+            "meaningUrdu": "باز"
+          },
+          {
+            "term": "سلطاں",
+            "meaningUrdu": "بادشاہ"
+          },
+          {
+            "term": "زاغاں",
+            "meaningUrdu": "کوے"
+          },
+          {
+            "term": "گورستاں",
+            "meaningUrdu": "قبرستان"
+          }
+        ]
+      },
+      {
+        "verseIndex": 32,
+        "explanationUrdu": "مرید پوچھتا ہے کہ کیا دینِ نبوی کا اصل مقصد دنیاوی بادشاہت ہے یا رہبانیت اور گوشہ نشینی؟",
+        "englishTranslation": "Is the business of kingship or monasticism the ultimate goal of the Prophet's religion?",
+        "difficultWords": [
+          {
+            "term": "خسروی",
+            "meaningUrdu": "بادشاہت"
+          },
+          {
+            "term": "راہبی",
+            "meaningUrdu": "ترکِ دنیا"
+          },
+          {
+            "term": "غایت",
+            "meaningUrdu": "انتہائی مقصد"
+          }
+        ]
+      },
+      {
+        "verseIndex": 33,
+        "explanationUrdu": "پیر رومی بتاتے ہیں کہ ہمارے دین میں مصلحت جنگ اور شان و شوکت ہے، جبکہ عیسائیت میں مصلحت غاروں اور پہاڑوں میں گوشہ نشین ہونا ہے۔",
+        "englishTranslation": "The wisdom in our religion is war and majesty, the wisdom in the religion of Jesus is the cave and the mountain.",
+        "difficultWords": [
+          {
+            "term": "مصلحت",
+            "meaningUrdu": "بہتری"
+          },
+          {
+            "term": "شکوہ",
+            "meaningUrdu": "شان و شوکت"
+          }
+        ]
+      },
+      {
+        "verseIndex": 34,
+        "explanationUrdu": "مرید سوال کرتا ہے کہ انسان اپنی مادی خواہشات پر کیسے قابو پائے اور اس کے دل میں روحانی بیداری کیسے پیدا ہو؟",
+        "englishTranslation": "How can one gain control over the physical body, and how can the heart be awakened within the chest?",
+        "difficultWords": [
+          {
+            "term": "آب و گل",
+            "meaningUrdu": "مٹی اور پانی یعنی جسم"
+          },
+          {
+            "term": "بیدار",
+            "meaningUrdu": "جاگنا"
+          }
+        ]
+      },
+      {
+        "verseIndex": 35,
+        "explanationUrdu": "پیر رومی نصیحت کرتے ہیں کہ زمین پر گھوڑے کی طرح مستعد رہو، نہ کہ ایسے جنازے کی طرح جسے دوسرے کندھوں پر اٹھائے پھرتے ہیں۔",
+        "englishTranslation": "Be a servant and walk on the earth like a steed, not like a corpse that is carried on shoulders.",
+        "difficultWords": [
+          {
+            "term": "بندہ",
+            "meaningUrdu": "غلام"
+          },
+          {
+            "term": "سمند",
+            "meaningUrdu": "تیز رفتار گھوڑا"
+          },
+          {
+            "term": "جنازہ",
+            "meaningUrdu": "میت"
+          }
+        ]
+      },
+      {
+        "verseIndex": 36,
+        "explanationUrdu": "مرید کہتا ہے کہ دین کے راز میری سمجھ میں نہیں آتے، آخر قیامت کا یقین کیسے حاصل ہو؟",
+        "englishTranslation": "The secret of religion does not come into my understanding, how can the certainty of the Day of Judgment come?",
+        "difficultWords": [
+          {
+            "term": "سر",
+            "meaningUrdu": "راز"
+          },
+          {
+            "term": "ادراک",
+            "meaningUrdu": "سمجھ"
+          },
+          {
+            "term": "یقیں",
+            "meaningUrdu": "یقین"
+          }
+        ]
+      },
+      {
+        "verseIndex": 37,
+        "explanationUrdu": "پیر رومی جواب دیتے ہیں کہ پہلے خود قیامت جیسی کیفیت پیدا کرو، تب ہی تم قیامت کو دیکھ سکو گے، کیونکہ کسی چیز کو دیکھنے کے لیے اس کا مشاہدہ شرط ہے۔",
+        "englishTranslation": "Then become the resurrection and witness the resurrection, for to see every thing, this is the condition.",
+        "difficultWords": [
+          {
+            "term": "قیامت",
+            "meaningUrdu": "حشر"
+          },
+          {
+            "term": "دیدن",
+            "meaningUrdu": "دیکھنا"
+          },
+          {
+            "term": "شرط",
+            "meaningUrdu": "لازمی امر"
+          }
+        ]
+      },
+      {
+        "verseIndex": 38,
+        "explanationUrdu": "مرید کہتا ہے کہ خودی آسمانوں تک رسائی حاصل کرتی ہے اور سورج و چاند کو اپنا شکار بناتی ہے۔",
+        "englishTranslation": "The self makes its way into the heavens, the self hunts the sun and the moon.",
+        "difficultWords": [
+          {
+            "term": "خودی",
+            "meaningUrdu": "انا"
+          },
+          {
+            "term": "صید",
+            "meaningUrdu": "شکار"
+          }
+        ]
+      },
+      {
+        "verseIndex": 39,
+        "explanationUrdu": "مرید کہتا ہے کہ خودی بغیر کسی ظاہری حضور کے، روشنی کے ساتھ اور بغیر کسی تھکن کے، اپنے شکار کیے ہوئے لوگوں کے ہاتھوں خود زخمی ہے۔",
+        "englishTranslation": "Without presence and with radiance and without fatigue, wounded by the hands of its own prey!",
+        "difficultWords": [
+          {
+            "term": "حضور",
+            "meaningUrdu": "موجودگی"
+          },
+          {
+            "term": "فروغ",
+            "meaningUrdu": "روشنی"
+          },
+          {
+            "term": "فراغ",
+            "meaningUrdu": "آرام"
+          },
+          {
+            "term": "نخچیروں",
+            "meaningUrdu": "شکار"
+          },
+          {
+            "term": "داغ",
+            "meaningUrdu": "زخم"
+          }
+        ]
+      },
+      {
+        "verseIndex": 40,
+        "explanationUrdu": "رومی فرماتے ہیں کہ عشق ہی وہ واحد چیز ہے جو شکار ہونے کے لائق ہے، لیکن عشق کسی کے جال میں قید نہیں ہو سکتا۔",
+        "englishTranslation": "That which is worthy of being hunted is Love alone, but how can it be contained within anyone's net!",
+        "difficultWords": [
+          {
+            "term": "ارزد",
+            "meaningUrdu": "قدر رکھتا ہے"
+          },
+          {
+            "term": "صید",
+            "meaningUrdu": "شکار"
+          },
+          {
+            "term": "دام",
+            "meaningUrdu": "جال"
+          }
+        ]
+      },
+      {
+        "verseIndex": 41,
+        "explanationUrdu": "مرید پوچھتا ہے کہ آپ پر کائنات کا بھید کھلا ہے، تو بتائیں کہ ملت کی زندگی کیسے مضبوط ہو سکتی ہے؟",
+        "englishTranslation": "The conscience of the universe is clear to you; how can the life of the nation become firm?",
+        "difficultWords": [
+          {
+            "term": "روشن",
+            "meaningUrdu": "واضح"
+          },
+          {
+            "term": "ضمیر",
+            "meaningUrdu": "باطن"
+          },
+          {
+            "term": "محکم",
+            "meaningUrdu": "مضبوط"
+          }
+        ]
+      },
+      {
+        "verseIndex": 42,
+        "explanationUrdu": "رومی نصیحت کرتے ہیں کہ اگر تم دانہ بنو گے تو پرندے تمہیں چگ لیں گے، اور اگر غنچہ بنو گے تو بچے تمہیں توڑ لیں گے۔",
+        "englishTranslation": "If you are a grain, the birds will peck you; if you are a bud, the children will pluck you.",
+        "difficultWords": [
+          {
+            "term": "دانہ",
+            "meaningUrdu": "بیج"
+          },
+          {
+            "term": "مرغکانت",
+            "meaningUrdu": "تمہارے پرندے"
+          },
+          {
+            "term": "برچنند",
+            "meaningUrdu": "چگ لیں گے"
+          },
+          {
+            "term": "غنچہ",
+            "meaningUrdu": "کلی"
+          },
+          {
+            "term": "برکنند",
+            "meaningUrdu": "توڑ لیں گے"
+          }
+        ]
+      },
+      {
+        "verseIndex": 43,
+        "explanationUrdu": "رومی مشورہ دیتے ہیں کہ خود کو چھپا کر جال بن جاؤ، اور اپنی حقیقت کو پوشیدہ رکھ کر چھت پر اگنے والی گھاس کی طرح بن جاؤ۔",
+        "englishTranslation": "Hide the grain and become a net entirely; hide the bud and become the grass of the roof.",
+        "difficultWords": [
+          {
+            "term": "پنہاں",
+            "meaningUrdu": "چھپا ہوا"
+          },
+          {
+            "term": "سراپا",
+            "meaningUrdu": "مکمل طور پر"
+          },
+          {
+            "term": "گیاہ",
+            "meaningUrdu": "گھاس"
+          }
+        ]
+      },
+      {
+        "verseIndex": 44,
+        "explanationUrdu": "مرید کہتا ہے کہ آپ دل کی تلاش کا حکم دیتے ہیں اور جدوجہد میں رہنے کو کہتے ہیں۔",
+        "englishTranslation": "You say this, that seek the heart; be a seeker of the heart and be in struggle.",
+        "difficultWords": [
+          {
+            "term": "طالب",
+            "meaningUrdu": "تلاش کرنے والا"
+          },
+          {
+            "term": "پیکار",
+            "meaningUrdu": "جدوجہد"
+          }
+        ]
+      },
+      {
+        "verseIndex": 45,
+        "explanationUrdu": "مرید کا دعویٰ ہے کہ میرا دل میرے سینے میں موجود ہے اور میری اصل حقیقت میرے آئینے میں نظر آتی ہے۔",
+        "englishTranslation": "The heart that is mine is in my chest; my essence is in my mirror.",
+        "difficultWords": [
+          {
+            "term": "جوہر",
+            "meaningUrdu": "ذاتی حقیقت"
+          }
+        ]
+      },
+      {
+        "verseIndex": 46,
+        "explanationUrdu": "رومی جواب دیتے ہیں کہ تم کہتے ہو میرے پاس بھی دل ہے، مگر حقیقی دل عرش کی بلندیوں پر ہوتا ہے، پستی میں نہیں۔",
+        "englishTranslation": "You say that I also have a heart; the heart is at the height of the throne, not in the lowliness.",
+        "difficultWords": [
+          {
+            "term": "فراز",
+            "meaningUrdu": "بلندی"
+          },
+          {
+            "term": "پست",
+            "meaningUrdu": "نیچائی"
+          }
+        ]
+      },
+      {
+        "verseIndex": 47,
+        "explanationUrdu": "رومی کہتے ہیں کہ تم نے اپنے گوشت کے لوتھڑے کو ہی دل سمجھ لیا اور اہل دل کی تلاش چھوڑ دی۔",
+        "englishTranslation": "You considered your own heart a heart; you abandoned the search for the people of the heart.",
+        "difficultWords": [
+          {
+            "term": "پنداشتی",
+            "meaningUrdu": "سمجھ لیا"
+          },
+          {
+            "term": "جستجوے",
+            "meaningUrdu": "تلاش"
+          }
+        ]
+      },
+      {
+        "verseIndex": 48,
+        "explanationUrdu": "مرید کہتا ہے کہ میری سوچ تو آسمانوں پر بلند ہے، لیکن میں زمین پر ذلیل، پریشان اور دردمند ہوں۔",
+        "englishTranslation": "My thought is high in the heavens; I am disgraced, miserable, and sorrowful on the earth.",
+        "difficultWords": [
+          {
+            "term": "خوار",
+            "meaningUrdu": "ذلیل"
+          },
+          {
+            "term": "زار",
+            "meaningUrdu": "پریشان"
+          },
+          {
+            "term": "دردمند",
+            "meaningUrdu": "دکھیا"
+          }
+        ]
+      },
+      {
+        "verseIndex": 49,
+        "explanationUrdu": "مرید کہتا ہے کہ میں دنیاوی کاموں میں الجھا ہوا ہوں اور اس راستے میں ٹھوکریں کھا رہا ہوں۔",
+        "englishTranslation": "I remain in the work of the world; I am stumbling on this path.",
+        "difficultWords": [
+          {
+            "term": "کار",
+            "meaningUrdu": "کام"
+          },
+          {
+            "term": "ٹھوکریں",
+            "meaningUrdu": "گرنا"
+          }
+        ]
+      },
+      {
+        "verseIndex": 50,
+        "explanationUrdu": "مرید ہندی سوال کرتا ہے کہ دنیا کے کام میرے بس میں کیوں نہیں ہیں اور دنیا دار لوگ دین کے معاملے میں نادان کیوں نظر آتے ہیں۔",
+        "englishTranslation": "Why is the work of the world not within my control? Why is the world foolish regarding the wise man of faith?",
+        "difficultWords": [
+          {
+            "term": "بس",
+            "meaningUrdu": "قابو"
+          },
+          {
+            "term": "ابلہ",
+            "meaningUrdu": "نادان"
+          },
+          {
+            "term": "دانائے دیں",
+            "meaningUrdu": "دین کا سمجھ بوجھ رکھنے والا"
+          }
+        ]
+      },
+      {
+        "verseIndex": 51,
+        "explanationUrdu": "پیر رومی جواب دیتے ہیں کہ جس کی پرواز آسمانوں تک ہو، اس کے لیے زمین پر چلنا مشکل کیوں نہ ہوگا۔",
+        "englishTranslation": "He whose movement is upon the heavens, how could walking upon the earth be difficult for him?",
+        "difficultWords": [
+          {
+            "term": "افلاک",
+            "meaningUrdu": "آسمان"
+          },
+          {
+            "term": "رفتارش",
+            "meaningUrdu": "اس کی رفتار"
+          },
+          {
+            "term": "دشوارش",
+            "meaningUrdu": "اس کے لیے مشکل"
+          }
+        ]
+      },
+      {
+        "verseIndex": 52,
+        "explanationUrdu": "مرید پوچھتا ہے کہ علم و حکمت کی حقیقت کیسے ملے اور دل میں سوز و درد کیسے پیدا ہو۔",
+        "englishTranslation": "How can one find a clue to knowledge and wisdom? How can one attain passion, pain, and spiritual marks?",
+        "difficultWords": [
+          {
+            "term": "سراغ",
+            "meaningUrdu": "پتہ"
+          },
+          {
+            "term": "سوز",
+            "meaningUrdu": "تڑپ"
+          }
+        ]
+      },
+      {
+        "verseIndex": 53,
+        "explanationUrdu": "پیر رومی بتاتے ہیں کہ علم و حکمت اور عشق و رقت کا حصول حلال رزق سے وابستہ ہے۔",
+        "englishTranslation": "Knowledge and wisdom are born from lawful bread; love and tenderness come from lawful bread.",
+        "difficultWords": [
+          {
+            "term": "زاید",
+            "meaningUrdu": "پیدا ہوتا ہے"
+          },
+          {
+            "term": "رقت",
+            "meaningUrdu": "دل کا پگھلنا"
+          }
+        ]
+      },
+      {
+        "verseIndex": 54,
+        "explanationUrdu": "مرید کہتا ہے کہ آج کل کا تقاضا انجمن اور محفل ہے، جبکہ کلام میں سوز خلوت کے بغیر نہیں آتا۔",
+        "englishTranslation": "The demand of the age is the assembly, and there is no passion in speech without seclusion!",
+        "difficultWords": [
+          {
+            "term": "تقاضا",
+            "meaningUrdu": "مانگ"
+          },
+          {
+            "term": "انجمن",
+            "meaningUrdu": "محفل"
+          },
+          {
+            "term": "خلوت",
+            "meaningUrdu": "تنہائی"
+          }
+        ]
+      },
+      {
+        "verseIndex": 55,
+        "explanationUrdu": "پیر رومی وضاحت کرتے ہیں کہ خلوت غیروں سے ہونی چاہیے نہ کہ یار سے، جیسے پوستین سردی کے لیے ہے نہ کہ بہار کے لیے۔",
+        "englishTranslation": "Seclusion should be from strangers, not from the beloved; the fur coat is for winter, not for spring.",
+        "difficultWords": [
+          {
+            "term": "اغیار",
+            "meaningUrdu": "غیر لوگ"
+          },
+          {
+            "term": "پوستیں",
+            "meaningUrdu": "کھال کا لباس"
+          }
+        ]
+      },
+      {
+        "verseIndex": 56,
+        "explanationUrdu": "مرید کہتا ہے کہ ہندوستان میں اب نہ نور باقی ہے نہ سوز، یہاں کے اہل دل تاریک زندگی گزار رہے ہیں۔",
+        "englishTranslation": "In India, there is neither light nor passion left now; the people of heart in this land are in dark days!",
+        "difficultWords": [
+          {
+            "term": "اہل دل",
+            "meaningUrdu": "صاحبِ نظر لوگ"
+          },
+          {
+            "term": "تیرہ روز",
+            "meaningUrdu": "اندھیرے دن"
+          }
+        ]
+      },
+      {
+        "verseIndex": 57,
+        "explanationUrdu": "پیر رومی فرماتے ہیں کہ مردوں کا کام روشنی اور گرمی پھیلانا ہے، جبکہ پست لوگوں کا کام حیلہ سازی اور بے شرمی ہے۔",
+        "englishTranslation": "The work of men is light and warmth; the work of the base is trickery and shamelessness.",
+        "difficultWords": [
+          {
+            "term": "مرداں",
+            "meaningUrdu": "مردوں"
+          },
+          {
+            "term": "دوناں",
+            "meaningUrdu": "پست لوگوں"
+          },
+          {
+            "term": "حیلہ",
+            "meaningUrdu": "بہانہ"
+          }
+        ]
+      }
+    ]
+  }
+}

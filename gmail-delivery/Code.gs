@@ -1178,13 +1178,17 @@ function buildStatusPlainText_(status) {
     ? `\n\nAlerts:\n${status.alerts.map(alert => `${alert.level.toUpperCase()}: ${alert.title} — ${alert.detail}`).join("\n")}`
     : "";
   const pipelineLines = `Approved queue: ${status.pipeline.approvedQueue}\nPipeline delivered: ${status.pipeline.delivered}\nPipeline remaining: ${status.pipeline.remaining}`;
+  const economics = getPrivateTokenEconomics_();
+  const economicsLines = economics.measuredOperations
+    ? `Measured operations: ${economics.measuredOperations}\nUnmeasured operations: ${economics.unmeasuredOperations}\nInput tokens: ${formatInteger_(economics.inputTokens)}\nOutput tokens: ${formatInteger_(economics.outputTokens)}\nThinking tokens: ${formatInteger_(economics.thinkingTokens)}\nTotal tokens: ${formatInteger_(economics.totalTokens)}\nEstimated generation cost: $${Number(economics.estimatedCostUsd || 0).toFixed(6)} USD`
+    : "No measured token usage is available.";
   const upcoming = status.plan
     .filter(item => item.status !== "Delivered")
     .slice(0, 7)
     .map(item => `${item.sequence}. ${item.title}`)
     .join("\n");
 
-  return `${CONFIG.appName} Status\n${CONFIG.tagline}\n\n${deliveryLine}${alertLines}\n\nDelivered: ${status.deliveredCount}\nRemaining: ${status.remainingCount}\nActive recipients: ${status.recipientCount}\n${nextLine}\n\nContent pipeline:\n${pipelineLines}\n\nObservability sheet:\n${status.spreadsheetUrl}\n\nUpcoming queue:\n${upcoming || "No upcoming poems."}`;
+  return `${CONFIG.appName} Status\n${CONFIG.tagline}\n\n${deliveryLine}${alertLines}\n\nDelivered: ${status.deliveredCount}\nRemaining: ${status.remainingCount}\nActive recipients: ${status.recipientCount}\n${nextLine}\n\nContent pipeline:\n${pipelineLines}\n\nPrivate token economics (owner only):\n${economicsLines}\n\nObservability sheet:\n${status.spreadsheetUrl}\n\nUpcoming queue:\n${upcoming || "No upcoming poems."}`;
 }
 
 function buildStatusHtml_(status) {
@@ -1206,6 +1210,10 @@ function buildStatusHtml_(status) {
     .slice(0, 7)
     .map(item => `<tr><td style="padding:7px 8px;border-top:1px solid #eadfce">${item.sequence}</td><td style="padding:7px 8px;border-top:1px solid #eadfce;direction:rtl;font-family:'Noto Nastaliq Urdu','Noto Naskh Arabic',serif">${item.title}</td><td style="padding:7px 8px;border-top:1px solid #eadfce">${item.collection}</td></tr>`)
     .join("");
+  const economics = getPrivateTokenEconomics_();
+  const economicsHtml = economics.measuredOperations
+    ? `Measured operations: <b>${economics.measuredOperations}</b> · Unmeasured: <b>${economics.unmeasuredOperations}</b><br>Input: <b>${formatInteger_(economics.inputTokens)}</b> · Output: <b>${formatInteger_(economics.outputTokens)}</b> · Thinking: <b>${formatInteger_(economics.thinkingTokens)}</b><br>Total tokens: <b>${formatInteger_(economics.totalTokens)}</b> · Estimated generation cost: <b>$${Number(economics.estimatedCostUsd || 0).toFixed(6)} USD</b>`
+    : "No measured token usage is available.";
 
   return `<!doctype html>
     <html><body style="margin:0;background:#f3efe6;color:#17352d;font-family:Arial,sans-serif">
@@ -1223,6 +1231,7 @@ function buildStatusHtml_(status) {
           </div>
           <p style="margin:0 0 8px;color:#bd8145;font-size:10px;font-weight:bold;letter-spacing:2px;text-transform:uppercase">Content Pipeline</p>
           <p style="margin:0 0 18px;color:#17352d;line-height:1.6">Approved queue: <b>${status.pipeline.approvedQueue}</b> · Delivered: <b>${status.pipeline.delivered}</b> · Remaining: <b>${status.pipeline.remaining}</b></p>
+          <div style="margin:0 0 20px;padding:13px 15px;background:#eef4f1;border-left:3px solid #17352d"><p style="margin:0 0 6px;color:#17352d;font-size:10px;font-weight:bold;letter-spacing:2px;text-transform:uppercase">Private Token Economics · Owner Only</p><p style="margin:0;color:#17352d;font-size:13px;line-height:1.6">${economicsHtml}</p></div>
           <p style="margin:0 0 12px"><b>Next planned:</b> ${nextLine}</p>
           <p style="margin:0 0 22px"><a href="${status.spreadsheetUrl}" style="color:#bd8145">Open observability sheet</a></p>
           <p style="margin:0 0 8px;color:#bd8145;font-size:10px;font-weight:bold;letter-spacing:2px;text-transform:uppercase">Next 7 in Queue</p>
@@ -1230,6 +1239,16 @@ function buildStatusHtml_(status) {
         </div>
       </div>
     </body></html>`;
+}
+
+function getPrivateTokenEconomics_() {
+  return typeof GENERATED_TOKEN_ECONOMICS === "undefined"
+    ? { measuredOperations: 0, unmeasuredOperations: 0, inputTokens: 0, outputTokens: 0, thinkingTokens: 0, totalTokens: 0, estimatedCostUsd: 0 }
+    : GENERATED_TOKEN_ECONOMICS;
+}
+
+function formatInteger_(value) {
+  return Math.round(Number(value || 0)).toLocaleString("en-US");
 }
 
 function buildWeeklyDigestPlainText_(digest) {
@@ -1298,6 +1317,7 @@ function buildHtml_(reading, isPreview) {
 
     return `
       <div style="padding:26px 10px;border-top:${index ? "1px solid #eadfce" : "0"};text-align:center">
+        ${verse.speaker ? `<p style="margin:0 0 8px;color:#bd8145;font-family:'Noto Nastaliq Urdu','Noto Naskh Arabic',serif;font-size:15px;direction:rtl">${verse.speaker}</p>` : ""}
         <div style="font-family:'Noto Nastaliq Urdu','Noto Naskh Arabic',serif;font-size:27px;line-height:2.15;color:#17352d;direction:rtl">
           ${verse.lines.join("<br>")}
         </div>
@@ -1344,7 +1364,8 @@ function buildPlainText_(reading) {
   const verses = reading.verses.map(verse => {
     const words = verse.words.map(word => `${word[0]} — ${word[1]}`).join(" | ");
     const english = verse.englishTranslation ? `\nEnglish: ${verse.englishTranslation}` : "";
-    return `${verse.lines.join("\n")}\n${verse.explanation}${english}\n${words}`;
+    const speaker = verse.speaker ? `${verse.speaker}\n` : "";
+    return `${speaker}${verse.lines.join("\n")}\n${verse.explanation}${english}\n${words}`;
   }).join("\n\n");
 
   const context = reading.historicalContext

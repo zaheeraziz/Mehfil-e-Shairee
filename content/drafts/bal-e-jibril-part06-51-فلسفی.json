@@ -1,0 +1,140 @@
+{
+  "schemaVersion": 1,
+  "id": "bal-e-jibril-part06-51-فلسفی",
+  "status": "draft",
+  "generatedAt": "2026-08-26T13:40:37.787Z",
+  "generator": {
+    "provider": "google-gemini-ai-studio",
+    "model": "gemini-3.1-flash-lite"
+  },
+  "usage": {
+    "source": "generateContent.usageMetadata",
+    "inputTokens": 725,
+    "cachedInputTokens": 0,
+    "outputTokens": 797,
+    "thinkingTokens": 0,
+    "totalTokens": 1522
+  },
+  "cost": {
+    "currency": "USD",
+    "tier": "paid-standard",
+    "inputUsd": 0.00018125,
+    "uncachedInputUsd": 0.00018125,
+    "cachedInputUsd": 0,
+    "outputUsd": 0.0011955,
+    "totalUsd": 0.00137675,
+    "rates": {
+      "inputPerMillionTokens": 0.25,
+      "cachedInputPerMillionTokens": 0.025,
+      "outputPerMillionTokens": 1.5,
+      "outputIncludesThinking": true
+    },
+    "pricingCheckedOn": "2026-06-25",
+    "pricingSourceUrl": "https://ai.google.dev/gemini-api/docs/pricing"
+  },
+  "source": {
+    "id": "bal-e-jibril-part06-51-فلسفی",
+    "title": "فلسفی",
+    "sourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part06/51.htm",
+    "legacySourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part06/51.htm",
+    "sequence": 169,
+    "section": {
+      "key": "part06",
+      "kind": "poem",
+      "collection": "بالِ جبریل · منظومات"
+    },
+    "collection": "بالِ جبریل · منظومات",
+    "sourceChecked": true,
+    "importStatus": "reviewed_against_iqbal_academy_html",
+    "reviewNotes": [
+      "Promoted from full-book Academy import for batch generation.",
+      "Generated explanation, translation, context, and word meanings still require editorial review before public use."
+    ],
+    "verses": [
+      {
+        "lines": [
+          "بلند بال تھا، لیکن نہ تھا جسور و غیور",
+          "حکیم سر محبت سے بے نصیب رہا"
+        ]
+      },
+      {
+        "lines": [
+          "پھرا فضاؤں میں کرگس اگرچہ شاہیں وار",
+          "شکار زندہ کی لذت سے بے نصیب رہا"
+        ]
+      }
+    ],
+    "verification": {
+      "source": "Iqbal Academy Pakistan Unicode HTML",
+      "checkedOn": "2026-08-26",
+      "note": "Promoted from the full-book Academy import for batch generation."
+    }
+  },
+  "annotations": {
+    "verseAnnotations": [
+      {
+        "verseIndex": 0,
+        "explanationUrdu": "اس شعر میں شاعر ایک ایسے فلسفی کا ذکر کر رہا ہے جس کی سوچ تو بہت اونچی تھی، مگر اس میں ہمت اور غیرت کی کمی تھی۔ ایسا لگتا ہے کہ وہ محبت کے جذبے اور اس کی گہرائیوں سے ناواقف رہا۔",
+        "englishTranslation": "He was high-minded, yet neither bold nor self-respecting; the philosopher remained deprived of the mystery of love.",
+        "difficultWords": [
+          {
+            "term": "بلند بال",
+            "meaningUrdu": "اونچی پرواز کرنے والا"
+          },
+          {
+            "term": "جسور",
+            "meaningUrdu": "بہادر"
+          },
+          {
+            "term": "غیور",
+            "meaningUrdu": "غیرت مند"
+          },
+          {
+            "term": "حکیم",
+            "meaningUrdu": "فلسفی"
+          }
+        ]
+      },
+      {
+        "verseIndex": 1,
+        "explanationUrdu": "شاعر یہاں ایک گدھ کی مثال دیتا ہے جو شاہین کی طرح اونچی اڑان تو بھرتا ہے، مگر وہ زندہ شکار کرنے کی لذت سے محروم رہتا ہے۔ یہ فلسفی کی اس حالت کی طرف اشارہ ہو سکتا ہے جو ظاہری علم تو رکھتا ہے مگر زندگی کی اصل حقیقتوں سے دور ہے۔",
+        "englishTranslation": "Though the vulture roamed the skies like a falcon, it remained deprived of the pleasure of living prey.",
+        "difficultWords": [
+          {
+            "term": "کرگس",
+            "meaningUrdu": "گدھ"
+          },
+          {
+            "term": "شاہیں وار",
+            "meaningUrdu": "شاہین کی طرح"
+          },
+          {
+            "term": "شکار زندہ",
+            "meaningUrdu": "زندہ شکار"
+          }
+        ]
+      }
+    ],
+    "reflectionQuestion": "How does the poet distinguish between intellectual height and the vitality of experience?",
+    "takeaway": "The poem suggests that intellectual capacity without courage, self-respect, and the passion of love remains sterile and disconnected from the essence of life.",
+    "themes": [
+      "Philosophy",
+      "Intellect vs. Intuition",
+      "Nature of Love",
+      "Authenticity"
+    ],
+    "historicalContext": {
+      "period": "Bal-e-Jibril (1935)",
+      "place": "Unknown",
+      "summaryUrdu": "یہ نظم بالِ جبریل کے مجموعے کا حصہ ہے جو 1935 میں شائع ہوا۔ نظم کے مخصوص مقام یا وقت کے بارے میں کوئی حتمی معلومات دستیاب نہیں ہیں۔",
+      "summaryEnglish": "This poem is part of the collection Bal-e-Jibril, published in 1935. No specific information regarding the time or place of composition is available.",
+      "confidence": "likely",
+      "sourceNote": "Context derived from the collection publication details provided in the metadata."
+    },
+    "editorialWarnings": [
+      "The interpretation of 'philosopher' as a critique of specific intellectual traditions is a common reading but not explicitly stated in the text.",
+      "The metaphor of the vulture and falcon is used to illustrate a contrast, but the specific identity of the 'philosopher' remains ambiguous.",
+      "Historical context is based on the collection publication date; specific composition details are unknown."
+    ]
+  }
+}

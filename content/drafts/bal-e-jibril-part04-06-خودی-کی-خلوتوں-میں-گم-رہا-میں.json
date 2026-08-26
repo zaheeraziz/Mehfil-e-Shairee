@@ -1,0 +1,136 @@
+{
+  "schemaVersion": 1,
+  "id": "bal-e-jibril-part04-06-خودی-کی-خلوتوں-میں-گم-رہا-میں",
+  "status": "draft",
+  "generatedAt": "2026-08-26T12:54:58.368Z",
+  "generator": {
+    "provider": "google-gemini-ai-studio",
+    "model": "gemini-3.1-flash-lite"
+  },
+  "usage": {
+    "source": "generateContent.usageMetadata",
+    "inputTokens": 697,
+    "cachedInputTokens": 0,
+    "outputTokens": 791,
+    "thinkingTokens": 0,
+    "totalTokens": 1488
+  },
+  "cost": {
+    "currency": "USD",
+    "tier": "paid-standard",
+    "inputUsd": 0.00017425,
+    "uncachedInputUsd": 0.00017425,
+    "cachedInputUsd": 0,
+    "outputUsd": 0.0011865,
+    "totalUsd": 0.00136075,
+    "rates": {
+      "inputPerMillionTokens": 0.25,
+      "cachedInputPerMillionTokens": 0.025,
+      "outputPerMillionTokens": 1.5,
+      "outputIncludesThinking": true
+    },
+    "pricingCheckedOn": "2026-06-25",
+    "pricingSourceUrl": "https://ai.google.dev/gemini-api/docs/pricing"
+  },
+  "source": {
+    "id": "bal-e-jibril-part04-06-خودی-کی-خلوتوں-میں-گم-رہا-میں",
+    "title": "خودی کی خلوتوں میں گم رہا میں",
+    "sourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part04/06.htm",
+    "legacySourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part04/06.htm",
+    "sequence": 82,
+    "section": {
+      "key": "part04",
+      "kind": "rubai",
+      "collection": "بالِ جبریل · رباعیات"
+    },
+    "collection": "بالِ جبریل · رباعیات",
+    "sourceChecked": true,
+    "importStatus": "reviewed_against_iqbal_academy_html",
+    "reviewNotes": [
+      "Promoted from full-book Academy import for batch generation.",
+      "Generated explanation, translation, context, and word meanings still require editorial review before public use."
+    ],
+    "verses": [
+      {
+        "lines": [
+          "خودی کی خلوتوں میں گم رہا میں",
+          "خدا کے سامنے گویا نہ تھا میں"
+        ]
+      },
+      {
+        "lines": [
+          "نہ دیکھا آنکھ اٹھا کر جلوہ دوست",
+          "قیامت میں تماشا بن گیا میں!"
+        ]
+      }
+    ],
+    "verification": {
+      "source": "Iqbal Academy Pakistan Unicode HTML",
+      "checkedOn": "2026-08-26",
+      "note": "Promoted from the full-book Academy import for batch generation."
+    }
+  },
+  "annotations": {
+    "verseAnnotations": [
+      {
+        "verseIndex": 0,
+        "explanationUrdu": "شاعر یہاں اپنی ذات کی گہرائیوں میں کھو جانے اور اس کیفیت کے باعث بارگاہِ الہیٰ میں خاموش رہنے کا ذکر کر رہے ہیں۔ یہ کیفیت خود شناسی یا انا کے حصار میں محو ہونے کی طرف اشارہ ہو سکتی ہے۔",
+        "englishTranslation": "I remained lost in the solitudes of the self; I was, as it were, silent before God.",
+        "difficultWords": [
+          {
+            "term": "خودی",
+            "meaningUrdu": "ذات، انا"
+          },
+          {
+            "term": "خلوتوں",
+            "meaningUrdu": "تنہائیوں"
+          },
+          {
+            "term": "گویا",
+            "meaningUrdu": "بولنے والا، مخاطب"
+          }
+        ]
+      },
+      {
+        "verseIndex": 1,
+        "explanationUrdu": "اس شعر میں شاعر دنیاوی یا ذاتی غفلت کی وجہ سے دیدارِ الہیٰ سے محروم رہنے پر افسوس کا اظہار کر رہے ہیں، جس کا نتیجہ قیامت کے دن ایک تماشے کی صورت میں نکلا۔",
+        "englishTranslation": "I did not look up to see the vision of the Friend; on the Day of Resurrection, I became a spectacle!",
+        "difficultWords": [
+          {
+            "term": "جلوہ دوست",
+            "meaningUrdu": "محبوب کا نظارہ"
+          },
+          {
+            "term": "قیامت",
+            "meaningUrdu": "روزِ جزا"
+          },
+          {
+            "term": "تماشا",
+            "meaningUrdu": "نمائش، عبرت کا نشان"
+          }
+        ]
+      }
+    ],
+    "reflectionQuestion": "How does the poet contrast the internal state of self-absorption with the external consequence of standing before the Divine?",
+    "takeaway": "The poem suggests that excessive preoccupation with the self can lead to a spiritual blindness that manifests as regret or exposure on the Day of Judgment.",
+    "themes": [
+      "Self-awareness",
+      "Spiritual neglect",
+      "Divine encounter",
+      "Accountability"
+    ],
+    "historicalContext": {
+      "period": "Bal-e-Jibril (1935)",
+      "place": "Unknown",
+      "summaryUrdu": "یہ رباعی علامہ اقبال کی کتاب 'بالِ جبریل' کے چوتھے حصے میں شامل ہے۔ اس مجموعے کی اشاعت 1935 میں ہوئی۔",
+      "summaryEnglish": "This rubai is part of the fourth section of Allama Iqbal's collection 'Bal-e-Jibril', which was published in 1935.",
+      "confidence": "likely",
+      "sourceNote": "The collection context is verified via Iqbal Academy Pakistan, but specific poem-level composition date and location are not provided in the source metadata."
+    },
+    "editorialWarnings": [
+      "The interpretation of 'Khudi' here as a negative state of self-absorption is one possible reading, but it may conflict with Iqbal's broader philosophical usage of the term elsewhere.",
+      "The connection between the silence before God and becoming a 'spectacle' on the Day of Judgment is metaphorical and requires further literary analysis.",
+      "The historical context is based on the collection publication date; no specific date of composition for this individual rubai is available."
+    ]
+  }
+}

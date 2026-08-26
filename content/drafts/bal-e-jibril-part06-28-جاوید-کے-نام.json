@@ -1,0 +1,192 @@
+{
+  "schemaVersion": 1,
+  "id": "bal-e-jibril-part06-28-جاوید-کے-نام",
+  "status": "draft",
+  "generatedAt": "2026-08-26T13:36:31.497Z",
+  "generator": {
+    "provider": "google-gemini-ai-studio",
+    "model": "gemini-3.1-flash-lite"
+  },
+  "usage": {
+    "source": "generateContent.usageMetadata",
+    "inputTokens": 846,
+    "cachedInputTokens": 0,
+    "outputTokens": 1144,
+    "thinkingTokens": 0,
+    "totalTokens": 1990
+  },
+  "cost": {
+    "currency": "USD",
+    "tier": "paid-standard",
+    "inputUsd": 0.0002115,
+    "uncachedInputUsd": 0.0002115,
+    "cachedInputUsd": 0,
+    "outputUsd": 0.001716,
+    "totalUsd": 0.0019275,
+    "rates": {
+      "inputPerMillionTokens": 0.25,
+      "cachedInputPerMillionTokens": 0.025,
+      "outputPerMillionTokens": 1.5,
+      "outputIncludesThinking": true
+    },
+    "pricingCheckedOn": "2026-06-25",
+    "pricingSourceUrl": "https://ai.google.dev/gemini-api/docs/pricing"
+  },
+  "source": {
+    "id": "bal-e-jibril-part06-28-جاوید-کے-نام",
+    "title": "جاوید کے نام",
+    "sourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part06/28.htm",
+    "legacySourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part06/28.htm",
+    "sequence": 146,
+    "section": {
+      "key": "part06",
+      "kind": "poem",
+      "collection": "بالِ جبریل · منظومات"
+    },
+    "collection": "بالِ جبریل · منظومات",
+    "sourceChecked": true,
+    "importStatus": "reviewed_against_iqbal_academy_html",
+    "reviewNotes": [
+      "Promoted from full-book Academy import for batch generation.",
+      "Generated explanation, translation, context, and word meanings still require editorial review before public use.",
+      "Odd number of imported lines (1); last line requires review.",
+      "Importer repair: Recovered all lines from the malformed Academy HTML page that the paragraph parser could not read."
+    ],
+    "verses": [
+      {
+        "lines": [
+          "دیار عشق میں اپنا مقام پیدا کر",
+          "نیا زمانہ، نئے صبح و شام پیدا کر"
+        ]
+      },
+      {
+        "lines": [
+          "خدا اگر دل فطرت شناس دے تجھ کو",
+          "سکوت لالہ و گل سے کلام پیدا کر"
+        ]
+      },
+      {
+        "lines": [
+          "اٹھا نہ شیشہ گران فرنگ کے احساں",
+          "سفال ہند سے مینا و جام پیدا کر"
+        ]
+      },
+      {
+        "lines": [
+          "میں شاخ تاک ہوں، میری غزل ہے میرا ثمر",
+          "مرے ثمر سے مےء لالہ فام پیدا کر"
+        ]
+      },
+      {
+        "lines": [
+          "مرا طریق امیری نہیں، فقیری ہے",
+          "خودی نہ بیچ، غریبی میں نام پیدا کر!"
+        ]
+      }
+    ],
+    "verification": {
+      "source": "Iqbal Academy Pakistan Unicode HTML",
+      "checkedOn": "2026-08-26",
+      "note": "Promoted from the full-book Academy import for batch generation."
+    }
+  },
+  "annotations": {
+    "verseAnnotations": [
+      {
+        "verseIndex": 0,
+        "explanationUrdu": "اس شعر میں شاعر محبت اور لگن کی دنیا میں اپنی ایک الگ پہچان بنانے کی ترغیب دے رہے ہیں۔ یہ ایک نئی سوچ اور نئے دور کے تقاضوں کے مطابق خود کو ڈھالنے کا پیغام ہے۔",
+        "englishTranslation": "Create your own station in the land of love; create a new era, new mornings and evenings.",
+        "difficultWords": [
+          {
+            "term": "دیار",
+            "meaningUrdu": "ملک یا علاقہ"
+          },
+          {
+            "term": "مقام",
+            "meaningUrdu": "درجہ یا جگہ"
+          }
+        ]
+      },
+      {
+        "verseIndex": 1,
+        "explanationUrdu": "شاعر دعا کرتے ہیں کہ اگر اللہ بصیرت عطا کرے تو انسان قدرت کے خاموش مظاہر سے بھی سبق سیکھ سکتا ہے اور ان کی خاموشی سے بھی گہری بات سمجھ سکتا ہے۔",
+        "englishTranslation": "If God grants you a heart that understands nature, create speech from the silence of the tulip and the flower.",
+        "difficultWords": [
+          {
+            "term": "فطرت شناس",
+            "meaningUrdu": "قدرت کو پہچاننے والا"
+          },
+          {
+            "term": "سکوت",
+            "meaningUrdu": "خاموشی"
+          }
+        ]
+      },
+      {
+        "verseIndex": 2,
+        "explanationUrdu": "یہاں مغربی تہذیب کی تقلید سے بچنے اور اپنی مقامی ثقافت اور وسائل پر انحصار کرنے کی تلقین کی گئی ہے۔",
+        "englishTranslation": "Do not take favors from the glass-makers of the West; create wine-cups and goblets from the clay of India.",
+        "difficultWords": [
+          {
+            "term": "شیشہ گران",
+            "meaningUrdu": "شیشہ بنانے والے"
+          },
+          {
+            "term": "سفال",
+            "meaningUrdu": "مٹی کے برتن"
+          }
+        ]
+      },
+      {
+        "verseIndex": 3,
+        "explanationUrdu": "شاعر اپنی شاعری کو ایک پھل دار شاخ سے تشبیہ دیتے ہیں اور مخاطب کو دعوت دیتے ہیں کہ ان کے کلام سے فیض حاصل کر کے اپنی زندگی میں جوش و ولولہ پیدا کرے۔",
+        "englishTranslation": "I am a branch of the vine, my ghazal is my fruit; from my fruit, create wine the color of tulips.",
+        "difficultWords": [
+          {
+            "term": "شاخ تاک",
+            "meaningUrdu": "انگور کی بیل"
+          },
+          {
+            "term": "ثمر",
+            "meaningUrdu": "پھل"
+          }
+        ]
+      },
+      {
+        "verseIndex": 4,
+        "explanationUrdu": "اس آخری شعر میں خودداری اور قناعت پسندی کا درس دیا گیا ہے۔ مادی دولت کے بجائے اپنی انا اور عزتِ نفس کو مقدم رکھنے پر زور دیا گیا ہے۔",
+        "englishTranslation": "My way is not of kingship, but of poverty; do not sell your selfhood, create a name in poverty!",
+        "difficultWords": [
+          {
+            "term": "طریق",
+            "meaningUrdu": "راستہ"
+          },
+          {
+            "term": "خودی",
+            "meaningUrdu": "انا یا ذات کا احساس"
+          }
+        ]
+      }
+    ],
+    "reflectionQuestion": "How does the poet's emphasis on 'selfhood' (khudi) in the final verse challenge the conventional pursuit of material success?",
+    "takeaway": "The poem serves as a call to individual agency, urging the reader to cultivate inner vision, rely on indigenous resources, and maintain self-respect over material wealth.",
+    "themes": [
+      "Self-reliance",
+      "Cultural identity",
+      "Spiritual poverty",
+      "Nature's wisdom"
+    ],
+    "historicalContext": {
+      "period": "Bal-e-Jibril (1935)",
+      "place": "Unknown",
+      "summaryUrdu": "یہ نظم علامہ اقبال کی کتاب 'بالِ جبریل' میں شامل ہے۔ یہ مجموعہ 1935 میں شائع ہوا تھا۔",
+      "summaryEnglish": "This poem is part of Allama Iqbal's collection 'Bal-e-Jibril', which was published in 1935.",
+      "confidence": "likely",
+      "sourceNote": "The collection-level context is derived from the verified source metadata provided."
+    },
+    "editorialWarnings": [
+      "The explanation of 'shisha-garan-e-Farang' as a critique of Western civilization is a common interpretation but remains a subjective reading.",
+      "The poem is addressed to 'Javed', but the verses contain universal advice that transcends the specific addressee."
+    ]
+  }
+}

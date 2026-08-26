@@ -84,11 +84,12 @@ const prompt = `Create a review draft for the verified Iqbal poem supplied as JS
 
 Rules:
 - Never rewrite, correct, complete, or quote an alternative version of the original Urdu.
-- Return exactly one verseAnnotations item for every supplied couplet, in the same order.
+- Return exactly one verseAnnotations item for every supplied verse or stanza, in the same order.
 - verseIndex is zero-based.
 - explanationUrdu must be simple, educational Urdu and must not claim a single definitive interpretation.
 - englishTranslation must translate the supplied couplet into clear modern English. Preserve the poetic sense, but do not add ideas not present in the couplet.
-- difficultWords may contain only words or phrases that visibly occur in that couplet.
+- difficultWords may contain only words or phrases that visibly occur in that couplet. They may be empty.
+- Copy every difficultWords term exactly from that couplet; never convert it to a dictionary form, add an infinitive, or borrow a term from another couplet.
 - meaningUrdu must be a concise lexical meaning, not a symbolic interpretation. Do not use "مراد" inside word meanings.
 - Put metaphorical or philosophical interpretation only in explanationUrdu, with cautious phrasing.
 - Do not invent poem-specific date, place, or biographical context from general knowledge. Use only facts explicitly present in the supplied source metadata.
@@ -104,41 +105,9 @@ Rules:
 Verified source reading:
 ${JSON.stringify(reading)}`;
 
-const { payload, provider, model, fallbackUsed } = await requestGeminiContent({
-  config: geminiConfig,
-  systemInstruction: "You are an Urdu literature teaching assistant. Accuracy, textual fidelity, and explicit uncertainty matter more than fluency.",
-  prompt,
-  generationConfig: {
-    temperature: 0.2,
-    responseMimeType: "application/json",
-    responseSchema: annotationSchema
-  }
-});
-if (fallbackUsed) console.warn(`Draft generation fell back to ${provider}.`);
-
-const rawText = payload?.candidates?.[0]?.content?.parts?.map(part => part.text || "").join("");
-if (!rawText) {
-  throw new Error("Gemini returned no text content.");
-}
-
-let annotations;
-try {
-  annotations = JSON.parse(rawText);
-} catch {
-  throw new Error("Gemini did not return valid JSON.");
-}
-
+const generated = await generateAnnotations(reading, prompt);
+const { annotations, provider, model, usage } = generated;
 validateAnnotations(reading, annotations);
-
-const apiUsage = payload.usageMetadata || {};
-const usage = {
-  source: "generateContent.usageMetadata",
-  inputTokens: apiUsage.promptTokenCount ?? null,
-  cachedInputTokens: apiUsage.cachedContentTokenCount ?? 0,
-  outputTokens: apiUsage.candidatesTokenCount ?? null,
-  thinkingTokens: apiUsage.thoughtsTokenCount ?? 0,
-  totalTokens: apiUsage.totalTokenCount ?? null
-};
 const hasMeasuredUsage = [usage.inputTokens, usage.outputTokens, usage.totalTokens]
   .every(Number.isFinite);
 const cost = hasMeasuredUsage ? calculateGeminiCost(model, usage) : null;
@@ -163,6 +132,115 @@ await writeFile(outputPath, `${JSON.stringify(draft, null, 2)}\n`, "utf8");
 console.log(`Draft written: ${path.relative(root, outputPath)}`);
 console.log("Status: draft. Human review is required before website or email use.");
 
+async function generateAnnotations(source, fullPrompt) {
+  if (source.verses.length <= 50) {
+    const result = await requestJson(fullPrompt, annotationSchema);
+    return { ...result, annotations: result.value, usage: usageFromResults([result]) };
+  }
+
+  const chunkSize = 10;
+  const verseAnnotations = [];
+  const results = [];
+  for (let offset = 0; offset < source.verses.length; offset += chunkSize) {
+    const chunk = { ...source, id: `${source.id}#${offset + 1}`, verses: source.verses.slice(offset, offset + chunkSize) };
+    const chunkPrompt = `Annotate this verified excerpt from an Iqbal poem.
+
+Rules:
+- Return exactly one verseAnnotations item for every supplied verse, in the same order.
+- verseIndex is zero-based within this excerpt.
+- Never rewrite or add to the original Urdu.
+- explanationUrdu must be cautious, simple educational Urdu.
+- englishTranslation must be faithful modern English.
+- difficultWords may contain only terms visibly present in that verse and concise Urdu lexical meanings.
+- difficultWords may be empty. Copy each term exactly from that verse; never convert it to a dictionary form, add an infinitive, or borrow a term from another verse.
+- Do not use \"مراد\" inside word meanings.
+
+Verified source excerpt:
+${JSON.stringify(chunk)}`;
+    const result = await requestJson(chunkPrompt, {
+      type: "OBJECT",
+      required: ["verseAnnotations"],
+      properties: { verseAnnotations: annotationSchema.properties.verseAnnotations }
+    });
+    const candidate = {
+      ...result.value,
+      reflectionQuestion: "chunk validation",
+      takeaway: "chunk validation",
+      themes: [],
+      historicalContext: {
+        period: "Unknown",
+        place: "Unknown",
+        summaryUrdu: "chunk validation",
+        summaryEnglish: "chunk validation",
+        confidence: "unknown",
+        sourceNote: "chunk validation"
+      },
+      editorialWarnings: []
+    };
+    validateAnnotations(chunk, candidate);
+    verseAnnotations.push(...candidate.verseAnnotations.map(item => ({ ...item, verseIndex: item.verseIndex + offset })));
+    results.push(result);
+    console.log(`Validated annotation chunk ${offset + 1}-${Math.min(offset + chunkSize, source.verses.length)} of ${source.verses.length}.`);
+  }
+
+  const metadataSchema = {
+    type: "OBJECT",
+    required: ["reflectionQuestion", "takeaway", "themes", "historicalContext", "editorialWarnings"],
+    properties: {
+      reflectionQuestion: annotationSchema.properties.reflectionQuestion,
+      takeaway: annotationSchema.properties.takeaway,
+      themes: annotationSchema.properties.themes,
+      historicalContext: annotationSchema.properties.historicalContext,
+      editorialWarnings: annotationSchema.properties.editorialWarnings
+    }
+  };
+  const metadataPrompt = `Create whole-poem review metadata for this verified Iqbal poem.
+
+Return a clear English reflectionQuestion and takeaway, themes, cautious historicalContext, and editorialWarnings.
+Do not invent poem-specific dates, places, or biographical facts. Use exact supplied metadata only; otherwise distinguish collection-level context from poem-specific context.
+
+Verified source reading:
+${JSON.stringify(source)}`;
+  const metadata = await requestJson(metadataPrompt, metadataSchema);
+  results.push(metadata);
+
+  return {
+    annotations: { ...metadata.value, verseAnnotations },
+    provider: metadata.provider,
+    model: metadata.model,
+    usage: usageFromResults(results)
+  };
+}
+
+async function requestJson(requestPrompt, responseSchema) {
+  const { payload, provider, model, fallbackUsed } = await requestGeminiContent({
+    config: geminiConfig,
+    systemInstruction: "You are an Urdu literature teaching assistant. Accuracy, textual fidelity, and explicit uncertainty matter more than fluency.",
+    prompt: requestPrompt,
+    generationConfig: { temperature: 0.2, responseMimeType: "application/json", responseSchema }
+  });
+  if (fallbackUsed) console.warn(`Draft generation fell back to ${provider}.`);
+  const rawText = payload?.candidates?.[0]?.content?.parts?.map(part => part.text || "").join("");
+  if (!rawText) throw new Error("Gemini returned no text content.");
+  try {
+    return { value: JSON.parse(rawText), provider, model, apiUsage: payload.usageMetadata || {} };
+  } catch {
+    throw new Error("Gemini did not return valid JSON.");
+  }
+}
+
+function usageFromResults(results) {
+  const sum = key => results.reduce((total, result) => total + (result.apiUsage?.[key] ?? 0), 0);
+  return {
+    source: results.length === 1 ? "generateContent.usageMetadata" : "summed generateContent.usageMetadata",
+    inputTokens: sum("promptTokenCount"),
+    cachedInputTokens: sum("cachedContentTokenCount"),
+    outputTokens: sum("candidatesTokenCount"),
+    thinkingTokens: sum("thoughtsTokenCount"),
+    totalTokens: sum("totalTokenCount")
+  };
+}
+
 function validateSourceLibrary(library) {
   if (library?.schemaVersion !== 1 || !Array.isArray(library.readings) || !library.readings.length) {
     throw new Error("source-poems.json must contain a non-empty schemaVersion 1 readings array.");
@@ -175,8 +253,8 @@ function validateSourceLibrary(library) {
     if (!item.sourceChecked || !item.sourceUrl) throw new Error(`${item.id} must have a checked source and source URL.`);
     if (!Array.isArray(item.verses) || !item.verses.length) throw new Error(`${item.id} has no verses.`);
     item.verses.forEach((verse, index) => {
-      if (!Array.isArray(verse.lines) || verse.lines.length !== 2 || verse.lines.some(line => !line.trim())) {
-        throw new Error(`${item.id} verse ${index} must contain exactly two non-empty lines.`);
+      if (!Array.isArray(verse.lines) || !verse.lines.length || verse.lines.some(line => !line.trim())) {
+        throw new Error(`${item.id} verse ${index} must contain one or more non-empty lines.`);
       }
     });
   }
@@ -196,10 +274,13 @@ function validateAnnotations(source, result) {
     const couplet = normalizeUrdu(source.verses[index].lines.join(" "));
     const seenTerms = new Set();
     for (const word of annotation.difficultWords) {
-      const term = normalizeUrdu(word?.term || "");
+      let term = normalizeUrdu(word?.term || "");
       if (!term || !word?.meaningUrdu?.trim()) throw new Error(`Annotation ${index} contains an incomplete word meaning.`);
       if (!termOccursInCouplet(couplet, term)) {
-        throw new Error(`Gemini suggested a word not present in couplet ${index + 1}: ${word.term}`);
+        const visibleRepair = repairIsolatedLeadingLetter(word.term, couplet);
+        if (!visibleRepair) throw new Error(`Gemini suggested a word not present in couplet ${index + 1}: ${word.term}`);
+        word.term = visibleRepair;
+        term = normalizeUrdu(visibleRepair);
       }
       if (seenTerms.has(term)) throw new Error(`Duplicate difficult word in couplet ${index + 1}: ${word.term}`);
       seenTerms.add(term);
@@ -217,9 +298,17 @@ function validateAnnotations(source, result) {
   }
 }
 
+function repairIsolatedLeadingLetter(value, couplet) {
+  const match = String(value || "").trim().match(/^[\p{Script=Arabic}]\s+(.+)$/u);
+  if (!match) return "";
+  const candidate = match[1].trim();
+  return termOccursInCouplet(couplet, normalizeUrdu(candidate)) ? candidate : "";
+}
+
 function normalizeUrdu(value) {
   return value
     .normalize("NFKC")
+    .replace(/ئہ/g, "ہ")
     .replace(/[ۂۀ]/g, "ہ")
     .replace(/[ةۃ]/g, "ہ")
     .replace(/ں/g, "ن")

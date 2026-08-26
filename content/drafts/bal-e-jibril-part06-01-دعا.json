@@ -1,0 +1,320 @@
+{
+  "schemaVersion": 1,
+  "id": "bal-e-jibril-part06-01-دعا",
+  "status": "draft",
+  "generatedAt": "2026-08-26T13:08:25.123Z",
+  "generator": {
+    "provider": "google-gemini-ai-studio",
+    "model": "gemini-3.1-flash-lite"
+  },
+  "usage": {
+    "source": "generateContent.usageMetadata",
+    "inputTokens": 989,
+    "cachedInputTokens": 0,
+    "outputTokens": 2051,
+    "thinkingTokens": 0,
+    "totalTokens": 3040
+  },
+  "cost": {
+    "currency": "USD",
+    "tier": "paid-standard",
+    "inputUsd": 0.00024725,
+    "uncachedInputUsd": 0.00024725,
+    "cachedInputUsd": 0,
+    "outputUsd": 0.0030765,
+    "totalUsd": 0.00332375,
+    "rates": {
+      "inputPerMillionTokens": 0.25,
+      "cachedInputPerMillionTokens": 0.025,
+      "outputPerMillionTokens": 1.5,
+      "outputIncludesThinking": true
+    },
+    "pricingCheckedOn": "2026-06-25",
+    "pricingSourceUrl": "https://ai.google.dev/gemini-api/docs/pricing"
+  },
+  "source": {
+    "id": "bal-e-jibril-part06-01-دعا",
+    "title": "دعا",
+    "sourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part06/01.htm",
+    "legacySourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part06/01.htm",
+    "sequence": 119,
+    "section": {
+      "key": "part06",
+      "kind": "poem",
+      "collection": "بالِ جبریل · منظومات"
+    },
+    "collection": "بالِ جبریل · منظومات",
+    "sourceChecked": true,
+    "importStatus": "reviewed_against_iqbal_academy_html",
+    "reviewNotes": [
+      "Promoted from full-book Academy import for batch generation.",
+      "Generated explanation, translation, context, and word meanings still require editorial review before public use.",
+      "Importer repair: Moved the title and مسجد قرطبہ composition-place subtitle out of the poem lines and retained the place in verification metadata."
+    ],
+    "verses": [
+      {
+        "lines": [
+          "ہے یہی میری نماز، ہے یہی میرا وضو",
+          "میری نواؤں میں ہے میرے جگر کا لہو"
+        ]
+      },
+      {
+        "lines": [
+          "صحبت اہل صفا، نور و حضور و سرور",
+          "سر خوش و پرسوز ہے لالہ لب آبجو"
+        ]
+      },
+      {
+        "lines": [
+          "راہ محبت میں ہے کون کسی کا رفیق",
+          "ساتھ مرے رہ گئی ایک مری آرزو"
+        ]
+      },
+      {
+        "lines": [
+          "میرا نشیمن نہیں درگہ میر و وزیر",
+          "میرا نشیمن بھی تو، شاخ نشیمن بھی تو"
+        ]
+      },
+      {
+        "lines": [
+          "تجھ سے گریباں مرا مطلع صبح نشور",
+          "تجھ سے مرے سینے میں آتش 'اللہ ھو'"
+        ]
+      },
+      {
+        "lines": [
+          "تجھ سے مری زندگی سوز و تب و درد و داغ",
+          "تو ہی مری آرزو، تو ہی مری جستجو"
+        ]
+      },
+      {
+        "lines": [
+          "پاس اگر تو نہیں، شہر ہے ویراں تمام",
+          "تو ہے تو آباد ہیں اجڑے ہوئے کاخ و کو"
+        ]
+      },
+      {
+        "lines": [
+          "پھر وہ شراب کہن مجھ کو عطا کہ میں",
+          "ڈھونڈ رہا ہوں اسے توڑ کے جام و سبو"
+        ]
+      },
+      {
+        "lines": [
+          "چشم کرم ساقیا! دیر سے ہیں منتظر",
+          "جلوتیوں کے سبو، خلوتیوں کے کدو"
+        ]
+      },
+      {
+        "lines": [
+          "تیری خدائی سے ہے میرے جنوں کو گلہ",
+          "اپنے لیے لامکاں، میرے لیے چار سو!"
+        ]
+      },
+      {
+        "lines": [
+          "فلسفہ و شعر کی اور حقیقت ہے کیا",
+          "حرف تمنا، جسے کہہ نہ سکیں رو برو"
+        ]
+      }
+    ],
+    "verification": {
+      "source": "Iqbal Academy Pakistan Unicode HTML",
+      "checkedOn": "2026-08-26",
+      "note": "Promoted from the full-book Academy import for batch generation.",
+      "poemSpecificPlace": "مسجد قرطبہ",
+      "poemSpecificPlaceEnglish": "Mosque of Cordoba"
+    }
+  },
+  "annotations": {
+    "verseAnnotations": [
+      {
+        "verseIndex": 0,
+        "explanationUrdu": "شاعر یہاں یہ کہنا چاہ رہے ہیں کہ ان کی عبادت اور پاکیزگی کا معیار ان کی سچی تڑپ اور جذبات کی شدت ہے۔ ان کے کلام میں ان کے دل کا خون یعنی ان کی گہری جذباتی کیفیت شامل ہے۔",
+        "englishTranslation": "This is my prayer, this is my ablution; in my melodies is the blood of my liver.",
+        "difficultWords": [
+          {
+            "term": "نواؤں",
+            "meaningUrdu": "آوازیں یا گیت"
+          },
+          {
+            "term": "جگر کا لہو",
+            "meaningUrdu": "انتہائی محنت یا جذباتی تکلیف"
+          }
+        ]
+      },
+      {
+        "verseIndex": 1,
+        "explanationUrdu": "اس شعر میں اہل صفا کی صحبت کے اثرات اور قدرت کے مناظر میں چھپے ہوئے روحانی کیف کا ذکر کیا گیا ہے۔",
+        "englishTranslation": "The company of the pure-hearted, light, presence, and ecstasy; the tulip by the water's edge is joyful and full of burning passion.",
+        "difficultWords": [
+          {
+            "term": "اہل صفا",
+            "meaningUrdu": "پاکیزہ لوگ"
+          },
+          {
+            "term": "لب آبجو",
+            "meaningUrdu": "ندی کا کنارہ"
+          }
+        ]
+      },
+      {
+        "verseIndex": 2,
+        "explanationUrdu": "محبت کی راہ میں تنہائی کا ذکر ہے، جہاں انسان کے ساتھ صرف اس کی اپنی خواہش یا تڑپ ہی باقی رہ جاتی ہے۔",
+        "englishTranslation": "In the path of love, who is whose companion? Only one desire of mine remained with me.",
+        "difficultWords": [
+          {
+            "term": "رفیق",
+            "meaningUrdu": "ساتھی"
+          },
+          {
+            "term": "آرزو",
+            "meaningUrdu": "خواہش"
+          }
+        ]
+      },
+      {
+        "verseIndex": 3,
+        "explanationUrdu": "شاعر دنیاوی طاقت کے مراکز سے دوری اور اپنی روحانی وابستگی کا اظہار کر رہے ہیں۔",
+        "englishTranslation": "My dwelling is not the court of lords and ministers; you are my dwelling, and you are the branch of my dwelling.",
+        "difficultWords": [
+          {
+            "term": "نشیمن",
+            "meaningUrdu": "گھر یا ٹھکانہ"
+          },
+          {
+            "term": "درگہ",
+            "meaningUrdu": "دربار"
+          }
+        ]
+      },
+      {
+        "verseIndex": 4,
+        "explanationUrdu": "یہاں محبوبِ حقیقی سے روحانی تعلق کی بات کی گئی ہے جو شاعر کے اندر ایک نئی روشنی اور ذکرِ الٰہی کی کیفیت پیدا کرتا ہے۔",
+        "englishTranslation": "From you is my collar the rising of the dawn of resurrection; from you is the fire of 'Allah Hu' in my chest.",
+        "difficultWords": [
+          {
+            "term": "گریباں",
+            "meaningUrdu": "کُرتے کا گلا"
+          },
+          {
+            "term": "مطلع",
+            "meaningUrdu": "طلوع ہونے کی جگہ"
+          }
+        ]
+      },
+      {
+        "verseIndex": 5,
+        "explanationUrdu": "شاعر اپنی زندگی کے تمام جذباتی تجربات اور جستجو کا مرکز محبوبِ حقیقی کو قرار دیتے ہیں۔",
+        "englishTranslation": "From you is my life's burning, fever, pain, and scar; you are my desire, you are my quest.",
+        "difficultWords": [
+          {
+            "term": "سوز",
+            "meaningUrdu": "جلن یا تڑپ"
+          },
+          {
+            "term": "جستجو",
+            "meaningUrdu": "تلاش"
+          }
+        ]
+      },
+      {
+        "verseIndex": 6,
+        "explanationUrdu": "محبوب کی موجودگی سے ویران دنیا بھی آباد محسوس ہوتی ہے، جبکہ اس کی غیر موجودگی میں سب کچھ سونا لگتا ہے۔",
+        "englishTranslation": "If you are not present, the whole city is desolate; if you are there, the ruined palaces and streets are inhabited.",
+        "difficultWords": [
+          {
+            "term": "ویراں",
+            "meaningUrdu": "اجڑا ہوا"
+          },
+          {
+            "term": "کاخ و کو",
+            "meaningUrdu": "محل اور گلیاں"
+          }
+        ]
+      },
+      {
+        "verseIndex": 7,
+        "explanationUrdu": "یہاں پرانی روحانی شراب یا معرفت کی طلب کا ذکر ہے، جس کے لیے شاعر ظاہری رسومات کے جام و سبو توڑنے کو تیار ہیں۔",
+        "englishTranslation": "Grant me that ancient wine again, so that I may seek it, breaking the cup and the flagon.",
+        "difficultWords": [
+          {
+            "term": "شراب کہن",
+            "meaningUrdu": "پرانی شراب (مجازی معنی میں قدیم معرفت)"
+          },
+          {
+            "term": "سبو",
+            "meaningUrdu": "صراحی"
+          }
+        ]
+      },
+      {
+        "verseIndex": 8,
+        "explanationUrdu": "ساقی سے کرم کی التجا ہے، جس میں ظاہری اور باطنی عبادت کرنے والے سبھی منتظر ہیں۔",
+        "englishTranslation": "O cup-bearer, look with favor! For long have they been waiting; the flagon of the public, the gourd of the recluse.",
+        "difficultWords": [
+          {
+            "term": "چشم کرم",
+            "meaningUrdu": "مہربانی کی نظر"
+          },
+          {
+            "term": "خلوتیوں",
+            "meaningUrdu": "تنہائی میں عبادت کرنے والے"
+          }
+        ]
+      },
+      {
+        "verseIndex": 9,
+        "explanationUrdu": "شاعر اپنی محدودیت اور خدائی وسعت کے درمیان فرق پر ایک گلہ یا شکوہ کر رہے ہیں۔",
+        "englishTranslation": "My madness has a complaint against your divinity; for yourself the placeless, for me the four directions!",
+        "difficultWords": [
+          {
+            "term": "جنوں",
+            "meaningUrdu": "دیوانگی یا عشق"
+          },
+          {
+            "term": "لامکاں",
+            "meaningUrdu": "جس کی کوئی جگہ نہ ہو"
+          }
+        ]
+      },
+      {
+        "verseIndex": 10,
+        "explanationUrdu": "شاعری اور فلسفے کی حقیقت کو ایک ایسی تمنا قرار دیا گیا ہے جسے براہِ راست بیان کرنا ممکن نہیں ہوتا۔",
+        "englishTranslation": "And what is the reality of philosophy and poetry? A word of desire that cannot be said face to face.",
+        "difficultWords": [
+          {
+            "term": "حرف تمنا",
+            "meaningUrdu": "خواہش کا لفظ"
+          },
+          {
+            "term": "رو برو",
+            "meaningUrdu": "آمنے سامنے"
+          }
+        ]
+      }
+    ],
+    "reflectionQuestion": "How does the poet reconcile his personal longing with the vastness of the divine?",
+    "takeaway": "The poem explores the tension between human limitation and the infinite nature of divine love, expressed through the language of spiritual longing.",
+    "themes": [
+      "Divine Love",
+      "Spiritual Longing",
+      "The Nature of Poetry",
+      "Human Limitation"
+    ],
+    "historicalContext": {
+      "period": "Bal-e-Jibril (1935)",
+      "place": "Mosque of Cordoba",
+      "summaryUrdu": "یہ نظم بالِ جبریل کے مجموعے میں شامل ہے اور اس کی تخلیق مسجد قرطبہ کے مقام پر ہوئی۔",
+      "summaryEnglish": "This poem is part of the collection Bal-e-Jibril and was composed at the Mosque of Cordoba.",
+      "confidence": "verified",
+      "sourceNote": "Metadata explicitly identifies the poem as part of Bal-e-Jibril and specifies the Mosque of Cordoba as the composition place."
+    },
+    "editorialWarnings": [
+      "The interpretation of 'شراب کہن' as 'ancient spiritual knowledge' is a common literary reading but remains an interpretation.",
+      "The 'complaint' in the penultimate verse is a stylistic device (shikwa) and should not be read as literal theological defiance.",
+      "The poem-specific place 'Mosque of Cordoba' is provided in the metadata, but the poem's internal content does not explicitly name the location."
+    ]
+  }
+}

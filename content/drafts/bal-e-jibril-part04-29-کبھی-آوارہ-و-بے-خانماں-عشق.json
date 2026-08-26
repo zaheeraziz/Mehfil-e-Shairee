@@ -1,0 +1,148 @@
+{
+  "schemaVersion": 1,
+  "id": "bal-e-jibril-part04-29-کبھی-آوارہ-و-بے-خانماں-عشق",
+  "status": "draft",
+  "generatedAt": "2026-08-26T13:05:05.366Z",
+  "generator": {
+    "provider": "google-gemini-ai-studio",
+    "model": "gemini-3.1-flash-lite"
+  },
+  "usage": {
+    "source": "generateContent.usageMetadata",
+    "inputTokens": 701,
+    "cachedInputTokens": 0,
+    "outputTokens": 899,
+    "thinkingTokens": 0,
+    "totalTokens": 1600
+  },
+  "cost": {
+    "currency": "USD",
+    "tier": "paid-standard",
+    "inputUsd": 0.00017525,
+    "uncachedInputUsd": 0.00017525,
+    "cachedInputUsd": 0,
+    "outputUsd": 0.0013484999999999999,
+    "totalUsd": 0.00152375,
+    "rates": {
+      "inputPerMillionTokens": 0.25,
+      "cachedInputPerMillionTokens": 0.025,
+      "outputPerMillionTokens": 1.5,
+      "outputIncludesThinking": true
+    },
+    "pricingCheckedOn": "2026-06-25",
+    "pricingSourceUrl": "https://ai.google.dev/gemini-api/docs/pricing"
+  },
+  "source": {
+    "id": "bal-e-jibril-part04-29-کبھی-آوارہ-و-بے-خانماں-عشق",
+    "title": "کبھی آوارہ و بے خانماں عشق",
+    "sourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part04/29.htm",
+    "legacySourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part04/29.htm",
+    "sequence": 105,
+    "section": {
+      "key": "part04",
+      "kind": "rubai",
+      "collection": "بالِ جبریل · رباعیات"
+    },
+    "collection": "بالِ جبریل · رباعیات",
+    "sourceChecked": true,
+    "importStatus": "reviewed_against_iqbal_academy_html",
+    "reviewNotes": [
+      "Promoted from full-book Academy import for batch generation.",
+      "Generated explanation, translation, context, and word meanings still require editorial review before public use."
+    ],
+    "verses": [
+      {
+        "lines": [
+          "کبھی آوارہ و بے خانماں عشق",
+          "کبھی شاہ شہاں نوشیرواں عشق"
+        ]
+      },
+      {
+        "lines": [
+          "کبھی میداں میں آتا ہے زرہ پوش",
+          "کبھی عریان و بے تیغ و سناں عشق!"
+        ]
+      }
+    ],
+    "verification": {
+      "source": "Iqbal Academy Pakistan Unicode HTML",
+      "checkedOn": "2026-08-26",
+      "note": "Promoted from the full-book Academy import for batch generation."
+    }
+  },
+  "annotations": {
+    "verseAnnotations": [
+      {
+        "verseIndex": 0,
+        "explanationUrdu": "اس شعر میں عشق کی متضاد کیفیات کا ذکر ہے۔ کبھی عشق کو ایک بے گھر اور آوارہ مسافر کی طرح دکھایا گیا ہے اور کبھی اسے بادشاہوں کا بادشاہ یعنی نوشیرواں جیسا باوقار اور عالی شان قرار دیا گیا ہے۔ یہ عشق کی وسعت اور اس کی مختلف حالتوں کی طرف اشارہ ہو سکتا ہے۔",
+        "englishTranslation": "Sometimes love is a wanderer without a home, sometimes love is the king of kings, a Noshirwan.",
+        "difficultWords": [
+          {
+            "term": "آوارہ",
+            "meaningUrdu": "بھٹکنے والا"
+          },
+          {
+            "term": "بے خانماں",
+            "meaningUrdu": "بے گھر"
+          },
+          {
+            "term": "شاہ شہاں",
+            "meaningUrdu": "بادشاہوں کا بادشاہ"
+          },
+          {
+            "term": "نوشیرواں",
+            "meaningUrdu": "ایک قدیم عادل ایرانی بادشاہ"
+          }
+        ]
+      },
+      {
+        "verseIndex": 1,
+        "explanationUrdu": "یہاں عشق کی جنگجو اور پرامن دونوں صورتوں کو بیان کیا گیا ہے۔ کبھی عشق میدانِ جنگ میں زرہ بکتر پہن کر ایک سپاہی کی طرح آتا ہے اور کبھی وہ بالکل نہتا اور بے ہتھیار نظر آتا ہے۔ یہ عشق کے جلال اور جمال کے تضاد کو ظاہر کرتا ہے۔",
+        "englishTranslation": "Sometimes it comes into the battlefield wearing armor, sometimes love is naked, without a sword or spear!",
+        "difficultWords": [
+          {
+            "term": "میداں",
+            "meaningUrdu": "میدانِ جنگ"
+          },
+          {
+            "term": "زرہ پوش",
+            "meaningUrdu": "جنگی لباس پہنے ہوئے"
+          },
+          {
+            "term": "عریان",
+            "meaningUrdu": "ننگا"
+          },
+          {
+            "term": "بے تیغ",
+            "meaningUrdu": "بغیر تلوار کے"
+          },
+          {
+            "term": "سناں",
+            "meaningUrdu": "نیزہ"
+          }
+        ]
+      }
+    ],
+    "reflectionQuestion": "How does the poet's portrayal of love as both a warrior and a wanderer change your understanding of the nature of passion?",
+    "takeaway": "The poem illustrates that love is not a static emotion but a multifaceted force that can manifest in contradictory ways, ranging from vulnerability to immense power.",
+    "themes": [
+      "Nature of Love",
+      "Contradiction",
+      "Duality",
+      "Power and Vulnerability"
+    ],
+    "historicalContext": {
+      "period": "Bal-e-Jibril (1935)",
+      "place": "Unknown",
+      "summaryUrdu": "یہ رباعی بالِ جبریل کے چوتھے حصے میں شامل ہے۔ بالِ جبریل علامہ اقبال کا اردو شعری مجموعہ ہے جو 1935 میں شائع ہوا۔",
+      "summaryEnglish": "This rubai is part of the fourth section of Bal-e-Jibril, which is a collection of Iqbal's Urdu poetry published in 1935.",
+      "confidence": "likely",
+      "sourceNote": "The collection-level context is verified through the Iqbal Academy Pakistan, but specific poem-level composition details are not provided in the source."
+    },
+    "editorialWarnings": [
+      "The interpretation of 'Noshirwan' as a symbol of justice or majesty is a common literary reading but is not explicitly defined in the text.",
+      "The poem-specific date and place of composition are not provided in the source metadata.",
+      "The classification of the poem as a 'rubai' is based on the provided section metadata."
+    ]
+  }
+}

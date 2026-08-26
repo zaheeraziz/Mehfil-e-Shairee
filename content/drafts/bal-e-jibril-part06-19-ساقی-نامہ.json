@@ -1,0 +1,2358 @@
+{
+  "schemaVersion": 1,
+  "id": "bal-e-jibril-part06-19-ساقی-نامہ",
+  "status": "draft",
+  "generatedAt": "2026-08-26T13:23:47.846Z",
+  "generator": {
+    "provider": "google-gemini-ai-studio",
+    "model": "gemini-3.1-flash-lite"
+  },
+  "usage": {
+    "source": "summed generateContent.usageMetadata",
+    "inputTokens": 9057,
+    "cachedInputTokens": 0,
+    "outputTokens": 16362,
+    "thinkingTokens": 0,
+    "totalTokens": 25419
+  },
+  "cost": {
+    "currency": "USD",
+    "tier": "paid-standard",
+    "inputUsd": 0.00226425,
+    "uncachedInputUsd": 0.00226425,
+    "cachedInputUsd": 0,
+    "outputUsd": 0.024543000000000002,
+    "totalUsd": 0.02680725,
+    "rates": {
+      "inputPerMillionTokens": 0.25,
+      "cachedInputPerMillionTokens": 0.025,
+      "outputPerMillionTokens": 1.5,
+      "outputIncludesThinking": true
+    },
+    "pricingCheckedOn": "2026-06-25",
+    "pricingSourceUrl": "https://ai.google.dev/gemini-api/docs/pricing"
+  },
+  "source": {
+    "id": "bal-e-jibril-part06-19-ساقی-نامہ",
+    "title": "ساقی نامہ",
+    "sourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part06/19.htm",
+    "legacySourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part06/19.htm",
+    "sequence": 137,
+    "section": {
+      "key": "part06",
+      "kind": "poem",
+      "collection": "بالِ جبریل · منظومات"
+    },
+    "collection": "بالِ جبریل · منظومات",
+    "sourceChecked": true,
+    "importStatus": "reviewed_against_iqbal_academy_html",
+    "reviewNotes": [
+      "Promoted from full-book Academy import for batch generation.",
+      "Generated explanation, translation, context, and word meanings still require editorial review before public use."
+    ],
+    "verses": [
+      {
+        "lines": [
+          "ہوا خیمہ زن کاروان بہار",
+          "ارم بن گیا دامن کوہسار"
+        ]
+      },
+      {
+        "lines": [
+          "گل و نرگس و سوسن و نسترن",
+          "شہید ازل لالہ خونیں کفن"
+        ]
+      },
+      {
+        "lines": [
+          "جہاں چھپ گیا پردئہ رنگ میں",
+          "لہو کی ہے گردش رگ سنگ میں"
+        ]
+      },
+      {
+        "lines": [
+          "فضا نیلی نیلی، ہوا میں سرور",
+          "ٹھہرتے نہیں آشیاں میں طیور"
+        ]
+      },
+      {
+        "lines": [
+          "وہ جوئے کہستاں اچکتی ہوئی",
+          "اٹکتی، لچکتی، سرکتی ہوئی"
+        ]
+      },
+      {
+        "lines": [
+          "اچھلتی، پھسلتی، سنبھلتی ہوئی",
+          "بڑے پیچ کھا کر نکلتی ہوئی"
+        ]
+      },
+      {
+        "lines": [
+          "رکے جب تو سل چیر دیتی ہے یہ",
+          "پہاڑوں کے دل چیر دیتی ہے یہ"
+        ]
+      },
+      {
+        "lines": [
+          "ذرا دیکھ اے ساقی لالہ فام!",
+          "سناتی ہے یہ زندگی کا پیام"
+        ]
+      },
+      {
+        "lines": [
+          "پلا دے مجھے وہ مےء پردہ سوز",
+          "کہ آتی نہیں فصل گل روز روز"
+        ]
+      },
+      {
+        "lines": [
+          "وہ مے جس سے روشن ضمیر حیات",
+          "وہ مے جس سے ہے مستی کائنات"
+        ]
+      },
+      {
+        "lines": [
+          "وہ مے جس میں ہے سوزوساز ازل",
+          "وہ مے جس سے کھلتا ہے راز ازل"
+        ]
+      },
+      {
+        "lines": [
+          "اٹھا ساقیا پردہ اس راز سے",
+          "لڑا دے ممولے کو شہباز سے"
+        ]
+      },
+      {
+        "lines": [
+          "زمانے کے انداز بدلے گئے",
+          "نیا راگ ہے، ساز بدلے گئے"
+        ]
+      },
+      {
+        "lines": [
+          "ہوا اس طرح فاش راز فرنگ",
+          "کہ حیرت میں ہے شیشہ باز فرنگ"
+        ]
+      },
+      {
+        "lines": [
+          "پرانی سیاست گری خوار ہے",
+          "زمیں میر و سلطاں سے بیزار ہے"
+        ]
+      },
+      {
+        "lines": [
+          "گیا دور سرمایہ داری گیا",
+          "تماشا دکھا کر مداری گیا"
+        ]
+      },
+      {
+        "lines": [
+          "گراں خواب چینی سنبھلنے لگے",
+          "ہمالہ کے چشمے ابلنے لگے"
+        ]
+      },
+      {
+        "lines": [
+          "دل طور سینا و فاراں دو نیم",
+          "تجلی کا پھر منتظر ہے کلیم"
+        ]
+      },
+      {
+        "lines": [
+          "مسلماں ہے توحید میں گرم جوش",
+          "مگر دل ابھی تک ہے زنار پوش"
+        ]
+      },
+      {
+        "lines": [
+          "تمدن، تصوف، شریعت، کلام",
+          "بتان عجم کے پجاری تمام!"
+        ]
+      },
+      {
+        "lines": [
+          "حقیقت خرافات میں کھو گئی",
+          "یہ امت روایات میں کھو گئی"
+        ]
+      },
+      {
+        "lines": [
+          "لبھاتا ہے دل کو کلام خطیب",
+          "مگر لذت شوق سے بے نصیب!"
+        ]
+      },
+      {
+        "lines": [
+          "بیاں اس کا منطق سے سلجھا ہوا",
+          "لغت کے بکھیڑوں میں الجھا ہوا"
+        ]
+      },
+      {
+        "lines": [
+          "وہ صوفی کہ تھا خدمت حق میں مرد",
+          "محبت میں یکتا، حمیت میں فرد"
+        ]
+      },
+      {
+        "lines": [
+          "عجم کے خیالات میں کھو گیا",
+          "یہ سالک مقامات میں کھو گیا"
+        ]
+      },
+      {
+        "lines": [
+          "بجھی عشق کی آگ، اندھیر ہے",
+          "مسلماں نہیں، راکھ کا ڈھیر ہے"
+        ]
+      },
+      {
+        "lines": [
+          "شراب کہن پھر پلا ساقیا",
+          "وہی جام گردش میں لا ساقیا!"
+        ]
+      },
+      {
+        "lines": [
+          "مجھے عشق کے پر لگا کر اڑا",
+          "مری خاک جگنو بنا کر اڑا"
+        ]
+      },
+      {
+        "lines": [
+          "خرد کو غلامی سے آزاد کر",
+          "جوانوں کو پیروں کا استاد کر"
+        ]
+      },
+      {
+        "lines": [
+          "ہری شاخ ملت ترے نم سے ہے",
+          "نفس اس بدن میں ترے دم سے ہے"
+        ]
+      },
+      {
+        "lines": [
+          "تڑپنے پھٹرکنے کی توفیق دے",
+          "دل مرتضی، سوز صدیق دے"
+        ]
+      },
+      {
+        "lines": [
+          "جگر سے وہی تیر پھر پار کر",
+          "تمنا کو سینوں میں بیدار کر"
+        ]
+      },
+      {
+        "lines": [
+          "ترے آسمانوں کے تاروں کی خیر",
+          "زمینوں کے شب زندہ داروں کی خیر"
+        ]
+      },
+      {
+        "lines": [
+          "جوانوں کو سوز جگر بخش دے",
+          "مرا عشق، میری نظر بخش دے"
+        ]
+      },
+      {
+        "lines": [
+          "مری ناؤ گرداب سے پار کر",
+          "یہ ثابت ہے تو اس کو سیار کر"
+        ]
+      },
+      {
+        "lines": [
+          "بتا مجھ کو اسرار مرگ و حیات",
+          "کہ تیری نگاہوں میں ہے کائنات"
+        ]
+      },
+      {
+        "lines": [
+          "مرے دیدئہ تر کی بے خوابیاں",
+          "مرے دل کی پوشیدہ بے تابیاں"
+        ]
+      },
+      {
+        "lines": [
+          "مرے نالہء نیم شب کا نیاز",
+          "مری خلوت و انجمن کا گداز"
+        ]
+      },
+      {
+        "lines": [
+          "امنگیں مری، آرزوئیں مری",
+          "امیدیں مری، جستجوئیں مری"
+        ]
+      },
+      {
+        "lines": [
+          "مری فطرت آئینہء روزگار",
+          "غزالان افکار کا مرغزار"
+        ]
+      },
+      {
+        "lines": [
+          "مرا دل، مری رزم گاہ حیات",
+          "گمانوں کے لشکر، یقیں کا ثبات"
+        ]
+      },
+      {
+        "lines": [
+          "یہی کچھ ہے ساقی متاع فقیر",
+          "اسی سے فقیری میں ہوں میں امیر"
+        ]
+      },
+      {
+        "lines": [
+          "مرے قافلے میں لٹا دے اسے",
+          "لٹا دے، ٹھکانے لگا دے اسے!"
+        ]
+      },
+      {
+        "lines": [
+          "دما دم رواں ہے یم زندگی",
+          "ہر اک شے سے پیدا رم زندگی"
+        ]
+      },
+      {
+        "lines": [
+          "اسی سے ہوئی ہے بدن کی نمود",
+          "کہ شعلے میں پوشیدہ ہے موج دود"
+        ]
+      },
+      {
+        "lines": [
+          "گراں گرچہ ہے صحبت آب و گل",
+          "خوش آئی اسے محنت آب و گل"
+        ]
+      },
+      {
+        "lines": [
+          "یہ ثابت بھی ہے اور سیار بھی",
+          "عناصر کے پھندوں سے بیزار بھی"
+        ]
+      },
+      {
+        "lines": [
+          "یہ وحدت ہے کثرت میں ہر دم اسیر",
+          "مگر ہر کہیں بے چگوں، بے نظیر"
+        ]
+      },
+      {
+        "lines": [
+          "یہ عالم، یہ بت خانہء شش جہات",
+          "اسی نے تراشا ہے یہ سومنات"
+        ]
+      },
+      {
+        "lines": [
+          "پسند اس کو تکرار کی خو نہیں",
+          "کہ تو میں نہیں، اور میں تو نہیں"
+        ]
+      },
+      {
+        "lines": [
+          "من و تو سے ہے انجمن آفرین",
+          "مگر عین محفل میں خلوت نشیں"
+        ]
+      },
+      {
+        "lines": [
+          "چمک اس کی بجلی میں تارے میں ہے",
+          "یہ چاندی میں، سونے میں، پارے میں ہے"
+        ]
+      },
+      {
+        "lines": [
+          "اسی کے بیاباں، اسی کے ببول",
+          "اسی کے ہیں کانٹے، اسی کے ہیں پھول"
+        ]
+      },
+      {
+        "lines": [
+          "کہیں اس کی طاقت سے کہسار چور",
+          "کہیں اس کے پھندے میں جبریل و حور"
+        ]
+      },
+      {
+        "lines": [
+          "کہیں جرہ شاہین سیماب رنگ",
+          "لہو سے چکوروں کے آلودہ چنگ"
+        ]
+      },
+      {
+        "lines": [
+          "کبوتر کہیں آشیانے سے دور",
+          "پھڑکتا ہوا جال میں ناصبور"
+        ]
+      },
+      {
+        "lines": [
+          "فریب نظر ہے سکون و ثبات",
+          "تڑپتا ہے ہر ذرئہ کائنات"
+        ]
+      },
+      {
+        "lines": [
+          "ٹھہرتا نہیں کاروان وجود",
+          "کہ ہر لحظہ ہے تازہ شان وجود"
+        ]
+      },
+      {
+        "lines": [
+          "سمجھتا ہے تو راز ہے زندگی",
+          "فقط ذوق پرواز ہے زندگی"
+        ]
+      },
+      {
+        "lines": [
+          "بہت اس نے دیکھے ہیں پست و بلند",
+          "سفر اس کو منزل سے بڑھ کر پسند"
+        ]
+      },
+      {
+        "lines": [
+          "سفر زندگی کے لیے برگ و ساز",
+          "سفر ہے حقیقت، حضر ہے مجاز"
+        ]
+      },
+      {
+        "lines": [
+          "الجھ کر سلجھنے میں لذت اسے",
+          "تڑپنے پھٹرکنے میں راحت اسے"
+        ]
+      },
+      {
+        "lines": [
+          "ہوا جب اسے سامنا موت کا",
+          "کٹھن تھا بڑا تھامنا موت کا"
+        ]
+      },
+      {
+        "lines": [
+          "اتر کر جہان مکافات میں",
+          "رہی زندگی موت کی گھات میں"
+        ]
+      },
+      {
+        "lines": [
+          "مذاق دوئی سے بنی زوج زوج",
+          "اٹھی دشت و کہسار سے فوج فوج"
+        ]
+      },
+      {
+        "lines": [
+          "گل اس شاخ سے ٹوٹتے بھی رہے",
+          "اسی شاخ سے پھوٹتے بھی رہے"
+        ]
+      },
+      {
+        "lines": [
+          "سمجھتے ہیں ناداں اسے بے ثبات",
+          "ابھرتا ہے مٹ مٹ کے نقش حیات"
+        ]
+      },
+      {
+        "lines": [
+          "بڑی تیز جولاں، بڑی زورد رس",
+          "ازل سے ابد تک رم یک نفس"
+        ]
+      },
+      {
+        "lines": [
+          "زمانہ کہ زنجیر ایام ہے",
+          "دموں کے الٹ پھیر کا نام ہے"
+        ]
+      },
+      {
+        "lines": [
+          "یہ موج نفس کیا ہے تلوار ہے",
+          "خودی کیا ہے، تلوار کی دھار ہے"
+        ]
+      },
+      {
+        "lines": [
+          "خودی کیا ہے، راز درون حیات",
+          "خودی کیا ہے، بیداری کائنات"
+        ]
+      },
+      {
+        "lines": [
+          "خودی جلوہ بدمست و خلوت پسند",
+          "سمندر ہے اک بوند پانی میں بند"
+        ]
+      },
+      {
+        "lines": [
+          "اندھیرے اجالے میں ہے تابناک",
+          "من و تو میں پیدا، من و تو سے پاک"
+        ]
+      },
+      {
+        "lines": [
+          "ازل اس کے پیچھے، ابد سامنے",
+          "نہ حد اس کے پیچھے، نہ حد سامنے"
+        ]
+      },
+      {
+        "lines": [
+          "زمانے کے دریا میں بہتی ہوئی",
+          "ستم اس کی موجوں کے سہتی ہوئی"
+        ]
+      },
+      {
+        "lines": [
+          "تجسس کی راہیں بدلتی ہوئی",
+          "وما دم نگاہیں بدلتی ہوئی"
+        ]
+      },
+      {
+        "lines": [
+          "سبک اس کے ہاتھوں میں سنگ گراں",
+          "پہاڑ اس کی ضربوں سے ریگ رواں"
+        ]
+      },
+      {
+        "lines": [
+          "سفر اس کا انجام و آغاز ہے",
+          "یہی اس کی تقویم کا راز ہے"
+        ]
+      },
+      {
+        "lines": [
+          "کرن چاند میں ہے، شرر سنگ میں",
+          "یہ بے رنگ ہے ڈوب کر رنگ میں"
+        ]
+      },
+      {
+        "lines": [
+          "اسے واسطہ کیا کم و بیش سے",
+          "نشب و فراز وپس و پیش سے"
+        ]
+      },
+      {
+        "lines": [
+          "ازل سے ہے یہ کشمکش میں اسیر",
+          "ہوئی خاک آدم میں صورت پذیر"
+        ]
+      },
+      {
+        "lines": [
+          "خودی کا نشیمن ترے دل میں ہے",
+          "فلک جس طرح آنکھ کے تل میں ہے"
+        ]
+      },
+      {
+        "lines": [
+          "خودی کے نگہباں کو ہے زہر ناب",
+          "وہ ناں جس سے جاتی رہے اس کی آب"
+        ]
+      },
+      {
+        "lines": [
+          "وہی ناں ہے اس کے لیے ارجمند",
+          "رہے جس سے دنیا میں گردن بلند"
+        ]
+      },
+      {
+        "lines": [
+          "فرو فال محمود سے درگزر",
+          "خودی کو نگہ رکھ، ایازی نہ کر"
+        ]
+      },
+      {
+        "lines": [
+          "وہی سجدہ ہے لائق اہتمام",
+          "کہ ہو جس سے ہر سجدہ تجھ پر حرام"
+        ]
+      },
+      {
+        "lines": [
+          "یہ عالم، یہ ہنگامہء رنگ و صوت",
+          "یہ عالم کہ ہے زیر فرمان موت"
+        ]
+      },
+      {
+        "lines": [
+          "یہ عالم، یہ بت خانہء چشم و گوش",
+          "جہاں زندگی ہے فقط خورد و نوش"
+        ]
+      },
+      {
+        "lines": [
+          "خودی کی یہ ہے منزل اولیں",
+          "مسافر! یہ تیرا نشیمن نہیں"
+        ]
+      },
+      {
+        "lines": [
+          "تری آگ اس خاک داں سے نہیں",
+          "جہاں تجھ سے ہے، تو جہاں سے نہیں"
+        ]
+      },
+      {
+        "lines": [
+          "بڑھے جا یہ کوہ گراں توڑ کر",
+          "طلسم زمان و مکاں توڑ کر"
+        ]
+      },
+      {
+        "lines": [
+          "خودی شیر مولا، جہاں اس کا صید",
+          "زمیں اس کی صید، آسماں اس کا صید"
+        ]
+      },
+      {
+        "lines": [
+          "جہاں اور بھی ہیں ابھی بے نمود",
+          "کہ خالی نہیں ہے ضمیر وجود"
+        ]
+      },
+      {
+        "lines": [
+          "ہر اک منتظر تیری یلغار کا",
+          "تری شوخی فکر و کردار کا"
+        ]
+      },
+      {
+        "lines": [
+          "یہ ہے مقصد گردش روزگار",
+          "کہ تیری خودی تجھ پہ ہو آشکار"
+        ]
+      },
+      {
+        "lines": [
+          "تو ہے فاتح عالم خوب و زشت",
+          "تجھے کیا بتاؤں تری سرنوشت"
+        ]
+      },
+      {
+        "lines": [
+          "حقیقت پہ ہے جامہء حرف تنگ",
+          "حقیقت ہے آئینہ، گفتار زنگ"
+        ]
+      },
+      {
+        "lines": [
+          "فروزاں ہے سینے میں شمع نفس",
+          "مگر تاب گفتار کہتی ہے، بس!"
+        ]
+      },
+      {
+        "lines": [
+          "اگر یک سر موے برتر پرم",
+          "فروغ تجلی بسوزد پرم،"
+        ]
+      }
+    ],
+    "verification": {
+      "source": "Iqbal Academy Pakistan Unicode HTML",
+      "checkedOn": "2026-08-26",
+      "note": "Promoted from the full-book Academy import for batch generation."
+    }
+  },
+  "annotations": {
+    "reflectionQuestion": "How does Iqbal’s concept of 'Khudi' (Selfhood) transform the reader's understanding of life as a constant journey rather than a static destination?",
+    "takeaway": "The poem serves as a philosophical manifesto urging the individual to transcend material limitations, reject stagnant traditions, and awaken the dormant 'Khudi' to master the forces of existence.",
+    "themes": [
+      "Khudi (Selfhood)",
+      "The dynamism of life",
+      "Critique of stagnant tradition and imitation",
+      "The necessity of struggle and movement",
+      "Spiritual awakening"
+    ],
+    "historicalContext": {
+      "period": "1935",
+      "place": "Lahore, British India",
+      "summaryUrdu": "یہ نظم اقبال کے مجموعہ کلام 'بالِ جبریل' کا حصہ ہے، جو برصغیر میں سیاسی بیداری اور فکری جمود کے خاتمے کی کوششوں کے دور میں لکھی گئی۔",
+      "summaryEnglish": "This poem is part of Iqbal's collection 'Bal-e-Jibril', written during a period of significant political awakening and intellectual stagnation in the Indian subcontinent.",
+      "confidence": "verified",
+      "sourceNote": "The poem is verified as part of the Bal-e-Jibril collection (1935) via the Iqbal Academy Pakistan."
+    },
+    "editorialWarnings": [
+      "The poem contains complex philosophical terminology (e.g., 'Khudi', 'Saki-Nama') that requires careful contextual study.",
+      "The translation of metaphysical concepts into English may lose nuance; refer to the original Urdu text for precise meaning.",
+      "Historical interpretations of Iqbal's political critiques should be balanced with his broader philosophical framework."
+    ],
+    "verseAnnotations": [
+      {
+        "verseIndex": 0,
+        "explanationUrdu": "بہار کا قافلہ آ گیا ہے اور پہاڑوں کے دامن میں ہر طرف ہریالی اور پھولوں کی وجہ سے جنت جیسا سماں پیدا ہو گیا ہے۔",
+        "englishTranslation": "The caravan of spring has pitched its tent; the mountain skirts have become a paradise.",
+        "difficultWords": [
+          {
+            "term": "خیمہ زن",
+            "meaningUrdu": "ڈیرے ڈالنے والا"
+          },
+          {
+            "term": "ارم",
+            "meaningUrdu": "جنت"
+          },
+          {
+            "term": "کوہسار",
+            "meaningUrdu": "پہاڑی سلسلہ"
+          }
+        ]
+      },
+      {
+        "verseIndex": 1,
+        "explanationUrdu": "مختلف قسم کے پھول کھل اٹھے ہیں اور لالہ کا پھول ایسا معلوم ہوتا ہے جیسے ازل سے ہی خون میں لت پت ہو۔",
+        "englishTranslation": "Roses, narcissus, lilies, and wild roses; the tulip, a martyr from eternity, is blood-stained.",
+        "difficultWords": [
+          {
+            "term": "نرگس",
+            "meaningUrdu": "ایک پھول"
+          },
+          {
+            "term": "سوسن",
+            "meaningUrdu": "ایک پھول"
+          },
+          {
+            "term": "نسترن",
+            "meaningUrdu": "ایک خوشبودار پھول"
+          },
+          {
+            "term": "ازل",
+            "meaningUrdu": "ابتدا"
+          },
+          {
+            "term": "خونیں کفن",
+            "meaningUrdu": "خون میں لپٹا ہوا"
+          }
+        ]
+      },
+      {
+        "verseIndex": 2,
+        "explanationUrdu": "قدرت کے رنگوں نے دنیا کو ڈھانپ لیا ہے اور پتھروں کی رگوں میں بھی زندگی کی حرارت دوڑ رہی ہے۔",
+        "englishTranslation": "The world has hidden behind a veil of colors; there is a circulation of blood in the veins of stone.",
+        "difficultWords": [
+          {
+            "term": "پردئہ",
+            "meaningUrdu": "اوٹ"
+          },
+          {
+            "term": "رگ سنگ",
+            "meaningUrdu": "پتھر کی رگ"
+          }
+        ]
+      },
+      {
+        "verseIndex": 3,
+        "explanationUrdu": "آسمان نیلا ہے اور ہوا میں ایک خاص کیف و سرور ہے جس کی وجہ سے پرندے اپنے گھونسلوں میں نہیں رک پا رہے۔",
+        "englishTranslation": "The atmosphere is blue, there is intoxication in the air; birds do not stay in their nests.",
+        "difficultWords": [
+          {
+            "term": "سرور",
+            "meaningUrdu": "کیفیت"
+          },
+          {
+            "term": "آشیاں",
+            "meaningUrdu": "گھونسلا"
+          },
+          {
+            "term": "طیور",
+            "meaningUrdu": "پرندے"
+          }
+        ]
+      },
+      {
+        "verseIndex": 4,
+        "explanationUrdu": "پہاڑی ندی اپنی مستی اور لچک کے ساتھ بہتی چلی جا رہی ہے۔",
+        "englishTranslation": "That mountain stream, leaping up; stumbling, swaying, sliding along.",
+        "difficultWords": [
+          {
+            "term": "جوئے کہستاں",
+            "meaningUrdu": "پہاڑی ندی"
+          },
+          {
+            "term": "اچکتی",
+            "meaningUrdu": "اچھلتی"
+          },
+          {
+            "term": "اٹکتی",
+            "meaningUrdu": "رکتی"
+          },
+          {
+            "term": "سرکتی",
+            "meaningUrdu": "آہستہ چلتی"
+          }
+        ]
+      },
+      {
+        "verseIndex": 5,
+        "explanationUrdu": "ندی اپنی حرکت میں کبھی اچھلتی ہے، کبھی پھسلتی ہے اور راستے کے پیچ و خم سے گزرتی ہے۔",
+        "englishTranslation": "Leaping, slipping, steadying itself; emerging after taking many turns.",
+        "difficultWords": [
+          {
+            "term": "اچھلتی",
+            "meaningUrdu": "کودتی"
+          },
+          {
+            "term": "پھسلتی",
+            "meaningUrdu": "لغزش کھاتی"
+          },
+          {
+            "term": "سنبھلتی",
+            "meaningUrdu": "خود کو درست کرتی"
+          }
+        ]
+      },
+      {
+        "verseIndex": 6,
+        "explanationUrdu": "یہ ندی اتنی طاقتور ہے کہ رکاوٹ بننے والے پتھروں اور پہاڑوں کو بھی چیر کر راستہ بنا لیتی ہے۔",
+        "englishTranslation": "When it stops, it tears through the rock; it tears through the hearts of mountains.",
+        "difficultWords": [
+          {
+            "term": "سل",
+            "meaningUrdu": "بڑا پتھر"
+          },
+          {
+            "term": "چیر",
+            "meaningUrdu": "کاٹ"
+          }
+        ]
+      },
+      {
+        "verseIndex": 7,
+        "explanationUrdu": "اے سرخ رنگت والے ساقی! اس ندی کو دیکھو، یہ زندگی کی جدوجہد کا پیغام دے رہی ہے۔",
+        "englishTranslation": "Look a little, O tulip-complexioned Saqi! It is telling the message of life.",
+        "difficultWords": [
+          {
+            "term": "ساقی",
+            "meaningUrdu": "شراب پلانے والا"
+          },
+          {
+            "term": "لالہ فام",
+            "meaningUrdu": "لالہ کے رنگ جیسا"
+          },
+          {
+            "term": "پیام",
+            "meaningUrdu": "پیغام"
+          }
+        ]
+      },
+      {
+        "verseIndex": 8,
+        "explanationUrdu": "مجھے وہ شراب پلا دے جو حجابات کو ختم کر دے، کیونکہ بہار کا موسم بار بار نہیں آتا۔",
+        "englishTranslation": "Pour me that veil-burning wine; for the season of flowers does not come every day.",
+        "difficultWords": [
+          {
+            "term": "مےء",
+            "meaningUrdu": "شراب"
+          },
+          {
+            "term": "پردہ سوز",
+            "meaningUrdu": "پردہ جلانے والی"
+          },
+          {
+            "term": "فصل گل",
+            "meaningUrdu": "بہار کا موسم"
+          }
+        ]
+      },
+      {
+        "verseIndex": 9,
+        "explanationUrdu": "وہ شراب جس سے زندگی کی حقیقت روشن ہو جائے اور جس سے پوری کائنات مست ہو جائے۔",
+        "englishTranslation": "That wine from which the conscience of life is illuminated; that wine from which the universe is intoxicated.",
+        "difficultWords": [
+          {
+            "term": "روشن",
+            "meaningUrdu": "منور"
+          },
+          {
+            "term": "ضمیر حیات",
+            "meaningUrdu": "زندگی کا باطن"
+          },
+          {
+            "term": "مستی",
+            "meaningUrdu": "نشہ"
+          },
+          {
+            "term": "کائنات",
+            "meaningUrdu": "ساری دنیا"
+          }
+        ]
+      },
+      {
+        "verseIndex": 10,
+        "explanationUrdu": "شاعر کہتا ہے کہ وہ شراب (معرفت) جس میں کائنات کی تخلیق کا سوز اور ساز موجود ہے، اسی سے ازل کے پوشیدہ راز آشکار ہوتے ہیں۔",
+        "englishTranslation": "That wine which contains the burning and melody of eternity, that wine through which the secret of eternity is revealed.",
+        "difficultWords": [
+          {
+            "term": "مے",
+            "meaningUrdu": "شراب"
+          },
+          {
+            "term": "سوزوساز",
+            "meaningUrdu": "تڑپ اور نغمگی"
+          },
+          {
+            "term": "ازل",
+            "meaningUrdu": "ابتدا"
+          }
+        ]
+      },
+      {
+        "verseIndex": 11,
+        "explanationUrdu": "اے ساقی! اس راز سے پردہ اٹھا دے اور کمزور کو طاقتور کے مقابلے پر کھڑا کر دے۔",
+        "englishTranslation": "O cup-bearer, lift the veil from this secret, make the sparrow fight the falcon.",
+        "difficultWords": [
+          {
+            "term": "ساقیا",
+            "meaningUrdu": "اے ساقی"
+          },
+          {
+            "term": "ممولے",
+            "meaningUrdu": "ایک چھوٹی چڑیا"
+          },
+          {
+            "term": "شہباز",
+            "meaningUrdu": "شکاری عقاب"
+          }
+        ]
+      },
+      {
+        "verseIndex": 12,
+        "explanationUrdu": "دنیا کے طور طریقے بدل چکے ہیں، اب نیا دور ہے اور اس کے تقاضے بھی نئے ہیں۔",
+        "englishTranslation": "The ways of the world have changed, the melody is new, the instruments have changed.",
+        "difficultWords": [
+          {
+            "term": "انداز",
+            "meaningUrdu": "طریقے"
+          },
+          {
+            "term": "ساز",
+            "meaningUrdu": "آلات موسیقی"
+          }
+        ]
+      },
+      {
+        "verseIndex": 13,
+        "explanationUrdu": "مغربی تہذیب کے راز اس طرح کھل گئے ہیں کہ خود مغرب کے لوگ بھی حیران ہیں۔",
+        "englishTranslation": "The secret of the West has been revealed in such a way that the glass-blower of the West is in astonishment.",
+        "difficultWords": [
+          {
+            "term": "فاش",
+            "meaningUrdu": "ظاہر"
+          },
+          {
+            "term": "فرنگ",
+            "meaningUrdu": "مغرب"
+          },
+          {
+            "term": "شیشہ باز",
+            "meaningUrdu": "شیشہ بنانے والا"
+          }
+        ]
+      },
+      {
+        "verseIndex": 14,
+        "explanationUrdu": "پرانی سیاست ناکام ہو چکی ہے اور زمین اب بادشاہوں اور حکمرانوں سے بیزار ہو چکی ہے۔",
+        "englishTranslation": "Old politics is disgraced, the earth is weary of lords and sultans.",
+        "difficultWords": [
+          {
+            "term": "سیاست گری",
+            "meaningUrdu": "سیاست کرنا"
+          },
+          {
+            "term": "خوار",
+            "meaningUrdu": "ذلیل"
+          },
+          {
+            "term": "بیزار",
+            "meaningUrdu": "تنگ"
+          }
+        ]
+      },
+      {
+        "verseIndex": 15,
+        "explanationUrdu": "سرمایہ داری کا دور ختم ہو چکا ہے، جس طرح مداری اپنا تماشا دکھا کر چلا جاتا ہے۔",
+        "englishTranslation": "The era of capitalism has gone, the juggler has gone after showing his trick.",
+        "difficultWords": [
+          {
+            "term": "سرمایہ داری",
+            "meaningUrdu": "سرمایہ دارانہ نظام"
+          },
+          {
+            "term": "مداری",
+            "meaningUrdu": "تماشا دکھانے والا"
+          }
+        ]
+      },
+      {
+        "verseIndex": 16,
+        "explanationUrdu": "چین کے لوگ جو غفلت کی نیند سو رہے تھے اب بیدار ہو رہے ہیں اور ہمالیہ کے چشمے جوش میں آ رہے ہیں۔",
+        "englishTranslation": "The heavily sleeping Chinese have begun to recover, the springs of the Himalayas have begun to gush.",
+        "difficultWords": [
+          {
+            "term": "گراں خواب",
+            "meaningUrdu": "گہری نیند سونے والے"
+          },
+          {
+            "term": "ابلنے",
+            "meaningUrdu": "جوش میں آنے"
+          }
+        ]
+      },
+      {
+        "verseIndex": 17,
+        "explanationUrdu": "دلِ مومن پھر سے تجلیِ الٰہی کا منتظر ہے جیسے کوہِ طور پر حضرت موسیٰ علیہ السلام منتظر تھے۔",
+        "englishTranslation": "The heart of Sinai and Paran is split in two, the interlocutor (Moses) is again waiting for the manifestation.",
+        "difficultWords": [
+          {
+            "term": "دو نیم",
+            "meaningUrdu": "دو ٹکڑے"
+          },
+          {
+            "term": "تجلی",
+            "meaningUrdu": "نور کا ظہور"
+          },
+          {
+            "term": "کلیم",
+            "meaningUrdu": "حضرت موسیٰ علیہ السلام"
+          }
+        ]
+      },
+      {
+        "verseIndex": 18,
+        "explanationUrdu": "مسلمان زبان سے تو توحید کا اقرار کرتا ہے لیکن اس کا دل ابھی تک غیروں کے رسم و رواج میں جکڑا ہوا ہے۔",
+        "englishTranslation": "The Muslim is passionate in monotheism, but the heart is still wearing the sacred thread.",
+        "difficultWords": [
+          {
+            "term": "توحید",
+            "meaningUrdu": "اللہ کو ایک ماننا"
+          },
+          {
+            "term": "گرم جوش",
+            "meaningUrdu": "پرجوش"
+          },
+          {
+            "term": "زنار پوش",
+            "meaningUrdu": "کافرانہ رسم کا پابند"
+          }
+        ]
+      },
+      {
+        "verseIndex": 19,
+        "explanationUrdu": "تمدن، تصوف، شریعت اور کلام کے شعبے سب کے سب عجمی اثرات اور بت پرستی کا شکار ہو چکے ہیں۔",
+        "englishTranslation": "Civilization, mysticism, religious law, theology, all are worshippers of the idols of Persia!",
+        "difficultWords": [
+          {
+            "term": "تمدن",
+            "meaningUrdu": "رہن سہن"
+          },
+          {
+            "term": "تصوف",
+            "meaningUrdu": "روحانیت"
+          },
+          {
+            "term": "بتان",
+            "meaningUrdu": "بت"
+          },
+          {
+            "term": "عجم",
+            "meaningUrdu": "غیر عرب ممالک"
+          }
+        ]
+      },
+      {
+        "verseIndex": 20,
+        "explanationUrdu": "اصل حقیقت بے معنی باتوں میں چھپ گئی ہے اور یہ امت پرانی رسموں اور روایتوں کی پیروی میں گم ہو کر رہ گئی ہے۔",
+        "englishTranslation": "The truth has been lost in absurdities, this Ummah has been lost in traditions.",
+        "difficultWords": [
+          {
+            "term": "خرافات",
+            "meaningUrdu": "بے معنی باتیں"
+          },
+          {
+            "term": "روایات",
+            "meaningUrdu": "پرانی رسمیں"
+          }
+        ]
+      },
+      {
+        "verseIndex": 21,
+        "explanationUrdu": "خطیب کی تقریر سننے میں تو اچھی لگتی ہے مگر اس میں وہ جذباتی لگاؤ اور شوق کی کیفیت نہیں ہے جو ایمان کو زندہ کرتی ہے۔",
+        "englishTranslation": "The orator's speech entices the heart, but it is devoid of the pleasure of longing!",
+        "difficultWords": [
+          {
+            "term": "لبھاتا",
+            "meaningUrdu": "دل کو اچھا لگنا"
+          },
+          {
+            "term": "کلام",
+            "meaningUrdu": "بات چیت یا تقریر"
+          },
+          {
+            "term": "بے نصیب",
+            "meaningUrdu": "محروم"
+          }
+        ]
+      },
+      {
+        "verseIndex": 22,
+        "explanationUrdu": "اس کی تقریر منطقی اعتبار سے تو درست ہوتی ہے لیکن وہ الفاظ کے گورکھ دھندوں اور لغوی بحثوں میں الجھ کر رہ جاتی ہے۔",
+        "englishTranslation": "His expression is untangled by logic, but entangled in the complications of vocabulary.",
+        "difficultWords": [
+          {
+            "term": "منطق",
+            "meaningUrdu": "دلیل"
+          },
+          {
+            "term": "بکھیڑوں",
+            "meaningUrdu": "الجھنیں"
+          }
+        ]
+      },
+      {
+        "verseIndex": 23,
+        "explanationUrdu": "وہ صوفی جو پہلے اللہ کی خدمت کے لیے ہمت رکھتا تھا اور محبت و غیرت میں اپنی مثال آپ تھا۔",
+        "englishTranslation": "That Sufi who was a man in the service of Truth, unique in love, peerless in self-respect.",
+        "difficultWords": [
+          {
+            "term": "خدمت حق",
+            "meaningUrdu": "اللہ کی بندگی"
+          },
+          {
+            "term": "یکتا",
+            "meaningUrdu": "بے مثال"
+          },
+          {
+            "term": "حمیت",
+            "meaningUrdu": "غیرت"
+          },
+          {
+            "term": "فرد",
+            "meaningUrdu": "اکیلا یا منفرد"
+          }
+        ]
+      },
+      {
+        "verseIndex": 24,
+        "explanationUrdu": "وہ صوفی اب غیر ملکی فلسفوں میں کھو گیا ہے اور روحانی منازل کی بحثوں میں الجھ کر اصل مقصد سے دور ہو گیا ہے۔",
+        "englishTranslation": "He has been lost in the thoughts of Ajam, this seeker has been lost in the stages.",
+        "difficultWords": [
+          {
+            "term": "عجم",
+            "meaningUrdu": "غیر عرب دنیا"
+          },
+          {
+            "term": "سالک",
+            "meaningUrdu": "راہِ حق کا مسافر"
+          },
+          {
+            "term": "مقامات",
+            "meaningUrdu": "روحانی منزلیں"
+          }
+        ]
+      },
+      {
+        "verseIndex": 25,
+        "explanationUrdu": "مسلمانوں کے دل سے عشقِ الٰہی کی تڑپ ختم ہو چکی ہے، اب ان کی حالت ایک بجھی ہوئی راکھ کے ڈھیر جیسی ہے۔",
+        "englishTranslation": "The fire of love has extinguished, it is darkness; he is not a Muslim, he is a heap of ashes.",
+        "difficultWords": [
+          {
+            "term": "بجھی",
+            "meaningUrdu": "خاموش یا ختم"
+          },
+          {
+            "term": "راکھ",
+            "meaningUrdu": "جلنے کے بعد باقی ماندہ مادہ"
+          }
+        ]
+      },
+      {
+        "verseIndex": 26,
+        "explanationUrdu": "اے ساقی! مجھے پھر سے وہی پرانی روحانی کیفیت اور جوش و ولولہ عطا کر تاکہ ملت میں نئی روح پھونکی جا سکے۔",
+        "englishTranslation": "Pour the ancient wine again, O Saqi, bring that same cup into circulation, O Saqi!",
+        "difficultWords": [
+          {
+            "term": "شراب کہن",
+            "meaningUrdu": "پرانی روحانی کیفیت"
+          },
+          {
+            "term": "گردش",
+            "meaningUrdu": "پھرنا یا دور چلنا"
+          }
+        ]
+      },
+      {
+        "verseIndex": 27,
+        "explanationUrdu": "مجھے عشق کی طاقت دے تاکہ میں بلندیوں پر پرواز کر سکوں اور میری مٹی کو جگنو کی طرح چمکدار بنا دے۔",
+        "englishTranslation": "Make me fly by giving me the wings of love, make my dust fly by turning it into a firefly.",
+        "difficultWords": [
+          {
+            "term": "پر",
+            "meaningUrdu": "بازو"
+          },
+          {
+            "term": "خاک",
+            "meaningUrdu": "مٹی"
+          },
+          {
+            "term": "جگنو",
+            "meaningUrdu": "ایک چمکنے والا کیڑا"
+          }
+        ]
+      },
+      {
+        "verseIndex": 28,
+        "explanationUrdu": "عقل کو غلامی کی زنجیروں سے آزاد کر اور نوجوانوں کو اس قابل بنا کہ وہ بزرگوں کی رہنمائی کر سکیں۔",
+        "englishTranslation": "Free the intellect from slavery, make the youth the teachers of the elders.",
+        "difficultWords": [
+          {
+            "term": "خرد",
+            "meaningUrdu": "عقل"
+          },
+          {
+            "term": "غلامی",
+            "meaningUrdu": "پابندی"
+          }
+        ]
+      },
+      {
+        "verseIndex": 29,
+        "explanationUrdu": "ملت کی ہری بھری شاخ تیرے ہی فیض سے قائم ہے اور اس جسم میں زندگی کی سانس تیرے ہی دم سے ہے۔",
+        "englishTranslation": "The green branch of the nation is due to your moisture, the breath in this body is due to your life-force.",
+        "difficultWords": [
+          {
+            "term": "ہری شاخ",
+            "meaningUrdu": "تر و تازہ ملت"
+          },
+          {
+            "term": "نم",
+            "meaningUrdu": "تری یا فیض"
+          },
+          {
+            "term": "نفس",
+            "meaningUrdu": "سانس"
+          }
+        ]
+      },
+      {
+        "verseIndex": 30,
+        "explanationUrdu": "شاعر اللہ سے دعا کرتا ہے کہ اسے حضرت علی جیسا دل اور حضرت ابوبکر صدیق جیسا سوز و گداز عطا کر تاکہ وہ دین کی راہ میں تڑپ اور عمل کی توفیق حاصل کر سکے۔",
+        "englishTranslation": "Grant me the ability to struggle and flutter, grant me the heart of Murtaza and the fervor of Siddiq.",
+        "difficultWords": [
+          {
+            "term": "تڑپنے",
+            "meaningUrdu": "بے چین ہونا"
+          },
+          {
+            "term": "توفیق",
+            "meaningUrdu": "استطاعت"
+          },
+          {
+            "term": "سوز",
+            "meaningUrdu": "جلن"
+          }
+        ]
+      },
+      {
+        "verseIndex": 31,
+        "explanationUrdu": "شاعر اللہ سے التجا کرتا ہے کہ وہ مسلمانوں کے دلوں میں دوبارہ وہی تڑپ اور جذبہ پیدا کر دے جو ماضی میں ان کی پہچان تھا۔",
+        "englishTranslation": "Pierce through again with that same arrow from the liver, awaken desire in the chests.",
+        "difficultWords": [
+          {
+            "term": "جگر",
+            "meaningUrdu": "کلیجہ"
+          },
+          {
+            "term": "تمنا",
+            "meaningUrdu": "خواہش"
+          },
+          {
+            "term": "بیدار",
+            "meaningUrdu": "جاگنا"
+          }
+        ]
+      },
+      {
+        "verseIndex": 32,
+        "explanationUrdu": "شاعر اللہ سے دعا گو ہے کہ وہ آسمان کے ستاروں اور زمین پر رات بھر عبادت کرنے والے نیک بندوں کی حفاظت فرمائے۔",
+        "englishTranslation": "May your heavens' stars be safe, may the night-wakers of the earths be safe.",
+        "difficultWords": [
+          {
+            "term": "خیر",
+            "meaningUrdu": "سلامتی"
+          },
+          {
+            "term": "شب زندہ داروں",
+            "meaningUrdu": "رات بھر جاگنے والے"
+          }
+        ]
+      },
+      {
+        "verseIndex": 33,
+        "explanationUrdu": "شاعر نوجوانوں کے لیے دعا کرتا ہے کہ انہیں وہ جذبۂ عشق اور بصیرت عطا ہو جو اس کی اپنی پہچان ہے۔",
+        "englishTranslation": "Grant the youth the fervor of the liver, grant them my love and my vision.",
+        "difficultWords": [
+          {
+            "term": "سوز جگر",
+            "meaningUrdu": "دل کی تڑپ"
+          },
+          {
+            "term": "بخش",
+            "meaningUrdu": "عطا کر"
+          }
+        ]
+      },
+      {
+        "verseIndex": 34,
+        "explanationUrdu": "شاعر اپنی کشتی (زندگی) کو مشکلات کے بھنور سے نکالنے کی دعا کرتا ہے اور خواہش کرتا ہے کہ اس کی ساکن زندگی متحرک ہو جائے۔",
+        "englishTranslation": "Take my boat across the whirlpool, if it is stationary then make it mobile.",
+        "difficultWords": [
+          {
+            "term": "ناؤ",
+            "meaningUrdu": "کشتی"
+          },
+          {
+            "term": "گرداب",
+            "meaningUrdu": "بھنور"
+          },
+          {
+            "term": "ثابت",
+            "meaningUrdu": "ٹھہرا ہوا"
+          },
+          {
+            "term": "سیار",
+            "meaningUrdu": "چلنے والا"
+          }
+        ]
+      },
+      {
+        "verseIndex": 35,
+        "explanationUrdu": "شاعر اللہ سے زندگی اور موت کے پوشیدہ رازوں کو سمجھنے کی بصیرت مانگتا ہے کیونکہ اللہ ہی کائنات کا حقیقی علم رکھتا ہے۔",
+        "englishTranslation": "Tell me the secrets of death and life, for in your eyes is the universe.",
+        "difficultWords": [
+          {
+            "term": "اسرار",
+            "meaningUrdu": "راز"
+          },
+          {
+            "term": "حیات",
+            "meaningUrdu": "زندگی"
+          },
+          {
+            "term": "کائنات",
+            "meaningUrdu": "عالم"
+          }
+        ]
+      },
+      {
+        "verseIndex": 36,
+        "explanationUrdu": "شاعر اپنی آنکھوں کے آنسوؤں اور دل کی بے چینیوں کا ذکر کرتے ہوئے اللہ سے ان کی حقیقت سمجھنے کی دعا کرتا ہے۔",
+        "englishTranslation": "The sleeplessness of my tearful eyes, the hidden restlessness of my heart.",
+        "difficultWords": [
+          {
+            "term": "دیدئہ تر",
+            "meaningUrdu": "بھیگی آنکھ"
+          },
+          {
+            "term": "بے خوابیاں",
+            "meaningUrdu": "نیند نہ آنا"
+          },
+          {
+            "term": "پوشیدہ",
+            "meaningUrdu": "چھپی ہوئی"
+          }
+        ]
+      },
+      {
+        "verseIndex": 37,
+        "explanationUrdu": "شاعر اپنی رات کی عبادت اور تنہائی و محفل میں پگھلنے والے جذبات کو اللہ کے حضور پیش کرتا ہے۔",
+        "englishTranslation": "The supplication of my midnight lament, the melting of my solitude and assembly.",
+        "difficultWords": [
+          {
+            "term": "نالہء نیم شب",
+            "meaningUrdu": "آدھی رات کی فریاد"
+          },
+          {
+            "term": "نیاز",
+            "meaningUrdu": "عاجزی"
+          },
+          {
+            "term": "خلوت",
+            "meaningUrdu": "تنہائی"
+          },
+          {
+            "term": "گداز",
+            "meaningUrdu": "پگھلاؤ"
+          }
+        ]
+      },
+      {
+        "verseIndex": 38,
+        "explanationUrdu": "شاعر اپنی تمام تر امیدوں، خواہشوں اور جستجو کو اللہ کے سامنے بیان کرتا ہے تاکہ وہ انہیں مقصدیت عطا کرے۔",
+        "englishTranslation": "My aspirations, my desires, my hopes, my pursuits.",
+        "difficultWords": [
+          {
+            "term": "امنگیں",
+            "meaningUrdu": "جذبات"
+          },
+          {
+            "term": "آرزوئیں",
+            "meaningUrdu": "خواہشات"
+          },
+          {
+            "term": "جستجوئیں",
+            "meaningUrdu": "تلاشیں"
+          }
+        ]
+      },
+      {
+        "verseIndex": 39,
+        "explanationUrdu": "شاعر کہتا ہے کہ اس کی فطرت زمانے کے لیے ایک آئینے کی مانند ہے اور اس کے خیالات ایک خوبصورت چراگاہ کی طرح ہیں۔",
+        "englishTranslation": "My nature is a mirror of the times, a meadow of the gazelles of thoughts.",
+        "difficultWords": [
+          {
+            "term": "فطرت",
+            "meaningUrdu": "طبیعت"
+          },
+          {
+            "term": "آئینہء روزگار",
+            "meaningUrdu": "زمانے کا عکس"
+          },
+          {
+            "term": "غزالان",
+            "meaningUrdu": "ہرن"
+          },
+          {
+            "term": "مرغزار",
+            "meaningUrdu": "سبزہ زار"
+          }
+        ]
+      },
+      {
+        "verseIndex": 40,
+        "explanationUrdu": "شاعر کہتا ہے کہ میرا دل میری زندگی کی جنگ کا میدان ہے جہاں شک و شبہات کے لشکر اور یقین کی مضبوطی کے درمیان کشمکش جاری رہتی ہے۔",
+        "englishTranslation": "My heart, my battlefield of life; armies of doubts, the stability of certainty.",
+        "difficultWords": [
+          {
+            "term": "رزم گاہ",
+            "meaningUrdu": "جنگ کا میدان"
+          },
+          {
+            "term": "ثبات",
+            "meaningUrdu": "مضبوطی"
+          }
+        ]
+      },
+      {
+        "verseIndex": 41,
+        "explanationUrdu": "شاعر کہتا ہے کہ میرے پاس یہی تھوڑی سی پونجی ہے اور اسی یقین کی دولت کی وجہ سے میں فقیری میں بھی خود کو امیر سمجھتا ہوں۔",
+        "englishTranslation": "This is all, O Saqi, the poor man's asset; because of this, I am rich in poverty.",
+        "difficultWords": [
+          {
+            "term": "متاع",
+            "meaningUrdu": "پونجی"
+          }
+        ]
+      },
+      {
+        "verseIndex": 42,
+        "explanationUrdu": "شاعر ساقی سے مخاطب ہو کر کہتا ہے کہ میرے اندر موجود اس یقین کی دولت کو میرے قافلے میں لٹا دو اور اسے صحیح مصرف تک پہنچا دو۔",
+        "englishTranslation": "Lavish it upon my caravan; lavish it, put it to its proper place!",
+        "difficultWords": [
+          {
+            "term": "قافلے",
+            "meaningUrdu": "گروہ"
+          },
+          {
+            "term": "ٹھکانے",
+            "meaningUrdu": "صحیح جگہ"
+          }
+        ]
+      },
+      {
+        "verseIndex": 43,
+        "explanationUrdu": "زندگی کا سمندر ہر لمحہ بہہ رہا ہے اور کائنات کی ہر چیز سے زندگی کی حرکت اور دوڑ دھوپ ظاہر ہو رہی ہے۔",
+        "englishTranslation": "Continuously flowing is the ocean of life; from every thing is born the speed of life.",
+        "difficultWords": [
+          {
+            "term": "دما دم",
+            "meaningUrdu": "ہر لمحہ"
+          },
+          {
+            "term": "یم",
+            "meaningUrdu": "سمندر"
+          },
+          {
+            "term": "رم",
+            "meaningUrdu": "دوڑ"
+          }
+        ]
+      },
+      {
+        "verseIndex": 44,
+        "explanationUrdu": "جسم کی تخلیق اسی زندگی کی وجہ سے ہے، جیسے شعلے کے اندر دھوئیں کی لہر چھپی ہوتی ہے، ویسے ہی مادی وجود میں زندگی پوشیدہ ہے۔",
+        "englishTranslation": "From this has come the manifestation of the body; for in the flame is hidden the wave of smoke.",
+        "difficultWords": [
+          {
+            "term": "نمود",
+            "meaningUrdu": "ظاہری شکل"
+          },
+          {
+            "term": "موج دود",
+            "meaningUrdu": "دھوئیں کی لہر"
+          }
+        ]
+      },
+      {
+        "verseIndex": 45,
+        "explanationUrdu": "اگرچہ مٹی اور پانی کی صحبت یعنی مادی دنیا میں رہنا مشکل ہے، لیکن زندگی کو اس مادی دنیا کی محنت اور جدوجہد پسند آئی ہے۔",
+        "englishTranslation": "Although the company of water and clay is heavy, it has found the labor of water and clay pleasing.",
+        "difficultWords": [
+          {
+            "term": "گراں",
+            "meaningUrdu": "بھاری"
+          },
+          {
+            "term": "صحبت",
+            "meaningUrdu": "ساتھ"
+          },
+          {
+            "term": "آب و گل",
+            "meaningUrdu": "مٹی اور پانی"
+          }
+        ]
+      },
+      {
+        "verseIndex": 46,
+        "explanationUrdu": "یہ زندگی ایک جگہ ٹھہری ہوئی بھی ہے اور سفر میں بھی، اور یہ مادی عناصر کی قید سے آزاد رہنا چاہتی ہے۔",
+        "englishTranslation": "It is both stationary and moving; and weary of the traps of the elements.",
+        "difficultWords": [
+          {
+            "term": "ثابت",
+            "meaningUrdu": "ٹھہرا ہوا"
+          },
+          {
+            "term": "سیار",
+            "meaningUrdu": "چلنے والا"
+          },
+          {
+            "term": "عناصر",
+            "meaningUrdu": "بنیادی اجزاء"
+          }
+        ]
+      },
+      {
+        "verseIndex": 47,
+        "explanationUrdu": "یہ زندگی کثرت میں قید نظر آتی ہے مگر حقیقت میں یہ ہر جگہ اپنی مثال آپ اور بے کیف و کیفیت ہے۔",
+        "englishTranslation": "This unity is always a prisoner in multiplicity; yet everywhere it is without likeness, without peer.",
+        "difficultWords": [
+          {
+            "term": "وحدت",
+            "meaningUrdu": "ایک ہونا"
+          },
+          {
+            "term": "کثرت",
+            "meaningUrdu": "بہتات"
+          },
+          {
+            "term": "بے چگوں",
+            "meaningUrdu": "جس کی کیفیت بیان نہ ہو سکے"
+          }
+        ]
+      },
+      {
+        "verseIndex": 48,
+        "explanationUrdu": "یہ دنیا اور چھ جہتوں والا بت خانہ سب اسی زندگی نے تخلیق کیا ہے اور اسی نے یہ بت تراشے ہیں۔",
+        "englishTranslation": "This world, this idol-house of six directions; it is this that has carved these Somnaths.",
+        "difficultWords": [
+          {
+            "term": "شش جہات",
+            "meaningUrdu": "چھ سمتیں"
+          },
+          {
+            "term": "تراشا",
+            "meaningUrdu": "کاٹ کر بنانا"
+          }
+        ]
+      },
+      {
+        "verseIndex": 49,
+        "explanationUrdu": "زندگی کو ایک ہی کام کا بار بار ہونا پسند نہیں، کیونکہ اس میں نہ تو میں ہوں اور نہ ہی تم، یعنی یہ دوئی سے پاک ہے۔",
+        "englishTranslation": "It does not like the habit of repetition; for there is no 'you' in 'I', and no 'I' in 'you'.",
+        "difficultWords": [
+          {
+            "term": "تکرار",
+            "meaningUrdu": "بار بار ہونا"
+          },
+          {
+            "term": "خو",
+            "meaningUrdu": "عادت"
+          }
+        ]
+      },
+      {
+        "verseIndex": 50,
+        "explanationUrdu": "شاعر کہتا ہے کہ کائنات کی تمام رونقیں انسان کے وجود سے ہیں، لیکن حقیقت میں انسان اپنی ذات کے اندر تنہائی کا تجربہ کرتا ہے۔",
+        "englishTranslation": "The assembly-creating power is from you and me, yet in the very midst of the gathering, we remain secluded.",
+        "difficultWords": [
+          {
+            "term": "انجمن آفرین",
+            "meaningUrdu": "محفل کو سجانے والا"
+          },
+          {
+            "term": "خلوت نشیں",
+            "meaningUrdu": "تنہائی میں بیٹھنے والا"
+          }
+        ]
+      },
+      {
+        "verseIndex": 51,
+        "explanationUrdu": "خدا کی قدرت کی جھلک ہر چیز میں نظر آتی ہے، چاہے وہ بجلی ہو، ستارے ہوں یا دھاتیں۔",
+        "englishTranslation": "Its radiance is in the lightning and in the star; it is in silver, in gold, and in mercury.",
+        "difficultWords": [
+          {
+            "term": "پارے",
+            "meaningUrdu": "ایک دھات جو مائع حالت میں ہوتی ہے"
+          }
+        ]
+      },
+      {
+        "verseIndex": 52,
+        "explanationUrdu": "اس دنیا کی ہر چیز، چاہے وہ کانٹے ہوں یا پھول، اسی خالق کی تخلیق کردہ ہے۔",
+        "englishTranslation": "His are the deserts, his are the acacia trees; his are the thorns, and his are the flowers.",
+        "difficultWords": [
+          {
+            "term": "بیاباں",
+            "meaningUrdu": "صحرا"
+          },
+          {
+            "term": "ببول",
+            "meaningUrdu": "کیکر کا درخت"
+          }
+        ]
+      },
+      {
+        "verseIndex": 53,
+        "explanationUrdu": "خدا کی طاقت کا اظہار پہاڑوں کے ٹوٹنے اور فرشتوں کے اس کے حکم کے تابع ہونے سے ہوتا ہے۔",
+        "englishTranslation": "Somewhere mountains are shattered by his power, somewhere Gabriel and the houris are in his snare.",
+        "difficultWords": [
+          {
+            "term": "کہسار",
+            "meaningUrdu": "پہاڑ"
+          },
+          {
+            "term": "پھندے",
+            "meaningUrdu": "جال"
+          }
+        ]
+      },
+      {
+        "verseIndex": 54,
+        "explanationUrdu": "فطرت میں شکار اور شکاری کا توازن بھی اسی کے نظام کا حصہ ہے۔",
+        "englishTranslation": "Somewhere a mercury-colored falcon, with claws stained by the blood of partridges.",
+        "difficultWords": [
+          {
+            "term": "جرہ شاہین",
+            "meaningUrdu": "بہادر اور تیز باز"
+          },
+          {
+            "term": "سیماب رنگ",
+            "meaningUrdu": "پارے کی طرح چمکدار"
+          },
+          {
+            "term": "چکوروں",
+            "meaningUrdu": "ایک پرندہ"
+          },
+          {
+            "term": "آلودہ",
+            "meaningUrdu": "میلا یا بھرا ہوا"
+          }
+        ]
+      },
+      {
+        "verseIndex": 55,
+        "explanationUrdu": "کمزور پرندے کا جال میں پھنس کر تڑپنا بھی اسی کائناتی نظام کا ایک پہلو ہے۔",
+        "englishTranslation": "Somewhere a pigeon far from its nest, fluttering in the net, impatient.",
+        "difficultWords": [
+          {
+            "term": "آشیانے",
+            "meaningUrdu": "گھونسلا"
+          },
+          {
+            "term": "ناصبور",
+            "meaningUrdu": "بے چین"
+          }
+        ]
+      },
+      {
+        "verseIndex": 56,
+        "explanationUrdu": "دنیا میں سکون کا نظر آنا محض ایک دھوکہ ہے، حقیقت میں کائنات کا ہر ذرہ مسلسل حرکت میں ہے۔",
+        "englishTranslation": "Rest and stability are an illusion of sight; every particle of the universe is restless.",
+        "difficultWords": [
+          {
+            "term": "فریب نظر",
+            "meaningUrdu": "آنکھ کا دھوکہ"
+          },
+          {
+            "term": "ثبات",
+            "meaningUrdu": "ٹھہراؤ"
+          },
+          {
+            "term": "ذرئہ",
+            "meaningUrdu": "چھوٹا سا حصہ"
+          }
+        ]
+      },
+      {
+        "verseIndex": 57,
+        "explanationUrdu": "زندگی کا قافلہ کبھی نہیں رکتا، ہر لمحہ ایک نئی شان کے ساتھ سامنے آتا ہے۔",
+        "englishTranslation": "The caravan of existence does not stop, for every moment is a fresh manifestation of existence.",
+        "difficultWords": [
+          {
+            "term": "کاروان وجود",
+            "meaningUrdu": "ہستی کا قافلہ"
+          },
+          {
+            "term": "لحظہ",
+            "meaningUrdu": "پل"
+          }
+        ]
+      },
+      {
+        "verseIndex": 58,
+        "explanationUrdu": "زندگی کوئی چھپا ہوا راز نہیں ہے، بلکہ اس کا اصل مقصد مسلسل آگے بڑھتے رہنا ہے۔",
+        "englishTranslation": "If you think life is a mystery, it is not; life is merely the passion for flight.",
+        "difficultWords": [
+          {
+            "term": "ذوق پرواز",
+            "meaningUrdu": "اڑنے کا شوق"
+          }
+        ]
+      },
+      {
+        "verseIndex": 59,
+        "explanationUrdu": "زندگی نے بہت سے نشیب و فراز دیکھے ہیں، اسے منزل پر پہنچنے سے زیادہ سفر جاری رکھنا پسند ہے۔",
+        "englishTranslation": "It has seen many ups and downs; it prefers the journey more than the destination.",
+        "difficultWords": [
+          {
+            "term": "پست و بلند",
+            "meaningUrdu": "نشیب و فراز"
+          }
+        ]
+      },
+      {
+        "verseIndex": 60,
+        "explanationUrdu": "اقبال کہتے ہیں کہ زندگی کا اصل مقصد مسلسل سفر میں رہنا ہے، جبکہ ایک جگہ ٹھہر جانا محض ایک عارضی کیفیت ہے۔",
+        "englishTranslation": "For the journey of life, there is provision; the journey is reality, while staying put is an illusion.",
+        "difficultWords": [
+          {
+            "term": "برگ و ساز",
+            "meaningUrdu": "سامان، اسباب"
+          },
+          {
+            "term": "حضر",
+            "meaningUrdu": "ٹھہرنا، قیام"
+          },
+          {
+            "term": "مجاز",
+            "meaningUrdu": "عارضی، غیر حقیقی"
+          }
+        ]
+      },
+      {
+        "verseIndex": 61,
+        "explanationUrdu": "زندگی کو مشکلات میں الجھ کر نکلنے اور مسلسل حرکت و عمل میں ہی اصل لطف محسوس ہوتا ہے۔",
+        "englishTranslation": "It finds pleasure in becoming entangled and then disentangling; it finds comfort in struggling and fluttering.",
+        "difficultWords": [
+          {
+            "term": "الجھ",
+            "meaningUrdu": "پھنسنا"
+          },
+          {
+            "term": "سلجھنے",
+            "meaningUrdu": "حل ہونا"
+          }
+        ]
+      },
+      {
+        "verseIndex": 62,
+        "explanationUrdu": "جب زندگی کا سامنا موت سے ہوتا ہے تو یہ ایک انتہائی مشکل مرحلہ ہوتا ہے جسے سنبھالنا آسان نہیں ہوتا۔",
+        "englishTranslation": "When it faced death, it was very difficult to withstand death.",
+        "difficultWords": [
+          {
+            "term": "کٹھن",
+            "meaningUrdu": "مشکل"
+          },
+          {
+            "term": "تھامنا",
+            "meaningUrdu": "سنبھالنا، روکنا"
+          }
+        ]
+      },
+      {
+        "verseIndex": 63,
+        "explanationUrdu": "اس دنیا میں جہاں ہر عمل کا بدلہ ملتا ہے، زندگی ہمیشہ موت کے خطرے کے سائے میں رہتی ہے۔",
+        "englishTranslation": "Descending into the world of retribution, life remained in the ambush of death.",
+        "difficultWords": [
+          {
+            "term": "مکافات",
+            "meaningUrdu": "بدلہ، جزا و سزا"
+          },
+          {
+            "term": "گھات",
+            "meaningUrdu": "کمین، تاک"
+          }
+        ]
+      },
+      {
+        "verseIndex": 64,
+        "explanationUrdu": "تخلیق کے عمل میں جوڑوں کی شکل میں زندگی کا ظہور ہوا اور ہر طرف مخلوقات کا ہجوم نظر آنے لگا۔",
+        "englishTranslation": "From the inclination towards duality, pairs were formed; from the deserts and mountains, armies emerged.",
+        "difficultWords": [
+          {
+            "term": "مذاق",
+            "meaningUrdu": "ذوق، رجحان"
+          },
+          {
+            "term": "دوئی",
+            "meaningUrdu": "جوڑا، دو ہونا"
+          },
+          {
+            "term": "زوج زوج",
+            "meaningUrdu": "جوڑے جوڑے"
+          }
+        ]
+      },
+      {
+        "verseIndex": 65,
+        "explanationUrdu": "زندگی کا عمل جاری رہتا ہے، پرانی چیزیں ختم ہوتی ہیں اور ان کی جگہ نئی چیزیں جنم لیتی رہتی ہیں۔",
+        "englishTranslation": "Flowers kept breaking off from this branch, and from the same branch, they kept sprouting.",
+        "difficultWords": [
+          {
+            "term": "شاخ",
+            "meaningUrdu": "ٹہنی"
+          },
+          {
+            "term": "پھوٹتے",
+            "meaningUrdu": "نکلتے، اگتے"
+          }
+        ]
+      },
+      {
+        "verseIndex": 66,
+        "explanationUrdu": "ناواقف لوگ زندگی کو عارضی سمجھتے ہیں، حالانکہ زندگی مٹ کر دوبارہ نئے روپ میں ابھرتی رہتی ہے۔",
+        "englishTranslation": "The ignorant consider it unstable; the imprint of life emerges after being erased.",
+        "difficultWords": [
+          {
+            "term": "ناداں",
+            "meaningUrdu": "ناواقف، بے خبر"
+          },
+          {
+            "term": "بے ثبات",
+            "meaningUrdu": "عارضی، غیر پائیدار"
+          }
+        ]
+      },
+      {
+        "verseIndex": 67,
+        "explanationUrdu": "زندگی کی رفتار بہت تیز ہے اور یہ ازل سے ابد تک ایک سانس کے وقفے کی طرح مختصر ہے۔",
+        "englishTranslation": "Very fast-moving, very far-reaching; from eternity to infinity, it is the duration of a single breath.",
+        "difficultWords": [
+          {
+            "term": "جولاں",
+            "meaningUrdu": "چلنے والی، رفتار"
+          },
+          {
+            "term": "زورد رس",
+            "meaningUrdu": "دور تک پہنچنے والی"
+          },
+          {
+            "term": "رم",
+            "meaningUrdu": "دوڑ، حرکت"
+          }
+        ]
+      },
+      {
+        "verseIndex": 68,
+        "explanationUrdu": "وقت دراصل دنوں اور راتوں کی ایک زنجیر ہے جو سانسوں کے آنے جانے سے بنتی ہے۔",
+        "englishTranslation": "Time is a chain of days; it is the name for the turning of breaths.",
+        "difficultWords": [
+          {
+            "term": "ایام",
+            "meaningUrdu": "دن"
+          },
+          {
+            "term": "الٹ پھیر",
+            "meaningUrdu": "آنا جانا، تبدیلی"
+          }
+        ]
+      },
+      {
+        "verseIndex": 69,
+        "explanationUrdu": "سانسوں کا یہ سلسلہ ایک تلوار کی مانند ہے اور خودی اس تلوار کی کاٹ یا دھار ہے۔",
+        "englishTranslation": "What is this wave of breath? It is a sword; what is the self? It is the edge of the sword.",
+        "difficultWords": [
+          {
+            "term": "موج نفس",
+            "meaningUrdu": "سانس کی لہر"
+          },
+          {
+            "term": "خودی",
+            "meaningUrdu": "انا، ذات کا عرفان"
+          }
+        ]
+      },
+      {
+        "verseIndex": 70,
+        "explanationUrdu": "اقبال فرماتے ہیں کہ خودی زندگی کا پوشیدہ راز ہے اور یہ کائنات کی بیداری کا نام ہے۔",
+        "englishTranslation": "What is Khudi? The secret within life. What is Khudi? The awakening of the universe.",
+        "difficultWords": [
+          {
+            "term": "راز",
+            "meaningUrdu": "بھید"
+          },
+          {
+            "term": "درون",
+            "meaningUrdu": "اندر"
+          }
+        ]
+      },
+      {
+        "verseIndex": 71,
+        "explanationUrdu": "خودی ایک ایسی کیفیت ہے جو جلوہ دکھانے میں مست ہے مگر تنہائی پسند بھی ہے، یہ ایک قطرے میں سمندر کی طرح وسیع ہے۔",
+        "englishTranslation": "Khudi is a spectacle-intoxicated and solitude-loving entity; it is an ocean contained within a single drop of water.",
+        "difficultWords": [
+          {
+            "term": "جلوہ بدمست",
+            "meaningUrdu": "اپنے ظہور میں مست"
+          },
+          {
+            "term": "خلوت پسند",
+            "meaningUrdu": "تنہائی کو پسند کرنے والی"
+          }
+        ]
+      },
+      {
+        "verseIndex": 72,
+        "explanationUrdu": "خودی ہر حال میں روشن ہے، یہ انسانوں کے درمیان پیدا ہوتی ہے مگر ان کی حدود سے آزاد ہے۔",
+        "englishTranslation": "It is radiant in darkness and light; born within 'I' and 'you', yet pure from 'I' and 'you'.",
+        "difficultWords": [
+          {
+            "term": "تابناک",
+            "meaningUrdu": "روشن"
+          }
+        ]
+      },
+      {
+        "verseIndex": 73,
+        "explanationUrdu": "خودی کے لیے نہ ماضی کی کوئی حد ہے اور نہ مستقبل کی، یہ ہر قید سے آزاد ہے۔",
+        "englishTranslation": "Eternity past is behind it, eternity future is before it; there is no limit behind it, no limit before it.",
+        "difficultWords": [
+          {
+            "term": "ازل",
+            "meaningUrdu": "ہمیشہ سے"
+          },
+          {
+            "term": "ابد",
+            "meaningUrdu": "ہمیشہ تک"
+          }
+        ]
+      },
+      {
+        "verseIndex": 74,
+        "explanationUrdu": "خودی وقت کے بہتے ہوئے دریا میں سفر کرتی ہے اور حالات کی سختیوں کا مقابلہ کرتی ہے۔",
+        "englishTranslation": "Flowing in the river of time, enduring the oppression of its waves.",
+        "difficultWords": [
+          {
+            "term": "ستم",
+            "meaningUrdu": "ظلم یا سختی"
+          },
+          {
+            "term": "موجوں",
+            "meaningUrdu": "لہروں"
+          }
+        ]
+      },
+      {
+        "verseIndex": 75,
+        "explanationUrdu": "یہ مسلسل جستجو کرتی ہے اور اپنی نظروں کے زاویے بدلتی رہتی ہے۔",
+        "englishTranslation": "Changing the paths of curiosity, changing the gaze of the blood-dripping eyes.",
+        "difficultWords": [
+          {
+            "term": "تجسس",
+            "meaningUrdu": "جستجو"
+          },
+          {
+            "term": "دم",
+            "meaningUrdu": "خون"
+          }
+        ]
+      },
+      {
+        "verseIndex": 76,
+        "explanationUrdu": "خودی کی طاقت اتنی ہے کہ بھاری پتھر اس کے لیے ہلکے ہیں اور اس کی ضرب سے پہاڑ ریت بن جاتے ہیں۔",
+        "englishTranslation": "Heavy stones are light in its hands; mountains become shifting sand from its strikes.",
+        "difficultWords": [
+          {
+            "term": "سبک",
+            "meaningUrdu": "ہلکا"
+          },
+          {
+            "term": "سنگ گراں",
+            "meaningUrdu": "بھاری پتھر"
+          },
+          {
+            "term": "ریگ رواں",
+            "meaningUrdu": "بہتی ہوئی ریت"
+          }
+        ]
+      },
+      {
+        "verseIndex": 77,
+        "explanationUrdu": "خودی کا سفر ہی اس کی ابتدا اور انتہا ہے، یہی اس کی زندگی کا بنیادی اصول ہے۔",
+        "englishTranslation": "Its journey is its end and its beginning; this is the secret of its constitution.",
+        "difficultWords": [
+          {
+            "term": "تقویم",
+            "meaningUrdu": "بناوٹ یا دستور"
+          }
+        ]
+      },
+      {
+        "verseIndex": 78,
+        "explanationUrdu": "خودی ہر چیز میں موجود ہے، یہ خود بے رنگ ہے مگر ہر رنگ میں ڈھل جاتی ہے۔",
+        "englishTranslation": "The ray is in the moon, the spark is in the stone; it is colorless, having submerged into color.",
+        "difficultWords": [
+          {
+            "term": "شرر",
+            "meaningUrdu": "چنگاری"
+          }
+        ]
+      },
+      {
+        "verseIndex": 79,
+        "explanationUrdu": "خودی کو دنیاوی کمی بیشی یا حالات کے اتار چڑھاؤ سے کوئی غرض نہیں ہے۔",
+        "englishTranslation": "What concern has it with 'less' or 'more', with ups and downs, with 'behind' or 'before'?",
+        "difficultWords": [
+          {
+            "term": "نشب و فراز",
+            "meaningUrdu": "اترنا اور چڑھنا"
+          },
+          {
+            "term": "پس و پیش",
+            "meaningUrdu": "آگے اور پیچھے"
+          }
+        ]
+      },
+      {
+        "verseIndex": 80,
+        "explanationUrdu": "انسان کی تخلیق کے وقت سے ہی اس کی مٹی میں ایک مسلسل جدوجہد اور کشمکش کا عنصر شامل کر دیا گیا ہے۔",
+        "englishTranslation": "From the beginning of time, this has been captive in struggle, having taken form within the dust of Adam.",
+        "difficultWords": [
+          {
+            "term": "ازل",
+            "meaningUrdu": "ابتدا، ہمیشہ سے"
+          },
+          {
+            "term": "کشمکش",
+            "meaningUrdu": "جدوجہد، الجھن"
+          },
+          {
+            "term": "اسیر",
+            "meaningUrdu": "قیدی"
+          },
+          {
+            "term": "صورت پذیر",
+            "meaningUrdu": "ظاہر ہونا، بن جانا"
+          }
+        ]
+      },
+      {
+        "verseIndex": 81,
+        "explanationUrdu": "انسان کی خودی کا اصل مقام اس کا دل ہے، جس طرح آنکھ کی پتلی میں پورا آسمان سما جاتا ہے۔",
+        "englishTranslation": "The abode of the self is in your heart, just as the sky is in the pupil of the eye.",
+        "difficultWords": [
+          {
+            "term": "خودی",
+            "meaningUrdu": "ذات، انا، اپنی پہچان"
+          },
+          {
+            "term": "نشیمن",
+            "meaningUrdu": "گھر، ٹھکانہ"
+          },
+          {
+            "term": "فلک",
+            "meaningUrdu": "آسمان"
+          },
+          {
+            "term": "تل",
+            "meaningUrdu": "پتلی"
+          }
+        ]
+      },
+      {
+        "verseIndex": 82,
+        "explanationUrdu": "خودی کی حفاظت کرنے والے کے لیے وہ رزق زہر کے مانند ہے جو اس کی عزت اور وقار کو ختم کر دے۔",
+        "englishTranslation": "For the guardian of the self, that bread is pure poison, which causes its honor to depart.",
+        "difficultWords": [
+          {
+            "term": "نگہباں",
+            "meaningUrdu": "محافظ"
+          },
+          {
+            "term": "زہر ناب",
+            "meaningUrdu": "خالص زہر"
+          },
+          {
+            "term": "آب",
+            "meaningUrdu": "چمک، عزت، وقار"
+          }
+        ]
+      },
+      {
+        "verseIndex": 83,
+        "explanationUrdu": "صرف وہی رزق انسان کے لیے قابلِ قدر ہے جو اسے دنیا میں عزت اور سربلندی عطا کرے۔",
+        "englishTranslation": "Only that bread is honorable for him, by which one remains with head held high in the world.",
+        "difficultWords": [
+          {
+            "term": "ارجمند",
+            "meaningUrdu": "قابلِ قدر، محترم"
+          },
+          {
+            "term": "گردن بلند",
+            "meaningUrdu": "عزت دار، سرفراز"
+          }
+        ]
+      },
+      {
+        "verseIndex": 84,
+        "explanationUrdu": "محمود غزنوی کے دیے ہوئے انعامات سے بے نیاز ہو جاؤ، اپنی خودی کی حفاظت کرو اور ایاز جیسی غلامی اختیار نہ کرو۔",
+        "englishTranslation": "Pass over the favors of Mahmud, keep watch over the self, do not act like Ayaz.",
+        "difficultWords": [
+          {
+            "term": "فرو",
+            "meaningUrdu": "انعام، نوازش"
+          },
+          {
+            "term": "درگزر",
+            "meaningUrdu": "نظر انداز کرنا، چھوڑ دینا"
+          },
+          {
+            "term": "ایازی",
+            "meaningUrdu": "غلامی، تابعداری"
+          }
+        ]
+      },
+      {
+        "verseIndex": 85,
+        "explanationUrdu": "اصل سجدہ وہی ہے جو انسان کو اللہ کے سوا ہر کسی کے سامنے جھکنے سے روک دے۔",
+        "englishTranslation": "That alone is a prostration worthy of concern, by which every other prostration becomes forbidden to you.",
+        "difficultWords": [
+          {
+            "term": "لائق",
+            "meaningUrdu": "قابل"
+          },
+          {
+            "term": "اہتمام",
+            "meaningUrdu": "انتظام، توجہ"
+          },
+          {
+            "term": "حرام",
+            "meaningUrdu": "ممنوع"
+          }
+        ]
+      },
+      {
+        "verseIndex": 86,
+        "explanationUrdu": "یہ دنیا رنگ و آواز کا ایک ہنگامہ ہے اور یہ پوری کائنات موت کے حکم کے تابع ہے۔",
+        "englishTranslation": "This world, this tumult of color and sound, this world that is under the command of death.",
+        "difficultWords": [
+          {
+            "term": "ہنگامہء",
+            "meaningUrdu": "شور، ہنگامہ"
+          },
+          {
+            "term": "زیر فرمان",
+            "meaningUrdu": "تابع، ماتحت"
+          }
+        ]
+      },
+      {
+        "verseIndex": 87,
+        "explanationUrdu": "یہ دنیا صرف ظاہری آنکھ اور کان کا ایک بت خانہ ہے جہاں زندگی کا مقصد صرف کھانا پینا رہ گیا ہے۔",
+        "englishTranslation": "This world, this idol-house of eye and ear, where life is only eating and drinking.",
+        "difficultWords": [
+          {
+            "term": "بت خانہء",
+            "meaningUrdu": "مندر، ظاہری دنیا"
+          },
+          {
+            "term": "خورد و نوش",
+            "meaningUrdu": "کھانا پینا"
+          }
+        ]
+      },
+      {
+        "verseIndex": 88,
+        "explanationUrdu": "یہ دنیا خودی کے سفر کی پہلی منزل تو ہے، لیکن اے مسافر! یہ تیرا مستقل ٹھکانہ نہیں ہے۔",
+        "englishTranslation": "This is the first stage of the self, O traveler! This is not your abode.",
+        "difficultWords": [
+          {
+            "term": "منزل اولیں",
+            "meaningUrdu": "پہلی منزل"
+          },
+          {
+            "term": "نشیمن",
+            "meaningUrdu": "گھر، ٹھکانہ"
+          }
+        ]
+      },
+      {
+        "verseIndex": 89,
+        "explanationUrdu": "تیری حقیقت اس مادی دنیا سے نہیں ہے، یہ دنیا تیرے دم سے قائم ہے، تو اس دنیا کا محتاج نہیں ہے۔",
+        "englishTranslation": "Your fire is not from this world of dust, the world is because of you, you are not from the world.",
+        "difficultWords": [
+          {
+            "term": "آگ",
+            "meaningUrdu": "جوش، حقیقت، روح"
+          },
+          {
+            "term": "خاک داں",
+            "meaningUrdu": "دنیا، مٹی کا گھر"
+          }
+        ]
+      },
+      {
+        "verseIndex": 90,
+        "explanationUrdu": "شاعر انسان کو ہمت اور حوصلے کے ساتھ آگے بڑھنے کی تلقین کر رہا ہے کہ وہ دنیا اور وقت کی رکاوٹوں کو عبور کر لے۔",
+        "englishTranslation": "Keep moving forward by breaking this heavy mountain, by breaking the spell of time and space.",
+        "difficultWords": [
+          {
+            "term": "کوہ گراں",
+            "meaningUrdu": "بھاری پہاڑ"
+          },
+          {
+            "term": "طلسم",
+            "meaningUrdu": "جادو یا طلسماتی رکاوٹ"
+          }
+        ]
+      },
+      {
+        "verseIndex": 91,
+        "explanationUrdu": "جب انسان اپنی خودی کو پہچان لیتا ہے تو وہ شیر کی طرح طاقتور ہو جاتا ہے اور پوری کائنات اس کے زیر اثر آ جاتی ہے۔",
+        "englishTranslation": "The self is the lion of God, the world is its prey; the earth is its prey, the sky is its prey.",
+        "difficultWords": [
+          {
+            "term": "خودی",
+            "meaningUrdu": "ذات کا عرفان"
+          },
+          {
+            "term": "صید",
+            "meaningUrdu": "شکار"
+          }
+        ]
+      },
+      {
+        "verseIndex": 92,
+        "explanationUrdu": "کائنات ابھی مکمل نہیں ہوئی، اس میں بہت سی ایسی چیزیں پوشیدہ ہیں جو ابھی ظاہر نہیں ہوئیں۔",
+        "englishTranslation": "There are still other worlds yet unmanifested, for the conscience of existence is not empty.",
+        "difficultWords": [
+          {
+            "term": "بے نمود",
+            "meaningUrdu": "ظاہر نہ ہونے والا"
+          },
+          {
+            "term": "ضمیر وجود",
+            "meaningUrdu": "ہستی کا باطن"
+          }
+        ]
+      },
+      {
+        "verseIndex": 93,
+        "explanationUrdu": "ہر چیز انسان کی ہمت اور اس کی تخلیقی صلاحیتوں کی منتظر ہے تاکہ وہ اسے نئی شکل دے سکے۔",
+        "englishTranslation": "Everything is waiting for your assault, for the playfulness of your thought and character.",
+        "difficultWords": [
+          {
+            "term": "منتظر",
+            "meaningUrdu": "انتظار کرنے والا"
+          },
+          {
+            "term": "یلغار",
+            "meaningUrdu": "حملہ"
+          }
+        ]
+      },
+      {
+        "verseIndex": 94,
+        "explanationUrdu": "دنیا کے بدلتے ہوئے حالات کا مقصد یہ ہے کہ انسان اپنی چھپی ہوئی صلاحیتوں اور اپنی حقیقت کو پہچان لے۔",
+        "englishTranslation": "This is the purpose of the revolution of time, that your self may be revealed to you.",
+        "difficultWords": [
+          {
+            "term": "گردش روزگار",
+            "meaningUrdu": "وقت کا بدلنا"
+          },
+          {
+            "term": "آشکار",
+            "meaningUrdu": "ظاہر"
+          }
+        ]
+      },
+      {
+        "verseIndex": 95,
+        "explanationUrdu": "انسان اچھائی اور برائی کی دنیا کو فتح کرنے والا ہے، اس کی تقدیر بہت بلند ہے۔",
+        "englishTranslation": "You are the conqueror of the world of good and evil; what should I tell you of your destiny?",
+        "difficultWords": [
+          {
+            "term": "فاتح",
+            "meaningUrdu": "فتح کرنے والا"
+          },
+          {
+            "term": "سرنوشت",
+            "meaningUrdu": "تقدیر"
+          }
+        ]
+      },
+      {
+        "verseIndex": 96,
+        "explanationUrdu": "حقیقت اتنی وسیع ہے کہ اسے الفاظ میں بیان کرنا مشکل ہے، الفاظ حقیقت کی چمک کو دھندلا دیتے ہیں۔",
+        "englishTranslation": "The garment of words is too narrow for reality; reality is a mirror, speech is rust.",
+        "difficultWords": [
+          {
+            "term": "جامہء حرف",
+            "meaningUrdu": "الفاظ کا لباس"
+          },
+          {
+            "term": "گفتار",
+            "meaningUrdu": "بات چیت"
+          }
+        ]
+      },
+      {
+        "verseIndex": 97,
+        "explanationUrdu": "انسان کے اندر روحانی روشنی موجود ہے، لیکن اسے الفاظ میں بیان کرنے کی ہمت جواب دے جاتی ہے۔",
+        "englishTranslation": "The candle of breath is shining in the chest, but the power of speech says, enough!",
+        "difficultWords": [
+          {
+            "term": "فروزاں",
+            "meaningUrdu": "روشن"
+          },
+          {
+            "term": "شمع نفس",
+            "meaningUrdu": "زندگی کی روشنی"
+          }
+        ]
+      },
+      {
+        "verseIndex": 98,
+        "explanationUrdu": "اگر میں حقیقت کی بلندیوں کی طرف تھوڑا سا بھی پرواز کروں تو تجلی کی شدت میرے وجود کو جلا دے گی۔",
+        "englishTranslation": "If I fly even a hair's breadth higher, the splendor of manifestation will burn my wings.",
+        "difficultWords": [
+          {
+            "term": "یک سر موے",
+            "meaningUrdu": "بال برابر"
+          },
+          {
+            "term": "فروغ تجلی",
+            "meaningUrdu": "نور کی چمک"
+          }
+        ]
+      }
+    ]
+  }
+}

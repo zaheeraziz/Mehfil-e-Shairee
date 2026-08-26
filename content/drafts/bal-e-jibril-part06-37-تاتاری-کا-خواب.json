@@ -1,0 +1,337 @@
+{
+  "schemaVersion": 1,
+  "id": "bal-e-jibril-part06-37-تاتاری-کا-خواب",
+  "status": "draft",
+  "generatedAt": "2026-08-26T13:38:18.448Z",
+  "generator": {
+    "provider": "google-gemini-ai-studio",
+    "model": "gemini-3.1-flash-lite"
+  },
+  "usage": {
+    "source": "generateContent.usageMetadata",
+    "inputTokens": 923,
+    "cachedInputTokens": 0,
+    "outputTokens": 2022,
+    "thinkingTokens": 0,
+    "totalTokens": 2945
+  },
+  "cost": {
+    "currency": "USD",
+    "tier": "paid-standard",
+    "inputUsd": 0.00023075,
+    "uncachedInputUsd": 0.00023075,
+    "cachedInputUsd": 0,
+    "outputUsd": 0.003033,
+    "totalUsd": 0.00326375,
+    "rates": {
+      "inputPerMillionTokens": 0.25,
+      "cachedInputPerMillionTokens": 0.025,
+      "outputPerMillionTokens": 1.5,
+      "outputIncludesThinking": true
+    },
+    "pricingCheckedOn": "2026-06-25",
+    "pricingSourceUrl": "https://ai.google.dev/gemini-api/docs/pricing"
+  },
+  "source": {
+    "id": "bal-e-jibril-part06-37-تاتاری-کا-خواب",
+    "title": "تاتاری کا خواب",
+    "sourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part06/37.htm",
+    "legacySourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part06/37.htm",
+    "sequence": 155,
+    "section": {
+      "key": "part06",
+      "kind": "poem",
+      "collection": "بالِ جبریل · منظومات"
+    },
+    "collection": "بالِ جبریل · منظومات",
+    "sourceChecked": true,
+    "importStatus": "reviewed_against_iqbal_academy_html",
+    "reviewNotes": [
+      "Promoted from full-book Academy import for batch generation.",
+      "Generated explanation, translation, context, and word meanings still require editorial review before public use.",
+      "Importer repair: Removed separator and source footnote."
+    ],
+    "verses": [
+      {
+        "lines": [
+          "کہیں سجادہ و عمامہ رہزن",
+          "کہیں ترسا بچوں کی چشم بے باک!"
+        ]
+      },
+      {
+        "lines": [
+          "ردائے دین و ملت پارہ پارہ",
+          "قبائے ملک و دولت چاک در چاک!"
+        ]
+      },
+      {
+        "lines": [
+          "مرا ایماں تو ہے باقی ولیکن",
+          "نہ کھا جائے کہیں شعلے کو خاشاک!"
+        ]
+      },
+      {
+        "lines": [
+          "ہوائے تند کی موجوں میں محصور",
+          "سمرقند و بخارا کی کف خاک!"
+        ]
+      },
+      {
+        "lines": [
+          "' بگرداگرد خود چندانکہ بینم",
+          "بلا انگشتری و من نگینم '"
+        ]
+      },
+      {
+        "lines": [
+          "یکایک ہل گئی خاک سمرقند",
+          "اٹھا تیمور کی تربت سے اک نور"
+        ]
+      },
+      {
+        "lines": [
+          "شفق آمیز تھی اس کی سفیدی",
+          "صدا آئی کہ ''میں ہوں روح تیمور"
+        ]
+      },
+      {
+        "lines": [
+          "اگر محصور ہیں مردان تاتار",
+          "نہیں اللہ کی تقدیر محصور"
+        ]
+      },
+      {
+        "lines": [
+          "تقاضا زندگی کا کیا یہی ہے",
+          "کہ تورانی ہو تورانی سے مہجور؟"
+        ]
+      },
+      {
+        "lines": [
+          "' خودی را سوز و تابے دیگرے دہ",
+          "جہاں را انقلابے دیگرے دہ ''"
+        ]
+      }
+    ],
+    "verification": {
+      "source": "Iqbal Academy Pakistan Unicode HTML",
+      "checkedOn": "2026-08-26",
+      "note": "Promoted from the full-book Academy import for batch generation."
+    }
+  },
+  "annotations": {
+    "verseAnnotations": [
+      {
+        "verseIndex": 0,
+        "explanationUrdu": "اس شعر میں تاتاری کا خواب بیان کیا گیا ہے جہاں مذہبی پیشواؤں کا لباس اور سجادہ زوال کا شکار ہے، اور دوسری طرف دشمن کی بے باک نظریں ہیں۔",
+        "englishTranslation": "Somewhere the prayer mat and turban are highwaymen, somewhere the bold eyes of the children of the infidel!",
+        "difficultWords": [
+          {
+            "term": "سجادہ",
+            "meaningUrdu": "جائے نماز"
+          },
+          {
+            "term": "عمامہ",
+            "meaningUrdu": "پگڑی"
+          },
+          {
+            "term": "رہزن",
+            "meaningUrdu": "ڈاکو"
+          },
+          {
+            "term": "ترسا",
+            "meaningUrdu": "عیسائی"
+          },
+          {
+            "term": "چشم بے باک",
+            "meaningUrdu": "بے خوف آنکھ"
+          }
+        ]
+      },
+      {
+        "verseIndex": 1,
+        "explanationUrdu": "یہاں دین اور دنیا دونوں کے نظاموں کے بکھر جانے اور زوال پذیر ہونے کی تصویر کشی کی گئی ہے۔",
+        "englishTranslation": "The cloak of religion and nation is torn to pieces, the robe of kingdom and wealth is rent asunder!",
+        "difficultWords": [
+          {
+            "term": "ردائے",
+            "meaningUrdu": "چادر"
+          },
+          {
+            "term": "پارہ پارہ",
+            "meaningUrdu": "ٹکڑے ٹکڑے"
+          },
+          {
+            "term": "قبائے",
+            "meaningUrdu": "لبادہ"
+          },
+          {
+            "term": "چاک در چاک",
+            "meaningUrdu": "پھٹا ہوا"
+          }
+        ]
+      },
+      {
+        "verseIndex": 2,
+        "explanationUrdu": "شاعر اپنے ایمان کی بقا کے بارے میں فکرمند ہے کہ کہیں یہ کمزور حالات اس کے ایمان کی شمع کو بجھا نہ دیں۔",
+        "englishTranslation": "My faith remains, yet I fear, lest the dry grass consumes the flame!",
+        "difficultWords": [
+          {
+            "term": "ایماں",
+            "meaningUrdu": "عقیدہ"
+          },
+          {
+            "term": "شعلے",
+            "meaningUrdu": "آگ کی لپٹ"
+          },
+          {
+            "term": "خاشاک",
+            "meaningUrdu": "تنکے"
+          }
+        ]
+      },
+      {
+        "verseIndex": 3,
+        "explanationUrdu": "سمرقند و بخارا کے علاقے تند و تیز ہواؤں اور مشکلات کے حصار میں ہیں۔",
+        "englishTranslation": "Imprisoned in the waves of a fierce wind, is the handful of dust of Samarkand and Bukhara.",
+        "difficultWords": [
+          {
+            "term": "ہوائے تند",
+            "meaningUrdu": "تیز ہوا"
+          },
+          {
+            "term": "محصور",
+            "meaningUrdu": "گھرا ہوا"
+          },
+          {
+            "term": "کف خاک",
+            "meaningUrdu": "مٹھی بھر مٹی"
+          }
+        ]
+      },
+      {
+        "verseIndex": 4,
+        "explanationUrdu": "یہ فارسی شعر تنہائی اور بے بسی کے احساس کو ظاہر کرتا ہے کہ میں خود کو ایک انگوٹھی کے نگینے کی طرح تنہا محسوس کرتا ہوں۔",
+        "englishTranslation": "Wherever I look around myself, I am like a jewel without a ring.",
+        "difficultWords": [
+          {
+            "term": "بگرداگرد",
+            "meaningUrdu": "چاروں طرف"
+          },
+          {
+            "term": "انگشتری",
+            "meaningUrdu": "انگوٹھی"
+          },
+          {
+            "term": "نگینم",
+            "meaningUrdu": "میرا نگینہ"
+          }
+        ]
+      },
+      {
+        "verseIndex": 5,
+        "explanationUrdu": "خواب میں تیمور کی قبر سے ایک نور کا ظہور ہوتا ہے جو ایک نئی امید کی علامت ہے۔",
+        "englishTranslation": "Suddenly the earth of Samarkand shook, a light rose from the tomb of Timur.",
+        "difficultWords": [
+          {
+            "term": "یکایک",
+            "meaningUrdu": "اچانک"
+          },
+          {
+            "term": "تربت",
+            "meaningUrdu": "قبر"
+          }
+        ]
+      },
+      {
+        "verseIndex": 6,
+        "explanationUrdu": "تیمور کی روح نمودار ہوتی ہے اور اپنی موجودگی کا اعلان کرتی ہے۔",
+        "englishTranslation": "Its whiteness was mixed with the twilight, a voice came saying, 'I am the spirit of Timur'.",
+        "difficultWords": [
+          {
+            "term": "شفق آمیز",
+            "meaningUrdu": "شام کی سرخی لیے ہوئے"
+          },
+          {
+            "term": "سفیدی",
+            "meaningUrdu": "چمک"
+          }
+        ]
+      },
+      {
+        "verseIndex": 7,
+        "explanationUrdu": "تیمور کی روح حوصلہ دیتی ہے کہ اگر تاتاری آج محصور ہیں تو اللہ کی تقدیر کو کوئی قید نہیں کر سکتا۔",
+        "englishTranslation": "If the men of Tartary are imprisoned, the destiny of Allah is not imprisoned.",
+        "difficultWords": [
+          {
+            "term": "مردان تاتار",
+            "meaningUrdu": "تاتار کے لوگ"
+          },
+          {
+            "term": "تقدیر",
+            "meaningUrdu": "قسمت"
+          }
+        ]
+      },
+      {
+        "verseIndex": 8,
+        "explanationUrdu": "یہاں اتحاد کی ضرورت پر زور دیا گیا ہے کہ کیا زندگی کا تقاضا یہ ہے کہ ایک تورانی دوسرے تورانی سے دور رہے۔",
+        "englishTranslation": "Is this the demand of life, that a Turanian should be separated from a Turanian?",
+        "difficultWords": [
+          {
+            "term": "تقاضا",
+            "meaningUrdu": "مطالبہ"
+          },
+          {
+            "term": "تورانی",
+            "meaningUrdu": "ترک نسل کا"
+          },
+          {
+            "term": "مہجور",
+            "meaningUrdu": "جدا"
+          }
+        ]
+      },
+      {
+        "verseIndex": 9,
+        "explanationUrdu": "یہ فارسی شعر خودی کو بیدار کرنے اور دنیا میں ایک نیا انقلاب لانے کی دعوت دیتا ہے۔",
+        "englishTranslation": "Give the self another burning and glow, give the world another revolution.",
+        "difficultWords": [
+          {
+            "term": "خودی",
+            "meaningUrdu": "ذات کا شعور"
+          },
+          {
+            "term": "سوز و تاب",
+            "meaningUrdu": "گرمی اور چمک"
+          },
+          {
+            "term": "انقلاب",
+            "meaningUrdu": "تبدیلی"
+          }
+        ]
+      }
+    ],
+    "reflectionQuestion": "How does the poet use the historical figure of Timur to address the contemporary political anxieties of his time?",
+    "takeaway": "The poem serves as a call to awaken the collective self and overcome fragmentation through spiritual and revolutionary renewal.",
+    "themes": [
+      "Selfhood (Khudi)",
+      "Historical Reflection",
+      "Unity",
+      "Spiritual Awakening",
+      "Political Decline"
+    ],
+    "historicalContext": {
+      "period": "Unknown",
+      "place": "Unknown",
+      "summaryUrdu": "یہ نظم بالِ جبریل کے مجموعے کا حصہ ہے، جو علامہ اقبال کی شاعری کا ایک اہم حصہ ہے۔",
+      "summaryEnglish": "This poem is part of the collection Bal-e-Jibril, which is a significant work in Allama Iqbal's poetry.",
+      "confidence": "likely",
+      "sourceNote": "Context is derived from the collection-level metadata provided in the source."
+    },
+    "editorialWarnings": [
+      "The interpretation of Timur as a symbol of hope is a thematic reading and should not be taken as a literal historical account.",
+      "The distinction between the poet's personal voice and the voice of the spirit of Timur requires careful literary analysis."
+    ]
+  }
+}

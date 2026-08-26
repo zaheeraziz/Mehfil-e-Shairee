@@ -1,0 +1,132 @@
+{
+  "schemaVersion": 1,
+  "id": "bal-e-jibril-part04-19-ترے-سینے-میں-دم-ہے-دل-نہیں",
+  "status": "draft",
+  "generatedAt": "2026-08-26T12:58:34.919Z",
+  "generator": {
+    "provider": "google-gemini-ai-studio",
+    "model": "gemini-3.1-flash-lite"
+  },
+  "usage": {
+    "source": "generateContent.usageMetadata",
+    "inputTokens": 695,
+    "cachedInputTokens": 0,
+    "outputTokens": 794,
+    "thinkingTokens": 0,
+    "totalTokens": 1489
+  },
+  "cost": {
+    "currency": "USD",
+    "tier": "paid-standard",
+    "inputUsd": 0.00017375,
+    "uncachedInputUsd": 0.00017375,
+    "cachedInputUsd": 0,
+    "outputUsd": 0.001191,
+    "totalUsd": 0.00136475,
+    "rates": {
+      "inputPerMillionTokens": 0.25,
+      "cachedInputPerMillionTokens": 0.025,
+      "outputPerMillionTokens": 1.5,
+      "outputIncludesThinking": true
+    },
+    "pricingCheckedOn": "2026-06-25",
+    "pricingSourceUrl": "https://ai.google.dev/gemini-api/docs/pricing"
+  },
+  "source": {
+    "id": "bal-e-jibril-part04-19-ترے-سینے-میں-دم-ہے-دل-نہیں",
+    "title": "ترے سینے میں دم ہے، دل نہیں ہے",
+    "sourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part04/19.htm",
+    "legacySourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part04/19.htm",
+    "sequence": 95,
+    "section": {
+      "key": "part04",
+      "kind": "rubai",
+      "collection": "بالِ جبریل · رباعیات"
+    },
+    "collection": "بالِ جبریل · رباعیات",
+    "sourceChecked": true,
+    "importStatus": "reviewed_against_iqbal_academy_html",
+    "reviewNotes": [
+      "Promoted from full-book Academy import for batch generation.",
+      "Generated explanation, translation, context, and word meanings still require editorial review before public use."
+    ],
+    "verses": [
+      {
+        "lines": [
+          "ترے سینے میں دم ہے، دل نہیں ہے",
+          "ترا دم گرمی محفل نہیں ہے"
+        ]
+      },
+      {
+        "lines": [
+          "گزر جا عقل سے آگے کہ یہ نور",
+          "چراغ راہ ہے، منزل نہیں ہے"
+        ]
+      }
+    ],
+    "verification": {
+      "source": "Iqbal Academy Pakistan Unicode HTML",
+      "checkedOn": "2026-08-26",
+      "note": "Promoted from the full-book Academy import for batch generation."
+    }
+  },
+  "annotations": {
+    "verseAnnotations": [
+      {
+        "verseIndex": 0,
+        "explanationUrdu": "اس شعر میں شاعر مخاطب کو تنبیہ کر رہا ہے کہ اس کے اندر صرف زندگی کی ایک لہر یا سانس تو موجود ہے، مگر وہ گداز اور احساسِ انسانی جو ایک زندہ دل کی پہچان ہے، مفقود ہے۔ اس کیفیت کی وجہ سے وہ محفل میں کوئی گرمجوشی یا اثر پیدا کرنے سے قاصر ہے۔",
+        "englishTranslation": "In your chest there is breath, but no heart; your breath is not the warmth of the gathering.",
+        "difficultWords": [
+          {
+            "term": "دم",
+            "meaningUrdu": "سانس، زندگی کی لہر"
+          },
+          {
+            "term": "گرمی محفل",
+            "meaningUrdu": "محفل کی رونق یا جوش"
+          }
+        ]
+      },
+      {
+        "verseIndex": 1,
+        "explanationUrdu": "شاعر یہاں عقل کی حدود کی نشاندہی کر رہا ہے۔ عقل کو ایک روشنی یا رہنمائی کا ذریعہ تو مانا گیا ہے، مگر اسے حتمی مقام یا منزل قرار نہیں دیا جا سکتا۔ انسان کو عقل سے آگے بڑھ کر عشق یا وجدان کی منزل تلاش کرنی چاہیے۔",
+        "englishTranslation": "Pass beyond intellect, for this light is a lamp for the path, not the destination.",
+        "difficultWords": [
+          {
+            "term": "عقل",
+            "meaningUrdu": "فہم، شعور"
+          },
+          {
+            "term": "چراغ راہ",
+            "meaningUrdu": "راستے کا دیا، رہنمائی کرنے والی روشنی"
+          },
+          {
+            "term": "منزل",
+            "meaningUrdu": "ٹھکانہ، آخری مقام"
+          }
+        ]
+      }
+    ],
+    "reflectionQuestion": "How does the poet distinguish between the utility of intellect and the necessity of a 'heart' in the human experience?",
+    "takeaway": "The poem suggests that while intellect serves as a guide, true human vitality and the ultimate destination lie beyond rational thought, requiring a deeper, more emotional or spiritual engagement.",
+    "themes": [
+      "Intellect vs. Intuition",
+      "Human Vitality",
+      "Spiritual Growth",
+      "Limitations of Reason"
+    ],
+    "historicalContext": {
+      "period": "1935 (Publication of Bal-e-Jibril)",
+      "place": "Unknown",
+      "summaryUrdu": "یہ رباعی علامہ اقبال کی کتاب 'بالِ جبریل' کے چوتھے حصے میں شامل ہے۔ اس مجموعے کی اشاعت 1935 میں ہوئی تھی۔",
+      "summaryEnglish": "This rubai is part of the fourth section of Allama Iqbal's collection 'Bal-e-Jibril', which was published in 1935.",
+      "confidence": "likely",
+      "sourceNote": "The collection-level context is verified, but specific composition date and place for this individual rubai are not explicitly provided in the source metadata."
+    },
+    "editorialWarnings": [
+      "The interpretation of 'heart' as 'spiritual depth' is a common literary reading but remains an interpretation rather than a literal definition.",
+      "The distinction between 'intellect' and 'destination' is philosophical and may vary based on the reader's own intellectual framework.",
+      "No specific historical event is linked to this poem in the provided metadata."
+    ]
+  }
+}

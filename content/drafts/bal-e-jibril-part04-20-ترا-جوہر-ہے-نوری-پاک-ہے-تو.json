@@ -1,0 +1,142 @@
+{
+  "schemaVersion": 1,
+  "id": "bal-e-jibril-part04-20-ترا-جوہر-ہے-نوری-پاک-ہے-تو",
+  "status": "draft",
+  "generatedAt": "2026-08-26T13:04:24.747Z",
+  "generator": {
+    "provider": "google-gemini-ai-studio",
+    "model": "gemini-3.1-flash-lite"
+  },
+  "usage": {
+    "source": "generateContent.usageMetadata",
+    "inputTokens": 699,
+    "cachedInputTokens": 0,
+    "outputTokens": 816,
+    "thinkingTokens": 0,
+    "totalTokens": 1515
+  },
+  "cost": {
+    "currency": "USD",
+    "tier": "paid-standard",
+    "inputUsd": 0.00017475,
+    "uncachedInputUsd": 0.00017475,
+    "cachedInputUsd": 0,
+    "outputUsd": 0.001224,
+    "totalUsd": 0.00139875,
+    "rates": {
+      "inputPerMillionTokens": 0.25,
+      "cachedInputPerMillionTokens": 0.025,
+      "outputPerMillionTokens": 1.5,
+      "outputIncludesThinking": true
+    },
+    "pricingCheckedOn": "2026-06-25",
+    "pricingSourceUrl": "https://ai.google.dev/gemini-api/docs/pricing"
+  },
+  "source": {
+    "id": "bal-e-jibril-part04-20-ترا-جوہر-ہے-نوری-پاک-ہے-تو",
+    "title": "ترا جوہر ہے نوری، پاک ہے تو",
+    "sourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part04/20.htm",
+    "legacySourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part04/20.htm",
+    "sequence": 96,
+    "section": {
+      "key": "part04",
+      "kind": "rubai",
+      "collection": "بالِ جبریل · رباعیات"
+    },
+    "collection": "بالِ جبریل · رباعیات",
+    "sourceChecked": true,
+    "importStatus": "reviewed_against_iqbal_academy_html",
+    "reviewNotes": [
+      "Promoted from full-book Academy import for batch generation.",
+      "Generated explanation, translation, context, and word meanings still require editorial review before public use."
+    ],
+    "verses": [
+      {
+        "lines": [
+          "ترا جوہر ہے نوری، پاک ہے تو",
+          "فروغ دیدئہ افلاک ہے تو"
+        ]
+      },
+      {
+        "lines": [
+          "ترے صید زبوں افرشتہ و حور",
+          "کہ شاہین شہ لولاک ہے تو!"
+        ]
+      }
+    ],
+    "verification": {
+      "source": "Iqbal Academy Pakistan Unicode HTML",
+      "checkedOn": "2026-08-26",
+      "note": "Promoted from the full-book Academy import for batch generation."
+    }
+  },
+  "annotations": {
+    "verseAnnotations": [
+      {
+        "verseIndex": 0,
+        "explanationUrdu": "اس شعر میں شاعر انسان کی تخلیقی حقیقت اور اس کے بلند مقام کی طرف اشارہ کر رہا ہے۔ یہ کہا جا سکتا ہے کہ انسان کا اصل جوہر نورانی اور پاکیزہ ہے، اور وہ آسمانی مخلوقات کے لیے بھی ایک روشن مثال کی حیثیت رکھتا ہے۔",
+        "englishTranslation": "Your essence is luminous, you are pure; you are the radiance of the eyes of the heavens.",
+        "difficultWords": [
+          {
+            "term": "جوہر",
+            "meaningUrdu": "اصل، حقیقت، ذات"
+          },
+          {
+            "term": "نوری",
+            "meaningUrdu": "نور سے بنا ہوا، روشن"
+          },
+          {
+            "term": "فروغ",
+            "meaningUrdu": "چمک، روشنی، رونق"
+          },
+          {
+            "term": "دیدئہ افلاک",
+            "meaningUrdu": "آسمانوں کی آنکھیں"
+          }
+        ]
+      },
+      {
+        "verseIndex": 1,
+        "explanationUrdu": "یہاں انسان کی روحانی بلندی کو بیان کیا گیا ہے۔ شاعر کے نزدیک فرشتے اور حوریں بھی انسان کے سامنے پست ہیں، کیونکہ انسان کا تعلق اس ہستی سے ہے جنہیں 'شاہِ لولاک' کہا گیا ہے۔",
+        "englishTranslation": "Your prey are the humble angels and houris, for you are the falcon of the King of the Universe (Prophet Muhammad PBUH).",
+        "difficultWords": [
+          {
+            "term": "صید",
+            "meaningUrdu": "شکار"
+          },
+          {
+            "term": "زبوں",
+            "meaningUrdu": "کمزور، پست"
+          },
+          {
+            "term": "شاہین",
+            "meaningUrdu": "ایک شکاری پرندہ، عقاب"
+          },
+          {
+            "term": "لولاک",
+            "meaningUrdu": "اگر آپ نہ ہوتے (ایک حدیثِ قدسی کا حوالہ)"
+          }
+        ]
+      }
+    ],
+    "reflectionQuestion": "How does the poet's comparison of the human soul to a 'falcon' change your perspective on human potential?",
+    "takeaway": "The poem emphasizes the inherent purity and spiritual superiority of the human soul, suggesting that humanity holds a unique status in the cosmos.",
+    "themes": [
+      "Human dignity",
+      "Spiritual potential",
+      "Cosmic status of humanity"
+    ],
+    "historicalContext": {
+      "period": "Bal-e-Jibril (1935)",
+      "place": "Unknown",
+      "summaryUrdu": "یہ رباعی علامہ اقبال کی کتاب 'بالِ جبریل' کے چوتھے حصے میں شامل ہے۔ اس مجموعے کی اشاعت 1935 میں ہوئی۔",
+      "summaryEnglish": "This rubai is part of the fourth section of Allama Iqbal's collection 'Bal-e-Jibril', which was published in 1935.",
+      "confidence": "likely",
+      "sourceNote": "Context derived from the collection-level publication data provided in the source metadata."
+    },
+    "editorialWarnings": [
+      "The term 'Shah-e-Lulak' is a theological reference; interpretations may vary based on religious scholarship.",
+      "The metaphorical use of 'falcon' (Shaheen) is a recurring motif in Iqbal's work and should be analyzed within the broader context of his philosophy."
+    ]
+  }
+}

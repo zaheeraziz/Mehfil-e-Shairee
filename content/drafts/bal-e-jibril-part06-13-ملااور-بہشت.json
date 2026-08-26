@@ -1,0 +1,177 @@
+{
+  "schemaVersion": 1,
+  "id": "bal-e-jibril-part06-13-ملااور-بہشت",
+  "status": "draft",
+  "generatedAt": "2026-08-26T13:14:12.989Z",
+  "generator": {
+    "provider": "google-gemini-ai-studio",
+    "model": "gemini-3.1-flash-lite"
+  },
+  "usage": {
+    "source": "generateContent.usageMetadata",
+    "inputTokens": 749,
+    "cachedInputTokens": 0,
+    "outputTokens": 1048,
+    "thinkingTokens": 0,
+    "totalTokens": 1797
+  },
+  "cost": {
+    "currency": "USD",
+    "tier": "paid-standard",
+    "inputUsd": 0.00018725,
+    "uncachedInputUsd": 0.00018725,
+    "cachedInputUsd": 0,
+    "outputUsd": 0.001572,
+    "totalUsd": 0.00175925,
+    "rates": {
+      "inputPerMillionTokens": 0.25,
+      "cachedInputPerMillionTokens": 0.025,
+      "outputPerMillionTokens": 1.5,
+      "outputIncludesThinking": true
+    },
+    "pricingCheckedOn": "2026-06-25",
+    "pricingSourceUrl": "https://ai.google.dev/gemini-api/docs/pricing"
+  },
+  "source": {
+    "id": "bal-e-jibril-part06-13-ملااور-بہشت",
+    "title": "ملااور بہشت",
+    "sourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part06/13.htm",
+    "legacySourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part06/13.htm",
+    "sequence": 131,
+    "section": {
+      "key": "part06",
+      "kind": "poem",
+      "collection": "بالِ جبریل · منظومات"
+    },
+    "collection": "بالِ جبریل · منظومات",
+    "sourceChecked": true,
+    "importStatus": "reviewed_against_iqbal_academy_html",
+    "reviewNotes": [
+      "Promoted from full-book Academy import for batch generation.",
+      "Generated explanation, translation, context, and word meanings still require editorial review before public use."
+    ],
+    "verses": [
+      {
+        "lines": [
+          "میں بھی حاضر تھا وہاں، ضبط سخن کر نہ سکا",
+          "حق سے جب حضرت ملا کو ملا حکم بہشت"
+        ]
+      },
+      {
+        "lines": [
+          "عرض کی میں نے، الہی! مری تقصیر معاف",
+          "خوش نہ آئیں گے اسے حور و شراب و لب کشت"
+        ]
+      },
+      {
+        "lines": [
+          "نہیں فردوس مقام جدل و قال و اقول",
+          "بحث و تکرار اس اللہ کے بندے کی سرشت"
+        ]
+      },
+      {
+        "lines": [
+          "ہے بد آموزی اقوام و ملل کام اس کا",
+          "اور جنت میں نہ مسجد، نہ کلیسا، نہ کنشت!"
+        ]
+      }
+    ],
+    "verification": {
+      "source": "Iqbal Academy Pakistan Unicode HTML",
+      "checkedOn": "2026-08-26",
+      "note": "Promoted from the full-book Academy import for batch generation."
+    }
+  },
+  "annotations": {
+    "verseAnnotations": [
+      {
+        "verseIndex": 0,
+        "explanationUrdu": "شاعر کہتا ہے کہ جب اللہ تعالیٰ نے ملا کو جنت میں جانے کا حکم دیا تو میں بھی وہاں موجود تھا اور اپنی بات کہنے سے خود کو روک نہ سکا۔",
+        "englishTranslation": "I was also present there, and could not restrain my speech, when the command for Paradise was given by the Truth to the Mullah.",
+        "difficultWords": [
+          {
+            "term": "ضبط سخن",
+            "meaningUrdu": "خاموشی اختیار کرنا"
+          },
+          {
+            "term": "حق",
+            "meaningUrdu": "اللہ تعالیٰ"
+          }
+        ]
+      },
+      {
+        "verseIndex": 1,
+        "explanationUrdu": "شاعر نے اللہ کے حضور عرض کی کہ میری خطا معاف ہو، لیکن ملا کو جنت کی نعمتیں جیسے حوریں اور شراب پسند نہیں آئیں گی۔",
+        "englishTranslation": "I submitted, 'O God! Forgive my fault; he will not find pleasure in the houris, the wine, and the riverbanks.'",
+        "difficultWords": [
+          {
+            "term": "تقصیر",
+            "meaningUrdu": "غلطی یا گناہ"
+          },
+          {
+            "term": "لب کشت",
+            "meaningUrdu": "کھیت یا نہر کا کنارہ"
+          }
+        ]
+      },
+      {
+        "verseIndex": 2,
+        "explanationUrdu": "شاعر کا خیال ہے کہ جنت بحث و مباحثہ کی جگہ نہیں ہے، جبکہ ملا کی فطرت میں ہی بحث و تکرار شامل ہے۔",
+        "englishTranslation": "Paradise is not a place for conflict, debate, and discourse; argument and repetition are the nature of this servant of God.",
+        "difficultWords": [
+          {
+            "term": "فردوس",
+            "meaningUrdu": "جنت"
+          },
+          {
+            "term": "جدل",
+            "meaningUrdu": "جھگڑا یا بحث"
+          },
+          {
+            "term": "سرشت",
+            "meaningUrdu": "فطرت یا عادت"
+          }
+        ]
+      },
+      {
+        "verseIndex": 3,
+        "explanationUrdu": "شاعر کہتا ہے کہ ملا کا کام قوموں میں بگاڑ پیدا کرنا ہے، اور جنت میں تو نہ مسجد ہے، نہ کلیسا اور نہ ہی کنشت، تو وہ وہاں کیا کرے گا؟",
+        "englishTranslation": "His work is to teach evil to nations and communities, and in Paradise, there is neither mosque, nor church, nor synagogue!",
+        "difficultWords": [
+          {
+            "term": "بد آموزی",
+            "meaningUrdu": "برائی سکھانا"
+          },
+          {
+            "term": "ملل",
+            "meaningUrdu": "قومیں"
+          },
+          {
+            "term": "کنشت",
+            "meaningUrdu": "یہودیوں کی عبادت گاہ"
+          }
+        ]
+      }
+    ],
+    "reflectionQuestion": "How does the poet use the concept of 'Paradise' to critique the behavior of religious figures in the worldly realm?",
+    "takeaway": "The poem suggests that a temperament defined by conflict and division is incompatible with the peace and harmony associated with the ideal of Paradise.",
+    "themes": [
+      "Religious hypocrisy",
+      "Nature of conflict",
+      "Critique of dogmatism",
+      "Ideal of peace"
+    ],
+    "historicalContext": {
+      "period": "1935 (Publication of Bal-e-Jibril)",
+      "place": "Unknown",
+      "summaryUrdu": "یہ نظم علامہ اقبال کی کتاب 'بالِ جبریل' کا حصہ ہے جو 1935 میں شائع ہوئی۔ نظم کے مخصوص مقامِ تحریر کے بارے میں کوئی حتمی معلومات دستیاب نہیں ہیں۔",
+      "summaryEnglish": "This poem is part of Allama Iqbal's collection 'Bal-e-Jibril', published in 1935. There is no specific information available regarding the place of composition for this poem.",
+      "confidence": "likely",
+      "sourceNote": "Context is derived from the publication history of the collection Bal-e-Jibril."
+    },
+    "editorialWarnings": [
+      "The interpretation of 'Mullah' as a specific archetype is a literary reading and should not be taken as a universal definition.",
+      "The poem uses satire; literal readings of the theological implications regarding Paradise should be avoided."
+    ]
+  }
+}

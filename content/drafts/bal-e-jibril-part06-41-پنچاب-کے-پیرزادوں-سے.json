@@ -1,0 +1,254 @@
+{
+  "schemaVersion": 1,
+  "id": "bal-e-jibril-part06-41-پنچاب-کے-پیرزادوں-سے",
+  "status": "draft",
+  "generatedAt": "2026-08-26T13:38:45.579Z",
+  "generator": {
+    "provider": "google-gemini-ai-studio",
+    "model": "gemini-3.1-flash-lite"
+  },
+  "usage": {
+    "source": "generateContent.usageMetadata",
+    "inputTokens": 902,
+    "cachedInputTokens": 0,
+    "outputTokens": 1643,
+    "thinkingTokens": 0,
+    "totalTokens": 2545
+  },
+  "cost": {
+    "currency": "USD",
+    "tier": "paid-standard",
+    "inputUsd": 0.0002255,
+    "uncachedInputUsd": 0.0002255,
+    "cachedInputUsd": 0,
+    "outputUsd": 0.0024644999999999997,
+    "totalUsd": 0.0026899999999999997,
+    "rates": {
+      "inputPerMillionTokens": 0.25,
+      "cachedInputPerMillionTokens": 0.025,
+      "outputPerMillionTokens": 1.5,
+      "outputIncludesThinking": true
+    },
+    "pricingCheckedOn": "2026-06-25",
+    "pricingSourceUrl": "https://ai.google.dev/gemini-api/docs/pricing"
+  },
+  "source": {
+    "id": "bal-e-jibril-part06-41-پنچاب-کے-پیرزادوں-سے",
+    "title": "پنچاب کے پیرزادوں سے",
+    "sourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part06/41.htm",
+    "legacySourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part06/41.htm",
+    "sequence": 159,
+    "section": {
+      "key": "part06",
+      "kind": "poem",
+      "collection": "بالِ جبریل · منظومات"
+    },
+    "collection": "بالِ جبریل · منظومات",
+    "sourceChecked": true,
+    "importStatus": "reviewed_against_iqbal_academy_html",
+    "reviewNotes": [
+      "Promoted from full-book Academy import for batch generation.",
+      "Generated explanation, translation, context, and word meanings still require editorial review before public use."
+    ],
+    "verses": [
+      {
+        "lines": [
+          "حاضر ہوا میں شیخ مجدد کی لحد پر",
+          "وہ خاک کہ ہے زیر فلک مطلع انوار"
+        ]
+      },
+      {
+        "lines": [
+          "اس خاک کے ذروں سے ہیں شرمندہ ستارے",
+          "اس خاک میں پوشیدہ ہے وہ صاحب اسرار"
+        ]
+      },
+      {
+        "lines": [
+          "گردن نہ جھکی جس کی جہانگیر کے آگے",
+          "جس کے نفس گرم سے ہے گرمی احرار"
+        ]
+      },
+      {
+        "lines": [
+          "وہ ہند میں سرمایہء ملت کا نگہباں",
+          "اللہ نے بر وقت کیا جس کو خبردار"
+        ]
+      },
+      {
+        "lines": [
+          "کی عرض یہ میں نے کہ عطا فقر ہو مجھ کو",
+          "آنکھیں مری بینا ہیں، و لیکن نہیں بیدار!"
+        ]
+      },
+      {
+        "lines": [
+          "آئی یہ صدا سلسلہء فقر ہوا بند",
+          "ہیں اہل نظر کشور پنجاب سے بیزار"
+        ]
+      },
+      {
+        "lines": [
+          "عارف کا ٹھکانا نہیں وہ خطہ کہ جس میں",
+          "پیدا کلہ فقر سے ہو طرئہ دستار"
+        ]
+      },
+      {
+        "lines": [
+          "باقی کلہ فقر سے تھا ولولہء حق",
+          "طروں نے چڑھایا نشہء 'خدمت سرکار '!"
+        ]
+      }
+    ],
+    "verification": {
+      "source": "Iqbal Academy Pakistan Unicode HTML",
+      "checkedOn": "2026-08-26",
+      "note": "Promoted from the full-book Academy import for batch generation."
+    }
+  },
+  "annotations": {
+    "verseAnnotations": [
+      {
+        "verseIndex": 0,
+        "explanationUrdu": "شاعر شیخ احمد سرہندی کی قبر پر حاضری کا ذکر کر رہے ہیں اور اس جگہ کو روحانی روشنی کا مرکز قرار دے رہے ہیں۔",
+        "englishTranslation": "I presented myself at the grave of Sheikh Mujaddid, that earth which is the rising place of lights beneath the sky.",
+        "difficultWords": [
+          {
+            "term": "لحد",
+            "meaningUrdu": "قبر"
+          },
+          {
+            "term": "مطلع انوار",
+            "meaningUrdu": "نور نکلنے کی جگہ"
+          }
+        ]
+      },
+      {
+        "verseIndex": 1,
+        "explanationUrdu": "اس مٹی کی عظمت کا ذکر ہے کہ ستارے بھی اس کے سامنے ماند پڑ جاتے ہیں اور یہاں ایک عظیم راز رکھنے والی ہستی دفن ہے۔",
+        "englishTranslation": "The stars are ashamed before the particles of this earth; in this earth is hidden that master of secrets.",
+        "difficultWords": [
+          {
+            "term": "ذروں",
+            "meaningUrdu": "چھوٹے ٹکڑے"
+          },
+          {
+            "term": "صاحب اسرار",
+            "meaningUrdu": "رازوں کا مالک"
+          }
+        ]
+      },
+      {
+        "verseIndex": 2,
+        "explanationUrdu": "یہاں شیخ کی استقامت کا ذکر ہے کہ انہوں نے مغل بادشاہ جہانگیر کے سامنے سر نہیں جھکایا اور ان کی تعلیمات سے آزادی کی تڑپ پیدا ہوتی ہے۔",
+        "englishTranslation": "He whose neck did not bow before Jahangir, from whose warm breath is the warmth of the free.",
+        "difficultWords": [
+          {
+            "term": "جہانگیر",
+            "meaningUrdu": "مغل بادشاہ"
+          },
+          {
+            "term": "احرار",
+            "meaningUrdu": "آزاد لوگ"
+          }
+        ]
+      },
+      {
+        "verseIndex": 3,
+        "explanationUrdu": "شاعر شیخ کو ہندوستان میں ملت اسلامیہ کا محافظ قرار دیتے ہیں جنہیں اللہ نے بروقت امت کی رہنمائی کے لیے چنا۔",
+        "englishTranslation": "He is the guardian of the nation's capital in India, whom God warned at the right time.",
+        "difficultWords": [
+          {
+            "term": "سرمایہء ملت",
+            "meaningUrdu": "قوم کی پونجی"
+          },
+          {
+            "term": "نگہباں",
+            "meaningUrdu": "محافظ"
+          }
+        ]
+      },
+      {
+        "verseIndex": 4,
+        "explanationUrdu": "شاعر اپنی روحانی کیفیت بیان کرتے ہیں کہ وہ حقائق کو دیکھتے تو ہیں مگر ان کی روح میں وہ بیداری نہیں جو فقر کی بدولت حاصل ہوتی ہے۔",
+        "englishTranslation": "I submitted that 'grant me poverty (faqr)', my eyes are seeing, but not awake!",
+        "difficultWords": [
+          {
+            "term": "بینا",
+            "meaningUrdu": "دیکھنے والی"
+          },
+          {
+            "term": "بیدار",
+            "meaningUrdu": "جاگتی ہوئی"
+          }
+        ]
+      },
+      {
+        "verseIndex": 5,
+        "explanationUrdu": "جواب میں ایک روحانی آواز آتی ہے کہ پنجاب کے پیرزادوں کے طرزِ عمل کی وجہ سے فقر کا سلسلہ یہاں سے ختم ہو چکا ہے۔",
+        "englishTranslation": "This voice came: 'The chain of Faqr has been closed, the people of vision are disgusted with the land of Punjab.'",
+        "difficultWords": [
+          {
+            "term": "سلسلہء فقر",
+            "meaningUrdu": "فقر کا طریقہ"
+          },
+          {
+            "term": "بیزار",
+            "meaningUrdu": "ناراض"
+          }
+        ]
+      },
+      {
+        "verseIndex": 6,
+        "explanationUrdu": "یہاں تنقید کی گئی ہے کہ جہاں فقر کی ٹوپی کو دنیاوی شان و شوکت اور دستار کے غرور کے لیے استعمال کیا جائے، وہاں عارف کا ٹھکانا نہیں ہوتا۔",
+        "englishTranslation": "That region is not a place for the mystic in which the cap of Faqr produces the plume of a turban.",
+        "difficultWords": [
+          {
+            "term": "عارف",
+            "meaningUrdu": "خدا شناس"
+          },
+          {
+            "term": "طرئہ دستار",
+            "meaningUrdu": "پگڑی کا شملہ"
+          }
+        ]
+      },
+      {
+        "verseIndex": 7,
+        "explanationUrdu": "شاعر کہتے ہیں کہ اصل فقر حق کی تڑپ کا نام تھا، لیکن اب اسے سرکاری ملازمت اور دنیاوی مفادات کے حصول کا ذریعہ بنا لیا گیا ہے۔",
+        "englishTranslation": "The remainder of the cap of Faqr was the passion for Truth; the plumes have intoxicated (them) with 'service to the government'.",
+        "difficultWords": [
+          {
+            "term": "ولولہء حق",
+            "meaningUrdu": "حق کا جوش"
+          },
+          {
+            "term": "نشہء",
+            "meaningUrdu": "مدہوشی"
+          }
+        ]
+      }
+    ],
+    "reflectionQuestion": "How does Iqbal contrast the historical spiritual legacy of Sheikh Ahmad Sirhindi with the contemporary state of religious leadership in Punjab?",
+    "takeaway": "The poem serves as a critique of religious figures who trade spiritual integrity (Faqr) for worldly status and government favor.",
+    "themes": [
+      "Spiritual Integrity",
+      "Critique of Religious Leadership",
+      "Historical Legacy",
+      "Faqr (Mystical Poverty)"
+    ],
+    "historicalContext": {
+      "period": "Bal-e-Jibril (1935)",
+      "place": "Unknown",
+      "summaryUrdu": "یہ نظم بالِ جبریل میں شامل ہے جو اقبال کی پختہ فکری دور کی عکاس ہے۔ اس میں پنجاب کے پیرزادوں پر تنقید کی گئی ہے۔",
+      "summaryEnglish": "This poem is part of Bal-e-Jibril, representing Iqbal's mature philosophical period. It contains a critique of the hereditary religious leaders (Pirzadas) of Punjab.",
+      "confidence": "likely",
+      "sourceNote": "Context derived from the collection 'Bal-e-Jibril' published in 1935."
+    },
+    "editorialWarnings": [
+      "The interpretation of 'Faqr' as a specific spiritual state is based on Iqbal's general philosophy and may vary in nuance.",
+      "The critique of 'Punjab ke Pirzade' is a specific socio-political commentary by the poet and should not be taken as a universal theological statement.",
+      "The historical accuracy of the poet's claim regarding the 'closing' of the Faqr chain in Punjab is a subjective poetic assertion."
+    ]
+  }
+}

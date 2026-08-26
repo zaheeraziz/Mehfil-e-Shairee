@@ -1,0 +1,231 @@
+{
+  "schemaVersion": 1,
+  "id": "bal-e-jibril-part02-57-تھا-جہاں-مدرسہ-شیری-و-شاہنشاہی",
+  "status": "draft",
+  "generatedAt": "2026-08-26T12:53:10.246Z",
+  "generator": {
+    "provider": "google-gemini-ai-studio",
+    "model": "gemini-3.1-flash-lite"
+  },
+  "usage": {
+    "source": "generateContent.usageMetadata",
+    "inputTokens": 788,
+    "cachedInputTokens": 0,
+    "outputTokens": 1426,
+    "thinkingTokens": 0,
+    "totalTokens": 2214
+  },
+  "cost": {
+    "currency": "USD",
+    "tier": "paid-standard",
+    "inputUsd": 0.000197,
+    "uncachedInputUsd": 0.000197,
+    "cachedInputUsd": 0,
+    "outputUsd": 0.002139,
+    "totalUsd": 0.002336,
+    "rates": {
+      "inputPerMillionTokens": 0.25,
+      "cachedInputPerMillionTokens": 0.025,
+      "outputPerMillionTokens": 1.5,
+      "outputIncludesThinking": true
+    },
+    "pricingCheckedOn": "2026-06-25",
+    "pricingSourceUrl": "https://ai.google.dev/gemini-api/docs/pricing"
+  },
+  "source": {
+    "id": "bal-e-jibril-part02-57-تھا-جہاں-مدرسہ-شیری-و-شاہنشاہی",
+    "title": "تھا جہاں مدرسہ شیری و شاہنشاہی",
+    "sourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part02/57.htm",
+    "legacySourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part02/57.htm",
+    "sequence": 73,
+    "section": {
+      "key": "part02",
+      "kind": "ghazal",
+      "collection": "بالِ جبریل · حصہ دوم"
+    },
+    "collection": "بالِ جبریل · حصہ دوم",
+    "sourceChecked": true,
+    "importStatus": "reviewed_against_iqbal_academy_html",
+    "reviewNotes": [
+      "Promoted from full-book Academy import for batch generation.",
+      "Generated explanation, translation, context, and word meanings still require editorial review before public use."
+    ],
+    "verses": [
+      {
+        "lines": [
+          "تھا جہاں مدرسہ شیری و شاہنشاہی",
+          "آج ان خانقہوں میں ہے فقط روباہی"
+        ]
+      },
+      {
+        "lines": [
+          "نظر آئی نہ مجھے قافلہ سالاروں میں",
+          "وہ شبانی کہ ہے تمہید کلیم اللہی"
+        ]
+      },
+      {
+        "lines": [
+          "لذت نغمہ کہاں مرغ خوش الحاں کے لیے",
+          "آہ، اس باغ میں کرتا ہے نفس کوتاہی"
+        ]
+      },
+      {
+        "lines": [
+          "ایک سرمستی و حیرت ہے سراپا تاریک",
+          "ایک سرمستی و حیرت ہے تمام آگاہی"
+        ]
+      },
+      {
+        "lines": [
+          "صفت برق چمکتا ہے مرا فکر بلند",
+          "کہ بھٹکتے نہ پھریں ظلمت شب میں راہی"
+        ]
+      }
+    ],
+    "verification": {
+      "source": "Iqbal Academy Pakistan Unicode HTML",
+      "checkedOn": "2026-08-26",
+      "note": "Promoted from the full-book Academy import for batch generation."
+    }
+  },
+  "annotations": {
+    "verseAnnotations": [
+      {
+        "verseIndex": 0,
+        "explanationUrdu": "شاعر اس شعر میں ماضی کے شاندار دور اور موجودہ دور کے زوال کا موازنہ کر رہے ہیں۔ جہاں کبھی بہادری اور حکمرانی کی تربیت گاہیں تھیں، وہاں اب بزدلی کا راج ہے۔",
+        "englishTranslation": "Where once there was a school of lion-heartedness and sovereignty, today in those cloisters there is only fox-like cunning.",
+        "difficultWords": [
+          {
+            "term": "مدرسہ",
+            "meaningUrdu": "تعلیم گاہ"
+          },
+          {
+            "term": "شیری",
+            "meaningUrdu": "شیر جیسی بہادری"
+          },
+          {
+            "term": "شاہنشاہی",
+            "meaningUrdu": "حکمرانی"
+          },
+          {
+            "term": "خانقہوں",
+            "meaningUrdu": "عبادت گاہیں یا مراکز"
+          },
+          {
+            "term": "روباہی",
+            "meaningUrdu": "لومڑی جیسی مکاری یا بزدلی"
+          }
+        ]
+      },
+      {
+        "verseIndex": 1,
+        "explanationUrdu": "شاعر موجودہ قیادت میں اس روحانی اور نبوی صفت کی کمی محسوس کر رہے ہیں جو قوموں کو منزل تک پہنچانے کے لیے ضروری ہے۔",
+        "englishTranslation": "I did not see among the caravan leaders that shepherding quality which is the prelude to the prophethood of Moses.",
+        "difficultWords": [
+          {
+            "term": "قافلہ سالاروں",
+            "meaningUrdu": "قائدین"
+          },
+          {
+            "term": "شبانی",
+            "meaningUrdu": "چرواہا پن یا قیادت"
+          },
+          {
+            "term": "تمہید",
+            "meaningUrdu": "پیش خیمہ یا ابتدا"
+          },
+          {
+            "term": "کلیم اللہی",
+            "meaningUrdu": "حضرت موسیٰ علیہ السلام کا مقام"
+          }
+        ]
+      },
+      {
+        "verseIndex": 2,
+        "explanationUrdu": "یہاں شاعر معاشرے کی بے حسی اور تخلیقی صلاحیتوں کے خاتمے پر افسوس کا اظہار کر رہے ہیں۔",
+        "englishTranslation": "Where is the pleasure of song for the sweet-voiced bird? Alas, in this garden, the breath falls short.",
+        "difficultWords": [
+          {
+            "term": "لذت نغمہ",
+            "meaningUrdu": "گانے کا مزہ"
+          },
+          {
+            "term": "مرغ خوش الحاں",
+            "meaningUrdu": "اچھی آواز والا پرندہ"
+          },
+          {
+            "term": "نفس کوتاہی",
+            "meaningUrdu": "سانس کا چھوٹا پڑ جانا یا ہمت ہارنا"
+          }
+        ]
+      },
+      {
+        "verseIndex": 3,
+        "explanationUrdu": "شاعر دو طرح کی کیفیات کا ذکر کر رہے ہیں، ایک وہ جو جہالت میں ڈوبی ہوئی ہے اور دوسری جو بصیرت سے روشن ہے۔",
+        "englishTranslation": "One intoxication and wonder is entirely dark, one intoxication and wonder is complete awareness.",
+        "difficultWords": [
+          {
+            "term": "سرمستی",
+            "meaningUrdu": "نشہ یا کیف"
+          },
+          {
+            "term": "حیرت",
+            "meaningUrdu": "تعجب"
+          },
+          {
+            "term": "سراپا",
+            "meaningUrdu": "مکمل طور پر"
+          },
+          {
+            "term": "آگاہی",
+            "meaningUrdu": "جانکاری یا شعور"
+          }
+        ]
+      },
+      {
+        "verseIndex": 4,
+        "explanationUrdu": "شاعر اپنی فکر کو روشنی کا ذریعہ قرار دیتے ہیں تاکہ بھٹکے ہوئے لوگ تاریکی میں راستہ تلاش کر سکیں۔",
+        "englishTranslation": "My high thought shines like lightning, so that travelers may not wander in the darkness of the night.",
+        "difficultWords": [
+          {
+            "term": "صفت برق",
+            "meaningUrdu": "بجلی جیسی خاصیت"
+          },
+          {
+            "term": "فکر بلند",
+            "meaningUrdu": "اونچی سوچ"
+          },
+          {
+            "term": "ظلمت شب",
+            "meaningUrdu": "رات کا اندھیرا"
+          },
+          {
+            "term": "راہی",
+            "meaningUrdu": "مسافر"
+          }
+        ]
+      }
+    ],
+    "reflectionQuestion": "How does the poet contrast the past glory of leadership with the current state of society?",
+    "takeaway": "The poem emphasizes the necessity of visionary leadership and intellectual clarity to guide a society out of stagnation and darkness.",
+    "themes": [
+      "Leadership",
+      "Social Decline",
+      "Spiritual Awareness",
+      "Intellectual Guidance"
+    ],
+    "historicalContext": {
+      "period": "1935 (Publication of Bal-e-Jibril)",
+      "place": "Unknown",
+      "summaryUrdu": "یہ نظم علامہ اقبال کے مجموعہ کلام 'بالِ جبریل' کے دوسرے حصے میں شامل ہے۔",
+      "summaryEnglish": "This poem is included in the second part of Allama Iqbal's collection 'Bal-e-Jibril'.",
+      "confidence": "likely",
+      "sourceNote": "The collection context is verified, but specific poem-level writing date and location are not provided in the source metadata."
+    },
+    "editorialWarnings": [
+      "The interpretation of 'fox-like cunning' versus 'lion-heartedness' is a metaphorical reading of the poet's critique of contemporary leadership.",
+      "The reference to 'Moses' is a religious allusion and should be understood within the context of Iqbal's philosophy of selfhood (Khudi).",
+      "The poem-specific historical context is limited to the publication of the collection."
+    ]
+  }
+}

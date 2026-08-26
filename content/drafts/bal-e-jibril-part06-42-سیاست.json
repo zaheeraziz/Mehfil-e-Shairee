@@ -1,0 +1,139 @@
+{
+  "schemaVersion": 1,
+  "id": "bal-e-jibril-part06-42-سیاست",
+  "status": "draft",
+  "generatedAt": "2026-08-26T13:38:50.032Z",
+  "generator": {
+    "provider": "google-gemini-ai-studio",
+    "model": "gemini-3.1-flash-lite"
+  },
+  "usage": {
+    "source": "generateContent.usageMetadata",
+    "inputTokens": 728,
+    "cachedInputTokens": 0,
+    "outputTokens": 799,
+    "thinkingTokens": 0,
+    "totalTokens": 1527
+  },
+  "cost": {
+    "currency": "USD",
+    "tier": "paid-standard",
+    "inputUsd": 0.000182,
+    "uncachedInputUsd": 0.000182,
+    "cachedInputUsd": 0,
+    "outputUsd": 0.0011985,
+    "totalUsd": 0.0013805,
+    "rates": {
+      "inputPerMillionTokens": 0.25,
+      "cachedInputPerMillionTokens": 0.025,
+      "outputPerMillionTokens": 1.5,
+      "outputIncludesThinking": true
+    },
+    "pricingCheckedOn": "2026-06-25",
+    "pricingSourceUrl": "https://ai.google.dev/gemini-api/docs/pricing"
+  },
+  "source": {
+    "id": "bal-e-jibril-part06-42-سیاست",
+    "title": "سیاست",
+    "sourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part06/42.htm",
+    "legacySourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part06/42.htm",
+    "sequence": 160,
+    "section": {
+      "key": "part06",
+      "kind": "poem",
+      "collection": "بالِ جبریل · منظومات"
+    },
+    "collection": "بالِ جبریل · منظومات",
+    "sourceChecked": true,
+    "importStatus": "reviewed_against_iqbal_academy_html",
+    "reviewNotes": [
+      "Promoted from full-book Academy import for batch generation.",
+      "Generated explanation, translation, context, and word meanings still require editorial review before public use."
+    ],
+    "verses": [
+      {
+        "lines": [
+          "اس کھیل میں تعیین مراتب ہے ضروری",
+          "شاطر کی عنایت سے تو فرزیں، میں پیادہ"
+        ]
+      },
+      {
+        "lines": [
+          "بیچارہ پیادہ تو ہے اک مہرئہ ناچیز",
+          "فرزیں سے بھی پوشیدہ ہے شاطر کا ارادہ!"
+        ]
+      }
+    ],
+    "verification": {
+      "source": "Iqbal Academy Pakistan Unicode HTML",
+      "checkedOn": "2026-08-26",
+      "note": "Promoted from the full-book Academy import for batch generation."
+    }
+  },
+  "annotations": {
+    "verseAnnotations": [
+      {
+        "verseIndex": 0,
+        "explanationUrdu": "اس شعر میں سیاست کو شطرنج کے کھیل سے تشبیہ دی گئی ہے۔ شاعر کہتا ہے کہ اس کھیل میں رتبوں کا تعین ضروری ہے، جہاں ایک کھلاڑی (شاطر) اپنی مرضی سے کسی کو وزیر (فرزیں) بنا دیتا ہے اور کسی کو پیادہ۔",
+        "englishTranslation": "In this game, the determination of ranks is necessary; by the grace of the player, you are the queen, and I am the pawn.",
+        "difficultWords": [
+          {
+            "term": "تعیین",
+            "meaningUrdu": "مقرر کرنا"
+          },
+          {
+            "term": "مراتب",
+            "meaningUrdu": "درجے"
+          },
+          {
+            "term": "شاطر",
+            "meaningUrdu": "شطرنج کھیلنے والا"
+          },
+          {
+            "term": "فرزیں",
+            "meaningUrdu": "شطرنج کا وزیر"
+          },
+          {
+            "term": "پیادہ",
+            "meaningUrdu": "شطرنج کا سپاہی"
+          }
+        ]
+      },
+      {
+        "verseIndex": 1,
+        "explanationUrdu": "شاعر کہتا ہے کہ پیادہ تو ایک معمولی مہرہ ہے، لیکن اصل بات یہ ہے کہ شاطر کا کیا ارادہ ہے، یہ بات تو وزیر (فرزیں) پر بھی ظاہر نہیں ہوتی۔ یعنی طاقتور بھی اصل منصوبہ ساز کے ارادوں سے ناواقف ہو سکتا ہے۔",
+        "englishTranslation": "The helpless pawn is but a worthless piece; even from the queen, the player's intention is hidden!",
+        "difficultWords": [
+          {
+            "term": "مہرئہ ناچیز",
+            "meaningUrdu": "حقیر مہرہ"
+          },
+          {
+            "term": "پوشیدہ",
+            "meaningUrdu": "چھپا ہوا"
+          }
+        ]
+      }
+    ],
+    "reflectionQuestion": "How does the metaphor of a chess game reflect the power dynamics in political structures?",
+    "takeaway": "The poem suggests that in political systems, individuals are often assigned roles by a central authority, and even those in high positions may be unaware of the ultimate intentions of the power-wielder.",
+    "themes": [
+      "Politics",
+      "Power Dynamics",
+      "Metaphor",
+      "Social Hierarchy"
+    ],
+    "historicalContext": {
+      "period": "Bal-e-Jibril (1935)",
+      "place": "Unknown",
+      "summaryUrdu": "یہ نظم علامہ اقبال کی کتاب 'بالِ جبریل' میں شامل ہے۔ کتاب کی اشاعت کا سال 1935 ہے۔ نظم کے مخصوص مقامِ تحریر کے بارے میں کوئی حتمی معلومات موجود نہیں ہیں۔",
+      "summaryEnglish": "This poem is part of Allama Iqbal's collection 'Bal-e-Jibril', published in 1935. There is no specific information available regarding the place of composition for this poem.",
+      "confidence": "likely",
+      "sourceNote": "Context derived from the collection publication data provided in the metadata."
+    },
+    "editorialWarnings": [
+      "The interpretation of 'Shatir' as a political authority is a common literary reading but remains an interpretation.",
+      "The poem does not explicitly name a specific political system or historical event."
+    ]
+  }
+}

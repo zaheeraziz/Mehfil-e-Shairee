@@ -1,0 +1,177 @@
+{
+  "schemaVersion": 1,
+  "id": "bal-e-jibril-part06-35-نادر-شاہ-افغان",
+  "status": "draft",
+  "generatedAt": "2026-08-26T13:38:03.763Z",
+  "generator": {
+    "provider": "google-gemini-ai-studio",
+    "model": "gemini-3.1-flash-lite"
+  },
+  "usage": {
+    "source": "generateContent.usageMetadata",
+    "inputTokens": 784,
+    "cachedInputTokens": 0,
+    "outputTokens": 1091,
+    "thinkingTokens": 0,
+    "totalTokens": 1875
+  },
+  "cost": {
+    "currency": "USD",
+    "tier": "paid-standard",
+    "inputUsd": 0.000196,
+    "uncachedInputUsd": 0.000196,
+    "cachedInputUsd": 0,
+    "outputUsd": 0.0016365,
+    "totalUsd": 0.0018325,
+    "rates": {
+      "inputPerMillionTokens": 0.25,
+      "cachedInputPerMillionTokens": 0.025,
+      "outputPerMillionTokens": 1.5,
+      "outputIncludesThinking": true
+    },
+    "pricingCheckedOn": "2026-06-25",
+    "pricingSourceUrl": "https://ai.google.dev/gemini-api/docs/pricing"
+  },
+  "source": {
+    "id": "bal-e-jibril-part06-35-نادر-شاہ-افغان",
+    "title": "نادر شاہ افغان",
+    "sourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part06/35.htm",
+    "legacySourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part06/35.htm",
+    "sequence": 153,
+    "section": {
+      "key": "part06",
+      "kind": "poem",
+      "collection": "بالِ جبریل · منظومات"
+    },
+    "collection": "بالِ جبریل · منظومات",
+    "sourceChecked": true,
+    "importStatus": "reviewed_against_iqbal_academy_html",
+    "reviewNotes": [
+      "Promoted from full-book Academy import for batch generation.",
+      "Generated explanation, translation, context, and word meanings still require editorial review before public use."
+    ],
+    "verses": [
+      {
+        "lines": [
+          "حضور حق سے چلا لے کے لولوئے لالا",
+          "وہ ابر جس سے رگ گل ہے مثل تار نفس"
+        ]
+      },
+      {
+        "lines": [
+          "بہشت راہ میں دیکھا تو ہو گیا بیتاب",
+          "عجب مقام ہے، جی چاہتا ہے جاؤں برس"
+        ]
+      },
+      {
+        "lines": [
+          "صدا بہشت سے آئی کہ منتظر ہے ترا",
+          "ہرات و کابل و غزنی کا سبزئہ نورس"
+        ]
+      },
+      {
+        "lines": [
+          "سرشک دیدہ نادر بہ داغ لالہ فشاں",
+          "چناں کہ آتش او را دگر فرونہ نشاں!"
+        ]
+      }
+    ],
+    "verification": {
+      "source": "Iqbal Academy Pakistan Unicode HTML",
+      "checkedOn": "2026-08-26",
+      "note": "Promoted from the full-book Academy import for batch generation."
+    }
+  },
+  "annotations": {
+    "verseAnnotations": [
+      {
+        "verseIndex": 0,
+        "explanationUrdu": "اس شعر میں شاعر قدرت کے ایک منظر کی تصویر کشی کر رہا ہے جہاں بادل پھولوں کے لیے زندگی کا پیغام لے کر چلتا ہے۔ یہ بادل پھولوں کی رگوں میں تازگی اور زندگی کی لہر دوڑانے کا سبب بنتا ہے۔",
+        "englishTranslation": "Carrying the pearls of tulips, the cloud moved from the Divine Presence, the cloud from which the vein of the flower is like the thread of breath.",
+        "difficultWords": [
+          {
+            "term": "حضور حق",
+            "meaningUrdu": "اللہ کی بارگاہ"
+          },
+          {
+            "term": "لولوئے لالا",
+            "meaningUrdu": "لالہ کے موتی (شبنم کے قطرے)"
+          },
+          {
+            "term": "رگ گل",
+            "meaningUrdu": "پھول کی رگ"
+          }
+        ]
+      },
+      {
+        "verseIndex": 1,
+        "explanationUrdu": "بادل جب راستے میں جنت کا نظارہ دیکھتا ہے تو وہ رک جانے کی خواہش کرتا ہے، گویا وہ اس خوبصورت مقام پر برس کر اپنی ہستی مٹا دینا چاہتا ہے۔",
+        "englishTranslation": "Seeing paradise on the way, it became restless; it is a strange place, the heart desires to go and rain.",
+        "difficultWords": [
+          {
+            "term": "بہشت",
+            "meaningUrdu": "جنت"
+          },
+          {
+            "term": "بیتاب",
+            "meaningUrdu": "بے چین"
+          }
+        ]
+      },
+      {
+        "verseIndex": 2,
+        "explanationUrdu": "بادل کو جنت سے جواب ملتا ہے کہ اسے وہاں رکنے کے بجائے ہرات، کابل اور غزنی کی سرزمین پر برسنا چاہیے جہاں کی نئی سبزہ زار اس کی منتظر ہے۔",
+        "englishTranslation": "A voice came from paradise that the fresh greenery of Herat, Kabul, and Ghazni is waiting for you.",
+        "difficultWords": [
+          {
+            "term": "صدا",
+            "meaningUrdu": "آواز"
+          },
+          {
+            "term": "سبزئہ نورس",
+            "meaningUrdu": "نئی اگنے والی ہریالی"
+          }
+        ]
+      },
+      {
+        "verseIndex": 3,
+        "explanationUrdu": "یہ شعر فارسی میں ہے جس میں نادر شاہ کے آنسوؤں کا ذکر ہے جو لالہ کے پھولوں پر گر کر انہیں مزید روشن کر دیتے ہیں، اور اس آگ کو بجھنے نہیں دیتے۔",
+        "englishTranslation": "The tears of Nader's eyes are scattered on the stain of the tulip, such that its fire does not subside again.",
+        "difficultWords": [
+          {
+            "term": "سرشک دیدہ",
+            "meaningUrdu": "آنکھ کے آنسو"
+          },
+          {
+            "term": "لالہ فشاں",
+            "meaningUrdu": "لالہ بکھیرنے والا"
+          },
+          {
+            "term": "آتش",
+            "meaningUrdu": "آگ"
+          }
+        ]
+      }
+    ],
+    "reflectionQuestion": "How does the poet use the imagery of nature and historical figures to bridge the gap between divine beauty and earthly duty?",
+    "takeaway": "The poem suggests that true purpose is found not in seeking rest or paradise, but in fulfilling one's duty to nourish and serve one's own land and people.",
+    "themes": [
+      "Nature",
+      "Duty",
+      "Patriotism",
+      "Historical legacy"
+    ],
+    "historicalContext": {
+      "period": "Unknown",
+      "place": "Unknown",
+      "summaryUrdu": "یہ نظم بالِ جبریل کے مجموعے کا حصہ ہے، جس کی اشاعت 1935 میں ہوئی۔ نظم کے مخصوص وقت اور مقام کے بارے میں کوئی حتمی معلومات دستیاب نہیں ہیں۔",
+      "summaryEnglish": "This poem is part of the collection Bal-e-Jibril, published in 1935. No specific information regarding the time or place of composition is available.",
+      "confidence": "likely",
+      "sourceNote": "Context is derived from the collection publication date; poem-specific metadata is not provided."
+    },
+    "editorialWarnings": [
+      "The interpretation of the final Persian verse as a commentary on Nader Shah's legacy is a literary reading and may not reflect the author's specific intent.",
+      "The connection between the cloud's journey and the historical figure of Nader Shah is metaphorical and requires further scholarly investigation."
+    ]
+  }
+}

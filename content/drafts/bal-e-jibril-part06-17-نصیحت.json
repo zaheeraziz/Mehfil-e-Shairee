@@ -1,0 +1,168 @@
+{
+  "schemaVersion": 1,
+  "id": "bal-e-jibril-part06-17-نصیحت",
+  "status": "draft",
+  "generatedAt": "2026-08-26T13:15:29.285Z",
+  "generator": {
+    "provider": "google-gemini-ai-studio",
+    "model": "gemini-3.1-flash-lite"
+  },
+  "usage": {
+    "source": "generateContent.usageMetadata",
+    "inputTokens": 721,
+    "cachedInputTokens": 0,
+    "outputTokens": 984,
+    "thinkingTokens": 0,
+    "totalTokens": 1705
+  },
+  "cost": {
+    "currency": "USD",
+    "tier": "paid-standard",
+    "inputUsd": 0.00018025,
+    "uncachedInputUsd": 0.00018025,
+    "cachedInputUsd": 0,
+    "outputUsd": 0.001476,
+    "totalUsd": 0.0016562500000000002,
+    "rates": {
+      "inputPerMillionTokens": 0.25,
+      "cachedInputPerMillionTokens": 0.025,
+      "outputPerMillionTokens": 1.5,
+      "outputIncludesThinking": true
+    },
+    "pricingCheckedOn": "2026-06-25",
+    "pricingSourceUrl": "https://ai.google.dev/gemini-api/docs/pricing"
+  },
+  "source": {
+    "id": "bal-e-jibril-part06-17-نصیحت",
+    "title": "نصیحت",
+    "sourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part06/17.htm",
+    "legacySourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part06/17.htm",
+    "sequence": 135,
+    "section": {
+      "key": "part06",
+      "kind": "poem",
+      "collection": "بالِ جبریل · منظومات"
+    },
+    "collection": "بالِ جبریل · منظومات",
+    "sourceChecked": true,
+    "importStatus": "reviewed_against_iqbal_academy_html",
+    "reviewNotes": [
+      "Promoted from full-book Academy import for batch generation.",
+      "Generated explanation, translation, context, and word meanings still require editorial review before public use."
+    ],
+    "verses": [
+      {
+        "lines": [
+          "بچہء شاہیں سے کہتا تھا عقاب سالخورد",
+          "اے تیرے شہپر پہ آساں رفعت چرخ بریں"
+        ]
+      },
+      {
+        "lines": [
+          "ہے شباب اپنے لہو کی آگ میں جلنے کا نام",
+          "سخت کوشی سے ہے تلخ زندگانی انگبیں"
+        ]
+      },
+      {
+        "lines": [
+          "جو کبوتر پر جھپٹنے میں مزا ہے اے پسر!",
+          "وہ مزا شاید کبوتر کے لہو میں بھی نہیں"
+        ]
+      }
+    ],
+    "verification": {
+      "source": "Iqbal Academy Pakistan Unicode HTML",
+      "checkedOn": "2026-08-26",
+      "note": "Promoted from the full-book Academy import for batch generation."
+    }
+  },
+  "annotations": {
+    "verseAnnotations": [
+      {
+        "verseIndex": 0,
+        "explanationUrdu": "اس شعر میں ایک بوڑھا عقاب اپنے بچے کو نصیحت کر رہا ہے۔ وہ اسے بتا رہا ہے کہ بلندیوں تک پہنچنا اس کے لیے کوئی مشکل کام نہیں ہے کیونکہ اس کے پروں میں یہ صلاحیت موجود ہے۔",
+        "englishTranslation": "An aged eagle was saying to the eaglet: O you, for whom the height of the high heavens is easy upon your wings.",
+        "difficultWords": [
+          {
+            "term": "بچہء شاہیں",
+            "meaningUrdu": "عقاب کا بچہ"
+          },
+          {
+            "term": "سالخورد",
+            "meaningUrdu": "بوڑھا"
+          },
+          {
+            "term": "شہپر",
+            "meaningUrdu": "بڑا پر"
+          },
+          {
+            "term": "رفعت",
+            "meaningUrdu": "بلندی"
+          },
+          {
+            "term": "چرخ بریں",
+            "meaningUrdu": "اونچا آسمان"
+          }
+        ]
+      },
+      {
+        "verseIndex": 1,
+        "explanationUrdu": "عقاب اپنے بچے کو سمجھا رہا ہے کہ جوانی کا اصل مطلب اپنی محنت اور جدوجہد کی آگ میں تپنا ہے۔ جب انسان سخت محنت کرتا ہے تو زندگی کی تلخیاں بھی شہد کی طرح میٹھی ہو جاتی ہیں۔",
+        "englishTranslation": "Youth is the name of burning in the fire of one's own blood; through hard struggle, bitter life becomes honey.",
+        "difficultWords": [
+          {
+            "term": "شباب",
+            "meaningUrdu": "جوانی"
+          },
+          {
+            "term": "سخت کوشی",
+            "meaningUrdu": "محنت و مشقت"
+          },
+          {
+            "term": "تلخ",
+            "meaningUrdu": "کڑوی"
+          },
+          {
+            "term": "انگبیں",
+            "meaningUrdu": "شہد"
+          }
+        ]
+      },
+      {
+        "verseIndex": 2,
+        "explanationUrdu": "یہاں عقاب شکار کرنے کے عمل کی اہمیت بیان کر رہا ہے۔ وہ کہتا ہے کہ شکار کو پکڑنے کی جو جدوجہد اور عمل ہے، اس میں جو لطف ہے وہ صرف شکار کے خون (حاصل) میں نہیں ہے۔",
+        "englishTranslation": "The pleasure that lies in swooping down upon a pigeon, O son! Perhaps that pleasure is not even in the blood of the pigeon.",
+        "difficultWords": [
+          {
+            "term": "جھپٹنے",
+            "meaningUrdu": "حملہ کرنے"
+          },
+          {
+            "term": "پسر",
+            "meaningUrdu": "بیٹا"
+          }
+        ]
+      }
+    ],
+    "reflectionQuestion": "How does the eagle's advice redefine the concept of 'pleasure' in the context of struggle and achievement?",
+    "takeaway": "True youth and vitality are found in the process of hard work and struggle rather than just the final outcome or reward.",
+    "themes": [
+      "Youth",
+      "Struggle",
+      "Self-reliance",
+      "Hard work"
+    ],
+    "historicalContext": {
+      "period": "Bal-e-Jibril (1935)",
+      "place": "Unknown",
+      "summaryUrdu": "یہ نظم علامہ اقبال کی کتاب 'بالِ جبریل' میں شامل ہے۔ اس مجموعے کی اشاعت 1935 میں ہوئی۔",
+      "summaryEnglish": "This poem is part of Allama Iqbal's collection 'Bal-e-Jibril', which was published in 1935.",
+      "confidence": "likely",
+      "sourceNote": "The collection-level context is verified through the Iqbal Academy Pakistan source, but specific poem-level composition details are not provided."
+    },
+    "editorialWarnings": [
+      "The interpretation of the eagle as a symbol for the youth of the Muslim community is a common literary reading but is not explicitly stated in the text.",
+      "The exact date and location of the composition of this specific poem are not provided in the source metadata."
+    ]
+  }
+}

@@ -1,0 +1,165 @@
+{
+  "schemaVersion": 1,
+  "id": "bal-e-jibril-part06-15-الارض-للہ",
+  "status": "draft",
+  "generatedAt": "2026-08-26T13:15:09.573Z",
+  "generator": {
+    "provider": "google-gemini-ai-studio",
+    "model": "gemini-3.1-flash-lite"
+  },
+  "usage": {
+    "source": "generateContent.usageMetadata",
+    "inputTokens": 767,
+    "cachedInputTokens": 0,
+    "outputTokens": 964,
+    "thinkingTokens": 0,
+    "totalTokens": 1731
+  },
+  "cost": {
+    "currency": "USD",
+    "tier": "paid-standard",
+    "inputUsd": 0.00019175,
+    "uncachedInputUsd": 0.00019175,
+    "cachedInputUsd": 0,
+    "outputUsd": 0.001446,
+    "totalUsd": 0.00163775,
+    "rates": {
+      "inputPerMillionTokens": 0.25,
+      "cachedInputPerMillionTokens": 0.025,
+      "outputPerMillionTokens": 1.5,
+      "outputIncludesThinking": true
+    },
+    "pricingCheckedOn": "2026-06-25",
+    "pricingSourceUrl": "https://ai.google.dev/gemini-api/docs/pricing"
+  },
+  "source": {
+    "id": "bal-e-jibril-part06-15-الارض-للہ",
+    "title": "الارض للہ",
+    "sourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part06/15.htm",
+    "legacySourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part06/15.htm",
+    "sequence": 133,
+    "section": {
+      "key": "part06",
+      "kind": "poem",
+      "collection": "بالِ جبریل · منظومات"
+    },
+    "collection": "بالِ جبریل · منظومات",
+    "sourceChecked": true,
+    "importStatus": "reviewed_against_iqbal_academy_html",
+    "reviewNotes": [
+      "Promoted from full-book Academy import for batch generation.",
+      "Generated explanation, translation, context, and word meanings still require editorial review before public use."
+    ],
+    "verses": [
+      {
+        "lines": [
+          "پالتا ہے بیج کو مٹی کو تاریکی میں کون",
+          "کون دریاؤں کی موجوں سے اٹھاتا ہے سحاب؟"
+        ]
+      },
+      {
+        "lines": [
+          "کون لایا کھینچ کر پچھم سے باد سازگار",
+          "خاک یہ کس کی ہے، کس کا ہے یہ نور آفتاب؟"
+        ]
+      },
+      {
+        "lines": [
+          "کس نے بھردی موتیوں سے خوشہء گندم کی جیب",
+          "موسموں کو کس نے سکھلائی ہے خوئے انقلاب؟"
+        ]
+      },
+      {
+        "lines": [
+          "دہ خدایا! یہ زمیں تیری نہیں، تیری نہیں",
+          "تیرے آبا کی نہیں، تیری نہیں، میری نہیں"
+        ]
+      }
+    ],
+    "verification": {
+      "source": "Iqbal Academy Pakistan Unicode HTML",
+      "checkedOn": "2026-08-26",
+      "note": "Promoted from the full-book Academy import for batch generation."
+    }
+  },
+  "annotations": {
+    "verseAnnotations": [
+      {
+        "verseIndex": 0,
+        "explanationUrdu": "شاعر اس شعر میں قدرت کے نظام پر غور کرنے کی دعوت دے رہا ہے۔ سوال یہ ہے کہ زمین کے اندھیروں میں بیج کی پرورش اور سمندروں سے بادلوں کا بننا کس کی حکمت کا نتیجہ ہے۔",
+        "englishTranslation": "Who nurtures the seed in the darkness of the soil? Who raises the clouds from the waves of the rivers?",
+        "difficultWords": [
+          {
+            "term": "سحاب",
+            "meaningUrdu": "بادل"
+          }
+        ]
+      },
+      {
+        "verseIndex": 1,
+        "explanationUrdu": "یہاں ہواؤں کے رخ بدلنے اور سورج کی روشنی کے پھیلاؤ کی طرف اشارہ ہے، جس سے یہ سوال پیدا ہوتا ہے کہ اس کائنات کا حقیقی مالک کون ہے۔",
+        "englishTranslation": "Who pulled the favorable wind from the west? Whose is this earth, and whose is the light of the sun?",
+        "difficultWords": [
+          {
+            "term": "باد سازگار",
+            "meaningUrdu": "موافق ہوا"
+          },
+          {
+            "term": "پچھم",
+            "meaningUrdu": "مغرب"
+          }
+        ]
+      },
+      {
+        "verseIndex": 2,
+        "explanationUrdu": "گندم کی بالیوں میں دانوں کا بھرنا اور موسموں کا بدلنا قدرت کے کارخانے کی نشانی ہے، جس سے خالق کی قدرت کا اظہار ہوتا ہے۔",
+        "englishTranslation": "Who filled the pocket of the wheat ear with pearls? Who has taught the seasons the habit of change?",
+        "difficultWords": [
+          {
+            "term": "خوشہء گندم",
+            "meaningUrdu": "گندم کی بالی"
+          },
+          {
+            "term": "خوئے انقلاب",
+            "meaningUrdu": "بدلنے کی عادت"
+          }
+        ]
+      },
+      {
+        "verseIndex": 3,
+        "explanationUrdu": "یہاں شاعر زمین کی ملکیت کے دعووں کو مسترد کر رہا ہے۔ یہ پیغام دیا گیا ہے کہ زمین کا حقیقی مالک اللہ ہے، نہ کہ انسان یا اس کے آبا و اجداد۔",
+        "englishTranslation": "O landlord! This land is not yours, not yours; it is not your ancestors', not yours, and not mine.",
+        "difficultWords": [
+          {
+            "term": "دہ خدایا",
+            "meaningUrdu": "اے زمین کے مالک"
+          },
+          {
+            "term": "آبا",
+            "meaningUrdu": "آباء و اجداد"
+          }
+        ]
+      }
+    ],
+    "reflectionQuestion": "How does the poet use natural phenomena to challenge the concept of human land ownership?",
+    "takeaway": "The poem emphasizes that all natural resources and the earth itself belong to the Creator, questioning the legitimacy of human claims to land ownership.",
+    "themes": [
+      "Divine Sovereignty",
+      "Nature",
+      "Critique of Land Ownership",
+      "Humility"
+    ],
+    "historicalContext": {
+      "period": "Bal-e-Jibril (1935)",
+      "place": "Unknown",
+      "summaryUrdu": "یہ نظم بالِ جبریل کے چھٹے حصے میں شامل ہے۔ بالِ جبریل علامہ اقبال کا اردو شعری مجموعہ ہے جو 1935 میں شائع ہوا۔",
+      "summaryEnglish": "This poem is part of the sixth section of Bal-e-Jibril, which is a collection of Allama Iqbal's Urdu poetry published in 1935.",
+      "confidence": "likely",
+      "sourceNote": "The collection-level context is verified, but specific poem-level writing date and location are not provided in the source metadata."
+    },
+    "editorialWarnings": [
+      "The interpretation of 'landlord' as a critique of feudalism is a common literary reading but remains an interpretation rather than an explicit statement in the text.",
+      "The poem's specific date of composition is not provided in the source metadata."
+    ]
+  }
+}
