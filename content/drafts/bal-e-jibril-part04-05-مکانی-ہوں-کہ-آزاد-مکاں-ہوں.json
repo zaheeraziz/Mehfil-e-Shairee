@@ -1,0 +1,131 @@
+{
+  "schemaVersion": 1,
+  "id": "bal-e-jibril-part04-05-مکانی-ہوں-کہ-آزاد-مکاں-ہوں",
+  "status": "draft",
+  "generatedAt": "2026-08-26T12:54:54.581Z",
+  "generator": {
+    "provider": "google-gemini-ai-studio",
+    "model": "gemini-3.1-flash-lite"
+  },
+  "usage": {
+    "source": "generateContent.usageMetadata",
+    "inputTokens": 685,
+    "cachedInputTokens": 0,
+    "outputTokens": 754,
+    "thinkingTokens": 0,
+    "totalTokens": 1439
+  },
+  "cost": {
+    "currency": "USD",
+    "tier": "paid-standard",
+    "inputUsd": 0.00017125,
+    "uncachedInputUsd": 0.00017125,
+    "cachedInputUsd": 0,
+    "outputUsd": 0.001131,
+    "totalUsd": 0.00130225,
+    "rates": {
+      "inputPerMillionTokens": 0.25,
+      "cachedInputPerMillionTokens": 0.025,
+      "outputPerMillionTokens": 1.5,
+      "outputIncludesThinking": true
+    },
+    "pricingCheckedOn": "2026-06-25",
+    "pricingSourceUrl": "https://ai.google.dev/gemini-api/docs/pricing"
+  },
+  "source": {
+    "id": "bal-e-jibril-part04-05-مکانی-ہوں-کہ-آزاد-مکاں-ہوں",
+    "title": "مکانی ہوں کہ آزاد مکاں ہوں",
+    "sourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part04/05.htm",
+    "legacySourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part04/05.htm",
+    "sequence": 81,
+    "section": {
+      "key": "part04",
+      "kind": "rubai",
+      "collection": "بالِ جبریل · رباعیات"
+    },
+    "collection": "بالِ جبریل · رباعیات",
+    "sourceChecked": true,
+    "importStatus": "reviewed_against_iqbal_academy_html",
+    "reviewNotes": [
+      "Promoted from full-book Academy import for batch generation.",
+      "Generated explanation, translation, context, and word meanings still require editorial review before public use."
+    ],
+    "verses": [
+      {
+        "lines": [
+          "مکانی ہوں کہ آزاد مکاں ہوں",
+          "جہاں بیں ہوں کہ خود سارا جہاں ہوں"
+        ]
+      },
+      {
+        "lines": [
+          "وہ اپنی لامکانی میں رہیں مست",
+          "مجھے اتنا بتا دیں میں کہاں ہوں!"
+        ]
+      }
+    ],
+    "verification": {
+      "source": "Iqbal Academy Pakistan Unicode HTML",
+      "checkedOn": "2026-08-26",
+      "note": "Promoted from the full-book Academy import for batch generation."
+    }
+  },
+  "annotations": {
+    "verseAnnotations": [
+      {
+        "verseIndex": 0,
+        "explanationUrdu": "شاعر یہاں اپنی حقیقت کے بارے میں سوال اٹھا رہے ہیں۔ وہ سوچتے ہیں کہ کیا وہ کسی خاص جگہ یا جسم کے قید میں ہیں، یا وہ ان حدود سے آزاد ہیں۔ اسی طرح وہ یہ بھی غور کر رہے ہیں کہ کیا وہ صرف دنیا کو دیکھنے والے ہیں یا خود پوری کائنات کا حصہ ہیں۔",
+        "englishTranslation": "Am I bound by space, or am I free from space? Am I an observer of the world, or am I the entire world myself?",
+        "difficultWords": [
+          {
+            "term": "مکانی",
+            "meaningUrdu": "کسی جگہ یا مقام سے تعلق رکھنے والا"
+          },
+          {
+            "term": "آزاد مکاں",
+            "meaningUrdu": "مقام کی قید سے آزاد"
+          },
+          {
+            "term": "جہاں بیں",
+            "meaningUrdu": "دنیا کو دیکھنے والا"
+          }
+        ]
+      },
+      {
+        "verseIndex": 1,
+        "explanationUrdu": "شاعر دوسروں کو ان کی لامکانی کیفیت میں مگن رہنے کا کہتے ہیں، لیکن خود اپنی حقیقت اور مقام کے بارے میں ایک بنیادی سوال پوچھتے ہیں۔ یہ انسانی وجود کی پہچان کی جستجو کو ظاہر کرتا ہے۔",
+        "englishTranslation": "Let them remain absorbed in their placelessness; just tell me this much: where am I?",
+        "difficultWords": [
+          {
+            "term": "لامکانی",
+            "meaningUrdu": "وہ مقام جہاں کوئی جگہ نہ ہو"
+          },
+          {
+            "term": "مست",
+            "meaningUrdu": "مگن یا بے خبر"
+          }
+        ]
+      }
+    ],
+    "reflectionQuestion": "How does the poet's questioning of his own location reflect the broader human struggle to define the self in relation to the physical and spiritual world?",
+    "takeaway": "The poem highlights the existential inquiry into the nature of the self, contrasting the state of being bound by physical reality versus the desire for spiritual transcendence.",
+    "themes": [
+      "Existentialism",
+      "Self-discovery",
+      "Transcendence",
+      "Metaphysics"
+    ],
+    "historicalContext": {
+      "period": "Bal-e-Jibril (1935)",
+      "place": "Unknown",
+      "summaryUrdu": "یہ رباعی علامہ اقبال کی کتاب 'بالِ جبریل' کے چوتھے حصے میں شامل ہے۔ اس مجموعے کی اشاعت 1935 میں ہوئی۔",
+      "summaryEnglish": "This rubai is part of the fourth section of Allama Iqbal's collection 'Bal-e-Jibril', which was published in 1935.",
+      "confidence": "likely",
+      "sourceNote": "The collection-level context is verified, but specific poem-level writing date and location are not provided in the source metadata."
+    },
+    "editorialWarnings": [
+      "The interpretation of 'lamakani' as a purely spiritual state is a common academic reading but remains an interpretation rather than a literal translation.",
+      "The poem's philosophical depth allows for multiple readings regarding the relationship between the observer and the observed, which are not fully captured in this brief draft."
+    ]
+  }
+}

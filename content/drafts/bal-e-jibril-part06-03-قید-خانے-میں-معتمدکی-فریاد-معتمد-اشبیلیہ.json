@@ -1,0 +1,198 @@
+{
+  "schemaVersion": 1,
+  "id": "bal-e-jibril-part06-03-قید-خانے-میں-معتمدکی-فریاد-معتمد-اشبیلیہ",
+  "status": "draft",
+  "generatedAt": "2026-08-26T13:09:54.007Z",
+  "generator": {
+    "provider": "google-gemini-ai-studio",
+    "model": "gemini-3.1-flash-lite"
+  },
+  "usage": {
+    "source": "generateContent.usageMetadata",
+    "inputTokens": 844,
+    "cachedInputTokens": 0,
+    "outputTokens": 1245,
+    "thinkingTokens": 0,
+    "totalTokens": 2089
+  },
+  "cost": {
+    "currency": "USD",
+    "tier": "paid-standard",
+    "inputUsd": 0.000211,
+    "uncachedInputUsd": 0.000211,
+    "cachedInputUsd": 0,
+    "outputUsd": 0.0018675,
+    "totalUsd": 0.0020785,
+    "rates": {
+      "inputPerMillionTokens": 0.25,
+      "cachedInputPerMillionTokens": 0.025,
+      "outputPerMillionTokens": 1.5,
+      "outputIncludesThinking": true
+    },
+    "pricingCheckedOn": "2026-06-25",
+    "pricingSourceUrl": "https://ai.google.dev/gemini-api/docs/pricing"
+  },
+  "source": {
+    "id": "bal-e-jibril-part06-03-قید-خانے-میں-معتمدکی-فریاد-معتمد-اشبیلیہ",
+    "title": "قید خانے میں معتمدکی فریاد معتمد اشبیلیہ کا بادشاہ اور عربی شاعر تھا -ہسپانیہ کے ایک حکمران نے اس کو شکست دے کر قید میں ڈال دیا تھا - معتمد کی نظمیں انگریزی میں ترجمہ ہوکر '' وزڈم آف دی ایسٹ سیریز'' میں شائع ہو چکی ہیں",
+    "sourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part06/03.htm",
+    "legacySourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part06/03.htm",
+    "sequence": 121,
+    "section": {
+      "key": "part06",
+      "kind": "poem",
+      "collection": "بالِ جبریل · منظومات"
+    },
+    "collection": "بالِ جبریل · منظومات",
+    "sourceChecked": true,
+    "importStatus": "reviewed_against_iqbal_academy_html",
+    "reviewNotes": [
+      "Promoted from full-book Academy import for batch generation.",
+      "Generated explanation, translation, context, and word meanings still require editorial review before public use."
+    ],
+    "verses": [
+      {
+        "lines": [
+          "اک فغان بے شرر سینے میں باقی رہ گئی",
+          "سوز بھی رخصت ہوا، جاتی رہی تاثیر بھی"
+        ]
+      },
+      {
+        "lines": [
+          "مرد حر زنداں میں ہے بے نیزہ و شمشیر آج",
+          "میں پشیماں ہوں، پشیماں ہے مری تدبیر بھی"
+        ]
+      },
+      {
+        "lines": [
+          "خود بخود زنجیر کی جانب کھنچا جاتا ہے دل",
+          "تھی اسی فولاد سے شاید مری شمشیر بھی"
+        ]
+      },
+      {
+        "lines": [
+          "جو مری تیغ دو دم تھی، اب مری زنجیر ہے",
+          "شوخ و بے پروا ہے کتنا خالق تقدیر بھی!"
+        ]
+      }
+    ],
+    "verification": {
+      "source": "Iqbal Academy Pakistan Unicode HTML",
+      "checkedOn": "2026-08-26",
+      "note": "Promoted from the full-book Academy import for batch generation."
+    }
+  },
+  "annotations": {
+    "verseAnnotations": [
+      {
+        "verseIndex": 0,
+        "explanationUrdu": "شاعر اس شعر میں اپنی اندرونی کیفیت کا اظہار کر رہا ہے کہ اب اس کے سینے میں وہ تڑپ اور جذبہ باقی نہیں رہا جو پہلے تھا۔ ایسا محسوس ہوتا ہے کہ اس کی باتوں کا اثر اور جذبات کی شدت ختم ہو چکی ہے۔",
+        "englishTranslation": "A sparkless lament remains in my breast, the fervor has departed, and the effectiveness has also vanished.",
+        "difficultWords": [
+          {
+            "term": "فغان",
+            "meaningUrdu": "فریاد، آہ و زاری"
+          },
+          {
+            "term": "بے شرر",
+            "meaningUrdu": "چنگاری کے بغیر، بے اثر"
+          },
+          {
+            "term": "سوز",
+            "meaningUrdu": "جلن، تڑپ، جذبہ"
+          },
+          {
+            "term": "تاثیر",
+            "meaningUrdu": "اثر کرنے کی صلاحیت"
+          }
+        ]
+      },
+      {
+        "verseIndex": 1,
+        "explanationUrdu": "یہاں قید میں موجود ایک آزاد منش انسان کی بے بسی کا ذکر ہے۔ شاعر اپنی حکمت عملی پر نادم ہے کیونکہ حالات نے اسے ہتھیاروں سے محروم کر کے قید خانے میں ڈال دیا ہے۔",
+        "englishTranslation": "The free man is in prison today, without spear or sword; I am regretful, and my strategy is also regretful.",
+        "difficultWords": [
+          {
+            "term": "مرد حر",
+            "meaningUrdu": "آزاد انسان، باضمیر شخص"
+          },
+          {
+            "term": "زنداں",
+            "meaningUrdu": "قید خانہ"
+          },
+          {
+            "term": "پشیماں",
+            "meaningUrdu": "شرمندہ، نادم"
+          },
+          {
+            "term": "تدبیر",
+            "meaningUrdu": "منصوبہ بندی، حکمت عملی"
+          }
+        ]
+      },
+      {
+        "verseIndex": 2,
+        "explanationUrdu": "شاعر کا دل اپنی زنجیروں کی طرف مائل ہو رہا ہے۔ وہ ایک عجیب تعلق محسوس کرتا ہے کہ شاید جس فولاد سے اس کی تلوار بنی تھی، اسی سے یہ زنجیریں بھی بنی ہیں۔",
+        "englishTranslation": "The heart is drawn towards the chain of its own accord; perhaps my sword was also made of this same steel.",
+        "difficultWords": [
+          {
+            "term": "زنجیر",
+            "meaningUrdu": "بیڑی، قید کا آہنی سلسلہ"
+          },
+          {
+            "term": "فولاد",
+            "meaningUrdu": "سخت لوہا"
+          },
+          {
+            "term": "شمشیر",
+            "meaningUrdu": "تلوار"
+          }
+        ]
+      },
+      {
+        "verseIndex": 3,
+        "explanationUrdu": "یہاں تقدیر کے الٹ پھیر کا ذکر ہے۔ جو تلوار کبھی دشمن کا مقابلہ کرتی تھی، اب وہی زنجیر بن کر اسے قید کیے ہوئے ہے۔ شاعر خالقِ تقدیر کی قدرت اور بے نیازی پر حیران ہے۔",
+        "englishTranslation": "That which was my double-edged sword is now my chain; how playful and indifferent is the Creator of destiny!",
+        "difficultWords": [
+          {
+            "term": "تیغ دو دم",
+            "meaningUrdu": "دو دھاری تلوار"
+          },
+          {
+            "term": "شوخ",
+            "meaningUrdu": "چنچل، بے باک"
+          },
+          {
+            "term": "بے پروا",
+            "meaningUrdu": "لا تعلق، بے نیاز"
+          },
+          {
+            "term": "خالق تقدیر",
+            "meaningUrdu": "قسمت بنانے والا"
+          }
+        ]
+      }
+    ],
+    "reflectionQuestion": "How does the poet reconcile the transformation of his weapon into his own shackle?",
+    "takeaway": "The poem explores the irony of fate and the loss of personal agency when a leader or warrior is stripped of his power and confined.",
+    "themes": [
+      "Fate",
+      "Imprisonment",
+      "Regret",
+      "Loss of power",
+      "Irony"
+    ],
+    "historicalContext": {
+      "period": "Bal-e-Jibril (1935)",
+      "place": "Unknown",
+      "summaryUrdu": "یہ نظم بالِ جبریل کا حصہ ہے۔ اس میں معتمد اشبیلیہ کی قید کی حالت کو موضوع بنایا گیا ہے جو ایک عربی شاعر اور حکمران تھا۔",
+      "summaryEnglish": "This poem is part of the collection Bal-e-Jibril. It focuses on the imprisonment of Al-Mu'tamid ibn Abbad, a historical ruler and poet of Seville.",
+      "confidence": "likely",
+      "sourceNote": "Context derived from the poem's title and collection metadata provided by Iqbal Academy."
+    },
+    "editorialWarnings": [
+      "The poem is a dramatic monologue attributed to Al-Mu'tamid; interpretations should not be confused with Iqbal's personal biography.",
+      "The term 'مرد حر' carries specific philosophical weight in Iqbal's wider work, which may exceed the literal meaning provided here."
+    ]
+  }
+}

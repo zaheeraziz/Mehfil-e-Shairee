@@ -1,0 +1,138 @@
+{
+  "schemaVersion": 1,
+  "id": "bal-e-jibril-part04-34-خدائی-اہتمام-خشک-و-تر-ہے",
+  "status": "draft",
+  "generatedAt": "2026-08-26T13:05:42.812Z",
+  "generator": {
+    "provider": "google-gemini-ai-studio",
+    "model": "gemini-3.1-flash-lite"
+  },
+  "usage": {
+    "source": "generateContent.usageMetadata",
+    "inputTokens": 689,
+    "cachedInputTokens": 0,
+    "outputTokens": 796,
+    "thinkingTokens": 0,
+    "totalTokens": 1485
+  },
+  "cost": {
+    "currency": "USD",
+    "tier": "paid-standard",
+    "inputUsd": 0.00017225,
+    "uncachedInputUsd": 0.00017225,
+    "cachedInputUsd": 0,
+    "outputUsd": 0.0011940000000000002,
+    "totalUsd": 0.0013662500000000003,
+    "rates": {
+      "inputPerMillionTokens": 0.25,
+      "cachedInputPerMillionTokens": 0.025,
+      "outputPerMillionTokens": 1.5,
+      "outputIncludesThinking": true
+    },
+    "pricingCheckedOn": "2026-06-25",
+    "pricingSourceUrl": "https://ai.google.dev/gemini-api/docs/pricing"
+  },
+  "source": {
+    "id": "bal-e-jibril-part04-34-خدائی-اہتمام-خشک-و-تر-ہے",
+    "title": "خدائی اہتمام خشک و تر ہے",
+    "sourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part04/34.htm",
+    "legacySourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part04/34.htm",
+    "sequence": 110,
+    "section": {
+      "key": "part04",
+      "kind": "rubai",
+      "collection": "بالِ جبریل · رباعیات"
+    },
+    "collection": "بالِ جبریل · رباعیات",
+    "sourceChecked": true,
+    "importStatus": "reviewed_against_iqbal_academy_html",
+    "reviewNotes": [
+      "Promoted from full-book Academy import for batch generation.",
+      "Generated explanation, translation, context, and word meanings still require editorial review before public use."
+    ],
+    "verses": [
+      {
+        "lines": [
+          "خدائی اہتمام خشک و تر ہے",
+          "خداوندا! خدائی درد سر ہے"
+        ]
+      },
+      {
+        "lines": [
+          "ولیکن بندگی، استغفراللہ!",
+          "یہ درد سر نہیں، درد جگر ہے"
+        ]
+      }
+    ],
+    "verification": {
+      "source": "Iqbal Academy Pakistan Unicode HTML",
+      "checkedOn": "2026-08-26",
+      "note": "Promoted from the full-book Academy import for batch generation."
+    }
+  },
+  "annotations": {
+    "verseAnnotations": [
+      {
+        "verseIndex": 0,
+        "explanationUrdu": "اس شعر میں شاعر کائنات کے انتظام و انصرام کی وسعت اور پیچیدگی کی طرف اشارہ کر رہے ہیں۔ ایسا معلوم ہوتا ہے کہ دنیا کے تمام معاملات کو سنبھالنا ایک بہت بڑی ذمہ داری ہے جسے شاعر نے 'درد سر' سے تعبیر کیا ہے۔",
+        "englishTranslation": "The divine arrangement encompasses both the dry and the wet; O Lord, this divinity is a headache.",
+        "difficultWords": [
+          {
+            "term": "خدائی",
+            "meaningUrdu": "خدا کی حکمرانی یا انتظام"
+          },
+          {
+            "term": "اہتمام",
+            "meaningUrdu": "انتظام یا بندوبست"
+          },
+          {
+            "term": "خشک و تر",
+            "meaningUrdu": "پوری کائنات یا ہر چیز"
+          },
+          {
+            "term": "درد سر",
+            "meaningUrdu": "پریشانی یا بوجھ"
+          }
+        ]
+      },
+      {
+        "verseIndex": 1,
+        "explanationUrdu": "دوسرے شعر میں شاعر بندگی یعنی اللہ کی عبادت کے بارے میں اپنی رائے کا اظہار کر رہے ہیں۔ وہ کہتے ہیں کہ بندگی محض ایک بوجھ نہیں بلکہ یہ دل کا ایک گہرا تعلق اور جذبہ ہے جو انسان کو روحانی سکون دیتا ہے۔",
+        "englishTranslation": "But servitude, God forbid! This is not a headache, it is a pain of the heart.",
+        "difficultWords": [
+          {
+            "term": "بندگی",
+            "meaningUrdu": "عبادت یا غلامی"
+          },
+          {
+            "term": "استغفراللہ",
+            "meaningUrdu": "میں اللہ سے معافی مانگتا ہوں"
+          },
+          {
+            "term": "درد جگر",
+            "meaningUrdu": "دل کی گہرائیوں کا احساس یا عشق"
+          }
+        ]
+      }
+    ],
+    "reflectionQuestion": "How does the poet contrast the burden of managing the universe with the personal experience of devotion?",
+    "takeaway": "The poem suggests that while the responsibility of the universe may seem overwhelming, the act of worship is a deeply personal and heartfelt connection rather than a mere burden.",
+    "themes": [
+      "Divine Governance",
+      "Devotion",
+      "Spiritual Experience"
+    ],
+    "historicalContext": {
+      "period": "1935 (Publication of Bal-e-Jibril)",
+      "place": "Unknown",
+      "summaryUrdu": "یہ رباعی علامہ اقبال کی کتاب 'بالِ جبریل' کے چوتھے حصے میں شامل ہے۔ اس مجموعے کی اشاعت 1935 میں ہوئی۔",
+      "summaryEnglish": "This rubai is included in the fourth part of Allama Iqbal's collection 'Bal-e-Jibril', which was published in 1935.",
+      "confidence": "likely",
+      "sourceNote": "Context is derived from the collection-level publication data of Bal-e-Jibril."
+    },
+    "editorialWarnings": [
+      "The interpretation of 'dard-e-sar' and 'dard-e-jigar' is metaphorical and may vary based on theological perspectives.",
+      "The specific date and place of composition for this individual rubai are not explicitly documented in the provided source metadata."
+    ]
+  }
+}

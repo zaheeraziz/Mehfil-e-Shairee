@@ -1,0 +1,134 @@
+{
+  "schemaVersion": 1,
+  "id": "bal-e-jibril-part04-37-رگوں-میں-وہ-لہو-باقی-نہیں-ہے",
+  "status": "draft",
+  "generatedAt": "2026-08-26T13:05:58.536Z",
+  "generator": {
+    "provider": "google-gemini-ai-studio",
+    "model": "gemini-3.1-flash-lite"
+  },
+  "usage": {
+    "source": "generateContent.usageMetadata",
+    "inputTokens": 696,
+    "cachedInputTokens": 0,
+    "outputTokens": 725,
+    "thinkingTokens": 0,
+    "totalTokens": 1421
+  },
+  "cost": {
+    "currency": "USD",
+    "tier": "paid-standard",
+    "inputUsd": 0.000174,
+    "uncachedInputUsd": 0.000174,
+    "cachedInputUsd": 0,
+    "outputUsd": 0.0010875,
+    "totalUsd": 0.0012615,
+    "rates": {
+      "inputPerMillionTokens": 0.25,
+      "cachedInputPerMillionTokens": 0.025,
+      "outputPerMillionTokens": 1.5,
+      "outputIncludesThinking": true
+    },
+    "pricingCheckedOn": "2026-06-25",
+    "pricingSourceUrl": "https://ai.google.dev/gemini-api/docs/pricing"
+  },
+  "source": {
+    "id": "bal-e-jibril-part04-37-رگوں-میں-وہ-لہو-باقی-نہیں-ہے",
+    "title": "رگوں میں وہ لہو باقی نہیں ہے",
+    "sourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part04/37.htm",
+    "legacySourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part04/37.htm",
+    "sequence": 113,
+    "section": {
+      "key": "part04",
+      "kind": "rubai",
+      "collection": "بالِ جبریل · رباعیات"
+    },
+    "collection": "بالِ جبریل · رباعیات",
+    "sourceChecked": true,
+    "importStatus": "reviewed_against_iqbal_academy_html",
+    "reviewNotes": [
+      "Promoted from full-book Academy import for batch generation.",
+      "Generated explanation, translation, context, and word meanings still require editorial review before public use."
+    ],
+    "verses": [
+      {
+        "lines": [
+          "رگوں میں وہ لہو باقی نہیں ہے",
+          "وہ دل، وہ آرزو باقی نہیں ہے"
+        ]
+      },
+      {
+        "lines": [
+          "نماز و روزہ و قربانی و حج",
+          "یہ سب باقی ہیں، تو باقی نہیں ہے"
+        ]
+      }
+    ],
+    "verification": {
+      "source": "Iqbal Academy Pakistan Unicode HTML",
+      "checkedOn": "2026-08-26",
+      "note": "Promoted from the full-book Academy import for batch generation."
+    }
+  },
+  "annotations": {
+    "verseAnnotations": [
+      {
+        "verseIndex": 0,
+        "explanationUrdu": "اس شعر میں شاعر انسانی رگوں میں دوڑتے خون کی حرارت اور جذبے کی کمی کی طرف اشارہ کر رہے ہیں۔ ایسا معلوم ہوتا ہے کہ وہ کسی خاص مقصد یا تڑپ کے ختم ہو جانے پر افسوس کا اظہار کر رہے ہیں۔",
+        "englishTranslation": "That blood no longer remains in the veins; that heart and that longing no longer remain.",
+        "difficultWords": [
+          {
+            "term": "رگوں",
+            "meaningUrdu": "شریانیں"
+          },
+          {
+            "term": "لہو",
+            "meaningUrdu": "خون"
+          },
+          {
+            "term": "آرزو",
+            "meaningUrdu": "خواہش"
+          }
+        ]
+      },
+      {
+        "verseIndex": 1,
+        "explanationUrdu": "یہاں شاعر عبادت کے ظاہری اعمال اور ان کی روح کے درمیان فرق کو واضح کر رہے ہیں۔ ان کا کہنا ہے کہ اگر عبادت میں وہ اصل تڑپ اور خلوص نہ ہو تو یہ اعمال بے اثر ہو جاتے ہیں۔",
+        "englishTranslation": "Prayer, fasting, sacrifice, and pilgrimage; if all these remain, yet you do not remain.",
+        "difficultWords": [
+          {
+            "term": "نماز",
+            "meaningUrdu": "عبادت"
+          },
+          {
+            "term": "قربانی",
+            "meaningUrdu": "جانور ذبح کرنا"
+          },
+          {
+            "term": "حج",
+            "meaningUrdu": "مخصوص عبادت"
+          }
+        ]
+      }
+    ],
+    "reflectionQuestion": "How does the poet distinguish between the ritualistic performance of religious duties and the internal spirit or 'blood' of faith?",
+    "takeaway": "The poem suggests that external actions, even those of religious significance, lose their essence if they are not accompanied by genuine passion and sincerity.",
+    "themes": [
+      "Spiritual decay",
+      "Ritual vs. Essence",
+      "Loss of passion"
+    ],
+    "historicalContext": {
+      "period": "Bal-e-Jibril (1935)",
+      "place": "Unknown",
+      "summaryUrdu": "یہ رباعی علامہ اقبال کی کتاب 'بالِ جبریل' کے چوتھے حصے میں شامل ہے۔ اس مجموعے کی اشاعت 1935 میں ہوئی۔",
+      "summaryEnglish": "This rubai is part of the fourth section of Allama Iqbal's collection 'Bal-e-Jibril', which was published in 1935.",
+      "confidence": "likely",
+      "sourceNote": "Context is derived from the collection-level publication data of Bal-e-Jibril."
+    },
+    "editorialWarnings": [
+      "The interpretation of 'blood' as 'passion' or 'spirit' is a common literary reading but remains an interpretation rather than a literal translation.",
+      "The poem does not explicitly define the 'you' in the second verse; it is interpreted here as the individual's spiritual self."
+    ]
+  }
+}

@@ -1,0 +1,151 @@
+{
+  "schemaVersion": 1,
+  "id": "bal-e-jibril-part04-08-یقیں-مثل-خلیل-آتش-نشینی",
+  "status": "draft",
+  "generatedAt": "2026-08-26T12:55:09.929Z",
+  "generator": {
+    "provider": "google-gemini-ai-studio",
+    "model": "gemini-3.1-flash-lite"
+  },
+  "usage": {
+    "source": "generateContent.usageMetadata",
+    "inputTokens": 691,
+    "cachedInputTokens": 0,
+    "outputTokens": 885,
+    "thinkingTokens": 0,
+    "totalTokens": 1576
+  },
+  "cost": {
+    "currency": "USD",
+    "tier": "paid-standard",
+    "inputUsd": 0.00017275,
+    "uncachedInputUsd": 0.00017275,
+    "cachedInputUsd": 0,
+    "outputUsd": 0.0013275000000000001,
+    "totalUsd": 0.00150025,
+    "rates": {
+      "inputPerMillionTokens": 0.25,
+      "cachedInputPerMillionTokens": 0.025,
+      "outputPerMillionTokens": 1.5,
+      "outputIncludesThinking": true
+    },
+    "pricingCheckedOn": "2026-06-25",
+    "pricingSourceUrl": "https://ai.google.dev/gemini-api/docs/pricing"
+  },
+  "source": {
+    "id": "bal-e-jibril-part04-08-یقیں-مثل-خلیل-آتش-نشینی",
+    "title": "یقیں، مثل خلیل آتش نشینی",
+    "sourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part04/08.htm",
+    "legacySourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part04/08.htm",
+    "sequence": 84,
+    "section": {
+      "key": "part04",
+      "kind": "rubai",
+      "collection": "بالِ جبریل · رباعیات"
+    },
+    "collection": "بالِ جبریل · رباعیات",
+    "sourceChecked": true,
+    "importStatus": "reviewed_against_iqbal_academy_html",
+    "reviewNotes": [
+      "Promoted from full-book Academy import for batch generation.",
+      "Generated explanation, translation, context, and word meanings still require editorial review before public use."
+    ],
+    "verses": [
+      {
+        "lines": [
+          "یقیں، مثل خلیل آتش نشینی",
+          "یقیں، اللہ مستی، خود گزینی"
+        ]
+      },
+      {
+        "lines": [
+          "سن، اے تہذیب حاضر کے گرفتار",
+          "غلامی سے بتر ہے بے یقینی"
+        ]
+      }
+    ],
+    "verification": {
+      "source": "Iqbal Academy Pakistan Unicode HTML",
+      "checkedOn": "2026-08-26",
+      "note": "Promoted from the full-book Academy import for batch generation."
+    }
+  },
+  "annotations": {
+    "verseAnnotations": [
+      {
+        "verseIndex": 0,
+        "explanationUrdu": "اس شعر میں اقبال یقین کی طاقت کو حضرت ابراہیم علیہ السلام کی آگ میں بیٹھنے کی کیفیت سے تشبیہ دے رہے ہیں۔ یہاں یقین کا مطلب خدا کی ذات پر کامل بھروسہ اور اپنی ذات کو خدا کی رضا کے لیے وقف کر دینا ہے۔",
+        "englishTranslation": "Certainty is like sitting in fire as Khalil (Abraham) did; certainty is absorption in God and choosing the self for His sake.",
+        "difficultWords": [
+          {
+            "term": "یقیں",
+            "meaningUrdu": "پختہ ایمان"
+          },
+          {
+            "term": "مثل",
+            "meaningUrdu": "مانند"
+          },
+          {
+            "term": "خلیل",
+            "meaningUrdu": "حضرت ابراہیم علیہ السلام کا لقب"
+          },
+          {
+            "term": "آتش نشینی",
+            "meaningUrdu": "آگ میں بیٹھنا"
+          },
+          {
+            "term": "اللہ مستی",
+            "meaningUrdu": "خدا کی یاد میں مگن ہونا"
+          },
+          {
+            "term": "خود گزینی",
+            "meaningUrdu": "خود کو منتخب کرنا یا اپنی ذات کو وقف کرنا"
+          }
+        ]
+      },
+      {
+        "verseIndex": 1,
+        "explanationUrdu": "شاعر جدید تہذیب کے قیدیوں کو مخاطب کر کے کہہ رہے ہیں کہ شک اور بے یقینی کی حالت غلامی سے بھی زیادہ بدتر اور خطرناک ہے۔",
+        "englishTranslation": "Listen, O captive of the present civilization; lack of certainty is worse than slavery.",
+        "difficultWords": [
+          {
+            "term": "تہذیب حاضر",
+            "meaningUrdu": "موجودہ دور کا تمدن"
+          },
+          {
+            "term": "گرفتار",
+            "meaningUrdu": "قیدی"
+          },
+          {
+            "term": "بتر",
+            "meaningUrdu": "زیادہ برا"
+          },
+          {
+            "term": "بے یقینی",
+            "meaningUrdu": "شک کی کیفیت"
+          }
+        ]
+      }
+    ],
+    "reflectionQuestion": "How does the poet equate the state of 'certainty' with the physical act of sitting in fire, and why might this be considered a form of liberation?",
+    "takeaway": "The poem argues that spiritual conviction is the ultimate form of freedom, and that the absence of such conviction is a state of psychological and moral enslavement.",
+    "themes": [
+      "Faith",
+      "Freedom",
+      "Modernity",
+      "Spiritual Strength"
+    ],
+    "historicalContext": {
+      "period": "1935 (Publication of Bal-e-Jibril)",
+      "place": "Unknown",
+      "summaryUrdu": "یہ رباعی علامہ اقبال کی کتاب 'بالِ جبریل' کے چوتھے حصے میں شامل ہے۔ یہ مجموعہ 1935 میں شائع ہوا۔",
+      "summaryEnglish": "This rubai is part of the fourth section of Allama Iqbal's collection 'Bal-e-Jibril', which was published in 1935.",
+      "confidence": "likely",
+      "sourceNote": "The collection-level context is verified via Iqbal Academy Pakistan, but specific composition date and location for this individual rubai are not explicitly provided in the source metadata."
+    },
+    "editorialWarnings": [
+      "The interpretation of 'khud-gazini' as 'choosing the self' is a literal translation; philosophical nuances regarding Iqbal's concept of 'Khudi' are implied but not explicitly defined in the text.",
+      "The historical context is based on the publication date of the collection, not the specific date of composition for this poem."
+    ]
+  }
+}

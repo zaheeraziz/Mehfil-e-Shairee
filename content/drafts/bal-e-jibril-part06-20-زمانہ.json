@@ -1,0 +1,338 @@
+{
+  "schemaVersion": 1,
+  "id": "bal-e-jibril-part06-20-زمانہ",
+  "status": "draft",
+  "generatedAt": "2026-08-26T13:24:06.210Z",
+  "generator": {
+    "provider": "google-gemini-ai-studio",
+    "model": "gemini-3.1-flash-lite"
+  },
+  "usage": {
+    "source": "generateContent.usageMetadata",
+    "inputTokens": 1027,
+    "cachedInputTokens": 0,
+    "outputTokens": 2451,
+    "thinkingTokens": 0,
+    "totalTokens": 3478
+  },
+  "cost": {
+    "currency": "USD",
+    "tier": "paid-standard",
+    "inputUsd": 0.00025675,
+    "uncachedInputUsd": 0.00025675,
+    "cachedInputUsd": 0,
+    "outputUsd": 0.0036765,
+    "totalUsd": 0.00393325,
+    "rates": {
+      "inputPerMillionTokens": 0.25,
+      "cachedInputPerMillionTokens": 0.025,
+      "outputPerMillionTokens": 1.5,
+      "outputIncludesThinking": true
+    },
+    "pricingCheckedOn": "2026-06-25",
+    "pricingSourceUrl": "https://ai.google.dev/gemini-api/docs/pricing"
+  },
+  "source": {
+    "id": "bal-e-jibril-part06-20-زمانہ",
+    "title": "زمانہ",
+    "sourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part06/20.htm",
+    "legacySourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part06/20.htm",
+    "sequence": 138,
+    "section": {
+      "key": "part06",
+      "kind": "poem",
+      "collection": "بالِ جبریل · منظومات"
+    },
+    "collection": "بالِ جبریل · منظومات",
+    "sourceChecked": true,
+    "importStatus": "reviewed_against_iqbal_academy_html",
+    "reviewNotes": [
+      "Promoted from full-book Academy import for batch generation.",
+      "Generated explanation, translation, context, and word meanings still require editorial review before public use.",
+      "Odd number of imported lines (19); last line requires review.",
+      "Importer repair: Split the joined opening couplet and restored the official final line."
+    ],
+    "verses": [
+      {
+        "lines": [
+          "جو تھا نہیں ہے، جو ہے نہ ہو گا، یہی ہے اک حرف محرمانہ",
+          "قریب تر ہے نمود جس کی، اسی کا مشتاق ہے زمانہ"
+        ]
+      },
+      {
+        "lines": [
+          "مری صراحی سے قطرہ قطرہ نئے حوادث ٹپک رہے ہیں",
+          "میں اپنی تسبیح روز و شب کا شمار کرتا ہوں دانہ دانہ"
+        ]
+      },
+      {
+        "lines": [
+          "ہر ایک سے آشنا ہوں، لیکن جدا جدا رسم و راہ میری",
+          "کسی کا راکب، کسی کا مرکب، کسی کو عبرت کا تازیانہ"
+        ]
+      },
+      {
+        "lines": [
+          "نہ تھا اگر تو شریک محفل، قصور میرا ہے یا کہ تیرا",
+          "مرا طریقہ نہیں کہ رکھ لوں کسی کی خاطر مےء شبانہ"
+        ]
+      },
+      {
+        "lines": [
+          "مرے خم و پیچ کو نجومی کی آنکھ پہچانتی نہیں ہے",
+          "ہدف سے بیگانہ تیرا اس کا، نظر نہیں جس کی عارفانہ"
+        ]
+      },
+      {
+        "lines": [
+          "شفق نہیں مغربی افق پر یہ جوئے خوں ہے، یہ جوئے خوں ہے!",
+          "طلوع فردا کا منتظر رہ کہ دوش و امروز ہے فسانہ"
+        ]
+      },
+      {
+        "lines": [
+          "وہ فکر گستاخ جس نے عریاں کیا ہے فطرت کی طاقتوں کو",
+          "اس کی بیتاب بجلیوں سے خطر میں ہے اس کا آشیانہ"
+        ]
+      },
+      {
+        "lines": [
+          "ہوائیں ان کی، فضائیں ان کی، سمندر ان کے، جہاز ان کے",
+          "گرہ بھنور کی کھلے تو کیونکر، بھنور ہے تقدیر کا بہانہ"
+        ]
+      },
+      {
+        "lines": [
+          "جہان نو ہو رہا ہے پیدا، وہ عالم پیر مر رہا ہے",
+          "جسے فرنگی مقامروں نے بنا دیا ہے قمار خانہ"
+        ]
+      },
+      {
+        "lines": [
+          "ہوا ہے گو تند و تیز لیکن چراغ اپنا جلا رہا ہے",
+          "وہ مرد درویش جس کو حق نے دیے ہیں انداز خسروانہ"
+        ]
+      }
+    ],
+    "verification": {
+      "source": "Iqbal Academy Pakistan Unicode HTML",
+      "checkedOn": "2026-08-26",
+      "note": "Promoted from the full-book Academy import for batch generation."
+    }
+  },
+  "annotations": {
+    "verseAnnotations": [
+      {
+        "verseIndex": 0,
+        "explanationUrdu": "اس شعر میں شاعر وقت کی حقیقت اور اس کے بدلتے ہوئے مزاج کی طرف اشارہ کر رہا ہے۔ یہ خیال پیش کیا گیا ہے کہ جو گزر گیا وہ نہیں ہے، اور جو آنے والا ہے وہ بھی بدل جائے گا، یہی وقت کا ایک راز ہے۔",
+        "englishTranslation": "What was is not, what is will not be, this is the one intimate secret; that which is near to appearing, for that the world yearns.",
+        "difficultWords": [
+          {
+            "term": "حرف محرمانہ",
+            "meaningUrdu": "راز کی بات"
+          },
+          {
+            "term": "نمود",
+            "meaningUrdu": "ظاہر ہونا"
+          },
+          {
+            "term": "مشتاق",
+            "meaningUrdu": "خواہشمند"
+          }
+        ]
+      },
+      {
+        "verseIndex": 1,
+        "explanationUrdu": "شاعر خود کو وقت کے بہاؤ کا مشاہدہ کرنے والا قرار دیتا ہے۔ وہ نئے واقعات کو اپنی صراحی سے ٹپکتے ہوئے قطروں سے تشبیہ دیتا ہے اور وقت کے گزرنے کو تسبیح کے دانوں کی طرح گنتا ہے۔",
+        "englishTranslation": "From my flagon, drop by drop, new events are dripping; I am counting the beads of my rosary of day and night one by one.",
+        "difficultWords": [
+          {
+            "term": "صراحی",
+            "meaningUrdu": "شراب کا برتن"
+          },
+          {
+            "term": "حوادث",
+            "meaningUrdu": "واقعات"
+          },
+          {
+            "term": "تسبیح",
+            "meaningUrdu": "دانے گننے کی مالا"
+          }
+        ]
+      },
+      {
+        "verseIndex": 2,
+        "explanationUrdu": "یہاں شاعر اپنی منفرد حیثیت بیان کر رہا ہے۔ وہ دنیا کے ہر پہلو سے واقف ہے لیکن اس کا اندازِ زندگی سب سے الگ ہے۔ وہ کبھی سوار ہے، کبھی سواری، اور کبھی عبرت کا نشان۔",
+        "englishTranslation": "I am familiar with everyone, yet my customs and ways are distinct; I am someone's rider, someone's mount, and for someone, a whip of warning.",
+        "difficultWords": [
+          {
+            "term": "آشنا",
+            "meaningUrdu": "واقف"
+          },
+          {
+            "term": "راکب",
+            "meaningUrdu": "سوار"
+          },
+          {
+            "term": "مرکب",
+            "meaningUrdu": "سواری"
+          },
+          {
+            "term": "تازیانہ",
+            "meaningUrdu": "کوڑا"
+          }
+        ]
+      },
+      {
+        "verseIndex": 3,
+        "explanationUrdu": "شاعر اپنی خودداری کا اظہار کر رہا ہے۔ وہ کہتا ہے کہ اگر کوئی محفل میں شریک نہیں ہوا تو یہ اس کی اپنی کوتاہی ہو سکتی ہے، کیونکہ وہ کسی کی خاطر اپنی رات کی شراب (علم و عرفان) کو محفوظ نہیں رکھتا۔",
+        "englishTranslation": "If you were not a participant in the gathering, is the fault mine or yours? It is not my way to keep the night's wine for someone's sake.",
+        "difficultWords": [
+          {
+            "term": "شریک محفل",
+            "meaningUrdu": "محفل میں شامل"
+          },
+          {
+            "term": "مےء شبانہ",
+            "meaningUrdu": "رات کی شراب"
+          }
+        ]
+      },
+      {
+        "verseIndex": 4,
+        "explanationUrdu": "شاعر کہتا ہے کہ اس کی زندگی کے پیچیدہ حالات کو عام نظر نہیں سمجھ سکتی۔ جس کی بصیرت عارفانہ نہیں ہے، وہ اس کے مقصد کو نہیں پہچان سکتا۔",
+        "englishTranslation": "The astrologer's eye does not recognize my twists and turns; the one whose vision is not enlightened is a stranger to my target.",
+        "difficultWords": [
+          {
+            "term": "خم و پیچ",
+            "meaningUrdu": "بل اور ٹیڑھ"
+          },
+          {
+            "term": "نجومی",
+            "meaningUrdu": "ستارہ شناس"
+          },
+          {
+            "term": "عارفانہ",
+            "meaningUrdu": "بصیرت والی"
+          }
+        ]
+      },
+      {
+        "verseIndex": 5,
+        "explanationUrdu": "مغرب کے افق پر نظر آنے والی سرخی کو شاعر خون کی ندی قرار دیتا ہے۔ وہ کہتا ہے کہ ماضی اور حال اب قصہ پارینہ بن چکے ہیں، اب مستقبل کے طلوع ہونے کا انتظار کرنا چاہیے۔",
+        "englishTranslation": "It is not twilight on the western horizon, it is a river of blood, it is a river of blood! Wait for the dawn of tomorrow, for yesterday and today are but a fable.",
+        "difficultWords": [
+          {
+            "term": "شفق",
+            "meaningUrdu": "سورج ڈوبنے کے بعد کی سرخی"
+          },
+          {
+            "term": "جُوئے خوں",
+            "meaningUrdu": "خون کی ندی"
+          },
+          {
+            "term": "دوش",
+            "meaningUrdu": "گزرا ہوا کل"
+          }
+        ]
+      },
+      {
+        "verseIndex": 6,
+        "explanationUrdu": "اس شعر میں جدید سائنسی فکر اور اس کے نتائج پر تبصرہ ہے۔ جس فکر نے فطرت کی طاقتوں کو بے نقاب کیا ہے، وہی اب اپنی بے تاب ایجادات کی وجہ سے خود خطرے میں ہے۔",
+        "englishTranslation": "That audacious thought which has exposed the forces of nature, because of its restless lightnings, its own nest is in danger.",
+        "difficultWords": [
+          {
+            "term": "فکر گستاخ",
+            "meaningUrdu": "بے باک سوچ"
+          },
+          {
+            "term": "عریاں",
+            "meaningUrdu": "ننگا یا ظاہر"
+          },
+          {
+            "term": "آشیانہ",
+            "meaningUrdu": "گھر"
+          }
+        ]
+      },
+      {
+        "verseIndex": 7,
+        "explanationUrdu": "شاعر استعماری طاقتوں کے غلبے کا ذکر کر رہا ہے۔ وہ کہتا ہے کہ دنیا کے وسائل پر ان کا قبضہ ہے، لیکن تقدیر کے بھنور سے نکلنا ان کے بس میں نہیں ہے۔",
+        "englishTranslation": "The winds are theirs, the atmospheres theirs, the oceans theirs, the ships theirs; how can the knot of the whirlpool be untied? The whirlpool is but an excuse for destiny.",
+        "difficultWords": [
+          {
+            "term": "گرہ",
+            "meaningUrdu": "گانٹھ"
+          },
+          {
+            "term": "بھنور",
+            "meaningUrdu": "پانی کا چکر"
+          },
+          {
+            "term": "بہانہ",
+            "meaningUrdu": "وجہ"
+          }
+        ]
+      },
+      {
+        "verseIndex": 8,
+        "explanationUrdu": "یہاں پرانی دنیا کے زوال اور نئی دنیا کے جنم لینے کا تذکرہ ہے۔ پرانی دنیا کو فرنگیوں نے جوئے خانے میں بدل دیا ہے، جس کی وجہ سے وہ تباہ ہو رہی ہے۔",
+        "englishTranslation": "A new world is being born, that old world is dying, which the Western gamblers have turned into a gambling den.",
+        "difficultWords": [
+          {
+            "term": "جہان نو",
+            "meaningUrdu": "نئی دنیا"
+          },
+          {
+            "term": "فرنگی",
+            "meaningUrdu": "مغربی لوگ"
+          },
+          {
+            "term": "قمار خانہ",
+            "meaningUrdu": "جوا خانہ"
+          }
+        ]
+      },
+      {
+        "verseIndex": 9,
+        "explanationUrdu": "آخری شعر میں ایک درویش صفت انسان کی ہمت کا ذکر ہے۔ حالات کتنے ہی سخت کیوں نہ ہوں، وہ حق کی روشنی کو بجھنے نہیں دیتا اور شاہانہ انداز میں زندگی گزارتا ہے۔",
+        "englishTranslation": "Though the wind is fierce and sharp, he is lighting his lamp; that man of dervish nature whom God has given kingly ways.",
+        "difficultWords": [
+          {
+            "term": "تند و تیز",
+            "meaningUrdu": "سخت اور تیز"
+          },
+          {
+            "term": "مرد درویش",
+            "meaningUrdu": "خدا رسیدہ انسان"
+          },
+          {
+            "term": "خسروانہ",
+            "meaningUrdu": "بادشاہوں جیسا"
+          }
+        ]
+      }
+    ],
+    "reflectionQuestion": "How does the poet contrast the 'audacious thought' of the modern world with the 'dervish's lamp' in the final verses?",
+    "takeaway": "The poem reflects on the transient nature of time, the decline of colonial powers, and the resilience of the individual who maintains spiritual integrity amidst global upheaval.",
+    "themes": [
+      "Time and Transience",
+      "Critique of Modernity",
+      "Spiritual Resilience",
+      "Destiny and Human Agency"
+    ],
+    "historicalContext": {
+      "period": "Unknown",
+      "place": "Unknown",
+      "summaryUrdu": "یہ نظم بالِ جبریل کے مجموعے میں شامل ہے۔ اس کے لکھنے کے وقت اور مقام کے بارے میں کوئی حتمی معلومات دستیاب نہیں ہیں۔",
+      "summaryEnglish": "This poem is included in the collection Bal-e-Jibril. No specific information regarding the time or place of its composition is available.",
+      "confidence": "unknown",
+      "sourceNote": "The source metadata provides the collection context (Bal-e-Jibril) but does not specify a date or location for this individual poem."
+    },
+    "editorialWarnings": [
+      "The interpretation of 'Western gamblers' and 'river of blood' is contextual and may vary based on the reader's historical perspective.",
+      "The final verse's reference to a 'dervish' is metaphorical and should not be confused with a specific historical figure without further evidence.",
+      "The poem contains 19 lines, which is an unusual structure for a ghazal-style poem; the final line has been treated as a standalone verse."
+    ]
+  }
+}

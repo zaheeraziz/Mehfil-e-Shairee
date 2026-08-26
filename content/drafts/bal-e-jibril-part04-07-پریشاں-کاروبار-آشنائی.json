@@ -1,0 +1,131 @@
+{
+  "schemaVersion": 1,
+  "id": "bal-e-jibril-part04-07-پریشاں-کاروبار-آشنائی",
+  "status": "draft",
+  "generatedAt": "2026-08-26T12:55:02.670Z",
+  "generator": {
+    "provider": "google-gemini-ai-studio",
+    "model": "gemini-3.1-flash-lite"
+  },
+  "usage": {
+    "source": "generateContent.usageMetadata",
+    "inputTokens": 687,
+    "cachedInputTokens": 0,
+    "outputTokens": 713,
+    "thinkingTokens": 0,
+    "totalTokens": 1400
+  },
+  "cost": {
+    "currency": "USD",
+    "tier": "paid-standard",
+    "inputUsd": 0.00017175,
+    "uncachedInputUsd": 0.00017175,
+    "cachedInputUsd": 0,
+    "outputUsd": 0.0010695,
+    "totalUsd": 0.00124125,
+    "rates": {
+      "inputPerMillionTokens": 0.25,
+      "cachedInputPerMillionTokens": 0.025,
+      "outputPerMillionTokens": 1.5,
+      "outputIncludesThinking": true
+    },
+    "pricingCheckedOn": "2026-06-25",
+    "pricingSourceUrl": "https://ai.google.dev/gemini-api/docs/pricing"
+  },
+  "source": {
+    "id": "bal-e-jibril-part04-07-پریشاں-کاروبار-آشنائی",
+    "title": "پریشاں کاروبار آشنائی",
+    "sourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part04/07.htm",
+    "legacySourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part04/07.htm",
+    "sequence": 83,
+    "section": {
+      "key": "part04",
+      "kind": "rubai",
+      "collection": "بالِ جبریل · رباعیات"
+    },
+    "collection": "بالِ جبریل · رباعیات",
+    "sourceChecked": true,
+    "importStatus": "reviewed_against_iqbal_academy_html",
+    "reviewNotes": [
+      "Promoted from full-book Academy import for batch generation.",
+      "Generated explanation, translation, context, and word meanings still require editorial review before public use."
+    ],
+    "verses": [
+      {
+        "lines": [
+          "پ ریشاں کاروبار آشنائی",
+          "پریشاں تر مری رنگیں نوائی!"
+        ]
+      },
+      {
+        "lines": [
+          "کبھی میں ڈھونڈتا ہوں لذت وصل",
+          "خوش آتا ہے کبھی سوز جدائی!"
+        ]
+      }
+    ],
+    "verification": {
+      "source": "Iqbal Academy Pakistan Unicode HTML",
+      "checkedOn": "2026-08-26",
+      "note": "Promoted from the full-book Academy import for batch generation."
+    }
+  },
+  "annotations": {
+    "verseAnnotations": [
+      {
+        "verseIndex": 0,
+        "explanationUrdu": "اس شعر میں شاعر دوستی اور تعلقات کے معاملات کی الجھن کا ذکر کر رہے ہیں۔ ایسا لگتا ہے کہ شاعر کے اپنے جذبات اور ان کا اظہار (رنگیں نوائی) ان تعلقات سے بھی زیادہ پیچیدہ اور منتشر ہیں۔",
+        "englishTranslation": "The affairs of acquaintance are scattered, and even more scattered is my colorful expression.",
+        "difficultWords": [
+          {
+            "term": "پریشاں",
+            "meaningUrdu": "بکھرا ہوا، الجھا ہوا"
+          },
+          {
+            "term": "کاروبار آشنائی",
+            "meaningUrdu": "دوستی کے معاملات"
+          },
+          {
+            "term": "رنگیں نوائی",
+            "meaningUrdu": "خوبصورت اندازِ بیان"
+          }
+        ]
+      },
+      {
+        "verseIndex": 1,
+        "explanationUrdu": "یہاں شاعر انسانی فطرت کی تضاد پسندی کی طرف اشارہ کر رہے ہیں۔ کبھی انسان وصل کی خوشی چاہتا ہے اور کبھی جدائی کے درد میں ایک الگ طرح کا سکون محسوس کرتا ہے۔",
+        "englishTranslation": "Sometimes I seek the pleasure of union, and sometimes the burning of separation feels pleasant.",
+        "difficultWords": [
+          {
+            "term": "لذتِ وصل",
+            "meaningUrdu": "ملاپ کا مزہ"
+          },
+          {
+            "term": "سوزِ جدائی",
+            "meaningUrdu": "بچھڑنے کا درد"
+          }
+        ]
+      }
+    ],
+    "reflectionQuestion": "How does the poet's oscillation between the desire for union and the appreciation of separation reflect the complexity of human emotional experience?",
+    "takeaway": "The poem highlights the inherent instability and contradictory nature of human relationships and personal expression.",
+    "themes": [
+      "Human emotions",
+      "Duality of experience",
+      "Complexity of relationships"
+    ],
+    "historicalContext": {
+      "period": "Bal-e-Jibril (1935)",
+      "place": "Unknown",
+      "summaryUrdu": "یہ رباعی علامہ اقبال کی کتاب 'بالِ جبریل' کے چوتھے حصے میں شامل ہے۔ اس مجموعے کی اشاعت 1935 میں ہوئی۔",
+      "summaryEnglish": "This rubai is part of the fourth section of Allama Iqbal's collection 'Bal-e-Jibril', which was published in 1935.",
+      "confidence": "likely",
+      "sourceNote": "The collection context is verified via Iqbal Academy Pakistan, but specific poem-level writing date and location are not provided in the source."
+    },
+    "editorialWarnings": [
+      "The interpretation of 'rangin nawai' as poetic expression is a common literary reading but remains subjective.",
+      "The philosophical link between union and separation is an interpretive framework and not explicitly stated as a universal truth by the author.",
+      "No specific historical event is linked to this rubai in the provided metadata."
+    ]
+  }
+}

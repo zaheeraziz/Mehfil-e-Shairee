@@ -1,0 +1,134 @@
+{
+  "schemaVersion": 1,
+  "id": "bal-e-jibril-part04-24-خرد-سے-راہرو-روشن-بصر-ہے",
+  "status": "draft",
+  "generatedAt": "2026-08-26T13:04:41.645Z",
+  "generator": {
+    "provider": "google-gemini-ai-studio",
+    "model": "gemini-3.1-flash-lite"
+  },
+  "usage": {
+    "source": "generateContent.usageMetadata",
+    "inputTokens": 693,
+    "cachedInputTokens": 0,
+    "outputTokens": 724,
+    "thinkingTokens": 0,
+    "totalTokens": 1417
+  },
+  "cost": {
+    "currency": "USD",
+    "tier": "paid-standard",
+    "inputUsd": 0.00017325,
+    "uncachedInputUsd": 0.00017325,
+    "cachedInputUsd": 0,
+    "outputUsd": 0.0010860000000000002,
+    "totalUsd": 0.0012592500000000002,
+    "rates": {
+      "inputPerMillionTokens": 0.25,
+      "cachedInputPerMillionTokens": 0.025,
+      "outputPerMillionTokens": 1.5,
+      "outputIncludesThinking": true
+    },
+    "pricingCheckedOn": "2026-06-25",
+    "pricingSourceUrl": "https://ai.google.dev/gemini-api/docs/pricing"
+  },
+  "source": {
+    "id": "bal-e-jibril-part04-24-خرد-سے-راہرو-روشن-بصر-ہے",
+    "title": "خرد سے راہرو روشن بصر ہے",
+    "sourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part04/24.htm",
+    "legacySourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part04/24.htm",
+    "sequence": 100,
+    "section": {
+      "key": "part04",
+      "kind": "rubai",
+      "collection": "بالِ جبریل · رباعیات"
+    },
+    "collection": "بالِ جبریل · رباعیات",
+    "sourceChecked": true,
+    "importStatus": "reviewed_against_iqbal_academy_html",
+    "reviewNotes": [
+      "Promoted from full-book Academy import for batch generation.",
+      "Generated explanation, translation, context, and word meanings still require editorial review before public use."
+    ],
+    "verses": [
+      {
+        "lines": [
+          "خرد سے راہرو روشن بصر ہے",
+          "خرد کیا ہے، چراغ رہ گزر ہے"
+        ]
+      },
+      {
+        "lines": [
+          "درون خانہ ہنگامے ہیں کیا کیا",
+          "چراغ رہ گزر کو کیا خبر ہے!"
+        ]
+      }
+    ],
+    "verification": {
+      "source": "Iqbal Academy Pakistan Unicode HTML",
+      "checkedOn": "2026-08-26",
+      "note": "Promoted from the full-book Academy import for batch generation."
+    }
+  },
+  "annotations": {
+    "verseAnnotations": [
+      {
+        "verseIndex": 0,
+        "explanationUrdu": "اس شعر میں عقل کی اہمیت کو بیان کیا گیا ہے۔ شاعر کا کہنا ہے کہ عقل انسان کو بصیرت عطا کرتی ہے اور راستے کو روشن کرتی ہے، جس سے مسافر اپنی منزل کو بہتر طور پر دیکھ سکتا ہے۔",
+        "englishTranslation": "Through intellect, the traveler is clear-sighted; what is intellect? It is a lamp for the path.",
+        "difficultWords": [
+          {
+            "term": "خرد",
+            "meaningUrdu": "عقل"
+          },
+          {
+            "term": "راہرو",
+            "meaningUrdu": "مسافر"
+          },
+          {
+            "term": "روشن بصر",
+            "meaningUrdu": "بصیرت رکھنے والا"
+          },
+          {
+            "term": "رہ گزر",
+            "meaningUrdu": "راستہ"
+          }
+        ]
+      },
+      {
+        "verseIndex": 1,
+        "explanationUrdu": "یہاں عقل کی حدود کی طرف اشارہ کیا گیا ہے۔ شاعر کہتا ہے کہ عقل صرف باہر کے راستے کو روشن کر سکتی ہے، لیکن انسان کے اندرونی جذبات اور کیفیات کی خبر اسے نہیں ہوتی۔",
+        "englishTranslation": "What tumults there are inside the house; what does the lamp of the path know of them!",
+        "difficultWords": [
+          {
+            "term": "درون خانہ",
+            "meaningUrdu": "گھر کے اندر"
+          },
+          {
+            "term": "ہنگامے",
+            "meaningUrdu": "شور و غل یا کیفیات"
+          }
+        ]
+      }
+    ],
+    "reflectionQuestion": "How does the poet distinguish between the function of intellect in navigating the external world versus understanding the internal human experience?",
+    "takeaway": "The poem suggests that while intellect is a vital tool for external guidance, it remains limited in its ability to perceive the complexities of the human heart and inner self.",
+    "themes": [
+      "Intellect",
+      "Human Limitations",
+      "Inner vs Outer Reality"
+    ],
+    "historicalContext": {
+      "period": "Bal-e-Jibril (1935)",
+      "place": "Unknown",
+      "summaryUrdu": "یہ رباعی علامہ اقبال کی کتاب 'بالِ جبریل' کے چوتھے حصے میں شامل ہے۔ یہ مجموعہ 1935 میں شائع ہوا۔",
+      "summaryEnglish": "This rubai is included in the fourth section of Allama Iqbal's collection 'Bal-e-Jibril', which was published in 1935.",
+      "confidence": "likely",
+      "sourceNote": "The collection date is verified, but the specific date and place of composition for this individual rubai are not explicitly stated in the source."
+    },
+    "editorialWarnings": [
+      "The interpretation of 'inner house' as the human heart is a common literary reading but remains an interpretation rather than a literal translation.",
+      "The distinction between intellect and intuition is implied but not explicitly defined in the text."
+    ]
+  }
+}

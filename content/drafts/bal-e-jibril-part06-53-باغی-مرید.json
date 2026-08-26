@@ -1,0 +1,185 @@
+{
+  "schemaVersion": 1,
+  "id": "bal-e-jibril-part06-53-باغی-مرید",
+  "status": "draft",
+  "generatedAt": "2026-08-26T13:42:25.784Z",
+  "generator": {
+    "provider": "google-gemini-ai-studio",
+    "model": "gemini-3.1-flash-lite"
+  },
+  "usage": {
+    "source": "generateContent.usageMetadata",
+    "inputTokens": 785,
+    "cachedInputTokens": 0,
+    "outputTokens": 1078,
+    "thinkingTokens": 0,
+    "totalTokens": 1863
+  },
+  "cost": {
+    "currency": "USD",
+    "tier": "paid-standard",
+    "inputUsd": 0.00019625,
+    "uncachedInputUsd": 0.00019625,
+    "cachedInputUsd": 0,
+    "outputUsd": 0.001617,
+    "totalUsd": 0.00181325,
+    "rates": {
+      "inputPerMillionTokens": 0.25,
+      "cachedInputPerMillionTokens": 0.025,
+      "outputPerMillionTokens": 1.5,
+      "outputIncludesThinking": true
+    },
+    "pricingCheckedOn": "2026-06-25",
+    "pricingSourceUrl": "https://ai.google.dev/gemini-api/docs/pricing"
+  },
+  "source": {
+    "id": "bal-e-jibril-part06-53-باغی-مرید",
+    "title": "باغی مرید",
+    "sourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part06/53.htm",
+    "legacySourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part06/53.htm",
+    "sequence": 171,
+    "section": {
+      "key": "part06",
+      "kind": "poem",
+      "collection": "بالِ جبریل · منظومات"
+    },
+    "collection": "بالِ جبریل · منظومات",
+    "sourceChecked": true,
+    "importStatus": "reviewed_against_iqbal_academy_html",
+    "reviewNotes": [
+      "Promoted from full-book Academy import for batch generation.",
+      "Generated explanation, translation, context, and word meanings still require editorial review before public use."
+    ],
+    "verses": [
+      {
+        "lines": [
+          "ہم کو تو میسر نہیں مٹی کا دیا بھی",
+          "گھر پیر کا بجلی کے چراغوں سے ہے روشن"
+        ]
+      },
+      {
+        "lines": [
+          "شہری ہو، دہاتی ہو، مسلمان ہے سادہ",
+          "مانند بتاں پجتے ہیں کعبے کے برہمن"
+        ]
+      },
+      {
+        "lines": [
+          "نذرانہ نہیں، سود ہے پیران حرم کا",
+          "ہر خرقہء سالوس کے اندر ہے مہاجن"
+        ]
+      },
+      {
+        "lines": [
+          "میراث میں آئی ہے انھیں مسند ارشاد",
+          "زاغوں کے تصرف میں عقابوں کے نشیمن!"
+        ]
+      }
+    ],
+    "verification": {
+      "source": "Iqbal Academy Pakistan Unicode HTML",
+      "checkedOn": "2026-08-26",
+      "note": "Promoted from the full-book Academy import for batch generation."
+    }
+  },
+  "annotations": {
+    "verseAnnotations": [
+      {
+        "verseIndex": 0,
+        "explanationUrdu": "اس شعر میں شاعر پیر اور مرید کے معاشی فرق کی طرف اشارہ کر رہے ہیں۔ مرید غریب ہے جبکہ پیر کی رہائش گاہ پر جدید روشنی کا انتظام ہے۔",
+        "englishTranslation": "We do not even have an earthen lamp available, while the Pir's house is illuminated with electric lights.",
+        "difficultWords": [
+          {
+            "term": "میسر",
+            "meaningUrdu": "حاصل"
+          },
+          {
+            "term": "مٹی کا دیا",
+            "meaningUrdu": "مٹی کا چراغ"
+          }
+        ]
+      },
+      {
+        "verseIndex": 1,
+        "explanationUrdu": "یہاں شاعر سادہ لوح مسلمانوں کی بات کر رہے ہیں جو مذہبی پیشواؤں کی اندھی تقلید کرتے ہیں، جیسے بت پرست بتوں کی پوجا کرتے ہیں۔",
+        "englishTranslation": "Whether a city-dweller or a villager, the Muslim is simple-minded; the Brahmins of the Kaaba are worshipped like idols.",
+        "difficultWords": [
+          {
+            "term": "دہاتی",
+            "meaningUrdu": "گاؤں کا رہنے والا"
+          },
+          {
+            "term": "بتاں",
+            "meaningUrdu": "بتوں"
+          },
+          {
+            "term": "برہمن",
+            "meaningUrdu": "ہندو مذہبی پیشوا"
+          }
+        ]
+      },
+      {
+        "verseIndex": 2,
+        "explanationUrdu": "شاعر کا کہنا ہے کہ مذہبی پیشواؤں کا نذرانہ وصول کرنا دراصل تجارت کی طرح ہے، جہاں روحانیت کی جگہ دنیاوی مفاد نے لے لی ہے۔",
+        "englishTranslation": "It is not a gift, but interest that the Pirs of the sanctuary take; inside every robe of hypocrisy is a moneylender.",
+        "difficultWords": [
+          {
+            "term": "نذرانہ",
+            "meaningUrdu": "تحفہ یا چندہ"
+          },
+          {
+            "term": "خرقہء سالوس",
+            "meaningUrdu": "ریاکاری کا لباس"
+          },
+          {
+            "term": "مہاجن",
+            "meaningUrdu": "سود خور"
+          }
+        ]
+      },
+      {
+        "verseIndex": 3,
+        "explanationUrdu": "یہاں شاعر اس بات پر افسوس کا اظہار کر رہے ہیں کہ روحانی قیادت نااہل لوگوں کے ہاتھ میں آ گئی ہے، جو اصل حقداروں کی جگہ قابض ہیں۔",
+        "englishTranslation": "The seat of guidance has come to them as an inheritance; the nests of eagles are in the possession of crows!",
+        "difficultWords": [
+          {
+            "term": "میراث",
+            "meaningUrdu": "ورثہ"
+          },
+          {
+            "term": "مسند ارشاد",
+            "meaningUrdu": "ہدایت دینے کی جگہ"
+          },
+          {
+            "term": "زاغوں",
+            "meaningUrdu": "کووں"
+          },
+          {
+            "term": "عقابوں",
+            "meaningUrdu": "شاہینوں"
+          }
+        ]
+      }
+    ],
+    "reflectionQuestion": "How does the poet contrast the material wealth of the religious leaders with the spiritual simplicity of their followers?",
+    "takeaway": "The poem critiques the commercialization of religion and the corruption of spiritual leadership, suggesting that true guidance has been replaced by hypocrisy and greed.",
+    "themes": [
+      "Social critique",
+      "Religious hypocrisy",
+      "Spiritual decline",
+      "Class disparity"
+    ],
+    "historicalContext": {
+      "period": "1935 (Publication of Bal-e-Jibril)",
+      "place": "Unknown",
+      "summaryUrdu": "یہ نظم علامہ اقبال کے مجموعہ کلام 'بالِ جبریل' کا حصہ ہے جو 1935 میں شائع ہوا۔",
+      "summaryEnglish": "This poem is part of Allama Iqbal's collection 'Bal-e-Jibril', published in 1935.",
+      "confidence": "likely",
+      "sourceNote": "Context is derived from the collection-level publication data of Bal-e-Jibril."
+    },
+    "editorialWarnings": [
+      "The interpretation of 'Brahmins of the Kaaba' is metaphorical and requires careful reading within the context of Iqbal's critique of religious orthodoxy.",
+      "The poem-specific writing date and location are not explicitly provided in the source metadata."
+    ]
+  }
+}

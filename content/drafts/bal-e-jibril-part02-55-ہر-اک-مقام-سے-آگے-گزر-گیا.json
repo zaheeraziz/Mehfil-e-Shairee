@@ -1,0 +1,200 @@
+{
+  "schemaVersion": 1,
+  "id": "bal-e-jibril-part02-55-ہر-اک-مقام-سے-آگے-گزر-گیا",
+  "status": "draft",
+  "generatedAt": "2026-08-26T12:52:49.833Z",
+  "generator": {
+    "provider": "google-gemini-ai-studio",
+    "model": "gemini-3.1-flash-lite"
+  },
+  "usage": {
+    "source": "generateContent.usageMetadata",
+    "inputTokens": 805,
+    "cachedInputTokens": 0,
+    "outputTokens": 1240,
+    "thinkingTokens": 0,
+    "totalTokens": 2045
+  },
+  "cost": {
+    "currency": "USD",
+    "tier": "paid-standard",
+    "inputUsd": 0.00020125,
+    "uncachedInputUsd": 0.00020125,
+    "cachedInputUsd": 0,
+    "outputUsd": 0.00186,
+    "totalUsd": 0.00206125,
+    "rates": {
+      "inputPerMillionTokens": 0.25,
+      "cachedInputPerMillionTokens": 0.025,
+      "outputPerMillionTokens": 1.5,
+      "outputIncludesThinking": true
+    },
+    "pricingCheckedOn": "2026-06-25",
+    "pricingSourceUrl": "https://ai.google.dev/gemini-api/docs/pricing"
+  },
+  "source": {
+    "id": "bal-e-jibril-part02-55-ہر-اک-مقام-سے-آگے-گزر-گیا",
+    "title": "ہر اک مقام سے آگے گزر گیا مہ نو",
+    "sourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part02/55.htm",
+    "legacySourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part02/55.htm",
+    "sequence": 71,
+    "section": {
+      "key": "part02",
+      "kind": "ghazal",
+      "collection": "بالِ جبریل · حصہ دوم"
+    },
+    "collection": "بالِ جبریل · حصہ دوم",
+    "sourceChecked": true,
+    "importStatus": "reviewed_against_iqbal_academy_html",
+    "reviewNotes": [
+      "Promoted from full-book Academy import for batch generation.",
+      "Generated explanation, translation, context, and word meanings still require editorial review before public use.",
+      "Importer repair: Replaced the Academy HTML encoding artifact ہuوا with ہوا."
+    ],
+    "verses": [
+      {
+        "lines": [
+          "ہر اک مقام سے آگے گزر گیا مہ نو",
+          "کمال کس کو میسر ہوا ہے بے تگ و دو"
+        ]
+      },
+      {
+        "lines": [
+          "نفس کے زور سے وہ غنچہ وا ہوا بھی تو کیا",
+          "جسے نصیب نہیں آفتاب کا پرتو"
+        ]
+      },
+      {
+        "lines": [
+          "نگاہ پاک ہے تیری تو پاک ہے دل بھی",
+          "کہ دل کو حق نے کیا ہے نگاہ کا پیرو"
+        ]
+      },
+      {
+        "lines": [
+          "پنپ سکا نہ خیاباں میں لالہ دل سوز",
+          "کہ ساز گار نہیں یہ جہان گندم و جو"
+        ]
+      },
+      {
+        "lines": [
+          "رہے نہ ایبک و غوری کے معرکے باقی",
+          "ہمیشہ تازہ و شیریں ہے نغمہ خسرو"
+        ]
+      }
+    ],
+    "verification": {
+      "source": "Iqbal Academy Pakistan Unicode HTML",
+      "checkedOn": "2026-08-26",
+      "note": "Promoted from the full-book Academy import for batch generation."
+    }
+  },
+  "annotations": {
+    "verseAnnotations": [
+      {
+        "verseIndex": 0,
+        "explanationUrdu": "شاعر کہتا ہے کہ نیا چاند ہر منزل سے آگے بڑھ جاتا ہے، اسی طرح انسان کو بھی مسلسل جدوجہد کرنی چاہیے۔ کمال حاصل کرنے کے لیے محنت اور کوشش ناگزیر ہے۔",
+        "englishTranslation": "The new moon has passed beyond every station; to whom has perfection been granted without struggle and effort?",
+        "difficultWords": [
+          {
+            "term": "مہ نو",
+            "meaningUrdu": "نیا چاند"
+          },
+          {
+            "term": "تگ و دو",
+            "meaningUrdu": "دوڑ دھوپ، کوشش"
+          }
+        ]
+      },
+      {
+        "verseIndex": 1,
+        "explanationUrdu": "یہاں اس پھول کی بے وقعتی کی طرف اشارہ ہے جو سورج کی روشنی سے محروم رہے۔ یعنی ایسی کامیابی یا نشوونما جس میں روحانی یا الہی فیض شامل نہ ہو، بے معنی ہے۔",
+        "englishTranslation": "So what if that bud blossomed by the force of its own breath, if it is not destined to receive the sun's radiance?",
+        "difficultWords": [
+          {
+            "term": "غنچہ",
+            "meaningUrdu": "کلی"
+          },
+          {
+            "term": "وا",
+            "meaningUrdu": "کھلا ہوا"
+          },
+          {
+            "term": "پرتو",
+            "meaningUrdu": "عکس، روشنی"
+          }
+        ]
+      },
+      {
+        "verseIndex": 2,
+        "explanationUrdu": "انسان کی بصارت اور باطن کا گہرا تعلق ہے۔ اگر نظر پاکیزہ ہو تو دل بھی پاک ہو جاتا ہے، کیونکہ دل کا عمل نظر کی پیروی کرتا ہے۔",
+        "englishTranslation": "If your gaze is pure, then your heart is also pure, for God has made the heart a follower of the gaze.",
+        "difficultWords": [
+          {
+            "term": "نگاہ",
+            "meaningUrdu": "نظر"
+          },
+          {
+            "term": "پیرو",
+            "meaningUrdu": "پیروی کرنے والا"
+          }
+        ]
+      },
+      {
+        "verseIndex": 3,
+        "explanationUrdu": "شاعر دنیا کی مادی حقیقت کو بیان کر رہا ہے کہ یہ دنیا صرف مادی ضروریات (گندم و جو) تک محدود ہے، اس لیے یہاں جذباتی اور روحانی جوہر (لالہ دل سوز) پنپ نہیں پاتے۔",
+        "englishTranslation": "The heart-burning tulip could not flourish in the garden, for this world of wheat and barley is not favorable.",
+        "difficultWords": [
+          {
+            "term": "خیاباں",
+            "meaningUrdu": "گلشن، کیاری"
+          },
+          {
+            "term": "لالہ دل سوز",
+            "meaningUrdu": "جذباتی یا پرجوش پھول"
+          },
+          {
+            "term": "ساز گار",
+            "meaningUrdu": "موافق"
+          }
+        ]
+      },
+      {
+        "verseIndex": 4,
+        "explanationUrdu": "تاریخی فاتحین کے کارنامے وقت کے ساتھ مٹ جاتے ہیں، لیکن فن اور شاعری (خسرو کا نغمہ) ہمیشہ زندہ اور تازہ رہتے ہیں۔",
+        "englishTranslation": "The battles of Aibak and Ghori no longer remain, but the melody of Khusrau is always fresh and sweet.",
+        "difficultWords": [
+          {
+            "term": "معرکے",
+            "meaningUrdu": "لڑائیاں، جنگیں"
+          },
+          {
+            "term": "نغمہ",
+            "meaningUrdu": "گیت، کلام"
+          }
+        ]
+      }
+    ],
+    "reflectionQuestion": "How does the poet contrast the fleeting nature of physical conquest with the enduring power of artistic expression?",
+    "takeaway": "The poem emphasizes that true perfection requires constant effort, spiritual purity, and that artistic or spiritual legacy often outlasts material or military achievements.",
+    "themes": [
+      "Struggle and Effort",
+      "Spiritual Purity",
+      "Materialism vs. Idealism",
+      "Permanence of Art"
+    ],
+    "historicalContext": {
+      "period": "Bal-e-Jibril (1935)",
+      "place": "Unknown",
+      "summaryUrdu": "یہ نظم علامہ اقبال کی کتاب 'بالِ جبریل' کے دوسرے حصے میں شامل ہے۔ یہ مجموعہ اقبال کے پختہ فکری دور کی عکاسی کرتا ہے۔",
+      "summaryEnglish": "This poem is part of the second section of Allama Iqbal's collection 'Bal-e-Jibril', which reflects his mature philosophical period.",
+      "confidence": "likely",
+      "sourceNote": "The collection-level context is derived from the publication history of Bal-e-Jibril."
+    },
+    "editorialWarnings": [
+      "The interpretation of 'Gandum-o-Jo' as purely materialist is a common literary reading but remains an interpretation.",
+      "The historical references to Aibak and Ghori are specific to the text but their symbolic weight is subject to scholarly debate.",
+      "The poem-specific writing place is not provided in the source metadata."
+    ]
+  }
+}

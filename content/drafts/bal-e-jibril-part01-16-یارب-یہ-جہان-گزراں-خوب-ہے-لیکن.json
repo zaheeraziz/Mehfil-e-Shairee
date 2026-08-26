@@ -200,6 +200,14 @@
         "englishTranslation": "You have given nothing to the wise, yet you bestow the harvest of roses and tulips upon a few donkeys.",
         "difficultWords": [
           {
+            "term": "تو برگ گیا ہے ندہی اہل خرد را",
+            "meaningUrdu": "تو عقل مندوں کو پتی بھر سامان بھی نہیں دیتا"
+          },
+          {
+            "term": "او کشت گل و لالہ بنجشد بہ خرے چند",
+            "meaningUrdu": "اور گل و لالہ کی کھیتی چند گدھوں کو بخش دیتا ہے"
+          },
+          {
             "term": "برگ",
             "meaningUrdu": "سامان"
           },

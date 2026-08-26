@@ -45,17 +45,7 @@ export async function requestGeminiContent({ config = getGeminiConfig(), systemI
     try {
       assertGeminiConfigured(attempt);
       const target = buildRequestTarget(attempt);
-      const response = await fetch(target.endpoint, {
-        method: "POST",
-        headers: target.headers,
-        body: requestBody
-      });
-
-      const payload = await readJsonResponse(response);
-      if (!response.ok) {
-        const message = payload?.error?.message || `${attempt.providerLabel} request failed with HTTP ${response.status}`;
-        throw new Error(message);
-      }
+      const payload = await requestWithTransientRetries(attempt, target, requestBody);
 
       return {
         payload,
@@ -72,6 +62,38 @@ export async function requestGeminiContent({ config = getGeminiConfig(), systemI
   }
 
   throw firstError;
+}
+
+async function requestWithTransientRetries(attempt, target, requestBody) {
+  const retryDelaysMs = [2000, 5000, 10000];
+
+  for (let retry = 0; ; retry += 1) {
+    let response;
+    try {
+      response = await fetch(target.endpoint, {
+        method: "POST",
+        headers: target.headers,
+        body: requestBody
+      });
+    } catch (error) {
+      if (retry >= retryDelaysMs.length) throw error;
+      const delay = retryDelaysMs[retry];
+      console.warn(`${attempt.providerLabel} connection failed; retrying in ${delay / 1000}s.`);
+      await new Promise(resolve => setTimeout(resolve, delay));
+      continue;
+    }
+    const payload = await readJsonResponse(response);
+    if (response.ok) return payload;
+
+    const message = payload?.error?.message || `${attempt.providerLabel} request failed with HTTP ${response.status}`;
+    const transient = [429, 500, 502, 503, 504].includes(response.status)
+      || /high demand|temporar|try again|unavailable/i.test(message);
+    if (!transient || retry >= retryDelaysMs.length) throw new Error(message);
+
+    const delay = retryDelaysMs[retry];
+    console.warn(`${attempt.providerLabel} temporarily unavailable; retrying in ${delay / 1000}s.`);
+    await new Promise(resolve => setTimeout(resolve, delay));
+  }
 }
 
 function buildAttemptConfigs(config) {

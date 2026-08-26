@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-08-08T13:53:57.139Z",
+  "generatedAt": "2026-08-26T13:46:16.044Z",
   "source": "content/approved-readings.json",
-  "totalReadings": 67,
+  "totalReadings": 179,
   "readings": [
     {
       "sequence": 1,
@@ -605,6 +605,1014 @@
       "transliteration": "",
       "collection": "بالِ جبریل · حصہ دوم",
       "sourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part02/51.htm",
+      "status": "planned"
+    },
+    {
+      "sequence": 68,
+      "id": "bal-e-jibril-part02-52-نے-مہرہ-باقی-نے-مہرہ-بازی",
+      "title": "نے مہرہ باقی، نے مہرہ بازی",
+      "transliteration": "",
+      "collection": "بالِ جبریل · حصہ دوم",
+      "sourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part02/52.htm",
+      "status": "planned"
+    },
+    {
+      "sequence": 69,
+      "id": "bal-e-jibril-part02-53-گرم-فغاں-ہے-جرس-اٹھ-کہ-گیا",
+      "title": "گرم فغاں ہے جرس، اٹھ کہ گیا قافلہ",
+      "transliteration": "",
+      "collection": "بالِ جبریل · حصہ دوم",
+      "sourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part02/53.htm",
+      "status": "planned"
+    },
+    {
+      "sequence": 70,
+      "id": "bal-e-jibril-part02-54-مری-نوا-سے-ہوئے-زندہ-عارف-و",
+      "title": "مری نوا سے ہوئے زندہ عارف و عامی",
+      "transliteration": "",
+      "collection": "بالِ جبریل · حصہ دوم",
+      "sourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part02/54.htm",
+      "status": "planned"
+    },
+    {
+      "sequence": 71,
+      "id": "bal-e-jibril-part02-55-ہر-اک-مقام-سے-آگے-گزر-گیا",
+      "title": "ہر اک مقام سے آگے گزر گیا مہ نو",
+      "transliteration": "",
+      "collection": "بالِ جبریل · حصہ دوم",
+      "sourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part02/55.htm",
+      "status": "planned"
+    },
+    {
+      "sequence": 72,
+      "id": "bal-e-jibril-part02-56-کھو-نہ-جا-اس-سحروشام-میں-اے",
+      "title": "کھو نہ جا اس سحروشام میں اے صاحب ہوش!",
+      "transliteration": "",
+      "collection": "بالِ جبریل · حصہ دوم",
+      "sourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part02/56.htm",
+      "status": "planned"
+    },
+    {
+      "sequence": 73,
+      "id": "bal-e-jibril-part02-57-تھا-جہاں-مدرسہ-شیری-و-شاہنشاہی",
+      "title": "تھا جہاں مدرسہ شیری و شاہنشاہی",
+      "transliteration": "",
+      "collection": "بالِ جبریل · حصہ دوم",
+      "sourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part02/57.htm",
+      "status": "planned"
+    },
+    {
+      "sequence": 74,
+      "id": "bal-e-jibril-part02-58-ہے-یاد-مجھے-نکتہ-سلمان-خوش-آہنگ",
+      "title": "ہے یاد مجھے نکتہ سلمان خوش آہنگ",
+      "transliteration": "",
+      "collection": "بالِ جبریل · حصہ دوم",
+      "sourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part02/58.htm",
+      "status": "planned"
+    },
+    {
+      "sequence": 75,
+      "id": "bal-e-jibril-part02-59-فقر-کے-ہیں-معجزات-تاج-و-سریر",
+      "title": "فقر کے ہیں معجزات تاج و سریر و سپاہ",
+      "transliteration": "",
+      "collection": "بالِ جبریل · حصہ دوم",
+      "sourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part02/59.htm",
+      "status": "planned"
+    },
+    {
+      "sequence": 76,
+      "id": "bal-e-jibril-part02-60-کمال-جوش-جنوں-میں-رہا-میں-گرم",
+      "title": "کمال جوش جنوں میں رہا میں گرم طواف",
+      "transliteration": "",
+      "collection": "بالِ جبریل · حصہ دوم",
+      "sourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part02/60.htm",
+      "status": "planned"
+    },
+    {
+      "sequence": 77,
+      "id": "bal-e-jibril-part02-61-شعور-و-ہوش-و-خرد-کا-معاملہ",
+      "title": "شعور و ہوش و خرد کا معاملہ ہے عجیب",
+      "transliteration": "",
+      "collection": "بالِ جبریل · حصہ دوم",
+      "sourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part02/61.htm",
+      "status": "planned"
+    },
+    {
+      "sequence": 78,
+      "id": "bal-e-jibril-part03-01-قطعہ-انداز-بیاں-گرچہ-بہت-شوخ-نہیں",
+      "title": "قطعہ انداز بیاں گرچہ بہت شوخ نہیں ہے",
+      "transliteration": "",
+      "collection": "بالِ جبریل · قطعہ",
+      "sourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part03/01.htm",
+      "status": "planned"
+    },
+    {
+      "sequence": 79,
+      "id": "bal-e-jibril-part04-03-رہ-و-رسم-حرم-نا-محرمانہ",
+      "title": "رہ و رسم حرم نا محرمانہ",
+      "transliteration": "",
+      "collection": "بالِ جبریل · رباعیات",
+      "sourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part04/03.htm",
+      "status": "planned"
+    },
+    {
+      "sequence": 80,
+      "id": "bal-e-jibril-part04-04-ظلام-بحر-میں-کھو-کر-سنبھل-جا",
+      "title": "ظلام بحر میں کھو کر سنبھل جا",
+      "transliteration": "",
+      "collection": "بالِ جبریل · رباعیات",
+      "sourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part04/04.htm",
+      "status": "planned"
+    },
+    {
+      "sequence": 81,
+      "id": "bal-e-jibril-part04-05-مکانی-ہوں-کہ-آزاد-مکاں-ہوں",
+      "title": "مکانی ہوں کہ آزاد مکاں ہوں",
+      "transliteration": "",
+      "collection": "بالِ جبریل · رباعیات",
+      "sourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part04/05.htm",
+      "status": "planned"
+    },
+    {
+      "sequence": 82,
+      "id": "bal-e-jibril-part04-06-خودی-کی-خلوتوں-میں-گم-رہا-میں",
+      "title": "خودی کی خلوتوں میں گم رہا میں",
+      "transliteration": "",
+      "collection": "بالِ جبریل · رباعیات",
+      "sourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part04/06.htm",
+      "status": "planned"
+    },
+    {
+      "sequence": 83,
+      "id": "bal-e-jibril-part04-07-پریشاں-کاروبار-آشنائی",
+      "title": "پریشاں کاروبار آشنائی",
+      "transliteration": "",
+      "collection": "بالِ جبریل · رباعیات",
+      "sourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part04/07.htm",
+      "status": "planned"
+    },
+    {
+      "sequence": 84,
+      "id": "bal-e-jibril-part04-08-یقیں-مثل-خلیل-آتش-نشینی",
+      "title": "یقیں، مثل خلیل آتش نشینی",
+      "transliteration": "",
+      "collection": "بالِ جبریل · رباعیات",
+      "sourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part04/08.htm",
+      "status": "planned"
+    },
+    {
+      "sequence": 85,
+      "id": "bal-e-jibril-part04-09-عرب-کے-سوز-میں-ساز-عجم-ہے",
+      "title": "عرب کے سوز میں ساز عجم ہے",
+      "transliteration": "",
+      "collection": "بالِ جبریل · رباعیات",
+      "sourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part04/09.htm",
+      "status": "planned"
+    },
+    {
+      "sequence": 86,
+      "id": "bal-e-jibril-part04-10-کوئی-دیکھے-تو-میری-نے-نوازی",
+      "title": "کوئی دیکھے تو میری نے نوازی",
+      "transliteration": "",
+      "collection": "بالِ جبریل · رباعیات",
+      "sourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part04/10.htm",
+      "status": "planned"
+    },
+    {
+      "sequence": 87,
+      "id": "bal-e-jibril-part04-11-ہر-اک-ذرے-میں-ہے-شاید-مکیں",
+      "title": "ہر اک ذرے میں ہے شاید مکیں دل",
+      "transliteration": "",
+      "collection": "بالِ جبریل · رباعیات",
+      "sourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part04/11.htm",
+      "status": "planned"
+    },
+    {
+      "sequence": 88,
+      "id": "bal-e-jibril-part04-12-ترا-اندیشہ-افلاکی-نہیں-ہے",
+      "title": "ترا اندیشہ افلاکی نہیں ہے",
+      "transliteration": "",
+      "collection": "بالِ جبریل · رباعیات",
+      "sourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part04/12.htm",
+      "status": "planned"
+    },
+    {
+      "sequence": 89,
+      "id": "bal-e-jibril-part04-13-نہ-مومن-ہے-نہ-مومن-کی-امیری",
+      "title": "نہ مومن ہے نہ مومن کی امیری",
+      "transliteration": "",
+      "collection": "بالِ جبریل · رباعیات",
+      "sourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part04/13.htm",
+      "status": "planned"
+    },
+    {
+      "sequence": 90,
+      "id": "bal-e-jibril-part04-14-خودی-کی-جلوتوں-میں-مصطفائی",
+      "title": "خودی کی جلوتوں میں مصطفائی",
+      "transliteration": "",
+      "collection": "بالِ جبریل · رباعیات",
+      "sourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part04/14.htm",
+      "status": "planned"
+    },
+    {
+      "sequence": 91,
+      "id": "bal-e-jibril-part04-15-نگہ-الجھی-ہوئی-ہے-رنگ-و-بو",
+      "title": "نگہ الجھی ہوئی ہے رنگ و بو میں",
+      "transliteration": "",
+      "collection": "بالِ جبریل · رباعیات",
+      "sourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part04/15.htm",
+      "status": "planned"
+    },
+    {
+      "sequence": 92,
+      "id": "bal-e-jibril-part04-16-جمال-عشق-و-مستی-نے-نوازی",
+      "title": "جمال عشق و مستی نے نوازی",
+      "transliteration": "",
+      "collection": "بالِ جبریل · رباعیات",
+      "sourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part04/16.htm",
+      "status": "planned"
+    },
+    {
+      "sequence": 93,
+      "id": "bal-e-jibril-part04-17-وہ-میرا-رونق-محفل-کہاں-ہے",
+      "title": "وہ میرا رونق محفل کہاں ہے",
+      "transliteration": "",
+      "collection": "بالِ جبریل · رباعیات",
+      "sourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part04/17.htm",
+      "status": "planned"
+    },
+    {
+      "sequence": 94,
+      "id": "bal-e-jibril-part04-18-سوار-ناقہ-و-محمل-نہیں-میں",
+      "title": "سوار ناقہ و محمل نہیں میں",
+      "transliteration": "",
+      "collection": "بالِ جبریل · رباعیات",
+      "sourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part04/18.htm",
+      "status": "planned"
+    },
+    {
+      "sequence": 95,
+      "id": "bal-e-jibril-part04-19-ترے-سینے-میں-دم-ہے-دل-نہیں",
+      "title": "ترے سینے میں دم ہے، دل نہیں ہے",
+      "transliteration": "",
+      "collection": "بالِ جبریل · رباعیات",
+      "sourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part04/19.htm",
+      "status": "planned"
+    },
+    {
+      "sequence": 96,
+      "id": "bal-e-jibril-part04-20-ترا-جوہر-ہے-نوری-پاک-ہے-تو",
+      "title": "ترا جوہر ہے نوری، پاک ہے تو",
+      "transliteration": "",
+      "collection": "بالِ جبریل · رباعیات",
+      "sourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part04/20.htm",
+      "status": "planned"
+    },
+    {
+      "sequence": 97,
+      "id": "bal-e-jibril-part04-21-محبت-کا-جنوں-باقی-نہیں-ہے",
+      "title": "محبت کا جنوں باقی نہیں ہے",
+      "transliteration": "",
+      "collection": "بالِ جبریل · رباعیات",
+      "sourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part04/21.htm",
+      "status": "planned"
+    },
+    {
+      "sequence": 98,
+      "id": "bal-e-jibril-part04-22-خودی-کے-زور-سے-دنیا-پہ-چھا",
+      "title": "خودی کے زور سے دنیا پہ چھا جا",
+      "transliteration": "",
+      "collection": "بالِ جبریل · رباعیات",
+      "sourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part04/22.htm",
+      "status": "planned"
+    },
+    {
+      "sequence": 99,
+      "id": "bal-e-jibril-part04-23-چمن-میں-رخت-گل-شبنم-سے-تر",
+      "title": "چمن میں رخت گل شبنم سے تر ہے",
+      "transliteration": "",
+      "collection": "بالِ جبریل · رباعیات",
+      "sourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part04/23.htm",
+      "status": "planned"
+    },
+    {
+      "sequence": 100,
+      "id": "bal-e-jibril-part04-24-خرد-سے-راہرو-روشن-بصر-ہے",
+      "title": "خرد سے راہرو روشن بصر ہے",
+      "transliteration": "",
+      "collection": "بالِ جبریل · رباعیات",
+      "sourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part04/24.htm",
+      "status": "planned"
+    },
+    {
+      "sequence": 101,
+      "id": "bal-e-jibril-part04-25-جوانوں-کو-مری-آہ-سحر-دے",
+      "title": "جوانوں کو مری آہ سحر دے",
+      "transliteration": "",
+      "collection": "بالِ جبریل · رباعیات",
+      "sourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part04/25.htm",
+      "status": "planned"
+    },
+    {
+      "sequence": 102,
+      "id": "bal-e-jibril-part04-26-تری-دنیا-جہان-مرغ-و-ماہی",
+      "title": "تری دنیا جہان مرغ و ماہی",
+      "transliteration": "",
+      "collection": "بالِ جبریل · رباعیات",
+      "sourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part04/26.htm",
+      "status": "planned"
+    },
+    {
+      "sequence": 103,
+      "id": "bal-e-jibril-part04-27-کرم-تیرا-کہ-بے-جوہر-نہیں-میں",
+      "title": "کرم تیرا کہ بے جوہر نہیں میں",
+      "transliteration": "",
+      "collection": "بالِ جبریل · رباعیات",
+      "sourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part04/27.htm",
+      "status": "planned"
+    },
+    {
+      "sequence": 104,
+      "id": "bal-e-jibril-part04-28-وہی-اصل-مکان-و-لامکاں-ہے",
+      "title": "وہی اصل مکان و لامکاں ہے",
+      "transliteration": "",
+      "collection": "بالِ جبریل · رباعیات",
+      "sourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part04/28.htm",
+      "status": "planned"
+    },
+    {
+      "sequence": 105,
+      "id": "bal-e-jibril-part04-29-کبھی-آوارہ-و-بے-خانماں-عشق",
+      "title": "کبھی آوارہ و بے خانماں عشق",
+      "transliteration": "",
+      "collection": "بالِ جبریل · رباعیات",
+      "sourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part04/29.htm",
+      "status": "planned"
+    },
+    {
+      "sequence": 106,
+      "id": "bal-e-jibril-part04-30-کبھی-تنہائی-کوہ-و-دمن-عشق",
+      "title": "کبھی تنہائی کوہ و دمن عشق",
+      "transliteration": "",
+      "collection": "بالِ جبریل · رباعیات",
+      "sourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part04/30.htm",
+      "status": "planned"
+    },
+    {
+      "sequence": 107,
+      "id": "bal-e-jibril-part04-31-عطا-اسلاف-کا-جذب-دروں-کر",
+      "title": "عطا اسلاف کا جذب دروں کر",
+      "transliteration": "",
+      "collection": "بالِ جبریل · رباعیات",
+      "sourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part04/31.htm",
+      "status": "planned"
+    },
+    {
+      "sequence": 108,
+      "id": "bal-e-jibril-part04-32-یہ-نکتہ-میں-نے-سیکھا-بوالحسن-سے",
+      "title": "یہ نکتہ میں نے سیکھا بوالحسن سے",
+      "transliteration": "",
+      "collection": "بالِ جبریل · رباعیات",
+      "sourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part04/32.htm",
+      "status": "planned"
+    },
+    {
+      "sequence": 109,
+      "id": "bal-e-jibril-part04-33-خرد-واقف-نہیں-ہے-نیک-و-بد",
+      "title": "خرد واقف نہیں ہے نیک و بد سے",
+      "transliteration": "",
+      "collection": "بالِ جبریل · رباعیات",
+      "sourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part04/33.htm",
+      "status": "planned"
+    },
+    {
+      "sequence": 110,
+      "id": "bal-e-jibril-part04-34-خدائی-اہتمام-خشک-و-تر-ہے",
+      "title": "خدائی اہتمام خشک و تر ہے",
+      "transliteration": "",
+      "collection": "بالِ جبریل · رباعیات",
+      "sourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part04/34.htm",
+      "status": "planned"
+    },
+    {
+      "sequence": 111,
+      "id": "bal-e-jibril-part04-35-یہی-آدم-ہے-سلطاں-بحر-و-بر",
+      "title": "یہی آدم ہے سلطاں بحر و بر کا",
+      "transliteration": "",
+      "collection": "بالِ جبریل · رباعیات",
+      "sourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part04/35.htm",
+      "status": "planned"
+    },
+    {
+      "sequence": 112,
+      "id": "bal-e-jibril-part04-36-دم-عارف-نسیم-صبح-دم-ہے",
+      "title": "دم عارف نسیم صبح دم ہے",
+      "transliteration": "",
+      "collection": "بالِ جبریل · رباعیات",
+      "sourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part04/36.htm",
+      "status": "planned"
+    },
+    {
+      "sequence": 113,
+      "id": "bal-e-jibril-part04-37-رگوں-میں-وہ-لہو-باقی-نہیں-ہے",
+      "title": "رگوں میں وہ لہو باقی نہیں ہے",
+      "transliteration": "",
+      "collection": "بالِ جبریل · رباعیات",
+      "sourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part04/37.htm",
+      "status": "planned"
+    },
+    {
+      "sequence": 114,
+      "id": "bal-e-jibril-part04-38-کھلے-جاتے-ہیں-اسرار-نہانی",
+      "title": "کھلے جاتے ہیں اسرار نہانی",
+      "transliteration": "",
+      "collection": "بالِ جبریل · رباعیات",
+      "sourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part04/38.htm",
+      "status": "planned"
+    },
+    {
+      "sequence": 115,
+      "id": "bal-e-jibril-part04-39-زمانے-کی-یہ-گردش-جاودانہ",
+      "title": "زمانے کی یہ گردش جاودانہ",
+      "transliteration": "",
+      "collection": "بالِ جبریل · رباعیات",
+      "sourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part04/39.htm",
+      "status": "planned"
+    },
+    {
+      "sequence": 116,
+      "id": "bal-e-jibril-part04-40-حکیمی-نامسلمانی-خودی-کی",
+      "title": "حکیمی، نامسلمانی خودی کی",
+      "transliteration": "",
+      "collection": "بالِ جبریل · رباعیات",
+      "sourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part04/40.htm",
+      "status": "planned"
+    },
+    {
+      "sequence": 117,
+      "id": "bal-e-jibril-part04-41-ترا-تن-روح-سے-ناآشنا-ہے",
+      "title": "ترا تن روح سے ناآشنا ہے",
+      "transliteration": "",
+      "collection": "بالِ جبریل · رباعیات",
+      "sourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part04/41.htm",
+      "status": "planned"
+    },
+    {
+      "sequence": 118,
+      "id": "bal-e-jibril-part05-01-قطعہ-اقبال-نے-کل-اہل-خیاباں-کو",
+      "title": "قطعہ اقبال نے کل اہل خیاباں کو سنایا",
+      "transliteration": "",
+      "collection": "بالِ جبریل · قطعہ",
+      "sourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part05/01.htm",
+      "status": "planned"
+    },
+    {
+      "sequence": 119,
+      "id": "bal-e-jibril-part06-01-دعا",
+      "title": "دعا",
+      "transliteration": "",
+      "collection": "بالِ جبریل · منظومات",
+      "sourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part06/01.htm",
+      "status": "planned"
+    },
+    {
+      "sequence": 120,
+      "id": "bal-e-jibril-part06-02-مسجد-قرطبہ-ہسپانیہ-کی-سرزمین-بالخصوص-قرطبہ",
+      "title": "مسجد قرطبہ ( ہسپانیہ کی سرزمین، بالخصوص قرطبہ میں لکھی گئی (",
+      "transliteration": "",
+      "collection": "بالِ جبریل · منظومات",
+      "sourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part06/02.htm",
+      "status": "planned"
+    },
+    {
+      "sequence": 121,
+      "id": "bal-e-jibril-part06-03-قید-خانے-میں-معتمدکی-فریاد-معتمد-اشبیلیہ",
+      "title": "قید خانے میں معتمدکی فریاد معتمد اشبیلیہ کا بادشاہ اور عربی شاعر تھا -ہسپانیہ کے ایک حکمران نے اس کو شکست دے کر قید میں ڈال دیا تھا - معتمد کی نظمیں انگریزی میں ترجمہ ہوکر '' وزڈم آف دی ایسٹ سیریز'' میں شائع ہو چکی ہیں",
+      "transliteration": "",
+      "collection": "بالِ جبریل · منظومات",
+      "sourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part06/03.htm",
+      "status": "planned"
+    },
+    {
+      "sequence": 122,
+      "id": "bal-e-jibril-part06-04-عبد-الرحمن-اول-کا-بویا-ہوا-کھجور",
+      "title": "عبد الرحمن اول کا بویا ہوا کھجور کا پہلا درخت سرزمین اندلس میں یہ اشعار جو عبد الرحمن اول کی تصنیف سے ہیں، 'تاریخ المقری' میں درج ہیں مندرجہ ذیل اردو نظم ان کا آزاد ترجمہ ہے ( درخت مذکور مدینتہ الزہرا میں بویا گیا تھا (",
+      "transliteration": "",
+      "collection": "بالِ جبریل · منظومات",
+      "sourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part06/04.htm",
+      "status": "planned"
+    },
+    {
+      "sequence": 123,
+      "id": "bal-e-jibril-part06-05-ہسپانیہ-ہسپانیہ-کی-سرزمین-لکھے-گئے-واپس",
+      "title": "ہسپانیہ ( ہسپانیہ کی سرزمین لکھے گئے ( ( واپس آتے ہوئے (",
+      "transliteration": "",
+      "collection": "بالِ جبریل · منظومات",
+      "sourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part06/05.htm",
+      "status": "planned"
+    },
+    {
+      "sequence": 124,
+      "id": "bal-e-jibril-part06-06-طارق-کی-دعا-اندلس-کے-میدان-جنگ",
+      "title": "طارق کی دعا ( اندلس کے میدان جنگ میں (",
+      "transliteration": "",
+      "collection": "بالِ جبریل · منظومات",
+      "sourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part06/06.htm",
+      "status": "planned"
+    },
+    {
+      "sequence": 125,
+      "id": "bal-e-jibril-part06-07-لینن-خدا-کے-حضور-میں",
+      "title": "لینن ( خدا کے حضور میں (",
+      "transliteration": "",
+      "collection": "بالِ جبریل · منظومات",
+      "sourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part06/07.htm",
+      "status": "planned"
+    },
+    {
+      "sequence": 126,
+      "id": "bal-e-jibril-part06-08-فرشتوں-کاگیت",
+      "title": "فرشتوں کاگیت",
+      "transliteration": "",
+      "collection": "بالِ جبریل · منظومات",
+      "sourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part06/08.htm",
+      "status": "planned"
+    },
+    {
+      "sequence": 127,
+      "id": "bal-e-jibril-part06-09-ذوق-و-شوق-ان-اشعار-میں-سے",
+      "title": "ذوق و شوق ( ان اشعار میں سے اکثر فلسطین میں لکھے گئے (",
+      "transliteration": "",
+      "collection": "بالِ جبریل · منظومات",
+      "sourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part06/09.htm",
+      "status": "planned"
+    },
+    {
+      "sequence": 128,
+      "id": "bal-e-jibril-part06-10-پروانہ-اور-جگنو",
+      "title": "پروانہ اور جگنو",
+      "transliteration": "",
+      "collection": "بالِ جبریل · منظومات",
+      "sourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part06/10.htm",
+      "status": "planned"
+    },
+    {
+      "sequence": 129,
+      "id": "bal-e-jibril-part06-11-جاوید-کے-نام",
+      "title": "جاوید کے نام",
+      "transliteration": "",
+      "collection": "بالِ جبریل · منظومات",
+      "sourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part06/11.htm",
+      "status": "planned"
+    },
+    {
+      "sequence": 130,
+      "id": "bal-e-jibril-part06-12-گدائی",
+      "title": "گدائی",
+      "transliteration": "",
+      "collection": "بالِ جبریل · منظومات",
+      "sourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part06/12.htm",
+      "status": "planned"
+    },
+    {
+      "sequence": 131,
+      "id": "bal-e-jibril-part06-13-ملااور-بہشت",
+      "title": "ملااور بہشت",
+      "transliteration": "",
+      "collection": "بالِ جبریل · منظومات",
+      "sourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part06/13.htm",
+      "status": "planned"
+    },
+    {
+      "sequence": 132,
+      "id": "bal-e-jibril-part06-14-دین-وسیاست",
+      "title": "دین وسیاست",
+      "transliteration": "",
+      "collection": "بالِ جبریل · منظومات",
+      "sourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part06/14.htm",
+      "status": "planned"
+    },
+    {
+      "sequence": 133,
+      "id": "bal-e-jibril-part06-15-الارض-للہ",
+      "title": "الارض للہ",
+      "transliteration": "",
+      "collection": "بالِ جبریل · منظومات",
+      "sourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part06/15.htm",
+      "status": "planned"
+    },
+    {
+      "sequence": 134,
+      "id": "bal-e-jibril-part06-16-ایک-نوجوان-کے-نام",
+      "title": "ایک نوجوان کے نام",
+      "transliteration": "",
+      "collection": "بالِ جبریل · منظومات",
+      "sourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part06/16.htm",
+      "status": "planned"
+    },
+    {
+      "sequence": 135,
+      "id": "bal-e-jibril-part06-17-نصیحت",
+      "title": "نصیحت",
+      "transliteration": "",
+      "collection": "بالِ جبریل · منظومات",
+      "sourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part06/17.htm",
+      "status": "planned"
+    },
+    {
+      "sequence": 136,
+      "id": "bal-e-jibril-part06-18-لالہ-صحرا",
+      "title": "لالہ صحرا",
+      "transliteration": "",
+      "collection": "بالِ جبریل · منظومات",
+      "sourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part06/18.htm",
+      "status": "planned"
+    },
+    {
+      "sequence": 137,
+      "id": "bal-e-jibril-part06-19-ساقی-نامہ",
+      "title": "ساقی نامہ",
+      "transliteration": "",
+      "collection": "بالِ جبریل · منظومات",
+      "sourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part06/19.htm",
+      "status": "planned"
+    },
+    {
+      "sequence": 138,
+      "id": "bal-e-jibril-part06-20-زمانہ",
+      "title": "زمانہ",
+      "transliteration": "",
+      "collection": "بالِ جبریل · منظومات",
+      "sourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part06/20.htm",
+      "status": "planned"
+    },
+    {
+      "sequence": 139,
+      "id": "bal-e-jibril-part06-21-فرشتے-آدم-کو-جنت-سے-رخصت-کرتے",
+      "title": "فرشتے آدم کو جنت سے رخصت کرتے ہیں",
+      "transliteration": "",
+      "collection": "بالِ جبریل · منظومات",
+      "sourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part06/21.htm",
+      "status": "planned"
+    },
+    {
+      "sequence": 140,
+      "id": "bal-e-jibril-part06-22-روح-ارضی-آدم-کا-استقبال-کرتی-ہے",
+      "title": "روح ارضی آدم کا استقبال کرتی ہے",
+      "transliteration": "",
+      "collection": "بالِ جبریل · منظومات",
+      "sourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part06/22.htm",
+      "status": "planned"
+    },
+    {
+      "sequence": 141,
+      "id": "bal-e-jibril-part06-23-پیرو-مرید",
+      "title": "پیرو مرید",
+      "transliteration": "",
+      "collection": "بالِ جبریل · منظومات",
+      "sourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part06/23.htm",
+      "status": "planned"
+    },
+    {
+      "sequence": 142,
+      "id": "bal-e-jibril-part06-24-جبریل-وابلیس",
+      "title": "جبریل وابلیس",
+      "transliteration": "",
+      "collection": "بالِ جبریل · منظومات",
+      "sourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part06/24.htm",
+      "status": "planned"
+    },
+    {
+      "sequence": 143,
+      "id": "bal-e-jibril-part06-25-اذان",
+      "title": "اذان",
+      "transliteration": "",
+      "collection": "بالِ جبریل · منظومات",
+      "sourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part06/25.htm",
+      "status": "planned"
+    },
+    {
+      "sequence": 144,
+      "id": "bal-e-jibril-part06-26-محبت",
+      "title": "محبت",
+      "transliteration": "",
+      "collection": "بالِ جبریل · منظومات",
+      "sourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part06/26.htm",
+      "status": "planned"
+    },
+    {
+      "sequence": 145,
+      "id": "bal-e-jibril-part06-27-ستارے-کاپیغام",
+      "title": "ستارے کاپیغام",
+      "transliteration": "",
+      "collection": "بالِ جبریل · منظومات",
+      "sourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part06/27.htm",
+      "status": "planned"
+    },
+    {
+      "sequence": 146,
+      "id": "bal-e-jibril-part06-28-جاوید-کے-نام",
+      "title": "جاوید کے نام",
+      "transliteration": "",
+      "collection": "بالِ جبریل · منظومات",
+      "sourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part06/28.htm",
+      "status": "planned"
+    },
+    {
+      "sequence": 147,
+      "id": "bal-e-jibril-part06-29-فلسفہ-ومذہب",
+      "title": "فلسفہ ومذہب",
+      "transliteration": "",
+      "collection": "بالِ جبریل · منظومات",
+      "sourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part06/29.htm",
+      "status": "planned"
+    },
+    {
+      "sequence": 148,
+      "id": "bal-e-jibril-part06-30-یورپ-سے-ایک-خط",
+      "title": "یورپ سے ایک خط",
+      "transliteration": "",
+      "collection": "بالِ جبریل · منظومات",
+      "sourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part06/30.htm",
+      "status": "planned"
+    },
+    {
+      "sequence": 149,
+      "id": "bal-e-jibril-part06-31-نپولین-کے-مزار-پر",
+      "title": "نپولین کے مزار پر",
+      "transliteration": "",
+      "collection": "بالِ جبریل · منظومات",
+      "sourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part06/31.htm",
+      "status": "planned"
+    },
+    {
+      "sequence": 150,
+      "id": "bal-e-jibril-part06-32-مسولینی",
+      "title": "مسولینی",
+      "transliteration": "",
+      "collection": "بالِ جبریل · منظومات",
+      "sourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part06/32.htm",
+      "status": "planned"
+    },
+    {
+      "sequence": 151,
+      "id": "bal-e-jibril-part06-33-سوال",
+      "title": "سوال",
+      "transliteration": "",
+      "collection": "بالِ جبریل · منظومات",
+      "sourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part06/33.htm",
+      "status": "planned"
+    },
+    {
+      "sequence": 152,
+      "id": "bal-e-jibril-part06-34-پنچاب-کے-دہقان-سے",
+      "title": "پنچاب کے دہقان سے",
+      "transliteration": "",
+      "collection": "بالِ جبریل · منظومات",
+      "sourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part06/34.htm",
+      "status": "planned"
+    },
+    {
+      "sequence": 153,
+      "id": "bal-e-jibril-part06-35-نادر-شاہ-افغان",
+      "title": "نادر شاہ افغان",
+      "transliteration": "",
+      "collection": "بالِ جبریل · منظومات",
+      "sourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part06/35.htm",
+      "status": "planned"
+    },
+    {
+      "sequence": 154,
+      "id": "bal-e-jibril-part06-36-خوشحال-خاں-کی-وصیت",
+      "title": "خوشحال خاں کی وصیت",
+      "transliteration": "",
+      "collection": "بالِ جبریل · منظومات",
+      "sourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part06/36.htm",
+      "status": "planned"
+    },
+    {
+      "sequence": 155,
+      "id": "bal-e-jibril-part06-37-تاتاری-کا-خواب",
+      "title": "تاتاری کا خواب",
+      "transliteration": "",
+      "collection": "بالِ جبریل · منظومات",
+      "sourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part06/37.htm",
+      "status": "planned"
+    },
+    {
+      "sequence": 156,
+      "id": "bal-e-jibril-part06-38-حال-ومقام",
+      "title": "حال ومقام",
+      "transliteration": "",
+      "collection": "بالِ جبریل · منظومات",
+      "sourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part06/38.htm",
+      "status": "planned"
+    },
+    {
+      "sequence": 157,
+      "id": "bal-e-jibril-part06-39-ابوالعلامعری",
+      "title": "ابوالعلامعری",
+      "transliteration": "",
+      "collection": "بالِ جبریل · منظومات",
+      "sourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part06/39.htm",
+      "status": "planned"
+    },
+    {
+      "sequence": 158,
+      "id": "bal-e-jibril-part06-40-سنیما",
+      "title": "سنیما",
+      "transliteration": "",
+      "collection": "بالِ جبریل · منظومات",
+      "sourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part06/40.htm",
+      "status": "planned"
+    },
+    {
+      "sequence": 159,
+      "id": "bal-e-jibril-part06-41-پنچاب-کے-پیرزادوں-سے",
+      "title": "پنچاب کے پیرزادوں سے",
+      "transliteration": "",
+      "collection": "بالِ جبریل · منظومات",
+      "sourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part06/41.htm",
+      "status": "planned"
+    },
+    {
+      "sequence": 160,
+      "id": "bal-e-jibril-part06-42-سیاست",
+      "title": "سیاست",
+      "transliteration": "",
+      "collection": "بالِ جبریل · منظومات",
+      "sourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part06/42.htm",
+      "status": "planned"
+    },
+    {
+      "sequence": 161,
+      "id": "bal-e-jibril-part06-43-فقر",
+      "title": "فقر",
+      "transliteration": "",
+      "collection": "بالِ جبریل · منظومات",
+      "sourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part06/43.htm",
+      "status": "planned"
+    },
+    {
+      "sequence": 162,
+      "id": "bal-e-jibril-part06-44-خودی",
+      "title": "خودی",
+      "transliteration": "",
+      "collection": "بالِ جبریل · منظومات",
+      "sourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part06/44.htm",
+      "status": "planned"
+    },
+    {
+      "sequence": 163,
+      "id": "bal-e-jibril-part06-45-جدائی",
+      "title": "جدائی",
+      "transliteration": "",
+      "collection": "بالِ جبریل · منظومات",
+      "sourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part06/45.htm",
+      "status": "planned"
+    },
+    {
+      "sequence": 164,
+      "id": "bal-e-jibril-part06-46-خانقاہ",
+      "title": "خانقاہ",
+      "transliteration": "",
+      "collection": "بالِ جبریل · منظومات",
+      "sourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part06/46.htm",
+      "status": "planned"
+    },
+    {
+      "sequence": 165,
+      "id": "bal-e-jibril-part06-47-ابلیس-کی-عرضداشت",
+      "title": "ابلیس کی عرضداشت",
+      "transliteration": "",
+      "collection": "بالِ جبریل · منظومات",
+      "sourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part06/47.htm",
+      "status": "planned"
+    },
+    {
+      "sequence": 166,
+      "id": "bal-e-jibril-part06-48-لہو",
+      "title": "لہو",
+      "transliteration": "",
+      "collection": "بالِ جبریل · منظومات",
+      "sourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part06/48.htm",
+      "status": "planned"
+    },
+    {
+      "sequence": 167,
+      "id": "bal-e-jibril-part06-49-پرواز",
+      "title": "پرواز",
+      "transliteration": "",
+      "collection": "بالِ جبریل · منظومات",
+      "sourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part06/49.htm",
+      "status": "planned"
+    },
+    {
+      "sequence": 168,
+      "id": "bal-e-jibril-part06-50-شیخ-مکتب-سے",
+      "title": "شیخ مکتب سے",
+      "transliteration": "",
+      "collection": "بالِ جبریل · منظومات",
+      "sourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part06/50.htm",
+      "status": "planned"
+    },
+    {
+      "sequence": 169,
+      "id": "bal-e-jibril-part06-51-فلسفی",
+      "title": "فلسفی",
+      "transliteration": "",
+      "collection": "بالِ جبریل · منظومات",
+      "sourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part06/51.htm",
+      "status": "planned"
+    },
+    {
+      "sequence": 170,
+      "id": "bal-e-jibril-part06-52-شاہیں",
+      "title": "شاہیں",
+      "transliteration": "",
+      "collection": "بالِ جبریل · منظومات",
+      "sourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part06/52.htm",
+      "status": "planned"
+    },
+    {
+      "sequence": 171,
+      "id": "bal-e-jibril-part06-53-باغی-مرید",
+      "title": "باغی مرید",
+      "transliteration": "",
+      "collection": "بالِ جبریل · منظومات",
+      "sourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part06/53.htm",
+      "status": "planned"
+    },
+    {
+      "sequence": 172,
+      "id": "bal-e-jibril-part06-54-ہارون-کی-آخری-نصیحت",
+      "title": "ہارون کی آخری نصیحت",
+      "transliteration": "",
+      "collection": "بالِ جبریل · منظومات",
+      "sourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part06/54.htm",
+      "status": "planned"
+    },
+    {
+      "sequence": 173,
+      "id": "bal-e-jibril-part06-55-ماہر-نفسیات-سے",
+      "title": "ماہر نفسیات سے",
+      "transliteration": "",
+      "collection": "بالِ جبریل · منظومات",
+      "sourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part06/55.htm",
+      "status": "planned"
+    },
+    {
+      "sequence": 174,
+      "id": "bal-e-jibril-part06-56-یورپ",
+      "title": "یورپ",
+      "transliteration": "",
+      "collection": "بالِ جبریل · منظومات",
+      "sourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part06/56.htm",
+      "status": "planned"
+    },
+    {
+      "sequence": 175,
+      "id": "bal-e-jibril-part06-57-آزادی-افکار",
+      "title": "آزادی افکار",
+      "transliteration": "",
+      "collection": "بالِ جبریل · منظومات",
+      "sourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part06/57.htm",
+      "status": "planned"
+    },
+    {
+      "sequence": 176,
+      "id": "bal-e-jibril-part06-58-شیر-اور-خچر",
+      "title": "شیر اور خچر",
+      "transliteration": "",
+      "collection": "بالِ جبریل · منظومات",
+      "sourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part06/58.htm",
+      "status": "planned"
+    },
+    {
+      "sequence": 177,
+      "id": "bal-e-jibril-part06-59-چیونٹی-اورعقاب",
+      "title": "چیونٹی اورعقاب",
+      "transliteration": "",
+      "collection": "بالِ جبریل · منظومات",
+      "sourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part06/59.htm",
+      "status": "planned"
+    },
+    {
+      "sequence": 178,
+      "id": "bal-e-jibril-part07-01-قطعہ-فطرت-مری-مانند-نسیم-سحری-ہے",
+      "title": "قطعہ فطرت مری مانند نسیم سحری ہے",
+      "transliteration": "",
+      "collection": "بالِ جبریل · قطعہ",
+      "sourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part07/01.htm",
+      "status": "planned"
+    },
+    {
+      "sequence": 179,
+      "id": "bal-e-jibril-part08-01-قطعہ-کل-اپنے-مریدوں-سے-کہا-پیر",
+      "title": "قطعہ کل اپنے مریدوں سے کہا پیر مغاں نے",
+      "transliteration": "",
+      "collection": "بالِ جبریل · قطعہ",
+      "sourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part08/01.htm",
       "status": "planned"
     }
   ]

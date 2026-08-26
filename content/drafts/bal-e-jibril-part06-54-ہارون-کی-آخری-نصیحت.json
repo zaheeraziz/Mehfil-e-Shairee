@@ -1,0 +1,131 @@
+{
+  "schemaVersion": 1,
+  "id": "bal-e-jibril-part06-54-ہارون-کی-آخری-نصیحت",
+  "status": "draft",
+  "generatedAt": "2026-08-26T13:42:36.663Z",
+  "generator": {
+    "provider": "google-gemini-ai-studio",
+    "model": "gemini-3.1-flash-lite"
+  },
+  "usage": {
+    "source": "generateContent.usageMetadata",
+    "inputTokens": 729,
+    "cachedInputTokens": 0,
+    "outputTokens": 702,
+    "thinkingTokens": 0,
+    "totalTokens": 1431
+  },
+  "cost": {
+    "currency": "USD",
+    "tier": "paid-standard",
+    "inputUsd": 0.00018225,
+    "uncachedInputUsd": 0.00018225,
+    "cachedInputUsd": 0,
+    "outputUsd": 0.0010530000000000001,
+    "totalUsd": 0.0012352500000000002,
+    "rates": {
+      "inputPerMillionTokens": 0.25,
+      "cachedInputPerMillionTokens": 0.025,
+      "outputPerMillionTokens": 1.5,
+      "outputIncludesThinking": true
+    },
+    "pricingCheckedOn": "2026-06-25",
+    "pricingSourceUrl": "https://ai.google.dev/gemini-api/docs/pricing"
+  },
+  "source": {
+    "id": "bal-e-jibril-part06-54-ہارون-کی-آخری-نصیحت",
+    "title": "ہارون کی آخری نصیحت",
+    "sourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part06/54.htm",
+    "legacySourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part06/54.htm",
+    "sequence": 172,
+    "section": {
+      "key": "part06",
+      "kind": "poem",
+      "collection": "بالِ جبریل · منظومات"
+    },
+    "collection": "بالِ جبریل · منظومات",
+    "sourceChecked": true,
+    "importStatus": "reviewed_against_iqbal_academy_html",
+    "reviewNotes": [
+      "Promoted from full-book Academy import for batch generation.",
+      "Generated explanation, translation, context, and word meanings still require editorial review before public use."
+    ],
+    "verses": [
+      {
+        "lines": [
+          "ہاروں نے کہا وقت رحیل اپنے پسر سے",
+          "جائے گا کبھی تو بھی اسی راہ گزر سے"
+        ]
+      },
+      {
+        "lines": [
+          "پوشیدہ ہے کافر کی نظر سے ملک الموت",
+          "لیکن نہیں پوشیدہ مسلماں کی نظر سے"
+        ]
+      }
+    ],
+    "verification": {
+      "source": "Iqbal Academy Pakistan Unicode HTML",
+      "checkedOn": "2026-08-26",
+      "note": "Promoted from the full-book Academy import for batch generation."
+    }
+  },
+  "annotations": {
+    "verseAnnotations": [
+      {
+        "verseIndex": 0,
+        "explanationUrdu": "اس شعر میں ہارون اپنے بیٹے کو موت کی حقیقت یاد دلا رہے ہیں۔ یہ ایک نصیحت ہے کہ زندگی عارضی ہے اور ہر انسان کو ایک دن اسی راستے سے گزرنا ہے جہاں سے سب گزرتے ہیں۔",
+        "englishTranslation": "Harun said to his son at the time of departure, 'You too will one day pass through this same path.'",
+        "difficultWords": [
+          {
+            "term": "رحیل",
+            "meaningUrdu": "کوچ، روانگی"
+          },
+          {
+            "term": "پسر",
+            "meaningUrdu": "بیٹا"
+          },
+          {
+            "term": "راہ گزر",
+            "meaningUrdu": "راستہ"
+          }
+        ]
+      },
+      {
+        "verseIndex": 1,
+        "explanationUrdu": "یہاں موت کے تصور کو بیان کیا گیا ہے۔ کہا گیا ہے کہ جو لوگ ایمان سے خالی ہیں وہ موت کو صرف ایک اختتام سمجھتے ہیں، جبکہ صاحبِ ایمان موت کو ایک حقیقت کے طور پر دیکھتا ہے جو پوشیدہ نہیں۔",
+        "englishTranslation": "The Angel of Death is hidden from the sight of the infidel, but is not hidden from the sight of the Muslim.",
+        "difficultWords": [
+          {
+            "term": "پوشیدہ",
+            "meaningUrdu": "چھپا ہوا"
+          },
+          {
+            "term": "ملک الموت",
+            "meaningUrdu": "موت کا فرشتہ"
+          }
+        ]
+      }
+    ],
+    "reflectionQuestion": "How does the perspective on death change one's approach to daily life according to this poem?",
+    "takeaway": "The poem emphasizes the inevitability of death and suggests that faith provides a clearer understanding of life's transient nature.",
+    "themes": [
+      "Death",
+      "Faith",
+      "Advice",
+      "Transience of life"
+    ],
+    "historicalContext": {
+      "period": "Bal-e-Jibril (1935)",
+      "place": "Unknown",
+      "summaryUrdu": "یہ نظم علامہ اقبال کی کتاب بالِ جبریل میں شامل ہے۔ کتاب کی اشاعت کا دور 1935 ہے۔ نظم کے مخصوص مقامِ تحریر کے بارے میں معلومات دستیاب نہیں۔",
+      "summaryEnglish": "This poem is included in Allama Iqbal's collection Bal-e-Jibril, published in 1935. Information regarding the specific place of writing for this poem is not available.",
+      "confidence": "likely",
+      "sourceNote": "Context derived from the collection publication data provided in the source metadata."
+    },
+    "editorialWarnings": [
+      "The interpretation of 'Kafir' and 'Musalman' in the second verse is based on traditional theological readings and may be subject to varying literary interpretations.",
+      "The historical context is based on the collection publication date; no specific date of composition for this individual poem is provided in the source."
+    ]
+  }
+}

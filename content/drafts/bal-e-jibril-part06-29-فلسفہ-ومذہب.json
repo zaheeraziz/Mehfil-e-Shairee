@@ -1,0 +1,194 @@
+{
+  "schemaVersion": 1,
+  "id": "bal-e-jibril-part06-29-فلسفہ-ومذہب",
+  "status": "draft",
+  "generatedAt": "2026-08-26T13:36:41.649Z",
+  "generator": {
+    "provider": "google-gemini-ai-studio",
+    "model": "gemini-3.1-flash-lite"
+  },
+  "usage": {
+    "source": "generateContent.usageMetadata",
+    "inputTokens": 819,
+    "cachedInputTokens": 0,
+    "outputTokens": 1126,
+    "thinkingTokens": 0,
+    "totalTokens": 1945
+  },
+  "cost": {
+    "currency": "USD",
+    "tier": "paid-standard",
+    "inputUsd": 0.00020475,
+    "uncachedInputUsd": 0.00020475,
+    "cachedInputUsd": 0,
+    "outputUsd": 0.001689,
+    "totalUsd": 0.00189375,
+    "rates": {
+      "inputPerMillionTokens": 0.25,
+      "cachedInputPerMillionTokens": 0.025,
+      "outputPerMillionTokens": 1.5,
+      "outputIncludesThinking": true
+    },
+    "pricingCheckedOn": "2026-06-25",
+    "pricingSourceUrl": "https://ai.google.dev/gemini-api/docs/pricing"
+  },
+  "source": {
+    "id": "bal-e-jibril-part06-29-فلسفہ-ومذہب",
+    "title": "فلسفہ ومذہب",
+    "sourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part06/29.htm",
+    "legacySourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part06/29.htm",
+    "sequence": 147,
+    "section": {
+      "key": "part06",
+      "kind": "poem",
+      "collection": "بالِ جبریل · منظومات"
+    },
+    "collection": "بالِ جبریل · منظومات",
+    "sourceChecked": true,
+    "importStatus": "reviewed_against_iqbal_academy_html",
+    "reviewNotes": [
+      "Promoted from full-book Academy import for batch generation.",
+      "Generated explanation, translation, context, and word meanings still require editorial review before public use."
+    ],
+    "verses": [
+      {
+        "lines": [
+          "یہ آفتاب کیا، یہ سپہر بریں ہے کیا!",
+          "سمجھ نہیں تسلسل شام و سحر کو میں"
+        ]
+      },
+      {
+        "lines": [
+          "اپنے وطن میں ہوں کہ غریب الدیار ہوں",
+          "ڈرت ہوں دیکھ دیکھ کے اس دشت و در کو میں"
+        ]
+      },
+      {
+        "lines": [
+          "کھلت نہیں مرے سفر زندگی کا راز",
+          "لاؤں کہاں سے بندئہ صاحب نظر کو میں"
+        ]
+      },
+      {
+        "lines": [
+          "حیراں ہے بوعلی کہ میں آیا کہاں سے ہوں",
+          "رومی یہ سوچتا ہے کہ جاؤں کدھر کو میں"
+        ]
+      },
+      {
+        "lines": [
+          "'' جات ہوں تھوڑی دور ہر اک راہرو کے ساتھ",
+          "پہچانت نہیں ہوں ابھی راہبر کو میں ''"
+        ]
+      }
+    ],
+    "verification": {
+      "source": "Iqbal Academy Pakistan Unicode HTML",
+      "checkedOn": "2026-08-26",
+      "note": "Promoted from the full-book Academy import for batch generation."
+    }
+  },
+  "annotations": {
+    "verseAnnotations": [
+      {
+        "verseIndex": 0,
+        "explanationUrdu": "شاعر کائنات کے مظاہر جیسے سورج اور آسمان کی حقیقت پر غور کر رہا ہے اور اسے دن رات کے بدلتے ہوئے چکر کو سمجھنے میں مشکل پیش آ رہی ہے۔",
+        "englishTranslation": "What is this sun, what is this high firmament! I cannot understand this continuity of evening and morning.",
+        "difficultWords": [
+          {
+            "term": "آفتاب",
+            "meaningUrdu": "سورج"
+          },
+          {
+            "term": "سپہر بریں",
+            "meaningUrdu": "بلند آسمان"
+          },
+          {
+            "term": "تسلسل",
+            "meaningUrdu": "لگاتار ہونا"
+          }
+        ]
+      },
+      {
+        "verseIndex": 1,
+        "explanationUrdu": "شاعر اپنی ہی دنیا میں اجنبیت کا احساس کر رہا ہے اور اپنے اردگرد کے ماحول کو دیکھ کر خوف یا حیرت کا شکار ہے۔",
+        "englishTranslation": "Am I in my own homeland or am I a stranger in a foreign land? I am afraid while looking at this wilderness and these doors.",
+        "difficultWords": [
+          {
+            "term": "غریب الدیار",
+            "meaningUrdu": "وطن سے دور"
+          },
+          {
+            "term": "دشت و در",
+            "meaningUrdu": "جنگل اور دروازے"
+          }
+        ]
+      },
+      {
+        "verseIndex": 2,
+        "explanationUrdu": "شاعر اپنی زندگی کے سفر کے مقصد کو سمجھنے سے قاصر ہے اور اسے کسی ایسے صاحبِ بصیرت شخص کی تلاش ہے جو اس کی رہنمائی کر سکے۔",
+        "englishTranslation": "The secret of my life's journey does not open; where should I bring a man of vision from?",
+        "difficultWords": [
+          {
+            "term": "راز",
+            "meaningUrdu": "بھید"
+          },
+          {
+            "term": "بندئہ صاحب نظر",
+            "meaningUrdu": "بصیرت رکھنے والا انسان"
+          }
+        ]
+      },
+      {
+        "verseIndex": 3,
+        "explanationUrdu": "یہاں فلسفیوں اور صوفیوں کے حوالے سے شاعر اپنی ذات کے بارے میں سوال اٹھا رہا ہے کہ اس کا وجود کہاں سے آیا اور اس کی منزل کیا ہے۔",
+        "englishTranslation": "Bu Ali is bewildered as to where I have come from; Rumi is thinking about where I should go.",
+        "difficultWords": [
+          {
+            "term": "حیراں",
+            "meaningUrdu": "حیران"
+          },
+          {
+            "term": "بوعلی",
+            "meaningUrdu": "ابن سینا"
+          }
+        ]
+      },
+      {
+        "verseIndex": 4,
+        "explanationUrdu": "شاعر کہتا ہے کہ وہ ہر کسی کے ساتھ کچھ دور چلتا تو ہے لیکن اسے ابھی تک اپنے اصل رہنما کی پہچان نہیں ہو سکی۔",
+        "englishTranslation": "I go a little distance with every traveler; I do not yet recognize the guide.",
+        "difficultWords": [
+          {
+            "term": "راہرو",
+            "meaningUrdu": "راستہ چلنے والا"
+          },
+          {
+            "term": "راہبر",
+            "meaningUrdu": "راستہ دکھانے والا"
+          }
+        ]
+      }
+    ],
+    "reflectionQuestion": "How does the poet's sense of alienation from his surroundings reflect the broader human struggle to find meaning in existence?",
+    "takeaway": "The poem highlights the existential confusion of the human soul, which seeks guidance and purpose amidst the vastness of the universe and the limitations of intellectual traditions.",
+    "themes": [
+      "Existentialism",
+      "Spiritual bewilderment",
+      "Search for truth",
+      "Alienation"
+    ],
+    "historicalContext": {
+      "period": "Unknown",
+      "place": "Unknown",
+      "summaryUrdu": "یہ نظم بالِ جبریل کے مجموعے کا حصہ ہے۔ اس کے لکھنے کے مخصوص وقت اور مقام کے بارے میں کوئی حتمی معلومات فراہم نہیں کی گئی ہیں۔",
+      "summaryEnglish": "This poem is part of the collection Bal-e-Jibril. No specific information regarding the time or place of its composition is provided in the source metadata.",
+      "confidence": "likely",
+      "sourceNote": "Context is derived from the collection-level metadata of Bal-e-Jibril."
+    },
+    "editorialWarnings": [
+      "The interpretation of 'Bu Ali' and 'Rumi' as specific philosophical archetypes is a common literary reading but remains an interpretation.",
+      "The poem's specific historical context is not explicitly stated in the provided metadata."
+    ]
+  }
+}

@@ -1,0 +1,147 @@
+{
+  "schemaVersion": 1,
+  "id": "bal-e-jibril-part04-35-یہی-آدم-ہے-سلطاں-بحر-و-بر",
+  "status": "draft",
+  "generatedAt": "2026-08-26T13:05:47.314Z",
+  "generator": {
+    "provider": "google-gemini-ai-studio",
+    "model": "gemini-3.1-flash-lite"
+  },
+  "usage": {
+    "source": "generateContent.usageMetadata",
+    "inputTokens": 705,
+    "cachedInputTokens": 0,
+    "outputTokens": 844,
+    "thinkingTokens": 0,
+    "totalTokens": 1549
+  },
+  "cost": {
+    "currency": "USD",
+    "tier": "paid-standard",
+    "inputUsd": 0.00017625,
+    "uncachedInputUsd": 0.00017625,
+    "cachedInputUsd": 0,
+    "outputUsd": 0.001266,
+    "totalUsd": 0.00144225,
+    "rates": {
+      "inputPerMillionTokens": 0.25,
+      "cachedInputPerMillionTokens": 0.025,
+      "outputPerMillionTokens": 1.5,
+      "outputIncludesThinking": true
+    },
+    "pricingCheckedOn": "2026-06-25",
+    "pricingSourceUrl": "https://ai.google.dev/gemini-api/docs/pricing"
+  },
+  "source": {
+    "id": "bal-e-jibril-part04-35-یہی-آدم-ہے-سلطاں-بحر-و-بر",
+    "title": "یہی آدم ہے سلطاں بحر و بر کا",
+    "sourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part04/35.htm",
+    "legacySourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part04/35.htm",
+    "sequence": 111,
+    "section": {
+      "key": "part04",
+      "kind": "rubai",
+      "collection": "بالِ جبریل · رباعیات"
+    },
+    "collection": "بالِ جبریل · رباعیات",
+    "sourceChecked": true,
+    "importStatus": "reviewed_against_iqbal_academy_html",
+    "reviewNotes": [
+      "Promoted from full-book Academy import for batch generation.",
+      "Generated explanation, translation, context, and word meanings still require editorial review before public use."
+    ],
+    "verses": [
+      {
+        "lines": [
+          "یہی آدم ہے سلطاں بحر و بر کا",
+          "کہوں کیا ماجرا اس بے بصر کا"
+        ]
+      },
+      {
+        "lines": [
+          "نہ خود بیں، نے خدا بیں نے جہاں بیں",
+          "یہی شہکار ہے تیرے ہنر کا!"
+        ]
+      }
+    ],
+    "verification": {
+      "source": "Iqbal Academy Pakistan Unicode HTML",
+      "checkedOn": "2026-08-26",
+      "note": "Promoted from the full-book Academy import for batch generation."
+    }
+  },
+  "annotations": {
+    "verseAnnotations": [
+      {
+        "verseIndex": 0,
+        "explanationUrdu": "اس شعر میں شاعر انسان کی اس حیثیت کی طرف اشارہ کر رہے ہیں جو اسے کائنات میں حاصل ہے، مگر ساتھ ہی اس کی بصیرت کی کمی پر افسوس کا اظہار کر رہے ہیں۔",
+        "englishTranslation": "This is the very man who is the ruler of the sea and the land; what should I say of the story of this sightless one?",
+        "difficultWords": [
+          {
+            "term": "سلطاں",
+            "meaningUrdu": "حکمران"
+          },
+          {
+            "term": "بحر و بر",
+            "meaningUrdu": "سمندر اور خشکی"
+          },
+          {
+            "term": "ماجرا",
+            "meaningUrdu": "قصہ یا حال"
+          },
+          {
+            "term": "بے بصر",
+            "meaningUrdu": "اندھا یا بصیرت سے محروم"
+          }
+        ]
+      },
+      {
+        "verseIndex": 1,
+        "explanationUrdu": "شاعر یہاں انسان کی غفلت کو بیان کر رہے ہیں کہ وہ نہ تو اپنی حقیقت کو پہچانتا ہے، نہ خدا کو، اور نہ ہی دنیا کے حقائق کو سمجھتا ہے۔",
+        "englishTranslation": "Neither self-seeing, nor God-seeing, nor world-seeing; this is the masterpiece of Your craft!",
+        "difficultWords": [
+          {
+            "term": "خود بیں",
+            "meaningUrdu": "اپنی ذات کو دیکھنے والا"
+          },
+          {
+            "term": "خدا بیں",
+            "meaningUrdu": "خدا کو دیکھنے والا"
+          },
+          {
+            "term": "جہاں بیں",
+            "meaningUrdu": "دنیا کو دیکھنے والا"
+          },
+          {
+            "term": "شہکار",
+            "meaningUrdu": "بہترین تخلیق"
+          },
+          {
+            "term": "ہنر",
+            "meaningUrdu": "کاریگری"
+          }
+        ]
+      }
+    ],
+    "reflectionQuestion": "How does the poet contrast the high status of humanity with its lack of spiritual or self-awareness?",
+    "takeaway": "The poem highlights the irony that while humans are granted dominion over the physical world, they often fail to recognize their own nature, their Creator, or the reality of the world around them.",
+    "themes": [
+      "Humanity",
+      "Spiritual Blindness",
+      "Divine Creation",
+      "Self-Awareness"
+    ],
+    "historicalContext": {
+      "period": "Bal-e-Jibril (1935)",
+      "place": "Unknown",
+      "summaryUrdu": "یہ رباعی اقبال کے مجموعہ کلام 'بالِ جبریل' کا حصہ ہے جو 1935 میں شائع ہوا۔ اس مخصوص نظم کے لکھنے کی جگہ کے بارے میں کوئی حتمی معلومات دستیاب نہیں ہیں۔",
+      "summaryEnglish": "This rubai is part of Iqbal's collection 'Bal-e-Jibril', published in 1935. There is no specific information available regarding the place of composition for this particular poem.",
+      "confidence": "likely",
+      "sourceNote": "Context derived from the collection publication date provided in the metadata."
+    },
+    "editorialWarnings": [
+      "The interpretation of 'بے بصر' as spiritual blindness is a common literary reading but remains an interpretation rather than a literal translation.",
+      "The historical context is based on the collection's publication date; the specific date of composition for this rubai is not explicitly stated in the source metadata."
+    ]
+  }
+}

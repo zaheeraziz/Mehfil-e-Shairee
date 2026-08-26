@@ -1,0 +1,131 @@
+{
+  "schemaVersion": 1,
+  "id": "bal-e-jibril-part06-46-خانقاہ",
+  "status": "draft",
+  "generatedAt": "2026-08-26T13:39:18.811Z",
+  "generator": {
+    "provider": "google-gemini-ai-studio",
+    "model": "gemini-3.1-flash-lite"
+  },
+  "usage": {
+    "source": "generateContent.usageMetadata",
+    "inputTokens": 725,
+    "cachedInputTokens": 0,
+    "outputTokens": 783,
+    "thinkingTokens": 0,
+    "totalTokens": 1508
+  },
+  "cost": {
+    "currency": "USD",
+    "tier": "paid-standard",
+    "inputUsd": 0.00018125,
+    "uncachedInputUsd": 0.00018125,
+    "cachedInputUsd": 0,
+    "outputUsd": 0.0011745,
+    "totalUsd": 0.00135575,
+    "rates": {
+      "inputPerMillionTokens": 0.25,
+      "cachedInputPerMillionTokens": 0.025,
+      "outputPerMillionTokens": 1.5,
+      "outputIncludesThinking": true
+    },
+    "pricingCheckedOn": "2026-06-25",
+    "pricingSourceUrl": "https://ai.google.dev/gemini-api/docs/pricing"
+  },
+  "source": {
+    "id": "bal-e-jibril-part06-46-خانقاہ",
+    "title": "خانقاہ",
+    "sourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part06/46.htm",
+    "legacySourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part06/46.htm",
+    "sequence": 164,
+    "section": {
+      "key": "part06",
+      "kind": "poem",
+      "collection": "بالِ جبریل · منظومات"
+    },
+    "collection": "بالِ جبریل · منظومات",
+    "sourceChecked": true,
+    "importStatus": "reviewed_against_iqbal_academy_html",
+    "reviewNotes": [
+      "Promoted from full-book Academy import for batch generation.",
+      "Generated explanation, translation, context, and word meanings still require editorial review before public use."
+    ],
+    "verses": [
+      {
+        "lines": [
+          "رمز و ایما اس زمانے کے لیے موزوں نہیں",
+          "اور آتا بھی نہیں مجھ کو سخن سازی کا فن"
+        ]
+      },
+      {
+        "lines": [
+          "' قم باذن اللہ' کہہ سکتے تھے جو، رخصت ہوئے",
+          "خانقاہوں میں مجاور رہ گئے یا گورکن!"
+        ]
+      }
+    ],
+    "verification": {
+      "source": "Iqbal Academy Pakistan Unicode HTML",
+      "checkedOn": "2026-08-26",
+      "note": "Promoted from the full-book Academy import for batch generation."
+    }
+  },
+  "annotations": {
+    "verseAnnotations": [
+      {
+        "verseIndex": 0,
+        "explanationUrdu": "شاعر کہتا ہے کہ موجودہ دور میں اشاروں اور کنایوں میں بات کرنا مناسب نہیں ہے۔ وہ مزید کہتا ہے کہ اسے بناوٹی شاعری یا سخن سازی کا ہنر بھی نہیں آتا۔",
+        "englishTranslation": "Hints and metaphors are not suitable for this age, and I do not possess the art of artifice in speech.",
+        "difficultWords": [
+          {
+            "term": "رمز و ایما",
+            "meaningUrdu": "اشارے اور کنائے"
+          },
+          {
+            "term": "سخن سازی",
+            "meaningUrdu": "شاعری میں بناوٹ یا مبالغہ آرائی"
+          }
+        ]
+      },
+      {
+        "verseIndex": 1,
+        "explanationUrdu": "شاعر افسوس کا اظہار کرتا ہے کہ وہ لوگ جو روحانی طاقت سے مردہ دلوں کو زندہ کرنے کی صلاحیت رکھتے تھے، اب دنیا سے رخصت ہو چکے ہیں۔ اب خانقاہوں میں صرف ایسے لوگ رہ گئے ہیں جو یا تو صرف دیکھ بھال کرتے ہیں یا پھر قبریں کھودنے کا کام کرتے ہیں۔",
+        "englishTranslation": "Those who could say 'Rise by God's command' have departed; in the shrines, only the caretakers or the gravediggers remain!",
+        "difficultWords": [
+          {
+            "term": "قم باذن اللہ",
+            "meaningUrdu": "اللہ کے حکم سے کھڑے ہو جاؤ"
+          },
+          {
+            "term": "مجاور",
+            "meaningUrdu": "مزار یا خانقاہ کا خادم"
+          },
+          {
+            "term": "گورکن",
+            "meaningUrdu": "قبر کھودنے والا"
+          }
+        ]
+      }
+    ],
+    "reflectionQuestion": "How does the poet contrast the spiritual authority of the past with the current state of religious institutions?",
+    "takeaway": "The poem critiques the loss of genuine spiritual leadership and the stagnation of institutions that have become mere shells of their former purpose.",
+    "themes": [
+      "Spiritual decline",
+      "Critique of institutions",
+      "Authenticity in speech",
+      "Loss of spiritual authority"
+    ],
+    "historicalContext": {
+      "period": "1935 (Publication of Bal-e-Jibril)",
+      "place": "Unknown",
+      "summaryUrdu": "یہ نظم علامہ اقبال کی کتاب 'بالِ جبریل' کے چھٹے حصے میں شامل ہے۔ اس مجموعے کی اشاعت 1935 میں ہوئی۔ نظم کے مخصوص مقامِ تحریر کے بارے میں کوئی حتمی معلومات دستیاب نہیں ہیں۔",
+      "summaryEnglish": "This poem is included in the sixth part of Allama Iqbal's collection 'Bal-e-Jibril', published in 1935. There is no specific information available regarding the place of writing for this poem.",
+      "confidence": "likely",
+      "sourceNote": "Context is derived from the publication history of the collection Bal-e-Jibril as provided by the Iqbal Academy."
+    },
+    "editorialWarnings": [
+      "The interpretation of 'Qum bi-iznillah' as a reference to spiritual revival is a common literary reading but remains an interpretation.",
+      "The historical context is based on the collection's publication date, not the specific date of the poem's composition."
+    ]
+  }
+}

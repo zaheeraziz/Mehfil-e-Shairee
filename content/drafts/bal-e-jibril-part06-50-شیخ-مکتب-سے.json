@@ -1,0 +1,155 @@
+{
+  "schemaVersion": 1,
+  "id": "bal-e-jibril-part06-50-شیخ-مکتب-سے",
+  "status": "draft",
+  "generatedAt": "2026-08-26T13:40:15.918Z",
+  "generator": {
+    "provider": "google-gemini-ai-studio",
+    "model": "gemini-3.1-flash-lite"
+  },
+  "usage": {
+    "source": "generateContent.usageMetadata",
+    "inputTokens": 738,
+    "cachedInputTokens": 0,
+    "outputTokens": 799,
+    "thinkingTokens": 0,
+    "totalTokens": 1537
+  },
+  "cost": {
+    "currency": "USD",
+    "tier": "paid-standard",
+    "inputUsd": 0.0001845,
+    "uncachedInputUsd": 0.0001845,
+    "cachedInputUsd": 0,
+    "outputUsd": 0.0011985,
+    "totalUsd": 0.001383,
+    "rates": {
+      "inputPerMillionTokens": 0.25,
+      "cachedInputPerMillionTokens": 0.025,
+      "outputPerMillionTokens": 1.5,
+      "outputIncludesThinking": true
+    },
+    "pricingCheckedOn": "2026-06-25",
+    "pricingSourceUrl": "https://ai.google.dev/gemini-api/docs/pricing"
+  },
+  "source": {
+    "id": "bal-e-jibril-part06-50-شیخ-مکتب-سے",
+    "title": "شیخ مکتب سے",
+    "sourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part06/50.htm",
+    "legacySourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part06/50.htm",
+    "sequence": 168,
+    "section": {
+      "key": "part06",
+      "kind": "poem",
+      "collection": "بالِ جبریل · منظومات"
+    },
+    "collection": "بالِ جبریل · منظومات",
+    "sourceChecked": true,
+    "importStatus": "reviewed_against_iqbal_academy_html",
+    "reviewNotes": [
+      "Promoted from full-book Academy import for batch generation.",
+      "Generated explanation, translation, context, and word meanings still require editorial review before public use."
+    ],
+    "verses": [
+      {
+        "lines": [
+          "شیخ مکتب ہے اک عمارت گر",
+          "جس کی صنعت ہے روح انسانی"
+        ]
+      },
+      {
+        "lines": [
+          "نکتہء دلپذیر تیرے لیے",
+          "کہہ گیا ہے حکیم قاآنی"
+        ]
+      },
+      {
+        "lines": [
+          "'' پیش خورشید بر مکش دیوار",
+          "خواہی ار صحن خانہ نورانی ''"
+        ]
+      }
+    ],
+    "verification": {
+      "source": "Iqbal Academy Pakistan Unicode HTML",
+      "checkedOn": "2026-08-26",
+      "note": "Promoted from the full-book Academy import for batch generation."
+    }
+  },
+  "annotations": {
+    "verseAnnotations": [
+      {
+        "verseIndex": 0,
+        "explanationUrdu": "اس شعر میں شاعر مکتب کے استاد کو ایک معمار سے تشبیہ دے رہا ہے جو پتھروں کی بجائے انسانی روحوں کی تعمیر کرتا ہے۔",
+        "englishTranslation": "The schoolmaster is a builder, whose craft is the human soul.",
+        "difficultWords": [
+          {
+            "term": "شیخ مکتب",
+            "meaningUrdu": "مکتب کا استاد"
+          },
+          {
+            "term": "عمارت گر",
+            "meaningUrdu": "تعمیر کرنے والا"
+          },
+          {
+            "term": "صنعت",
+            "meaningUrdu": "ہنر یا کام"
+          }
+        ]
+      },
+      {
+        "verseIndex": 1,
+        "explanationUrdu": "شاعر یہاں قاآنی کے ایک قول کی طرف اشارہ کر رہا ہے جو طالب علم کے لیے ایک نصیحت ہے۔",
+        "englishTranslation": "For you, a pleasant point has been stated by the sage Qa'ani.",
+        "difficultWords": [
+          {
+            "term": "نکتہء دلپذیر",
+            "meaningUrdu": "پسندیدہ بات"
+          },
+          {
+            "term": "حکیم",
+            "meaningUrdu": "دانشمند"
+          }
+        ]
+      },
+      {
+        "verseIndex": 2,
+        "explanationUrdu": "یہ فارسی شعر کا مفہوم ہے کہ اگر تم اپنے گھر کے صحن کو روشن رکھنا چاہتے ہو تو سورج کے سامنے دیوار نہ کھڑی کرو۔ یعنی حقائق اور روشنی کے راستے میں رکاوٹ نہ بنو۔",
+        "englishTranslation": "Do not raise a wall before the sun, if you desire the courtyard of the house to be luminous.",
+        "difficultWords": [
+          {
+            "term": "پیش",
+            "meaningUrdu": "سامنے"
+          },
+          {
+            "term": "خورشید",
+            "meaningUrdu": "سورج"
+          },
+          {
+            "term": "نورانی",
+            "meaningUrdu": "روشن"
+          }
+        ]
+      }
+    ],
+    "reflectionQuestion": "How does the metaphor of building a soul compare to the physical act of construction in the context of education?",
+    "takeaway": "The poem suggests that education is a process of soul-building and that one must remain open to truth and light to achieve enlightenment.",
+    "themes": [
+      "Education",
+      "Spiritual Growth",
+      "Wisdom"
+    ],
+    "historicalContext": {
+      "period": "Bal-e-Jibril (1935)",
+      "place": "Unknown",
+      "summaryUrdu": "یہ نظم بالِ جبریل کے مجموعے کا حصہ ہے جو علامہ اقبال کی پختہ فکری دور کی عکاس ہے۔",
+      "summaryEnglish": "This poem is part of the Bal-e-Jibril collection, which reflects the mature intellectual phase of Allama Iqbal.",
+      "confidence": "likely",
+      "sourceNote": "Context derived from the collection publication details provided in the metadata."
+    },
+    "editorialWarnings": [
+      "The interpretation of the Persian verse as a metaphor for spiritual openness is a common literary reading but remains an interpretation.",
+      "The specific date and location of the poem's composition are not explicitly stated in the provided metadata."
+    ]
+  }
+}

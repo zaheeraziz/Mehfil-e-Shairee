@@ -1,0 +1,147 @@
+{
+  "schemaVersion": 1,
+  "id": "bal-e-jibril-part04-30-کبھی-تنہائی-کوہ-و-دمن-عشق",
+  "status": "draft",
+  "generatedAt": "2026-08-26T13:05:15.355Z",
+  "generator": {
+    "provider": "google-gemini-ai-studio",
+    "model": "gemini-3.1-flash-lite"
+  },
+  "usage": {
+    "source": "generateContent.usageMetadata",
+    "inputTokens": 695,
+    "cachedInputTokens": 0,
+    "outputTokens": 878,
+    "thinkingTokens": 0,
+    "totalTokens": 1573
+  },
+  "cost": {
+    "currency": "USD",
+    "tier": "paid-standard",
+    "inputUsd": 0.00017375,
+    "uncachedInputUsd": 0.00017375,
+    "cachedInputUsd": 0,
+    "outputUsd": 0.001317,
+    "totalUsd": 0.00149075,
+    "rates": {
+      "inputPerMillionTokens": 0.25,
+      "cachedInputPerMillionTokens": 0.025,
+      "outputPerMillionTokens": 1.5,
+      "outputIncludesThinking": true
+    },
+    "pricingCheckedOn": "2026-06-25",
+    "pricingSourceUrl": "https://ai.google.dev/gemini-api/docs/pricing"
+  },
+  "source": {
+    "id": "bal-e-jibril-part04-30-کبھی-تنہائی-کوہ-و-دمن-عشق",
+    "title": "کبھی تنہائی کوہ و دمن عشق",
+    "sourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part04/30.htm",
+    "legacySourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part04/30.htm",
+    "sequence": 106,
+    "section": {
+      "key": "part04",
+      "kind": "rubai",
+      "collection": "بالِ جبریل · رباعیات"
+    },
+    "collection": "بالِ جبریل · رباعیات",
+    "sourceChecked": true,
+    "importStatus": "reviewed_against_iqbal_academy_html",
+    "reviewNotes": [
+      "Promoted from full-book Academy import for batch generation.",
+      "Generated explanation, translation, context, and word meanings still require editorial review before public use."
+    ],
+    "verses": [
+      {
+        "lines": [
+          "کبھی تنہائی کوہ و دمن عشق",
+          "کبھی سوز و سرور و انجمن عشق"
+        ]
+      },
+      {
+        "lines": [
+          "کبھی سرمایہ محراب و منبر",
+          "کبھی مولا علی خیبر شکن عشق!"
+        ]
+      }
+    ],
+    "verification": {
+      "source": "Iqbal Academy Pakistan Unicode HTML",
+      "checkedOn": "2026-08-26",
+      "note": "Promoted from the full-book Academy import for batch generation."
+    }
+  },
+  "annotations": {
+    "verseAnnotations": [
+      {
+        "verseIndex": 0,
+        "explanationUrdu": "اس شعر میں عشق کی مختلف کیفیات کا ذکر ہے۔ کبھی عشق تنہائی میں پہاڑوں اور میدانوں کی خاموشی میں پایا جاتا ہے، اور کبھی یہ محفلوں میں سوز و گداز اور خوشی کا باعث بنتا ہے۔",
+        "englishTranslation": "Sometimes love is the solitude of mountains and plains, sometimes love is the fervor, ecstasy, and the gathering.",
+        "difficultWords": [
+          {
+            "term": "کوہ",
+            "meaningUrdu": "پہاڑ"
+          },
+          {
+            "term": "دمن",
+            "meaningUrdu": "میدان یا پہاڑ کا دامن"
+          },
+          {
+            "term": "سوز",
+            "meaningUrdu": "جلن یا تڑپ"
+          },
+          {
+            "term": "سرور",
+            "meaningUrdu": "خوشی یا مستی"
+          },
+          {
+            "term": "انجمن",
+            "meaningUrdu": "محفل"
+          }
+        ]
+      },
+      {
+        "verseIndex": 1,
+        "explanationUrdu": "یہاں عشق کے دو پہلو دکھائے گئے ہیں۔ ایک طرف یہ مذہبی مقامات (محراب و منبر) کی اصل روح ہے، اور دوسری طرف یہ حضرت علی کرم اللہ وجہہ کی شجاعت اور خیبر فتح کرنے والی طاقت کا سرچشمہ ہے۔",
+        "englishTranslation": "Sometimes love is the capital of the prayer niche and pulpit, sometimes love is the Master Ali, the breaker of Khaybar!",
+        "difficultWords": [
+          {
+            "term": "سرمایہ",
+            "meaningUrdu": "پونجی یا اصل اثاثہ"
+          },
+          {
+            "term": "محراب",
+            "meaningUrdu": "مسجد میں امام کے کھڑے ہونے کی جگہ"
+          },
+          {
+            "term": "منبر",
+            "meaningUrdu": "وہ اونچی جگہ جہاں سے خطبہ دیا جاتا ہے"
+          },
+          {
+            "term": "خیبر شکن",
+            "meaningUrdu": "خیبر کو فتح کرنے والا"
+          }
+        ]
+      }
+    ],
+    "reflectionQuestion": "How does the poet reconcile the quiet, solitary nature of love with its manifestation in public, historical, and religious spheres?",
+    "takeaway": "The poem suggests that love is a multifaceted force that encompasses both personal spiritual solitude and active, heroic engagement with the world.",
+    "themes": [
+      "Nature of Love",
+      "Spirituality",
+      "Heroism",
+      "Religious Devotion"
+    ],
+    "historicalContext": {
+      "period": "Bal-e-Jibril (1935)",
+      "place": "Unknown",
+      "summaryUrdu": "یہ رباعی اقبال کے مجموعہ کلام 'بالِ جبریل' کا حصہ ہے جو 1935 میں شائع ہوا۔ اس مخصوص رباعی کے لکھنے کے مقام اور وقت کے بارے میں کوئی حتمی تاریخی ریکارڈ موجود نہیں ہے۔",
+      "summaryEnglish": "This rubai is part of Iqbal's collection 'Bal-e-Jibril', published in 1935. There is no specific historical record regarding the exact time or place of composition for this specific poem.",
+      "confidence": "likely",
+      "sourceNote": "Context is derived from the publication history of the collection Bal-e-Jibril."
+    },
+    "editorialWarnings": [
+      "The interpretation of 'Mihrab-o-Minbar' as the essence of religious institutions is a common literary reading but remains an interpretation.",
+      "The historical context is based on the collection's publication date, not the specific date of composition for this rubai."
+    ]
+  }
+}

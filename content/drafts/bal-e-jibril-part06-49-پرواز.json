@@ -1,0 +1,173 @@
+{
+  "schemaVersion": 1,
+  "id": "bal-e-jibril-part06-49-پرواز",
+  "status": "draft",
+  "generatedAt": "2026-08-26T13:40:12.382Z",
+  "generator": {
+    "provider": "google-gemini-ai-studio",
+    "model": "gemini-3.1-flash-lite"
+  },
+  "usage": {
+    "source": "generateContent.usageMetadata",
+    "inputTokens": 765,
+    "cachedInputTokens": 0,
+    "outputTokens": 950,
+    "thinkingTokens": 0,
+    "totalTokens": 1715
+  },
+  "cost": {
+    "currency": "USD",
+    "tier": "paid-standard",
+    "inputUsd": 0.00019125,
+    "uncachedInputUsd": 0.00019125,
+    "cachedInputUsd": 0,
+    "outputUsd": 0.001425,
+    "totalUsd": 0.00161625,
+    "rates": {
+      "inputPerMillionTokens": 0.25,
+      "cachedInputPerMillionTokens": 0.025,
+      "outputPerMillionTokens": 1.5,
+      "outputIncludesThinking": true
+    },
+    "pricingCheckedOn": "2026-06-25",
+    "pricingSourceUrl": "https://ai.google.dev/gemini-api/docs/pricing"
+  },
+  "source": {
+    "id": "bal-e-jibril-part06-49-پرواز",
+    "title": "پرواز",
+    "sourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part06/49.htm",
+    "legacySourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part06/49.htm",
+    "sequence": 167,
+    "section": {
+      "key": "part06",
+      "kind": "poem",
+      "collection": "بالِ جبریل · منظومات"
+    },
+    "collection": "بالِ جبریل · منظومات",
+    "sourceChecked": true,
+    "importStatus": "reviewed_against_iqbal_academy_html",
+    "reviewNotes": [
+      "Promoted from full-book Academy import for batch generation.",
+      "Generated explanation, translation, context, and word meanings still require editorial review before public use."
+    ],
+    "verses": [
+      {
+        "lines": [
+          "کہا درخت نے اک روز مرغ صحرا سے",
+          "ستم پہ غم کدئہ رنگ و بو کی ہے بنیاد"
+        ]
+      },
+      {
+        "lines": [
+          "خدا مجھے بھی اگر بال و پر عطا کرتا",
+          "شگفتہ اور بھی ہوتا یہ عالم ایجاد"
+        ]
+      },
+      {
+        "lines": [
+          "دیا جواب اسے خوب مرغ صحرا نے",
+          "غضب ہے، داد کو سمجھا ہوا ہے تو بیداد!"
+        ]
+      },
+      {
+        "lines": [
+          "جہاں میں لذت پرواز حق نہیں اس کا",
+          "وجود جس کا نہیں جذب خاک سے آزاد"
+        ]
+      }
+    ],
+    "verification": {
+      "source": "Iqbal Academy Pakistan Unicode HTML",
+      "checkedOn": "2026-08-26",
+      "note": "Promoted from the full-book Academy import for batch generation."
+    }
+  },
+  "annotations": {
+    "verseAnnotations": [
+      {
+        "verseIndex": 0,
+        "explanationUrdu": "درخت مرغِ صحرا سے مخاطب ہو کر کہتا ہے کہ یہ دنیا جو رنگ و بو سے بھری ہے، اس کی بنیاد ہی ظلم اور دکھ پر رکھی گئی ہے۔",
+        "englishTranslation": "The tree said one day to the desert bird, the foundation of this world of color and scent is based on oppression.",
+        "difficultWords": [
+          {
+            "term": "مرغ صحرا",
+            "meaningUrdu": "صحرا کا پرندہ"
+          },
+          {
+            "term": "غم کدئہ",
+            "meaningUrdu": "دکھ کا گھر"
+          }
+        ]
+      },
+      {
+        "verseIndex": 1,
+        "explanationUrdu": "درخت اپنی خواہش کا اظہار کرتا ہے کہ اگر خدا اسے بھی پرندوں کی طرح پر عطا کرتا تو وہ اڑ کر اس دنیا کی خوبصورتی میں مزید اضافہ کرتا۔",
+        "englishTranslation": "If God had also granted me wings, this world of creation would have been even more blossomed.",
+        "difficultWords": [
+          {
+            "term": "بال و پر",
+            "meaningUrdu": "پر اور بازو"
+          },
+          {
+            "term": "شگفتہ",
+            "meaningUrdu": "کھلا ہوا یا خوش"
+          },
+          {
+            "term": "عالم ایجاد",
+            "meaningUrdu": "تخلیق کی دنیا"
+          }
+        ]
+      },
+      {
+        "verseIndex": 2,
+        "explanationUrdu": "مرغِ صحرا درخت کو جواب دیتا ہے کہ یہ کتنی عجیب بات ہے کہ تم انصاف کی تعریف کو ظلم سمجھ بیٹھے ہو۔",
+        "englishTranslation": "The desert bird gave him a fitting reply, it is a calamity that you have mistaken justice for injustice!",
+        "difficultWords": [
+          {
+            "term": "داد",
+            "meaningUrdu": "انصاف"
+          },
+          {
+            "term": "بیداد",
+            "meaningUrdu": "ظلم"
+          }
+        ]
+      },
+      {
+        "verseIndex": 3,
+        "explanationUrdu": "پرندہ کہتا ہے کہ پرواز کا حق صرف اسی کو ہے جو زمین کی کشش اور مادی وابستگیوں سے آزاد ہو چکا ہو۔",
+        "englishTranslation": "In this world, the pleasure of flight is not the right of one whose existence is not free from the attraction of the earth.",
+        "difficultWords": [
+          {
+            "term": "لذت پرواز",
+            "meaningUrdu": "اڑنے کا مزہ"
+          },
+          {
+            "term": "جذب خاک",
+            "meaningUrdu": "مٹی کی کشش"
+          }
+        ]
+      }
+    ],
+    "reflectionQuestion": "How does the desert bird's definition of 'flight' challenge the tree's perception of its own limitations?",
+    "takeaway": "True freedom and the ability to transcend one's circumstances require detachment from material attachments, rather than merely desiring external capabilities.",
+    "themes": [
+      "Freedom",
+      "Perspective",
+      "Materialism vs Spirituality",
+      "Nature"
+    ],
+    "historicalContext": {
+      "period": "Bal-e-Jibril (1935)",
+      "place": "Unknown",
+      "summaryUrdu": "یہ نظم علامہ اقبال کی کتاب بالِ جبریل میں شامل ہے جو 1935 میں شائع ہوئی۔",
+      "summaryEnglish": "This poem is part of Allama Iqbal's collection Bal-e-Jibril, published in 1935.",
+      "confidence": "likely",
+      "sourceNote": "Context derived from the collection publication details provided in the metadata."
+    },
+    "editorialWarnings": [
+      "The interpretation of 'juzb-e-khak' as material attachment is a common literary reading but remains an interpretation.",
+      "The dialogue format is a stylistic device and should not be taken as a literal historical event."
+    ]
+  }
+}

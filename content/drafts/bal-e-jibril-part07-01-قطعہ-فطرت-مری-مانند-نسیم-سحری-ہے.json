@@ -1,0 +1,135 @@
+{
+  "schemaVersion": 1,
+  "id": "bal-e-jibril-part07-01-قطعہ-فطرت-مری-مانند-نسیم-سحری-ہے",
+  "status": "draft",
+  "generatedAt": "2026-08-26T13:43:08.386Z",
+  "generator": {
+    "provider": "google-gemini-ai-studio",
+    "model": "gemini-3.1-flash-lite"
+  },
+  "usage": {
+    "source": "generateContent.usageMetadata",
+    "inputTokens": 752,
+    "cachedInputTokens": 0,
+    "outputTokens": 753,
+    "thinkingTokens": 0,
+    "totalTokens": 1505
+  },
+  "cost": {
+    "currency": "USD",
+    "tier": "paid-standard",
+    "inputUsd": 0.000188,
+    "uncachedInputUsd": 0.000188,
+    "cachedInputUsd": 0,
+    "outputUsd": 0.0011294999999999999,
+    "totalUsd": 0.0013174999999999999,
+    "rates": {
+      "inputPerMillionTokens": 0.25,
+      "cachedInputPerMillionTokens": 0.025,
+      "outputPerMillionTokens": 1.5,
+      "outputIncludesThinking": true
+    },
+    "pricingCheckedOn": "2026-06-25",
+    "pricingSourceUrl": "https://ai.google.dev/gemini-api/docs/pricing"
+  },
+  "source": {
+    "id": "bal-e-jibril-part07-01-قطعہ-فطرت-مری-مانند-نسیم-سحری-ہے",
+    "title": "قطعہ فطرت مری مانند نسیم سحری ہے",
+    "sourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part07/01.htm",
+    "legacySourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part07/01.htm",
+    "sequence": 178,
+    "section": {
+      "key": "part07",
+      "kind": "qita",
+      "collection": "بالِ جبریل · قطعہ"
+    },
+    "collection": "بالِ جبریل · قطعہ",
+    "sourceChecked": true,
+    "importStatus": "reviewed_against_iqbal_academy_html",
+    "reviewNotes": [
+      "Promoted from full-book Academy import for batch generation.",
+      "Generated explanation, translation, context, and word meanings still require editorial review before public use."
+    ],
+    "verses": [
+      {
+        "lines": [
+          "فطرت مری مانند نسیم سحری ہے",
+          "رفتار ہے میری کبھی آہستہ، کبھی تیز"
+        ]
+      },
+      {
+        "lines": [
+          "پہناتا ہوں اطلس کی قبا لالہ و گل کو",
+          "کرتا ہوں سر خار کو سوزن کی طرح تیز"
+        ]
+      }
+    ],
+    "verification": {
+      "source": "Iqbal Academy Pakistan Unicode HTML",
+      "checkedOn": "2026-08-26",
+      "note": "Promoted from the full-book Academy import for batch generation."
+    }
+  },
+  "annotations": {
+    "verseAnnotations": [
+      {
+        "verseIndex": 0,
+        "explanationUrdu": "شاعر یہاں اپنی فطرت کا موازنہ صبح کی ٹھنڈی ہوا سے کر رہا ہے۔ اس کا مطلب یہ ہو سکتا ہے کہ شاعر کا مزاج یا خیالات کبھی بہت پرسکون اور دھیمے ہوتے ہیں اور کبھی بہت متحرک اور تیز۔",
+        "englishTranslation": "My nature is like the morning breeze; my pace is sometimes slow, sometimes fast.",
+        "difficultWords": [
+          {
+            "term": "فطرت",
+            "meaningUrdu": "مزاج، سرشت"
+          },
+          {
+            "term": "نسیم سحری",
+            "meaningUrdu": "صبح کی ٹھنڈی ہوا"
+          }
+        ]
+      },
+      {
+        "verseIndex": 1,
+        "explanationUrdu": "یہاں شاعر قدرت کے حسن کو سنوارنے کا ذکر کر رہا ہے۔ وہ پھولوں کو خوبصورت لباس پہنانے اور کانٹوں کو سوئی کی طرح تیز کرنے کی بات کرتا ہے، جو تخلیقی عمل یا فطرت کے تغیر کی علامت ہو سکتی ہے۔",
+        "englishTranslation": "I clothe the tulip and the rose in satin; I make the thorn sharp like a needle.",
+        "difficultWords": [
+          {
+            "term": "اطلس",
+            "meaningUrdu": "ایک قسم کا ریشمی کپڑا"
+          },
+          {
+            "term": "قبا",
+            "meaningUrdu": "لباس، چوغہ"
+          },
+          {
+            "term": "خار",
+            "meaningUrdu": "کانٹا"
+          },
+          {
+            "term": "سوزن",
+            "meaningUrdu": "سوئی"
+          }
+        ]
+      }
+    ],
+    "reflectionQuestion": "How does the poet's comparison of his own nature to the morning breeze change your understanding of his creative process?",
+    "takeaway": "The poem illustrates the duality of nature and the poet's role in shaping or observing the delicate and sharp aspects of the world.",
+    "themes": [
+      "Nature",
+      "Creativity",
+      "Human temperament"
+    ],
+    "historicalContext": {
+      "period": "Bal-e-Jibril (1935)",
+      "place": "Unknown",
+      "summaryUrdu": "یہ قطعہ علامہ اقبال کی کتاب 'بالِ جبریل' کے ساتویں حصے میں شامل ہے۔ اس مجموعے کی اشاعت 1935 میں ہوئی۔",
+      "summaryEnglish": "This qita is included in the seventh part of Allama Iqbal's collection 'Bal-e-Jibril', which was published in 1935.",
+      "confidence": "likely",
+      "sourceNote": "Context is derived from the collection-level publication data of Bal-e-Jibril."
+    },
+    "editorialWarnings": [
+      "The interpretation of the poet's 'nature' as a metaphor for his creative process is a subjective reading.",
+      "The specific intent behind the imagery of 'sharpening the thorn' remains open to multiple philosophical interpretations.",
+      "The historical context is based on the collection's publication date, as no specific date or place is provided for this individual qita."
+    ]
+  }
+}

@@ -1,0 +1,212 @@
+{
+  "schemaVersion": 1,
+  "id": "bal-e-jibril-part06-47-ابلیس-کی-عرضداشت",
+  "status": "draft",
+  "generatedAt": "2026-08-26T13:39:24.570Z",
+  "generator": {
+    "provider": "google-gemini-ai-studio",
+    "model": "gemini-3.1-flash-lite"
+  },
+  "usage": {
+    "source": "generateContent.usageMetadata",
+    "inputTokens": 841,
+    "cachedInputTokens": 0,
+    "outputTokens": 1302,
+    "thinkingTokens": 0,
+    "totalTokens": 2143
+  },
+  "cost": {
+    "currency": "USD",
+    "tier": "paid-standard",
+    "inputUsd": 0.00021025,
+    "uncachedInputUsd": 0.00021025,
+    "cachedInputUsd": 0,
+    "outputUsd": 0.0019529999999999999,
+    "totalUsd": 0.00216325,
+    "rates": {
+      "inputPerMillionTokens": 0.25,
+      "cachedInputPerMillionTokens": 0.025,
+      "outputPerMillionTokens": 1.5,
+      "outputIncludesThinking": true
+    },
+    "pricingCheckedOn": "2026-06-25",
+    "pricingSourceUrl": "https://ai.google.dev/gemini-api/docs/pricing"
+  },
+  "source": {
+    "id": "bal-e-jibril-part06-47-ابلیس-کی-عرضداشت",
+    "title": "ابلیس کی عرضداشت",
+    "sourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part06/47.htm",
+    "legacySourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part06/47.htm",
+    "sequence": 165,
+    "section": {
+      "key": "part06",
+      "kind": "poem",
+      "collection": "بالِ جبریل · منظومات"
+    },
+    "collection": "بالِ جبریل · منظومات",
+    "sourceChecked": true,
+    "importStatus": "reviewed_against_iqbal_academy_html",
+    "reviewNotes": [
+      "Promoted from full-book Academy import for batch generation.",
+      "Generated explanation, translation, context, and word meanings still require editorial review before public use.",
+      "Odd number of imported lines (11); last line requires review.",
+      "Importer repair: Removed a stray punctuation artifact and restored the official final line."
+    ],
+    "verses": [
+      {
+        "lines": [
+          "کہتا تھا عزازیل خداوند جہاں سے",
+          "پرکالہء آتش ہوئی آدم کی کف خاک!"
+        ]
+      },
+      {
+        "lines": [
+          "جاں لاغر و تن فربہ و ملبوس بدن زیب",
+          "دل نزع کی حالت میں، خرد پختہ و چالاک!"
+        ]
+      },
+      {
+        "lines": [
+          "ناپاک جسے کہتی تھی مشرق کی شریعت",
+          "مغرب کے فقیہوں کا یہ فتوی ہے کہ ہے پاک!"
+        ]
+      },
+      {
+        "lines": [
+          "تجھ کو نہیں معلوم کہ حوران بہشتی",
+          "ویرانی جنت کے تصور سے ہیں غم ناک؟"
+        ]
+      },
+      {
+        "lines": [
+          "جمہور کے ابلیس ہیں ارباب سیاست",
+          "باقی نہیں اب میری ضرورت تہ افلاک!"
+        ]
+      }
+    ],
+    "verification": {
+      "source": "Iqbal Academy Pakistan Unicode HTML",
+      "checkedOn": "2026-08-26",
+      "note": "Promoted from the full-book Academy import for batch generation."
+    }
+  },
+  "annotations": {
+    "verseAnnotations": [
+      {
+        "verseIndex": 0,
+        "explanationUrdu": "اس شعر میں ابلیس خدا سے مخاطب ہو کر کہتا ہے کہ انسان کی تخلیق کے بعد سے دنیا میں فساد اور آگ کی طرح تباہی پھیل گئی ہے۔",
+        "englishTranslation": "Azazil was saying to the Lord of the world, 'The handful of dust that was Adam has become a spark of fire!'",
+        "difficultWords": [
+          {
+            "term": "عزازیل",
+            "meaningUrdu": "ابلیس کا اصلی نام"
+          },
+          {
+            "term": "پرکالہء آتش",
+            "meaningUrdu": "آگ کا ٹکڑا"
+          },
+          {
+            "term": "کف خاک",
+            "meaningUrdu": "مٹھی بھر مٹی"
+          }
+        ]
+      },
+      {
+        "verseIndex": 1,
+        "explanationUrdu": "یہاں ابلیس انسان کی ظاہری شان و شوکت اور اندرونی روحانی کمزوری کا تضاد بیان کر رہا ہے کہ جسم تو خوبصورت ہے مگر روح مردہ ہے۔",
+        "englishTranslation": "The soul is weak, the body is stout and well-dressed, the heart is in the state of death-throes, while the intellect is mature and cunning!",
+        "difficultWords": [
+          {
+            "term": "لاغر",
+            "meaningUrdu": "کمزور"
+          },
+          {
+            "term": "فربہ",
+            "meaningUrdu": "موٹا"
+          },
+          {
+            "term": "نزع",
+            "meaningUrdu": "جان نکلنے کا وقت"
+          },
+          {
+            "term": "خرد",
+            "meaningUrdu": "عقل"
+          }
+        ]
+      },
+      {
+        "verseIndex": 2,
+        "explanationUrdu": "ابلیس مغرب کے مادہ پرست فلسفے پر تنقید کر رہا ہے کہ جو چیزیں اخلاقی طور پر غلط تھیں، اب انہیں جدید دور میں درست قرار دیا جا رہا ہے۔",
+        "englishTranslation": "That which the Sharia of the East used to call impure, the jurists of the West have issued a fatwa that it is pure!",
+        "difficultWords": [
+          {
+            "term": "شریعت",
+            "meaningUrdu": "اسلامی قانون"
+          },
+          {
+            "term": "فقیہوں",
+            "meaningUrdu": "فقہ کے جاننے والے"
+          },
+          {
+            "term": "فتوی",
+            "meaningUrdu": "شرعی فیصلہ"
+          }
+        ]
+      },
+      {
+        "verseIndex": 3,
+        "explanationUrdu": "ابلیس خدا سے سوال کرتا ہے کہ کیا آپ کو معلوم ہے کہ جنت کی حوریں بھی اس دنیا کی ویرانی اور انسانوں کے حال پر غمگین ہیں۔",
+        "englishTranslation": "Do You not know that the houris of Paradise are sorrowful at the thought of the desolation of Paradise?",
+        "difficultWords": [
+          {
+            "term": "حوران بہشتی",
+            "meaningUrdu": "جنت کی حوریں"
+          },
+          {
+            "term": "غم ناک",
+            "meaningUrdu": "غمگین"
+          }
+        ]
+      },
+      {
+        "verseIndex": 4,
+        "explanationUrdu": "یہاں ابلیس کا کہنا ہے کہ آج کے سیاستدان اس سے زیادہ برائی پھیلا رہے ہیں، اس لیے اب اس کے اپنے وجود کی ضرورت نہیں رہی۔",
+        "englishTranslation": "The masters of politics are the Satans of the masses; there is no need for me anymore under the heavens!",
+        "difficultWords": [
+          {
+            "term": "جمہور",
+            "meaningUrdu": "عوام"
+          },
+          {
+            "term": "ارباب سیاست",
+            "meaningUrdu": "سیاستدان"
+          },
+          {
+            "term": "تہ افلاک",
+            "meaningUrdu": "آسمانوں کے نیچے"
+          }
+        ]
+      }
+    ],
+    "reflectionQuestion": "How does the poet use the character of Iblis to critique modern political and social structures?",
+    "takeaway": "The poem suggests that modern human intellect and political systems have surpassed traditional concepts of evil in their capacity for destruction.",
+    "themes": [
+      "Critique of Western materialism",
+      "Moral decay",
+      "Political corruption",
+      "Human nature"
+    ],
+    "historicalContext": {
+      "period": "Bal-e-Jibril (1935)",
+      "place": "Unknown",
+      "summaryUrdu": "یہ نظم علامہ اقبال کی کتاب بالِ جبریل کا حصہ ہے جو 1935 میں شائع ہوئی۔ اس نظم کے مخصوص مقامِ تحریر کے بارے میں کوئی حتمی معلومات موجود نہیں ہیں۔",
+      "summaryEnglish": "This poem is part of Allama Iqbal's collection 'Bal-e-Jibril', published in 1935. There is no specific information regarding the place of composition for this poem.",
+      "confidence": "likely",
+      "sourceNote": "Context derived from the collection publication date provided in the metadata."
+    },
+    "editorialWarnings": [
+      "The interpretation of Iblis as a critic of modernity is a common literary reading but remains subjective.",
+      "The poem contains 10 lines (5 couplets); the source note mentions an odd number of lines (11), which may indicate a structural discrepancy in the source file that requires further verification."
+    ]
+  }
+}

@@ -1,0 +1,396 @@
+{
+  "schemaVersion": 1,
+  "id": "bal-e-jibril-part06-08-فرشتوں-کاگیت",
+  "status": "draft",
+  "generatedAt": "2026-08-26T13:12:37.924Z",
+  "generator": {
+    "provider": "google-gemini-ai-studio",
+    "model": "gemini-3.1-flash-lite"
+  },
+  "usage": {
+    "source": "generateContent.usageMetadata",
+    "inputTokens": 1034,
+    "cachedInputTokens": 0,
+    "outputTokens": 2732,
+    "thinkingTokens": 0,
+    "totalTokens": 3766
+  },
+  "cost": {
+    "currency": "USD",
+    "tier": "paid-standard",
+    "inputUsd": 0.0002585,
+    "uncachedInputUsd": 0.0002585,
+    "cachedInputUsd": 0,
+    "outputUsd": 0.004098,
+    "totalUsd": 0.0043565,
+    "rates": {
+      "inputPerMillionTokens": 0.25,
+      "cachedInputPerMillionTokens": 0.025,
+      "outputPerMillionTokens": 1.5,
+      "outputIncludesThinking": true
+    },
+    "pricingCheckedOn": "2026-06-25",
+    "pricingSourceUrl": "https://ai.google.dev/gemini-api/docs/pricing"
+  },
+  "source": {
+    "id": "bal-e-jibril-part06-08-فرشتوں-کاگیت",
+    "title": "فرشتوں کاگیت",
+    "sourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part06/08.htm",
+    "legacySourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part06/08.htm",
+    "sequence": 126,
+    "section": {
+      "key": "part06",
+      "kind": "poem",
+      "collection": "بالِ جبریل · منظومات"
+    },
+    "collection": "بالِ جبریل · منظومات",
+    "sourceChecked": true,
+    "importStatus": "reviewed_against_iqbal_academy_html",
+    "reviewNotes": [
+      "Promoted from full-book Academy import for batch generation.",
+      "Generated explanation, translation, context, and word meanings still require editorial review before public use."
+    ],
+    "verses": [
+      {
+        "lines": [
+          "عقل ہے بے زمام ابھی، عشق ہے بے مقام ابھی",
+          "نقش گر، ازل! ترا نقش ہے نا تمام ابھی"
+        ]
+      },
+      {
+        "lines": [
+          "خلق خدا کی گھات میں رند و فقیہ و میر و پیر",
+          "تیرے جہاں میں ہے وہی گردش صبح و شام ابھی"
+        ]
+      },
+      {
+        "lines": [
+          "تیرے امیر مال مست، تیرے فقیر حال مست",
+          "بندہ ہے کوچہ گرد ابھی، خواجہ بلند بام ابھی"
+        ]
+      },
+      {
+        "lines": [
+          "دانش و دین و علم و فن بندگی ہوس تمام",
+          "عشق گرہ کشاے کا فیض نہیں ہے عام ابھی"
+        ]
+      },
+      {
+        "lines": [
+          "جوہر زندگی ہے عشق، جوہر عشق ہے خودی",
+          "آہ کہ ہے یہ تیغ تیز پردگی نیام ابھی!"
+        ]
+      },
+      {
+        "lines": [
+          "فرمان خدا",
+          "( فرشتوں سے ("
+        ]
+      },
+      {
+        "lines": [
+          "اٹھو! مری دنیا کے غریبوں کو جگا دو",
+          "کاخ امرا کے در و دیوار ہلا دو"
+        ]
+      },
+      {
+        "lines": [
+          "گرماؤ غلاموں کا لہو سوز یقیں سے",
+          "کنجشک فرومایہ کو شاہیں سے لڑا دو"
+        ]
+      },
+      {
+        "lines": [
+          "سلطانی جمہور کا آتا ہے زمانہ",
+          "جو نقش کہن تم کو نظر آئے، مٹا دو"
+        ]
+      },
+      {
+        "lines": [
+          "جس کھیت سے دہقاں کو میسر نہیں روزی",
+          "اس کھیت کے ہر خوشہ گندم کو جلا دو"
+        ]
+      },
+      {
+        "lines": [
+          "کیوں خالق و مخلوق میں حائل رہیں پردے",
+          "پیران کلیسا کو کلیسا سے اٹھا دو"
+        ]
+      },
+      {
+        "lines": [
+          "حق را بسجودے، صنماں را بطوافے",
+          "بہتر ہے چراغ حرم و دیر بجھا دو"
+        ]
+      },
+      {
+        "lines": [
+          "میں ناخوش و بیزار ہوں مرمر کی سلوں سے",
+          "میرے لیے مٹی کا حرم اور بنا دو"
+        ]
+      },
+      {
+        "lines": [
+          "تہذیب نوی کارگہ شیشہ گراں ہے",
+          "آداب جنوں شاعر مشرق کو سکھا دو!"
+        ]
+      }
+    ],
+    "verification": {
+      "source": "Iqbal Academy Pakistan Unicode HTML",
+      "checkedOn": "2026-08-26",
+      "note": "Promoted from the full-book Academy import for batch generation."
+    }
+  },
+  "annotations": {
+    "verseAnnotations": [
+      {
+        "verseIndex": 0,
+        "explanationUrdu": "اس شعر میں فرشتوں کی جانب سے انسانی دنیا کی حالت پر تشویش کا اظہار کیا گیا ہے۔ عقل اور عشق دونوں توازن کھو چکے ہیں اور تخلیقِ انسانی ابھی تک اپنی تکمیل کی منتظر معلوم ہوتی ہے۔",
+        "englishTranslation": "Reason is currently unbridled, and love is without a station; O Creator of the beginning, Your creation is still incomplete.",
+        "difficultWords": [
+          {
+            "term": "بے زمام",
+            "meaningUrdu": "لگام کے بغیر، بے قابو"
+          },
+          {
+            "term": "نقش گر",
+            "meaningUrdu": "تصویر بنانے والا، خالق"
+          },
+          {
+            "term": "نا تمام",
+            "meaningUrdu": "ادھورا"
+          }
+        ]
+      },
+      {
+        "verseIndex": 1,
+        "explanationUrdu": "یہاں معاشرے کے مختلف طبقات کا ذکر ہے جو ایک دوسرے کے خلاف سازشوں میں مصروف ہیں۔ دنیا کا نظام وہی پرانا اور فرسودہ معلوم ہوتا ہے۔",
+        "englishTranslation": "The libertine, the jurist, the leader, and the saint are all in ambush for God's creation; in Your world, the cycle of day and night remains the same.",
+        "difficultWords": [
+          {
+            "term": "گھات",
+            "meaningUrdu": "کمین گاہ، تاک"
+          },
+          {
+            "term": "رند",
+            "meaningUrdu": "شرابی، بے باک شخص"
+          },
+          {
+            "term": "فقیہ",
+            "meaningUrdu": "شریعت کا عالم"
+          }
+        ]
+      },
+      {
+        "verseIndex": 2,
+        "explanationUrdu": "معاشرتی تضاد کی عکاسی کی گئی ہے جہاں امیر اپنی دولت میں مست ہیں اور غریب اپنی حالت میں۔ طاقت کا توازن ابھی بھی اونچے طبقے کے ہاتھ میں ہے۔",
+        "englishTranslation": "Your rich are intoxicated with wealth, Your poor are intoxicated with their state; the servant is still a wanderer in the lanes, while the master remains on the high roof.",
+        "difficultWords": [
+          {
+            "term": "مال مست",
+            "meaningUrdu": "دولت کے نشے میں چور"
+          },
+          {
+            "term": "کوچہ گرد",
+            "meaningUrdu": "گلیوں میں پھرنے والا"
+          },
+          {
+            "term": "بلند بام",
+            "meaningUrdu": "اونچی چھت والا، صاحبِ اختیار"
+          }
+        ]
+      },
+      {
+        "verseIndex": 3,
+        "explanationUrdu": "علم و دانش کے باوجود انسانیت ہوس کا شکار ہے۔ عشق کی وہ قوت جو مشکلات کو حل کر سکتی ہے، ابھی عام نہیں ہوئی ہے۔",
+        "englishTranslation": "Wisdom, faith, knowledge, and art are all consumed by greed; the grace of the problem-solving love is not yet common.",
+        "difficultWords": [
+          {
+            "term": "ہوس",
+            "meaningUrdu": "لالچ، خواہش"
+          },
+          {
+            "term": "گرہ کشاے",
+            "meaningUrdu": "مشکل حل کرنے والا"
+          }
+        ]
+      },
+      {
+        "verseIndex": 4,
+        "explanationUrdu": "زندگی اور عشق کا جوہر خودی ہے۔ شاعر افسوس کا اظہار کر رہا ہے کہ یہ تیز تلوار ابھی تک نیام میں چھپی ہوئی ہے اور اپنی صلاحیت کا اظہار نہیں کر پا رہی۔",
+        "englishTranslation": "The essence of life is love, the essence of love is the self; alas, this sharp sword is still hidden in the scabbard!",
+        "difficultWords": [
+          {
+            "term": "جوہر",
+            "meaningUrdu": "اصل، خوبی"
+          },
+          {
+            "term": "تیغ تیز",
+            "meaningUrdu": "تیز تلوار"
+          },
+          {
+            "term": "نیام",
+            "meaningUrdu": "تلوار کا غلاف"
+          }
+        ]
+      },
+      {
+        "verseIndex": 5,
+        "explanationUrdu": "یہاں سے خدا کا فرشتوں کو حکم شروع ہوتا ہے جس میں دنیا کی تبدیلی کا مطالبہ کیا گیا ہے۔",
+        "englishTranslation": "God's Command (to the angels):",
+        "difficultWords": []
+      },
+      {
+        "verseIndex": 6,
+        "explanationUrdu": "خدا کی طرف سے غریبوں کو بیدار کرنے اور ظالم حکمرانوں کے نظام کو درہم برہم کرنے کا حکم دیا جا رہا ہے۔",
+        "englishTranslation": "Arise! Awaken the poor of My world, shake the doors and walls of the palaces of the rich.",
+        "difficultWords": [
+          {
+            "term": "کاخ",
+            "meaningUrdu": "محل"
+          }
+        ]
+      },
+      {
+        "verseIndex": 7,
+        "explanationUrdu": "غلاموں میں یقین کی حرارت پیدا کرنے اور کمزوروں کو طاقتوروں کے خلاف کھڑا کرنے کی تلقین کی گئی ہے۔",
+        "englishTranslation": "Warm the blood of the slaves with the heat of conviction, make the humble sparrow fight the hawk.",
+        "difficultWords": [
+          {
+            "term": "کنجشک",
+            "meaningUrdu": "چڑیا"
+          },
+          {
+            "term": "فرومایہ",
+            "meaningUrdu": "کم حیثیت، کمزور"
+          },
+          {
+            "term": "شاہیں",
+            "meaningUrdu": "باز، عقاب"
+          }
+        ]
+      },
+      {
+        "verseIndex": 8,
+        "explanationUrdu": "جمہوریت کے دور کی نوید سنائی گئی ہے اور پرانے فرسودہ نظام کو مٹانے کا حکم دیا گیا ہے۔",
+        "englishTranslation": "The era of the rule of the masses is coming; whatever old patterns you see, erase them.",
+        "difficultWords": [
+          {
+            "term": "سلطانی جمہور",
+            "meaningUrdu": "عوام کی حکمرانی"
+          },
+          {
+            "term": "نقش کہن",
+            "meaningUrdu": "پرانے نشانات یا نظام"
+          }
+        ]
+      },
+      {
+        "verseIndex": 9,
+        "explanationUrdu": "استحصال کرنے والے نظام کے خلاف سخت ردعمل کا اظہار ہے، جہاں کسان کو اس کی محنت کا پھل نہیں ملتا۔",
+        "englishTranslation": "The field from which the farmer cannot obtain his livelihood, burn every ear of wheat of that field.",
+        "difficultWords": [
+          {
+            "term": "دہقاں",
+            "meaningUrdu": "کسان"
+          },
+          {
+            "term": "خوشہ گندم",
+            "meaningUrdu": "گندم کی بالی"
+          }
+        ]
+      },
+      {
+        "verseIndex": 10,
+        "explanationUrdu": "مذہبی پیشواؤں پر تنقید کی گئی ہے جو خدا اور بندے کے درمیان رکاوٹ بنے ہوئے ہیں۔",
+        "englishTranslation": "Why should veils remain between the Creator and the created? Remove the priests of the church from the church.",
+        "difficultWords": [
+          {
+            "term": "حائل",
+            "meaningUrdu": "رکاوٹ"
+          },
+          {
+            "term": "پیران کلیسا",
+            "meaningUrdu": "چرچ کے مذہبی پیشوا"
+          }
+        ]
+      },
+      {
+        "verseIndex": 11,
+        "explanationUrdu": "مذہبی رسومات اور بت پرستی کے خلاف ایک سخت پیغام ہے، جس میں ظاہری عبادت گاہوں کی اہمیت کو کم کیا گیا ہے۔",
+        "englishTranslation": "For God, a prostration; for idols, a circumambulation; it is better to extinguish the lamps of the temple and the mosque.",
+        "difficultWords": [
+          {
+            "term": "صنماں",
+            "meaningUrdu": "بت"
+          },
+          {
+            "term": "طواف",
+            "meaningUrdu": "گرد چکر لگانا"
+          },
+          {
+            "term": "دیر",
+            "meaningUrdu": "مندر، عبادت گاہ"
+          }
+        ]
+      },
+      {
+        "verseIndex": 12,
+        "explanationUrdu": "مادی شان و شوکت سے بیزاری کا اظہار ہے اور سادگی پر مبنی روحانیت کی خواہش کی گئی ہے۔",
+        "englishTranslation": "I am displeased and weary of marble slabs; build for me a sanctuary of clay instead.",
+        "difficultWords": [
+          {
+            "term": "بیزار",
+            "meaningUrdu": "تنگ، ناخوش"
+          },
+          {
+            "term": "سلوں",
+            "meaningUrdu": "پتھر کی بڑی سلیں"
+          }
+        ]
+      },
+      {
+        "verseIndex": 13,
+        "explanationUrdu": "جدید تہذیب کو نازک اور غیر پائیدار قرار دیا گیا ہے اور شاعرِ مشرق کو جنون کے آداب سکھانے کا حکم دیا گیا ہے۔",
+        "englishTranslation": "The new civilization is a workshop of glassmakers; teach the poet of the East the manners of madness!",
+        "difficultWords": [
+          {
+            "term": "تہذیب نوی",
+            "meaningUrdu": "جدید تہذیب"
+          },
+          {
+            "term": "کارگہ شیشہ گراں",
+            "meaningUrdu": "شیشہ بنانے والوں کی ورکشاپ"
+          },
+          {
+            "term": "آداب جنوں",
+            "meaningUrdu": "دیوانگی کے طریقے"
+          }
+        ]
+      }
+    ],
+    "reflectionQuestion": "How does the poet contrast the 'palaces of the rich' with the 'sanctuary of clay' in the context of spiritual and social reform?",
+    "takeaway": "The poem serves as a revolutionary call to dismantle oppressive social structures and superficial religious practices, advocating for a return to authentic, self-aware, and simple spiritual values.",
+    "themes": [
+      "Social Justice",
+      "Revolution",
+      "Critique of Materialism",
+      "Spiritual Awakening",
+      "Selfhood (Khudi)"
+    ],
+    "historicalContext": {
+      "period": "Unknown",
+      "place": "Unknown",
+      "summaryUrdu": "یہ نظم بالِ جبریل میں شامل ہے، جو علامہ اقبال کی شاعری کا ایک اہم مجموعہ ہے۔ اس نظم میں فرشتوں کے ذریعے انسانی معاشرے کی اصلاح کا پیغام دیا گیا ہے۔",
+      "summaryEnglish": "This poem is part of Bal-e-Jibril, a significant collection of Allama Iqbal's poetry. The poem uses the perspective of angels to deliver a message regarding the reform of human society.",
+      "confidence": "likely",
+      "sourceNote": "Context derived from the collection 'Bal-e-Jibril' as specified in the metadata."
+    },
+    "editorialWarnings": [
+      "The interpretation of 'poet of the East' as a direct reference to Iqbal himself is a common literary convention but remains an interpretive choice.",
+      "The poem's revolutionary tone is subject to various socio-political readings that may differ based on the reader's perspective.",
+      "The historical context is limited to the collection-level information provided."
+    ]
+  }
+}

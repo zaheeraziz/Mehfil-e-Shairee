@@ -1,0 +1,139 @@
+{
+  "schemaVersion": 1,
+  "id": "bal-e-jibril-part04-26-تری-دنیا-جہان-مرغ-و-ماہی",
+  "status": "draft",
+  "generatedAt": "2026-08-26T13:04:51.735Z",
+  "generator": {
+    "provider": "google-gemini-ai-studio",
+    "model": "gemini-3.1-flash-lite"
+  },
+  "usage": {
+    "source": "generateContent.usageMetadata",
+    "inputTokens": 691,
+    "cachedInputTokens": 0,
+    "outputTokens": 764,
+    "thinkingTokens": 0,
+    "totalTokens": 1455
+  },
+  "cost": {
+    "currency": "USD",
+    "tier": "paid-standard",
+    "inputUsd": 0.00017275,
+    "uncachedInputUsd": 0.00017275,
+    "cachedInputUsd": 0,
+    "outputUsd": 0.001146,
+    "totalUsd": 0.00131875,
+    "rates": {
+      "inputPerMillionTokens": 0.25,
+      "cachedInputPerMillionTokens": 0.025,
+      "outputPerMillionTokens": 1.5,
+      "outputIncludesThinking": true
+    },
+    "pricingCheckedOn": "2026-06-25",
+    "pricingSourceUrl": "https://ai.google.dev/gemini-api/docs/pricing"
+  },
+  "source": {
+    "id": "bal-e-jibril-part04-26-تری-دنیا-جہان-مرغ-و-ماہی",
+    "title": "تری دنیا جہان مرغ و ماہی",
+    "sourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part04/26.htm",
+    "legacySourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part04/26.htm",
+    "sequence": 102,
+    "section": {
+      "key": "part04",
+      "kind": "rubai",
+      "collection": "بالِ جبریل · رباعیات"
+    },
+    "collection": "بالِ جبریل · رباعیات",
+    "sourceChecked": true,
+    "importStatus": "reviewed_against_iqbal_academy_html",
+    "reviewNotes": [
+      "Promoted from full-book Academy import for batch generation.",
+      "Generated explanation, translation, context, and word meanings still require editorial review before public use."
+    ],
+    "verses": [
+      {
+        "lines": [
+          "تری دنیا جہان مرغ و ماہی",
+          "مری دنیا فغان صبح گاہی"
+        ]
+      },
+      {
+        "lines": [
+          "تری دنیا میں میں محکوم و مجبور",
+          "مری دنیا میں تیری پادشاہی!"
+        ]
+      }
+    ],
+    "verification": {
+      "source": "Iqbal Academy Pakistan Unicode HTML",
+      "checkedOn": "2026-08-26",
+      "note": "Promoted from the full-book Academy import for batch generation."
+    }
+  },
+  "annotations": {
+    "verseAnnotations": [
+      {
+        "verseIndex": 0,
+        "explanationUrdu": "شاعر اس شعر میں اپنی دنیا اور مادی دنیا کے درمیان فرق بیان کر رہا ہے۔ مادی دنیا پرندوں اور مچھلیوں یعنی حیوانی زندگی تک محدود ہے، جبکہ شاعر کی دنیا صبح کے وقت کی آہ و زاری اور روحانی بیداری سے عبارت ہے۔",
+        "englishTranslation": "Your world is the realm of birds and fish; my world is the lament of the early dawn.",
+        "difficultWords": [
+          {
+            "term": "مرغ",
+            "meaningUrdu": "پرندہ"
+          },
+          {
+            "term": "ماہی",
+            "meaningUrdu": "مچھلی"
+          },
+          {
+            "term": "فغان",
+            "meaningUrdu": "آہ و زاری"
+          },
+          {
+            "term": "صبح گاہی",
+            "meaningUrdu": "صبح کا وقت"
+          }
+        ]
+      },
+      {
+        "verseIndex": 1,
+        "explanationUrdu": "یہاں شاعر مادی دنیا کے جبر اور روحانی دنیا کی آزادی کا موازنہ کر رہا ہے۔ مادی دنیا میں انسان محکوم ہو سکتا ہے، لیکن روحانی دنیا میں وہ خود مختار یا بادشاہ کی طرح ہے۔",
+        "englishTranslation": "In your world, I am subjugated and compelled; in my world, there is your kingship!",
+        "difficultWords": [
+          {
+            "term": "محکوم",
+            "meaningUrdu": "غلام یا زیرِ اثر"
+          },
+          {
+            "term": "مجبور",
+            "meaningUrdu": "بے بس"
+          },
+          {
+            "term": "پادشاہی",
+            "meaningUrdu": "بادشاہت"
+          }
+        ]
+      }
+    ],
+    "reflectionQuestion": "How does the poet contrast the limitations of the physical world with the freedom found in spiritual or internal reflection?",
+    "takeaway": "The poem suggests that while the physical world imposes constraints and subjugation, the realm of the spirit and early morning devotion offers a sense of sovereignty and liberation.",
+    "themes": [
+      "Spirituality vs Materialism",
+      "Freedom",
+      "Subjugation",
+      "Devotion"
+    ],
+    "historicalContext": {
+      "period": "1935 (Publication of Bal-e-Jibril)",
+      "place": "Unknown",
+      "summaryUrdu": "یہ رباعی علامہ اقبال کی کتاب 'بالِ جبریل' کے چوتھے حصے میں شامل ہے۔ اس مجموعے کی اشاعت 1935 میں ہوئی۔",
+      "summaryEnglish": "This rubai is part of the fourth section of Allama Iqbal's collection 'Bal-e-Jibril', which was published in 1935.",
+      "confidence": "likely",
+      "sourceNote": "The poem is verified as part of the Bal-e-Jibril collection by Iqbal Academy Pakistan."
+    },
+    "editorialWarnings": [
+      "The interpretation of 'kingship' (پادشاہی) as purely spiritual is a common reading but remains an interpretation rather than a literal fact.",
+      "The specific date and place of composition for this individual rubai are not explicitly stated in the source metadata."
+    ]
+  }
+}

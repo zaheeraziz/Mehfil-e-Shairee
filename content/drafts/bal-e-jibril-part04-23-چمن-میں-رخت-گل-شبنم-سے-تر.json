@@ -1,0 +1,138 @@
+{
+  "schemaVersion": 1,
+  "id": "bal-e-jibril-part04-23-چمن-میں-رخت-گل-شبنم-سے-تر",
+  "status": "draft",
+  "generatedAt": "2026-08-26T13:04:38.271Z",
+  "generator": {
+    "provider": "google-gemini-ai-studio",
+    "model": "gemini-3.1-flash-lite"
+  },
+  "usage": {
+    "source": "generateContent.usageMetadata",
+    "inputTokens": 698,
+    "cachedInputTokens": 0,
+    "outputTokens": 788,
+    "thinkingTokens": 0,
+    "totalTokens": 1486
+  },
+  "cost": {
+    "currency": "USD",
+    "tier": "paid-standard",
+    "inputUsd": 0.0001745,
+    "uncachedInputUsd": 0.0001745,
+    "cachedInputUsd": 0,
+    "outputUsd": 0.0011819999999999999,
+    "totalUsd": 0.0013564999999999998,
+    "rates": {
+      "inputPerMillionTokens": 0.25,
+      "cachedInputPerMillionTokens": 0.025,
+      "outputPerMillionTokens": 1.5,
+      "outputIncludesThinking": true
+    },
+    "pricingCheckedOn": "2026-06-25",
+    "pricingSourceUrl": "https://ai.google.dev/gemini-api/docs/pricing"
+  },
+  "source": {
+    "id": "bal-e-jibril-part04-23-چمن-میں-رخت-گل-شبنم-سے-تر",
+    "title": "چمن میں رخت گل شبنم سے تر ہے",
+    "sourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part04/23.htm",
+    "legacySourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part04/23.htm",
+    "sequence": 99,
+    "section": {
+      "key": "part04",
+      "kind": "rubai",
+      "collection": "بالِ جبریل · رباعیات"
+    },
+    "collection": "بالِ جبریل · رباعیات",
+    "sourceChecked": true,
+    "importStatus": "reviewed_against_iqbal_academy_html",
+    "reviewNotes": [
+      "Promoted from full-book Academy import for batch generation.",
+      "Generated explanation, translation, context, and word meanings still require editorial review before public use."
+    ],
+    "verses": [
+      {
+        "lines": [
+          "چمن میں رخت گل شبنم سے تر ہے",
+          "سمن ہے، سبزہ ہے، باد سحر ہے"
+        ]
+      },
+      {
+        "lines": [
+          "مگر ہنگامہ ہو سکتا نہیں گرم",
+          "یہاں کا لالہ بے سوز جگر ہے"
+        ]
+      }
+    ],
+    "verification": {
+      "source": "Iqbal Academy Pakistan Unicode HTML",
+      "checkedOn": "2026-08-26",
+      "note": "Promoted from the full-book Academy import for batch generation."
+    }
+  },
+  "annotations": {
+    "verseAnnotations": [
+      {
+        "verseIndex": 0,
+        "explanationUrdu": "اس شعر میں شاعر باغ کے پرسکون اور خوبصورت مناظر کا ذکر کر رہا ہے۔ شبنم سے بھیگے ہوئے پھول، چنبیلی کے پھول، ہریالی اور صبح کی ٹھنڈی ہوا ایک پرسکون ماحول کی عکاسی کرتے ہیں۔",
+        "englishTranslation": "In the garden, the attire of the flower is wet with dew; there is jasmine, there is greenery, and there is the morning breeze.",
+        "difficultWords": [
+          {
+            "term": "رختِ گل",
+            "meaningUrdu": "پھول کا لباس"
+          },
+          {
+            "term": "شبنم",
+            "meaningUrdu": "اوس"
+          },
+          {
+            "term": "سمن",
+            "meaningUrdu": "چنبیلی کا پھول"
+          },
+          {
+            "term": "بادِ سحر",
+            "meaningUrdu": "صبح کی ہوا"
+          }
+        ]
+      },
+      {
+        "verseIndex": 1,
+        "explanationUrdu": "یہاں شاعر ایک تضاد پیش کر رہا ہے۔ اگرچہ باغ ظاہری طور پر خوبصورت ہے، لیکن اس میں کوئی جوش و خروش یا زندگی کی حرارت نہیں ہے۔ لالہ کے بے سوز ہونے کا مطلب یہ ہو سکتا ہے کہ اس میں وہ تڑپ یا جذبہ نہیں جو زندگی کو متحرک رکھتا ہے۔",
+        "englishTranslation": "But the commotion cannot become intense; the tulip here is without the burning of the heart.",
+        "difficultWords": [
+          {
+            "term": "ہنگامہ",
+            "meaningUrdu": "شور و غل یا جوش"
+          },
+          {
+            "term": "لالہ",
+            "meaningUrdu": "ایک سرخ پھول"
+          },
+          {
+            "term": "بے سوزِ جگر",
+            "meaningUrdu": "دل میں تڑپ یا جذبے کا نہ ہونا"
+          }
+        ]
+      }
+    ],
+    "reflectionQuestion": "Why might the poet describe a beautiful garden as lacking 'commotion' or 'burning of the heart'?",
+    "takeaway": "The poem suggests that external beauty and a pleasant environment are insufficient without internal passion or spiritual vitality.",
+    "themes": [
+      "Nature",
+      "Inner vitality",
+      "Contrast between appearance and reality"
+    ],
+    "historicalContext": {
+      "period": "Bal-e-Jibril (1935)",
+      "place": "Unknown",
+      "summaryUrdu": "یہ رباعی علامہ اقبال کی کتاب 'بالِ جبریل' کے چوتھے حصے میں شامل ہے۔ کتاب کی اشاعت 1935 میں ہوئی۔",
+      "summaryEnglish": "This rubai is part of the fourth section of Allama Iqbal's collection 'Bal-e-Jibril', published in 1935.",
+      "confidence": "likely",
+      "sourceNote": "The collection-level context is verified via Iqbal Academy Pakistan, but specific poem-level composition details are not provided in the source."
+    },
+    "editorialWarnings": [
+      "The interpretation of 'بے سوزِ جگر' as a lack of spiritual vitality is a common literary reading but remains an interpretation.",
+      "The poem-specific date and place of composition are not explicitly stated in the source metadata."
+    ]
+  }
+}

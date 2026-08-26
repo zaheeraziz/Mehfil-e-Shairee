@@ -1,0 +1,139 @@
+{
+  "schemaVersion": 1,
+  "id": "bal-e-jibril-part06-55-ماہر-نفسیات-سے",
+  "status": "draft",
+  "generatedAt": "2026-08-26T13:42:40.595Z",
+  "generator": {
+    "provider": "google-gemini-ai-studio",
+    "model": "gemini-3.1-flash-lite"
+  },
+  "usage": {
+    "source": "generateContent.usageMetadata",
+    "inputTokens": 727,
+    "cachedInputTokens": 0,
+    "outputTokens": 788,
+    "thinkingTokens": 0,
+    "totalTokens": 1515
+  },
+  "cost": {
+    "currency": "USD",
+    "tier": "paid-standard",
+    "inputUsd": 0.00018175,
+    "uncachedInputUsd": 0.00018175,
+    "cachedInputUsd": 0,
+    "outputUsd": 0.0011819999999999999,
+    "totalUsd": 0.00136375,
+    "rates": {
+      "inputPerMillionTokens": 0.25,
+      "cachedInputPerMillionTokens": 0.025,
+      "outputPerMillionTokens": 1.5,
+      "outputIncludesThinking": true
+    },
+    "pricingCheckedOn": "2026-06-25",
+    "pricingSourceUrl": "https://ai.google.dev/gemini-api/docs/pricing"
+  },
+  "source": {
+    "id": "bal-e-jibril-part06-55-ماہر-نفسیات-سے",
+    "title": "ماہر نفسیات سے",
+    "sourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part06/55.htm",
+    "legacySourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part06/55.htm",
+    "sequence": 173,
+    "section": {
+      "key": "part06",
+      "kind": "poem",
+      "collection": "بالِ جبریل · منظومات"
+    },
+    "collection": "بالِ جبریل · منظومات",
+    "sourceChecked": true,
+    "importStatus": "reviewed_against_iqbal_academy_html",
+    "reviewNotes": [
+      "Promoted from full-book Academy import for batch generation.",
+      "Generated explanation, translation, context, and word meanings still require editorial review before public use."
+    ],
+    "verses": [
+      {
+        "lines": [
+          "جرات ہے تو افکار کی دنیا سے گزر جا",
+          "ہیں بحر خودی میں ابھی پوشیدہ جزیرے"
+        ]
+      },
+      {
+        "lines": [
+          "کھلتے نہیں اس قلزم خاموش کے اسرار",
+          "جب تک تو اسے ضرب کلیمی سے نہ چیرے"
+        ]
+      }
+    ],
+    "verification": {
+      "source": "Iqbal Academy Pakistan Unicode HTML",
+      "checkedOn": "2026-08-26",
+      "note": "Promoted from the full-book Academy import for batch generation."
+    }
+  },
+  "annotations": {
+    "verseAnnotations": [
+      {
+        "verseIndex": 0,
+        "explanationUrdu": "اس شعر میں شاعر مخاطب کو ترغیب دے رہا ہے کہ وہ محض خیالی اور فکری دنیا تک محدود نہ رہے۔ خودی کی گہرائیوں میں ابھی بہت سے امکانات اور حقیقتیں چھپی ہوئی ہیں جنہیں دریافت کرنا باقی ہے۔",
+        "englishTranslation": "If you have the courage, then pass beyond the world of thoughts; there are still hidden islands in the ocean of the self.",
+        "difficultWords": [
+          {
+            "term": "جرات",
+            "meaningUrdu": "ہمت"
+          },
+          {
+            "term": "افکار",
+            "meaningUrdu": "خیالات"
+          },
+          {
+            "term": "بحر خودی",
+            "meaningUrdu": "خودی کا سمندر"
+          },
+          {
+            "term": "پوشیدہ",
+            "meaningUrdu": "چھپے ہوئے"
+          }
+        ]
+      },
+      {
+        "verseIndex": 1,
+        "explanationUrdu": "یہاں شاعر کا کہنا ہے کہ خودی کے سمندر کی گہرائیوں کو سمجھنے کے لیے ایک خاص قوتِ ارادی یا عمل کی ضرورت ہے، جسے ضربِ کلیمی سے تشبیہ دی گئی ہے۔",
+        "englishTranslation": "The mysteries of this silent ocean do not open up, until you cleave it with the strike of Moses.",
+        "difficultWords": [
+          {
+            "term": "قلزم",
+            "meaningUrdu": "سمندر"
+          },
+          {
+            "term": "اسرار",
+            "meaningUrdu": "بھید"
+          },
+          {
+            "term": "ضرب کلیمی",
+            "meaningUrdu": "حضرت موسیٰ علیہ السلام کے عصا کی ضرب"
+          }
+        ]
+      }
+    ],
+    "reflectionQuestion": "How does the metaphor of the 'ocean of the self' change your understanding of personal introspection?",
+    "takeaway": "True self-discovery requires moving beyond mere intellectual contemplation toward decisive, transformative action.",
+    "themes": [
+      "Khudi (Selfhood)",
+      "Action vs. Thought",
+      "Spiritual Discovery"
+    ],
+    "historicalContext": {
+      "period": "1935 (Publication of Bal-e-Jibril)",
+      "place": "Unknown",
+      "summaryUrdu": "یہ نظم علامہ اقبال کی کتاب 'بالِ جبریل' کا حصہ ہے جو 1935 میں شائع ہوئی۔ نظم کے مخصوص مقام یا تاریخِ تخلیق کے بارے میں مصدقہ معلومات دستیاب نہیں ہیں۔",
+      "summaryEnglish": "This poem is part of Allama Iqbal's collection 'Bal-e-Jibril', published in 1935. Specific information regarding the place or date of composition for this poem is not available.",
+      "confidence": "likely",
+      "sourceNote": "Context derived from the publication history of Bal-e-Jibril as per Iqbal Academy Pakistan."
+    },
+    "editorialWarnings": [
+      "The interpretation of 'Zarb-e-Kaleemi' as a metaphor for decisive action is a common literary reading but remains an interpretation.",
+      "The poem's specific date of composition is not explicitly stated in the source metadata.",
+      "The term 'ocean of the self' is a philosophical construct and should be approached with caution regarding its exact metaphysical definition."
+    ]
+  }
+}

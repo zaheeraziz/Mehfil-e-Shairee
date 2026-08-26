@@ -1,0 +1,140 @@
+{
+  "schemaVersion": 1,
+  "id": "bal-e-jibril-part04-31-عطا-اسلاف-کا-جذب-دروں-کر",
+  "status": "draft",
+  "generatedAt": "2026-08-26T13:05:31.262Z",
+  "generator": {
+    "provider": "google-gemini-ai-studio",
+    "model": "gemini-3.1-flash-lite"
+  },
+  "usage": {
+    "source": "generateContent.usageMetadata",
+    "inputTokens": 698,
+    "cachedInputTokens": 0,
+    "outputTokens": 882,
+    "thinkingTokens": 0,
+    "totalTokens": 1580
+  },
+  "cost": {
+    "currency": "USD",
+    "tier": "paid-standard",
+    "inputUsd": 0.0001745,
+    "uncachedInputUsd": 0.0001745,
+    "cachedInputUsd": 0,
+    "outputUsd": 0.001323,
+    "totalUsd": 0.0014975,
+    "rates": {
+      "inputPerMillionTokens": 0.25,
+      "cachedInputPerMillionTokens": 0.025,
+      "outputPerMillionTokens": 1.5,
+      "outputIncludesThinking": true
+    },
+    "pricingCheckedOn": "2026-06-25",
+    "pricingSourceUrl": "https://ai.google.dev/gemini-api/docs/pricing"
+  },
+  "source": {
+    "id": "bal-e-jibril-part04-31-عطا-اسلاف-کا-جذب-دروں-کر",
+    "title": "عطا اسلاف کا جذب دروں کر",
+    "sourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part04/31.htm",
+    "legacySourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part04/31.htm",
+    "sequence": 107,
+    "section": {
+      "key": "part04",
+      "kind": "rubai",
+      "collection": "بالِ جبریل · رباعیات"
+    },
+    "collection": "بالِ جبریل · رباعیات",
+    "sourceChecked": true,
+    "importStatus": "reviewed_against_iqbal_academy_html",
+    "reviewNotes": [
+      "Promoted from full-book Academy import for batch generation.",
+      "Generated explanation, translation, context, and word meanings still require editorial review before public use."
+    ],
+    "verses": [
+      {
+        "lines": [
+          "عطا اسلاف کا جذب دروں کر",
+          "شریک زمرئہ لا یحزنوں، کر"
+        ]
+      },
+      {
+        "lines": [
+          "خرد کی گتھیاں سلجھا چکا میں",
+          "مرے مولا مجھے صاحب جنوں کر!"
+        ]
+      }
+    ],
+    "verification": {
+      "source": "Iqbal Academy Pakistan Unicode HTML",
+      "checkedOn": "2026-08-26",
+      "note": "Promoted from the full-book Academy import for batch generation."
+    }
+  },
+  "annotations": {
+    "verseAnnotations": [
+      {
+        "verseIndex": 0,
+        "explanationUrdu": "اس شعر میں شاعر اپنے اسلاف کی روحانی میراث اور ان کے باطنی جذبے کو اپنانے کی دعا کر رہا ہے۔ یہ ایک ایسی کیفیت ہے جو انسان کو غم و خوف سے آزاد کر کے اللہ کے نیک بندوں کی صف میں شامل کر دیتی ہے۔",
+        "englishTranslation": "Absorb the inner passion of your ancestors, and make yourself a companion of the group of those who have no fear.",
+        "difficultWords": [
+          {
+            "term": "اسلاف",
+            "meaningUrdu": "بزرگ، گزرے ہوئے لوگ"
+          },
+          {
+            "term": "جذب دروں",
+            "meaningUrdu": "اندرونی کیفیت یا کشش"
+          },
+          {
+            "term": "زمرئہ",
+            "meaningUrdu": "گروہ، جماعت"
+          },
+          {
+            "term": "لا یحزنوں",
+            "meaningUrdu": "جنہیں کوئی خوف یا غم نہ ہو"
+          }
+        ]
+      },
+      {
+        "verseIndex": 1,
+        "explanationUrdu": "شاعر کہتا ہے کہ میں نے عقل و خرد کے تمام مسائل حل کر لیے ہیں، لیکن اب مجھے عقل سے آگے بڑھ کر عشق کی اس کیفیت کی ضرورت ہے جسے جنون کہا جاتا ہے، تاکہ میں اپنے رب سے قربت پا سکوں۔",
+        "englishTranslation": "I have already unraveled the knots of intellect; O my Lord, make me a possessor of divine madness (passion).",
+        "difficultWords": [
+          {
+            "term": "خرد",
+            "meaningUrdu": "عقل، سمجھ بوجھ"
+          },
+          {
+            "term": "گتھیاں",
+            "meaningUrdu": "الجھنیں، پیچیدہ مسائل"
+          },
+          {
+            "term": "صاحب جنوں",
+            "meaningUrdu": "دیوانہ، عشق میں ڈوبا ہوا"
+          }
+        ]
+      }
+    ],
+    "reflectionQuestion": "How does the poet contrast the limitations of intellect with the spiritual state of 'junoon' (passion/divine madness)?",
+    "takeaway": "The poem suggests that while intellect is useful for solving worldly problems, true spiritual fulfillment requires inheriting the inner passion of one's ancestors and transcending rational limits.",
+    "themes": [
+      "Spiritual Heritage",
+      "Intellect vs. Passion",
+      "Divine Love",
+      "Inner Transformation"
+    ],
+    "historicalContext": {
+      "period": "1935 (Publication of Bal-e-Jibril)",
+      "place": "Unknown",
+      "summaryUrdu": "یہ رباعی علامہ اقبال کے مجموعہ کلام 'بالِ جبریل' کا حصہ ہے جو 1935 میں شائع ہوا۔ اس مخصوص رباعی کے لکھنے کا مقام اور وقت واضح نہیں ہے۔",
+      "summaryEnglish": "This rubai is part of Allama Iqbal's collection 'Bal-e-Jibril', published in 1935. The specific time and place of composition for this poem are not documented.",
+      "confidence": "likely",
+      "sourceNote": "Context is derived from the publication history of the collection Bal-e-Jibril as provided in the source metadata."
+    },
+    "editorialWarnings": [
+      "The term 'la-yahzanoon' is a Quranic reference; interpretations regarding its specific theological implications are subjective.",
+      "The distinction between 'khirad' (intellect) and 'junoon' (passion) is a recurring motif in Iqbal's work, but this specific poem does not provide a formal definition of these terms.",
+      "The historical context is based on the collection's publication date, not the specific date of composition."
+    ]
+  }
+}

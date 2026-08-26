@@ -15,6 +15,7 @@
     "build:delivery-plan": "node scripts/build-delivery-plan.mjs",
     "build:readings": "node scripts/build-readings.mjs",
     "backup:imap": "node scripts/backup-imap-mailbox.mjs",
+    "verify:release": "node scripts/verify-release.mjs",
     "tokens": "node scripts/token-report.mjs",
     "estimate:full-book": "node scripts/estimate-full-book-cost.mjs"
   }

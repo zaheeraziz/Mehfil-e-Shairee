@@ -1,0 +1,130 @@
+{
+  "schemaVersion": 1,
+  "id": "bal-e-jibril-part04-22-خودی-کے-زور-سے-دنیا-پہ-چھا",
+  "status": "draft",
+  "generatedAt": "2026-08-26T13:04:34.302Z",
+  "generator": {
+    "provider": "google-gemini-ai-studio",
+    "model": "gemini-3.1-flash-lite"
+  },
+  "usage": {
+    "source": "generateContent.usageMetadata",
+    "inputTokens": 694,
+    "cachedInputTokens": 0,
+    "outputTokens": 709,
+    "thinkingTokens": 0,
+    "totalTokens": 1403
+  },
+  "cost": {
+    "currency": "USD",
+    "tier": "paid-standard",
+    "inputUsd": 0.0001735,
+    "uncachedInputUsd": 0.0001735,
+    "cachedInputUsd": 0,
+    "outputUsd": 0.0010635,
+    "totalUsd": 0.001237,
+    "rates": {
+      "inputPerMillionTokens": 0.25,
+      "cachedInputPerMillionTokens": 0.025,
+      "outputPerMillionTokens": 1.5,
+      "outputIncludesThinking": true
+    },
+    "pricingCheckedOn": "2026-06-25",
+    "pricingSourceUrl": "https://ai.google.dev/gemini-api/docs/pricing"
+  },
+  "source": {
+    "id": "bal-e-jibril-part04-22-خودی-کے-زور-سے-دنیا-پہ-چھا",
+    "title": "خودی کے زور سے دنیا پہ چھا جا",
+    "sourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part04/22.htm",
+    "legacySourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part04/22.htm",
+    "sequence": 98,
+    "section": {
+      "key": "part04",
+      "kind": "rubai",
+      "collection": "بالِ جبریل · رباعیات"
+    },
+    "collection": "بالِ جبریل · رباعیات",
+    "sourceChecked": true,
+    "importStatus": "reviewed_against_iqbal_academy_html",
+    "reviewNotes": [
+      "Promoted from full-book Academy import for batch generation.",
+      "Generated explanation, translation, context, and word meanings still require editorial review before public use."
+    ],
+    "verses": [
+      {
+        "lines": [
+          "خودی کے زور سے دنیا پہ چھا جا",
+          "مقام رنگ و بو کا راز پا جا"
+        ]
+      },
+      {
+        "lines": [
+          "برنگ بحر ساحل آشنا رہ",
+          "کف ساحل سے دامن کھینچتا جا"
+        ]
+      }
+    ],
+    "verification": {
+      "source": "Iqbal Academy Pakistan Unicode HTML",
+      "checkedOn": "2026-08-26",
+      "note": "Promoted from the full-book Academy import for batch generation."
+    }
+  },
+  "annotations": {
+    "verseAnnotations": [
+      {
+        "verseIndex": 0,
+        "explanationUrdu": "اس شعر میں شاعر خودی کی طاقت کو اجاگر کر رہے ہیں۔ یہ کہا جا سکتا ہے کہ انسان اپنی داخلی قوت کے ذریعے دنیاوی معاملات پر غلبہ پا سکتا ہے اور ظاہری دنیا کی حقیقت کو سمجھ سکتا ہے۔",
+        "englishTranslation": "Dominate the world with the power of your selfhood; discover the secret of this realm of color and scent.",
+        "difficultWords": [
+          {
+            "term": "خودی",
+            "meaningUrdu": "ذات، انا، خود شناسی"
+          },
+          {
+            "term": "رنگ و بو",
+            "meaningUrdu": "ظاہری دنیا، مادی کائنات"
+          }
+        ]
+      },
+      {
+        "verseIndex": 1,
+        "explanationUrdu": "یہاں سمندر اور ساحل کی مثال دی گئی ہے۔ شاعر شاید یہ کہنا چاہتے ہیں کہ انسان کو دنیا میں رہتے ہوئے بھی اس کی مادی کشش سے خود کو بچا کر رکھنا چاہیے۔",
+        "englishTranslation": "Like the ocean, remain acquainted with the shore, yet keep pulling your skirt away from the foam of the shore.",
+        "difficultWords": [
+          {
+            "term": "بحر",
+            "meaningUrdu": "سمندر"
+          },
+          {
+            "term": "ساحل",
+            "meaningUrdu": "کنارہ"
+          },
+          {
+            "term": "کف",
+            "meaningUrdu": "جھاگ"
+          }
+        ]
+      }
+    ],
+    "reflectionQuestion": "How does the metaphor of the ocean and the shore illustrate the balance between engaging with the world and maintaining one's independence?",
+    "takeaway": "The poem emphasizes that true strength comes from self-realization, allowing one to interact with the material world without becoming trapped by its superficial attractions.",
+    "themes": [
+      "Khudi (Selfhood)",
+      "Detachment",
+      "Mastery over the material world"
+    ],
+    "historicalContext": {
+      "period": "Bal-e-Jibril (1935)",
+      "place": "Unknown",
+      "summaryUrdu": "یہ رباعی علامہ اقبال کی کتاب 'بالِ جبریل' کے چوتھے حصے میں شامل ہے۔ یہ مجموعہ 1935 میں شائع ہوا تھا۔",
+      "summaryEnglish": "This rubai is part of the fourth section of Allama Iqbal's collection 'Bal-e-Jibril', which was published in 1935.",
+      "confidence": "likely",
+      "sourceNote": "The collection publication date is verified, but specific composition date and location for this individual rubai are not provided in the source metadata."
+    },
+    "editorialWarnings": [
+      "The interpretation of 'Khudi' as a philosophical concept is based on general Iqbalian studies and may not be explicitly defined within the text of the poem itself.",
+      "The metaphor of the ocean and shore is subject to multiple interpretations regarding the degree of worldly engagement intended by the poet."
+    ]
+  }
+}

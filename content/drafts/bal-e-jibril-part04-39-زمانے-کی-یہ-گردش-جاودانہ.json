@@ -1,0 +1,135 @@
+{
+  "schemaVersion": 1,
+  "id": "bal-e-jibril-part04-39-زمانے-کی-یہ-گردش-جاودانہ",
+  "status": "draft",
+  "generatedAt": "2026-08-26T13:06:07.953Z",
+  "generator": {
+    "provider": "google-gemini-ai-studio",
+    "model": "gemini-3.1-flash-lite"
+  },
+  "usage": {
+    "source": "generateContent.usageMetadata",
+    "inputTokens": 685,
+    "cachedInputTokens": 0,
+    "outputTokens": 711,
+    "thinkingTokens": 0,
+    "totalTokens": 1396
+  },
+  "cost": {
+    "currency": "USD",
+    "tier": "paid-standard",
+    "inputUsd": 0.00017125,
+    "uncachedInputUsd": 0.00017125,
+    "cachedInputUsd": 0,
+    "outputUsd": 0.0010665000000000002,
+    "totalUsd": 0.0012377500000000001,
+    "rates": {
+      "inputPerMillionTokens": 0.25,
+      "cachedInputPerMillionTokens": 0.025,
+      "outputPerMillionTokens": 1.5,
+      "outputIncludesThinking": true
+    },
+    "pricingCheckedOn": "2026-06-25",
+    "pricingSourceUrl": "https://ai.google.dev/gemini-api/docs/pricing"
+  },
+  "source": {
+    "id": "bal-e-jibril-part04-39-زمانے-کی-یہ-گردش-جاودانہ",
+    "title": "زمانے کی یہ گردش جاودانہ",
+    "sourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part04/39.htm",
+    "legacySourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part04/39.htm",
+    "sequence": 115,
+    "section": {
+      "key": "part04",
+      "kind": "rubai",
+      "collection": "بالِ جبریل · رباعیات"
+    },
+    "collection": "بالِ جبریل · رباعیات",
+    "sourceChecked": true,
+    "importStatus": "reviewed_against_iqbal_academy_html",
+    "reviewNotes": [
+      "Promoted from full-book Academy import for batch generation.",
+      "Generated explanation, translation, context, and word meanings still require editorial review before public use."
+    ],
+    "verses": [
+      {
+        "lines": [
+          "زمانے کی یہ گردش جاودانہ",
+          "حقیقت ایک تو، باقی فسانہ"
+        ]
+      },
+      {
+        "lines": [
+          "کسی نے دوش دیکھا ہے نہ فردا",
+          "فقط امروز ہے تیرا زمانہ"
+        ]
+      }
+    ],
+    "verification": {
+      "source": "Iqbal Academy Pakistan Unicode HTML",
+      "checkedOn": "2026-08-26",
+      "note": "Promoted from the full-book Academy import for batch generation."
+    }
+  },
+  "annotations": {
+    "verseAnnotations": [
+      {
+        "verseIndex": 0,
+        "explanationUrdu": "اس شعر میں شاعر دنیا کے بدلتے ہوئے حالات اور وقت کی مسلسل حرکت کی طرف اشارہ کر رہے ہیں۔ ایسا لگتا ہے کہ شاعر یہ کہنا چاہتے ہیں کہ دنیا کی تمام ظاہری تبدیلیاں عارضی ہیں اور صرف ایک حقیقت ہی مستقل ہے۔",
+        "englishTranslation": "This eternal revolution of time; one reality exists, the rest is a fable.",
+        "difficultWords": [
+          {
+            "term": "گردش",
+            "meaningUrdu": "پھرنا، چکر"
+          },
+          {
+            "term": "جاودانہ",
+            "meaningUrdu": "ہمیشہ رہنے والا"
+          },
+          {
+            "term": "فسانہ",
+            "meaningUrdu": "کہانی، قصہ"
+          }
+        ]
+      },
+      {
+        "verseIndex": 1,
+        "explanationUrdu": "یہاں شاعر انسان کو حال میں جینے کی تلقین کر رہے ہیں۔ ماضی اور مستقبل کے غیر یقینی ہونے کا ذکر کرتے ہوئے، وہ موجودہ لمحے کو ہی انسان کی اصل ملکیت قرار دیتے ہیں۔",
+        "englishTranslation": "No one has seen yesterday or tomorrow; only today is your time.",
+        "difficultWords": [
+          {
+            "term": "دوش",
+            "meaningUrdu": "گزرا ہوا کل"
+          },
+          {
+            "term": "فردا",
+            "meaningUrdu": "آنے والا کل"
+          },
+          {
+            "term": "امروز",
+            "meaningUrdu": "آج"
+          }
+        ]
+      }
+    ],
+    "reflectionQuestion": "How does the poet's emphasis on 'today' change the way one perceives the passage of time?",
+    "takeaway": "The poem encourages focusing on the present moment as the only tangible reality amidst the transient nature of time.",
+    "themes": [
+      "Time",
+      "Reality",
+      "Existentialism",
+      "Present Moment"
+    ],
+    "historicalContext": {
+      "period": "Bal-e-Jibril (1935)",
+      "place": "Unknown",
+      "summaryUrdu": "یہ رباعی علامہ اقبال کی کتاب 'بالِ جبریل' کے چوتھے حصے میں شامل ہے۔ اس مجموعے کی اشاعت 1935 میں ہوئی۔",
+      "summaryEnglish": "This rubai is included in the fourth part of Allama Iqbal's collection 'Bal-e-Jibril', which was published in 1935.",
+      "confidence": "likely",
+      "sourceNote": "The collection-level context is verified, but specific poem-level writing date and location are not provided in the source."
+    },
+    "editorialWarnings": [
+      "The philosophical interpretation of 'haqiqat' (reality) as a singular entity is a subjective reading and may vary based on the reader's perspective.",
+      "The poem is categorized as a 'rubai' based on the collection structure, but the thematic depth is open to multiple interpretations."
+    ]
+  }
+}

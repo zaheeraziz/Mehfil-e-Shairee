@@ -1,0 +1,147 @@
+{
+  "schemaVersion": 1,
+  "id": "bal-e-jibril-part04-14-خودی-کی-جلوتوں-میں-مصطفائی",
+  "status": "draft",
+  "generatedAt": "2026-08-26T12:55:56.968Z",
+  "generator": {
+    "provider": "google-gemini-ai-studio",
+    "model": "gemini-3.1-flash-lite"
+  },
+  "usage": {
+    "source": "generateContent.usageMetadata",
+    "inputTokens": 695,
+    "cachedInputTokens": 0,
+    "outputTokens": 853,
+    "thinkingTokens": 0,
+    "totalTokens": 1548
+  },
+  "cost": {
+    "currency": "USD",
+    "tier": "paid-standard",
+    "inputUsd": 0.00017375,
+    "uncachedInputUsd": 0.00017375,
+    "cachedInputUsd": 0,
+    "outputUsd": 0.0012795,
+    "totalUsd": 0.0014532500000000001,
+    "rates": {
+      "inputPerMillionTokens": 0.25,
+      "cachedInputPerMillionTokens": 0.025,
+      "outputPerMillionTokens": 1.5,
+      "outputIncludesThinking": true
+    },
+    "pricingCheckedOn": "2026-06-25",
+    "pricingSourceUrl": "https://ai.google.dev/gemini-api/docs/pricing"
+  },
+  "source": {
+    "id": "bal-e-jibril-part04-14-خودی-کی-جلوتوں-میں-مصطفائی",
+    "title": "خودی کی جلوتوں میں مصطفائی",
+    "sourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part04/14.htm",
+    "legacySourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part04/14.htm",
+    "sequence": 90,
+    "section": {
+      "key": "part04",
+      "kind": "rubai",
+      "collection": "بالِ جبریل · رباعیات"
+    },
+    "collection": "بالِ جبریل · رباعیات",
+    "sourceChecked": true,
+    "importStatus": "reviewed_against_iqbal_academy_html",
+    "reviewNotes": [
+      "Promoted from full-book Academy import for batch generation.",
+      "Generated explanation, translation, context, and word meanings still require editorial review before public use."
+    ],
+    "verses": [
+      {
+        "lines": [
+          "خودی کی جلوتوں میں مصطفائی",
+          "خودی کی خلوتوں میں کبریائی"
+        ]
+      },
+      {
+        "lines": [
+          "زمین و آسمان و کرسی و عرش",
+          "خودی کی زد میں ہے ساری خدائی!"
+        ]
+      }
+    ],
+    "verification": {
+      "source": "Iqbal Academy Pakistan Unicode HTML",
+      "checkedOn": "2026-08-26",
+      "note": "Promoted from the full-book Academy import for batch generation."
+    }
+  },
+  "annotations": {
+    "verseAnnotations": [
+      {
+        "verseIndex": 0,
+        "explanationUrdu": "اس شعر میں اقبال یہ خیال پیش کر رہے ہیں کہ جب انسان اپنی خودی کو بیدار کر لیتا ہے تو اس کی ظاہری زندگی میں نبی کریم ﷺ کی سیرت کی جھلک نظر آتی ہے اور اس کی تنہائی میں اللہ تعالیٰ کی کبریائی کا احساس بیدار ہوتا ہے۔",
+        "englishTranslation": "In the public manifestations of the self lies the Prophetic way; in the private retreats of the self lies the Majesty of God.",
+        "difficultWords": [
+          {
+            "term": "خودی",
+            "meaningUrdu": "ذات، انا، اپنی پہچان"
+          },
+          {
+            "term": "جلوتوں",
+            "meaningUrdu": "محفلیں، ظاہری زندگی، کھلی جگہ"
+          },
+          {
+            "term": "مصطفائی",
+            "meaningUrdu": "مصطفیٰ ﷺ سے منسوب، نبوی طریقہ"
+          },
+          {
+            "term": "خلوتوں",
+            "meaningUrdu": "تنہائی، پوشیدہ مقامات"
+          },
+          {
+            "term": "کبریائی",
+            "meaningUrdu": "بڑائی، عظمت، خدائی شان"
+          }
+        ]
+      },
+      {
+        "verseIndex": 1,
+        "explanationUrdu": "یہاں شاعر اس بات کی طرف اشارہ کر رہے ہیں کہ ایک مکمل بیدار خودی رکھنے والا انسان کائنات کی تمام وسعتوں کو اپنے اندر سمیٹ سکتا ہے، گویا پوری کائنات اس کی دسترس میں ہے۔",
+        "englishTranslation": "The earth, the heavens, the Chair, and the Throne; all of creation is within the reach of the self.",
+        "difficultWords": [
+          {
+            "term": "کرسی",
+            "meaningUrdu": "ایک آسمانی مقام"
+          },
+          {
+            "term": "عرش",
+            "meaningUrdu": "تختِ الٰہی"
+          },
+          {
+            "term": "زد",
+            "meaningUrdu": "پہنچ، دسترس، نشانے پر"
+          },
+          {
+            "term": "خدائی",
+            "meaningUrdu": "مخلوق، کائنات"
+          }
+        ]
+      }
+    ],
+    "reflectionQuestion": "How does the poet reconcile the concept of individual self-realization with the vastness of the physical and spiritual universe?",
+    "takeaway": "The poem suggests that a refined and awakened self acts as a bridge between human conduct and divine presence, encompassing the entire cosmos.",
+    "themes": [
+      "Khudi (Selfhood)",
+      "Spirituality",
+      "Cosmic connection",
+      "Prophetic influence"
+    ],
+    "historicalContext": {
+      "period": "1935 (Publication of Bal-e-Jibril)",
+      "place": "Unknown",
+      "summaryUrdu": "یہ رباعی اقبال کے مجموعہ کلام 'بالِ جبریل' کا حصہ ہے جو 1935 میں شائع ہوا۔",
+      "summaryEnglish": "This rubai is part of Iqbal's collection 'Bal-e-Jibril', published in 1935.",
+      "confidence": "likely",
+      "sourceNote": "Context is derived from the publication date of the collection Bal-e-Jibril."
+    },
+    "editorialWarnings": [
+      "The interpretation of 'Khudi' as a bridge between human and divine is a common scholarly reading but remains an interpretation.",
+      "The specific date and place of composition for this individual rubai are not explicitly stated in the source metadata."
+    ]
+  }
+}

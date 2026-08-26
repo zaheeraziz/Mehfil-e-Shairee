@@ -1,0 +1,143 @@
+{
+  "schemaVersion": 1,
+  "id": "bal-e-jibril-part04-36-دم-عارف-نسیم-صبح-دم-ہے",
+  "status": "draft",
+  "generatedAt": "2026-08-26T13:05:53.079Z",
+  "generator": {
+    "provider": "google-gemini-ai-studio",
+    "model": "gemini-3.1-flash-lite"
+  },
+  "usage": {
+    "source": "generateContent.usageMetadata",
+    "inputTokens": 681,
+    "cachedInputTokens": 0,
+    "outputTokens": 846,
+    "thinkingTokens": 0,
+    "totalTokens": 1527
+  },
+  "cost": {
+    "currency": "USD",
+    "tier": "paid-standard",
+    "inputUsd": 0.00017025,
+    "uncachedInputUsd": 0.00017025,
+    "cachedInputUsd": 0,
+    "outputUsd": 0.001269,
+    "totalUsd": 0.00143925,
+    "rates": {
+      "inputPerMillionTokens": 0.25,
+      "cachedInputPerMillionTokens": 0.025,
+      "outputPerMillionTokens": 1.5,
+      "outputIncludesThinking": true
+    },
+    "pricingCheckedOn": "2026-06-25",
+    "pricingSourceUrl": "https://ai.google.dev/gemini-api/docs/pricing"
+  },
+  "source": {
+    "id": "bal-e-jibril-part04-36-دم-عارف-نسیم-صبح-دم-ہے",
+    "title": "دم عارف نسیم صبح دم ہے",
+    "sourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part04/36.htm",
+    "legacySourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part04/36.htm",
+    "sequence": 112,
+    "section": {
+      "key": "part04",
+      "kind": "rubai",
+      "collection": "بالِ جبریل · رباعیات"
+    },
+    "collection": "بالِ جبریل · رباعیات",
+    "sourceChecked": true,
+    "importStatus": "reviewed_against_iqbal_academy_html",
+    "reviewNotes": [
+      "Promoted from full-book Academy import for batch generation.",
+      "Generated explanation, translation, context, and word meanings still require editorial review before public use."
+    ],
+    "verses": [
+      {
+        "lines": [
+          "دم عارف نسیم صبح دم ہے",
+          "اسی سے ریشہ معنی میں نم ہے"
+        ]
+      },
+      {
+        "lines": [
+          "اگر کوئی شعیب آئے میسر",
+          "شبانی سے کلیمی دو قدم ہے"
+        ]
+      }
+    ],
+    "verification": {
+      "source": "Iqbal Academy Pakistan Unicode HTML",
+      "checkedOn": "2026-08-26",
+      "note": "Promoted from the full-book Academy import for batch generation."
+    }
+  },
+  "annotations": {
+    "verseAnnotations": [
+      {
+        "verseIndex": 0,
+        "explanationUrdu": "اس شعر میں عارف کے سانس کو صبح کی ٹھنڈی ہوا سے تشبیہ دی گئی ہے۔ یہ خیال پیش کیا گیا ہے کہ عارف کا وجود اور اس کی باتیں روحانی زندگی اور تازگی کا باعث بنتی ہیں، جس طرح نمی پودوں کی جڑوں کو زندگی دیتی ہے۔",
+        "englishTranslation": "The breath of the mystic is like the breeze of the early dawn; from it, there is moisture in the roots of meaning.",
+        "difficultWords": [
+          {
+            "term": "دم عارف",
+            "meaningUrdu": "عارف کا سانس"
+          },
+          {
+            "term": "نسیم صبح دم",
+            "meaningUrdu": "صبح کے وقت چلنے والی ٹھنڈی ہوا"
+          },
+          {
+            "term": "ریشہ معنی",
+            "meaningUrdu": "معنی کی جڑیں یا رگیں"
+          },
+          {
+            "term": "نم",
+            "meaningUrdu": "نمی یا تری"
+          }
+        ]
+      },
+      {
+        "verseIndex": 1,
+        "explanationUrdu": "یہاں حضرت شعیب علیہ السلام اور حضرت موسیٰ علیہ السلام کے قصے کی طرف اشارہ ہے۔ شاعر یہ کہنا چاہتا ہے کہ اگر کوئی رہبر یا استاد مل جائے تو انسان اپنی عام زندگی (شبانی) سے نبوت یا کمالِ روحانی (کلیمی) کے مقام تک بہت جلد پہنچ سکتا ہے۔",
+        "englishTranslation": "If a Shuaib becomes available, then from shepherding to the status of Kalim (Moses) is but two steps away.",
+        "difficultWords": [
+          {
+            "term": "شعیب",
+            "meaningUrdu": "حضرت شعیب علیہ السلام کا نام"
+          },
+          {
+            "term": "میسر",
+            "meaningUrdu": "حاصل یا دستیاب"
+          },
+          {
+            "term": "شبانی",
+            "meaningUrdu": "بکریاں چرانا"
+          },
+          {
+            "term": "کلیمی",
+            "meaningUrdu": "حضرت موسیٰ علیہ السلام کا مقامِ نبوت"
+          }
+        ]
+      }
+    ],
+    "reflectionQuestion": "How does the poet connect the concept of spiritual guidance to the development of inner meaning?",
+    "takeaway": "The poem suggests that spiritual growth and the attainment of higher wisdom are significantly accelerated by the presence of a capable mentor.",
+    "themes": [
+      "Spiritual Guidance",
+      "Mysticism",
+      "Inner Growth",
+      "Mentorship"
+    ],
+    "historicalContext": {
+      "period": "Bal-e-Jibril (1935)",
+      "place": "Unknown",
+      "summaryUrdu": "یہ رباعی علامہ اقبال کی کتاب 'بالِ جبریل' کے چوتھے حصے میں شامل ہے۔ اس مجموعے کی اشاعت 1935 میں ہوئی۔",
+      "summaryEnglish": "This rubai is part of the fourth section of Allama Iqbal's collection 'Bal-e-Jibril', published in 1935.",
+      "confidence": "likely",
+      "sourceNote": "The collection-level context is verified, but specific poem-level writing date and location are not explicitly stated in the source metadata."
+    },
+    "editorialWarnings": [
+      "The interpretation of 'Shuaib' and 'Kalimi' relies on historical/religious allusion which may be subject to varying theological interpretations.",
+      "The connection between the mystic's breath and the 'roots of meaning' is metaphorical and should not be taken as a literal biological or physical claim."
+    ]
+  }
+}

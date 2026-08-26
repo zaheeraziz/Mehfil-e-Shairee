@@ -1,0 +1,213 @@
+{
+  "schemaVersion": 1,
+  "id": "bal-e-jibril-part06-16-ایک-نوجوان-کے-نام",
+  "status": "draft",
+  "generatedAt": "2026-08-26T13:15:25.067Z",
+  "generator": {
+    "provider": "google-gemini-ai-studio",
+    "model": "gemini-3.1-flash-lite"
+  },
+  "usage": {
+    "source": "generateContent.usageMetadata",
+    "inputTokens": 824,
+    "cachedInputTokens": 0,
+    "outputTokens": 1356,
+    "thinkingTokens": 0,
+    "totalTokens": 2180
+  },
+  "cost": {
+    "currency": "USD",
+    "tier": "paid-standard",
+    "inputUsd": 0.000206,
+    "uncachedInputUsd": 0.000206,
+    "cachedInputUsd": 0,
+    "outputUsd": 0.0020340000000000002,
+    "totalUsd": 0.0022400000000000002,
+    "rates": {
+      "inputPerMillionTokens": 0.25,
+      "cachedInputPerMillionTokens": 0.025,
+      "outputPerMillionTokens": 1.5,
+      "outputIncludesThinking": true
+    },
+    "pricingCheckedOn": "2026-06-25",
+    "pricingSourceUrl": "https://ai.google.dev/gemini-api/docs/pricing"
+  },
+  "source": {
+    "id": "bal-e-jibril-part06-16-ایک-نوجوان-کے-نام",
+    "title": "ایک نوجوان کے نام",
+    "sourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part06/16.htm",
+    "legacySourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part06/16.htm",
+    "sequence": 134,
+    "section": {
+      "key": "part06",
+      "kind": "poem",
+      "collection": "بالِ جبریل · منظومات"
+    },
+    "collection": "بالِ جبریل · منظومات",
+    "sourceChecked": true,
+    "importStatus": "reviewed_against_iqbal_academy_html",
+    "reviewNotes": [
+      "Promoted from full-book Academy import for batch generation.",
+      "Generated explanation, translation, context, and word meanings still require editorial review before public use."
+    ],
+    "verses": [
+      {
+        "lines": [
+          "ترے صوفے ہیں افرنگی، ترے قالیں ہیں ایرانی",
+          "لہو مجھ کو رلاتی ہے جوانوں کی تن آسانی"
+        ]
+      },
+      {
+        "lines": [
+          "امارت کیا، شکوہ خسروی بھی ہو تو کیا حاصل",
+          "نہ زور حیدری تجھ میں، نہ استغنائے سلمانی"
+        ]
+      },
+      {
+        "lines": [
+          "نہ ڈھونڈ اس چیز کو تہذیب حاضر کی تجلی میں",
+          "کہ پایا میں نے استغنا میں معراج مسلمانی"
+        ]
+      },
+      {
+        "lines": [
+          "عقابی روح جب بیدار ہوتی ہے جوانوں میں",
+          "نظر آتی ہے اس کو اپنی منزل آسمانوں میں"
+        ]
+      },
+      {
+        "lines": [
+          "نہ ہو نومید، نومیدی زوال علم و عرفاں ہے",
+          "امید مرد مومن ہے خدا کے راز دانوں میں"
+        ]
+      },
+      {
+        "lines": [
+          "نہیں تیرا نشیمن قصر سلطانی کے گنبد پر",
+          "تو شاہیں ہے، بسیرا کر پہاڑوں کی چٹانوں میں"
+        ]
+      }
+    ],
+    "verification": {
+      "source": "Iqbal Academy Pakistan Unicode HTML",
+      "checkedOn": "2026-08-26",
+      "note": "Promoted from the full-book Academy import for batch generation."
+    }
+  },
+  "annotations": {
+    "verseAnnotations": [
+      {
+        "verseIndex": 0,
+        "explanationUrdu": "شاعر اس شعر میں نوجوانوں کی آرام طلبی اور مغربی طرز زندگی کی طرف مائل ہونے پر افسوس کا اظہار کر رہے ہیں۔ ان کا کہنا ہے کہ یہ سہولت پسندی قوم کے مستقبل کے لیے نقصان دہ ہے۔",
+        "englishTranslation": "Your sofas are European, your carpets are Iranian; the ease-loving nature of the youth makes me weep tears of blood.",
+        "difficultWords": [
+          {
+            "term": "افرنگی",
+            "meaningUrdu": "یورپی یا مغربی"
+          },
+          {
+            "term": "تن آسانی",
+            "meaningUrdu": "آرام طلبی"
+          }
+        ]
+      },
+      {
+        "verseIndex": 1,
+        "explanationUrdu": "یہاں شاعر دنیاوی دولت اور بادشاہی کو بے معنی قرار دیتے ہیں اگر انسان میں حضرت علیؓ جیسی بہادری اور حضرت سلمان فارسیؓ جیسا استغنا نہ ہو۔",
+        "englishTranslation": "What is the value of wealth, or even the grandeur of kingship, if you possess neither the strength of Haider nor the self-sufficiency of Salman?",
+        "difficultWords": [
+          {
+            "term": "شکوہ خسروی",
+            "meaningUrdu": "بادشاہی کا رعب و دبدبہ"
+          },
+          {
+            "term": "استغنا",
+            "meaningUrdu": "بے نیازی"
+          }
+        ]
+      },
+      {
+        "verseIndex": 2,
+        "explanationUrdu": "شاعر نصیحت کرتے ہیں کہ مغربی تہذیب کی ظاہری چمک دمک میں وہ چیز نہ تلاش کرو جو اصل میں اللہ سے لو لگانے اور بے نیازی میں پوشیدہ ہے۔",
+        "englishTranslation": "Do not seek this quality in the radiance of modern civilization, for I have found the pinnacle of being a Muslim in self-sufficiency.",
+        "difficultWords": [
+          {
+            "term": "تہذیب حاضر",
+            "meaningUrdu": "موجودہ دور کی ثقافت"
+          },
+          {
+            "term": "معراج",
+            "meaningUrdu": "بلندی یا عروج"
+          }
+        ]
+      },
+      {
+        "verseIndex": 3,
+        "explanationUrdu": "جب نوجوانوں میں عقاب جیسی بلند پروازی اور بیداری پیدا ہوتی ہے تو انہیں اپنی منزل دنیاوی چیزوں سے اوپر آسمانوں میں نظر آتی ہے۔",
+        "englishTranslation": "When the eagle-like spirit awakens in the youth, they perceive their destination in the heavens.",
+        "difficultWords": [
+          {
+            "term": "عقابی روح",
+            "meaningUrdu": "بلند حوصلہ روح"
+          },
+          {
+            "term": "بیدار",
+            "meaningUrdu": "جاگنا"
+          }
+        ]
+      },
+      {
+        "verseIndex": 4,
+        "explanationUrdu": "شاعر مایوسی کو علم اور معرفت کے لیے زوال قرار دیتے ہیں اور کہتے ہیں کہ مومن کی پہچان امید اور اللہ کے رازوں سے آگاہی ہے۔",
+        "englishTranslation": "Do not be hopeless, for hopelessness is the decline of knowledge and wisdom; hope is the trait of the true believer among those who know God's secrets.",
+        "difficultWords": [
+          {
+            "term": "نومید",
+            "meaningUrdu": "مایوس"
+          },
+          {
+            "term": "عرفاں",
+            "meaningUrdu": "شناخت یا معرفت"
+          }
+        ]
+      },
+      {
+        "verseIndex": 5,
+        "explanationUrdu": "نوجوان کو شاہین سے تشبیہ دی گئی ہے جس کا ٹھکانہ محلات نہیں بلکہ بلند پہاڑ اور چٹانیں ہیں، یعنی اسے بلند ہمت ہونا چاہیے۔",
+        "englishTranslation": "Your abode is not on the domes of royal palaces; you are an eagle, make your nest among the rocks of the mountains.",
+        "difficultWords": [
+          {
+            "term": "نشیمن",
+            "meaningUrdu": "گھر یا ٹھکانہ"
+          },
+          {
+            "term": "شاہیں",
+            "meaningUrdu": "ایک شکاری پرندہ"
+          }
+        ]
+      }
+    ],
+    "reflectionQuestion": "How does the poet's use of the 'eagle' metaphor challenge the conventional definition of success for the youth?",
+    "takeaway": "True strength and identity for the youth lie in self-sufficiency, high aspirations, and spiritual awareness rather than material comfort or worldly status.",
+    "themes": [
+      "Youth empowerment",
+      "Self-sufficiency",
+      "Spiritual awakening",
+      "Critique of materialism",
+      "High ambition"
+    ],
+    "historicalContext": {
+      "period": "Bal-e-Jibril (1935)",
+      "place": "Unknown",
+      "summaryUrdu": "یہ نظم علامہ اقبال کی کتاب بالِ جبریل میں شامل ہے۔ یہ مجموعہ ان کی پختہ فکری دور کی عکاسی کرتا ہے۔",
+      "summaryEnglish": "This poem is part of Allama Iqbal's collection 'Bal-e-Jibril', which reflects his mature philosophical thought.",
+      "confidence": "likely",
+      "sourceNote": "Context derived from the collection 'Bal-e-Jibril' as indicated by the source metadata."
+    },
+    "editorialWarnings": [
+      "The interpretation of 'Haider' and 'Salman' as specific historical figures is a standard literary reading but requires cultural literacy.",
+      "The poem's specific date and place of composition are not explicitly provided in the source metadata.",
+      "The translation of 'استغنا' as 'self-sufficiency' is a common approximation but carries deeper Sufi connotations that may be lost in English."
+    ]
+  }
+}

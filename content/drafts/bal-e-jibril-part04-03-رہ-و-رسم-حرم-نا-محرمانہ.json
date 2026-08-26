@@ -1,0 +1,144 @@
+{
+  "schemaVersion": 1,
+  "id": "bal-e-jibril-part04-03-رہ-و-رسم-حرم-نا-محرمانہ",
+  "status": "draft",
+  "generatedAt": "2026-08-26T12:54:45.904Z",
+  "generator": {
+    "provider": "google-gemini-ai-studio",
+    "model": "gemini-3.1-flash-lite"
+  },
+  "usage": {
+    "source": "generateContent.usageMetadata",
+    "inputTokens": 685,
+    "cachedInputTokens": 0,
+    "outputTokens": 841,
+    "thinkingTokens": 0,
+    "totalTokens": 1526
+  },
+  "cost": {
+    "currency": "USD",
+    "tier": "paid-standard",
+    "inputUsd": 0.00017125,
+    "uncachedInputUsd": 0.00017125,
+    "cachedInputUsd": 0,
+    "outputUsd": 0.0012615,
+    "totalUsd": 0.00143275,
+    "rates": {
+      "inputPerMillionTokens": 0.25,
+      "cachedInputPerMillionTokens": 0.025,
+      "outputPerMillionTokens": 1.5,
+      "outputIncludesThinking": true
+    },
+    "pricingCheckedOn": "2026-06-25",
+    "pricingSourceUrl": "https://ai.google.dev/gemini-api/docs/pricing"
+  },
+  "source": {
+    "id": "bal-e-jibril-part04-03-رہ-و-رسم-حرم-نا-محرمانہ",
+    "title": "رہ و رسم حرم نا محرمانہ",
+    "sourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part04/03.htm",
+    "legacySourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part04/03.htm",
+    "sequence": 79,
+    "section": {
+      "key": "part04",
+      "kind": "rubai",
+      "collection": "بالِ جبریل · رباعیات"
+    },
+    "collection": "بالِ جبریل · رباعیات",
+    "sourceChecked": true,
+    "importStatus": "reviewed_against_iqbal_academy_html",
+    "reviewNotes": [
+      "Promoted from full-book Academy import for batch generation.",
+      "Generated explanation, translation, context, and word meanings still require editorial review before public use."
+    ],
+    "verses": [
+      {
+        "lines": [
+          "ر ہ و رسم حرم نا محرمانہ",
+          "کلیسا کی ادا سوداگرانہ"
+        ]
+      },
+      {
+        "lines": [
+          "تبرک ہے مرا پیراہن چاک",
+          "نہیں اہل جنوں کا یہ زمانہ"
+        ]
+      }
+    ],
+    "verification": {
+      "source": "Iqbal Academy Pakistan Unicode HTML",
+      "checkedOn": "2026-08-26",
+      "note": "Promoted from the full-book Academy import for batch generation."
+    }
+  },
+  "annotations": {
+    "verseAnnotations": [
+      {
+        "verseIndex": 0,
+        "explanationUrdu": "اس شعر میں شاعر حرم (مقدس مقامات) کے طور طریقوں کے بدل جانے پر افسوس کا اظہار کر رہے ہیں۔ ایسا لگتا ہے کہ وہ روحانیت کے فقدان اور مادی سوچ کے غلبے کی طرف اشارہ کر رہے ہیں۔",
+        "englishTranslation": "The ways and customs of the sanctuary have become alien; the style of the church has become mercantile.",
+        "difficultWords": [
+          {
+            "term": "رہ و رسم",
+            "meaningUrdu": "طریقے اور رواج"
+          },
+          {
+            "term": "حرم",
+            "meaningUrdu": "مقدس مقام"
+          },
+          {
+            "term": "نا محرمانہ",
+            "meaningUrdu": "اجنبی یا غیر متعلقہ"
+          },
+          {
+            "term": "کلیسا",
+            "meaningUrdu": "چرچ"
+          },
+          {
+            "term": "سوداگرانہ",
+            "meaningUrdu": "تجارت سے متعلق"
+          }
+        ]
+      },
+      {
+        "verseIndex": 1,
+        "explanationUrdu": "شاعر اپنے پھٹے ہوئے لباس کو ایک تبرک قرار دیتے ہیں۔ یہ ممکنہ طور پر عشق اور جنون کی علامت ہے، جس کی قدر اس دور میں کم ہو گئی ہے۔",
+        "englishTranslation": "My torn garment is a sacred relic; this is not an age for the people of passion.",
+        "difficultWords": [
+          {
+            "term": "تبرک",
+            "meaningUrdu": "برکت والی چیز"
+          },
+          {
+            "term": "پیراہن چاک",
+            "meaningUrdu": "پھٹا ہوا لباس"
+          },
+          {
+            "term": "اہل جنوں",
+            "meaningUrdu": "دیوانے یا پرجوش لوگ"
+          }
+        ]
+      }
+    ],
+    "reflectionQuestion": "How does the poet contrast the concept of a 'sanctuary' with the 'mercantile' nature of the church, and what does this imply about the state of spiritual values?",
+    "takeaway": "The poem critiques the commercialization of spiritual institutions and laments the decline of genuine passion and sincerity in the modern era.",
+    "themes": [
+      "Spiritual decline",
+      "Commercialization of religion",
+      "Alienation",
+      "Passion vs. Materialism"
+    ],
+    "historicalContext": {
+      "period": "Bal-e-Jibril (1935)",
+      "place": "Unknown",
+      "summaryUrdu": "یہ رباعی علامہ اقبال کی کتاب 'بالِ جبریل' کے چوتھے حصے میں شامل ہے۔ یہ مجموعہ اقبال کی پختہ فکری دور کی عکاسی کرتا ہے۔",
+      "summaryEnglish": "This rubai is part of the fourth section of Allama Iqbal's collection 'Bal-e-Jibril', which represents his mature philosophical period.",
+      "confidence": "likely",
+      "sourceNote": "Context is derived from the publication history of Bal-e-Jibril as a collection; specific poem composition date and location are not provided in the source metadata."
+    },
+    "editorialWarnings": [
+      "The interpretation of 'church' as a metaphor for institutionalized religion generally is a common reading but remains an interpretation.",
+      "The specific historical event or personal experience that prompted this rubai is not documented in the provided metadata.",
+      "The term 'sacred relic' for 'tabarruk' is a contextual translation; the literal meaning is 'a source of blessing'."
+    ]
+  }
+}

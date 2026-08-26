@@ -1,0 +1,262 @@
+{
+  "schemaVersion": 1,
+  "id": "bal-e-jibril-part06-32-مسولینی",
+  "status": "draft",
+  "generatedAt": "2026-08-26T13:37:23.043Z",
+  "generator": {
+    "provider": "google-gemini-ai-studio",
+    "model": "gemini-3.1-flash-lite"
+  },
+  "usage": {
+    "source": "generateContent.usageMetadata",
+    "inputTokens": 884,
+    "cachedInputTokens": 0,
+    "outputTokens": 1699,
+    "thinkingTokens": 0,
+    "totalTokens": 2583
+  },
+  "cost": {
+    "currency": "USD",
+    "tier": "paid-standard",
+    "inputUsd": 0.000221,
+    "uncachedInputUsd": 0.000221,
+    "cachedInputUsd": 0,
+    "outputUsd": 0.0025485,
+    "totalUsd": 0.0027695,
+    "rates": {
+      "inputPerMillionTokens": 0.25,
+      "cachedInputPerMillionTokens": 0.025,
+      "outputPerMillionTokens": 1.5,
+      "outputIncludesThinking": true
+    },
+    "pricingCheckedOn": "2026-06-25",
+    "pricingSourceUrl": "https://ai.google.dev/gemini-api/docs/pricing"
+  },
+  "source": {
+    "id": "bal-e-jibril-part06-32-مسولینی",
+    "title": "مسولینی",
+    "sourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part06/32.htm",
+    "legacySourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part06/32.htm",
+    "sequence": 150,
+    "section": {
+      "key": "part06",
+      "kind": "poem",
+      "collection": "بالِ جبریل · منظومات"
+    },
+    "collection": "بالِ جبریل · منظومات",
+    "sourceChecked": true,
+    "importStatus": "reviewed_against_iqbal_academy_html",
+    "reviewNotes": [
+      "Promoted from full-book Academy import for batch generation.",
+      "Generated explanation, translation, context, and word meanings still require editorial review before public use."
+    ],
+    "verses": [
+      {
+        "lines": [
+          "ندرت فکر و عمل کیا شے ہے، ذوق انقلاب",
+          "ندرت فکر و عمل کیا شے ہے، ملت کا شباب"
+        ]
+      },
+      {
+        "lines": [
+          "ندرت فکر و عمل سے معجزات زندگی",
+          "ندرت فکر و عمل سے سنگ خارا لعل ناب"
+        ]
+      },
+      {
+        "lines": [
+          "رومتہ الکبرے! دگرگوں ہوگیا تیرا ضمیر",
+          "اینکہ می بینم بہ بیدار یست یارب یا بہ خواب!"
+        ]
+      },
+      {
+        "lines": [
+          "چشم پیران کہن میں زندگانی کا فروغ",
+          "نوجواں تیرے ہیں سوز آرزو سے سینہ تاب"
+        ]
+      },
+      {
+        "lines": [
+          "یہ محبت کی حرارت، یہ تمنا، یہ نمود",
+          "فصل گل میں پھول رہ سکتے نہیں زیر حجاب"
+        ]
+      },
+      {
+        "lines": [
+          "نغمہ ہائے شوق سے تیری فضا معمور ہے",
+          "زخمہ ور کا منتظر تھا تیری فطرت کا رباب"
+        ]
+      },
+      {
+        "lines": [
+          "فیض یہ کس کی نظر کا ہے، کرامت کس کی ہے؟",
+          "وہ کہ ہے حس کی نگہ مثل شعاع آفتاب!"
+        ]
+      }
+    ],
+    "verification": {
+      "source": "Iqbal Academy Pakistan Unicode HTML",
+      "checkedOn": "2026-08-26",
+      "note": "Promoted from the full-book Academy import for batch generation."
+    }
+  },
+  "annotations": {
+    "verseAnnotations": [
+      {
+        "verseIndex": 0,
+        "explanationUrdu": "اس شعر میں شاعر فکر اور عمل میں جدت اور انقلاب لانے کے جذبے کو ملت کی جوانی اور ترقی کا بنیادی سبب قرار دے رہا ہے۔",
+        "englishTranslation": "What is the novelty of thought and action, what is the zest for revolution? What is the novelty of thought and action, but the youth of a nation?",
+        "difficultWords": [
+          {
+            "term": "ندرت",
+            "meaningUrdu": "انوکھا پن"
+          },
+          {
+            "term": "ذوق انقلاب",
+            "meaningUrdu": "انقلاب کا شوق"
+          },
+          {
+            "term": "شباب",
+            "meaningUrdu": "جوانی"
+          }
+        ]
+      },
+      {
+        "verseIndex": 1,
+        "explanationUrdu": "یہاں شاعر یہ سمجھانے کی کوشش کر رہا ہے کہ جب انسان اپنی سوچ اور کام میں نیا پن لاتا ہے تو وہ ناممکن کو ممکن بنا سکتا ہے، جیسے پتھر کو قیمتی پتھر میں بدل دینا۔",
+        "englishTranslation": "From the novelty of thought and action come the miracles of life; from the novelty of thought and action, hard rock becomes pure ruby.",
+        "difficultWords": [
+          {
+            "term": "معجزات",
+            "meaningUrdu": "کرشمے"
+          },
+          {
+            "term": "سنگ خارا",
+            "meaningUrdu": "سخت پتھر"
+          },
+          {
+            "term": "لعل ناب",
+            "meaningUrdu": "خالص سرخ قیمتی پتھر"
+          }
+        ]
+      },
+      {
+        "verseIndex": 2,
+        "explanationUrdu": "شاعر روم (اٹلی) کی بدلتی ہوئی صورتحال پر حیرت کا اظہار کر رہا ہے اور پوچھ رہا ہے کہ کیا یہ سب حقیقت ہے یا خواب۔",
+        "englishTranslation": "O Rome! Your conscience has been transformed; is this that I see in wakefulness, O Lord, or in a dream?",
+        "difficultWords": [
+          {
+            "term": "رومتہ الکبرے",
+            "meaningUrdu": "عظیم روم"
+          },
+          {
+            "term": "دگرگوں",
+            "meaningUrdu": "بدلا ہوا"
+          },
+          {
+            "term": "ضمیر",
+            "meaningUrdu": "اندرونی احساس"
+          }
+        ]
+      },
+      {
+        "verseIndex": 3,
+        "explanationUrdu": "یہاں شاعر روم کے نوجوانوں میں موجود جوش و جذبے کی تعریف کر رہا ہے جو ان کے بزرگوں کی توقعات سے بڑھ کر ہے۔",
+        "englishTranslation": "In the eyes of the old elders is the radiance of life; your youth are breast-glowing with the burning of desire.",
+        "difficultWords": [
+          {
+            "term": "پیران کہن",
+            "meaningUrdu": "پرانے بزرگ"
+          },
+          {
+            "term": "فروغ",
+            "meaningUrdu": "چمک"
+          },
+          {
+            "term": "سوز آرزو",
+            "meaningUrdu": "خواہش کی تپش"
+          }
+        ]
+      },
+      {
+        "verseIndex": 4,
+        "explanationUrdu": "شاعر کہتا ہے کہ جب کسی قوم میں محبت اور تمنا کا جذبہ بیدار ہو جائے تو اسے چھپایا نہیں جا سکتا، جیسے بہار میں پھول کھل کر رہتے ہیں۔",
+        "englishTranslation": "This warmth of love, this desire, this manifestation; in the season of flowers, blossoms cannot remain under a veil.",
+        "difficultWords": [
+          {
+            "term": "حرارت",
+            "meaningUrdu": "گرمی"
+          },
+          {
+            "term": "نمود",
+            "meaningUrdu": "ظاہری شکل"
+          },
+          {
+            "term": "فصل گل",
+            "meaningUrdu": "بہار کا موسم"
+          }
+        ]
+      },
+      {
+        "verseIndex": 5,
+        "explanationUrdu": "شاعر روم کی فضا میں موجود جوش کو ایک رباب سے تشبیہ دے رہا ہے جسے بجانے والے کی ضرورت تھی۔",
+        "englishTranslation": "Your atmosphere is filled with songs of longing; your nature's lute was waiting for the player.",
+        "difficultWords": [
+          {
+            "term": "معمور",
+            "meaningUrdu": "بھرا ہوا"
+          },
+          {
+            "term": "زخمہ ور",
+            "meaningUrdu": "ساز بجانے والا"
+          },
+          {
+            "term": "رباب",
+            "meaningUrdu": "ایک ساز"
+          }
+        ]
+      },
+      {
+        "verseIndex": 6,
+        "explanationUrdu": "یہاں شاعر اس تبدیلی کے پیچھے کسی خاص شخصیت کی نظر اور کرشماتی اثر کا ذکر کر رہا ہے جس کی نگاہ سورج کی کرن جیسی تیز ہے۔",
+        "englishTranslation": "Whose glance is this grace, whose miracle is this? He whose gaze is like the ray of the sun!",
+        "difficultWords": [
+          {
+            "term": "فیض",
+            "meaningUrdu": "بھرپور فائدہ"
+          },
+          {
+            "term": "کرامت",
+            "meaningUrdu": "کرشمہ"
+          },
+          {
+            "term": "شعاع آفتاب",
+            "meaningUrdu": "سورج کی کرن"
+          }
+        ]
+      }
+    ],
+    "reflectionQuestion": "How does the poet's use of metaphors like 'hard rock becoming ruby' reflect his view on the potential of a nation's youth?",
+    "takeaway": "The poem emphasizes that innovation in thought and action, combined with intense passion, is the essential catalyst for national rejuvenation and transformation.",
+    "themes": [
+      "Revolution",
+      "Youth",
+      "Transformation",
+      "Leadership",
+      "National Identity"
+    ],
+    "historicalContext": {
+      "period": "Unknown",
+      "place": "Unknown",
+      "summaryUrdu": "یہ نظم بالِ جبریل کے مجموعے میں شامل ہے، جو علامہ اقبال کی شاعری کا ایک اہم حصہ ہے۔ اس نظم کا مخصوص تاریخی پس منظر یا مقامِ تحریر واضح نہیں ہے۔",
+      "summaryEnglish": "This poem is included in the collection Bal-e-Jibril, which is a significant part of Allama Iqbal's poetry. The specific historical context or place of writing for this poem is not explicitly stated.",
+      "confidence": "unknown",
+      "sourceNote": "The source metadata provided does not contain specific dates or locations for the composition of this poem."
+    },
+    "editorialWarnings": [
+      "The interpretation of 'Mussolini' as the subject is based on the poem's title provided in the source metadata, but the text itself does not explicitly name him.",
+      "The poem's tone is celebratory of change, which requires careful reading in light of the historical figure associated with the title.",
+      "The translation of 'Rumat-ul-Kubra' as 'Great Rome' is a literal translation of the Arabic-style phrasing used by the poet."
+    ]
+  }
+}

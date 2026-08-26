@@ -1,0 +1,132 @@
+{
+  "schemaVersion": 1,
+  "id": "bal-e-jibril-part04-21-محبت-کا-جنوں-باقی-نہیں-ہے",
+  "status": "draft",
+  "generatedAt": "2026-08-26T13:04:29.715Z",
+  "generator": {
+    "provider": "google-gemini-ai-studio",
+    "model": "gemini-3.1-flash-lite"
+  },
+  "usage": {
+    "source": "generateContent.usageMetadata",
+    "inputTokens": 692,
+    "cachedInputTokens": 0,
+    "outputTokens": 833,
+    "thinkingTokens": 0,
+    "totalTokens": 1525
+  },
+  "cost": {
+    "currency": "USD",
+    "tier": "paid-standard",
+    "inputUsd": 0.000173,
+    "uncachedInputUsd": 0.000173,
+    "cachedInputUsd": 0,
+    "outputUsd": 0.0012495,
+    "totalUsd": 0.0014225,
+    "rates": {
+      "inputPerMillionTokens": 0.25,
+      "cachedInputPerMillionTokens": 0.025,
+      "outputPerMillionTokens": 1.5,
+      "outputIncludesThinking": true
+    },
+    "pricingCheckedOn": "2026-06-25",
+    "pricingSourceUrl": "https://ai.google.dev/gemini-api/docs/pricing"
+  },
+  "source": {
+    "id": "bal-e-jibril-part04-21-محبت-کا-جنوں-باقی-نہیں-ہے",
+    "title": "محبت کا جنوں باقی نہیں ہے",
+    "sourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part04/21.htm",
+    "legacySourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part04/21.htm",
+    "sequence": 97,
+    "section": {
+      "key": "part04",
+      "kind": "rubai",
+      "collection": "بالِ جبریل · رباعیات"
+    },
+    "collection": "بالِ جبریل · رباعیات",
+    "sourceChecked": true,
+    "importStatus": "reviewed_against_iqbal_academy_html",
+    "reviewNotes": [
+      "Promoted from full-book Academy import for batch generation.",
+      "Generated explanation, translation, context, and word meanings still require editorial review before public use."
+    ],
+    "verses": [
+      {
+        "lines": [
+          "محبت کا جنوں باقی نہیں ہے",
+          "مسلمانوں میں خوں باقی نہیں ہے"
+        ]
+      },
+      {
+        "lines": [
+          "صفیں کج، دل پریشاں، سجدہ بے ذوق",
+          "کہ جذب اندروں باقی نہیں ہے"
+        ]
+      }
+    ],
+    "verification": {
+      "source": "Iqbal Academy Pakistan Unicode HTML",
+      "checkedOn": "2026-08-26",
+      "note": "Promoted from the full-book Academy import for batch generation."
+    }
+  },
+  "annotations": {
+    "verseAnnotations": [
+      {
+        "verseIndex": 0,
+        "explanationUrdu": "اس شعر میں شاعر مسلمانوں کی موجودہ حالت پر افسوس کا اظہار کر رہے ہیں۔ ان کا کہنا ہے کہ وہ جذبہ اور دیوانگی جو محبتِ الہی یا دین کے لیے درکار تھی، اب مفقود ہو چکی ہے۔ اس کے ساتھ ہی وہ اس روحانی حرارت اور جوش و خروش کی کمی کی نشاندہی کر رہے ہیں جو ایمان کی علامت سمجھا جاتا ہے۔",
+        "englishTranslation": "The passion of love no longer remains; there is no blood (vitality) left in the Muslims.",
+        "difficultWords": [
+          {
+            "term": "جنوں",
+            "meaningUrdu": "دیوانگی، شدید جذبہ"
+          },
+          {
+            "term": "خوں",
+            "meaningUrdu": "خون، یہاں مراد زندگی کی حرارت یا جوش ہے"
+          }
+        ]
+      },
+      {
+        "verseIndex": 1,
+        "explanationUrdu": "یہاں شاعر مسلمانوں کی عملی اور روحانی بے ترتیبی کی طرف اشارہ کر رہے ہیں۔ صفوں کا ٹیڑھا ہونا نظم و ضبط کی کمی، دل کا پریشان ہونا ذہنی انتشار، اور سجدے کا بے ذوق ہونا عبادت میں خشوع و خضوع کے فقدان کو ظاہر کرتا ہے۔ شاعر کے نزدیک اس سب کی بنیادی وجہ باطنی کشش یا روحانی لگن کا ختم ہو جانا ہے۔",
+        "englishTranslation": "Rows are crooked, hearts are distracted, the prostration is without taste; for the inner attraction no longer remains.",
+        "difficultWords": [
+          {
+            "term": "صفیں کج",
+            "meaningUrdu": "نماز کی قطاریں ٹیڑھی ہونا، نظم و ضبط کا فقدان"
+          },
+          {
+            "term": "بے ذوق",
+            "meaningUrdu": "لطف سے خالی، بے کیف"
+          },
+          {
+            "term": "جذب اندروں",
+            "meaningUrdu": "باطنی کشش، روحانی لگن"
+          }
+        ]
+      }
+    ],
+    "reflectionQuestion": "How does the poet connect the physical state of prayer (straight rows) to the internal spiritual state of the community?",
+    "takeaway": "The poem suggests that external discipline and religious rituals lose their significance when the internal spiritual passion and sincerity are absent.",
+    "themes": [
+      "Spiritual decline",
+      "Community critique",
+      "Loss of passion",
+      "Religious discipline"
+    ],
+    "historicalContext": {
+      "period": "Bal-e-Jibril (1935)",
+      "place": "Unknown",
+      "summaryUrdu": "یہ رباعی علامہ اقبال کی کتاب 'بالِ جبریل' کے چوتھے حصے میں شامل ہے۔ یہ مجموعہ اقبال کی پختہ فکری دور کی عکاسی کرتا ہے۔",
+      "summaryEnglish": "This rubai is part of the fourth section of Allama Iqbal's collection 'Bal-e-Jibril', which represents his mature philosophical period.",
+      "confidence": "likely",
+      "sourceNote": "The poem is verified as part of the Bal-e-Jibril collection via Iqbal Academy Pakistan, but specific composition date and location are not provided in the source metadata."
+    },
+    "editorialWarnings": [
+      "The interpretation of 'blood' as 'vitality' is a common literary reading but remains an interpretation.",
+      "The connection between physical rows in prayer and societal decline is a metaphorical reading of the text.",
+      "No specific historical event is cited in the text; therefore, the critique of 'Muslims' is generalized."
+    ]
+  }
+}

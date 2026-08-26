@@ -1,0 +1,173 @@
+{
+  "schemaVersion": 1,
+  "id": "bal-e-jibril-part06-45-جدائی",
+  "status": "draft",
+  "generatedAt": "2026-08-26T13:39:13.702Z",
+  "generator": {
+    "provider": "google-gemini-ai-studio",
+    "model": "gemini-3.1-flash-lite"
+  },
+  "usage": {
+    "source": "generateContent.usageMetadata",
+    "inputTokens": 750,
+    "cachedInputTokens": 0,
+    "outputTokens": 990,
+    "thinkingTokens": 0,
+    "totalTokens": 1740
+  },
+  "cost": {
+    "currency": "USD",
+    "tier": "paid-standard",
+    "inputUsd": 0.0001875,
+    "uncachedInputUsd": 0.0001875,
+    "cachedInputUsd": 0,
+    "outputUsd": 0.001485,
+    "totalUsd": 0.0016725,
+    "rates": {
+      "inputPerMillionTokens": 0.25,
+      "cachedInputPerMillionTokens": 0.025,
+      "outputPerMillionTokens": 1.5,
+      "outputIncludesThinking": true
+    },
+    "pricingCheckedOn": "2026-06-25",
+    "pricingSourceUrl": "https://ai.google.dev/gemini-api/docs/pricing"
+  },
+  "source": {
+    "id": "bal-e-jibril-part06-45-جدائی",
+    "title": "جدائی",
+    "sourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part06/45.htm",
+    "legacySourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part06/45.htm",
+    "sequence": 163,
+    "section": {
+      "key": "part06",
+      "kind": "poem",
+      "collection": "بالِ جبریل · منظومات"
+    },
+    "collection": "بالِ جبریل · منظومات",
+    "sourceChecked": true,
+    "importStatus": "reviewed_against_iqbal_academy_html",
+    "reviewNotes": [
+      "Promoted from full-book Academy import for batch generation.",
+      "Generated explanation, translation, context, and word meanings still require editorial review before public use."
+    ],
+    "verses": [
+      {
+        "lines": [
+          "سورج بنتا ہے تار زر سے",
+          "دنیا کے لیے ردائے نوری"
+        ]
+      },
+      {
+        "lines": [
+          "عالم ہے خموش و مست گویا",
+          "ہر شے کو نصیب ہے حضوری"
+        ]
+      },
+      {
+        "lines": [
+          "دریا، کہسار، چاند تارے",
+          "کیا جانیں فراق و ناصبوری"
+        ]
+      },
+      {
+        "lines": [
+          "شایاں ہے مجھے غم جدائی",
+          "یہ خاک ہے محرم جدائی"
+        ]
+      }
+    ],
+    "verification": {
+      "source": "Iqbal Academy Pakistan Unicode HTML",
+      "checkedOn": "2026-08-26",
+      "note": "Promoted from the full-book Academy import for batch generation."
+    }
+  },
+  "annotations": {
+    "verseAnnotations": [
+      {
+        "verseIndex": 0,
+        "explanationUrdu": "اس شعر میں شاعر سورج کی روشنی کو ایک سنہری لباس سے تشبیہ دے رہا ہے جو دنیا کو ڈھانپ لیتی ہے۔ یہ کائنات کے حسن اور روشنی کے پھیلاؤ کی ایک تصویر ہے۔",
+        "englishTranslation": "The sun is made of golden threads, a luminous mantle for the world.",
+        "difficultWords": [
+          {
+            "term": "تار زر",
+            "meaningUrdu": "سونے کے دھاگے"
+          },
+          {
+            "term": "ردائے نوری",
+            "meaningUrdu": "روشنی کی چادر"
+          }
+        ]
+      },
+      {
+        "verseIndex": 1,
+        "explanationUrdu": "شاعر کہتا ہے کہ پوری کائنات ایک ایسی خاموشی اور کیفیت میں ڈوبی ہوئی ہے جیسے وہ کسی خاص حضوری یا قرب کے احساس میں مست ہو۔",
+        "englishTranslation": "The world is silent and seemingly intoxicated; every thing is destined for presence.",
+        "difficultWords": [
+          {
+            "term": "خموش",
+            "meaningUrdu": "خاموش"
+          },
+          {
+            "term": "حضوری",
+            "meaningUrdu": "حاضری یا قرب کی کیفیت"
+          }
+        ]
+      },
+      {
+        "verseIndex": 2,
+        "explanationUrdu": "یہاں شاعر قدرت کے مظاہر جیسے دریا، پہاڑ اور ستاروں کا ذکر کرتا ہے اور کہتا ہے کہ یہ بے جان یا غیر شعوری اشیاء انسانی جذبات جیسے جدائی یا بے صبری سے ناواقف ہیں۔",
+        "englishTranslation": "Rivers, mountains, moon, and stars; what do they know of separation and impatience?",
+        "difficultWords": [
+          {
+            "term": "کہسار",
+            "meaningUrdu": "پہاڑ"
+          },
+          {
+            "term": "فراق",
+            "meaningUrdu": "جدائی"
+          },
+          {
+            "term": "ناصبوری",
+            "meaningUrdu": "بے صبری"
+          }
+        ]
+      },
+      {
+        "verseIndex": 3,
+        "explanationUrdu": "شاعر خود کو اس غمِ جدائی کے لیے موزوں سمجھتا ہے کیونکہ وہ اس مٹی سے بنا ہے جو اس جدائی کے راز کو سمجھتی ہے۔",
+        "englishTranslation": "The grief of separation is befitting for me; this dust is familiar with separation.",
+        "difficultWords": [
+          {
+            "term": "شایاں",
+            "meaningUrdu": "مناسب یا لائق"
+          },
+          {
+            "term": "محرم",
+            "meaningUrdu": "جاننے والا یا واقف"
+          }
+        ]
+      }
+    ],
+    "reflectionQuestion": "How does the poet contrast the silent, indifferent nature of the universe with the human experience of grief and separation?",
+    "takeaway": "The poem suggests that while the physical universe exists in a state of serene, silent presence, human consciousness is uniquely capable of experiencing the depth of longing and separation.",
+    "themes": [
+      "Nature",
+      "Longing",
+      "Human Consciousness",
+      "Separation"
+    ],
+    "historicalContext": {
+      "period": "Bal-e-Jibril (1935)",
+      "place": "Unknown",
+      "summaryUrdu": "یہ نظم علامہ اقبال کی کتاب بالِ جبریل میں شامل ہے جو 1935 میں شائع ہوئی۔ نظم کے مخصوص مقام یا وقتِ تحریر کے بارے میں کوئی حتمی معلومات دستیاب نہیں ہیں۔",
+      "summaryEnglish": "This poem is part of Allama Iqbal's collection Bal-e-Jibril, published in 1935. There is no specific information available regarding the exact time or place of composition for this poem.",
+      "confidence": "likely",
+      "sourceNote": "Context derived from the publication of the collection Bal-e-Jibril."
+    },
+    "editorialWarnings": [
+      "The interpretation of 'حضوری' as a spiritual state is a common reading but remains an interpretation rather than a literal translation.",
+      "The poem-specific context is unknown; historical context is inferred from the collection publication date."
+    ]
+  }
+}

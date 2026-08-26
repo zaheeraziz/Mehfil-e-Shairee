@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "release": "v1.0.0",
+  "description": "Stable Urdu-only release with 67 approved readings.",
+  "createdOn": "2026-08-10",
+  "git": {
+    "repository": "https://github.com/zaheeraziz/Mehfil-e-Shairee",
+    "tag": "v1.0.0",
+    "commit": "7532ea34e44c8cb1a144c2756f2e509378ea5fd9"
+  },
+  "content": {
+    "approvedReadings": 67,
+    "plannedReadings": 67,
+    "firstReadingId": "bal-e-jibril-sitaron-se-aage",
+    "lastReadingId": "bal-e-jibril-part02-51-کی-حق-سے-فرشتوں-نے-اقبال-کی"
+  },
+  "appsScript": {
+    "scriptId": "14qehqFaxd5ieNZHnawc3wAP17NJR4LJZl7-_wh1zX9uf1eobher1sdC5",
+    "deploymentId": "AKfycbw8zmYpNl3LTyJXZhBOQELVmBQwGFU6YGAk2myPdiZo",
+    "deploymentVersion": "HEAD",
+    "note": "This project currently uses a HEAD deployment. Exact V1 recovery is performed by checking out the V1 tag and pushing its gmail-delivery directory with clasp."
+  },
+  "sha256": {
+    "content/approved-readings.json": "64312117b91a026d979ad8d5dce00bd1aa09c5854158109604cdabb01972478f",
+    "content/delivery-plan.json": "13d0465bae60e1eb8d82d669c81c5b87ba9d0bd65ffe15353dfc0eef735efd8b",
+    "data.js": "3de81c366d3dbc6eab464f7e7471f3df61c5e051be610eca4e191074117dcdc4",
+    "gmail-delivery/Code.gs": "a80433934068d07256c51dc888fcf1ac8c0f06661a80e45136972ea1429d8ff3",
+    "gmail-delivery/Readings.gs": "116407d8344bb41e4f1f1faa9606a600d34cafdb8cad5d5e4b9828dc09d98f09",
+    "gmail-delivery/appsscript.json": "fcca44a5a5b61dd2994d0d5475be7a503804195df1d163b43c9c57063241e79c"
+  },
+  "liveStateBackup": {
+    "status": "complete",
+    "capturedOn": "2026-08-10T23:50:59-0500",
+    "privateLocation": "backups/live-state/v1.0.0/2026-08-10/Mehfil-e-Shairee Observability.xlsx",
+    "sizeBytes": 141068,
+    "sha256": "8be6939e83d743cf331d88f04363f2a84272a13acc4ece4f7361e5aacd0e6196",
+    "requiredSheets": [
+      "Reading Queue",
+      "Delivery Log",
+      "Delivery Plan",
+      "Content Pipeline",
+      "Recipient Status",
+      "Unsubscribed"
+    ],
+    "verification": "Workbook imported successfully; all required sheets were present and the formula-error scan returned zero matches.",
+    "privacy": "This subscriber-containing export is Git-ignored and must remain private; never commit it or its spreadsheet ID to the public repository."
+  }
+}

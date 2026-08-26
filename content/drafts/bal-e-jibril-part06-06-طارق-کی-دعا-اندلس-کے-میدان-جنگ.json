@@ -1,0 +1,308 @@
+{
+  "schemaVersion": 1,
+  "id": "bal-e-jibril-part06-06-طارق-کی-دعا-اندلس-کے-میدان-جنگ",
+  "status": "draft",
+  "generatedAt": "2026-08-26T13:12:16.507Z",
+  "generator": {
+    "provider": "google-gemini-ai-studio",
+    "model": "gemini-3.1-flash-lite"
+  },
+  "usage": {
+    "source": "generateContent.usageMetadata",
+    "inputTokens": 895,
+    "cachedInputTokens": 0,
+    "outputTokens": 2011,
+    "thinkingTokens": 0,
+    "totalTokens": 2906
+  },
+  "cost": {
+    "currency": "USD",
+    "tier": "paid-standard",
+    "inputUsd": 0.00022375,
+    "uncachedInputUsd": 0.00022375,
+    "cachedInputUsd": 0,
+    "outputUsd": 0.0030165,
+    "totalUsd": 0.00324025,
+    "rates": {
+      "inputPerMillionTokens": 0.25,
+      "cachedInputPerMillionTokens": 0.025,
+      "outputPerMillionTokens": 1.5,
+      "outputIncludesThinking": true
+    },
+    "pricingCheckedOn": "2026-06-25",
+    "pricingSourceUrl": "https://ai.google.dev/gemini-api/docs/pricing"
+  },
+  "source": {
+    "id": "bal-e-jibril-part06-06-طارق-کی-دعا-اندلس-کے-میدان-جنگ",
+    "title": "طارق کی دعا ( اندلس کے میدان جنگ میں (",
+    "sourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part06/06.htm",
+    "legacySourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part06/06.htm",
+    "sequence": 124,
+    "section": {
+      "key": "part06",
+      "kind": "poem",
+      "collection": "بالِ جبریل · منظومات"
+    },
+    "collection": "بالِ جبریل · منظومات",
+    "sourceChecked": true,
+    "importStatus": "reviewed_against_iqbal_academy_html",
+    "reviewNotes": [
+      "Promoted from full-book Academy import for batch generation.",
+      "Generated explanation, translation, context, and word meanings still require editorial review before public use."
+    ],
+    "verses": [
+      {
+        "lines": [
+          "یہ غازی، یہ تیرے پر اسرار بندے",
+          "جنھیں تو نے بخشا ہے ذوق خدائی"
+        ]
+      },
+      {
+        "lines": [
+          "دو نیم ان کی ٹھوکر سے صحرا و دریا",
+          "سمٹ کر پہاڑ ان کی ہیبت سے رائی"
+        ]
+      },
+      {
+        "lines": [
+          "دو عالم سے کرتی ہے بیگانہ دل کو",
+          "عجب چیز ہے لذت آشنائی"
+        ]
+      },
+      {
+        "lines": [
+          "شہادت ہے مطلوب و مقصود مومن",
+          "نہ مال غنیمت نہ کشور کشائی"
+        ]
+      },
+      {
+        "lines": [
+          "خیاباں میں ہے منتظر لالہ کب سے",
+          "قبا چاہیے اس کو خون عرب سے"
+        ]
+      },
+      {
+        "lines": [
+          "کیا تو نے صحرا نشینوں کو یکتا",
+          "خبر میں، نظر میں، اذان سحر میں"
+        ]
+      },
+      {
+        "lines": [
+          "طلب جس کی صدیوں سے تھی زندگی کو",
+          "وہ سوز اس نے پایا انھی کے جگر میں"
+        ]
+      },
+      {
+        "lines": [
+          "کشاد در دل سمجھتے ہیں اس کو",
+          "ہلاکت نہیں موت ان کی نظر میں"
+        ]
+      },
+      {
+        "lines": [
+          "دل مرد مومن میں پھر زندہ کر دے",
+          "وہ بجلی کہ تھی نعرہ لاتذر، میں"
+        ]
+      },
+      {
+        "lines": [
+          "عزائم کو سینوں میں بیدار کردے",
+          "نگاہ مسلماں کو تلوار کردے!"
+        ]
+      }
+    ],
+    "verification": {
+      "source": "Iqbal Academy Pakistan Unicode HTML",
+      "checkedOn": "2026-08-26",
+      "note": "Promoted from the full-book Academy import for batch generation."
+    }
+  },
+  "annotations": {
+    "verseAnnotations": [
+      {
+        "verseIndex": 0,
+        "explanationUrdu": "اس شعر میں شاعر اللہ تعالیٰ سے مخاطب ہو کر ان مجاہدین کا ذکر کر رہا ہے جو اللہ کے رازوں سے واقف ہیں اور جنہیں اللہ نے اپنی صفات کا عکس عطا کیا ہے۔",
+        "englishTranslation": "These warriors, these are Your mysterious servants, to whom You have granted the taste of divinity.",
+        "difficultWords": [
+          {
+            "term": "غازی",
+            "meaningUrdu": "دین کی راہ میں لڑنے والا"
+          },
+          {
+            "term": "پر اسرار",
+            "meaningUrdu": "راز رکھنے والے"
+          },
+          {
+            "term": "ذوق خدائی",
+            "meaningUrdu": "خدائی صفات کا ذوق"
+          }
+        ]
+      },
+      {
+        "verseIndex": 1,
+        "explanationUrdu": "یہاں مجاہدین کے عزم و ہمت کی تصویر کشی کی گئی ہے کہ ان کی طاقت کے سامنے بڑی سے بڑی رکاوٹیں اور پہاڑ بھی بے حقیقت ہو جاتے ہیں۔",
+        "englishTranslation": "Deserts and oceans are split in two by their kick, and mountains shrink to mustard seeds out of their awe.",
+        "difficultWords": [
+          {
+            "term": "دو نیم",
+            "meaningUrdu": "دو ٹکڑے"
+          },
+          {
+            "term": "ہیبت",
+            "meaningUrdu": "رعب یا ڈر"
+          },
+          {
+            "term": "رائی",
+            "meaningUrdu": "سرسم کا چھوٹا دانہ"
+          }
+        ]
+      },
+      {
+        "verseIndex": 2,
+        "explanationUrdu": "اس شعر میں عشقِ الٰہی کی کیفیت بیان کی گئی ہے کہ جب دل اس لذت سے آشنا ہوتا ہے تو اسے دنیا کی کوئی اور چیز اپنی طرف نہیں کھینچتی۔",
+        "englishTranslation": "It makes the heart indifferent to both worlds; strange is the pleasure of such acquaintance.",
+        "difficultWords": [
+          {
+            "term": "بیگانہ",
+            "meaningUrdu": "ناواقف یا دور"
+          },
+          {
+            "term": "لذت آشنائی",
+            "meaningUrdu": "محبت کا مزہ"
+          }
+        ]
+      },
+      {
+        "verseIndex": 3,
+        "explanationUrdu": "مومن کا اصل مقصد دنیاوی مال و دولت یا ملک گیری نہیں بلکہ اللہ کی راہ میں اپنی جان قربان کرنا ہے۔",
+        "englishTranslation": "Martyrdom is the desire and goal of the believer, not the spoils of war nor the conquest of lands.",
+        "difficultWords": [
+          {
+            "term": "شہادت",
+            "meaningUrdu": "اللہ کی راہ میں جان دینا"
+          },
+          {
+            "term": "مطلوب",
+            "meaningUrdu": "مانگی ہوئی چیز"
+          },
+          {
+            "term": "کشور کشائی",
+            "meaningUrdu": "ملک فتح کرنا"
+          }
+        ]
+      },
+      {
+        "verseIndex": 4,
+        "explanationUrdu": "یہاں استعاراتی انداز میں کہا گیا ہے کہ دین کی سربلندی کے لیے قربانی کی ضرورت ہے، جیسے لالہ کے پھول کو کھلنے کے لیے خون کی ضرورت ہوتی ہے۔",
+        "englishTranslation": "The tulip in the garden has been waiting for long; it needs a robe dyed in the blood of the Arabs.",
+        "difficultWords": [
+          {
+            "term": "خیاباں",
+            "meaningUrdu": "پھولوں کی کیاری"
+          },
+          {
+            "term": "قبا",
+            "meaningUrdu": "لباس"
+          }
+        ]
+      },
+      {
+        "verseIndex": 5,
+        "explanationUrdu": "شاعر کہتا ہے کہ اللہ نے ان صحرا نشینوں کو علم، بصیرت اور ایمان کی دولت سے مالا مال کر کے سب سے ممتاز کر دیا ہے۔",
+        "englishTranslation": "You have made the desert-dwellers unique in knowledge, in vision, and in the call to prayer at dawn.",
+        "difficultWords": [
+          {
+            "term": "صحرا نشین",
+            "meaningUrdu": "صحرا میں رہنے والے"
+          },
+          {
+            "term": "یکتا",
+            "meaningUrdu": "بے مثال"
+          }
+        ]
+      },
+      {
+        "verseIndex": 6,
+        "explanationUrdu": "انسانیت جس روحانی تڑپ اور سوز کی تلاش میں تھی، وہ ان مجاہدین کے دلوں میں موجود ہے۔",
+        "englishTranslation": "The passion that life had been seeking for centuries, it found that fire in their hearts.",
+        "difficultWords": [
+          {
+            "term": "سوز",
+            "meaningUrdu": "جلن یا تڑپ"
+          },
+          {
+            "term": "جگر",
+            "meaningUrdu": "دل یا ہمت"
+          }
+        ]
+      },
+      {
+        "verseIndex": 7,
+        "explanationUrdu": "مومن کے لیے موت کا مطلب خاتمہ نہیں بلکہ اللہ کے قرب کا دروازہ کھلنا ہے، اسی لیے وہ موت سے نہیں ڈرتے۔",
+        "englishTranslation": "They consider it the opening of the door of the heart; death is not destruction in their view.",
+        "difficultWords": [
+          {
+            "term": "کشاد",
+            "meaningUrdu": "کھلنا"
+          },
+          {
+            "term": "ہلاکت",
+            "meaningUrdu": "بربادی"
+          }
+        ]
+      },
+      {
+        "verseIndex": 8,
+        "explanationUrdu": "شاعر دعا گو ہے کہ مسلمانوں کے دلوں میں وہی پرانا جذبہ اور ایمان کی وہ طاقت دوبارہ پیدا ہو جائے جو ماضی میں ان کی پہچان تھی۔",
+        "englishTranslation": "Awaken once again in the heart of the believer that lightning which was in the cry of 'La Tadhar'.",
+        "difficultWords": [
+          {
+            "term": "بجلی",
+            "meaningUrdu": "طاقت یا جوش"
+          },
+          {
+            "term": "نعرہ",
+            "meaningUrdu": "بلند آواز"
+          }
+        ]
+      },
+      {
+        "verseIndex": 9,
+        "explanationUrdu": "آخر میں دعا ہے کہ مسلمانوں کے ارادے مضبوط ہوں اور ان کی نظر میں حق و باطل میں فرق کرنے والی کاٹ پیدا ہو جائے۔",
+        "englishTranslation": "Awaken the determination in their chests, and make the gaze of the Muslim like a sword!",
+        "difficultWords": [
+          {
+            "term": "عزائم",
+            "meaningUrdu": "پختہ ارادے"
+          },
+          {
+            "term": "بیدار",
+            "meaningUrdu": "جاگنا"
+          }
+        ]
+      }
+    ],
+    "reflectionQuestion": "How does the poet redefine the concept of power and victory in the context of faith?",
+    "takeaway": "The poem emphasizes that true strength lies in spiritual conviction, self-sacrifice, and a clear vision of one's purpose, rather than material conquest.",
+    "themes": [
+      "Faith and Spirituality",
+      "Martyrdom",
+      "Historical Identity",
+      "Spiritual Awakening"
+    ],
+    "historicalContext": {
+      "period": "Bal-e-Jibril (1935)",
+      "place": "Unknown",
+      "summaryUrdu": "یہ نظم علامہ اقبال کی کتاب 'بالِ جبریل' میں شامل ہے جو 1935 میں شائع ہوئی۔ یہ نظم طارق بن زیاد کے اندلس میں داخلے کے تاریخی پس منظر سے متاثر ہے۔",
+      "summaryEnglish": "This poem is part of Allama Iqbal's collection 'Bal-e-Jibril', published in 1935. It is inspired by the historical context of Tariq ibn Ziyad's entry into Andalusia.",
+      "confidence": "likely",
+      "sourceNote": "Context derived from the collection publication date and the poem's title referencing historical events."
+    },
+    "editorialWarnings": [
+      "The interpretation of 'La Tadhar' requires specific theological knowledge and should be approached with caution.",
+      "The poem uses historical allusion to Tariq ibn Ziyad, but the text itself is a poetic reflection rather than a historical record.",
+      "The translation of 'ghazi' and 'momin' carries specific cultural weight that may not be fully captured in English."
+    ]
+  }
+}

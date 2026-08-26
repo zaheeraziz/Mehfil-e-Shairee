@@ -1,0 +1,128 @@
+{
+  "schemaVersion": 1,
+  "id": "bal-e-jibril-part04-17-وہ-میرا-رونق-محفل-کہاں-ہے",
+  "status": "draft",
+  "generatedAt": "2026-08-26T12:57:53.401Z",
+  "generator": {
+    "provider": "google-gemini-ai-studio",
+    "model": "gemini-3.1-flash-lite"
+  },
+  "usage": {
+    "source": "generateContent.usageMetadata",
+    "inputTokens": 689,
+    "cachedInputTokens": 0,
+    "outputTokens": 724,
+    "thinkingTokens": 0,
+    "totalTokens": 1413
+  },
+  "cost": {
+    "currency": "USD",
+    "tier": "paid-standard",
+    "inputUsd": 0.00017225,
+    "uncachedInputUsd": 0.00017225,
+    "cachedInputUsd": 0,
+    "outputUsd": 0.0010860000000000002,
+    "totalUsd": 0.0012582500000000003,
+    "rates": {
+      "inputPerMillionTokens": 0.25,
+      "cachedInputPerMillionTokens": 0.025,
+      "outputPerMillionTokens": 1.5,
+      "outputIncludesThinking": true
+    },
+    "pricingCheckedOn": "2026-06-25",
+    "pricingSourceUrl": "https://ai.google.dev/gemini-api/docs/pricing"
+  },
+  "source": {
+    "id": "bal-e-jibril-part04-17-وہ-میرا-رونق-محفل-کہاں-ہے",
+    "title": "وہ میرا رونق محفل کہاں ہے",
+    "sourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part04/17.htm",
+    "legacySourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part04/17.htm",
+    "sequence": 93,
+    "section": {
+      "key": "part04",
+      "kind": "rubai",
+      "collection": "بالِ جبریل · رباعیات"
+    },
+    "collection": "بالِ جبریل · رباعیات",
+    "sourceChecked": true,
+    "importStatus": "reviewed_against_iqbal_academy_html",
+    "reviewNotes": [
+      "Promoted from full-book Academy import for batch generation.",
+      "Generated explanation, translation, context, and word meanings still require editorial review before public use."
+    ],
+    "verses": [
+      {
+        "lines": [
+          "وہ میرا رونق محفل کہاں ہے",
+          "مری بجلی، مرا حاصل کہاں ہے"
+        ]
+      },
+      {
+        "lines": [
+          "مقام اس کا ہے دل کی خلوتوں میں",
+          "خدا جانے مقام دل کہاں ہے!"
+        ]
+      }
+    ],
+    "verification": {
+      "source": "Iqbal Academy Pakistan Unicode HTML",
+      "checkedOn": "2026-08-26",
+      "note": "Promoted from the full-book Academy import for batch generation."
+    }
+  },
+  "annotations": {
+    "verseAnnotations": [
+      {
+        "verseIndex": 0,
+        "explanationUrdu": "شاعر اس شعر میں اپنے کسی محبوب یا روحانی مرکز کی تلاش کا اظہار کر رہے ہیں۔ وہ اس ہستی کو اپنی محفل کی رونق اور اپنی زندگی کا حاصل قرار دیتے ہوئے اس کی گمشدگی پر افسردہ ہیں۔",
+        "englishTranslation": "Where is that light of my gathering? Where is my lightning, where is my achievement?",
+        "difficultWords": [
+          {
+            "term": "رونق محفل",
+            "meaningUrdu": "محفل کی چمک دمک یا زینت"
+          },
+          {
+            "term": "حاصل",
+            "meaningUrdu": "نتیجہ یا مقصد"
+          }
+        ]
+      },
+      {
+        "verseIndex": 1,
+        "explanationUrdu": "یہاں شاعر اس محبوب ہستی کے ٹھکانے کے بارے میں بات کر رہے ہیں۔ وہ کہتے ہیں کہ اس کا اصل مقام تو دل کی گہرائیوں میں ہے، لیکن پھر وہ ایک فلسفیانہ سوال اٹھاتے ہیں کہ خود دل کا مقام کیا ہے، یعنی دل کی حقیقت کیا ہے۔",
+        "englishTranslation": "Its place is in the solitudes of the heart; God knows where the place of the heart is!",
+        "difficultWords": [
+          {
+            "term": "خلوتوں",
+            "meaningUrdu": "تنہائیوں یا گوشہ نشینی کی جگہوں"
+          },
+          {
+            "term": "مقام",
+            "meaningUrdu": "ٹھکانہ یا جگہ"
+          }
+        ]
+      }
+    ],
+    "reflectionQuestion": "How does the poet's shift from searching for an external 'light' to questioning the nature of the 'heart' change the meaning of the poem?",
+    "takeaway": "The poem explores the tension between seeking external validation or spiritual connection and the internal, often elusive, nature of the human heart.",
+    "themes": [
+      "Longing",
+      "Spiritual search",
+      "The nature of the heart",
+      "Loss"
+    ],
+    "historicalContext": {
+      "period": "Bal-e-Jibril (1935)",
+      "place": "Unknown",
+      "summaryUrdu": "یہ رباعی علامہ اقبال کی کتاب بالِ جبریل کے چوتھے حصے میں شامل ہے۔ یہ مجموعہ کلام 1935 میں شائع ہوا۔",
+      "summaryEnglish": "This rubai is part of the fourth section of Allama Iqbal's collection 'Bal-e-Jibril', which was published in 1935.",
+      "confidence": "likely",
+      "sourceNote": "Context is derived from the collection-level publication data of Bal-e-Jibril."
+    },
+    "editorialWarnings": [
+      "The identity of the 'raunaq-e-mahfil' is ambiguous and could be interpreted as a person, a spiritual ideal, or a lost state of mind.",
+      "The philosophical inquiry regarding the 'maqam-e-dil' is open to multiple metaphysical interpretations.",
+      "The historical context is based on the collection publication date, not specific poem-writing records."
+    ]
+  }
+}

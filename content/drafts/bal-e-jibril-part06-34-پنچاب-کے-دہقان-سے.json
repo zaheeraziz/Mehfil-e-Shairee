@@ -1,0 +1,232 @@
+{
+  "schemaVersion": 1,
+  "id": "bal-e-jibril-part06-34-پنچاب-کے-دہقان-سے",
+  "status": "draft",
+  "generatedAt": "2026-08-26T13:37:35.177Z",
+  "generator": {
+    "provider": "google-gemini-ai-studio",
+    "model": "gemini-3.1-flash-lite"
+  },
+  "usage": {
+    "source": "generateContent.usageMetadata",
+    "inputTokens": 841,
+    "cachedInputTokens": 0,
+    "outputTokens": 1345,
+    "thinkingTokens": 0,
+    "totalTokens": 2186
+  },
+  "cost": {
+    "currency": "USD",
+    "tier": "paid-standard",
+    "inputUsd": 0.00021025,
+    "uncachedInputUsd": 0.00021025,
+    "cachedInputUsd": 0,
+    "outputUsd": 0.0020175,
+    "totalUsd": 0.00222775,
+    "rates": {
+      "inputPerMillionTokens": 0.25,
+      "cachedInputPerMillionTokens": 0.025,
+      "outputPerMillionTokens": 1.5,
+      "outputIncludesThinking": true
+    },
+    "pricingCheckedOn": "2026-06-25",
+    "pricingSourceUrl": "https://ai.google.dev/gemini-api/docs/pricing"
+  },
+  "source": {
+    "id": "bal-e-jibril-part06-34-پنچاب-کے-دہقان-سے",
+    "title": "پنچاب کے دہقان سے",
+    "sourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part06/34.htm",
+    "legacySourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part06/34.htm",
+    "sequence": 152,
+    "section": {
+      "key": "part06",
+      "kind": "poem",
+      "collection": "بالِ جبریل · منظومات"
+    },
+    "collection": "بالِ جبریل · منظومات",
+    "sourceChecked": true,
+    "importStatus": "reviewed_against_iqbal_academy_html",
+    "reviewNotes": [
+      "Promoted from full-book Academy import for batch generation.",
+      "Generated explanation, translation, context, and word meanings still require editorial review before public use."
+    ],
+    "verses": [
+      {
+        "lines": [
+          "بتا کیا تری زندگی کا ہے راز",
+          "ہزاروں برس سے ہے تو خاک باز"
+        ]
+      },
+      {
+        "lines": [
+          "اسی خاک میں دب گئی تیری آگ",
+          "سحر کی اذاں ہوگئی، اب تو جاگ!"
+        ]
+      },
+      {
+        "lines": [
+          "زمیں میں ہے گو خاکیوں کی برات",
+          "نہیں اس اندھیرے میں آب حیات"
+        ]
+      },
+      {
+        "lines": [
+          "زمانے میں جھوٹا ہے اس کا نگیں",
+          "جو اپنی خودی کو پرکھتا نہیں"
+        ]
+      },
+      {
+        "lines": [
+          "بتان شعوب و قبائل کو توڑ",
+          "رسوم کہن کے سلاسل کو توڑ"
+        ]
+      },
+      {
+        "lines": [
+          "یہی دین محکم، یہی فتح باب",
+          "کہ دنیا میں توحید ہو بے حجاب"
+        ]
+      },
+      {
+        "lines": [
+          "بخاک بدن دانہء دل فشاں",
+          "کہ ایں دانہ داردز حاصل نشاں"
+        ]
+      }
+    ],
+    "verification": {
+      "source": "Iqbal Academy Pakistan Unicode HTML",
+      "checkedOn": "2026-08-26",
+      "note": "Promoted from the full-book Academy import for batch generation."
+    }
+  },
+  "annotations": {
+    "verseAnnotations": [
+      {
+        "verseIndex": 0,
+        "explanationUrdu": "شاعر دہقان سے پوچھتے ہیں کہ اس کی زندگی کا اصل مقصد کیا ہے، کیونکہ وہ طویل عرصے سے زمین سے جڑا ہوا ہے اور مٹی کے کاموں میں مصروف ہے۔",
+        "englishTranslation": "Tell me, what is the secret of your life? For thousands of years, you have been playing with dust.",
+        "difficultWords": [
+          {
+            "term": "خاک باز",
+            "meaningUrdu": "مٹی سے کھیلنے والا"
+          }
+        ]
+      },
+      {
+        "verseIndex": 1,
+        "explanationUrdu": "یہاں دہقان کی پوشیدہ صلاحیتوں اور جوش کے ختم ہونے کی طرف اشارہ ہے، اور اسے بیداری کی دعوت دی جا رہی ہے۔",
+        "englishTranslation": "In this very dust your fire has been buried; the call for dawn has sounded, now wake up!",
+        "difficultWords": [
+          {
+            "term": "سحر",
+            "meaningUrdu": "صبح"
+          },
+          {
+            "term": "اذاں",
+            "meaningUrdu": "پکار"
+          }
+        ]
+      },
+      {
+        "verseIndex": 2,
+        "explanationUrdu": "دنیاوی زندگی کی محدودیت اور اس میں دائمی سکون یا حیاتِ جاوداں کی عدم موجودگی کا ذکر ہے۔",
+        "englishTranslation": "Though the procession of earth-dwellers is in the world, there is no water of life in this darkness.",
+        "difficultWords": [
+          {
+            "term": "خاکیوں",
+            "meaningUrdu": "انسان"
+          },
+          {
+            "term": "آب حیات",
+            "meaningUrdu": "زندگی بخشنے والا پانی"
+          }
+        ]
+      },
+      {
+        "verseIndex": 3,
+        "explanationUrdu": "خود شناسی کی اہمیت پر زور دیا گیا ہے کہ جو شخص اپنی ذات کی قدر و قیمت نہیں جانتا، اس کی حیثیت بے معنی ہے۔",
+        "englishTranslation": "In this age, his status is false, who does not examine his own self.",
+        "difficultWords": [
+          {
+            "term": "نگیں",
+            "meaningUrdu": "انگوٹھی کا نگینہ یا حیثیت"
+          },
+          {
+            "term": "خودی",
+            "meaningUrdu": "ذات"
+          }
+        ]
+      },
+      {
+        "verseIndex": 4,
+        "explanationUrdu": "نسلی اور قبائلی تعصبات اور فرسودہ روایات سے آزادی حاصل کرنے کی تلقین کی گئی ہے۔",
+        "englishTranslation": "Break the idols of nations and tribes, break the chains of ancient customs.",
+        "difficultWords": [
+          {
+            "term": "شعوب",
+            "meaningUrdu": "قومیں"
+          },
+          {
+            "term": "رسوم کہن",
+            "meaningUrdu": "پرانی روایات"
+          }
+        ]
+      },
+      {
+        "verseIndex": 5,
+        "explanationUrdu": "توحید کے پیغام کو عام کرنا اور اسے عملی زندگی میں لانا ہی کامیابی کا واحد راستہ بتایا گیا ہے۔",
+        "englishTranslation": "This is the firm faith, this is the key to victory, that in the world, monotheism should be unveiled.",
+        "difficultWords": [
+          {
+            "term": "دین محکم",
+            "meaningUrdu": "مضبوط مذہب"
+          },
+          {
+            "term": "فتح باب",
+            "meaningUrdu": "کامیابی کا دروازہ"
+          },
+          {
+            "term": "بے حجاب",
+            "meaningUrdu": "ظاہر"
+          }
+        ]
+      },
+      {
+        "verseIndex": 6,
+        "explanationUrdu": "انسان کو اپنے دل میں نیکی اور عمل کا بیج بونے کی ترغیب دی گئی ہے تاکہ اس کا نتیجہ حاصل ہو سکے۔",
+        "englishTranslation": "Sow the seed of the heart in the soil of the body, for this seed bears the sign of the harvest.",
+        "difficultWords": [
+          {
+            "term": "بخاک",
+            "meaningUrdu": "مٹی میں"
+          },
+          {
+            "term": "دانہء دل",
+            "meaningUrdu": "دل کا بیج"
+          }
+        ]
+      }
+    ],
+    "reflectionQuestion": "How does the poet's call to 'break the idols of tribes' challenge the traditional identity of the peasant?",
+    "takeaway": "The poem emphasizes self-awareness, the rejection of outdated social constraints, and the importance of spiritual awakening over mere physical labor.",
+    "themes": [
+      "Self-realization",
+      "Social reform",
+      "Monotheism",
+      "Awakening"
+    ],
+    "historicalContext": {
+      "period": "1935 (Publication of Bal-e-Jibril)",
+      "place": "Unknown",
+      "summaryUrdu": "یہ نظم علامہ اقبال کی کتاب بالِ جبریل میں شامل ہے جو 1935 میں شائع ہوئی۔",
+      "summaryEnglish": "This poem is included in Allama Iqbal's collection Bal-e-Jibril, published in 1935.",
+      "confidence": "likely",
+      "sourceNote": "Context derived from the collection publication date provided in the source metadata."
+    },
+    "editorialWarnings": [
+      "The interpretation of 'Khaki' as 'human' is a common literary reading but may vary based on specific philosophical contexts.",
+      "The poem's specific date of composition is not provided in the metadata, only the collection publication year."
+    ]
+  }
+}

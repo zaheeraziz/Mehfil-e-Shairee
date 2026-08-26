@@ -1,0 +1,140 @@
+{
+  "schemaVersion": 1,
+  "id": "bal-e-jibril-part06-56-یورپ",
+  "status": "draft",
+  "generatedAt": "2026-08-26T13:42:46.362Z",
+  "generator": {
+    "provider": "google-gemini-ai-studio",
+    "model": "gemini-3.1-flash-lite"
+  },
+  "usage": {
+    "source": "generateContent.usageMetadata",
+    "inputTokens": 730,
+    "cachedInputTokens": 0,
+    "outputTokens": 871,
+    "thinkingTokens": 0,
+    "totalTokens": 1601
+  },
+  "cost": {
+    "currency": "USD",
+    "tier": "paid-standard",
+    "inputUsd": 0.0001825,
+    "uncachedInputUsd": 0.0001825,
+    "cachedInputUsd": 0,
+    "outputUsd": 0.0013065,
+    "totalUsd": 0.0014889999999999999,
+    "rates": {
+      "inputPerMillionTokens": 0.25,
+      "cachedInputPerMillionTokens": 0.025,
+      "outputPerMillionTokens": 1.5,
+      "outputIncludesThinking": true
+    },
+    "pricingCheckedOn": "2026-06-25",
+    "pricingSourceUrl": "https://ai.google.dev/gemini-api/docs/pricing"
+  },
+  "source": {
+    "id": "bal-e-jibril-part06-56-یورپ",
+    "title": "یورپ",
+    "sourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part06/56.htm",
+    "legacySourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part06/56.htm",
+    "sequence": 174,
+    "section": {
+      "key": "part06",
+      "kind": "poem",
+      "collection": "بالِ جبریل · منظومات"
+    },
+    "collection": "بالِ جبریل · منظومات",
+    "sourceChecked": true,
+    "importStatus": "reviewed_against_iqbal_academy_html",
+    "reviewNotes": [
+      "Promoted from full-book Academy import for batch generation.",
+      "Generated explanation, translation, context, and word meanings still require editorial review before public use."
+    ],
+    "verses": [
+      {
+        "lines": [
+          "تاک میں بیٹھے ہیں مدت سے یہودی سودخوار",
+          "جن کی روباہی کے آگے ہیچ ہے زور پلنگ"
+        ]
+      },
+      {
+        "lines": [
+          "خود بخود گرنے کو ہے پکے ہوئے پھل کی طرح",
+          "دیکھیے پڑتا ہے آخر کس کی جھولی میں فرنگ!"
+        ]
+      }
+    ],
+    "verification": {
+      "source": "Iqbal Academy Pakistan Unicode HTML",
+      "checkedOn": "2026-08-26",
+      "note": "Promoted from the full-book Academy import for batch generation."
+    }
+  },
+  "annotations": {
+    "verseAnnotations": [
+      {
+        "verseIndex": 0,
+        "explanationUrdu": "اس شعر میں اقبال نے یورپ کی سیاسی اور معاشی صورتحال پر تبصرہ کیا ہے۔ شاعر کا خیال ہے کہ یہودی سودی نظام کے ذریعے یورپ کی معیشت پر اثر انداز ہو رہے ہیں اور ان کی چالاکیوں کے سامنے طاقتور قوتیں بھی بے بس ہیں۔",
+        "englishTranslation": "For a long time, the usurious Jews have been lying in wait, before whose cunning the strength of a leopard is insignificant.",
+        "difficultWords": [
+          {
+            "term": "تاک",
+            "meaningUrdu": "گھات"
+          },
+          {
+            "term": "سودخوار",
+            "meaningUrdu": "سود کھانے والا"
+          },
+          {
+            "term": "روباہی",
+            "meaningUrdu": "لومڑی جیسی چالاکی"
+          },
+          {
+            "term": "ہیچ",
+            "meaningUrdu": "حقیر یا معمولی"
+          }
+        ]
+      },
+      {
+        "verseIndex": 1,
+        "explanationUrdu": "یہاں اقبال یورپ کے زوال کی طرف اشارہ کر رہے ہیں۔ جس طرح پکا ہوا پھل خود بخود گر جاتا ہے، اسی طرح یورپ کا نظام بھی اپنے اندرونی تضادات کی وجہ سے گرنے کے قریب ہے، اور شاعر یہ دیکھنا چاہتے ہیں کہ اس کا اقتدار کس کے ہاتھ میں جاتا ہے۔",
+        "englishTranslation": "Like a ripe fruit, it is about to fall of its own accord; let us see into whose lap Europe finally falls!",
+        "difficultWords": [
+          {
+            "term": "خود بخود",
+            "meaningUrdu": "اپنے آپ"
+          },
+          {
+            "term": "جھولی",
+            "meaningUrdu": "دامن"
+          },
+          {
+            "term": "فرنگ",
+            "meaningUrdu": "یورپ"
+          }
+        ]
+      }
+    ],
+    "reflectionQuestion": "How does Iqbal's use of the 'ripe fruit' metaphor reflect his perspective on the stability of Western civilization during his time?",
+    "takeaway": "The poem expresses a critical view of European hegemony, suggesting that internal systemic weaknesses and external influences are leading the continent toward an inevitable shift in power.",
+    "themes": [
+      "Political decline",
+      "Economic critique",
+      "Geopolitical shifts",
+      "Historical determinism"
+    ],
+    "historicalContext": {
+      "period": "Bal-e-Jibril (1935)",
+      "place": "Unknown",
+      "summaryUrdu": "یہ نظم اقبال کے مجموعہ کلام 'بالِ جبریل' کا حصہ ہے جو 1935 میں شائع ہوا۔ اس نظم میں شاعر نے اپنے دور کے بین الاقوامی سیاسی حالات اور یورپ کے زوال کے امکانات پر تبصرہ کیا ہے۔",
+      "summaryEnglish": "This poem is part of Iqbal's collection 'Bal-e-Jibril', published in 1935. In this poem, the poet comments on the international political conditions of his time and the potential decline of Europe.",
+      "confidence": "likely",
+      "sourceNote": "The collection context is verified via Iqbal Academy Pakistan, but specific poem-level writing date and location are not provided in the source metadata."
+    },
+    "editorialWarnings": [
+      "The interpretation of 'Jews' in this context is specific to Iqbal's political critique of the era's financial systems and should not be generalized.",
+      "The term 'Farang' is used as a metonym for Europe; the exact geopolitical scope intended by the poet remains open to scholarly debate.",
+      "The historical context is based on the publication date of the collection, not the specific date of composition."
+    ]
+  }
+}

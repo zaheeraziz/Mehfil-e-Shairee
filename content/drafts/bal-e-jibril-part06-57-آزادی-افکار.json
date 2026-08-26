@@ -1,0 +1,181 @@
+{
+  "schemaVersion": 1,
+  "id": "bal-e-jibril-part06-57-آزادی-افکار",
+  "status": "draft",
+  "generatedAt": "2026-08-26T13:42:51.813Z",
+  "generator": {
+    "provider": "google-gemini-ai-studio",
+    "model": "gemini-3.1-flash-lite"
+  },
+  "usage": {
+    "source": "generateContent.usageMetadata",
+    "inputTokens": 770,
+    "cachedInputTokens": 0,
+    "outputTokens": 1113,
+    "thinkingTokens": 0,
+    "totalTokens": 1883
+  },
+  "cost": {
+    "currency": "USD",
+    "tier": "paid-standard",
+    "inputUsd": 0.0001925,
+    "uncachedInputUsd": 0.0001925,
+    "cachedInputUsd": 0,
+    "outputUsd": 0.0016695,
+    "totalUsd": 0.001862,
+    "rates": {
+      "inputPerMillionTokens": 0.25,
+      "cachedInputPerMillionTokens": 0.025,
+      "outputPerMillionTokens": 1.5,
+      "outputIncludesThinking": true
+    },
+    "pricingCheckedOn": "2026-06-25",
+    "pricingSourceUrl": "https://ai.google.dev/gemini-api/docs/pricing"
+  },
+  "source": {
+    "id": "bal-e-jibril-part06-57-آزادی-افکار",
+    "title": "آزادی افکار",
+    "sourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part06/57.htm",
+    "legacySourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part06/57.htm",
+    "sequence": 175,
+    "section": {
+      "key": "part06",
+      "kind": "poem",
+      "collection": "بالِ جبریل · منظومات"
+    },
+    "collection": "بالِ جبریل · منظومات",
+    "sourceChecked": true,
+    "importStatus": "reviewed_against_iqbal_academy_html",
+    "reviewNotes": [
+      "Promoted from full-book Academy import for batch generation.",
+      "Generated explanation, translation, context, and word meanings still require editorial review before public use."
+    ],
+    "verses": [
+      {
+        "lines": [
+          "جو دونی فطرت سے نہیں لائق پرواز",
+          "اس مرغک بیچارہ کا انجام ہے افتاد"
+        ]
+      },
+      {
+        "lines": [
+          "ہر سینہ نشیمن نہیں جبریل امیں کا",
+          "ہر فکر نہیں طائر فردوس کا صےاد"
+        ]
+      },
+      {
+        "lines": [
+          "اس قوم میں ہے شوخی اندیشہ خطرناک",
+          "جس قوم کے افراد ہوں ہر بند سے آزاد"
+        ]
+      },
+      {
+        "lines": [
+          "گو فکر خدا داد سے روشن ہے زمانہ",
+          "آزادی افکار ہے ابلیس کی ایجاد"
+        ]
+      }
+    ],
+    "verification": {
+      "source": "Iqbal Academy Pakistan Unicode HTML",
+      "checkedOn": "2026-08-26",
+      "note": "Promoted from the full-book Academy import for batch generation."
+    }
+  },
+  "annotations": {
+    "verseAnnotations": [
+      {
+        "verseIndex": 0,
+        "explanationUrdu": "اس شعر میں شاعر کہتا ہے کہ جس کی فطرت میں بلندی کی صلاحیت نہیں، وہ اونچی اڑان نہیں بھر سکتا۔ ایسے پرندے کا مقدر زمین پر گرنا ہی ہوتا ہے۔",
+        "englishTranslation": "The one who is not worthy of flight by nature, the end of that poor little bird is a fall.",
+        "difficultWords": [
+          {
+            "term": "دونی",
+            "meaningUrdu": "کمتر، پست"
+          },
+          {
+            "term": "مرغک",
+            "meaningUrdu": "چھوٹا پرندہ"
+          },
+          {
+            "term": "افتاد",
+            "meaningUrdu": "گرنا، زوال"
+          }
+        ]
+      },
+      {
+        "verseIndex": 1,
+        "explanationUrdu": "شاعر کا خیال ہے کہ ہر انسان کا دل الہامی خیالات کا مرکز نہیں ہوتا اور نہ ہی ہر سوچ آسمانی بلندیوں کو چھونے کی صلاحیت رکھتی ہے۔",
+        "englishTranslation": "Every breast is not the nest of Gabriel the Trustworthy, every thought is not a hunter of the bird of paradise.",
+        "difficultWords": [
+          {
+            "term": "نشیمن",
+            "meaningUrdu": "گھونسلا، ٹھکانہ"
+          },
+          {
+            "term": "طائر",
+            "meaningUrdu": "پرندہ"
+          },
+          {
+            "term": "صےاد",
+            "meaningUrdu": "شکاری"
+          }
+        ]
+      },
+      {
+        "verseIndex": 2,
+        "explanationUrdu": "یہاں شاعر انتباہ کر رہا ہے کہ اگر کسی قوم کے افراد ہر قسم کی اخلاقی اور سماجی قید سے آزاد ہو جائیں تو ان کی بے لگام سوچ معاشرے کے لیے تباہ کن ہو سکتی ہے۔",
+        "englishTranslation": "In that nation, the boldness of thought is dangerous, whose individuals are free from every bond.",
+        "difficultWords": [
+          {
+            "term": "شوخی اندیشہ",
+            "meaningUrdu": "سوچ کی بے باکی"
+          },
+          {
+            "term": "بند",
+            "meaningUrdu": "قید، پابندی"
+          }
+        ]
+      },
+      {
+        "verseIndex": 3,
+        "explanationUrdu": "شاعر کا موقف ہے کہ اگرچہ انسانی عقل نے بہت ترقی کی ہے، لیکن بغیر کسی ضابطے کے 'آزادیِ افکار' کا تصور شیطانی وسوسوں کا نتیجہ ہو سکتا ہے۔",
+        "englishTranslation": "Though the world is illuminated by God-given thought, freedom of thought is now an invention of Iblis.",
+        "difficultWords": [
+          {
+            "term": "فکر خدا داد",
+            "meaningUrdu": "اللہ کی عطا کردہ سوچ"
+          },
+          {
+            "term": "آزادی افکار",
+            "meaningUrdu": "خیالات کی مطلق آزادی"
+          },
+          {
+            "term": "ایجاد",
+            "meaningUrdu": "تخلیق، ایجاد"
+          }
+        ]
+      }
+    ],
+    "reflectionQuestion": "How does the poet distinguish between 'God-given thought' and the 'freedom of thought' that he attributes to Iblis?",
+    "takeaway": "The poem suggests that intellectual freedom, when devoid of moral or spiritual constraints, can lead to societal instability and moral confusion.",
+    "themes": [
+      "Intellectual discipline",
+      "Moral responsibility",
+      "Nature of thought",
+      "Social order"
+    ],
+    "historicalContext": {
+      "period": "Bal-e-Jibril (1935)",
+      "place": "Unknown",
+      "summaryUrdu": "یہ نظم علامہ اقبال کی کتاب 'بالِ جبریل' کا حصہ ہے جو 1935 میں شائع ہوئی۔ نظم کے مخصوص مقام یا تاریخِ تحریر کے بارے میں کوئی حتمی معلومات موجود نہیں ہیں۔",
+      "summaryEnglish": "This poem is part of Allama Iqbal's collection 'Bal-e-Jibril', published in 1935. There is no specific information available regarding the exact place or date of composition for this poem.",
+      "confidence": "likely",
+      "sourceNote": "Context is derived from the publication history of the collection 'Bal-e-Jibril' as per Iqbal Academy Pakistan."
+    },
+    "editorialWarnings": [
+      "The interpretation of 'freedom of thought' as a negative concept is specific to the poet's philosophical framework and should not be taken as a universal definition.",
+      "The metaphorical use of 'Iblis' requires careful contextual understanding within Iqbal's broader philosophical works."
+    ]
+  }
+}

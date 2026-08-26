@@ -1,0 +1,139 @@
+{
+  "schemaVersion": 1,
+  "id": "bal-e-jibril-part08-01-قطعہ-کل-اپنے-مریدوں-سے-کہا-پیر",
+  "status": "draft",
+  "generatedAt": "2026-08-26T13:43:20.998Z",
+  "generator": {
+    "provider": "google-gemini-ai-studio",
+    "model": "gemini-3.1-flash-lite"
+  },
+  "usage": {
+    "source": "generateContent.usageMetadata",
+    "inputTokens": 750,
+    "cachedInputTokens": 0,
+    "outputTokens": 828,
+    "thinkingTokens": 0,
+    "totalTokens": 1578
+  },
+  "cost": {
+    "currency": "USD",
+    "tier": "paid-standard",
+    "inputUsd": 0.0001875,
+    "uncachedInputUsd": 0.0001875,
+    "cachedInputUsd": 0,
+    "outputUsd": 0.001242,
+    "totalUsd": 0.0014295,
+    "rates": {
+      "inputPerMillionTokens": 0.25,
+      "cachedInputPerMillionTokens": 0.025,
+      "outputPerMillionTokens": 1.5,
+      "outputIncludesThinking": true
+    },
+    "pricingCheckedOn": "2026-06-25",
+    "pricingSourceUrl": "https://ai.google.dev/gemini-api/docs/pricing"
+  },
+  "source": {
+    "id": "bal-e-jibril-part08-01-قطعہ-کل-اپنے-مریدوں-سے-کہا-پیر",
+    "title": "قطعہ کل اپنے مریدوں سے کہا پیر مغاں نے",
+    "sourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part08/01.htm",
+    "legacySourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part08/01.htm",
+    "sequence": 179,
+    "section": {
+      "key": "part08",
+      "kind": "qita",
+      "collection": "بالِ جبریل · قطعہ"
+    },
+    "collection": "بالِ جبریل · قطعہ",
+    "sourceChecked": true,
+    "importStatus": "reviewed_against_iqbal_academy_html",
+    "reviewNotes": [
+      "Promoted from full-book Academy import for batch generation.",
+      "Generated explanation, translation, context, and word meanings still require editorial review before public use."
+    ],
+    "verses": [
+      {
+        "lines": [
+          "کل اپنے مریدوں سے کہا پیر مغاں نے",
+          "قیمت میں یہ معنی ہے درناب سے دہ چند"
+        ]
+      },
+      {
+        "lines": [
+          "زہراب ہے اس قوم کے حق میں مےء افرنگ",
+          "جس قوم کے بچے نہیں خوددار و ہنرمند"
+        ]
+      }
+    ],
+    "verification": {
+      "source": "Iqbal Academy Pakistan Unicode HTML",
+      "checkedOn": "2026-08-26",
+      "note": "Promoted from the full-book Academy import for batch generation."
+    }
+  },
+  "annotations": {
+    "verseAnnotations": [
+      {
+        "verseIndex": 0,
+        "explanationUrdu": "اس شعر میں پیرِ مغاں اپنے مریدوں کو ایک نصیحت کر رہے ہیں۔ یہاں درِ نایاب سے مراد کوئی قیمتی چیز ہے، اور پیرِ مغاں کا کہنا ہے کہ جس چیز کی وہ بات کر رہے ہیں وہ اس سے بھی دس گنا زیادہ قیمتی ہے۔",
+        "englishTranslation": "Yesterday, the Pir-e-Mughan said to his disciples, 'In value, this meaning is ten times that of a rare pearl.'",
+        "difficultWords": [
+          {
+            "term": "پیر مغاں",
+            "meaningUrdu": "روحانی پیشوا یا مرشد"
+          },
+          {
+            "term": "درناب",
+            "meaningUrdu": "خالص اور قیمتی موتی"
+          },
+          {
+            "term": "دہ چند",
+            "meaningUrdu": "دس گنا"
+          }
+        ]
+      },
+      {
+        "verseIndex": 1,
+        "explanationUrdu": "یہاں پیرِ مغاں مغربی شراب کو ایک قوم کے لیے زہر قرار دے رہے ہیں۔ ان کا کہنا ہے کہ وہ قوم جس کے نوجوان خوددار اور ہنر مند نہیں ہیں، ان کے لیے مغربی تہذیب کی تقلید زہر کے مترادف ہے۔",
+        "englishTranslation": "The wine of the West is poison for that nation, whose children are neither self-respecting nor skilled.",
+        "difficultWords": [
+          {
+            "term": "زہراب",
+            "meaningUrdu": "زہریلا پانی یا زہر"
+          },
+          {
+            "term": "مےء افرنگ",
+            "meaningUrdu": "مغربی شراب یا مغربی تہذیب"
+          },
+          {
+            "term": "خوددار",
+            "meaningUrdu": "غیرت مند"
+          },
+          {
+            "term": "ہنرمند",
+            "meaningUrdu": "کمال رکھنے والا یا ماہر"
+          }
+        ]
+      }
+    ],
+    "reflectionQuestion": "How does the lack of self-respect and skill in a nation's youth make external influences, like the 'wine of the West,' destructive according to the poet?",
+    "takeaway": "The poem emphasizes that a nation's survival and dignity depend on the self-respect and practical skills of its younger generation, rather than the adoption of foreign influences.",
+    "themes": [
+      "Self-reliance",
+      "Cultural identity",
+      "Youth development",
+      "Critique of Western imitation"
+    ],
+    "historicalContext": {
+      "period": "Bal-e-Jibril (1935)",
+      "place": "Unknown",
+      "summaryUrdu": "یہ قطعہ علامہ اقبال کی کتاب بالِ جبریل میں شامل ہے۔ اس مجموعے کی اشاعت 1935 میں ہوئی تھی۔",
+      "summaryEnglish": "This qita is included in Allama Iqbal's collection Bal-e-Jibril, which was published in 1935.",
+      "confidence": "likely",
+      "sourceNote": "Context is derived from the collection-level publication data of Bal-e-Jibril."
+    },
+    "editorialWarnings": [
+      "The term 'Pir-e-Mughan' is a traditional Sufi metaphor; its specific application here as a mouthpiece for Iqbal's socio-political critique is an interpretation.",
+      "The identification of 'May-e-Afrang' as Western culture is a common scholarly reading but remains an interpretation of the metaphor."
+    ]
+  }
+}

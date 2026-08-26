@@ -1,0 +1,143 @@
+{
+  "schemaVersion": 1,
+  "id": "bal-e-jibril-part04-10-کوئی-دیکھے-تو-میری-نے-نوازی",
+  "status": "draft",
+  "generatedAt": "2026-08-26T12:55:37.083Z",
+  "generator": {
+    "provider": "google-gemini-ai-studio",
+    "model": "gemini-3.1-flash-lite"
+  },
+  "usage": {
+    "source": "generateContent.usageMetadata",
+    "inputTokens": 694,
+    "cachedInputTokens": 0,
+    "outputTokens": 828,
+    "thinkingTokens": 0,
+    "totalTokens": 1522
+  },
+  "cost": {
+    "currency": "USD",
+    "tier": "paid-standard",
+    "inputUsd": 0.0001735,
+    "uncachedInputUsd": 0.0001735,
+    "cachedInputUsd": 0,
+    "outputUsd": 0.001242,
+    "totalUsd": 0.0014155,
+    "rates": {
+      "inputPerMillionTokens": 0.25,
+      "cachedInputPerMillionTokens": 0.025,
+      "outputPerMillionTokens": 1.5,
+      "outputIncludesThinking": true
+    },
+    "pricingCheckedOn": "2026-06-25",
+    "pricingSourceUrl": "https://ai.google.dev/gemini-api/docs/pricing"
+  },
+  "source": {
+    "id": "bal-e-jibril-part04-10-کوئی-دیکھے-تو-میری-نے-نوازی",
+    "title": "کوئی دیکھے تو میری نے نوازی",
+    "sourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part04/10.htm",
+    "legacySourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part04/10.htm",
+    "sequence": 86,
+    "section": {
+      "key": "part04",
+      "kind": "rubai",
+      "collection": "بالِ جبریل · رباعیات"
+    },
+    "collection": "بالِ جبریل · رباعیات",
+    "sourceChecked": true,
+    "importStatus": "reviewed_against_iqbal_academy_html",
+    "reviewNotes": [
+      "Promoted from full-book Academy import for batch generation.",
+      "Generated explanation, translation, context, and word meanings still require editorial review before public use."
+    ],
+    "verses": [
+      {
+        "lines": [
+          "کوئی دیکھے تو میری نے نوازی",
+          "نفس ہندی، مقام نغمہ تازی"
+        ]
+      },
+      {
+        "lines": [
+          "نگہ آلودہ انداز افرنگ",
+          "طبیعت غزنوی، قسمت ایازی!"
+        ]
+      }
+    ],
+    "verification": {
+      "source": "Iqbal Academy Pakistan Unicode HTML",
+      "checkedOn": "2026-08-26",
+      "note": "Promoted from the full-book Academy import for batch generation."
+    }
+  },
+  "annotations": {
+    "verseAnnotations": [
+      {
+        "verseIndex": 0,
+        "explanationUrdu": "شاعر یہاں اپنی شاعری اور فکر کے تضاد کی طرف اشارہ کر رہے ہیں۔ وہ کہتے ہیں کہ اگر کوئی غور کرے تو میری شاعری میں ایک خاص انداز ہے، جس میں سانس یا روح تو ہندی (ہندوستانی) ہے لیکن اس کا مقام یا معیار عربی نغموں جیسا بلند ہے۔",
+        "englishTranslation": "If one were to observe my flute-playing, the breath is Indian, but the station of the melody is Arabian.",
+        "difficultWords": [
+          {
+            "term": "نے نوازی",
+            "meaningUrdu": "بانسری بجانا"
+          },
+          {
+            "term": "نفس",
+            "meaningUrdu": "سانس"
+          },
+          {
+            "term": "مقام",
+            "meaningUrdu": "درجہ یا مرتبہ"
+          }
+        ]
+      },
+      {
+        "verseIndex": 1,
+        "explanationUrdu": "اس شعر میں شاعر اپنی شخصیت کے دو متضاد پہلوؤں کو بیان کرتے ہیں۔ وہ کہتے ہیں کہ میری نظر میں مغربی انداز کی جھلک ہے، لیکن میری طبیعت میں غزنوی (غزنوی دور کی غیرت و شجاعت) ہے اور میری قسمت ایاز جیسی (وفادار اور غلامیِ عشق میں مبتلا) ہے۔",
+        "englishTranslation": "My gaze is tainted by the style of the West, yet my nature is Ghaznavid, and my fate is that of Ayaz.",
+        "difficultWords": [
+          {
+            "term": "نگہ",
+            "meaningUrdu": "نظر"
+          },
+          {
+            "term": "آلودہ",
+            "meaningUrdu": "متاثر یا ملوث"
+          },
+          {
+            "term": "انداز افرنگ",
+            "meaningUrdu": "مغربی طریقہ"
+          },
+          {
+            "term": "طبیعت غزنوی",
+            "meaningUrdu": "غزنوی دور جیسی فطرت"
+          },
+          {
+            "term": "قسمت ایازی",
+            "meaningUrdu": "ایاز جیسی تقدیر"
+          }
+        ]
+      }
+    ],
+    "reflectionQuestion": "How does the poet reconcile the influence of Western aesthetics with his Eastern heritage and historical identity?",
+    "takeaway": "The poem explores the complex synthesis of cultural, historical, and personal identities within the poet's creative expression.",
+    "themes": [
+      "Identity",
+      "Cultural Synthesis",
+      "Historical Consciousness",
+      "Self-Reflection"
+    ],
+    "historicalContext": {
+      "period": "Bal-e-Jibril (1935)",
+      "place": "Unknown",
+      "summaryUrdu": "یہ رباعی علامہ اقبال کی کتاب 'بالِ جبریل' کے چوتھے حصے میں شامل ہے۔ یہ مجموعہ 1935 میں شائع ہوا تھا۔",
+      "summaryEnglish": "This rubai is included in the fourth part of Allama Iqbal's collection 'Bal-e-Jibril', which was published in 1935.",
+      "confidence": "likely",
+      "sourceNote": "Context is derived from the collection-level publication data of Bal-e-Jibril."
+    },
+    "editorialWarnings": [
+      "The interpretation of 'Ghaznavid' and 'Ayaz' as specific historical references is a common literary reading but remains an interpretation of the poet's intent.",
+      "The poem-specific writing place is not provided in the source metadata."
+    ]
+  }
+}

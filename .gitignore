@@ -9,3 +9,6 @@ pnpm-debug.log*
 desktop-preview.png
 mobile-preview.png
 *.tmp
+
+# Private production exports may contain subscriber data.
+backups/live-state/

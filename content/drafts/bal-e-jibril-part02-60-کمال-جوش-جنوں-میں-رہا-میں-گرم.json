@@ -1,0 +1,222 @@
+{
+  "schemaVersion": 1,
+  "id": "bal-e-jibril-part02-60-کمال-جوش-جنوں-میں-رہا-میں-گرم",
+  "status": "draft",
+  "generatedAt": "2026-08-26T12:53:27.661Z",
+  "generator": {
+    "provider": "google-gemini-ai-studio",
+    "model": "gemini-3.1-flash-lite"
+  },
+  "usage": {
+    "source": "generateContent.usageMetadata",
+    "inputTokens": 794,
+    "cachedInputTokens": 0,
+    "outputTokens": 1380,
+    "thinkingTokens": 0,
+    "totalTokens": 2174
+  },
+  "cost": {
+    "currency": "USD",
+    "tier": "paid-standard",
+    "inputUsd": 0.0001985,
+    "uncachedInputUsd": 0.0001985,
+    "cachedInputUsd": 0,
+    "outputUsd": 0.00207,
+    "totalUsd": 0.0022684999999999997,
+    "rates": {
+      "inputPerMillionTokens": 0.25,
+      "cachedInputPerMillionTokens": 0.025,
+      "outputPerMillionTokens": 1.5,
+      "outputIncludesThinking": true
+    },
+    "pricingCheckedOn": "2026-06-25",
+    "pricingSourceUrl": "https://ai.google.dev/gemini-api/docs/pricing"
+  },
+  "source": {
+    "id": "bal-e-jibril-part02-60-کمال-جوش-جنوں-میں-رہا-میں-گرم",
+    "title": "کمال جوش جنوں میں رہا میں گرم طواف",
+    "sourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part02/60.htm",
+    "legacySourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part02/60.htm",
+    "sequence": 76,
+    "section": {
+      "key": "part02",
+      "kind": "ghazal",
+      "collection": "بالِ جبریل · حصہ دوم"
+    },
+    "collection": "بالِ جبریل · حصہ دوم",
+    "sourceChecked": true,
+    "importStatus": "reviewed_against_iqbal_academy_html",
+    "reviewNotes": [
+      "Promoted from full-book Academy import for batch generation.",
+      "Generated explanation, translation, context, and word meanings still require editorial review before public use."
+    ],
+    "verses": [
+      {
+        "lines": [
+          "کمال جوش جنوں میں رہا میں گرم طواف",
+          "خدا کا شکر، سلامت رہا حرم کا غلاف"
+        ]
+      },
+      {
+        "lines": [
+          "یہ اتفاق مبارک ہو مومنوں کے لیے",
+          "کہ یک زباں ہیں فقیہان شہر میرے خلاف"
+        ]
+      },
+      {
+        "lines": [
+          "تڑپ رہا ہے فلاطوں میان غیب و حضور",
+          "ازل سے اہل خرد کا مقام ہے اعراف"
+        ]
+      },
+      {
+        "lines": [
+          "ترے ضمیر پہ جب تک نہ ہو نزول کتاب",
+          "گرہ کشا ہے نہ رازی نہ صاحب کشاف"
+        ]
+      },
+      {
+        "lines": [
+          "سرور و سوز میں ناپائدار ہے، ورنہ",
+          "م ے فرنگ کا تہ جرعہ بھی نہیں ناصاف"
+        ]
+      }
+    ],
+    "verification": {
+      "source": "Iqbal Academy Pakistan Unicode HTML",
+      "checkedOn": "2026-08-26",
+      "note": "Promoted from the full-book Academy import for batch generation."
+    }
+  },
+  "annotations": {
+    "verseAnnotations": [
+      {
+        "verseIndex": 0,
+        "explanationUrdu": "شاعر اپنے جذبے کی شدت اور عشق کی کیفیت کو بیان کر رہا ہے، جہاں وہ طواف میں مصروف رہا اور اس دوران حرم کا تقدس بھی محفوظ رہا۔",
+        "englishTranslation": "In the peak of the fervor of madness, I remained engaged in the warm circumambulation; thanks to God, the covering of the Kaaba remained safe.",
+        "difficultWords": [
+          {
+            "term": "جوش جنوں",
+            "meaningUrdu": "دیوانگی کا ولولہ"
+          },
+          {
+            "term": "گرم طواف",
+            "meaningUrdu": "تیزی سے چکر لگانا"
+          },
+          {
+            "term": "حرم",
+            "meaningUrdu": "مقدس مقام"
+          },
+          {
+            "term": "غلاف",
+            "meaningUrdu": "پردہ یا ڈھانپنے والی چیز"
+          }
+        ]
+      },
+      {
+        "verseIndex": 1,
+        "explanationUrdu": "شاعر اس بات پر طنزیہ انداز میں خوشی کا اظہار کر رہا ہے کہ شہر کے تمام مذہبی علماء اس کے نظریات کے خلاف متحد ہو گئے ہیں۔",
+        "englishTranslation": "May this coincidence be blessed for the believers, that the jurists of the city are of one voice against me.",
+        "difficultWords": [
+          {
+            "term": "اتفاق",
+            "meaningUrdu": "اتحاد یا ہم آہنگی"
+          },
+          {
+            "term": "یک زباں",
+            "meaningUrdu": "ایک ہی بات کہنے والے"
+          },
+          {
+            "term": "فقیہان",
+            "meaningUrdu": "شریعت کے عالم"
+          }
+        ]
+      },
+      {
+        "verseIndex": 2,
+        "explanationUrdu": "یہاں فلسفیوں کی بے چینی کا ذکر ہے جو غیب اور ظاہری دنیا کے درمیان الجھے ہوئے ہیں، اور شاعر کے نزدیک ان کا مقام اعراف جیسا ہے۔",
+        "englishTranslation": "Plato is writhing between the unseen and the present; from eternity, the station of the people of intellect is A'raf (the partition).",
+        "difficultWords": [
+          {
+            "term": "فلاطوں",
+            "meaningUrdu": "یونانی فلسفی"
+          },
+          {
+            "term": "غیب و حضور",
+            "meaningUrdu": "پوشیدہ اور ظاہر"
+          },
+          {
+            "term": "اہل خرد",
+            "meaningUrdu": "عقل والے"
+          },
+          {
+            "term": "اعراف",
+            "meaningUrdu": "جنت اور دوزخ کے درمیان کی جگہ"
+          }
+        ]
+      },
+      {
+        "verseIndex": 3,
+        "explanationUrdu": "شاعر کا کہنا ہے کہ جب تک انسان کے ضمیر میں الہامی کتاب کا نور نہ ہو، تب تک بڑے بڑے مفسرین بھی مشکلات حل نہیں کر سکتے۔",
+        "englishTranslation": "Until the revelation of the Book descends upon your conscience, neither Razi nor the author of Kashshaf can solve the knot.",
+        "difficultWords": [
+          {
+            "term": "ضمیر",
+            "meaningUrdu": "اندرونی کیفیت"
+          },
+          {
+            "term": "نزول کتاب",
+            "meaningUrdu": "کتاب کا اترنا"
+          },
+          {
+            "term": "گرہ کشا",
+            "meaningUrdu": "مشکل حل کرنے والا"
+          }
+        ]
+      },
+      {
+        "verseIndex": 4,
+        "explanationUrdu": "اس شعر میں مغربی شراب اور روحانی سرور کا موازنہ کیا گیا ہے، جہاں شاعر مغربی تہذیب کے اثرات پر تنقید کر رہا ہے۔",
+        "englishTranslation": "In ecstasy and passion, it is unstable, otherwise, even the dregs of the wine of the West are not impure.",
+        "difficultWords": [
+          {
+            "term": "سرور و سوز",
+            "meaningUrdu": "خوشی اور تڑپ"
+          },
+          {
+            "term": "ناپائدار",
+            "meaningUrdu": "عارضی"
+          },
+          {
+            "term": "مے فرنگ",
+            "meaningUrdu": "مغربی شراب"
+          },
+          {
+            "term": "تہ جرعہ",
+            "meaningUrdu": "پیالے میں بچا ہوا آخری قطرہ"
+          }
+        ]
+      }
+    ],
+    "reflectionQuestion": "How does the poet reconcile his personal spiritual fervor with the opposition he faces from the religious establishment?",
+    "takeaway": "The poem emphasizes that true understanding and spiritual clarity come from internal conviction and divine guidance rather than mere intellectual or scholarly debate.",
+    "themes": [
+      "Ishq (Divine Love)",
+      "Intellectual Conflict",
+      "Spiritual Guidance",
+      "Critique of Western Influence"
+    ],
+    "historicalContext": {
+      "period": "Bal-e-Jibril (1935)",
+      "place": "Unknown",
+      "summaryUrdu": "یہ نظم بالِ جبریل کے دوسرے حصے میں شامل ہے جو علامہ اقبال کی شاعری کا ایک اہم مجموعہ ہے۔",
+      "summaryEnglish": "This poem is included in the second part of Bal-e-Jibril, a significant collection of Allama Iqbal's poetry.",
+      "confidence": "likely",
+      "sourceNote": "Context derived from the collection title provided in the metadata."
+    },
+    "editorialWarnings": [
+      "The interpretation of 'Plato' and 'Razi' as specific philosophical targets requires further academic verification.",
+      "The metaphorical use of 'wine of the West' is subject to varying literary interpretations and should not be taken as a literal reference."
+    ]
+  }
+}

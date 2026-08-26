@@ -1,0 +1,135 @@
+{
+  "schemaVersion": 1,
+  "id": "bal-e-jibril-part06-48-لہو",
+  "status": "draft",
+  "generatedAt": "2026-08-26T13:39:56.558Z",
+  "generator": {
+    "provider": "google-gemini-ai-studio",
+    "model": "gemini-3.1-flash-lite"
+  },
+  "usage": {
+    "source": "generateContent.usageMetadata",
+    "inputTokens": 723,
+    "cachedInputTokens": 0,
+    "outputTokens": 756,
+    "thinkingTokens": 0,
+    "totalTokens": 1479
+  },
+  "cost": {
+    "currency": "USD",
+    "tier": "paid-standard",
+    "inputUsd": 0.00018075,
+    "uncachedInputUsd": 0.00018075,
+    "cachedInputUsd": 0,
+    "outputUsd": 0.001134,
+    "totalUsd": 0.00131475,
+    "rates": {
+      "inputPerMillionTokens": 0.25,
+      "cachedInputPerMillionTokens": 0.025,
+      "outputPerMillionTokens": 1.5,
+      "outputIncludesThinking": true
+    },
+    "pricingCheckedOn": "2026-06-25",
+    "pricingSourceUrl": "https://ai.google.dev/gemini-api/docs/pricing"
+  },
+  "source": {
+    "id": "bal-e-jibril-part06-48-لہو",
+    "title": "لہو",
+    "sourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part06/48.htm",
+    "legacySourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part06/48.htm",
+    "sequence": 166,
+    "section": {
+      "key": "part06",
+      "kind": "poem",
+      "collection": "بالِ جبریل · منظومات"
+    },
+    "collection": "بالِ جبریل · منظومات",
+    "sourceChecked": true,
+    "importStatus": "reviewed_against_iqbal_academy_html",
+    "reviewNotes": [
+      "Promoted from full-book Academy import for batch generation.",
+      "Generated explanation, translation, context, and word meanings still require editorial review before public use."
+    ],
+    "verses": [
+      {
+        "lines": [
+          "اگر لہو ہے بدن میں تو خوف ہے نہ ہراس",
+          "اگر لہو ہے بدن میں تو دل ہے بے وسواس"
+        ]
+      },
+      {
+        "lines": [
+          "جسے ملا یہ متاع گراں بہا، اس کو",
+          "نہ سیم و زر سے محبت ہے، نے غم افلاس"
+        ]
+      }
+    ],
+    "verification": {
+      "source": "Iqbal Academy Pakistan Unicode HTML",
+      "checkedOn": "2026-08-26",
+      "note": "Promoted from the full-book Academy import for batch generation."
+    }
+  },
+  "annotations": {
+    "verseAnnotations": [
+      {
+        "verseIndex": 0,
+        "explanationUrdu": "اس شعر میں شاعر انسانی جوہر اور خودی کی اہمیت بیان کر رہا ہے۔ اگر انسان کے اندر سچا جذبہ اور غیرت موجود ہو تو وہ کسی بھی قسم کے خوف یا شک و شبہ سے آزاد ہو جاتا ہے۔",
+        "englishTranslation": "If there is blood in the body, then there is neither fear nor dread; if there is blood in the body, then the heart is free from suspicion.",
+        "difficultWords": [
+          {
+            "term": "لہو",
+            "meaningUrdu": "خون"
+          },
+          {
+            "term": "ہراس",
+            "meaningUrdu": "خوف یا گھبراہٹ"
+          },
+          {
+            "term": "بے وسواس",
+            "meaningUrdu": "شک و شبہ سے پاک"
+          }
+        ]
+      },
+      {
+        "verseIndex": 1,
+        "explanationUrdu": "شاعر کہتا ہے کہ جس شخص کو یہ قیمتی متاع یعنی غیرت اور خودی نصیب ہو جائے، اسے دنیاوی دولت یا غربت کے غم سے کوئی سروکار نہیں رہتا۔",
+        "englishTranslation": "He who has received this precious asset, for him, there is neither love for silver and gold, nor the sorrow of poverty.",
+        "difficultWords": [
+          {
+            "term": "متاع گراں بہا",
+            "meaningUrdu": "قیمتی سرمایہ"
+          },
+          {
+            "term": "سیم و زر",
+            "meaningUrdu": "چاندی اور سونا"
+          },
+          {
+            "term": "افلاس",
+            "meaningUrdu": "غربت"
+          }
+        ]
+      }
+    ],
+    "reflectionQuestion": "How does the poet redefine the concept of 'wealth' in the context of human dignity and fearlessness?",
+    "takeaway": "True strength and freedom from worldly anxieties are derived from internal integrity and courage rather than material possessions.",
+    "themes": [
+      "Self-respect",
+      "Courage",
+      "Detachment from materialism",
+      "Human dignity"
+    ],
+    "historicalContext": {
+      "period": "Bal-e-Jibril (1935)",
+      "place": "Unknown",
+      "summaryUrdu": "یہ نظم علامہ اقبال کے مجموعہ کلام 'بالِ جبریل' کا حصہ ہے جو 1935 میں شائع ہوا۔ نظم کے مخصوص مقامِ تحریر کے بارے میں کوئی حتمی معلومات دستیاب نہیں ہیں۔",
+      "summaryEnglish": "This poem is part of Allama Iqbal's collection 'Bal-e-Jibril', published in 1935. There is no specific information available regarding the place of composition for this poem.",
+      "confidence": "likely",
+      "sourceNote": "Context derived from the collection publication data provided in the source metadata."
+    },
+    "editorialWarnings": [
+      "The interpretation of 'blood' as 'self-respect' or 'courage' is a metaphorical reading and should be treated as one of several possible literary interpretations.",
+      "The historical context is based on the collection's publication date; the specific date of composition for this individual poem is not explicitly stated in the source."
+    ]
+  }
+}

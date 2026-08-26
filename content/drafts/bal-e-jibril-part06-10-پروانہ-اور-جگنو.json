@@ -1,0 +1,134 @@
+{
+  "schemaVersion": 1,
+  "id": "bal-e-jibril-part06-10-پروانہ-اور-جگنو",
+  "status": "draft",
+  "generatedAt": "2026-08-26T13:31:32.907Z",
+  "generator": {
+    "provider": "google-gemini-ai-studio",
+    "model": "gemini-3.1-flash-lite"
+  },
+  "usage": {
+    "source": "generateContent.usageMetadata",
+    "inputTokens": 729,
+    "cachedInputTokens": 0,
+    "outputTokens": 688,
+    "thinkingTokens": 0,
+    "totalTokens": 1417
+  },
+  "cost": {
+    "currency": "USD",
+    "tier": "paid-standard",
+    "inputUsd": 0.00018225,
+    "uncachedInputUsd": 0.00018225,
+    "cachedInputUsd": 0,
+    "outputUsd": 0.001032,
+    "totalUsd": 0.00121425,
+    "rates": {
+      "inputPerMillionTokens": 0.25,
+      "cachedInputPerMillionTokens": 0.025,
+      "outputPerMillionTokens": 1.5,
+      "outputIncludesThinking": true
+    },
+    "pricingCheckedOn": "2026-06-25",
+    "pricingSourceUrl": "https://ai.google.dev/gemini-api/docs/pricing"
+  },
+  "source": {
+    "id": "bal-e-jibril-part06-10-پروانہ-اور-جگنو",
+    "title": "پروانہ اور جگنو",
+    "sourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part06/10.htm",
+    "legacySourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part06/10.htm",
+    "sequence": 128,
+    "section": {
+      "key": "part06",
+      "kind": "poem",
+      "collection": "بالِ جبریل · منظومات"
+    },
+    "collection": "بالِ جبریل · منظومات",
+    "sourceChecked": true,
+    "importStatus": "reviewed_against_iqbal_academy_html",
+    "reviewNotes": [
+      "Promoted from full-book Academy import for batch generation.",
+      "Generated explanation, translation, context, and word meanings still require editorial review before public use.",
+      "Importer repair: Separated پروانہ and جگنو speaker labels from 2 complete dialogue couplets and retained each speaker as verse metadata."
+    ],
+    "verses": [
+      {
+        "speaker": "پروانہ",
+        "lines": [
+          "پروانے کی منزل سے بہت دور ہے جگنو",
+          "کیوں آتش بے سوز پہ مغرور ہے جگنو"
+        ]
+      },
+      {
+        "speaker": "جگنو",
+        "lines": [
+          "اللہ کا سو شکر کہ پروانہ نہیں میں",
+          "دریوزہ گر آتش بیگانہ نہیں میں"
+        ]
+      }
+    ],
+    "verification": {
+      "source": "Iqbal Academy Pakistan Unicode HTML",
+      "checkedOn": "2026-08-26",
+      "note": "Promoted from the full-book Academy import for batch generation."
+    }
+  },
+  "annotations": {
+    "verseAnnotations": [
+      {
+        "verseIndex": 0,
+        "explanationUrdu": "پروانہ جگنو سے مخاطب ہو کر کہتا ہے کہ تیری حیثیت میری منزل کے مقابلے میں بہت کم ہے، اور تو اپنی اس بے اثر روشنی پر کیوں نازاں ہے۔",
+        "englishTranslation": "The firefly is far from the destination of the moth, why is the firefly proud of a fire that lacks heat?",
+        "difficultWords": [
+          {
+            "term": "منزل",
+            "meaningUrdu": "ٹھکانہ یا مقصد"
+          },
+          {
+            "term": "آتش بے سوز",
+            "meaningUrdu": "وہ آگ جس میں تپش نہ ہو"
+          },
+          {
+            "term": "مغرور",
+            "meaningUrdu": "گھمنڈی"
+          }
+        ]
+      },
+      {
+        "verseIndex": 1,
+        "explanationUrdu": "جگنو جواب میں کہتا ہے کہ میں اللہ کا شکر ادا کرتا ہوں کہ میں پروانہ نہیں ہوں، کیونکہ میں کسی غیر کی آگ کا محتاج نہیں ہوں۔",
+        "englishTranslation": "A hundred thanks to God that I am not a moth, I am not a beggar of a foreign fire.",
+        "difficultWords": [
+          {
+            "term": "دریوزہ گر",
+            "meaningUrdu": "مانگنے والا یا بھکاری"
+          },
+          {
+            "term": "آتش بیگانہ",
+            "meaningUrdu": "دوسرے کی آگ"
+          }
+        ]
+      }
+    ],
+    "reflectionQuestion": "How does the dialogue between the moth and the firefly reflect different perspectives on the nature of passion and self-sufficiency?",
+    "takeaway": "The poem uses a dialogue to contrast the intense, self-consuming nature of the moth's passion with the firefly's contentment in its own inherent, albeit cooler, light.",
+    "themes": [
+      "Self-reliance",
+      "Nature of passion",
+      "Dialogue",
+      "Identity"
+    ],
+    "historicalContext": {
+      "period": "Bal-e-Jibril (1935)",
+      "place": "Unknown",
+      "summaryUrdu": "یہ نظم علامہ اقبال کی کتاب بالِ جبریل میں شامل ہے۔ اس کے لکھنے کے مقام کے بارے میں کوئی حتمی معلومات دستیاب نہیں ہیں۔",
+      "summaryEnglish": "This poem is included in Allama Iqbal's collection Bal-e-Jibril. No specific information regarding the place of composition is available.",
+      "confidence": "likely",
+      "sourceNote": "Context derived from the collection Bal-e-Jibril as per the provided metadata."
+    },
+    "editorialWarnings": [
+      "The interpretation of 'fire' as a metaphor for passion or external influence is a common literary reading but remains an interpretation.",
+      "The historical context is limited to the publication collection and does not confirm the specific date or location of composition."
+    ]
+  }
+}

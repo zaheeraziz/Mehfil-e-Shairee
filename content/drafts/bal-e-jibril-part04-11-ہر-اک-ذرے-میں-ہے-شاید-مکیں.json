@@ -1,0 +1,143 @@
+{
+  "schemaVersion": 1,
+  "id": "bal-e-jibril-part04-11-ہر-اک-ذرے-میں-ہے-شاید-مکیں",
+  "status": "draft",
+  "generatedAt": "2026-08-26T12:55:41.297Z",
+  "generator": {
+    "provider": "google-gemini-ai-studio",
+    "model": "gemini-3.1-flash-lite"
+  },
+  "usage": {
+    "source": "generateContent.usageMetadata",
+    "inputTokens": 693,
+    "cachedInputTokens": 0,
+    "outputTokens": 838,
+    "thinkingTokens": 0,
+    "totalTokens": 1531
+  },
+  "cost": {
+    "currency": "USD",
+    "tier": "paid-standard",
+    "inputUsd": 0.00017325,
+    "uncachedInputUsd": 0.00017325,
+    "cachedInputUsd": 0,
+    "outputUsd": 0.0012569999999999999,
+    "totalUsd": 0.0014302499999999999,
+    "rates": {
+      "inputPerMillionTokens": 0.25,
+      "cachedInputPerMillionTokens": 0.025,
+      "outputPerMillionTokens": 1.5,
+      "outputIncludesThinking": true
+    },
+    "pricingCheckedOn": "2026-06-25",
+    "pricingSourceUrl": "https://ai.google.dev/gemini-api/docs/pricing"
+  },
+  "source": {
+    "id": "bal-e-jibril-part04-11-ہر-اک-ذرے-میں-ہے-شاید-مکیں",
+    "title": "ہر اک ذرے میں ہے شاید مکیں دل",
+    "sourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part04/11.htm",
+    "legacySourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part04/11.htm",
+    "sequence": 87,
+    "section": {
+      "key": "part04",
+      "kind": "rubai",
+      "collection": "بالِ جبریل · رباعیات"
+    },
+    "collection": "بالِ جبریل · رباعیات",
+    "sourceChecked": true,
+    "importStatus": "reviewed_against_iqbal_academy_html",
+    "reviewNotes": [
+      "Promoted from full-book Academy import for batch generation.",
+      "Generated explanation, translation, context, and word meanings still require editorial review before public use."
+    ],
+    "verses": [
+      {
+        "lines": [
+          "ہر اک ذرے میں ہے شاید مکیں دل",
+          "اسی جلوت میں ہے خلوت نشیں دل"
+        ]
+      },
+      {
+        "lines": [
+          "اسیر دوش و فردا ہے و لیکن",
+          "غلام گردش دوراں نہیں دل"
+        ]
+      }
+    ],
+    "verification": {
+      "source": "Iqbal Academy Pakistan Unicode HTML",
+      "checkedOn": "2026-08-26",
+      "note": "Promoted from the full-book Academy import for batch generation."
+    }
+  },
+  "annotations": {
+    "verseAnnotations": [
+      {
+        "verseIndex": 0,
+        "explanationUrdu": "اس شعر میں شاعر کائنات کے ہر چھوٹے ذرے میں ایک پوشیدہ دل یا روح کی موجودگی کا اشارہ کر رہے ہیں۔ یہ خیال پیش کیا گیا ہے کہ ظاہری ہجوم اور کائنات کی رونق کے اندر بھی ایک تنہائی اور باطنی مرکز موجود ہے۔",
+        "englishTranslation": "Perhaps a heart resides in every atom; within this very manifestation, the heart sits in seclusion.",
+        "difficultWords": [
+          {
+            "term": "ذرے",
+            "meaningUrdu": "چھوٹا سا ٹکڑا یا ذرہ"
+          },
+          {
+            "term": "مکیں",
+            "meaningUrdu": "رہنے والا"
+          },
+          {
+            "term": "جلوت",
+            "meaningUrdu": "محفل یا ظاہری ہجوم"
+          },
+          {
+            "term": "خلوت نشیں",
+            "meaningUrdu": "تنہائی میں رہنے والا"
+          }
+        ]
+      },
+      {
+        "verseIndex": 1,
+        "explanationUrdu": "شاعر کہتے ہیں کہ اگرچہ دل وقت کی قید یعنی ماضی اور مستقبل کے تصورات سے جڑا ہوا محسوس ہوتا ہے، مگر حقیقت میں یہ گردشِ زمانہ یا وقت کے بہاؤ کا غلام نہیں ہے۔ یہ انسانی روح کی آزادی کی طرف ایک اشارہ ہو سکتا ہے۔",
+        "englishTranslation": "It is a prisoner of yesterday and tomorrow, yet the heart is not a slave to the cycle of time.",
+        "difficultWords": [
+          {
+            "term": "اسیر",
+            "meaningUrdu": "قیدی"
+          },
+          {
+            "term": "دوش",
+            "meaningUrdu": "گزرا ہوا کل یا ماضی"
+          },
+          {
+            "term": "فردا",
+            "meaningUrdu": "آنے والا کل یا مستقبل"
+          },
+          {
+            "term": "گردشِ دوراں",
+            "meaningUrdu": "وقت کا بدلتا ہوا چکر"
+          }
+        ]
+      }
+    ],
+    "reflectionQuestion": "How does the poet reconcile the idea of the heart being both a prisoner of time and yet free from the cycle of time?",
+    "takeaway": "The poem suggests that the human heart possesses a spiritual depth that transcends physical limitations and the linear progression of time.",
+    "themes": [
+      "Spirituality",
+      "Time",
+      "Human consciousness",
+      "Metaphysics"
+    ],
+    "historicalContext": {
+      "period": "1935 (Publication of Bal-e-Jibril)",
+      "place": "Unknown",
+      "summaryUrdu": "یہ رباعی علامہ اقبال کی کتاب 'بالِ جبریل' کے چوتھے حصے میں شامل ہے۔ کتاب کی اشاعت 1935 میں ہوئی، تاہم اس مخصوص رباعی کے لکھنے کے مقام کا کوئی حتمی ریکارڈ موجود نہیں ہے۔",
+      "summaryEnglish": "This rubai is included in the fourth section of Allama Iqbal's collection 'Bal-e-Jibril'. The collection was published in 1935, but there is no specific record of the place where this particular poem was written.",
+      "confidence": "likely",
+      "sourceNote": "Context derived from the publication history of Bal-e-Jibril as per Iqbal Academy Pakistan."
+    },
+    "editorialWarnings": [
+      "The interpretation of 'heart' as a spiritual entity is a common literary reading but remains subjective.",
+      "The exact date and location of composition for this specific rubai are not explicitly documented in the source metadata."
+    ]
+  }
+}
