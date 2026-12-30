@@ -1,0 +1,369 @@
+{
+  "schemaVersion": 1,
+  "id": "bang-e-dra-part3-45",
+  "status": "draft",
+  "generatedAt": "2026-12-30T05:40:44.172Z",
+  "generator": {
+    "provider": "google-gemini-ai-studio",
+    "model": "gemini-3.1-flash-lite"
+  },
+  "usage": {
+    "source": "generateContent.usageMetadata",
+    "inputTokens": 1166,
+    "cachedInputTokens": 0,
+    "outputTokens": 2230,
+    "thinkingTokens": 0,
+    "totalTokens": 3396
+  },
+  "cost": {
+    "currency": "USD",
+    "tier": "paid-standard",
+    "inputUsd": 0.0002915,
+    "uncachedInputUsd": 0.0002915,
+    "cachedInputUsd": 0,
+    "outputUsd": 0.0033450000000000003,
+    "totalUsd": 0.0036365000000000004,
+    "rates": {
+      "inputPerMillionTokens": 0.25,
+      "cachedInputPerMillionTokens": 0.025,
+      "outputPerMillionTokens": 1.5,
+      "outputIncludesThinking": true
+    },
+    "pricingCheckedOn": "2026-06-25",
+    "pricingSourceUrl": "https://ai.google.dev/gemini-api/docs/pricing"
+  },
+  "source": {
+    "id": "bang-e-dra-part3-45",
+    "title": "صِدّیقؓ",
+    "sourceUrl": "https://www.allamaiqbal.com/poetry.php?bookbup=22&conType=ur&lang=4&lang_code=ur&orderno=138",
+    "legacySourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bang/text/part03/45.htm",
+    "sequence": 138,
+    "section": {
+      "key": "part3",
+      "kind": "poem",
+      "collection": "بانگِ درا · حصہ سوم (۱۹۰۸ء سے)"
+    },
+    "collection": "بانگِ درا · حصہ سوم (۱۹۰۸ء سے)",
+    "sourceChecked": true,
+    "importStatus": "reviewed_against_iqbal_academy_html",
+    "reviewNotes": [
+      "Promoted from full-book Academy import for batch generation.",
+      "Generated explanation, translation, context, and word meanings still require editorial review before public use."
+    ],
+    "lineCount": 26,
+    "comparedLineCount": 26,
+    "verses": [
+      {
+        "lines": [
+          "اک دن رسُولِ پاکؐ نے اصحابؓ سے کہا",
+          "دیں مال راہِ حق میں جو ہوں تم میں مالدار"
+        ],
+        "stanza": 1
+      },
+      {
+        "lines": [
+          "ارشاد سُن کے فرطِ طرب سے عمَرؓ اُٹھے",
+          "اُس روز اُن کے پاس تھے درہم کئی ہزار"
+        ],
+        "stanza": 1
+      },
+      {
+        "lines": [
+          "دل میں یہ کہہ رہے تھے کہ صِدّیقؓ سے ضرور",
+          "بڑھ کر رکھے گا آج قدم میرا راہوار"
+        ],
+        "stanza": 1
+      },
+      {
+        "lines": [
+          "لائے غَرضکہ مال رُسولِ امیںؐ کے پاس",
+          "ایثار کی ہے دست نِگر ابتدائے کار"
+        ],
+        "stanza": 1
+      },
+      {
+        "lines": [
+          "پُوچھا حضور سروَرِ عالمؐ نے، اے عمَرؓ!",
+          "اے وہ کہ جوشِ حق سے ترے دل کو ہے قرار"
+        ],
+        "stanza": 1
+      },
+      {
+        "lines": [
+          "رَکھّا ہے کچھ عیال کی خاطر بھی تُو نے کیا؟",
+          "مسلم ہے اپنے خویش و اقارب کا حق گزار"
+        ],
+        "stanza": 1
+      },
+      {
+        "lines": [
+          "کی عرض نصف مال ہے فرزند و زن کا حق",
+          "باقی جو ہے وہ ملّتِ بیضا پہ ہے نثار"
+        ],
+        "stanza": 1
+      },
+      {
+        "lines": [
+          "اتنے میں وہ رفیقِ نبوّت بھی آگیا",
+          "جس سے بِنائے عشق و محبّت ہے اُستوار"
+        ],
+        "stanza": 2
+      },
+      {
+        "lines": [
+          "لے آیا اپنے ساتھ وہ مردِ وفا سرِشت",
+          "ہر چیز، جس سے چشمِ جہاں میں ہو اعتبار"
+        ],
+        "stanza": 2
+      },
+      {
+        "lines": [
+          "مِلکِ یمین و درہم و دینار و رخت و جِنس",
+          "اسپِ قمر سم و شُتر و قاطر و حمار"
+        ],
+        "stanza": 2
+      },
+      {
+        "lines": [
+          "بولے حضورؐ، چاہیے فکرِ عیال بھی",
+          "کہنے لگا وہ عشق و محبّت کا راز دار"
+        ],
+        "stanza": 2
+      },
+      {
+        "lines": [
+          "اے تجھ سے دیدۂ مہ و انجم فروغ گیر!",
+          "اے تیری ذات باعثِ تکوینِ روزگار!"
+        ],
+        "stanza": 2
+      },
+      {
+        "lines": [
+          "پروانے کو چراغ ہے، بُلبل کو پھُول بس",
+          "صِدّیقؓ کے لیے ہے خدا کا رسولؐ بس"
+        ],
+        "stanza": 2
+      }
+    ],
+    "verification": {
+      "source": "Iqbal Academy Pakistan Unicode HTML",
+      "checkedOn": "2026-12-30",
+      "note": "Promoted from the full-book Academy import for batch generation."
+    }
+  },
+  "annotations": {
+    "verseAnnotations": [
+      {
+        "verseIndex": 0,
+        "explanationUrdu": "رسول اللہ صلی اللہ علیہ وسلم نے اپنے صحابہ کرام سے اللہ کی راہ میں مال خرچ کرنے کی ترغیب دی۔",
+        "englishTranslation": "One day the Holy Prophet said to the Companions, 'Let those among you who are wealthy give in the way of Truth.'",
+        "difficultWords": [
+          {
+            "term": "اصحابؓ",
+            "meaningUrdu": "صحابہ کرام"
+          },
+          {
+            "term": "راہِ حق",
+            "meaningUrdu": "اللہ کا راستہ"
+          }
+        ]
+      },
+      {
+        "verseIndex": 1,
+        "explanationUrdu": "حضرت عمر فاروق رضی اللہ عنہ نے یہ سن کر خوشی کے ساتھ اپنے مال میں سے کچھ حصہ پیش کرنے کا ارادہ کیا۔",
+        "englishTranslation": "Hearing this command, Umar rose with extreme joy; on that day he possessed several thousand dirhams.",
+        "difficultWords": [
+          {
+            "term": "فرطِ طرب",
+            "meaningUrdu": "خوشی کی زیادتی"
+          },
+          {
+            "term": "درہم",
+            "meaningUrdu": "پرانے زمانے کا سکہ"
+          }
+        ]
+      },
+      {
+        "verseIndex": 2,
+        "explanationUrdu": "حضرت عمر رضی اللہ عنہ کے دل میں یہ جذبہ تھا کہ وہ حضرت ابوبکر صدیق رضی اللہ عنہ سے آگے نکل جائیں۔",
+        "englishTranslation": "He was saying to himself that today my steed will surely step ahead of Siddiq.",
+        "difficultWords": [
+          {
+            "term": "راہوار",
+            "meaningUrdu": "تیز رفتار گھوڑا"
+          }
+        ]
+      },
+      {
+        "verseIndex": 3,
+        "explanationUrdu": "حضرت عمر رضی اللہ عنہ اپنا مال لے کر بارگاہِ نبوی میں حاضر ہوئے۔",
+        "englishTranslation": "In short, he brought the wealth to the Trustworthy Prophet; this is the beginning of the work of sacrifice.",
+        "difficultWords": [
+          {
+            "term": "رُسولِ امیںؐ",
+            "meaningUrdu": "امانت دار رسول"
+          },
+          {
+            "term": "ایثار",
+            "meaningUrdu": "قربانی"
+          }
+        ]
+      },
+      {
+        "verseIndex": 4,
+        "explanationUrdu": "نبی کریم صلی اللہ علیہ وسلم نے حضرت عمر رضی اللہ عنہ سے ان کے جذبے کی تعریف کرتے ہوئے سوال کیا۔",
+        "englishTranslation": "The Master of the Worlds asked, 'O Umar! O you whose heart finds peace through the fervor of Truth.'",
+        "difficultWords": [
+          {
+            "term": "سروَرِ عالمؐ",
+            "meaningUrdu": "دنیا کے سردار"
+          },
+          {
+            "term": "جوشِ حق",
+            "meaningUrdu": "حق کا جذبہ"
+          }
+        ]
+      },
+      {
+        "verseIndex": 5,
+        "explanationUrdu": "آپ صلی اللہ علیہ وسلم نے دریافت کیا کہ کیا گھر والوں کے لیے بھی کچھ چھوڑا ہے؟",
+        "englishTranslation": "Have you kept anything for your family? A Muslim is responsible for the rights of his relatives.",
+        "difficultWords": [
+          {
+            "term": "عیال",
+            "meaningUrdu": "خاندان"
+          },
+          {
+            "term": "خویش و اقارب",
+            "meaningUrdu": "رشتہ دار"
+          }
+        ]
+      },
+      {
+        "verseIndex": 6,
+        "explanationUrdu": "حضرت عمر رضی اللہ عنہ نے جواب دیا کہ آدھا مال گھر والوں کے لیے چھوڑا ہے اور آدھا اللہ کی راہ میں پیش کر دیا۔",
+        "englishTranslation": "He submitted that half the wealth is the right of the children and wife, and the rest is sacrificed for the enlightened nation.",
+        "difficultWords": [
+          {
+            "term": "فرزند و زن",
+            "meaningUrdu": "بیٹا اور بیوی"
+          },
+          {
+            "term": "ملّتِ بیضا",
+            "meaningUrdu": "روشن ملت"
+          }
+        ]
+      },
+      {
+        "verseIndex": 7,
+        "explanationUrdu": "اسی دوران حضرت ابوبکر صدیق رضی اللہ عنہ تشریف لائے جن کی محبت کی بنیاد بہت مضبوط ہے۔",
+        "englishTranslation": "Meanwhile, that companion of Prophethood also arrived, from whom the foundation of love and affection is strengthened.",
+        "difficultWords": [
+          {
+            "term": "رفیقِ نبوّت",
+            "meaningUrdu": "نبی کا ساتھی"
+          },
+          {
+            "term": "اُستوار",
+            "meaningUrdu": "مضبوط"
+          }
+        ]
+      },
+      {
+        "verseIndex": 8,
+        "explanationUrdu": "حضرت ابوبکر رضی اللہ عنہ اپنا سب کچھ لے آئے جس کی دنیا میں قدر و قیمت تھی۔",
+        "englishTranslation": "That man of loyal nature brought with him everything that is considered valuable in the eyes of the world.",
+        "difficultWords": [
+          {
+            "term": "مردِ وفا سرِشت",
+            "meaningUrdu": "وفادار فطرت والا انسان"
+          },
+          {
+            "term": "چشمِ جہاں",
+            "meaningUrdu": "دنیا کی نظر"
+          }
+        ]
+      },
+      {
+        "verseIndex": 9,
+        "explanationUrdu": "حضرت ابوبکر رضی اللہ عنہ نے اپنا سارا مال و اسباب پیش کر دیا۔",
+        "englishTranslation": "Possessions, dirhams, dinars, clothes, goods, horses, camels, mules, and donkeys.",
+        "difficultWords": [
+          {
+            "term": "مِلکِ یمین",
+            "meaningUrdu": "ملکیت"
+          },
+          {
+            "term": "اسپِ قمر سم",
+            "meaningUrdu": "چاند جیسے کھروں والا گھوڑا"
+          }
+        ]
+      },
+      {
+        "verseIndex": 10,
+        "explanationUrdu": "نبی کریم صلی اللہ علیہ وسلم نے ان سے بھی وہی سوال کیا کہ گھر والوں کے لیے کیا چھوڑا؟",
+        "englishTranslation": "The Prophet said, 'Care for the family is also necessary.' That confidant of love and affection began to say:",
+        "difficultWords": [
+          {
+            "term": "فکرِ عیال",
+            "meaningUrdu": "خاندان کی فکر"
+          },
+          {
+            "term": "راز دار",
+            "meaningUrdu": "بھید جاننے والا"
+          }
+        ]
+      },
+      {
+        "verseIndex": 11,
+        "explanationUrdu": "حضرت ابوبکر رضی اللہ عنہ نے جواب دیا کہ میرے لیے اللہ اور اس کا رسول ہی کافی ہے۔",
+        "englishTranslation": "O you from whom the eyes of the moon and stars receive light! O you whose being is the cause of the creation of the universe!",
+        "difficultWords": [
+          {
+            "term": "دیدۂ مہ و انجم",
+            "meaningUrdu": "چاند اور ستاروں کی آنکھ"
+          },
+          {
+            "term": "تکوینِ روزگار",
+            "meaningUrdu": "دنیا کی تخلیق"
+          }
+        ]
+      },
+      {
+        "verseIndex": 12,
+        "explanationUrdu": "یہ شعر حضرت ابوبکر صدیق رضی اللہ عنہ کی رسول اللہ صلی اللہ علیہ وسلم سے والہانہ محبت کو ظاہر کرتا ہے۔",
+        "englishTranslation": "For the moth, the lamp is enough; for the nightingale, the flower is enough; for Siddiq, only the Messenger of God is enough.",
+        "difficultWords": [
+          {
+            "term": "پروانے",
+            "meaningUrdu": "ایک کیڑا جو روشنی پر گرتا ہے"
+          },
+          {
+            "term": "بُلبل",
+            "meaningUrdu": "ایک پرندہ"
+          }
+        ]
+      }
+    ],
+    "reflectionQuestion": "How does the poet contrast the different ways of expressing devotion and sacrifice between the two companions?",
+    "takeaway": "The poem highlights the unique level of spiritual devotion and total surrender of Hazrat Abu Bakr Siddiq, while acknowledging the sincere efforts of Hazrat Umar.",
+    "themes": [
+      "Devotion",
+      "Sacrifice",
+      "Companionship",
+      "Faith"
+    ],
+    "historicalContext": {
+      "period": "1908ء سے",
+      "place": "Unknown",
+      "summaryUrdu": "یہ نظم بانگِ درا کے تیسرے حصے میں شامل ہے جو علامہ اقبال کے ابتدائی دور کے بعد کی شاعری پر مشتمل ہے۔",
+      "summaryEnglish": "This poem is included in the third part of Bang-e-Dara, which contains poetry from the period after Iqbal's early phase.",
+      "confidence": "likely",
+      "sourceNote": "Context derived from the collection title 'بانگِ درا · حصہ سوم (۱۹۰۸ء سے)'."
+    },
+    "editorialWarnings": [
+      "The interpretation of the historical event is based on traditional narratives and poetic representation, not necessarily a strict historical record.",
+      "The distinction between the two companions' actions is a literary device used by the poet to emphasize a specific spiritual quality."
+    ]
+  }
+}

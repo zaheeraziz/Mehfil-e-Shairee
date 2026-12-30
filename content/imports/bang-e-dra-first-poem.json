@@ -1,0 +1,211 @@
+{
+  "schemaVersion": 1,
+  "source": {
+    "publisher": "Iqbal Academy Pakistan",
+    "contentsUrl": "https://www.allamaiqbal.com/poetry.php?bookbup=22&conType=ur&lang=4&lang_code=ur&orderno=1",
+    "comparedWithUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bang/text/contents.htm",
+    "collection": "Bang-e-Dra"
+  },
+  "reviewRequired": false,
+  "promotedAt": "2026-12-30T04:38:59.207Z",
+  "start": 1,
+  "count": 1,
+  "readings": [
+    {
+      "id": "bang-e-dra-part1-01",
+      "title": "ہمالہ",
+      "sourceUrl": "https://www.allamaiqbal.com/poetry.php?bookbup=22&conType=ur&lang=4&lang_code=ur&orderno=1",
+      "legacySourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bang/text/part01/01.htm",
+      "sequence": 1,
+      "section": {
+        "key": "part1",
+        "kind": "poem",
+        "collection": "بانگِ درا · حصہ اول (۱۹۰۵ء تک)"
+      },
+      "collection": "بانگِ درا · حصہ اول (۱۹۰۵ء تک)",
+      "sourceChecked": true,
+      "importStatus": "reviewed_against_iqbal_academy_html",
+      "reviewNotes": [
+        "Promoted from full-book Academy import for batch generation.",
+        "Generated explanation, translation, context, and word meanings still require editorial review before public use."
+      ],
+      "lineCount": 48,
+      "comparedLineCount": 48,
+      "verses": [
+        {
+          "lines": [
+            "اے ہمالہ! اے فصیلِ کشورِ ہندوستاں",
+            "چُومتا ہے تیری پیشانی کو جھُک کر آسماں"
+          ],
+          "stanza": 1
+        },
+        {
+          "lines": [
+            "تجھ میں کُچھ پیدا نہیں دیرینہ روزی کے نشاں",
+            "تُو جواں ہے گردشِ شام و سحَر کے درمیاں"
+          ],
+          "stanza": 1
+        },
+        {
+          "lines": [
+            "ایک جلوہ تھا کلیمِ طُورِ سینا کے لیے",
+            "تُو تجلّی ہے سراپا چشمِ بینا کے لیے"
+          ],
+          "stanza": 1
+        },
+        {
+          "lines": [
+            "امتحانِ دیدۂ ظاہر میں کوہستاں ہے تُو",
+            "پاسباں اپنا ہے تو، دیوارِ ہندُستاں ہے تُو"
+          ],
+          "stanza": 2
+        },
+        {
+          "lines": [
+            "مطلعِ اوّل فلک جس کا ہو وہ دِیواں ہے تُو",
+            "سُوئے خلوت گاہِ دل دامن کشِ انساں ہے تُو"
+          ],
+          "stanza": 2
+        },
+        {
+          "lines": [
+            "برف نے باندھی ہے دستارِ فضیلت تیرے سر",
+            "خندہ زن ہے جو کُلاہِ مہرِ عالم تاب پر"
+          ],
+          "stanza": 2
+        },
+        {
+          "lines": [
+            "تیری عمرِ رفتہ کی اک آن ہے عہدِ کُہن",
+            "وادیوں میں ہیں تری کالی گھٹائیں خیمہ زن"
+          ],
+          "stanza": 3
+        },
+        {
+          "lines": [
+            "چوٹیاں تیری ثریّا سے ہیں سرگرمِ سخن",
+            "تُو زمیں پر اور پہنائے فلک تیرا وطن"
+          ],
+          "stanza": 3
+        },
+        {
+          "lines": [
+            "چشمۂ دامن ترا آئینۂ سیّال ہے",
+            "دامنِ موجِ ہوا جس کے لیے رُومال ہے"
+          ],
+          "stanza": 3
+        },
+        {
+          "lines": [
+            "ابر کے ہاتھوں میں رہوارِ ہوا کے واسطے",
+            "تازیانہ دے دیا برقِ سرِ کُہسار نے"
+          ],
+          "stanza": 4
+        },
+        {
+          "lines": [
+            "اے ہمالہ کوئی بازی گاہ ہے تُو بھی، جسے",
+            "دستِ قُدرت نے بنایا ہے عناصِر کے لیے"
+          ],
+          "stanza": 4
+        },
+        {
+          "lines": [
+            "ہائے کیا فرطِ طرب میں جھُومتا جاتا ہے ابر",
+            "فیلِ بے زنجیر کی صُورت اُڑا جاتا ہے ابر"
+          ],
+          "stanza": 4
+        },
+        {
+          "lines": [
+            "جُنبشِ موجِ نسیمِ صبح گہوارہ بنی",
+            "جھُومتی ہے نشّۂ ہستی میں ہر گُل کی کلی"
+          ],
+          "stanza": 5
+        },
+        {
+          "lines": [
+            "یوں زبانِ برگ سے گویا ہے اس کی خامشی",
+            "دستِ گُلچیں کی جھٹک مَیں نے نہیں دیکھی کبھی"
+          ],
+          "stanza": 5
+        },
+        {
+          "lines": [
+            "کہہ رہی ہے میری خاموشی ہی افسانہ مرا",
+            "کُنجِ خلوت خانۂ قُدرت ہے کاشانہ مرا"
+          ],
+          "stanza": 5
+        },
+        {
+          "lines": [
+            "آتی ہے ندّی فرازِ کوہ سے گاتی ہوئی",
+            "کوثر و تسنیم کی موجوں کو شرماتی ہوئی"
+          ],
+          "stanza": 6
+        },
+        {
+          "lines": [
+            "آئنہ سا شاہدِ قُدرت کو دِکھلاتی ہوئی",
+            "سنگِ رہ سے گاہ بچتی گاہ ٹکراتی ہوئی"
+          ],
+          "stanza": 6
+        },
+        {
+          "lines": [
+            "چھیڑتی جا اس عراقِ دل نشیں کے ساز کو",
+            "اے مُسافر دل سمجھتا ہے تری آواز کو"
+          ],
+          "stanza": 6
+        },
+        {
+          "lines": [
+            "لیلیِ شب کھولتی ہے آ کے جب زُلفِ رسا",
+            "دامنِ دل کھینچتی ہے آبشاروں کی صدا"
+          ],
+          "stanza": 7
+        },
+        {
+          "lines": [
+            "وہ خموشی شام کی جس پر تکلّم ہو فدا",
+            "وہ درختوں پر تفکّر کا سماں چھایا ہُوا"
+          ],
+          "stanza": 7
+        },
+        {
+          "lines": [
+            "کانپتا پھرتا ہے کیا رنگِ شفَق کُہسار پر",
+            "خوشنما لگتا ہے یہ غازہ ترے رُخسار پر"
+          ],
+          "stanza": 7
+        },
+        {
+          "lines": [
+            "اے ہمالہ! داستاں اُس وقت کی کوئی سُنا",
+            "مسکنِ آبائے انساں جب بنا دامن ترا"
+          ],
+          "stanza": 8
+        },
+        {
+          "lines": [
+            "کچھ بتا اُس سیدھی سادی زندگی کا ماجرا",
+            "داغ جس پر غازۂ رنگِ تکلّف کا نہ تھا"
+          ],
+          "stanza": 8
+        },
+        {
+          "lines": [
+            "ہاں دکھا دے اے تصوّر پھر وہ صبح و شام تُو",
+            "دوڑ پیچھے کی طرف اے گردشِ ایّام تُو"
+          ],
+          "stanza": 8
+        }
+      ],
+      "verification": {
+        "source": "Iqbal Academy Pakistan Unicode HTML",
+        "checkedOn": "2026-12-30",
+        "note": "Promoted from the full-book Academy import for batch generation."
+      }
+    }
+  ]
+}

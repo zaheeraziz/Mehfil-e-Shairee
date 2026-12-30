@@ -1,0 +1,173 @@
+{
+  "schemaVersion": 1,
+  "id": "bang-e-dra-part3-zarifana-05",
+  "status": "draft",
+  "generatedAt": "2026-12-30T05:50:56.958Z",
+  "generator": {
+    "provider": "google-gemini-ai-studio",
+    "model": "gemini-3.1-flash-lite"
+  },
+  "usage": {
+    "source": "generateContent.usageMetadata",
+    "inputTokens": 863,
+    "cachedInputTokens": 0,
+    "outputTokens": 1050,
+    "thinkingTokens": 0,
+    "totalTokens": 1913
+  },
+  "cost": {
+    "currency": "USD",
+    "tier": "paid-standard",
+    "inputUsd": 0.00021575,
+    "uncachedInputUsd": 0.00021575,
+    "cachedInputUsd": 0,
+    "outputUsd": 0.001575,
+    "totalUsd": 0.00179075,
+    "rates": {
+      "inputPerMillionTokens": 0.25,
+      "cachedInputPerMillionTokens": 0.025,
+      "outputPerMillionTokens": 1.5,
+      "outputIncludesThinking": true
+    },
+    "pricingCheckedOn": "2026-06-25",
+    "pricingSourceUrl": "https://ai.google.dev/gemini-api/docs/pricing"
+  },
+  "source": {
+    "id": "bang-e-dra-part3-zarifana-05",
+    "title": "تعلیمِ مغربی ہے بہت جُرأت آفریں",
+    "sourceUrl": "https://www.allamaiqbal.com/poetry.php?bookbup=22&conType=ur&lang=4&lang_code=ur&orderno=176",
+    "legacySourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bang/text/part03/Zarifana/05.htm",
+    "sequence": 176,
+    "section": {
+      "key": "part3-zarifana",
+      "kind": "zarifana",
+      "collection": "بانگِ درا · حصہ سوم (۱۹۰۸ء سے) · ظریفانہ"
+    },
+    "collection": "بانگِ درا · حصہ سوم (۱۹۰۸ء سے) · ظریفانہ",
+    "sourceChecked": true,
+    "importStatus": "reviewed_against_iqbal_academy_html",
+    "reviewNotes": [
+      "Promoted from full-book Academy import for batch generation.",
+      "Generated explanation, translation, context, and word meanings still require editorial review before public use."
+    ],
+    "lineCount": 8,
+    "comparedLineCount": 8,
+    "verses": [
+      {
+        "lines": [
+          "تعلیمِ مغربی ہے بہت جُرأت آفریں",
+          "پہلا سبَق ہے، بیٹھ کے کالج میں مار ڈِینگ"
+        ]
+      },
+      {
+        "lines": [
+          "بستے ہیں ہند میں جو خریدار ہی فقط",
+          "آغا بھی لے کے آتے ہیں اپنے وطن سے ہِینگ"
+        ]
+      },
+      {
+        "lines": [
+          "میرا یہ حال، بُوٹ کی ٹو چاٹتا ہوں میں",
+          "اُن کا یہ حکم، دیکھ! مرے فرش پر نہ رِینگ"
+        ]
+      },
+      {
+        "lines": [
+          "کہنے لگے کہ اُونٹ ہے بھدّا سا جانور",
+          "اچھّی ہے گائے، رکھتی ہے کیا نوک دار سِینگ"
+        ]
+      }
+    ],
+    "verification": {
+      "source": "Iqbal Academy Pakistan Unicode HTML",
+      "checkedOn": "2026-12-30",
+      "note": "Promoted from the full-book Academy import for batch generation."
+    }
+  },
+  "annotations": {
+    "verseAnnotations": [
+      {
+        "verseIndex": 0,
+        "explanationUrdu": "اس شعر میں شاعر مغربی تعلیم پر طنز کر رہے ہیں۔ ان کا کہنا ہے کہ یہ تعلیم انسان کو خود اعتمادی کے بجائے محض بڑی بڑی باتیں کرنے اور شیخی بگھارنے کا سبق سکھاتی ہے۔",
+        "englishTranslation": "Western education is very boldness-inspiring; the first lesson is, sit in college and boast.",
+        "difficultWords": [
+          {
+            "term": "جُرأت آفریں",
+            "meaningUrdu": "حوصلہ بڑھانے والی"
+          },
+          {
+            "term": "مار ڈِینگ",
+            "meaningUrdu": "شیخی بگھارنا"
+          }
+        ]
+      },
+      {
+        "verseIndex": 1,
+        "explanationUrdu": "یہاں شاعر طنزیہ انداز میں کہہ رہے ہیں کہ ہندوستان کے لوگ صرف خریدار بن کر رہ گئے ہیں، اور باہر سے آنے والے لوگ اپنی مقامی چیزیں (جیسے ہینگ) یہاں بیچنے لاتے ہیں۔",
+        "englishTranslation": "Those who live in India are only buyers; even the Agha brings asafoetida from his own homeland.",
+        "difficultWords": [
+          {
+            "term": "خریدار",
+            "meaningUrdu": "خریدنے والا"
+          },
+          {
+            "term": "ہِینگ",
+            "meaningUrdu": "ایک مصالحہ"
+          }
+        ]
+      },
+      {
+        "verseIndex": 2,
+        "explanationUrdu": "شاعر یہاں غلامانہ ذہنیت کی عکاسی کر رہے ہیں جہاں ایک طرف وہ خود کو کمتر محسوس کرتے ہوئے انگریزوں کی خوشامد کرتے ہیں، اور دوسری طرف انگریز انہیں حقارت سے دیکھتے ہیں۔",
+        "englishTranslation": "My state is this, I lick the toe of the boot; their order is this, look! do not crawl on my floor.",
+        "difficultWords": [
+          {
+            "term": "بُوٹ",
+            "meaningUrdu": "جوتا"
+          },
+          {
+            "term": "رِینگ",
+            "meaningUrdu": "گھسٹ کر چلنا"
+          }
+        ]
+      },
+      {
+        "verseIndex": 3,
+        "explanationUrdu": "اس شعر میں مغربی نقطہ نظر سے مقامی چیزوں کو حقیر سمجھنے اور اپنی چیزوں کو بہتر قرار دینے کے رویے پر طنز کیا گیا ہے۔",
+        "englishTranslation": "They began to say that the camel is a clumsy animal; the cow is good, it has pointed horns.",
+        "difficultWords": [
+          {
+            "term": "بھدّا",
+            "meaningUrdu": "بدصورت یا بے ڈول"
+          },
+          {
+            "term": "نوک دار",
+            "meaningUrdu": "نوک والی"
+          }
+        ]
+      }
+    ],
+    "reflectionQuestion": "How does the poet use humor and irony to critique the colonial mindset and the influence of Western education on local identity?",
+    "takeaway": "The poem serves as a satirical critique of the intellectual and cultural dependency that emerged during the colonial period, highlighting the loss of self-respect and the adoption of superficial values.",
+    "themes": [
+      "Colonialism",
+      "Satire",
+      "Cultural Identity",
+      "Western Education",
+      "Self-respect"
+    ],
+    "historicalContext": {
+      "period": "1908ء سے (بانگِ درا حصہ سوم)",
+      "place": "Unknown",
+      "summaryUrdu": "یہ نظم بانگِ درا کے تیسرے حصے میں شامل ہے جو ۱۹۰۸ء کے بعد کی تخلیقات پر مشتمل ہے۔ یہ حصہ ظریفانہ کلام کے لیے مختص ہے۔",
+      "summaryEnglish": "This poem is included in the third part of Bang-e-Dara, which contains works from 1908 onwards. This section is dedicated to satirical poetry.",
+      "confidence": "likely",
+      "sourceNote": "Context derived from the collection title and publication metadata provided by Iqbal Academy Pakistan."
+    },
+    "editorialWarnings": [
+      "The interpretation of 'Western education' as a critique of colonial systems is a common literary reading but remains an interpretation rather than an explicit statement in the text.",
+      "The term 'Agha' is used in a specific cultural context which may require further historical research to fully grasp the poet's intent.",
+      "The satirical tone makes it difficult to distinguish between the poet's personal views and the persona adopted for the sake of humor."
+    ]
+  }
+}

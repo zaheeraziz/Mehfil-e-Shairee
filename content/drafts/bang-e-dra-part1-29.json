@@ -1,0 +1,158 @@
+{
+  "schemaVersion": 1,
+  "id": "bang-e-dra-part1-29",
+  "status": "draft",
+  "generatedAt": "2026-12-30T05:02:38.770Z",
+  "generator": {
+    "provider": "google-gemini-ai-studio",
+    "model": "gemini-3.1-flash-lite"
+  },
+  "usage": {
+    "source": "generateContent.usageMetadata",
+    "inputTokens": 782,
+    "cachedInputTokens": 0,
+    "outputTokens": 880,
+    "thinkingTokens": 0,
+    "totalTokens": 1662
+  },
+  "cost": {
+    "currency": "USD",
+    "tier": "paid-standard",
+    "inputUsd": 0.0001955,
+    "uncachedInputUsd": 0.0001955,
+    "cachedInputUsd": 0,
+    "outputUsd": 0.00132,
+    "totalUsd": 0.0015155,
+    "rates": {
+      "inputPerMillionTokens": 0.25,
+      "cachedInputPerMillionTokens": 0.025,
+      "outputPerMillionTokens": 1.5,
+      "outputIncludesThinking": true
+    },
+    "pricingCheckedOn": "2026-06-25",
+    "pricingSourceUrl": "https://ai.google.dev/gemini-api/docs/pricing"
+  },
+  "source": {
+    "id": "bang-e-dra-part1-29",
+    "title": "شاعر",
+    "sourceUrl": "https://www.allamaiqbal.com/poetry.php?bookbup=22&conType=ur&lang=4&lang_code=ur&orderno=29",
+    "legacySourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bang/text/part01/29.htm",
+    "sequence": 29,
+    "section": {
+      "key": "part1",
+      "kind": "poem",
+      "collection": "بانگِ درا · حصہ اول (۱۹۰۵ء تک)"
+    },
+    "collection": "بانگِ درا · حصہ اول (۱۹۰۵ء تک)",
+    "sourceChecked": true,
+    "importStatus": "reviewed_against_iqbal_academy_html",
+    "reviewNotes": [
+      "Promoted from full-book Academy import for batch generation.",
+      "Generated explanation, translation, context, and word meanings still require editorial review before public use."
+    ],
+    "lineCount": 6,
+    "comparedLineCount": 6,
+    "verses": [
+      {
+        "lines": [
+          "قوم گویا جسم ہے، افراد ہیں اعضائے قوم",
+          "منزلِ صنعت کے رہ پیما ہیں دست و پائے قوم"
+        ]
+      },
+      {
+        "lines": [
+          "محفلِ نظمِ حکومت، چہرۂ زیبائے قوم",
+          "شاعر رنگیں نوا ہے دیدۂ بینائے قوم"
+        ]
+      },
+      {
+        "lines": [
+          "مبتلائے درد کوئی عُضو ہو روتی ہے آنکھ",
+          "کس قدر ہمدرد سارے جسم کی ہوتی ہے آنکھ"
+        ]
+      }
+    ],
+    "verification": {
+      "source": "Iqbal Academy Pakistan Unicode HTML",
+      "checkedOn": "2026-12-30",
+      "note": "Promoted from the full-book Academy import for batch generation."
+    }
+  },
+  "annotations": {
+    "verseAnnotations": [
+      {
+        "verseIndex": 0,
+        "explanationUrdu": "اس شعر میں شاعر قوم کو ایک انسانی جسم سے تشبیہ دے رہا ہے جہاں افراد اس کے اعضاء کی مانند ہیں۔ صنعت اور ترقی کی منزل تک پہنچنے کے لیے قوم کے ہاتھ اور پاؤں یعنی محنتی افراد کا کردار اہم ہے۔",
+        "englishTranslation": "The nation is like a body, and individuals are the limbs of the nation; the travelers toward the destination of industry are the hands and feet of the nation.",
+        "difficultWords": [
+          {
+            "term": "گویا",
+            "meaningUrdu": "جیسے کہ"
+          },
+          {
+            "term": "اعضائے",
+            "meaningUrdu": "جسم کے حصے"
+          },
+          {
+            "term": "رہ پیما",
+            "meaningUrdu": "راستہ چلنے والے"
+          }
+        ]
+      },
+      {
+        "verseIndex": 1,
+        "explanationUrdu": "یہاں شاعر حکومت کے نظم و نسق کو قوم کا خوبصورت چہرہ قرار دیتا ہے اور شاعر کو اس قوم کی بصیرت رکھنے والی آنکھ سے تشبیہ دیتا ہے جو حقیقت کو دیکھ سکتی ہے۔",
+        "englishTranslation": "The assembly of governance is the beautiful face of the nation; the melodious poet is the discerning eye of the nation.",
+        "difficultWords": [
+          {
+            "term": "نظمِ حکومت",
+            "meaningUrdu": "انتظامی نظام"
+          },
+          {
+            "term": "رنگیں نوا",
+            "meaningUrdu": "خوش الحان"
+          },
+          {
+            "term": "دیدۂ بینائے",
+            "meaningUrdu": "دیکھنے والی آنکھ"
+          }
+        ]
+      },
+      {
+        "verseIndex": 2,
+        "explanationUrdu": "شاعر اس شعر میں ہمدردی کے جذبے کو بیان کرتا ہے کہ جس طرح جسم کے کسی ایک حصے میں تکلیف ہو تو آنکھ رو پڑتی ہے، اسی طرح شاعر بھی قوم کے دکھ کو محسوس کرتا ہے۔",
+        "englishTranslation": "If any limb is afflicted with pain, the eye weeps; how sympathetic the eye is to the entire body.",
+        "difficultWords": [
+          {
+            "term": "مبتلائے",
+            "meaningUrdu": "گرفتار"
+          },
+          {
+            "term": "عُضو",
+            "meaningUrdu": "جسم کا حصہ"
+          }
+        ]
+      }
+    ],
+    "reflectionQuestion": "How does the metaphor of the body change your understanding of the poet's responsibility toward society?",
+    "takeaway": "The poem emphasizes the organic unity of a nation, where every individual and role, including the poet, serves a specific function for the collective well-being.",
+    "themes": [
+      "National Unity",
+      "Social Responsibility",
+      "The Role of the Poet",
+      "Empathy"
+    ],
+    "historicalContext": {
+      "period": "1905ء تک",
+      "place": "Unknown",
+      "summaryUrdu": "یہ نظم بانگِ درا کے پہلے حصے میں شامل ہے جو اقبال کے ۱۹۰۵ء تک کے کلام پر مشتمل ہے۔",
+      "summaryEnglish": "This poem is included in the first part of Bang-e-Dara, which contains Iqbal's poetry written up to 1905.",
+      "confidence": "likely",
+      "sourceNote": "Context derived from the collection title and metadata provided in the source."
+    },
+    "editorialWarnings": [
+      "The interpretation of the poet as the 'eye' is a metaphorical reading and may vary based on different critical perspectives.",
+      "The historical context is based on the collection publication date rather than specific composition records."
+    ]
+  }
+}

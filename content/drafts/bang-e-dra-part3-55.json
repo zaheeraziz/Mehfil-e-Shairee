@@ -1,0 +1,288 @@
+{
+  "schemaVersion": 1,
+  "id": "bang-e-dra-part3-55",
+  "status": "draft",
+  "generatedAt": "2026-12-30T05:41:59.627Z",
+  "generator": {
+    "provider": "google-gemini-ai-studio",
+    "model": "gemini-3.1-flash-lite"
+  },
+  "usage": {
+    "source": "generateContent.usageMetadata",
+    "inputTokens": 1021,
+    "cachedInputTokens": 0,
+    "outputTokens": 1737,
+    "thinkingTokens": 0,
+    "totalTokens": 2758
+  },
+  "cost": {
+    "currency": "USD",
+    "tier": "paid-standard",
+    "inputUsd": 0.00025525,
+    "uncachedInputUsd": 0.00025525,
+    "cachedInputUsd": 0,
+    "outputUsd": 0.0026055,
+    "totalUsd": 0.00286075,
+    "rates": {
+      "inputPerMillionTokens": 0.25,
+      "cachedInputPerMillionTokens": 0.025,
+      "outputPerMillionTokens": 1.5,
+      "outputIncludesThinking": true
+    },
+    "pricingCheckedOn": "2026-06-25",
+    "pricingSourceUrl": "https://ai.google.dev/gemini-api/docs/pricing"
+  },
+  "source": {
+    "id": "bang-e-dra-part3-55",
+    "title": "پھُولوں کی شہزادی",
+    "sourceUrl": "https://www.allamaiqbal.com/poetry.php?bookbup=22&conType=ur&lang=4&lang_code=ur&orderno=148",
+    "legacySourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bang/text/part03/55.htm",
+    "sequence": 148,
+    "section": {
+      "key": "part3",
+      "kind": "poem",
+      "collection": "بانگِ درا · حصہ سوم (۱۹۰۸ء سے)"
+    },
+    "collection": "بانگِ درا · حصہ سوم (۱۹۰۸ء سے)",
+    "sourceChecked": true,
+    "importStatus": "reviewed_against_iqbal_academy_html",
+    "reviewNotes": [
+      "Promoted from full-book Academy import for batch generation.",
+      "Generated explanation, translation, context, and word meanings still require editorial review before public use."
+    ],
+    "lineCount": 16,
+    "comparedLineCount": 16,
+    "verses": [
+      {
+        "lines": [
+          "کلی سے کہہ رہی تھی ایک دن شبنم گُلستاں میں",
+          "رہی مَیں ایک مدّت غنچہ ہائے باغِ رضواں میں"
+        ],
+        "stanza": 1
+      },
+      {
+        "lines": [
+          "تمھارے گُلستاں کی کیفیت سرشار ہے ایسی",
+          "نِگہ فردوس در دامن ہے میری چشمِ حیراں میں"
+        ],
+        "stanza": 1
+      },
+      {
+        "lines": [
+          "سُنا ہے کوئی شہزادی ہے حاکم اس گُلستاں کی",
+          "کہ جس کے نقشِ پا سے پھُول ہوں پیدا بیاباں میں"
+        ],
+        "stanza": 1
+      },
+      {
+        "lines": [
+          "کبھی ساتھ اپنے اُس کے آستاں تک مجھ کو تُو لے چل",
+          "چھُپا کر اپنے دامن میں برنگِ موجِ بُو لے چل"
+        ],
+        "stanza": 1
+      },
+      {
+        "lines": [
+          "کلی بولی، سریر آرا ہماری ہے وہ شہزادی",
+          "درخشاں جس کی ٹھوکر سے ہوں پتھّر بھی نگیں بن کر"
+        ],
+        "stanza": 2
+      },
+      {
+        "lines": [
+          "مگر فطرت تری اُفتندہ اور بیگم کی شان اونچی",
+          "نہیں ممکن کہ تُو پہنچے ہماری ہم‌نشیں بن کر"
+        ],
+        "stanza": 2
+      },
+      {
+        "lines": [
+          "پہنچ سکتی ہے تُو لیکن ہماری شاہزادی تک",
+          "کسی دُکھ درد کے مارے کا اشکِ آتشیں بن کر"
+        ],
+        "stanza": 2
+      },
+      {
+        "lines": [
+          "نظر اُس کی پیامِ عید ہے اہلِ مُحرّم کو",
+          "بنا دیتی ہے گوہر غم زدوں کے اشکِ پیہم کو"
+        ],
+        "stanza": 2
+      }
+    ],
+    "verification": {
+      "source": "Iqbal Academy Pakistan Unicode HTML",
+      "checkedOn": "2026-12-30",
+      "note": "Promoted from the full-book Academy import for batch generation."
+    }
+  },
+  "annotations": {
+    "verseAnnotations": [
+      {
+        "verseIndex": 0,
+        "explanationUrdu": "شبنم کلی سے مخاطب ہو کر اپنے ماضی کا ذکر کر رہی ہے کہ وہ جنت کے باغوں میں ایک طویل عرصے تک رہی ہے۔",
+        "englishTranslation": "One day in the garden, the dew was saying to the bud, 'I have remained for a long time among the buds of the gardens of paradise.'",
+        "difficultWords": [
+          {
+            "term": "شبنم",
+            "meaningUrdu": "اوس"
+          },
+          {
+            "term": "گُلستاں",
+            "meaningUrdu": "باغ"
+          },
+          {
+            "term": "غنچہ ہائے",
+            "meaningUrdu": "کلیاں"
+          },
+          {
+            "term": "باغِ رضواں",
+            "meaningUrdu": "جنت کا باغ"
+          }
+        ]
+      },
+      {
+        "verseIndex": 1,
+        "explanationUrdu": "شبنم اس باغ کی خوبصورتی سے متاثر ہے اور اسے جنت کا منظر قرار دے رہی ہے۔",
+        "englishTranslation": "The state of your garden is so intoxicating, my bewildered eyes see paradise within its fold.",
+        "difficultWords": [
+          {
+            "term": "کیفیت",
+            "meaningUrdu": "حالت"
+          },
+          {
+            "term": "سرشار",
+            "meaningUrdu": "مست"
+          },
+          {
+            "term": "چشمِ حیراں",
+            "meaningUrdu": "حیران آنکھ"
+          }
+        ]
+      },
+      {
+        "verseIndex": 2,
+        "explanationUrdu": "شبنم اس باغ کی شہزادی کے بارے میں پوچھ رہی ہے جس کے قدموں کے نشان سے ویرانوں میں بھی پھول کھل جاتے ہیں۔",
+        "englishTranslation": "I have heard there is a princess who rules this garden, from whose footprints flowers are born in the wilderness.",
+        "difficultWords": [
+          {
+            "term": "حاکم",
+            "meaningUrdu": "حکمران"
+          },
+          {
+            "term": "نقشِ پا",
+            "meaningUrdu": "قدموں کے نشان"
+          },
+          {
+            "term": "بیاباں",
+            "meaningUrdu": "ویرانہ"
+          }
+        ]
+      },
+      {
+        "verseIndex": 3,
+        "explanationUrdu": "شبنم خواہش ظاہر کرتی ہے کہ اسے بھی اس شہزادی کے دربار تک لے جایا جائے، جیسے خوشبو کی لہر ہوا میں سفر کرتی ہے۔",
+        "englishTranslation": "Sometimes take me with you to her threshold, take me hidden in your hem like a wave of fragrance.",
+        "difficultWords": [
+          {
+            "term": "آستاں",
+            "meaningUrdu": "دروازہ یا دہلیز"
+          },
+          {
+            "term": "موجِ بُو",
+            "meaningUrdu": "خوشبو کی لہر"
+          }
+        ]
+      },
+      {
+        "verseIndex": 4,
+        "explanationUrdu": "کلی جواب دیتی ہے کہ ان کی شہزادی تخت نشین ہے اور اس کی ٹھوکر سے پتھر بھی قیمتی نگینوں میں بدل جاتے ہیں۔",
+        "englishTranslation": "The bud replied, 'That princess of ours is seated on a throne, from whose kick even stones become jewels.'",
+        "difficultWords": [
+          {
+            "term": "سریر آرا",
+            "meaningUrdu": "تخت پر بیٹھی ہوئی"
+          },
+          {
+            "term": "درخشاں",
+            "meaningUrdu": "چمکدار"
+          },
+          {
+            "term": "نگیں",
+            "meaningUrdu": "انگوٹھی کا نگینہ"
+          }
+        ]
+      },
+      {
+        "verseIndex": 5,
+        "explanationUrdu": "کلی شبنم کو اس کی فطرت یاد دلاتی ہے کہ وہ پست ہے اور شہزادی کا مقام بہت بلند ہے، اس لیے برابری ممکن نہیں۔",
+        "englishTranslation": "But your nature is lowly and the princess's status is high; it is not possible for you to reach there as our companion.",
+        "difficultWords": [
+          {
+            "term": "فطرت",
+            "meaningUrdu": "مزاج"
+          },
+          {
+            "term": "اُفتندہ",
+            "meaningUrdu": "گرنے والی یا پست"
+          },
+          {
+            "term": "ہم‌نشیں",
+            "meaningUrdu": "ساتھی"
+          }
+        ]
+      },
+      {
+        "verseIndex": 6,
+        "explanationUrdu": "کلی بتاتی ہے کہ شہزادی تک پہنچنے کا ایک ہی راستہ ہے، وہ یہ کہ شبنم کسی دکھی انسان کے آنسو کا روپ دھار لے۔",
+        "englishTranslation": "You can reach our princess, however, by becoming the burning tear of someone stricken by pain.",
+        "difficultWords": [
+          {
+            "term": "اشکِ آتشیں",
+            "meaningUrdu": "گرم آنسو"
+          }
+        ]
+      },
+      {
+        "verseIndex": 7,
+        "explanationUrdu": "شہزادی غمزدوں کے آنسوؤں کو موتیوں میں بدل دیتی ہے اور اس کی نظر غم کے ماروں کے لیے عید کا پیغام رکھتی ہے۔",
+        "englishTranslation": "Her gaze is a message of Eid for those in mourning; she turns the constant tears of the sorrowful into pearls.",
+        "difficultWords": [
+          {
+            "term": "پیامِ عید",
+            "meaningUrdu": "خوشی کا پیغام"
+          },
+          {
+            "term": "گوہر",
+            "meaningUrdu": "موتی"
+          },
+          {
+            "term": "اشکِ پیہم",
+            "meaningUrdu": "مسلسل آنسو"
+          }
+        ]
+      }
+    ],
+    "reflectionQuestion": "How does the poem use the contrast between the dew and the princess to illustrate the relationship between human suffering and divine or royal grace?",
+    "takeaway": "The poem suggests that while ordinary beings may feel distant from high status or divine grace, empathy and shared human suffering can serve as a bridge to reach it.",
+    "themes": [
+      "Nature",
+      "Hierarchy",
+      "Empathy",
+      "Suffering",
+      "Grace"
+    ],
+    "historicalContext": {
+      "period": "1908ء سے",
+      "place": "Unknown",
+      "summaryUrdu": "یہ نظم بانگِ درا کے تیسرے حصے میں شامل ہے جو ۱۹۰۸ء کے بعد کی تخلیقات پر مشتمل ہے۔",
+      "summaryEnglish": "This poem is included in the third part of Bang-e-Dara, which consists of works written from 1908 onwards.",
+      "confidence": "likely",
+      "sourceNote": "Context derived from the collection title 'بانگِ درا · حصہ سوم (۱۹۰۸ء سے)'."
+    },
+    "editorialWarnings": [
+      "The interpretation of the 'princess' as a symbolic figure is a common literary reading but is not explicitly defined in the text.",
+      "The historical context is based on the collection's publication timeline and does not specify the exact date of composition for this individual poem."
+    ]
+  }
+}

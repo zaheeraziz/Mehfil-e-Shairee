@@ -1,0 +1,391 @@
+{
+  "schemaVersion": 1,
+  "id": "bang-e-dra-part3-37",
+  "status": "draft",
+  "generatedAt": "2026-12-30T05:40:04.664Z",
+  "generator": {
+    "provider": "google-gemini-ai-studio",
+    "model": "gemini-3.1-flash-lite"
+  },
+  "usage": {
+    "source": "generateContent.usageMetadata",
+    "inputTokens": 1203,
+    "cachedInputTokens": 0,
+    "outputTokens": 2359,
+    "thinkingTokens": 0,
+    "totalTokens": 3562
+  },
+  "cost": {
+    "currency": "USD",
+    "tier": "paid-standard",
+    "inputUsd": 0.00030075,
+    "uncachedInputUsd": 0.00030075,
+    "cachedInputUsd": 0,
+    "outputUsd": 0.0035385,
+    "totalUsd": 0.0038392499999999998,
+    "rates": {
+      "inputPerMillionTokens": 0.25,
+      "cachedInputPerMillionTokens": 0.025,
+      "outputPerMillionTokens": 1.5,
+      "outputIncludesThinking": true
+    },
+    "pricingCheckedOn": "2026-06-25",
+    "pricingSourceUrl": "https://ai.google.dev/gemini-api/docs/pricing"
+  },
+  "source": {
+    "id": "bang-e-dra-part3-37",
+    "title": "شبنم اور ستارے",
+    "sourceUrl": "https://www.allamaiqbal.com/poetry.php?bookbup=22&conType=ur&lang=4&lang_code=ur&orderno=130",
+    "legacySourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bang/text/part03/37.htm",
+    "sequence": 130,
+    "section": {
+      "key": "part3",
+      "kind": "poem",
+      "collection": "بانگِ درا · حصہ سوم (۱۹۰۸ء سے)"
+    },
+    "collection": "بانگِ درا · حصہ سوم (۱۹۰۸ء سے)",
+    "sourceChecked": true,
+    "importStatus": "reviewed_against_iqbal_academy_html",
+    "reviewNotes": [
+      "Promoted from full-book Academy import for batch generation.",
+      "Generated explanation, translation, context, and word meanings still require editorial review before public use."
+    ],
+    "lineCount": 28,
+    "comparedLineCount": 28,
+    "verses": [
+      {
+        "lines": [
+          "اک رات یہ کہنے لگے شبنم سے ستارے",
+          "ہر صبح نئے تجھ کو میّسر ہیں نظارے"
+        ],
+        "stanza": 1
+      },
+      {
+        "lines": [
+          "کیا جانیے، تُو کتنے جہاں دیکھ چُکی ہے",
+          "جو بن کے مِٹے، اُن کے نشاں دیکھ چُکی ہے"
+        ],
+        "stanza": 1
+      },
+      {
+        "lines": [
+          "زُہرہ نے سُنی ہے یہ خبر ایک مَلک سے",
+          "انسانوں کی بستی ہے بہت دُور فلَک سے"
+        ],
+        "stanza": 1
+      },
+      {
+        "lines": [
+          "کہہ ہم سے بھی اُس کشورِ دلکش کا فسانہ",
+          "گاتا ہے قمر جس کی محبت کا ترانہ"
+        ],
+        "stanza": 1
+      },
+      {
+        "lines": [
+          "اے تارو نہ پُوچھو چمَنِستانِ جہاں کی",
+          "گُلشن نہیں، اک بستی ہے وہ آہ و فغاں کی"
+        ],
+        "stanza": 2
+      },
+      {
+        "lines": [
+          "آتی ہے صبا واں سے پلٹ جانے کی خاطر",
+          "بے چاری کلی کھِلتی ہے مُرجھانے کی خاطر"
+        ],
+        "stanza": 2
+      },
+      {
+        "lines": [
+          "کیا تم سے کہوں کیا چمن افروز کلی ہے",
+          "ننھّا سا کوئی شُعلۂ بے سوز کلی ہے"
+        ],
+        "stanza": 2
+      },
+      {
+        "lines": [
+          "گُل نالۂ بُلبل کی صدا سُن نہیں سکتا",
+          "دامن سے مرے موتیوں کو چُن نہیں سکتا"
+        ],
+        "stanza": 2
+      },
+      {
+        "lines": [
+          "ہیں مُرغِ نواریز گرفتار، غضب ہے",
+          "اُگتے ہیں تہِ سایۂ گُل خار، غضب ہے"
+        ],
+        "stanza": 2
+      },
+      {
+        "lines": [
+          "رہتی ہے سدا نرگسِ بیمار کی تَر آنکھ",
+          "دل طالبِ نظّارہ ہے، محرومِ نظر آنکھ"
+        ],
+        "stanza": 2
+      },
+      {
+        "lines": [
+          "دل سوختۂ گرمیِ فریاد ہے شمشاد",
+          "زندانی ہے اور نام کو آزاد ہے شمشاد"
+        ],
+        "stanza": 2
+      },
+      {
+        "lines": [
+          "تارے شررِ آہ ہیں انساں کی زباں میں",
+          "میں گریۂ گردُوں ہوں گُلستاں کی زباں میں"
+        ],
+        "stanza": 2
+      },
+      {
+        "lines": [
+          "نادانی ہے یہ گِردِ زمیں طوف قمر کا",
+          "سمجھا ہے کہ درماں ہے وہاں داغ جگر کا"
+        ],
+        "stanza": 2
+      },
+      {
+        "lines": [
+          "بنیاد ہے کاشانۂ عالم کی ہوا پر",
+          "فریاد کی تصویر ہے قرطاسِ فضا پر"
+        ],
+        "stanza": 2
+      }
+    ],
+    "verification": {
+      "source": "Iqbal Academy Pakistan Unicode HTML",
+      "checkedOn": "2026-12-30",
+      "note": "Promoted from the full-book Academy import for batch generation."
+    }
+  },
+  "annotations": {
+    "verseAnnotations": [
+      {
+        "verseIndex": 0,
+        "explanationUrdu": "ستارے شبنم سے پوچھتے ہیں کہ تم ہر صبح نئے مناظر دیکھتی ہو، شاید تم نے بہت سے جہان بنتے اور بگڑتے دیکھے ہوں گے۔",
+        "englishTranslation": "One night the stars said to the dew, 'Every morning new sights are available to you.'",
+        "difficultWords": [
+          {
+            "term": "شبنم",
+            "meaningUrdu": "اوس"
+          },
+          {
+            "term": "میّسر",
+            "meaningUrdu": "حاصل"
+          }
+        ]
+      },
+      {
+        "verseIndex": 1,
+        "explanationUrdu": "ستارے شبنم کی وسعتِ نظر کے بارے میں استفسار کر رہے ہیں کہ اس نے کتنی دنیاؤں کے عروج و زوال کا مشاہدہ کیا ہے۔",
+        "englishTranslation": "Who knows how many worlds you have seen, you have seen the traces of those that were formed and then erased.",
+        "difficultWords": [
+          {
+            "term": "نشاں",
+            "meaningUrdu": "نشان"
+          }
+        ]
+      },
+      {
+        "verseIndex": 2,
+        "explanationUrdu": "زہرہ ستارہ ایک فرشتے سے سنتا ہے کہ انسانوں کی بستی آسمان سے بہت دور ہے۔",
+        "englishTranslation": "Venus has heard this news from an angel, that the settlement of humans is far from the sky.",
+        "difficultWords": [
+          {
+            "term": "زُہرہ",
+            "meaningUrdu": "ایک سیارہ"
+          },
+          {
+            "term": "مَلک",
+            "meaningUrdu": "فرشتہ"
+          }
+        ]
+      },
+      {
+        "verseIndex": 3,
+        "explanationUrdu": "ستارے اس دلکش دنیا کے بارے میں جاننا چاہتے ہیں جس کی محبت کا گیت چاند گاتا ہے۔",
+        "englishTranslation": "Tell us also the story of that attractive country, whose love song the moon sings.",
+        "difficultWords": [
+          {
+            "term": "کشورِ دلکش",
+            "meaningUrdu": "خوبصورت ملک"
+          },
+          {
+            "term": "قمر",
+            "meaningUrdu": "چاند"
+          }
+        ]
+      },
+      {
+        "verseIndex": 4,
+        "explanationUrdu": "شبنم ستاروں کو بتاتی ہے کہ یہ دنیا گلشن نہیں بلکہ آہ و فغاں کی بستی ہے۔",
+        "englishTranslation": "O stars, do not ask about the garden of the world, it is not a garden, it is a settlement of sighs and lamentations.",
+        "difficultWords": [
+          {
+            "term": "چمنِستانِ",
+            "meaningUrdu": "باغ"
+          },
+          {
+            "term": "آہ و فغاں",
+            "meaningUrdu": "رونا دھونا"
+          }
+        ]
+      },
+      {
+        "verseIndex": 5,
+        "explanationUrdu": "یہاں کی زندگی عارضی ہے، کلی کھلتی ہی مرجھانے کے لیے ہے۔",
+        "englishTranslation": "The breeze comes from there only to return, the poor bud blooms only to wither.",
+        "difficultWords": [
+          {
+            "term": "صبا",
+            "meaningUrdu": "صبح کی ہوا"
+          },
+          {
+            "term": "مُرجھانے",
+            "meaningUrdu": "کملانے"
+          }
+        ]
+      },
+      {
+        "verseIndex": 6,
+        "explanationUrdu": "شبنم دنیا کی کلی کی بے بسی اور بے کیفی کا ذکر کر رہی ہے۔",
+        "englishTranslation": "What should I tell you what kind of garden-brightening bud it is, it is some small flame without heat.",
+        "difficultWords": [
+          {
+            "term": "چمن افروز",
+            "meaningUrdu": "باغ کو روشن کرنے والی"
+          },
+          {
+            "term": "شُعلۂ بے سوز",
+            "meaningUrdu": "بغیر تپش کا شعلہ"
+          }
+        ]
+      },
+      {
+        "verseIndex": 7,
+        "explanationUrdu": "یہاں کی کلی بلبل کی فریاد سننے سے قاصر ہے اور شبنم کے موتیوں کو سمیٹ نہیں سکتی۔",
+        "englishTranslation": "The flower cannot hear the sound of the nightingale's lament, it cannot pick the pearls from my hem.",
+        "difficultWords": [
+          {
+            "term": "نالۂ",
+            "meaningUrdu": "فریاد"
+          },
+          {
+            "term": "بُلبل",
+            "meaningUrdu": "ایک پرندہ"
+          }
+        ]
+      },
+      {
+        "verseIndex": 8,
+        "explanationUrdu": "یہاں کے پرندے گرفتار ہیں اور پھولوں کے سائے میں کانٹے اگتے ہیں۔",
+        "englishTranslation": "The singing birds are trapped, it is a tragedy, thorns grow under the shadow of the flower, it is a tragedy.",
+        "difficultWords": [
+          {
+            "term": "مُرغِ نواریز",
+            "meaningUrdu": "خوش الحان پرندہ"
+          },
+          {
+            "term": "تہِ",
+            "meaningUrdu": "نیچے"
+          }
+        ]
+      },
+      {
+        "verseIndex": 9,
+        "explanationUrdu": "یہاں کی نرگس اداس ہے اور دل نظارے کا خواہشمند ہونے کے باوجود محروم ہے۔",
+        "englishTranslation": "The sick narcissus always has a moist eye, the heart is a seeker of the view, but the eye is deprived of sight.",
+        "difficultWords": [
+          {
+            "term": "نرگسِ بیمار",
+            "meaningUrdu": "ایک پھول"
+          },
+          {
+            "term": "طالبِ نظّارہ",
+            "meaningUrdu": "دیکھنے کا خواہشمند"
+          }
+        ]
+      },
+      {
+        "verseIndex": 10,
+        "explanationUrdu": "شمشاد کا درخت فریاد کی گرمی سے جل رہا ہے اور ظاہری آزادی کے باوجود قید ہے۔",
+        "englishTranslation": "The cypress is heart-burned by the heat of lamentation, it is a prisoner and is only nominally free.",
+        "difficultWords": [
+          {
+            "term": "دل سوختۂ",
+            "meaningUrdu": "دل جلا"
+          },
+          {
+            "term": "شمشاد",
+            "meaningUrdu": "ایک درخت"
+          }
+        ]
+      },
+      {
+        "verseIndex": 11,
+        "explanationUrdu": "شبنم کہتی ہے کہ ستارے انسانوں کی آہ کے شرارے ہیں اور میں گلستاں کی زبان میں آسمان کا آنسو ہوں۔",
+        "englishTranslation": "Stars are sparks of sighs in the language of humans, I am the weeping of the sky in the language of the garden.",
+        "difficultWords": [
+          {
+            "term": "شررِ",
+            "meaningUrdu": "چنگاری"
+          },
+          {
+            "term": "گریۂ گردُوں",
+            "meaningUrdu": "آسمان کا رونا"
+          }
+        ]
+      },
+      {
+        "verseIndex": 12,
+        "explanationUrdu": "یہ نادانی ہے کہ چاند کا زمین کے گرد گھومنا کسی درد کا علاج سمجھا جائے۔",
+        "englishTranslation": "It is ignorance, this circling of the moon around the earth, thinking that the cure for the heart's wound is there.",
+        "difficultWords": [
+          {
+            "term": "طوف",
+            "meaningUrdu": "چکر لگانا"
+          },
+          {
+            "term": "درماں",
+            "meaningUrdu": "علاج"
+          }
+        ]
+      },
+      {
+        "verseIndex": 13,
+        "explanationUrdu": "دنیا کی بنیاد ہوا پر ہے اور یہ فضا کے کاغذ پر فریاد کی ایک تصویر ہے۔",
+        "englishTranslation": "The foundation of the world's house is on air, it is a picture of lamentation on the paper of the atmosphere.",
+        "difficultWords": [
+          {
+            "term": "کاشانۂ",
+            "meaningUrdu": "گھر"
+          },
+          {
+            "term": "قرطاسِ",
+            "meaningUrdu": "کاغذ"
+          }
+        ]
+      }
+    ],
+    "reflectionQuestion": "How does the poet use the dialogue between the stars and the dew to contrast the celestial perspective with the human experience of suffering?",
+    "takeaway": "The poem serves as a critique of the world's inherent transience and suffering, using nature as a mirror for human existential pain.",
+    "themes": [
+      "Transience of life",
+      "Human suffering",
+      "Nature as a witness",
+      "Existential longing"
+    ],
+    "historicalContext": {
+      "period": "1908",
+      "place": "Unknown",
+      "summaryUrdu": "یہ نظم بانگِ درا کے تیسرے حصے میں شامل ہے جو ۱۹۰۸ء کے بعد کی تخلیقات پر مشتمل ہے۔",
+      "summaryEnglish": "This poem is included in the third part of Bang-e-Dara, which consists of works written from 1908 onwards.",
+      "confidence": "likely",
+      "sourceNote": "The collection context is provided by the Bang-e-Dara metadata."
+    },
+    "editorialWarnings": [
+      "The interpretation of 'shabnam' (dew) as a symbol for the poet's own consciousness is a common literary reading but is not explicitly stated in the text.",
+      "The historical context is based on the collection publication date; specific composition date for this poem is not provided in the metadata."
+    ]
+  }
+}

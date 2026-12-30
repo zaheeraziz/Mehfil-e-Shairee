@@ -1,0 +1,398 @@
+{
+  "schemaVersion": 1,
+  "id": "bang-e-dra-part3-15",
+  "status": "draft",
+  "generatedAt": "2026-12-30T06:13:17.381Z",
+  "generator": {
+    "provider": "google-gemini-ai-studio",
+    "model": "gemini-3.1-flash-lite"
+  },
+  "usage": {
+    "source": "generateContent.usageMetadata",
+    "inputTokens": 1261,
+    "cachedInputTokens": 0,
+    "outputTokens": 2368,
+    "thinkingTokens": 0,
+    "totalTokens": 3629
+  },
+  "cost": {
+    "currency": "USD",
+    "tier": "paid-standard",
+    "inputUsd": 0.00031525,
+    "uncachedInputUsd": 0.00031525,
+    "cachedInputUsd": 0,
+    "outputUsd": 0.0035519999999999996,
+    "totalUsd": 0.0038672499999999996,
+    "rates": {
+      "inputPerMillionTokens": 0.25,
+      "cachedInputPerMillionTokens": 0.025,
+      "outputPerMillionTokens": 1.5,
+      "outputIncludesThinking": true
+    },
+    "pricingCheckedOn": "2026-06-25",
+    "pricingSourceUrl": "https://ai.google.dev/gemini-api/docs/pricing"
+  },
+  "source": {
+    "id": "bang-e-dra-part3-15",
+    "title": "رات اور شاعر",
+    "sourceUrl": "https://www.allamaiqbal.com/poetry.php?bookbup=22&conType=ur&lang=4&lang_code=ur&orderno=108",
+    "legacySourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bang/text/part03/15.htm",
+    "sequence": 108,
+    "section": {
+      "key": "part3",
+      "kind": "poem",
+      "collection": "بانگِ درا · حصہ سوم (۱۹۰۸ء سے)"
+    },
+    "collection": "بانگِ درا · حصہ سوم (۱۹۰۸ء سے)",
+    "sourceChecked": true,
+    "importStatus": "reviewed_against_iqbal_academy_html",
+    "reviewNotes": [
+      "Promoted from full-book Academy import for batch generation.",
+      "Generated explanation, translation, context, and word meanings still require editorial review before public use.",
+      "Importer repair: Replaced the Academy HTML encoding artifact گرادب with گرداب."
+    ],
+    "lineCount": 28,
+    "comparedLineCount": 28,
+    "verses": [
+      {
+        "lines": [
+          "کیوں میری چاندنی میں پھرتا ہے تُو پریشاں",
+          "خاموش صورتِ گُل، مانندِ بُو پریشاں"
+        ],
+        "stanza": 1,
+        "speaker": "رات"
+      },
+      {
+        "lines": [
+          "تاروں کے موتیوں کا شاید ہے جوہری تُو",
+          "مچھلی ہے کوئی میرے دریائے نور کی تُو"
+        ],
+        "stanza": 1,
+        "speaker": "رات"
+      },
+      {
+        "lines": [
+          "یا تُو مری جبیں کا تارا گرا ہُوا ہے",
+          "رفعت کو چھوڑ کر جو بستی میں جا بسا ہے"
+        ],
+        "stanza": 1,
+        "speaker": "رات"
+      },
+      {
+        "lines": [
+          "خاموش ہو گیا ہے تارِ ربابِ ہستی",
+          "ہے میرے آئنے میں تصویرِ خوابِ ہستی"
+        ],
+        "stanza": 1,
+        "speaker": "رات"
+      },
+      {
+        "lines": [
+          "دریا کی تہ میں چشمِ گرداب سو گئی ہے",
+          "ساحل سے لگ کے موجِ بے تاب سو گئی ہے"
+        ],
+        "stanza": 1,
+        "speaker": "رات"
+      },
+      {
+        "lines": [
+          "بستی زمیں کی کیسی ہنگامہ آفریں ہے",
+          "یوں سو گئی ہے جیسے آباد ہی نہیں ہے"
+        ],
+        "stanza": 1,
+        "speaker": "رات"
+      },
+      {
+        "lines": [
+          "شاعر کا دل ہے لیکن ناآشنا سکُوں سے",
+          "آزاد رہ گیا تُو کیونکر مرے فسوں سے؟"
+        ],
+        "stanza": 1,
+        "speaker": "رات"
+      },
+      {
+        "lines": [
+          "مَیں ترے چاند کی کھیتی میں گُہر بوتا ہوں",
+          "چھُپ کے انسانوں سے مانندِ سحَر روتا ہوں"
+        ],
+        "stanza": 2,
+        "speaker": "شاعر"
+      },
+      {
+        "lines": [
+          "دن کی شورش میں نکلتے ہوئے گھبراتے ہیں",
+          "عُزلتِ شب میں مرے اشک ٹپک جاتے ہیں"
+        ],
+        "stanza": 2,
+        "speaker": "شاعر"
+      },
+      {
+        "lines": [
+          "مجھ میں فریاد جو پنہاں ہے، سُناؤں کس کو",
+          "تپشِ شوق کا نظّارہ دِکھاؤں کس کو"
+        ],
+        "stanza": 2,
+        "speaker": "شاعر"
+      },
+      {
+        "lines": [
+          "برقِ ایمن مرے سینے پہ پڑی روتی ہے",
+          "دیکھنے والی ہے جو آنکھ، کہاں سوتی ہے!"
+        ],
+        "stanza": 2,
+        "speaker": "شاعر"
+      },
+      {
+        "lines": [
+          "صفَتِ شمعِ لحد مُردہ ہے محفل میری",
+          "آہ، اے رات! بڑی دُور ہے منزل میری"
+        ],
+        "stanza": 2,
+        "speaker": "شاعر"
+      },
+      {
+        "lines": [
+          "عہدِ حاضر کی ہوا راس نہیں ہے اس کو",
+          "اپنے نقصان کا احساس نہیں ہے اس کو"
+        ],
+        "stanza": 2,
+        "speaker": "شاعر"
+      },
+      {
+        "lines": [
+          "ضبطِ پیغامِ محبّت سے جو گھبراتا ہوں",
+          "تیرے تابندہ ستاروں کو سُنا جاتا ہوں"
+        ],
+        "stanza": 2,
+        "speaker": "شاعر"
+      }
+    ],
+    "verification": {
+      "source": "Iqbal Academy Pakistan Unicode HTML",
+      "checkedOn": "2026-12-30",
+      "note": "Promoted from the full-book Academy import for batch generation."
+    }
+  },
+  "annotations": {
+    "verseAnnotations": [
+      {
+        "verseIndex": 0,
+        "explanationUrdu": "رات شاعر سے پوچھتی ہے کہ تم میری چاندنی میں کیوں پریشان پھر رہے ہو؟ تم پھول کی طرح خاموش اور خوشبو کی طرح بکھرے ہوئے کیوں ہو؟",
+        "englishTranslation": "Why do you wander in my moonlight, distressed? Silent like a flower, scattered like fragrance.",
+        "difficultWords": [
+          {
+            "term": "پریشاں",
+            "meaningUrdu": "گھبرایا ہوا"
+          },
+          {
+            "term": "خاموش",
+            "meaningUrdu": "چپ"
+          }
+        ]
+      },
+      {
+        "verseIndex": 1,
+        "explanationUrdu": "رات شاعر سے مخاطب ہو کر کہتی ہے کہ شاید تم ستاروں کے موتیوں کو پرکھنے والے جوہری ہو یا میرے نور کے دریا کی کوئی مچھلی ہو۔",
+        "englishTranslation": "Perhaps you are the jeweler of the stars' pearls, or you are some fish of my river of light.",
+        "difficultWords": [
+          {
+            "term": "جوہری",
+            "meaningUrdu": "موتیوں کا پرکھنے والا"
+          },
+          {
+            "term": "دریائے نور",
+            "meaningUrdu": "روشنی کا دریا"
+          }
+        ]
+      },
+      {
+        "verseIndex": 2,
+        "explanationUrdu": "رات قیاس کرتی ہے کہ شاید تم آسمان سے گرا ہوا کوئی ستارہ ہو جو بلندی چھوڑ کر زمین پر آ بسا ہے۔",
+        "englishTranslation": "Or are you a fallen star from my forehead, which has left the heights and settled in the settlement?",
+        "difficultWords": [
+          {
+            "term": "جبیں",
+            "meaningUrdu": "پیشانی"
+          },
+          {
+            "term": "رفعت",
+            "meaningUrdu": "بلندی"
+          }
+        ]
+      },
+      {
+        "verseIndex": 3,
+        "explanationUrdu": "رات کہتی ہے کہ زندگی کے رباب کے تار خاموش ہو چکے ہیں اور میری چاندنی میں زندگی کے خواب کی تصویر نظر آ رہی ہے۔",
+        "englishTranslation": "The string of the lute of existence has become silent; in my mirror is the image of the dream of existence.",
+        "difficultWords": [
+          {
+            "term": "رباب",
+            "meaningUrdu": "ایک ساز"
+          },
+          {
+            "term": "آئنے",
+            "meaningUrdu": "شیشہ"
+          }
+        ]
+      },
+      {
+        "verseIndex": 4,
+        "explanationUrdu": "رات بتاتی ہے کہ دریا کی گہرائی میں گرداب کی آنکھ سو گئی ہے اور ساحل کے ساتھ لہر بھی پرسکون ہو کر سو گئی ہے۔",
+        "englishTranslation": "In the depths of the river, the eye of the whirlpool has fallen asleep; resting against the shore, the restless wave has fallen asleep.",
+        "difficultWords": [
+          {
+            "term": "گرداب",
+            "meaningUrdu": "بھنور"
+          },
+          {
+            "term": "موج",
+            "meaningUrdu": "لہر"
+          }
+        ]
+      },
+      {
+        "verseIndex": 5,
+        "explanationUrdu": "رات کہتی ہے کہ زمین کی بستی جو عام طور پر ہنگاموں سے بھری ہوتی ہے، اب ایسے سوئی ہوئی ہے جیسے یہاں کوئی آباد ہی نہ ہو۔",
+        "englishTranslation": "How clamorous is the settlement of the earth; it has fallen asleep as if it were not inhabited at all.",
+        "difficultWords": [
+          {
+            "term": "ہنگامہ آفریں",
+            "meaningUrdu": "شور مچانے والی"
+          }
+        ]
+      },
+      {
+        "verseIndex": 6,
+        "explanationUrdu": "رات شاعر سے پوچھتی ہے کہ سب کچھ سو گیا ہے لیکن تمہارا دل سکون سے ناواقف ہے، تم میرے جادو سے آزاد کیسے رہ گئے؟",
+        "englishTranslation": "But the poet's heart is unfamiliar with peace; how did you remain free from my enchantment?",
+        "difficultWords": [
+          {
+            "term": "ناآشنا",
+            "meaningUrdu": "ناواقف"
+          },
+          {
+            "term": "فسوں",
+            "meaningUrdu": "جادو"
+          }
+        ]
+      },
+      {
+        "verseIndex": 7,
+        "explanationUrdu": "شاعر جواب دیتا ہے کہ میں تمہاری چاندنی میں موتی بکھیرتا ہوں اور انسانوں سے چھپ کر صبح کی طرح روتا ہوں۔",
+        "englishTranslation": "I sow pearls in your field of moonlight; hiding from humans, I weep like the dawn.",
+        "difficultWords": [
+          {
+            "term": "گُہر",
+            "meaningUrdu": "موتی"
+          },
+          {
+            "term": "سحَر",
+            "meaningUrdu": "صبح"
+          }
+        ]
+      },
+      {
+        "verseIndex": 8,
+        "explanationUrdu": "شاعر کہتا ہے کہ دن کے شور میں نکلتے ہوئے گھبراہٹ ہوتی ہے، اس لیے رات کی تنہائی میں میرے آنسو نکل آتے ہیں۔",
+        "englishTranslation": "I feel hesitant to emerge in the clamor of the day; in the solitude of the night, my tears fall.",
+        "difficultWords": [
+          {
+            "term": "شورش",
+            "meaningUrdu": "شور"
+          },
+          {
+            "term": "عُزلت",
+            "meaningUrdu": "تنہائی"
+          }
+        ]
+      },
+      {
+        "verseIndex": 9,
+        "explanationUrdu": "شاعر کہتا ہے کہ میرے اندر جو فریاد چھپی ہے وہ کس کو سناؤں اور اپنے شوق کی تپش کس کو دکھاؤں۔",
+        "englishTranslation": "To whom should I tell the lament that is hidden within me? To whom should I show the spectacle of the heat of longing?",
+        "difficultWords": [
+          {
+            "term": "پنہاں",
+            "meaningUrdu": "چھپا ہوا"
+          },
+          {
+            "term": "تپش",
+            "meaningUrdu": "گرمی"
+          }
+        ]
+      },
+      {
+        "verseIndex": 10,
+        "explanationUrdu": "شاعر کہتا ہے کہ میرے سینے میں عشق کی آگ ہے جو رو رہی ہے، لیکن اسے دیکھنے والی آنکھ کہاں سوتی ہے۔",
+        "englishTranslation": "The lightning of the sacred valley weeps upon my chest; where does the eye that sees sleep!",
+        "difficultWords": [
+          {
+            "term": "برقِ ایمن",
+            "meaningUrdu": "موسیٰ علیہ السلام کے کوہِ طور والی بجلی"
+          }
+        ]
+      },
+      {
+        "verseIndex": 11,
+        "explanationUrdu": "شاعر کہتا ہے کہ میری محفل قبر کی شمع کی طرح مردہ ہے اور اے رات، میری منزل ابھی بہت دور ہے۔",
+        "englishTranslation": "My gathering is dead like the candle of the grave; alas, O night! My destination is very far.",
+        "difficultWords": [
+          {
+            "term": "شمعِ لحد",
+            "meaningUrdu": "قبر کی شمع"
+          }
+        ]
+      },
+      {
+        "verseIndex": 12,
+        "explanationUrdu": "شاعر کہتا ہے کہ موجودہ دور کی ہوا اس دل کو راس نہیں آتی اور اسے اپنے نقصان کا احساس بھی نہیں ہے۔",
+        "englishTranslation": "The wind of the present era does not suit it; it has no realization of its own loss.",
+        "difficultWords": [
+          {
+            "term": "عہدِ حاضر",
+            "meaningUrdu": "موجودہ دور"
+          },
+          {
+            "term": "راس",
+            "meaningUrdu": "موافق"
+          }
+        ]
+      },
+      {
+        "verseIndex": 13,
+        "explanationUrdu": "شاعر کہتا ہے کہ جب میں محبت کے پیغام کو ضبط کرنے سے گھبراتا ہوں تو تمہارے چمکتے ستاروں کو اپنا پیغام سنا دیتا ہوں۔",
+        "englishTranslation": "When I feel distressed by suppressing the message of love, I go and recite it to your shining stars.",
+        "difficultWords": [
+          {
+            "term": "ضبط",
+            "meaningUrdu": "روکنا"
+          },
+          {
+            "term": "تابندہ",
+            "meaningUrdu": "چمکتے ہوئے"
+          }
+        ]
+      }
+    ],
+    "reflectionQuestion": "How does the poet use the personification of 'Night' to express his internal state of loneliness and longing?",
+    "takeaway": "The poem illustrates the contrast between the tranquil, sleeping world and the restless, sensitive heart of the poet who finds solace only in the solitude of the night.",
+    "themes": [
+      "Loneliness",
+      "Nature as a confidant",
+      "The burden of poetic sensitivity",
+      "Alienation from the modern era"
+    ],
+    "historicalContext": {
+      "period": "1908 onwards",
+      "place": "Unknown",
+      "summaryUrdu": "یہ نظم بانگِ درا کے تیسرے حصے میں شامل ہے جو ۱۹۰۸ء کے بعد کی تخلیقات پر مشتمل ہے۔",
+      "summaryEnglish": "This poem is included in the third part of Bang-e-Dara, which consists of works written from 1908 onwards.",
+      "confidence": "likely",
+      "sourceNote": "Context derived from the collection title 'بانگِ درا · حصہ سوم (۱۹۰۸ء سے)'."
+    },
+    "editorialWarnings": [
+      "The interpretation of 'برقِ ایمن' as a metaphor for divine or intense spiritual longing is a common literary reading but remains an interpretation.",
+      "The poem's specific date and location of composition are not explicitly provided in the source metadata."
+    ]
+  }
+}

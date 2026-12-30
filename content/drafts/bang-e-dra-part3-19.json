@@ -1,0 +1,246 @@
+{
+  "schemaVersion": 1,
+  "id": "bang-e-dra-part3-19",
+  "status": "draft",
+  "generatedAt": "2026-12-30T05:31:31.000Z",
+  "generator": {
+    "provider": "google-gemini-ai-studio",
+    "model": "gemini-3.1-flash-lite"
+  },
+  "usage": {
+    "source": "generateContent.usageMetadata",
+    "inputTokens": 882,
+    "cachedInputTokens": 0,
+    "outputTokens": 1540,
+    "thinkingTokens": 0,
+    "totalTokens": 2422
+  },
+  "cost": {
+    "currency": "USD",
+    "tier": "paid-standard",
+    "inputUsd": 0.0002205,
+    "uncachedInputUsd": 0.0002205,
+    "cachedInputUsd": 0,
+    "outputUsd": 0.00231,
+    "totalUsd": 0.0025304999999999998,
+    "rates": {
+      "inputPerMillionTokens": 0.25,
+      "cachedInputPerMillionTokens": 0.025,
+      "outputPerMillionTokens": 1.5,
+      "outputIncludesThinking": true
+    },
+    "pricingCheckedOn": "2026-06-25",
+    "pricingSourceUrl": "https://ai.google.dev/gemini-api/docs/pricing"
+  },
+  "source": {
+    "id": "bang-e-dra-part3-19",
+    "title": "رام",
+    "sourceUrl": "https://www.allamaiqbal.com/poetry.php?bookbup=22&conType=ur&lang=4&lang_code=ur&orderno=112",
+    "legacySourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bang/text/part03/19.htm",
+    "sequence": 112,
+    "section": {
+      "key": "part3",
+      "kind": "poem",
+      "collection": "بانگِ درا · حصہ سوم (۱۹۰۸ء سے)"
+    },
+    "collection": "بانگِ درا · حصہ سوم (۱۹۰۸ء سے)",
+    "sourceChecked": true,
+    "importStatus": "reviewed_against_iqbal_academy_html",
+    "reviewNotes": [
+      "Promoted from full-book Academy import for batch generation.",
+      "Generated explanation, translation, context, and word meanings still require editorial review before public use."
+    ],
+    "lineCount": 12,
+    "comparedLineCount": 12,
+    "verses": [
+      {
+        "lines": [
+          "لبریز ہے شرابِ حقیقت سے جامِ ہند",
+          "سب فلسفی ہیں خطّۂ مغرب کے رامِ ہند"
+        ]
+      },
+      {
+        "lines": [
+          "یہ ہندیوں کے فکرِ فلک رس کا ہے اثر",
+          "رفعت میں آسماں سے بھی اُونچا ہے بامِ ہند"
+        ]
+      },
+      {
+        "lines": [
+          "اس دیس میں ہوئے ہیں ہزاروں مَلَک سرشت",
+          "مشہور جن کے دَم سے ہے دُنیا میں نامِ ہند"
+        ]
+      },
+      {
+        "lines": [
+          "ہے رام کے وجود پہ ہندوستاں کو ناز",
+          "اہلِ نظر سمجھتے ہیں اس کو امامِ ہند"
+        ]
+      },
+      {
+        "lines": [
+          "اعجاز اُس چراغِ ہدایت کا ہے یہی",
+          "روشن تر از سحَر ہے زمانے میں شامِ ہند"
+        ]
+      },
+      {
+        "lines": [
+          "تلوار کا دھنی تھا، شجاعت میں فرد تھا",
+          "پاکیزگی میں، جوشِ محبّت میں فرد تھا"
+        ]
+      }
+    ],
+    "verification": {
+      "source": "Iqbal Academy Pakistan Unicode HTML",
+      "checkedOn": "2026-12-30",
+      "note": "Promoted from the full-book Academy import for batch generation."
+    }
+  },
+  "annotations": {
+    "verseAnnotations": [
+      {
+        "verseIndex": 0,
+        "explanationUrdu": "اس شعر میں شاعر ہندوستان کی روحانی اور فکری گہرائی کی تعریف کر رہا ہے۔ ایسا لگتا ہے کہ وہ ہندوستان کو حقیقت کے عرفان کا مرکز قرار دے رہے ہیں جس سے مغربی مفکرین بھی متاثر ہوئے ہیں۔",
+        "englishTranslation": "The cup of India is overflowing with the wine of truth; all the philosophers of the Western region are devotees of India.",
+        "difficultWords": [
+          {
+            "term": "لبریز",
+            "meaningUrdu": "بھرا ہوا"
+          },
+          {
+            "term": "شرابِ حقیقت",
+            "meaningUrdu": "سچائی کا عرفان"
+          },
+          {
+            "term": "خطّۂ مغرب",
+            "meaningUrdu": "مغربی علاقہ"
+          },
+          {
+            "term": "رامِ ہند",
+            "meaningUrdu": "ہندوستان کے گرویدہ"
+          }
+        ]
+      },
+      {
+        "verseIndex": 1,
+        "explanationUrdu": "یہاں ہندوستان کے لوگوں کی بلند خیالی اور فکری صلاحیتوں کا ذکر ہے۔ شاعر کے نزدیک ان کی سوچ کی بلندی آسمان سے بھی زیادہ ہے۔",
+        "englishTranslation": "This is the effect of the sky-reaching thought of the Indians; in loftiness, the roof of India is higher than the sky itself.",
+        "difficultWords": [
+          {
+            "term": "فکرِ فلک رس",
+            "meaningUrdu": "آسمان تک پہنچنے والی سوچ"
+          },
+          {
+            "term": "رفعت",
+            "meaningUrdu": "بلندی"
+          },
+          {
+            "term": "بامِ ہند",
+            "meaningUrdu": "ہندوستان کی چھت یا بلندی"
+          }
+        ]
+      },
+      {
+        "verseIndex": 2,
+        "explanationUrdu": "شاعر اس بات کی طرف اشارہ کر رہے ہیں کہ ہندوستان کی سرزمین پر ایسی عظیم شخصیات پیدا ہوئیں جو فرشتوں جیسی پاکیزہ سیرت رکھتی تھیں۔",
+        "englishTranslation": "In this country, there have been thousands of angel-natured people, by whose breath the name of India is famous in the world.",
+        "difficultWords": [
+          {
+            "term": "مَلَک سرشت",
+            "meaningUrdu": "فرشتوں جیسی فطرت رکھنے والے"
+          },
+          {
+            "term": "دَم",
+            "meaningUrdu": "سانس یا وجود"
+          }
+        ]
+      },
+      {
+        "verseIndex": 3,
+        "explanationUrdu": "اس شعر میں رام چندر جی کی شخصیت کو ہندوستان کے لیے باعثِ فخر قرار دیا گیا ہے اور انہیں ایک رہنما کے طور پر پیش کیا گیا ہے۔",
+        "englishTranslation": "India takes pride in the existence of Ram; those with insight consider him the leader of India.",
+        "difficultWords": [
+          {
+            "term": "وجود",
+            "meaningUrdu": "ہستی"
+          },
+          {
+            "term": "اہلِ نظر",
+            "meaningUrdu": "بصیرت رکھنے والے لوگ"
+          },
+          {
+            "term": "امامِ ہند",
+            "meaningUrdu": "ہندوستان کا پیشوا"
+          }
+        ]
+      },
+      {
+        "verseIndex": 4,
+        "explanationUrdu": "شاعر یہاں ہندوستان کی تہذیبی اور روحانی روشنی کی بات کر رہے ہیں جو صبح کی روشنی سے بھی زیادہ تابناک ہے۔",
+        "englishTranslation": "This is the miracle of that lamp of guidance; the evening of India is brighter than the dawn in the world.",
+        "difficultWords": [
+          {
+            "term": "اعجاز",
+            "meaningUrdu": "معجزہ"
+          },
+          {
+            "term": "چراغِ ہدایت",
+            "meaningUrdu": "راہ دکھانے والا چراغ"
+          },
+          {
+            "term": "روشن تر",
+            "meaningUrdu": "زیادہ روشن"
+          },
+          {
+            "term": "سحَر",
+            "meaningUrdu": "صبح"
+          }
+        ]
+      },
+      {
+        "verseIndex": 5,
+        "explanationUrdu": "یہاں رام چندر جی کی بہادری، پاکیزگی اور محبت کے جذبے کو خراجِ تحسین پیش کیا گیا ہے۔",
+        "englishTranslation": "He was a master of the sword, he was unique in bravery; he was unique in purity and in the passion of love.",
+        "difficultWords": [
+          {
+            "term": "تلوار کا دھنی",
+            "meaningUrdu": "بہادر یا تلوار چلانے میں ماہر"
+          },
+          {
+            "term": "شجاعت",
+            "meaningUrdu": "بہادری"
+          },
+          {
+            "term": "فرد",
+            "meaningUrdu": "منفرد یا اکیلا"
+          },
+          {
+            "term": "پاکیزگی",
+            "meaningUrdu": "طہارت"
+          }
+        ]
+      }
+    ],
+    "reflectionQuestion": "How does Iqbal reconcile the historical figure of Ram with his broader philosophical view of India's spiritual heritage?",
+    "takeaway": "The poem serves as a respectful tribute to the cultural and spiritual icons of India, emphasizing their role in shaping the nation's identity and moral stature.",
+    "themes": [
+      "Cultural Heritage",
+      "Spiritual Leadership",
+      "National Pride",
+      "Historical Figures"
+    ],
+    "historicalContext": {
+      "period": "1908ء سے",
+      "place": "Unknown",
+      "summaryUrdu": "یہ نظم بانگِ درا کے تیسرے حصے میں شامل ہے جو ۱۹۰۸ء کے بعد کے کلام پر مشتمل ہے۔",
+      "summaryEnglish": "This poem is part of the third section of Bang-e-Dara, which contains works written from 1908 onwards.",
+      "confidence": "likely",
+      "sourceNote": "Context derived from the collection title provided in the metadata."
+    },
+    "editorialWarnings": [
+      "The interpretation of 'Ram' as a philosophical symbol requires careful reading of Iqbal's broader works to avoid over-simplification.",
+      "The term 'Ram-e-Hind' in the first verse is a play on words that may carry multiple layers of meaning beyond simple devotion.",
+      "The historical context is based on the collection publication period and does not specify the exact date of composition for this specific poem."
+    ]
+  }
+}

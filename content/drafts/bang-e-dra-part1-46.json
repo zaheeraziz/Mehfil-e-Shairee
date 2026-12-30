@@ -1,0 +1,331 @@
+{
+  "schemaVersion": 1,
+  "id": "bang-e-dra-part1-46",
+  "status": "draft",
+  "generatedAt": "2026-12-30T05:05:18.311Z",
+  "generator": {
+    "provider": "google-gemini-ai-studio",
+    "model": "gemini-3.1-flash-lite"
+  },
+  "usage": {
+    "source": "generateContent.usageMetadata",
+    "inputTokens": 1006,
+    "cachedInputTokens": 0,
+    "outputTokens": 2077,
+    "thinkingTokens": 0,
+    "totalTokens": 3083
+  },
+  "cost": {
+    "currency": "USD",
+    "tier": "paid-standard",
+    "inputUsd": 0.0002515,
+    "uncachedInputUsd": 0.0002515,
+    "cachedInputUsd": 0,
+    "outputUsd": 0.0031154999999999998,
+    "totalUsd": 0.0033669999999999998,
+    "rates": {
+      "inputPerMillionTokens": 0.25,
+      "cachedInputPerMillionTokens": 0.025,
+      "outputPerMillionTokens": 1.5,
+      "outputIncludesThinking": true
+    },
+    "pricingCheckedOn": "2026-06-25",
+    "pricingSourceUrl": "https://ai.google.dev/gemini-api/docs/pricing"
+  },
+  "source": {
+    "id": "bang-e-dra-part1-46",
+    "title": "ایک پرندہ اور جگنو",
+    "sourceUrl": "https://www.allamaiqbal.com/poetry.php?bookbup=22&conType=ur&lang=4&lang_code=ur&orderno=46",
+    "legacySourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bang/text/part01/46.htm",
+    "sequence": 46,
+    "section": {
+      "key": "part1",
+      "kind": "poem",
+      "collection": "بانگِ درا · حصہ اول (۱۹۰۵ء تک)"
+    },
+    "collection": "بانگِ درا · حصہ اول (۱۹۰۵ء تک)",
+    "sourceChecked": true,
+    "importStatus": "reviewed_against_iqbal_academy_html",
+    "reviewNotes": [
+      "Promoted from full-book Academy import for batch generation.",
+      "Generated explanation, translation, context, and word meanings still require editorial review before public use."
+    ],
+    "lineCount": 24,
+    "comparedLineCount": 24,
+    "verses": [
+      {
+        "lines": [
+          "سرِ شام ایک مرغِ نغمہ پیرا",
+          "کسی ٹہنی پہ بیٹھا گا رہا تھا"
+        ]
+      },
+      {
+        "lines": [
+          "چمکتی چیز اک دیکھی زمیں پر",
+          "اُڑا طائر اُسے جُگنو سمجھ کر"
+        ]
+      },
+      {
+        "lines": [
+          "کہا جُگنو نے او مرغِ نواریز!",
+          "نہ کر بے کس پہ منقارِ ہوس تیز"
+        ]
+      },
+      {
+        "lines": [
+          "تجھے جس نے چہک، گُل کو مہک دی",
+          "اُسی اللہ نے مجھ کو چمک دی"
+        ]
+      },
+      {
+        "lines": [
+          "لباسِ نور میں مستور ہوں میں",
+          "پتنگوں کے جہاں کا طُور ہوں میں"
+        ]
+      },
+      {
+        "lines": [
+          "چہک تیری بہشتِ گوش اگر ہے",
+          "چمک میری بھی فردوسِ نظر ہے"
+        ]
+      },
+      {
+        "lines": [
+          "پروں کو میرے قُدرت نے ضیا دی",
+          "تجھے اُس نے صدائے دل رُبا دی"
+        ]
+      },
+      {
+        "lines": [
+          "تری منقار کو گانا سکھایا",
+          "مجھے گُلزار کی مشعل بنایا"
+        ]
+      },
+      {
+        "lines": [
+          "چمک بخشی مجھے، آواز تجھ کو",
+          "دیا ہے سوز مجھ کو، ساز تجھ کو"
+        ]
+      },
+      {
+        "lines": [
+          "مخالف ساز کا ہوتا نہیں سوز",
+          "جہاں میں ساز کا ہے ہم نشیں سوز"
+        ]
+      },
+      {
+        "lines": [
+          "قیامِ بزمِ ہستی ہے انھی سے",
+          "ظہورِ اوج و پستی ہے انھی سے"
+        ]
+      },
+      {
+        "lines": [
+          "ہم آہنگی سے ہے محفل جہاں کی",
+          "اسی سے ہے بہار اس بوستاں کی"
+        ]
+      }
+    ],
+    "verification": {
+      "source": "Iqbal Academy Pakistan Unicode HTML",
+      "checkedOn": "2026-12-30",
+      "note": "Promoted from the full-book Academy import for batch generation."
+    }
+  },
+  "annotations": {
+    "verseAnnotations": [
+      {
+        "verseIndex": 0,
+        "explanationUrdu": "شام کے وقت ایک پرندہ کسی شاخ پر بیٹھ کر گیت گا رہا تھا۔ یہ منظر ایک پرسکون ماحول کی عکاسی کرتا ہے۔",
+        "englishTranslation": "At the edge of evening, a song-singing bird was sitting on a branch and singing.",
+        "difficultWords": [
+          {
+            "term": "سرِ شام",
+            "meaningUrdu": "شام کے وقت"
+          },
+          {
+            "term": "مرغِ نغمہ پیرا",
+            "meaningUrdu": "گانے والا پرندہ"
+          }
+        ]
+      },
+      {
+        "verseIndex": 1,
+        "explanationUrdu": "پرندے نے زمین پر ایک چمکتی ہوئی چیز دیکھی اور اسے جگنو سمجھ کر اس کی طرف اڑا۔",
+        "englishTranslation": "Seeing a shining thing on the ground, the bird flew, taking it for a firefly.",
+        "difficultWords": [
+          {
+            "term": "طائر",
+            "meaningUrdu": "پرندہ"
+          }
+        ]
+      },
+      {
+        "verseIndex": 2,
+        "explanationUrdu": "جگنو نے پرندے سے کہا کہ اے گانے والے پرندے! مجھ جیسے بے بس پر اپنی چونچ سے حملہ نہ کر۔",
+        "englishTranslation": "The firefly said, 'O song-singing bird! Do not sharpen your beak of desire on the helpless.'",
+        "difficultWords": [
+          {
+            "term": "مرغِ نواریز",
+            "meaningUrdu": "گانے والا پرندہ"
+          },
+          {
+            "term": "منقارِ ہوس",
+            "meaningUrdu": "خواہش کی چونچ"
+          }
+        ]
+      },
+      {
+        "verseIndex": 3,
+        "explanationUrdu": "جگنو کہتا ہے کہ جس خدا نے تمہیں چہکنے کی صلاحیت دی، اسی نے مجھے چمکنے کی خوبی عطا کی ہے۔",
+        "englishTranslation": "He who gave you the chirp and the flower the fragrance, that same God gave me the shine.",
+        "difficultWords": [
+          {
+            "term": "چہک",
+            "meaningUrdu": "پرندے کی آواز"
+          }
+        ]
+      },
+      {
+        "verseIndex": 4,
+        "explanationUrdu": "جگنو اپنی روشنی کو نور کا لباس قرار دیتا ہے اور خود کو پتنگوں کی دنیا کے لیے ایک روشن مقام سمجھتا ہے۔",
+        "englishTranslation": "I am hidden in a garment of light; I am the Tur (Mount Sinai) of the world of moths.",
+        "difficultWords": [
+          {
+            "term": "مستور",
+            "meaningUrdu": "چھپا ہوا"
+          },
+          {
+            "term": "طُور",
+            "meaningUrdu": "وہ پہاڑ جہاں حضرت موسیٰ علیہ السلام پر تجلی ہوئی"
+          }
+        ]
+      },
+      {
+        "verseIndex": 5,
+        "explanationUrdu": "جگنو موازنہ کرتا ہے کہ اگر تمہاری آواز کانوں کے لیے جنت ہے تو میری چمک آنکھوں کے لیے ایک خوبصورت نظارہ ہے۔",
+        "englishTranslation": "If your chirping is a paradise for the ear, then my shine is also a paradise for the sight.",
+        "difficultWords": [
+          {
+            "term": "بہشتِ گوش",
+            "meaningUrdu": "کانوں کی جنت"
+          },
+          {
+            "term": "فردوسِ نظر",
+            "meaningUrdu": "آنکھوں کی جنت"
+          }
+        ]
+      },
+      {
+        "verseIndex": 6,
+        "explanationUrdu": "جگنو کہتا ہے کہ قدرت نے میرے پروں کو روشنی دی اور تمہیں دل کو لبھانے والی آواز عطا کی۔",
+        "englishTranslation": "Nature gave radiance to my wings; to you, it gave a heart-attracting voice.",
+        "difficultWords": [
+          {
+            "term": "ضیا",
+            "meaningUrdu": "روشنی"
+          },
+          {
+            "term": "صدائے دل رُبا",
+            "meaningUrdu": "دل کو لبھانے والی آواز"
+          }
+        ]
+      },
+      {
+        "verseIndex": 7,
+        "explanationUrdu": "جگنو بتاتا ہے کہ خدا نے تمہیں گانا سکھایا اور مجھے باغ کے لیے ایک چھوٹی مشعل بنایا۔",
+        "englishTranslation": "It taught your beak to sing; it made me a torch for the garden.",
+        "difficultWords": [
+          {
+            "term": "منقار",
+            "meaningUrdu": "چونچ"
+          },
+          {
+            "term": "مشعل",
+            "meaningUrdu": "روشن کرنے والی چیز"
+          }
+        ]
+      },
+      {
+        "verseIndex": 8,
+        "explanationUrdu": "جگنو کہتا ہے کہ مجھے چمک ملی اور تمہیں آواز، مجھے سوز (درد/جذبہ) ملا اور تمہیں ساز (آلہ موسیقی/آواز) ملا۔",
+        "englishTranslation": "It granted me shine, and you voice; it gave me the passion, and you the instrument.",
+        "difficultWords": [
+          {
+            "term": "سوز",
+            "meaningUrdu": "جلن یا جذباتی کیفیت"
+          },
+          {
+            "term": "ساز",
+            "meaningUrdu": "آلہ موسیقی"
+          }
+        ]
+      },
+      {
+        "verseIndex": 9,
+        "explanationUrdu": "جگنو کہتا ہے کہ ساز اور سوز کا آپس میں گہرا تعلق ہے، یہ دونوں ایک دوسرے کے بغیر نامکمل ہیں۔",
+        "englishTranslation": "The instrument is not without passion; in the world, passion is the companion of the instrument.",
+        "difficultWords": [
+          {
+            "term": "مخالف",
+            "meaningUrdu": "الٹ"
+          },
+          {
+            "term": "ہم نشیں",
+            "meaningUrdu": "ساتھی"
+          }
+        ]
+      },
+      {
+        "verseIndex": 10,
+        "explanationUrdu": "کائنات کی محفل کا قیام اور بلندی و پستی کا ظہور انہی باہمی تضادات اور ہم آہنگی سے قائم ہے۔",
+        "englishTranslation": "The existence of the assembly of life is through these; the manifestation of height and depth is through these.",
+        "difficultWords": [
+          {
+            "term": "قیامِ بزمِ ہستی",
+            "meaningUrdu": "زندگی کی محفل کا ٹھہراؤ"
+          },
+          {
+            "term": "ظہورِ اوج و پستی",
+            "meaningUrdu": "بلندی اور پستی کا ظاہر ہونا"
+          }
+        ]
+      },
+      {
+        "verseIndex": 11,
+        "explanationUrdu": "دنیا کی محفل اور اس باغ کی بہار کا دارومدار ان چیزوں کے درمیان موجود ہم آہنگی پر ہے۔",
+        "englishTranslation": "The assembly of the world is through harmony; the spring of this garden is also through this.",
+        "difficultWords": [
+          {
+            "term": "ہم آہنگی",
+            "meaningUrdu": "میل ملاپ"
+          },
+          {
+            "term": "بوستاں",
+            "meaningUrdu": "باغ"
+          }
+        ]
+      }
+    ],
+    "reflectionQuestion": "How does the dialogue between the bird and the firefly illustrate the concept of diversity in nature?",
+    "takeaway": "Every creature, regardless of its size or nature, possesses unique qualities granted by the Creator, and harmony arises from the coexistence of these diverse gifts.",
+    "themes": [
+      "Nature",
+      "Divine Wisdom",
+      "Harmony",
+      "Diversity"
+    ],
+    "historicalContext": {
+      "period": "1905ء تک",
+      "place": "Unknown",
+      "summaryUrdu": "یہ نظم بانگِ درا کے پہلے حصے میں شامل ہے جو ۱۹۰۵ء تک کی تخلیقات پر مشتمل ہے۔",
+      "summaryEnglish": "This poem is included in the first part of Bang-e-Dara, which contains works written up to 1905.",
+      "confidence": "likely",
+      "sourceNote": "Context derived from the collection title and metadata provided."
+    },
+    "editorialWarnings": [
+      "The interpretation of 'Tur' as a symbol for the firefly's spiritual or intellectual status is a common literary reading but remains an interpretation.",
+      "The philosophical conclusion regarding 'harmony' and 'bzm-e-hasti' reflects Iqbal's broader worldview and may be seen as an overlay on the simple fable."
+    ]
+  }
+}

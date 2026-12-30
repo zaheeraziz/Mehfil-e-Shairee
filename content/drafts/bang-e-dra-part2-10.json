@@ -1,0 +1,371 @@
+{
+  "schemaVersion": 1,
+  "id": "bang-e-dra-part2-10",
+  "status": "draft",
+  "generatedAt": "2026-12-30T06:14:07.172Z",
+  "generator": {
+    "provider": "google-gemini-ai-studio",
+    "model": "gemini-3.1-flash-lite"
+  },
+  "usage": {
+    "source": "summed generateContent.usageMetadata",
+    "inputTokens": 2094,
+    "cachedInputTokens": 0,
+    "outputTokens": 4138,
+    "thinkingTokens": 0,
+    "totalTokens": 6232
+  },
+  "cost": {
+    "currency": "USD",
+    "tier": "paid-standard",
+    "inputUsd": 0.0005235,
+    "uncachedInputUsd": 0.0005235,
+    "cachedInputUsd": 0,
+    "outputUsd": 0.006207000000000001,
+    "totalUsd": 0.0067305,
+    "rates": {
+      "inputPerMillionTokens": 0.25,
+      "cachedInputPerMillionTokens": 0.025,
+      "outputPerMillionTokens": 1.5,
+      "outputIncludesThinking": true
+    },
+    "pricingCheckedOn": "2026-06-25",
+    "pricingSourceUrl": "https://ai.google.dev/gemini-api/docs/pricing"
+  },
+  "source": {
+    "id": "bang-e-dra-part2-10",
+    "title": "چاند اور تارے",
+    "sourceUrl": "https://www.allamaiqbal.com/poetry.php?bookbup=22&conType=ur&lang=4&lang_code=ur&orderno=72",
+    "legacySourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bang/text/part02/10.htm",
+    "sequence": 72,
+    "section": {
+      "key": "part2",
+      "kind": "poem",
+      "collection": "بانگِ درا · حصہ دوم (۱۹۰۵ء سے ۱۹۰۸ء تک)"
+    },
+    "collection": "بانگِ درا · حصہ دوم (۱۹۰۵ء سے ۱۹۰۸ء تک)",
+    "sourceChecked": true,
+    "importStatus": "reviewed_against_iqbal_academy_html",
+    "reviewNotes": [
+      "Promoted from full-book Academy import for batch generation.",
+      "Generated explanation, translation, context, and word meanings still require editorial review before public use."
+    ],
+    "lineCount": 24,
+    "comparedLineCount": 24,
+    "verses": [
+      {
+        "lines": [
+          "ڈرتے ڈرتے دمِ سحر سے",
+          "تارے کہنے لگے قمر سے"
+        ],
+        "stanza": 1
+      },
+      {
+        "lines": [
+          "نظّارے رہے وہی فلک پر",
+          "ہم تھک بھی گئے چمک چمک کر"
+        ],
+        "stanza": 1
+      },
+      {
+        "lines": [
+          "کام اپنا ہے صبح و شام چلنا",
+          "چلنا، چلنا، مدام چلنا"
+        ],
+        "stanza": 1
+      },
+      {
+        "lines": [
+          "بے تاب ہے اس جہاں کی ہر شے",
+          "کہتے ہیں جسے سکُوں، نہیں ہے"
+        ],
+        "stanza": 1
+      },
+      {
+        "lines": [
+          "رہتے ہیں ستم کشِ سفر سب",
+          "تارے، انساں، شجر، حجر سب"
+        ],
+        "stanza": 1
+      },
+      {
+        "lines": [
+          "ہوگا کبھی ختم یہ سفر کیا",
+          "منزل کبھی آئے گی نظر کیا"
+        ],
+        "stanza": 1
+      },
+      {
+        "lines": [
+          "کہنے لگا چاند، ہم نشینو",
+          "اے مزرعِ شب کے خوشہ چینو!"
+        ],
+        "stanza": 2
+      },
+      {
+        "lines": [
+          "جُنبش سے ہے زندگی جہاں کی",
+          "یہ رسم قدیم ہے یہاں کی"
+        ],
+        "stanza": 2
+      },
+      {
+        "lines": [
+          "ہے دوڑتا اشہبِ زمانہ",
+          "کھا کھا کے طلب کا تازیانہ"
+        ],
+        "stanza": 2
+      },
+      {
+        "lines": [
+          "اس رہ میں مقام بے محل ہے",
+          "پوشیدہ قرار میں اجل ہے"
+        ],
+        "stanza": 2
+      },
+      {
+        "lines": [
+          "چلنے والے نِکل گئے ہیں",
+          "جو ٹھہرے ذرا، کُچل گئے ہیں"
+        ],
+        "stanza": 2
+      },
+      {
+        "lines": [
+          "انجام ہے اس خرام کا حُسن",
+          "آغاز ہے عشق، انتہا حُسن"
+        ],
+        "stanza": 2
+      }
+    ],
+    "verification": {
+      "source": "Iqbal Academy Pakistan Unicode HTML",
+      "checkedOn": "2026-12-30",
+      "note": "Promoted from the full-book Academy import for batch generation."
+    }
+  },
+  "annotations": {
+    "verseAnnotations": [
+      {
+        "verseIndex": 0,
+        "explanationUrdu": "تارے صبح کے وقت چاند سے مخاطب ہو کر اپنی تھکن کا اظہار کر رہے ہیں۔ ایسا لگتا ہے کہ وہ اپنی مسلسل حرکت سے بیزار ہو چکے ہیں۔",
+        "englishTranslation": "Fearfully, at the break of dawn, the stars began to say to the moon:",
+        "difficultWords": [
+          {
+            "term": "دمِ سحر",
+            "meaningUrdu": "صبح کا وقت"
+          },
+          {
+            "term": "قمر",
+            "meaningUrdu": "چاند"
+          }
+        ]
+      },
+      {
+        "verseIndex": 1,
+        "explanationUrdu": "تارے شکایت کر رہے ہیں کہ آسمان کے مناظر تو وہی ہیں لیکن وہ مسلسل چمکنے کی وجہ سے تھک گئے ہیں۔",
+        "englishTranslation": "The sights on the firmament remain the same, while we have grown weary from shining and shining.",
+        "difficultWords": [
+          {
+            "term": "نظّارے",
+            "meaningUrdu": "مناظر"
+          },
+          {
+            "term": "فلک",
+            "meaningUrdu": "آسمان"
+          }
+        ]
+      },
+      {
+        "verseIndex": 2,
+        "explanationUrdu": "تارے اپنی مجبوری بیان کر رہے ہیں کہ ان کا کام ہی ہر وقت چلتے رہنا ہے۔",
+        "englishTranslation": "Our work is to move morning and evening; to move, to move, to move forever.",
+        "difficultWords": [
+          {
+            "term": "مدام",
+            "meaningUrdu": "ہمیشہ"
+          }
+        ]
+      },
+      {
+        "verseIndex": 3,
+        "explanationUrdu": "یہاں اس خیال کا اظہار ہے کہ دنیا کی ہر چیز بے چینی میں مبتلا ہے اور سکون نام کی کوئی چیز نہیں ہے۔",
+        "englishTranslation": "Every thing in this world is restless; that which is called peace, does not exist.",
+        "difficultWords": [
+          {
+            "term": "بے تاب",
+            "meaningUrdu": "بے چین"
+          },
+          {
+            "term": "سکُوں",
+            "meaningUrdu": "آرام"
+          }
+        ]
+      },
+      {
+        "verseIndex": 4,
+        "explanationUrdu": "شاعر کہتا ہے کہ کائنات کی ہر چھوٹی بڑی چیز سفر کی تکلیف اٹھانے پر مجبور ہے۔",
+        "englishTranslation": "All are sufferers of the journey; stars, humans, trees, and stones alike.",
+        "difficultWords": [
+          {
+            "term": "ستم کشِ سفر",
+            "meaningUrdu": "سفر کی تکلیف اٹھانے والے"
+          },
+          {
+            "term": "شجر",
+            "meaningUrdu": "درخت"
+          },
+          {
+            "term": "حجر",
+            "meaningUrdu": "پتھر"
+          }
+        ]
+      },
+      {
+        "verseIndex": 5,
+        "explanationUrdu": "تارے سوال کر رہے ہیں کہ کیا یہ سفر کبھی ختم ہوگا یا کبھی کوئی منزل ملے گی۔",
+        "englishTranslation": "Will this journey ever end? Will a destination ever come into view?",
+        "difficultWords": [
+          {
+            "term": "منزل",
+            "meaningUrdu": "ٹھکانہ"
+          }
+        ]
+      },
+      {
+        "verseIndex": 6,
+        "explanationUrdu": "چاند ستاروں کو مخاطب کر کے انہیں سمجھانے کی کوشش کر رہا ہے۔",
+        "englishTranslation": "The moon began to say, O companions, O harvesters of the night's field!",
+        "difficultWords": [
+          {
+            "term": "ہم نشینو",
+            "meaningUrdu": "ساتھیو"
+          },
+          {
+            "term": "مزرعِ شب",
+            "meaningUrdu": "رات کا کھیت"
+          },
+          {
+            "term": "خوشہ چینو",
+            "meaningUrdu": "خوشہ چننے والے"
+          }
+        ]
+      },
+      {
+        "verseIndex": 7,
+        "explanationUrdu": "چاند کہتا ہے کہ حرکت ہی زندگی کی علامت ہے اور یہ کائنات کا پرانا اصول ہے۔",
+        "englishTranslation": "Life of the world is through movement; this is an ancient custom here.",
+        "difficultWords": [
+          {
+            "term": "جُنبش",
+            "meaningUrdu": "حرکت"
+          },
+          {
+            "term": "رسم قدیم",
+            "meaningUrdu": "پرانی روایت"
+          }
+        ]
+      },
+      {
+        "verseIndex": 8,
+        "explanationUrdu": "زمانہ ایک گھوڑے کی طرح ہے جو مسلسل طلب کے کوڑے سے دوڑ رہا ہے۔",
+        "englishTranslation": "The steed of time is running, having eaten the whip of desire.",
+        "difficultWords": [
+          {
+            "term": "اشہبِ زمانہ",
+            "meaningUrdu": "زمانے کا گھوڑا"
+          },
+          {
+            "term": "طلب",
+            "meaningUrdu": "خواہش"
+          },
+          {
+            "term": "تازیانہ",
+            "meaningUrdu": "کوڑا"
+          }
+        ]
+      },
+      {
+        "verseIndex": 9,
+        "explanationUrdu": "چاند سمجھاتا ہے کہ اس راستے میں رکنا مناسب نہیں کیونکہ ٹھہر جانے میں موت ہے۔",
+        "englishTranslation": "In this path, staying is out of place; death is hidden in stillness.",
+        "difficultWords": [
+          {
+            "term": "مقام",
+            "meaningUrdu": "ٹھہرنا"
+          },
+          {
+            "term": "بے محل",
+            "meaningUrdu": "غیر مناسب"
+          },
+          {
+            "term": "قرار",
+            "meaningUrdu": "ٹھہراؤ"
+          },
+          {
+            "term": "اجل",
+            "meaningUrdu": "موت"
+          }
+        ]
+      },
+      {
+        "verseIndex": 10,
+        "explanationUrdu": "جو لوگ مسلسل چلتے رہتے ہیں وہ کامیاب ہو جاتے ہیں اور جو رک جاتے ہیں وہ پیچھے رہ جاتے ہیں۔",
+        "englishTranslation": "Those who kept moving have gone ahead; those who stopped for a while were crushed.",
+        "difficultWords": [
+          {
+            "term": "نِکل گئے ہیں",
+            "meaningUrdu": "آگے بڑھ گئے ہیں"
+          },
+          {
+            "term": "کُچل گئے ہیں",
+            "meaningUrdu": "پامال ہو گئے ہیں"
+          }
+        ]
+      },
+      {
+        "verseIndex": 11,
+        "explanationUrdu": "اس سفر کا انجام حسن ہے، جس کی شروعات عشق سے ہوتی ہے اور انتہا حسن پر ہوتی ہے۔",
+        "englishTranslation": "The end of this movement is beauty; the beginning is love, the conclusion is beauty.",
+        "difficultWords": [
+          {
+            "term": "انجام",
+            "meaningUrdu": "نتیجہ"
+          },
+          {
+            "term": "خرام",
+            "meaningUrdu": "چلنا"
+          },
+          {
+            "term": "آغاز",
+            "meaningUrdu": "شروعات"
+          },
+          {
+            "term": "انتہا",
+            "meaningUrdu": "آخری حد"
+          }
+        ]
+      }
+    ],
+    "reflectionQuestion": "How does the moon's perspective on movement challenge the stars' desire for rest?",
+    "takeaway": "The poem suggests that movement and struggle are essential components of life, and that stagnation is equivalent to decline or death.",
+    "themes": [
+      "Movement",
+      "Life and Death",
+      "Cosmic Order",
+      "Desire"
+    ],
+    "historicalContext": {
+      "period": "1905-1908",
+      "place": "Unknown",
+      "summaryUrdu": "یہ نظم بانگِ درا کے دوسرے حصے میں شامل ہے جو ۱۹۰۵ء سے ۱۹۰۸ء کے دوران لکھی گئی تھی۔",
+      "summaryEnglish": "This poem is included in the second part of Bang-e-Dara, which covers the period from 1905 to 1908.",
+      "confidence": "likely",
+      "sourceNote": "Context is derived from the collection metadata provided in the source."
+    },
+    "editorialWarnings": [
+      "The interpretation of 'movement' as a philosophical necessity is a common reading but remains an interpretation.",
+      "The poem does not explicitly state the geographical location of composition."
+    ]
+  }
+}

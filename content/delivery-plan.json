@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-08-26T13:46:16.044Z",
+  "generatedAt": "2026-12-30T06:16:31.949Z",
   "source": "content/approved-readings.json",
-  "totalReadings": 179,
+  "totalReadings": 379,
   "readings": [
     {
       "sequence": 1,
@@ -1613,6 +1613,1806 @@
       "transliteration": "",
       "collection": "بالِ جبریل · قطعہ",
       "sourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part08/01.htm",
+      "status": "planned"
+    },
+    {
+      "sequence": 180,
+      "id": "bang-e-dra-part1-01",
+      "title": "ہمالہ",
+      "transliteration": "",
+      "collection": "بانگِ درا · حصہ اول (۱۹۰۵ء تک)",
+      "sourceUrl": "https://www.allamaiqbal.com/poetry.php?bookbup=22&conType=ur&lang=4&lang_code=ur&orderno=1",
+      "status": "planned"
+    },
+    {
+      "sequence": 181,
+      "id": "bang-e-dra-part1-02",
+      "title": "گُلِ رنگیں",
+      "transliteration": "",
+      "collection": "بانگِ درا · حصہ اول (۱۹۰۵ء تک)",
+      "sourceUrl": "https://www.allamaiqbal.com/poetry.php?bookbup=22&conType=ur&lang=4&lang_code=ur&orderno=2",
+      "status": "planned"
+    },
+    {
+      "sequence": 182,
+      "id": "bang-e-dra-part1-03",
+      "title": "عہدِ طفلی",
+      "transliteration": "",
+      "collection": "بانگِ درا · حصہ اول (۱۹۰۵ء تک)",
+      "sourceUrl": "https://www.allamaiqbal.com/poetry.php?bookbup=22&conType=ur&lang=4&lang_code=ur&orderno=3",
+      "status": "planned"
+    },
+    {
+      "sequence": 183,
+      "id": "bang-e-dra-part1-04",
+      "title": "مرزا غالِبؔ",
+      "transliteration": "",
+      "collection": "بانگِ درا · حصہ اول (۱۹۰۵ء تک)",
+      "sourceUrl": "https://www.allamaiqbal.com/poetry.php?bookbup=22&conType=ur&lang=4&lang_code=ur&orderno=4",
+      "status": "planned"
+    },
+    {
+      "sequence": 184,
+      "id": "bang-e-dra-part1-05",
+      "title": "ابرِ کوہسار",
+      "transliteration": "",
+      "collection": "بانگِ درا · حصہ اول (۱۹۰۵ء تک)",
+      "sourceUrl": "https://www.allamaiqbal.com/poetry.php?bookbup=22&conType=ur&lang=4&lang_code=ur&orderno=5",
+      "status": "planned"
+    },
+    {
+      "sequence": 185,
+      "id": "bang-e-dra-part1-06",
+      "title": "ایک مکڑا اور مکھّی",
+      "transliteration": "",
+      "collection": "بانگِ درا · حصہ اول (۱۹۰۵ء تک)",
+      "sourceUrl": "https://www.allamaiqbal.com/poetry.php?bookbup=22&conType=ur&lang=4&lang_code=ur&orderno=6",
+      "status": "planned"
+    },
+    {
+      "sequence": 186,
+      "id": "bang-e-dra-part1-07",
+      "title": "ایک پہاڑ اور گلہری",
+      "transliteration": "",
+      "collection": "بانگِ درا · حصہ اول (۱۹۰۵ء تک)",
+      "sourceUrl": "https://www.allamaiqbal.com/poetry.php?bookbup=22&conType=ur&lang=4&lang_code=ur&orderno=7",
+      "status": "planned"
+    },
+    {
+      "sequence": 187,
+      "id": "bang-e-dra-part1-08",
+      "title": "ایک گائے اور بکری",
+      "transliteration": "",
+      "collection": "بانگِ درا · حصہ اول (۱۹۰۵ء تک)",
+      "sourceUrl": "https://www.allamaiqbal.com/poetry.php?bookbup=22&conType=ur&lang=4&lang_code=ur&orderno=8",
+      "status": "planned"
+    },
+    {
+      "sequence": 188,
+      "id": "bang-e-dra-part1-09",
+      "title": "بچے کی دُعا",
+      "transliteration": "",
+      "collection": "بانگِ درا · حصہ اول (۱۹۰۵ء تک)",
+      "sourceUrl": "https://www.allamaiqbal.com/poetry.php?bookbup=22&conType=ur&lang=4&lang_code=ur&orderno=9",
+      "status": "planned"
+    },
+    {
+      "sequence": 189,
+      "id": "bang-e-dra-part1-10",
+      "title": "ہمدردی",
+      "transliteration": "",
+      "collection": "بانگِ درا · حصہ اول (۱۹۰۵ء تک)",
+      "sourceUrl": "https://www.allamaiqbal.com/poetry.php?bookbup=22&conType=ur&lang=4&lang_code=ur&orderno=10",
+      "status": "planned"
+    },
+    {
+      "sequence": 190,
+      "id": "bang-e-dra-part1-11",
+      "title": "ماں کا خواب",
+      "transliteration": "",
+      "collection": "بانگِ درا · حصہ اول (۱۹۰۵ء تک)",
+      "sourceUrl": "https://www.allamaiqbal.com/poetry.php?bookbup=22&conType=ur&lang=4&lang_code=ur&orderno=11",
+      "status": "planned"
+    },
+    {
+      "sequence": 191,
+      "id": "bang-e-dra-part1-12",
+      "title": "پرندے کی فریاد",
+      "transliteration": "",
+      "collection": "بانگِ درا · حصہ اول (۱۹۰۵ء تک)",
+      "sourceUrl": "https://www.allamaiqbal.com/poetry.php?bookbup=22&conType=ur&lang=4&lang_code=ur&orderno=12",
+      "status": "planned"
+    },
+    {
+      "sequence": 192,
+      "id": "bang-e-dra-part1-13",
+      "title": "خُفتگانِ خاک سے استفسار",
+      "transliteration": "",
+      "collection": "بانگِ درا · حصہ اول (۱۹۰۵ء تک)",
+      "sourceUrl": "https://www.allamaiqbal.com/poetry.php?bookbup=22&conType=ur&lang=4&lang_code=ur&orderno=13",
+      "status": "planned"
+    },
+    {
+      "sequence": 193,
+      "id": "bang-e-dra-part1-14",
+      "title": "شمع و پروانہ",
+      "transliteration": "",
+      "collection": "بانگِ درا · حصہ اول (۱۹۰۵ء تک)",
+      "sourceUrl": "https://www.allamaiqbal.com/poetry.php?bookbup=22&conType=ur&lang=4&lang_code=ur&orderno=14",
+      "status": "planned"
+    },
+    {
+      "sequence": 194,
+      "id": "bang-e-dra-part1-15",
+      "title": "عقل و دِل",
+      "transliteration": "",
+      "collection": "بانگِ درا · حصہ اول (۱۹۰۵ء تک)",
+      "sourceUrl": "https://www.allamaiqbal.com/poetry.php?bookbup=22&conType=ur&lang=4&lang_code=ur&orderno=15",
+      "status": "planned"
+    },
+    {
+      "sequence": 195,
+      "id": "bang-e-dra-part1-16",
+      "title": "صدائے درد",
+      "transliteration": "",
+      "collection": "بانگِ درا · حصہ اول (۱۹۰۵ء تک)",
+      "sourceUrl": "https://www.allamaiqbal.com/poetry.php?bookbup=22&conType=ur&lang=4&lang_code=ur&orderno=16",
+      "status": "planned"
+    },
+    {
+      "sequence": 196,
+      "id": "bang-e-dra-part1-17",
+      "title": "آفتاب",
+      "transliteration": "",
+      "collection": "بانگِ درا · حصہ اول (۱۹۰۵ء تک)",
+      "sourceUrl": "https://www.allamaiqbal.com/poetry.php?bookbup=22&conType=ur&lang=4&lang_code=ur&orderno=17",
+      "status": "planned"
+    },
+    {
+      "sequence": 197,
+      "id": "bang-e-dra-part1-18",
+      "title": "شمع",
+      "transliteration": "",
+      "collection": "بانگِ درا · حصہ اول (۱۹۰۵ء تک)",
+      "sourceUrl": "https://www.allamaiqbal.com/poetry.php?bookbup=22&conType=ur&lang=4&lang_code=ur&orderno=18",
+      "status": "planned"
+    },
+    {
+      "sequence": 198,
+      "id": "bang-e-dra-part1-19",
+      "title": "ایک آرزو",
+      "transliteration": "",
+      "collection": "بانگِ درا · حصہ اول (۱۹۰۵ء تک)",
+      "sourceUrl": "https://www.allamaiqbal.com/poetry.php?bookbup=22&conType=ur&lang=4&lang_code=ur&orderno=19",
+      "status": "planned"
+    },
+    {
+      "sequence": 199,
+      "id": "bang-e-dra-part1-20",
+      "title": "آفتابِ صبح",
+      "transliteration": "",
+      "collection": "بانگِ درا · حصہ اول (۱۹۰۵ء تک)",
+      "sourceUrl": "https://www.allamaiqbal.com/poetry.php?bookbup=22&conType=ur&lang=4&lang_code=ur&orderno=20",
+      "status": "planned"
+    },
+    {
+      "sequence": 200,
+      "id": "bang-e-dra-part1-21",
+      "title": "درد عشق",
+      "transliteration": "",
+      "collection": "بانگِ درا · حصہ اول (۱۹۰۵ء تک)",
+      "sourceUrl": "https://www.allamaiqbal.com/poetry.php?bookbup=22&conType=ur&lang=4&lang_code=ur&orderno=21",
+      "status": "planned"
+    },
+    {
+      "sequence": 201,
+      "id": "bang-e-dra-part1-22",
+      "title": "گُل پژمردہ",
+      "transliteration": "",
+      "collection": "بانگِ درا · حصہ اول (۱۹۰۵ء تک)",
+      "sourceUrl": "https://www.allamaiqbal.com/poetry.php?bookbup=22&conType=ur&lang=4&lang_code=ur&orderno=22",
+      "status": "planned"
+    },
+    {
+      "sequence": 202,
+      "id": "bang-e-dra-part1-23",
+      "title": "سیّد کی لوحِ تُربت",
+      "transliteration": "",
+      "collection": "بانگِ درا · حصہ اول (۱۹۰۵ء تک)",
+      "sourceUrl": "https://www.allamaiqbal.com/poetry.php?bookbup=22&conType=ur&lang=4&lang_code=ur&orderno=23",
+      "status": "planned"
+    },
+    {
+      "sequence": 203,
+      "id": "bang-e-dra-part1-24",
+      "title": "ماہِ نَو",
+      "transliteration": "",
+      "collection": "بانگِ درا · حصہ اول (۱۹۰۵ء تک)",
+      "sourceUrl": "https://www.allamaiqbal.com/poetry.php?bookbup=22&conType=ur&lang=4&lang_code=ur&orderno=24",
+      "status": "planned"
+    },
+    {
+      "sequence": 204,
+      "id": "bang-e-dra-part1-25",
+      "title": "اِنسان اور بزمِ قُدرت",
+      "transliteration": "",
+      "collection": "بانگِ درا · حصہ اول (۱۹۰۵ء تک)",
+      "sourceUrl": "https://www.allamaiqbal.com/poetry.php?bookbup=22&conType=ur&lang=4&lang_code=ur&orderno=25",
+      "status": "planned"
+    },
+    {
+      "sequence": 205,
+      "id": "bang-e-dra-part1-26",
+      "title": "پیامِ صبح",
+      "transliteration": "",
+      "collection": "بانگِ درا · حصہ اول (۱۹۰۵ء تک)",
+      "sourceUrl": "https://www.allamaiqbal.com/poetry.php?bookbup=22&conType=ur&lang=4&lang_code=ur&orderno=26",
+      "status": "planned"
+    },
+    {
+      "sequence": 206,
+      "id": "bang-e-dra-part1-27",
+      "title": "عشق اور موت",
+      "transliteration": "",
+      "collection": "بانگِ درا · حصہ اول (۱۹۰۵ء تک)",
+      "sourceUrl": "https://www.allamaiqbal.com/poetry.php?bookbup=22&conType=ur&lang=4&lang_code=ur&orderno=27",
+      "status": "planned"
+    },
+    {
+      "sequence": 207,
+      "id": "bang-e-dra-part1-28",
+      "title": "زُہد اور رندی",
+      "transliteration": "",
+      "collection": "بانگِ درا · حصہ اول (۱۹۰۵ء تک)",
+      "sourceUrl": "https://www.allamaiqbal.com/poetry.php?bookbup=22&conType=ur&lang=4&lang_code=ur&orderno=28",
+      "status": "planned"
+    },
+    {
+      "sequence": 208,
+      "id": "bang-e-dra-part1-29",
+      "title": "شاعر",
+      "transliteration": "",
+      "collection": "بانگِ درا · حصہ اول (۱۹۰۵ء تک)",
+      "sourceUrl": "https://www.allamaiqbal.com/poetry.php?bookbup=22&conType=ur&lang=4&lang_code=ur&orderno=29",
+      "status": "planned"
+    },
+    {
+      "sequence": 209,
+      "id": "bang-e-dra-part1-30",
+      "title": "دل",
+      "transliteration": "",
+      "collection": "بانگِ درا · حصہ اول (۱۹۰۵ء تک)",
+      "sourceUrl": "https://www.allamaiqbal.com/poetry.php?bookbup=22&conType=ur&lang=4&lang_code=ur&orderno=30",
+      "status": "planned"
+    },
+    {
+      "sequence": 210,
+      "id": "bang-e-dra-part1-31",
+      "title": "موجِ دریا",
+      "transliteration": "",
+      "collection": "بانگِ درا · حصہ اول (۱۹۰۵ء تک)",
+      "sourceUrl": "https://www.allamaiqbal.com/poetry.php?bookbup=22&conType=ur&lang=4&lang_code=ur&orderno=31",
+      "status": "planned"
+    },
+    {
+      "sequence": 211,
+      "id": "bang-e-dra-part1-32",
+      "title": "رُخصت اے بزمِ جہاں!",
+      "transliteration": "",
+      "collection": "بانگِ درا · حصہ اول (۱۹۰۵ء تک)",
+      "sourceUrl": "https://www.allamaiqbal.com/poetry.php?bookbup=22&conType=ur&lang=4&lang_code=ur&orderno=32",
+      "status": "planned"
+    },
+    {
+      "sequence": 212,
+      "id": "bang-e-dra-part1-33",
+      "title": "طفلِ شِیر خوار",
+      "transliteration": "",
+      "collection": "بانگِ درا · حصہ اول (۱۹۰۵ء تک)",
+      "sourceUrl": "https://www.allamaiqbal.com/poetry.php?bookbup=22&conType=ur&lang=4&lang_code=ur&orderno=33",
+      "status": "planned"
+    },
+    {
+      "sequence": 213,
+      "id": "bang-e-dra-part1-34",
+      "title": "تصویرِ درد",
+      "transliteration": "",
+      "collection": "بانگِ درا · حصہ اول (۱۹۰۵ء تک)",
+      "sourceUrl": "https://www.allamaiqbal.com/poetry.php?bookbup=22&conType=ur&lang=4&lang_code=ur&orderno=34",
+      "status": "planned"
+    },
+    {
+      "sequence": 214,
+      "id": "bang-e-dra-part1-35",
+      "title": "نالۂ فراق",
+      "transliteration": "",
+      "collection": "بانگِ درا · حصہ اول (۱۹۰۵ء تک)",
+      "sourceUrl": "https://www.allamaiqbal.com/poetry.php?bookbup=22&conType=ur&lang=4&lang_code=ur&orderno=35",
+      "status": "planned"
+    },
+    {
+      "sequence": 215,
+      "id": "bang-e-dra-part1-36",
+      "title": "چاند",
+      "transliteration": "",
+      "collection": "بانگِ درا · حصہ اول (۱۹۰۵ء تک)",
+      "sourceUrl": "https://www.allamaiqbal.com/poetry.php?bookbup=22&conType=ur&lang=4&lang_code=ur&orderno=36",
+      "status": "planned"
+    },
+    {
+      "sequence": 216,
+      "id": "bang-e-dra-part1-37",
+      "title": "بلالؓ",
+      "transliteration": "",
+      "collection": "بانگِ درا · حصہ اول (۱۹۰۵ء تک)",
+      "sourceUrl": "https://www.allamaiqbal.com/poetry.php?bookbup=22&conType=ur&lang=4&lang_code=ur&orderno=37",
+      "status": "planned"
+    },
+    {
+      "sequence": 217,
+      "id": "bang-e-dra-part1-38",
+      "title": "سرگزشتِ آدم",
+      "transliteration": "",
+      "collection": "بانگِ درا · حصہ اول (۱۹۰۵ء تک)",
+      "sourceUrl": "https://www.allamaiqbal.com/poetry.php?bookbup=22&conType=ur&lang=4&lang_code=ur&orderno=38",
+      "status": "planned"
+    },
+    {
+      "sequence": 218,
+      "id": "bang-e-dra-part1-39",
+      "title": "ترانۂ ہندی",
+      "transliteration": "",
+      "collection": "بانگِ درا · حصہ اول (۱۹۰۵ء تک)",
+      "sourceUrl": "https://www.allamaiqbal.com/poetry.php?bookbup=22&conType=ur&lang=4&lang_code=ur&orderno=39",
+      "status": "planned"
+    },
+    {
+      "sequence": 219,
+      "id": "bang-e-dra-part1-40",
+      "title": "جُگنو",
+      "transliteration": "",
+      "collection": "بانگِ درا · حصہ اول (۱۹۰۵ء تک)",
+      "sourceUrl": "https://www.allamaiqbal.com/poetry.php?bookbup=22&conType=ur&lang=4&lang_code=ur&orderno=40",
+      "status": "planned"
+    },
+    {
+      "sequence": 220,
+      "id": "bang-e-dra-part1-41",
+      "title": "صُبح کا ستارہ",
+      "transliteration": "",
+      "collection": "بانگِ درا · حصہ اول (۱۹۰۵ء تک)",
+      "sourceUrl": "https://www.allamaiqbal.com/poetry.php?bookbup=22&conType=ur&lang=4&lang_code=ur&orderno=41",
+      "status": "planned"
+    },
+    {
+      "sequence": 221,
+      "id": "bang-e-dra-part1-42",
+      "title": "ہندوستانی بچوں کا قومی گیت",
+      "transliteration": "",
+      "collection": "بانگِ درا · حصہ اول (۱۹۰۵ء تک)",
+      "sourceUrl": "https://www.allamaiqbal.com/poetry.php?bookbup=22&conType=ur&lang=4&lang_code=ur&orderno=42",
+      "status": "planned"
+    },
+    {
+      "sequence": 222,
+      "id": "bang-e-dra-part1-43",
+      "title": "نیا شِوالا",
+      "transliteration": "",
+      "collection": "بانگِ درا · حصہ اول (۱۹۰۵ء تک)",
+      "sourceUrl": "https://www.allamaiqbal.com/poetry.php?bookbup=22&conType=ur&lang=4&lang_code=ur&orderno=43",
+      "status": "planned"
+    },
+    {
+      "sequence": 223,
+      "id": "bang-e-dra-part1-44",
+      "title": "داغؔ",
+      "transliteration": "",
+      "collection": "بانگِ درا · حصہ اول (۱۹۰۵ء تک)",
+      "sourceUrl": "https://www.allamaiqbal.com/poetry.php?bookbup=22&conType=ur&lang=4&lang_code=ur&orderno=44",
+      "status": "planned"
+    },
+    {
+      "sequence": 224,
+      "id": "bang-e-dra-part1-45",
+      "title": "ابر",
+      "transliteration": "",
+      "collection": "بانگِ درا · حصہ اول (۱۹۰۵ء تک)",
+      "sourceUrl": "https://www.allamaiqbal.com/poetry.php?bookbup=22&conType=ur&lang=4&lang_code=ur&orderno=45",
+      "status": "planned"
+    },
+    {
+      "sequence": 225,
+      "id": "bang-e-dra-part1-46",
+      "title": "ایک پرندہ اور جگنو",
+      "transliteration": "",
+      "collection": "بانگِ درا · حصہ اول (۱۹۰۵ء تک)",
+      "sourceUrl": "https://www.allamaiqbal.com/poetry.php?bookbup=22&conType=ur&lang=4&lang_code=ur&orderno=46",
+      "status": "planned"
+    },
+    {
+      "sequence": 226,
+      "id": "bang-e-dra-part1-47",
+      "title": "بچّہ اور شمع",
+      "transliteration": "",
+      "collection": "بانگِ درا · حصہ اول (۱۹۰۵ء تک)",
+      "sourceUrl": "https://www.allamaiqbal.com/poetry.php?bookbup=22&conType=ur&lang=4&lang_code=ur&orderno=47",
+      "status": "planned"
+    },
+    {
+      "sequence": 227,
+      "id": "bang-e-dra-part1-48",
+      "title": "کنارِ راوی",
+      "transliteration": "",
+      "collection": "بانگِ درا · حصہ اول (۱۹۰۵ء تک)",
+      "sourceUrl": "https://www.allamaiqbal.com/poetry.php?bookbup=22&conType=ur&lang=4&lang_code=ur&orderno=48",
+      "status": "planned"
+    },
+    {
+      "sequence": 228,
+      "id": "bang-e-dra-part1-49",
+      "title": "اِلتجائے مُسافر",
+      "transliteration": "",
+      "collection": "بانگِ درا · حصہ اول (۱۹۰۵ء تک)",
+      "sourceUrl": "https://www.allamaiqbal.com/poetry.php?bookbup=22&conType=ur&lang=4&lang_code=ur&orderno=49",
+      "status": "planned"
+    },
+    {
+      "sequence": 229,
+      "id": "bang-e-dra-part1-ghazal-01",
+      "title": "گُلزارِ ہست و بود نہ بیگانہ وار دیکھ",
+      "transliteration": "",
+      "collection": "بانگِ درا · حصہ اول (۱۹۰۵ء تک) · غزلیات",
+      "sourceUrl": "https://www.allamaiqbal.com/poetry.php?bookbup=22&conType=ur&lang=4&lang_code=ur&orderno=50",
+      "status": "planned"
+    },
+    {
+      "sequence": 230,
+      "id": "bang-e-dra-part1-ghazal-02",
+      "title": "نہ آتے، ہمیں اس میں تکرار کیا تھی",
+      "transliteration": "",
+      "collection": "بانگِ درا · حصہ اول (۱۹۰۵ء تک) · غزلیات",
+      "sourceUrl": "https://www.allamaiqbal.com/poetry.php?bookbup=22&conType=ur&lang=4&lang_code=ur&orderno=51",
+      "status": "planned"
+    },
+    {
+      "sequence": 231,
+      "id": "bang-e-dra-part1-ghazal-03",
+      "title": "عجب واعظ کی دیں‌داری ہے یا رب!",
+      "transliteration": "",
+      "collection": "بانگِ درا · حصہ اول (۱۹۰۵ء تک) · غزلیات",
+      "sourceUrl": "https://www.allamaiqbal.com/poetry.php?bookbup=22&conType=ur&lang=4&lang_code=ur&orderno=52",
+      "status": "planned"
+    },
+    {
+      "sequence": 232,
+      "id": "bang-e-dra-part1-ghazal-04",
+      "title": "لاؤں وہ تنکے کہیں سے آشیانے کے لیے",
+      "transliteration": "",
+      "collection": "بانگِ درا · حصہ اول (۱۹۰۵ء تک) · غزلیات",
+      "sourceUrl": "https://www.allamaiqbal.com/poetry.php?bookbup=22&conType=ur&lang=4&lang_code=ur&orderno=53",
+      "status": "planned"
+    },
+    {
+      "sequence": 233,
+      "id": "bang-e-dra-part1-ghazal-05",
+      "title": "کیا کہوں اپنے چمن سے مَیں جُدا کیونکر ہوا",
+      "transliteration": "",
+      "collection": "بانگِ درا · حصہ اول (۱۹۰۵ء تک) · غزلیات",
+      "sourceUrl": "https://www.allamaiqbal.com/poetry.php?bookbup=22&conType=ur&lang=4&lang_code=ur&orderno=54",
+      "status": "planned"
+    },
+    {
+      "sequence": 234,
+      "id": "bang-e-dra-part1-ghazal-06",
+      "title": "انوکھی وضع ہے، سارے زمانے سے نرالے ہیں",
+      "transliteration": "",
+      "collection": "بانگِ درا · حصہ اول (۱۹۰۵ء تک) · غزلیات",
+      "sourceUrl": "https://www.allamaiqbal.com/poetry.php?bookbup=22&conType=ur&lang=4&lang_code=ur&orderno=55",
+      "status": "planned"
+    },
+    {
+      "sequence": 235,
+      "id": "bang-e-dra-part1-ghazal-07",
+      "title": "ظاہر کی آنکھ سے نہ تماشا کرے کوئی",
+      "transliteration": "",
+      "collection": "بانگِ درا · حصہ اول (۱۹۰۵ء تک) · غزلیات",
+      "sourceUrl": "https://www.allamaiqbal.com/poetry.php?bookbup=22&conType=ur&lang=4&lang_code=ur&orderno=56",
+      "status": "planned"
+    },
+    {
+      "sequence": 236,
+      "id": "bang-e-dra-part1-ghazal-08",
+      "title": "کہوں کیا آرزوئے بے دلی مُجھ کو کہاں تک ہے",
+      "transliteration": "",
+      "collection": "بانگِ درا · حصہ اول (۱۹۰۵ء تک) · غزلیات",
+      "sourceUrl": "https://www.allamaiqbal.com/poetry.php?bookbup=22&conType=ur&lang=4&lang_code=ur&orderno=57",
+      "status": "planned"
+    },
+    {
+      "sequence": 237,
+      "id": "bang-e-dra-part1-ghazal-09",
+      "title": "جنھیں مَیں ڈھُونڈتا تھا آسمانوں میں زمینوں میں",
+      "transliteration": "",
+      "collection": "بانگِ درا · حصہ اول (۱۹۰۵ء تک) · غزلیات",
+      "sourceUrl": "https://www.allamaiqbal.com/poetry.php?bookbup=22&conType=ur&lang=4&lang_code=ur&orderno=58",
+      "status": "planned"
+    },
+    {
+      "sequence": 238,
+      "id": "bang-e-dra-part1-ghazal-10",
+      "title": "ترے عشق کی انتہا چاہتا ہوں",
+      "transliteration": "",
+      "collection": "بانگِ درا · حصہ اول (۱۹۰۵ء تک) · غزلیات",
+      "sourceUrl": "https://www.allamaiqbal.com/poetry.php?bookbup=22&conType=ur&lang=4&lang_code=ur&orderno=59",
+      "status": "planned"
+    },
+    {
+      "sequence": 239,
+      "id": "bang-e-dra-part1-ghazal-11",
+      "title": "کُشادہ دستِ کرم جب وہ بے نیاز کرے",
+      "transliteration": "",
+      "collection": "بانگِ درا · حصہ اول (۱۹۰۵ء تک) · غزلیات",
+      "sourceUrl": "https://www.allamaiqbal.com/poetry.php?bookbup=22&conType=ur&lang=4&lang_code=ur&orderno=60",
+      "status": "planned"
+    },
+    {
+      "sequence": 240,
+      "id": "bang-e-dra-part1-ghazal-12",
+      "title": "سختیاں کرتا ہوں دل پر، غیر سے غافل ہوں میں",
+      "transliteration": "",
+      "collection": "بانگِ درا · حصہ اول (۱۹۰۵ء تک) · غزلیات",
+      "sourceUrl": "https://www.allamaiqbal.com/poetry.php?bookbup=22&conType=ur&lang=4&lang_code=ur&orderno=61",
+      "status": "planned"
+    },
+    {
+      "sequence": 241,
+      "id": "bang-e-dra-part1-ghazal-13",
+      "title": "مجنوں نے شہر چھوڑا تو صحرا بھی چھوڑ دے",
+      "transliteration": "",
+      "collection": "بانگِ درا · حصہ اول (۱۹۰۵ء تک) · غزلیات",
+      "sourceUrl": "https://www.allamaiqbal.com/poetry.php?bookbup=22&conType=ur&lang=4&lang_code=ur&orderno=62",
+      "status": "planned"
+    },
+    {
+      "sequence": 242,
+      "id": "bang-e-dra-part2-01",
+      "title": "محبّت",
+      "transliteration": "",
+      "collection": "بانگِ درا · حصہ دوم (۱۹۰۵ء سے ۱۹۰۸ء تک)",
+      "sourceUrl": "https://www.allamaiqbal.com/poetry.php?bookbup=22&conType=ur&lang=4&lang_code=ur&orderno=63",
+      "status": "planned"
+    },
+    {
+      "sequence": 243,
+      "id": "bang-e-dra-part2-02",
+      "title": "حقیقتِ حُسن",
+      "transliteration": "",
+      "collection": "بانگِ درا · حصہ دوم (۱۹۰۵ء سے ۱۹۰۸ء تک)",
+      "sourceUrl": "https://www.allamaiqbal.com/poetry.php?bookbup=22&conType=ur&lang=4&lang_code=ur&orderno=64",
+      "status": "planned"
+    },
+    {
+      "sequence": 244,
+      "id": "bang-e-dra-part2-03",
+      "title": "پیام",
+      "transliteration": "",
+      "collection": "بانگِ درا · حصہ دوم (۱۹۰۵ء سے ۱۹۰۸ء تک)",
+      "sourceUrl": "https://www.allamaiqbal.com/poetry.php?bookbup=22&conType=ur&lang=4&lang_code=ur&orderno=65",
+      "status": "planned"
+    },
+    {
+      "sequence": 245,
+      "id": "bang-e-dra-part2-04",
+      "title": "سوامی رام تیرتھ",
+      "transliteration": "",
+      "collection": "بانگِ درا · حصہ دوم (۱۹۰۵ء سے ۱۹۰۸ء تک)",
+      "sourceUrl": "https://www.allamaiqbal.com/poetry.php?bookbup=22&conType=ur&lang=4&lang_code=ur&orderno=66",
+      "status": "planned"
+    },
+    {
+      "sequence": 246,
+      "id": "bang-e-dra-part2-05",
+      "title": "طلبۂ علی گڑھ کالج کے نام",
+      "transliteration": "",
+      "collection": "بانگِ درا · حصہ دوم (۱۹۰۵ء سے ۱۹۰۸ء تک)",
+      "sourceUrl": "https://www.allamaiqbal.com/poetry.php?bookbup=22&conType=ur&lang=4&lang_code=ur&orderno=67",
+      "status": "planned"
+    },
+    {
+      "sequence": 247,
+      "id": "bang-e-dra-part2-06",
+      "title": "اخترِ صُبح",
+      "transliteration": "",
+      "collection": "بانگِ درا · حصہ دوم (۱۹۰۵ء سے ۱۹۰۸ء تک)",
+      "sourceUrl": "https://www.allamaiqbal.com/poetry.php?bookbup=22&conType=ur&lang=4&lang_code=ur&orderno=68",
+      "status": "planned"
+    },
+    {
+      "sequence": 248,
+      "id": "bang-e-dra-part2-07",
+      "title": "حُسن و عشق",
+      "transliteration": "",
+      "collection": "بانگِ درا · حصہ دوم (۱۹۰۵ء سے ۱۹۰۸ء تک)",
+      "sourceUrl": "https://www.allamaiqbal.com/poetry.php?bookbup=22&conType=ur&lang=4&lang_code=ur&orderno=69",
+      "status": "planned"
+    },
+    {
+      "sequence": 249,
+      "id": "bang-e-dra-part2-08",
+      "title": "۔۔۔۔ کی گود میں بِلّی دیکھ کر",
+      "transliteration": "",
+      "collection": "بانگِ درا · حصہ دوم (۱۹۰۵ء سے ۱۹۰۸ء تک)",
+      "sourceUrl": "https://www.allamaiqbal.com/poetry.php?bookbup=22&conType=ur&lang=4&lang_code=ur&orderno=70",
+      "status": "planned"
+    },
+    {
+      "sequence": 250,
+      "id": "bang-e-dra-part2-09",
+      "title": "کلی",
+      "transliteration": "",
+      "collection": "بانگِ درا · حصہ دوم (۱۹۰۵ء سے ۱۹۰۸ء تک)",
+      "sourceUrl": "https://www.allamaiqbal.com/poetry.php?bookbup=22&conType=ur&lang=4&lang_code=ur&orderno=71",
+      "status": "planned"
+    },
+    {
+      "sequence": 251,
+      "id": "bang-e-dra-part2-10",
+      "title": "چاند اور تارے",
+      "transliteration": "",
+      "collection": "بانگِ درا · حصہ دوم (۱۹۰۵ء سے ۱۹۰۸ء تک)",
+      "sourceUrl": "https://www.allamaiqbal.com/poetry.php?bookbup=22&conType=ur&lang=4&lang_code=ur&orderno=72",
+      "status": "planned"
+    },
+    {
+      "sequence": 252,
+      "id": "bang-e-dra-part2-11",
+      "title": "وِصال",
+      "transliteration": "",
+      "collection": "بانگِ درا · حصہ دوم (۱۹۰۵ء سے ۱۹۰۸ء تک)",
+      "sourceUrl": "https://www.allamaiqbal.com/poetry.php?bookbup=22&conType=ur&lang=4&lang_code=ur&orderno=73",
+      "status": "planned"
+    },
+    {
+      "sequence": 253,
+      "id": "bang-e-dra-part2-12",
+      "title": "سُلَیمیٰ",
+      "transliteration": "",
+      "collection": "بانگِ درا · حصہ دوم (۱۹۰۵ء سے ۱۹۰۸ء تک)",
+      "sourceUrl": "https://www.allamaiqbal.com/poetry.php?bookbup=22&conType=ur&lang=4&lang_code=ur&orderno=74",
+      "status": "planned"
+    },
+    {
+      "sequence": 254,
+      "id": "bang-e-dra-part2-13",
+      "title": "عاشقِ ہرجائی",
+      "transliteration": "",
+      "collection": "بانگِ درا · حصہ دوم (۱۹۰۵ء سے ۱۹۰۸ء تک)",
+      "sourceUrl": "https://www.allamaiqbal.com/poetry.php?bookbup=22&conType=ur&lang=4&lang_code=ur&orderno=75",
+      "status": "planned"
+    },
+    {
+      "sequence": 255,
+      "id": "bang-e-dra-part2-14",
+      "title": "کوششِ ناتمام",
+      "transliteration": "",
+      "collection": "بانگِ درا · حصہ دوم (۱۹۰۵ء سے ۱۹۰۸ء تک)",
+      "sourceUrl": "https://www.allamaiqbal.com/poetry.php?bookbup=22&conType=ur&lang=4&lang_code=ur&orderno=76",
+      "status": "planned"
+    },
+    {
+      "sequence": 256,
+      "id": "bang-e-dra-part2-15",
+      "title": "نوائے غم",
+      "transliteration": "",
+      "collection": "بانگِ درا · حصہ دوم (۱۹۰۵ء سے ۱۹۰۸ء تک)",
+      "sourceUrl": "https://www.allamaiqbal.com/poetry.php?bookbup=22&conType=ur&lang=4&lang_code=ur&orderno=77",
+      "status": "planned"
+    },
+    {
+      "sequence": 257,
+      "id": "bang-e-dra-part2-16",
+      "title": "عشرتِ امروز",
+      "transliteration": "",
+      "collection": "بانگِ درا · حصہ دوم (۱۹۰۵ء سے ۱۹۰۸ء تک)",
+      "sourceUrl": "https://www.allamaiqbal.com/poetry.php?bookbup=22&conType=ur&lang=4&lang_code=ur&orderno=78",
+      "status": "planned"
+    },
+    {
+      "sequence": 258,
+      "id": "bang-e-dra-part2-17",
+      "title": "اِنسان",
+      "transliteration": "",
+      "collection": "بانگِ درا · حصہ دوم (۱۹۰۵ء سے ۱۹۰۸ء تک)",
+      "sourceUrl": "https://www.allamaiqbal.com/poetry.php?bookbup=22&conType=ur&lang=4&lang_code=ur&orderno=79",
+      "status": "planned"
+    },
+    {
+      "sequence": 259,
+      "id": "bang-e-dra-part2-18",
+      "title": "جلوۂ حُسن",
+      "transliteration": "",
+      "collection": "بانگِ درا · حصہ دوم (۱۹۰۵ء سے ۱۹۰۸ء تک)",
+      "sourceUrl": "https://www.allamaiqbal.com/poetry.php?bookbup=22&conType=ur&lang=4&lang_code=ur&orderno=80",
+      "status": "planned"
+    },
+    {
+      "sequence": 260,
+      "id": "bang-e-dra-part2-19",
+      "title": "ایک شام",
+      "transliteration": "",
+      "collection": "بانگِ درا · حصہ دوم (۱۹۰۵ء سے ۱۹۰۸ء تک)",
+      "sourceUrl": "https://www.allamaiqbal.com/poetry.php?bookbup=22&conType=ur&lang=4&lang_code=ur&orderno=81",
+      "status": "planned"
+    },
+    {
+      "sequence": 261,
+      "id": "bang-e-dra-part2-20",
+      "title": "تنہائی",
+      "transliteration": "",
+      "collection": "بانگِ درا · حصہ دوم (۱۹۰۵ء سے ۱۹۰۸ء تک)",
+      "sourceUrl": "https://www.allamaiqbal.com/poetry.php?bookbup=22&conType=ur&lang=4&lang_code=ur&orderno=82",
+      "status": "planned"
+    },
+    {
+      "sequence": 262,
+      "id": "bang-e-dra-part2-21",
+      "title": "پیامِ عشق",
+      "transliteration": "",
+      "collection": "بانگِ درا · حصہ دوم (۱۹۰۵ء سے ۱۹۰۸ء تک)",
+      "sourceUrl": "https://www.allamaiqbal.com/poetry.php?bookbup=22&conType=ur&lang=4&lang_code=ur&orderno=83",
+      "status": "planned"
+    },
+    {
+      "sequence": 263,
+      "id": "bang-e-dra-part2-22",
+      "title": "فراق",
+      "transliteration": "",
+      "collection": "بانگِ درا · حصہ دوم (۱۹۰۵ء سے ۱۹۰۸ء تک)",
+      "sourceUrl": "https://www.allamaiqbal.com/poetry.php?bookbup=22&conType=ur&lang=4&lang_code=ur&orderno=84",
+      "status": "planned"
+    },
+    {
+      "sequence": 264,
+      "id": "bang-e-dra-part2-23",
+      "title": "عبدالقادر کے نام",
+      "transliteration": "",
+      "collection": "بانگِ درا · حصہ دوم (۱۹۰۵ء سے ۱۹۰۸ء تک)",
+      "sourceUrl": "https://www.allamaiqbal.com/poetry.php?bookbup=22&conType=ur&lang=4&lang_code=ur&orderno=85",
+      "status": "planned"
+    },
+    {
+      "sequence": 265,
+      "id": "bang-e-dra-part2-24",
+      "title": "صِقلیہ",
+      "transliteration": "",
+      "collection": "بانگِ درا · حصہ دوم (۱۹۰۵ء سے ۱۹۰۸ء تک)",
+      "sourceUrl": "https://www.allamaiqbal.com/poetry.php?bookbup=22&conType=ur&lang=4&lang_code=ur&orderno=86",
+      "status": "planned"
+    },
+    {
+      "sequence": 266,
+      "id": "bang-e-dra-part2-ghazal-01",
+      "title": "زندگی انساں کی اک دَم کے سوا کچھ بھی نہیں",
+      "transliteration": "",
+      "collection": "بانگِ درا · حصہ دوم (۱۹۰۵ء سے ۱۹۰۸ء تک) · غزلیات",
+      "sourceUrl": "https://www.allamaiqbal.com/poetry.php?bookbup=22&conType=ur&lang=4&lang_code=ur&orderno=87",
+      "status": "planned"
+    },
+    {
+      "sequence": 267,
+      "id": "bang-e-dra-part2-ghazal-02",
+      "title": "الٰہی عقلِ خجستہ پے کو ذرا سی دیوانگی سِکھا دے",
+      "transliteration": "",
+      "collection": "بانگِ درا · حصہ دوم (۱۹۰۵ء سے ۱۹۰۸ء تک) · غزلیات",
+      "sourceUrl": "https://www.allamaiqbal.com/poetry.php?bookbup=22&conType=ur&lang=4&lang_code=ur&orderno=88",
+      "status": "planned"
+    },
+    {
+      "sequence": 268,
+      "id": "bang-e-dra-part2-ghazal-03",
+      "title": "زمانہ دیکھے گا جب مرے دل سے محشر اُٹھّے گا گفتگو کا",
+      "transliteration": "",
+      "collection": "بانگِ درا · حصہ دوم (۱۹۰۵ء سے ۱۹۰۸ء تک) · غزلیات",
+      "sourceUrl": "https://www.allamaiqbal.com/poetry.php?bookbup=22&conType=ur&lang=4&lang_code=ur&orderno=89",
+      "status": "planned"
+    },
+    {
+      "sequence": 269,
+      "id": "bang-e-dra-part2-ghazal-04",
+      "title": "چمک تیری عیاں بجلی میں، آتش میں، شرارے میں",
+      "transliteration": "",
+      "collection": "بانگِ درا · حصہ دوم (۱۹۰۵ء سے ۱۹۰۸ء تک) · غزلیات",
+      "sourceUrl": "https://www.allamaiqbal.com/poetry.php?bookbup=22&conType=ur&lang=4&lang_code=ur&orderno=90",
+      "status": "planned"
+    },
+    {
+      "sequence": 270,
+      "id": "bang-e-dra-part2-ghazal-05",
+      "title": "یوں تو اے بزمِ جہاں! دِلکش تھے ہنگامے ترے",
+      "transliteration": "",
+      "collection": "بانگِ درا · حصہ دوم (۱۹۰۵ء سے ۱۹۰۸ء تک) · غزلیات",
+      "sourceUrl": "https://www.allamaiqbal.com/poetry.php?bookbup=22&conType=ur&lang=4&lang_code=ur&orderno=91",
+      "status": "planned"
+    },
+    {
+      "sequence": 271,
+      "id": "bang-e-dra-part2-ghazal-06",
+      "title": "مثالِ پرتوِ مے طوفِ جام کرتے ہیں",
+      "transliteration": "",
+      "collection": "بانگِ درا · حصہ دوم (۱۹۰۵ء سے ۱۹۰۸ء تک) · غزلیات",
+      "sourceUrl": "https://www.allamaiqbal.com/poetry.php?bookbup=22&conType=ur&lang=4&lang_code=ur&orderno=92",
+      "status": "planned"
+    },
+    {
+      "sequence": 272,
+      "id": "bang-e-dra-part2-ghazal-07",
+      "title": "زمانہ آیا ہے بے حجابی کا، عام دیدارِ یار ہو گا",
+      "transliteration": "",
+      "collection": "بانگِ درا · حصہ دوم (۱۹۰۵ء سے ۱۹۰۸ء تک) · غزلیات",
+      "sourceUrl": "https://www.allamaiqbal.com/poetry.php?bookbup=22&conType=ur&lang=4&lang_code=ur&orderno=93",
+      "status": "planned"
+    },
+    {
+      "sequence": 273,
+      "id": "bang-e-dra-part3-01",
+      "title": "بلاد اسلامیہ",
+      "transliteration": "",
+      "collection": "بانگِ درا · حصہ سوم (۱۹۰۸ء سے)",
+      "sourceUrl": "https://www.allamaiqbal.com/poetry.php?bookbup=22&conType=ur&lang=4&lang_code=ur&orderno=94",
+      "status": "planned"
+    },
+    {
+      "sequence": 274,
+      "id": "bang-e-dra-part3-02",
+      "title": "ستارہ",
+      "transliteration": "",
+      "collection": "بانگِ درا · حصہ سوم (۱۹۰۸ء سے)",
+      "sourceUrl": "https://www.allamaiqbal.com/poetry.php?bookbup=22&conType=ur&lang=4&lang_code=ur&orderno=95",
+      "status": "planned"
+    },
+    {
+      "sequence": 275,
+      "id": "bang-e-dra-part3-03",
+      "title": "دو ستارے",
+      "transliteration": "",
+      "collection": "بانگِ درا · حصہ سوم (۱۹۰۸ء سے)",
+      "sourceUrl": "https://www.allamaiqbal.com/poetry.php?bookbup=22&conType=ur&lang=4&lang_code=ur&orderno=96",
+      "status": "planned"
+    },
+    {
+      "sequence": 276,
+      "id": "bang-e-dra-part3-04",
+      "title": "گورستانِ شاہی",
+      "transliteration": "",
+      "collection": "بانگِ درا · حصہ سوم (۱۹۰۸ء سے)",
+      "sourceUrl": "https://www.allamaiqbal.com/poetry.php?bookbup=22&conType=ur&lang=4&lang_code=ur&orderno=97",
+      "status": "planned"
+    },
+    {
+      "sequence": 277,
+      "id": "bang-e-dra-part3-05",
+      "title": "نمودِ صبح",
+      "transliteration": "",
+      "collection": "بانگِ درا · حصہ سوم (۱۹۰۸ء سے)",
+      "sourceUrl": "https://www.allamaiqbal.com/poetry.php?bookbup=22&conType=ur&lang=4&lang_code=ur&orderno=98",
+      "status": "planned"
+    },
+    {
+      "sequence": 278,
+      "id": "bang-e-dra-part3-06",
+      "title": "تضمین بر شعرِ انیسی شاملوؔ",
+      "transliteration": "",
+      "collection": "بانگِ درا · حصہ سوم (۱۹۰۸ء سے)",
+      "sourceUrl": "https://www.allamaiqbal.com/poetry.php?bookbup=22&conType=ur&lang=4&lang_code=ur&orderno=99",
+      "status": "planned"
+    },
+    {
+      "sequence": 279,
+      "id": "bang-e-dra-part3-07",
+      "title": "فلسفۂ غم",
+      "transliteration": "",
+      "collection": "بانگِ درا · حصہ سوم (۱۹۰۸ء سے)",
+      "sourceUrl": "https://www.allamaiqbal.com/poetry.php?bookbup=22&conType=ur&lang=4&lang_code=ur&orderno=100",
+      "status": "planned"
+    },
+    {
+      "sequence": 280,
+      "id": "bang-e-dra-part3-08",
+      "title": "پھُول کا تحفہ عطا ہونے پر",
+      "transliteration": "",
+      "collection": "بانگِ درا · حصہ سوم (۱۹۰۸ء سے)",
+      "sourceUrl": "https://www.allamaiqbal.com/poetry.php?bookbup=22&conType=ur&lang=4&lang_code=ur&orderno=101",
+      "status": "planned"
+    },
+    {
+      "sequence": 281,
+      "id": "bang-e-dra-part3-09",
+      "title": "ترانۂ ملّی",
+      "transliteration": "",
+      "collection": "بانگِ درا · حصہ سوم (۱۹۰۸ء سے)",
+      "sourceUrl": "https://www.allamaiqbal.com/poetry.php?bookbup=22&conType=ur&lang=4&lang_code=ur&orderno=102",
+      "status": "planned"
+    },
+    {
+      "sequence": 282,
+      "id": "bang-e-dra-part3-10",
+      "title": "وطنیّت",
+      "transliteration": "",
+      "collection": "بانگِ درا · حصہ سوم (۱۹۰۸ء سے)",
+      "sourceUrl": "https://www.allamaiqbal.com/poetry.php?bookbup=22&conType=ur&lang=4&lang_code=ur&orderno=103",
+      "status": "planned"
+    },
+    {
+      "sequence": 283,
+      "id": "bang-e-dra-part3-11",
+      "title": "ایک حاجی مدینے کے راستے میں",
+      "transliteration": "",
+      "collection": "بانگِ درا · حصہ سوم (۱۹۰۸ء سے)",
+      "sourceUrl": "https://www.allamaiqbal.com/poetry.php?bookbup=22&conType=ur&lang=4&lang_code=ur&orderno=104",
+      "status": "planned"
+    },
+    {
+      "sequence": 284,
+      "id": "bang-e-dra-part3-12",
+      "title": "قطعہ",
+      "transliteration": "",
+      "collection": "بانگِ درا · حصہ سوم (۱۹۰۸ء سے)",
+      "sourceUrl": "https://www.allamaiqbal.com/poetry.php?bookbup=22&conType=ur&lang=4&lang_code=ur&orderno=105",
+      "status": "planned"
+    },
+    {
+      "sequence": 285,
+      "id": "bang-e-dra-part3-13",
+      "title": "شکوَہ",
+      "transliteration": "",
+      "collection": "بانگِ درا · حصہ سوم (۱۹۰۸ء سے)",
+      "sourceUrl": "https://www.allamaiqbal.com/poetry.php?bookbup=22&conType=ur&lang=4&lang_code=ur&orderno=106",
+      "status": "planned"
+    },
+    {
+      "sequence": 286,
+      "id": "bang-e-dra-part3-14",
+      "title": "چاند",
+      "transliteration": "",
+      "collection": "بانگِ درا · حصہ سوم (۱۹۰۸ء سے)",
+      "sourceUrl": "https://www.allamaiqbal.com/poetry.php?bookbup=22&conType=ur&lang=4&lang_code=ur&orderno=107",
+      "status": "planned"
+    },
+    {
+      "sequence": 287,
+      "id": "bang-e-dra-part3-15",
+      "title": "رات اور شاعر",
+      "transliteration": "",
+      "collection": "بانگِ درا · حصہ سوم (۱۹۰۸ء سے)",
+      "sourceUrl": "https://www.allamaiqbal.com/poetry.php?bookbup=22&conType=ur&lang=4&lang_code=ur&orderno=108",
+      "status": "planned"
+    },
+    {
+      "sequence": 288,
+      "id": "bang-e-dra-part3-16",
+      "title": "بزمِ انجم",
+      "transliteration": "",
+      "collection": "بانگِ درا · حصہ سوم (۱۹۰۸ء سے)",
+      "sourceUrl": "https://www.allamaiqbal.com/poetry.php?bookbup=22&conType=ur&lang=4&lang_code=ur&orderno=109",
+      "status": "planned"
+    },
+    {
+      "sequence": 289,
+      "id": "bang-e-dra-part3-17",
+      "title": "سیرِ فلک",
+      "transliteration": "",
+      "collection": "بانگِ درا · حصہ سوم (۱۹۰۸ء سے)",
+      "sourceUrl": "https://www.allamaiqbal.com/poetry.php?bookbup=22&conType=ur&lang=4&lang_code=ur&orderno=110",
+      "status": "planned"
+    },
+    {
+      "sequence": 290,
+      "id": "bang-e-dra-part3-18",
+      "title": "نصیحت",
+      "transliteration": "",
+      "collection": "بانگِ درا · حصہ سوم (۱۹۰۸ء سے)",
+      "sourceUrl": "https://www.allamaiqbal.com/poetry.php?bookbup=22&conType=ur&lang=4&lang_code=ur&orderno=111",
+      "status": "planned"
+    },
+    {
+      "sequence": 291,
+      "id": "bang-e-dra-part3-19",
+      "title": "رام",
+      "transliteration": "",
+      "collection": "بانگِ درا · حصہ سوم (۱۹۰۸ء سے)",
+      "sourceUrl": "https://www.allamaiqbal.com/poetry.php?bookbup=22&conType=ur&lang=4&lang_code=ur&orderno=112",
+      "status": "planned"
+    },
+    {
+      "sequence": 292,
+      "id": "bang-e-dra-part3-20",
+      "title": "موٹر",
+      "transliteration": "",
+      "collection": "بانگِ درا · حصہ سوم (۱۹۰۸ء سے)",
+      "sourceUrl": "https://www.allamaiqbal.com/poetry.php?bookbup=22&conType=ur&lang=4&lang_code=ur&orderno=113",
+      "status": "planned"
+    },
+    {
+      "sequence": 293,
+      "id": "bang-e-dra-part3-21",
+      "title": "انسان",
+      "transliteration": "",
+      "collection": "بانگِ درا · حصہ سوم (۱۹۰۸ء سے)",
+      "sourceUrl": "https://www.allamaiqbal.com/poetry.php?bookbup=22&conType=ur&lang=4&lang_code=ur&orderno=114",
+      "status": "planned"
+    },
+    {
+      "sequence": 294,
+      "id": "bang-e-dra-part3-22",
+      "title": "خطاب بہ جوانانِ اسلام",
+      "transliteration": "",
+      "collection": "بانگِ درا · حصہ سوم (۱۹۰۸ء سے)",
+      "sourceUrl": "https://www.allamaiqbal.com/poetry.php?bookbup=22&conType=ur&lang=4&lang_code=ur&orderno=115",
+      "status": "planned"
+    },
+    {
+      "sequence": 295,
+      "id": "bang-e-dra-part3-23",
+      "title": "غرّۂ شوّال یا ہلالِ عید",
+      "transliteration": "",
+      "collection": "بانگِ درا · حصہ سوم (۱۹۰۸ء سے)",
+      "sourceUrl": "https://www.allamaiqbal.com/poetry.php?bookbup=22&conType=ur&lang=4&lang_code=ur&orderno=116",
+      "status": "planned"
+    },
+    {
+      "sequence": 296,
+      "id": "bang-e-dra-part3-24",
+      "title": "شمع اور شاعر",
+      "transliteration": "",
+      "collection": "بانگِ درا · حصہ سوم (۱۹۰۸ء سے)",
+      "sourceUrl": "https://www.allamaiqbal.com/poetry.php?bookbup=22&conType=ur&lang=4&lang_code=ur&orderno=117",
+      "status": "planned"
+    },
+    {
+      "sequence": 297,
+      "id": "bang-e-dra-part3-25",
+      "title": "مسلم",
+      "transliteration": "",
+      "collection": "بانگِ درا · حصہ سوم (۱۹۰۸ء سے)",
+      "sourceUrl": "https://www.allamaiqbal.com/poetry.php?bookbup=22&conType=ur&lang=4&lang_code=ur&orderno=118",
+      "status": "planned"
+    },
+    {
+      "sequence": 298,
+      "id": "bang-e-dra-part3-26",
+      "title": "حضورِ رسالت مآبؐ میں",
+      "transliteration": "",
+      "collection": "بانگِ درا · حصہ سوم (۱۹۰۸ء سے)",
+      "sourceUrl": "https://www.allamaiqbal.com/poetry.php?bookbup=22&conType=ur&lang=4&lang_code=ur&orderno=119",
+      "status": "planned"
+    },
+    {
+      "sequence": 299,
+      "id": "bang-e-dra-part3-27",
+      "title": "شفاخانۂ حجاز",
+      "transliteration": "",
+      "collection": "بانگِ درا · حصہ سوم (۱۹۰۸ء سے)",
+      "sourceUrl": "https://www.allamaiqbal.com/poetry.php?bookbup=22&conType=ur&lang=4&lang_code=ur&orderno=120",
+      "status": "planned"
+    },
+    {
+      "sequence": 300,
+      "id": "bang-e-dra-part3-28",
+      "title": "جوابِ شکوَہ",
+      "transliteration": "",
+      "collection": "بانگِ درا · حصہ سوم (۱۹۰۸ء سے)",
+      "sourceUrl": "https://www.allamaiqbal.com/poetry.php?bookbup=22&conType=ur&lang=4&lang_code=ur&orderno=121",
+      "status": "planned"
+    },
+    {
+      "sequence": 301,
+      "id": "bang-e-dra-part3-29",
+      "title": "ساقی",
+      "transliteration": "",
+      "collection": "بانگِ درا · حصہ سوم (۱۹۰۸ء سے)",
+      "sourceUrl": "https://www.allamaiqbal.com/poetry.php?bookbup=22&conType=ur&lang=4&lang_code=ur&orderno=122",
+      "status": "planned"
+    },
+    {
+      "sequence": 302,
+      "id": "bang-e-dra-part3-30",
+      "title": "تعلیم اور اس کے نتائج",
+      "transliteration": "",
+      "collection": "بانگِ درا · حصہ سوم (۱۹۰۸ء سے)",
+      "sourceUrl": "https://www.allamaiqbal.com/poetry.php?bookbup=22&conType=ur&lang=4&lang_code=ur&orderno=123",
+      "status": "planned"
+    },
+    {
+      "sequence": 303,
+      "id": "bang-e-dra-part3-31",
+      "title": "قُربِ سُلطان",
+      "transliteration": "",
+      "collection": "بانگِ درا · حصہ سوم (۱۹۰۸ء سے)",
+      "sourceUrl": "https://www.allamaiqbal.com/poetry.php?bookbup=22&conType=ur&lang=4&lang_code=ur&orderno=124",
+      "status": "planned"
+    },
+    {
+      "sequence": 304,
+      "id": "bang-e-dra-part3-32",
+      "title": "شاعر",
+      "transliteration": "",
+      "collection": "بانگِ درا · حصہ سوم (۱۹۰۸ء سے)",
+      "sourceUrl": "https://www.allamaiqbal.com/poetry.php?bookbup=22&conType=ur&lang=4&lang_code=ur&orderno=125",
+      "status": "planned"
+    },
+    {
+      "sequence": 305,
+      "id": "bang-e-dra-part3-33",
+      "title": "نویدِ صبح",
+      "transliteration": "",
+      "collection": "بانگِ درا · حصہ سوم (۱۹۰۸ء سے)",
+      "sourceUrl": "https://www.allamaiqbal.com/poetry.php?bookbup=22&conType=ur&lang=4&lang_code=ur&orderno=126",
+      "status": "planned"
+    },
+    {
+      "sequence": 306,
+      "id": "bang-e-dra-part3-34",
+      "title": "دُعا",
+      "transliteration": "",
+      "collection": "بانگِ درا · حصہ سوم (۱۹۰۸ء سے)",
+      "sourceUrl": "https://www.allamaiqbal.com/poetry.php?bookbup=22&conType=ur&lang=4&lang_code=ur&orderno=127",
+      "status": "planned"
+    },
+    {
+      "sequence": 307,
+      "id": "bang-e-dra-part3-35",
+      "title": "عید پر شعر لِکھنے کی فرمائش کے جواب میں",
+      "transliteration": "",
+      "collection": "بانگِ درا · حصہ سوم (۱۹۰۸ء سے)",
+      "sourceUrl": "https://www.allamaiqbal.com/poetry.php?bookbup=22&conType=ur&lang=4&lang_code=ur&orderno=128",
+      "status": "planned"
+    },
+    {
+      "sequence": 308,
+      "id": "bang-e-dra-part3-36",
+      "title": "فاطمہ بنت عبداللہ",
+      "transliteration": "",
+      "collection": "بانگِ درا · حصہ سوم (۱۹۰۸ء سے)",
+      "sourceUrl": "https://www.allamaiqbal.com/poetry.php?bookbup=22&conType=ur&lang=4&lang_code=ur&orderno=129",
+      "status": "planned"
+    },
+    {
+      "sequence": 309,
+      "id": "bang-e-dra-part3-37",
+      "title": "شبنم اور ستارے",
+      "transliteration": "",
+      "collection": "بانگِ درا · حصہ سوم (۱۹۰۸ء سے)",
+      "sourceUrl": "https://www.allamaiqbal.com/poetry.php?bookbup=22&conType=ur&lang=4&lang_code=ur&orderno=130",
+      "status": "planned"
+    },
+    {
+      "sequence": 310,
+      "id": "bang-e-dra-part3-38",
+      "title": "مُحاصرۂ ادَرنہ",
+      "transliteration": "",
+      "collection": "بانگِ درا · حصہ سوم (۱۹۰۸ء سے)",
+      "sourceUrl": "https://www.allamaiqbal.com/poetry.php?bookbup=22&conType=ur&lang=4&lang_code=ur&orderno=131",
+      "status": "planned"
+    },
+    {
+      "sequence": 311,
+      "id": "bang-e-dra-part3-39",
+      "title": "غلام قادر رُہیلہ",
+      "transliteration": "",
+      "collection": "بانگِ درا · حصہ سوم (۱۹۰۸ء سے)",
+      "sourceUrl": "https://www.allamaiqbal.com/poetry.php?bookbup=22&conType=ur&lang=4&lang_code=ur&orderno=132",
+      "status": "planned"
+    },
+    {
+      "sequence": 312,
+      "id": "bang-e-dra-part3-40",
+      "title": "ایک مکالمہ",
+      "transliteration": "",
+      "collection": "بانگِ درا · حصہ سوم (۱۹۰۸ء سے)",
+      "sourceUrl": "https://www.allamaiqbal.com/poetry.php?bookbup=22&conType=ur&lang=4&lang_code=ur&orderno=133",
+      "status": "planned"
+    },
+    {
+      "sequence": 313,
+      "id": "bang-e-dra-part3-41",
+      "title": "مَیں اور تُو",
+      "transliteration": "",
+      "collection": "بانگِ درا · حصہ سوم (۱۹۰۸ء سے)",
+      "sourceUrl": "https://www.allamaiqbal.com/poetry.php?bookbup=22&conType=ur&lang=4&lang_code=ur&orderno=134",
+      "status": "planned"
+    },
+    {
+      "sequence": 314,
+      "id": "bang-e-dra-part3-42",
+      "title": "تضمین بر شعرِ ابوطالب کلیمؔ",
+      "transliteration": "",
+      "collection": "بانگِ درا · حصہ سوم (۱۹۰۸ء سے)",
+      "sourceUrl": "https://www.allamaiqbal.com/poetry.php?bookbup=22&conType=ur&lang=4&lang_code=ur&orderno=135",
+      "status": "planned"
+    },
+    {
+      "sequence": 315,
+      "id": "bang-e-dra-part3-43",
+      "title": "شبلیؔ و حالیؔ",
+      "transliteration": "",
+      "collection": "بانگِ درا · حصہ سوم (۱۹۰۸ء سے)",
+      "sourceUrl": "https://www.allamaiqbal.com/poetry.php?bookbup=22&conType=ur&lang=4&lang_code=ur&orderno=136",
+      "status": "planned"
+    },
+    {
+      "sequence": 316,
+      "id": "bang-e-dra-part3-44",
+      "title": "اِرتقا",
+      "transliteration": "",
+      "collection": "بانگِ درا · حصہ سوم (۱۹۰۸ء سے)",
+      "sourceUrl": "https://www.allamaiqbal.com/poetry.php?bookbup=22&conType=ur&lang=4&lang_code=ur&orderno=137",
+      "status": "planned"
+    },
+    {
+      "sequence": 317,
+      "id": "bang-e-dra-part3-45",
+      "title": "صِدّیقؓ",
+      "transliteration": "",
+      "collection": "بانگِ درا · حصہ سوم (۱۹۰۸ء سے)",
+      "sourceUrl": "https://www.allamaiqbal.com/poetry.php?bookbup=22&conType=ur&lang=4&lang_code=ur&orderno=138",
+      "status": "planned"
+    },
+    {
+      "sequence": 318,
+      "id": "bang-e-dra-part3-46",
+      "title": "تہذیبِ حاضر",
+      "transliteration": "",
+      "collection": "بانگِ درا · حصہ سوم (۱۹۰۸ء سے)",
+      "sourceUrl": "https://www.allamaiqbal.com/poetry.php?bookbup=22&conType=ur&lang=4&lang_code=ur&orderno=139",
+      "status": "planned"
+    },
+    {
+      "sequence": 319,
+      "id": "bang-e-dra-part3-47",
+      "title": "والدہ مرحومہ کی یاد میں",
+      "transliteration": "",
+      "collection": "بانگِ درا · حصہ سوم (۱۹۰۸ء سے)",
+      "sourceUrl": "https://www.allamaiqbal.com/poetry.php?bookbup=22&conType=ur&lang=4&lang_code=ur&orderno=140",
+      "status": "planned"
+    },
+    {
+      "sequence": 320,
+      "id": "bang-e-dra-part3-48",
+      "title": "شُعاعِ آفتاب",
+      "transliteration": "",
+      "collection": "بانگِ درا · حصہ سوم (۱۹۰۸ء سے)",
+      "sourceUrl": "https://www.allamaiqbal.com/poetry.php?bookbup=22&conType=ur&lang=4&lang_code=ur&orderno=141",
+      "status": "planned"
+    },
+    {
+      "sequence": 321,
+      "id": "bang-e-dra-part3-49",
+      "title": "عُرفیؔ",
+      "transliteration": "",
+      "collection": "بانگِ درا · حصہ سوم (۱۹۰۸ء سے)",
+      "sourceUrl": "https://www.allamaiqbal.com/poetry.php?bookbup=22&conType=ur&lang=4&lang_code=ur&orderno=142",
+      "status": "planned"
+    },
+    {
+      "sequence": 322,
+      "id": "bang-e-dra-part3-50",
+      "title": "ایک خط کے جواب میں",
+      "transliteration": "",
+      "collection": "بانگِ درا · حصہ سوم (۱۹۰۸ء سے)",
+      "sourceUrl": "https://www.allamaiqbal.com/poetry.php?bookbup=22&conType=ur&lang=4&lang_code=ur&orderno=143",
+      "status": "planned"
+    },
+    {
+      "sequence": 323,
+      "id": "bang-e-dra-part3-51",
+      "title": "نانک",
+      "transliteration": "",
+      "collection": "بانگِ درا · حصہ سوم (۱۹۰۸ء سے)",
+      "sourceUrl": "https://www.allamaiqbal.com/poetry.php?bookbup=22&conType=ur&lang=4&lang_code=ur&orderno=144",
+      "status": "planned"
+    },
+    {
+      "sequence": 324,
+      "id": "bang-e-dra-part3-52",
+      "title": "کُفر و اسلام",
+      "transliteration": "",
+      "collection": "بانگِ درا · حصہ سوم (۱۹۰۸ء سے)",
+      "sourceUrl": "https://www.allamaiqbal.com/poetry.php?bookbup=22&conType=ur&lang=4&lang_code=ur&orderno=145",
+      "status": "planned"
+    },
+    {
+      "sequence": 325,
+      "id": "bang-e-dra-part3-53",
+      "title": "بلالؓ",
+      "transliteration": "",
+      "collection": "بانگِ درا · حصہ سوم (۱۹۰۸ء سے)",
+      "sourceUrl": "https://www.allamaiqbal.com/poetry.php?bookbup=22&conType=ur&lang=4&lang_code=ur&orderno=146",
+      "status": "planned"
+    },
+    {
+      "sequence": 326,
+      "id": "bang-e-dra-part3-54",
+      "title": "مسلمان اور تعلیمِ جدید",
+      "transliteration": "",
+      "collection": "بانگِ درا · حصہ سوم (۱۹۰۸ء سے)",
+      "sourceUrl": "https://www.allamaiqbal.com/poetry.php?bookbup=22&conType=ur&lang=4&lang_code=ur&orderno=147",
+      "status": "planned"
+    },
+    {
+      "sequence": 327,
+      "id": "bang-e-dra-part3-55",
+      "title": "پھُولوں کی شہزادی",
+      "transliteration": "",
+      "collection": "بانگِ درا · حصہ سوم (۱۹۰۸ء سے)",
+      "sourceUrl": "https://www.allamaiqbal.com/poetry.php?bookbup=22&conType=ur&lang=4&lang_code=ur&orderno=148",
+      "status": "planned"
+    },
+    {
+      "sequence": 328,
+      "id": "bang-e-dra-part3-56",
+      "title": "تضمین بر شعرِ صائبؔ",
+      "transliteration": "",
+      "collection": "بانگِ درا · حصہ سوم (۱۹۰۸ء سے)",
+      "sourceUrl": "https://www.allamaiqbal.com/poetry.php?bookbup=22&conType=ur&lang=4&lang_code=ur&orderno=149",
+      "status": "planned"
+    },
+    {
+      "sequence": 329,
+      "id": "bang-e-dra-part3-57",
+      "title": "فردوس میں ایک مکالمہ",
+      "transliteration": "",
+      "collection": "بانگِ درا · حصہ سوم (۱۹۰۸ء سے)",
+      "sourceUrl": "https://www.allamaiqbal.com/poetry.php?bookbup=22&conType=ur&lang=4&lang_code=ur&orderno=150",
+      "status": "planned"
+    },
+    {
+      "sequence": 330,
+      "id": "bang-e-dra-part3-58",
+      "title": "مذہب",
+      "transliteration": "",
+      "collection": "بانگِ درا · حصہ سوم (۱۹۰۸ء سے)",
+      "sourceUrl": "https://www.allamaiqbal.com/poetry.php?bookbup=22&conType=ur&lang=4&lang_code=ur&orderno=151",
+      "status": "planned"
+    },
+    {
+      "sequence": 331,
+      "id": "bang-e-dra-part3-59",
+      "title": "جنگِ یرموک کا ایک واقعہ",
+      "transliteration": "",
+      "collection": "بانگِ درا · حصہ سوم (۱۹۰۸ء سے)",
+      "sourceUrl": "https://www.allamaiqbal.com/poetry.php?bookbup=22&conType=ur&lang=4&lang_code=ur&orderno=152",
+      "status": "planned"
+    },
+    {
+      "sequence": 332,
+      "id": "bang-e-dra-part3-60",
+      "title": "مذہب",
+      "transliteration": "",
+      "collection": "بانگِ درا · حصہ سوم (۱۹۰۸ء سے)",
+      "sourceUrl": "https://www.allamaiqbal.com/poetry.php?bookbup=22&conType=ur&lang=4&lang_code=ur&orderno=153",
+      "status": "planned"
+    },
+    {
+      "sequence": 333,
+      "id": "bang-e-dra-part3-61",
+      "title": "پیوستہ رہ شجر سے، امیدِ بہار رکھ!",
+      "transliteration": "",
+      "collection": "بانگِ درا · حصہ سوم (۱۹۰۸ء سے)",
+      "sourceUrl": "https://www.allamaiqbal.com/poetry.php?bookbup=22&conType=ur&lang=4&lang_code=ur&orderno=154",
+      "status": "planned"
+    },
+    {
+      "sequence": 334,
+      "id": "bang-e-dra-part3-62",
+      "title": "شبِ معراج",
+      "transliteration": "",
+      "collection": "بانگِ درا · حصہ سوم (۱۹۰۸ء سے)",
+      "sourceUrl": "https://www.allamaiqbal.com/poetry.php?bookbup=22&conType=ur&lang=4&lang_code=ur&orderno=155",
+      "status": "planned"
+    },
+    {
+      "sequence": 335,
+      "id": "bang-e-dra-part3-63",
+      "title": "پھُول",
+      "transliteration": "",
+      "collection": "بانگِ درا · حصہ سوم (۱۹۰۸ء سے)",
+      "sourceUrl": "https://www.allamaiqbal.com/poetry.php?bookbup=22&conType=ur&lang=4&lang_code=ur&orderno=156",
+      "status": "planned"
+    },
+    {
+      "sequence": 336,
+      "id": "bang-e-dra-part3-64",
+      "title": "شیکسپیئر",
+      "transliteration": "",
+      "collection": "بانگِ درا · حصہ سوم (۱۹۰۸ء سے)",
+      "sourceUrl": "https://www.allamaiqbal.com/poetry.php?bookbup=22&conType=ur&lang=4&lang_code=ur&orderno=157",
+      "status": "planned"
+    },
+    {
+      "sequence": 337,
+      "id": "bang-e-dra-part3-65",
+      "title": "میں اور تُو",
+      "transliteration": "",
+      "collection": "بانگِ درا · حصہ سوم (۱۹۰۸ء سے)",
+      "sourceUrl": "https://www.allamaiqbal.com/poetry.php?bookbup=22&conType=ur&lang=4&lang_code=ur&orderno=158",
+      "status": "planned"
+    },
+    {
+      "sequence": 338,
+      "id": "bang-e-dra-part3-66",
+      "title": "اسِیری",
+      "transliteration": "",
+      "collection": "بانگِ درا · حصہ سوم (۱۹۰۸ء سے)",
+      "sourceUrl": "https://www.allamaiqbal.com/poetry.php?bookbup=22&conType=ur&lang=4&lang_code=ur&orderno=159",
+      "status": "planned"
+    },
+    {
+      "sequence": 339,
+      "id": "bang-e-dra-part3-67",
+      "title": "دریُوزۂ خلافت",
+      "transliteration": "",
+      "collection": "بانگِ درا · حصہ سوم (۱۹۰۸ء سے)",
+      "sourceUrl": "https://www.allamaiqbal.com/poetry.php?bookbup=22&conType=ur&lang=4&lang_code=ur&orderno=160",
+      "status": "planned"
+    },
+    {
+      "sequence": 340,
+      "id": "bang-e-dra-part3-68",
+      "title": "ہمایوں",
+      "transliteration": "",
+      "collection": "بانگِ درا · حصہ سوم (۱۹۰۸ء سے)",
+      "sourceUrl": "https://www.allamaiqbal.com/poetry.php?bookbup=22&conType=ur&lang=4&lang_code=ur&orderno=161",
+      "status": "planned"
+    },
+    {
+      "sequence": 341,
+      "id": "bang-e-dra-part3-69",
+      "title": "خِضرِ راہ",
+      "transliteration": "",
+      "collection": "بانگِ درا · حصہ سوم (۱۹۰۸ء سے)",
+      "sourceUrl": "https://www.allamaiqbal.com/poetry.php?bookbup=22&conType=ur&lang=4&lang_code=ur&orderno=162",
+      "status": "planned"
+    },
+    {
+      "sequence": 342,
+      "id": "bang-e-dra-part3-70",
+      "title": "طلوعِ اِسلام",
+      "transliteration": "",
+      "collection": "بانگِ درا · حصہ سوم (۱۹۰۸ء سے)",
+      "sourceUrl": "https://www.allamaiqbal.com/poetry.php?bookbup=22&conType=ur&lang=4&lang_code=ur&orderno=163",
+      "status": "planned"
+    },
+    {
+      "sequence": 343,
+      "id": "bang-e-dra-part3-ghazal-01",
+      "title": "اے بادِ صبا! کملی والےؐ سے جا کہیو پیغام مرا",
+      "transliteration": "",
+      "collection": "بانگِ درا · حصہ سوم (۱۹۰۸ء سے) · غزلیات",
+      "sourceUrl": "https://www.allamaiqbal.com/poetry.php?bookbup=22&conType=ur&lang=4&lang_code=ur&orderno=164",
+      "status": "planned"
+    },
+    {
+      "sequence": 344,
+      "id": "bang-e-dra-part3-ghazal-02",
+      "title": "یہ سرودِ قُمری و بُلبل فریبِ گوش ہے",
+      "transliteration": "",
+      "collection": "بانگِ درا · حصہ سوم (۱۹۰۸ء سے) · غزلیات",
+      "sourceUrl": "https://www.allamaiqbal.com/poetry.php?bookbup=22&conType=ur&lang=4&lang_code=ur&orderno=165",
+      "status": "planned"
+    },
+    {
+      "sequence": 345,
+      "id": "bang-e-dra-part3-ghazal-03",
+      "title": "نالہ ہے بُلبلِ شوریدہ ترا خام ابھی",
+      "transliteration": "",
+      "collection": "بانگِ درا · حصہ سوم (۱۹۰۸ء سے) · غزلیات",
+      "sourceUrl": "https://www.allamaiqbal.com/poetry.php?bookbup=22&conType=ur&lang=4&lang_code=ur&orderno=166",
+      "status": "planned"
+    },
+    {
+      "sequence": 346,
+      "id": "bang-e-dra-part3-ghazal-04",
+      "title": "پردہ چہرے سے اُٹھا، انجمن آرائی کر",
+      "transliteration": "",
+      "collection": "بانگِ درا · حصہ سوم (۱۹۰۸ء سے) · غزلیات",
+      "sourceUrl": "https://www.allamaiqbal.com/poetry.php?bookbup=22&conType=ur&lang=4&lang_code=ur&orderno=167",
+      "status": "planned"
+    },
+    {
+      "sequence": 347,
+      "id": "bang-e-dra-part3-ghazal-05",
+      "title": "پھر بادِ بہار آئی، اقبالؔ غزل خواں ہو",
+      "transliteration": "",
+      "collection": "بانگِ درا · حصہ سوم (۱۹۰۸ء سے) · غزلیات",
+      "sourceUrl": "https://www.allamaiqbal.com/poetry.php?bookbup=22&conType=ur&lang=4&lang_code=ur&orderno=168",
+      "status": "planned"
+    },
+    {
+      "sequence": 348,
+      "id": "bang-e-dra-part3-ghazal-06",
+      "title": "کبھی اے حقیقتِ منتظَر! نظر آ لباسِ مجاز میں",
+      "transliteration": "",
+      "collection": "بانگِ درا · حصہ سوم (۱۹۰۸ء سے) · غزلیات",
+      "sourceUrl": "https://www.allamaiqbal.com/poetry.php?bookbup=22&conType=ur&lang=4&lang_code=ur&orderno=169",
+      "status": "planned"
+    },
+    {
+      "sequence": 349,
+      "id": "bang-e-dra-part3-ghazal-07",
+      "title": "تہِ دام بھی غزل آشنا رہے طائرانِ چمن تو کیا",
+      "transliteration": "",
+      "collection": "بانگِ درا · حصہ سوم (۱۹۰۸ء سے) · غزلیات",
+      "sourceUrl": "https://www.allamaiqbal.com/poetry.php?bookbup=22&conType=ur&lang=4&lang_code=ur&orderno=170",
+      "status": "planned"
+    },
+    {
+      "sequence": 350,
+      "id": "bang-e-dra-part3-ghazal-08",
+      "title": "گرچہ تُو زندانیِ اسباب ہے",
+      "transliteration": "",
+      "collection": "بانگِ درا · حصہ سوم (۱۹۰۸ء سے) · غزلیات",
+      "sourceUrl": "https://www.allamaiqbal.com/poetry.php?bookbup=22&conType=ur&lang=4&lang_code=ur&orderno=171",
+      "status": "planned"
+    },
+    {
+      "sequence": 351,
+      "id": "bang-e-dra-part3-zarifana-01",
+      "title": "مشرق میں اصول دین بن جاتے ہیں",
+      "transliteration": "",
+      "collection": "بانگِ درا · حصہ سوم (۱۹۰۸ء سے) · ظریفانہ",
+      "sourceUrl": "https://www.allamaiqbal.com/poetry.php?bookbup=22&conType=ur&lang=4&lang_code=ur&orderno=172",
+      "status": "planned"
+    },
+    {
+      "sequence": 352,
+      "id": "bang-e-dra-part3-zarifana-02",
+      "title": "لڑکیاں پڑھ رہی ہیں انگریزی",
+      "transliteration": "",
+      "collection": "بانگِ درا · حصہ سوم (۱۹۰۸ء سے) · ظریفانہ",
+      "sourceUrl": "https://www.allamaiqbal.com/poetry.php?bookbup=22&conType=ur&lang=4&lang_code=ur&orderno=173",
+      "status": "planned"
+    },
+    {
+      "sequence": 353,
+      "id": "bang-e-dra-part3-zarifana-03",
+      "title": "شیخ صاحب بھی تو پردے کے کوئی حامی نہیں",
+      "transliteration": "",
+      "collection": "بانگِ درا · حصہ سوم (۱۹۰۸ء سے) · ظریفانہ",
+      "sourceUrl": "https://www.allamaiqbal.com/poetry.php?bookbup=22&conType=ur&lang=4&lang_code=ur&orderno=174",
+      "status": "planned"
+    },
+    {
+      "sequence": 354,
+      "id": "bang-e-dra-part3-zarifana-04",
+      "title": "یہ کوئی دن کی بات ہے اے مردِ ہوش مند!",
+      "transliteration": "",
+      "collection": "بانگِ درا · حصہ سوم (۱۹۰۸ء سے) · ظریفانہ",
+      "sourceUrl": "https://www.allamaiqbal.com/poetry.php?bookbup=22&conType=ur&lang=4&lang_code=ur&orderno=175",
+      "status": "planned"
+    },
+    {
+      "sequence": 355,
+      "id": "bang-e-dra-part3-zarifana-05",
+      "title": "تعلیمِ مغربی ہے بہت جُرأت آفریں",
+      "transliteration": "",
+      "collection": "بانگِ درا · حصہ سوم (۱۹۰۸ء سے) · ظریفانہ",
+      "sourceUrl": "https://www.allamaiqbal.com/poetry.php?bookbup=22&conType=ur&lang=4&lang_code=ur&orderno=176",
+      "status": "planned"
+    },
+    {
+      "sequence": 356,
+      "id": "bang-e-dra-part3-zarifana-06",
+      "title": "کچھ غم نہیں جو حضرتِ واعظ ہیں تنگ دست",
+      "transliteration": "",
+      "collection": "بانگِ درا · حصہ سوم (۱۹۰۸ء سے) · ظریفانہ",
+      "sourceUrl": "https://www.allamaiqbal.com/poetry.php?bookbup=22&conType=ur&lang=4&lang_code=ur&orderno=177",
+      "status": "planned"
+    },
+    {
+      "sequence": 357,
+      "id": "bang-e-dra-part3-zarifana-07",
+      "title": "تہذیب کے مریض کو گولی سے فائدہ!",
+      "transliteration": "",
+      "collection": "بانگِ درا · حصہ سوم (۱۹۰۸ء سے) · ظریفانہ",
+      "sourceUrl": "https://www.allamaiqbal.com/poetry.php?bookbup=22&conType=ur&lang=4&lang_code=ur&orderno=178",
+      "status": "planned"
+    },
+    {
+      "sequence": 358,
+      "id": "bang-e-dra-part3-zarifana-08",
+      "title": "انتہا بھی اس کی ہے؟ آخر خریدیں کب تلک",
+      "transliteration": "",
+      "collection": "بانگِ درا · حصہ سوم (۱۹۰۸ء سے) · ظریفانہ",
+      "sourceUrl": "https://www.allamaiqbal.com/poetry.php?bookbup=22&conType=ur&lang=4&lang_code=ur&orderno=179",
+      "status": "planned"
+    },
+    {
+      "sequence": 359,
+      "id": "bang-e-dra-part3-zarifana-09",
+      "title": "ہم مشرق کے مسکینوں کا دل مغرب میں جا اٹکا ہے",
+      "transliteration": "",
+      "collection": "بانگِ درا · حصہ سوم (۱۹۰۸ء سے) · ظریفانہ",
+      "sourceUrl": "https://www.allamaiqbal.com/poetry.php?bookbup=22&conType=ur&lang=4&lang_code=ur&orderno=180",
+      "status": "planned"
+    },
+    {
+      "sequence": 360,
+      "id": "bang-e-dra-part3-zarifana-10",
+      "title": "“اصلِ شہود و شاہد و مشہود ایک ہے”",
+      "transliteration": "",
+      "collection": "بانگِ درا · حصہ سوم (۱۹۰۸ء سے) · ظریفانہ",
+      "sourceUrl": "https://www.allamaiqbal.com/poetry.php?bookbup=22&conType=ur&lang=4&lang_code=ur&orderno=181",
+      "status": "planned"
+    },
+    {
+      "sequence": 361,
+      "id": "bang-e-dra-part3-zarifana-11",
+      "title": "ہاتھوں سے اپنے دامنِ دُنیا نکل گیا",
+      "transliteration": "",
+      "collection": "بانگِ درا · حصہ سوم (۱۹۰۸ء سے) · ظریفانہ",
+      "sourceUrl": "https://www.allamaiqbal.com/poetry.php?bookbup=22&conType=ur&lang=4&lang_code=ur&orderno=182",
+      "status": "planned"
+    },
+    {
+      "sequence": 362,
+      "id": "bang-e-dra-part3-zarifana-12",
+      "title": "وہ مِس بولی اِرادہ خودکشی کا جب کِیا میں نے",
+      "transliteration": "",
+      "collection": "بانگِ درا · حصہ سوم (۱۹۰۸ء سے) · ظریفانہ",
+      "sourceUrl": "https://www.allamaiqbal.com/poetry.php?bookbup=22&conType=ur&lang=4&lang_code=ur&orderno=183",
+      "status": "planned"
+    },
+    {
+      "sequence": 363,
+      "id": "bang-e-dra-part3-zarifana-13",
+      "title": "ناداں تھے اس قدر کہ نہ جانی عرب کی قدر",
+      "transliteration": "",
+      "collection": "بانگِ درا · حصہ سوم (۱۹۰۸ء سے) · ظریفانہ",
+      "sourceUrl": "https://www.allamaiqbal.com/poetry.php?bookbup=22&conType=ur&lang=4&lang_code=ur&orderno=184",
+      "status": "planned"
+    },
+    {
+      "sequence": 364,
+      "id": "bang-e-dra-part3-zarifana-14",
+      "title": "ہندوستاں میں جزوِ حکومت ہیں کونسلیں",
+      "transliteration": "",
+      "collection": "بانگِ درا · حصہ سوم (۱۹۰۸ء سے) · ظریفانہ",
+      "sourceUrl": "https://www.allamaiqbal.com/poetry.php?bookbup=22&conType=ur&lang=4&lang_code=ur&orderno=185",
+      "status": "planned"
+    },
+    {
+      "sequence": 365,
+      "id": "bang-e-dra-part3-zarifana-15",
+      "title": "ممبری امپِیریَل کونسل کی کچھ مشکل نہیں",
+      "transliteration": "",
+      "collection": "بانگِ درا · حصہ سوم (۱۹۰۸ء سے) · ظریفانہ",
+      "sourceUrl": "https://www.allamaiqbal.com/poetry.php?bookbup=22&conType=ur&lang=4&lang_code=ur&orderno=186",
+      "status": "planned"
+    },
+    {
+      "sequence": 366,
+      "id": "bang-e-dra-part3-zarifana-16",
+      "title": "دلیلِ مہر و وفا اس سے بڑھ کے کیا ہوگی",
+      "transliteration": "",
+      "collection": "بانگِ درا · حصہ سوم (۱۹۰۸ء سے) · ظریفانہ",
+      "sourceUrl": "https://www.allamaiqbal.com/poetry.php?bookbup=22&conType=ur&lang=4&lang_code=ur&orderno=187",
+      "status": "planned"
+    },
+    {
+      "sequence": 367,
+      "id": "bang-e-dra-part3-zarifana-17",
+      "title": "فرما رہے تھے شیخ طریقِ عمل پہ وعظ",
+      "transliteration": "",
+      "collection": "بانگِ درا · حصہ سوم (۱۹۰۸ء سے) · ظریفانہ",
+      "sourceUrl": "https://www.allamaiqbal.com/poetry.php?bookbup=22&conType=ur&lang=4&lang_code=ur&orderno=188",
+      "status": "planned"
+    },
+    {
+      "sequence": 368,
+      "id": "bang-e-dra-part3-zarifana-18",
+      "title": "دیکھئے چلتی ہے مشرق کی تجارت کب تک",
+      "transliteration": "",
+      "collection": "بانگِ درا · حصہ سوم (۱۹۰۸ء سے) · ظریفانہ",
+      "sourceUrl": "https://www.allamaiqbal.com/poetry.php?bookbup=22&conType=ur&lang=4&lang_code=ur&orderno=189",
+      "status": "planned"
+    },
+    {
+      "sequence": 369,
+      "id": "bang-e-dra-part3-zarifana-19",
+      "title": "گائے اک روز ہوئی اُونٹ سے یوں گرمِ سخن",
+      "transliteration": "",
+      "collection": "بانگِ درا · حصہ سوم (۱۹۰۸ء سے) · ظریفانہ",
+      "sourceUrl": "https://www.allamaiqbal.com/poetry.php?bookbup=22&conType=ur&lang=4&lang_code=ur&orderno=190",
+      "status": "planned"
+    },
+    {
+      "sequence": 370,
+      "id": "bang-e-dra-part3-zarifana-20",
+      "title": "رات مچھّر نے کہہ دیا مجھ سے",
+      "transliteration": "",
+      "collection": "بانگِ درا · حصہ سوم (۱۹۰۸ء سے) · ظریفانہ",
+      "sourceUrl": "https://www.allamaiqbal.com/poetry.php?bookbup=22&conType=ur&lang=4&lang_code=ur&orderno=191",
+      "status": "planned"
+    },
+    {
+      "sequence": 371,
+      "id": "bang-e-dra-part3-zarifana-21",
+      "title": "یہ آیۂ نو، جیل سے نازل ہوئی مجھ پر",
+      "transliteration": "",
+      "collection": "بانگِ درا · حصہ سوم (۱۹۰۸ء سے) · ظریفانہ",
+      "sourceUrl": "https://www.allamaiqbal.com/poetry.php?bookbup=22&conType=ur&lang=4&lang_code=ur&orderno=192",
+      "status": "planned"
+    },
+    {
+      "sequence": 372,
+      "id": "bang-e-dra-part3-zarifana-22",
+      "title": "جان جائے ہاتھ سے جائے نہ ست",
+      "transliteration": "",
+      "collection": "بانگِ درا · حصہ سوم (۱۹۰۸ء سے) · ظریفانہ",
+      "sourceUrl": "https://www.allamaiqbal.com/poetry.php?bookbup=22&conType=ur&lang=4&lang_code=ur&orderno=193",
+      "status": "planned"
+    },
+    {
+      "sequence": 373,
+      "id": "bang-e-dra-part3-zarifana-23",
+      "title": "محنت و سرمایہ دنیا میں صف آرا ہو گئے",
+      "transliteration": "",
+      "collection": "بانگِ درا · حصہ سوم (۱۹۰۸ء سے) · ظریفانہ",
+      "sourceUrl": "https://www.allamaiqbal.com/poetry.php?bookbup=22&conType=ur&lang=4&lang_code=ur&orderno=194",
+      "status": "planned"
+    },
+    {
+      "sequence": 374,
+      "id": "bang-e-dra-part3-zarifana-24",
+      "title": "شام کی سرحد سے رُخصت ہے وہ رندِ لم یزل",
+      "transliteration": "",
+      "collection": "بانگِ درا · حصہ سوم (۱۹۰۸ء سے) · ظریفانہ",
+      "sourceUrl": "https://www.allamaiqbal.com/poetry.php?bookbup=22&conType=ur&lang=4&lang_code=ur&orderno=195",
+      "status": "planned"
+    },
+    {
+      "sequence": 375,
+      "id": "bang-e-dra-part3-zarifana-25",
+      "title": "تکرار تھی مزارع و مالک میں ایک روز",
+      "transliteration": "",
+      "collection": "بانگِ درا · حصہ سوم (۱۹۰۸ء سے) · ظریفانہ",
+      "sourceUrl": "https://www.allamaiqbal.com/poetry.php?bookbup=22&conType=ur&lang=4&lang_code=ur&orderno=196",
+      "status": "planned"
+    },
+    {
+      "sequence": 376,
+      "id": "bang-e-dra-part3-zarifana-26",
+      "title": "اُٹھا کر پھینک دو باہر گلی میں",
+      "transliteration": "",
+      "collection": "بانگِ درا · حصہ سوم (۱۹۰۸ء سے) · ظریفانہ",
+      "sourceUrl": "https://www.allamaiqbal.com/poetry.php?bookbup=22&conType=ur&lang=4&lang_code=ur&orderno=197",
+      "status": "planned"
+    },
+    {
+      "sequence": 377,
+      "id": "bang-e-dra-part3-zarifana-27",
+      "title": "کارخانے کا ہے مالک مَردکِ ناکردہ کار",
+      "transliteration": "",
+      "collection": "بانگِ درا · حصہ سوم (۱۹۰۸ء سے) · ظریفانہ",
+      "sourceUrl": "https://www.allamaiqbal.com/poetry.php?bookbup=22&conType=ur&lang=4&lang_code=ur&orderno=198",
+      "status": "planned"
+    },
+    {
+      "sequence": 378,
+      "id": "bang-e-dra-part3-zarifana-28",
+      "title": "سُنا ہے مَیں نے، کل یہ گفتگو تھی کارخانے میں",
+      "transliteration": "",
+      "collection": "بانگِ درا · حصہ سوم (۱۹۰۸ء سے) · ظریفانہ",
+      "sourceUrl": "https://www.allamaiqbal.com/poetry.php?bookbup=22&conType=ur&lang=4&lang_code=ur&orderno=199",
+      "status": "planned"
+    },
+    {
+      "sequence": 379,
+      "id": "bang-e-dra-part3-zarifana-29",
+      "title": "مسجد تو بنا دی شب بھر میں ایماں کی حرارت والوں نے",
+      "transliteration": "",
+      "collection": "بانگِ درا · حصہ سوم (۱۹۰۸ء سے) · ظریفانہ",
+      "sourceUrl": "https://www.allamaiqbal.com/poetry.php?bookbup=22&conType=ur&lang=4&lang_code=ur&orderno=200",
       "status": "planned"
     }
   ]

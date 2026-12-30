@@ -1,0 +1,272 @@
+{
+  "schemaVersion": 1,
+  "id": "bang-e-dra-part3-ghazal-04",
+  "status": "draft",
+  "generatedAt": "2026-12-30T05:50:00.009Z",
+  "generator": {
+    "provider": "google-gemini-ai-studio",
+    "model": "gemini-3.1-flash-lite"
+  },
+  "usage": {
+    "source": "generateContent.usageMetadata",
+    "inputTokens": 978,
+    "cachedInputTokens": 0,
+    "outputTokens": 1718,
+    "thinkingTokens": 0,
+    "totalTokens": 2696
+  },
+  "cost": {
+    "currency": "USD",
+    "tier": "paid-standard",
+    "inputUsd": 0.0002445,
+    "uncachedInputUsd": 0.0002445,
+    "cachedInputUsd": 0,
+    "outputUsd": 0.002577,
+    "totalUsd": 0.0028215,
+    "rates": {
+      "inputPerMillionTokens": 0.25,
+      "cachedInputPerMillionTokens": 0.025,
+      "outputPerMillionTokens": 1.5,
+      "outputIncludesThinking": true
+    },
+    "pricingCheckedOn": "2026-06-25",
+    "pricingSourceUrl": "https://ai.google.dev/gemini-api/docs/pricing"
+  },
+  "source": {
+    "id": "bang-e-dra-part3-ghazal-04",
+    "title": "پردہ چہرے سے اُٹھا، انجمن آرائی کر",
+    "sourceUrl": "https://www.allamaiqbal.com/poetry.php?bookbup=22&conType=ur&lang=4&lang_code=ur&orderno=167",
+    "legacySourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bang/text/part03/Ghazals/04.htm",
+    "sequence": 167,
+    "section": {
+      "key": "part3-ghazal",
+      "kind": "ghazal",
+      "collection": "بانگِ درا · حصہ سوم (۱۹۰۸ء سے) · غزلیات"
+    },
+    "collection": "بانگِ درا · حصہ سوم (۱۹۰۸ء سے) · غزلیات",
+    "sourceChecked": true,
+    "importStatus": "reviewed_against_iqbal_academy_html",
+    "reviewNotes": [
+      "Promoted from full-book Academy import for batch generation.",
+      "Generated explanation, translation, context, and word meanings still require editorial review before public use."
+    ],
+    "lineCount": 16,
+    "comparedLineCount": 16,
+    "verses": [
+      {
+        "lines": [
+          "پردہ چہرے سے اُٹھا، انجمن آرائی کر",
+          "چشمِ مہر و مہ و انجم کو تماشائی کر"
+        ]
+      },
+      {
+        "lines": [
+          "تُو جو بجلی ہے تو یہ چشمک پنہاں کب تک",
+          "بے حجابانہ مرے دل سے شناسائی کر"
+        ]
+      },
+      {
+        "lines": [
+          "نفَسِ گرم کی تاثیر ہے اعجازِ حیات",
+          "تیرے سینے میں اگر ہے تو مسیحائی کر"
+        ]
+      },
+      {
+        "lines": [
+          "کب تلک طُور پہ دریُوزہ گری مثلِ کلیم",
+          "اپنی ہستی سے عیاں شعلۂ سینائی کر"
+        ]
+      },
+      {
+        "lines": [
+          "ہو تری خاک کے ہر ذرّے سے تعمیرِ حرم",
+          "دل کو بیگانۂ اندازِ کلیسائی کر"
+        ]
+      },
+      {
+        "lines": [
+          "اس گُلستاں میں نہیں حد سے گزرنا اچھّا",
+          "ناز بھی کر تو بہ اندازۂ رعنائی کر"
+        ]
+      },
+      {
+        "lines": [
+          "پہلے خوددار تو مانندِ سکندر ہو لے",
+          "پھر جہاں میں ہَوسِ شوکتِ دارائی کر"
+        ]
+      },
+      {
+        "lines": [
+          "مِل ہی جائے گی کبھی منزلِ لیلیٰ اقبالؔ!",
+          "کوئی دن اور ابھی بادیہ پیمائی کر"
+        ]
+      }
+    ],
+    "verification": {
+      "source": "Iqbal Academy Pakistan Unicode HTML",
+      "checkedOn": "2026-12-30",
+      "note": "Promoted from the full-book Academy import for batch generation."
+    }
+  },
+  "annotations": {
+    "verseAnnotations": [
+      {
+        "verseIndex": 0,
+        "explanationUrdu": "اس شعر میں شاعر محبوب کو مخاطب کر کے اسے اپنی خوبصورتی ظاہر کرنے کی دعوت دے رہا ہے تاکہ کائنات کی تمام روشنیاں اسے دیکھ سکیں۔",
+        "englishTranslation": "Remove the veil from your face and adorn the gathering; make the eyes of the sun, the moon, and the stars spectators.",
+        "difficultWords": [
+          {
+            "term": "انجمن آرائی",
+            "meaningUrdu": "محفل کو سجانا"
+          },
+          {
+            "term": "مہر و مہ و انجم",
+            "meaningUrdu": "سورج، چاند اور ستارے"
+          },
+          {
+            "term": "تماشائی",
+            "meaningUrdu": "دیکھنے والا"
+          }
+        ]
+      },
+      {
+        "verseIndex": 1,
+        "explanationUrdu": "شاعر محبوب کی پوشیدہ چمک اور حسن کو بجلی سے تشبیہ دے رہا ہے اور اسے چھپ کر رہنے کے بجائے کھل کر سامنے آنے کا کہہ رہا ہے۔",
+        "englishTranslation": "If you are lightning, then why this hidden twinkling? Reveal yourself and become acquainted with my heart.",
+        "difficultWords": [
+          {
+            "term": "چشمک پنہاں",
+            "meaningUrdu": "چھپی ہوئی جھلک"
+          },
+          {
+            "term": "بے حجابانہ",
+            "meaningUrdu": "بغیر پردے کے"
+          },
+          {
+            "term": "شناسائی",
+            "meaningUrdu": "جان پہچان"
+          }
+        ]
+      },
+      {
+        "verseIndex": 2,
+        "explanationUrdu": "یہاں شاعر انسان کے اندر موجود جذبے اور گرمی کو زندگی کا معجزہ قرار دے رہا ہے اور اسے دوسروں کے دکھ دور کرنے کی ترغیب دے رہا ہے۔",
+        "englishTranslation": "The effect of a warm breath is the miracle of life; if you possess it in your heart, then perform the healing of a Messiah.",
+        "difficultWords": [
+          {
+            "term": "نفَسِ گرم",
+            "meaningUrdu": "پرجوش سانس یا جذبہ"
+          },
+          {
+            "term": "اعجازِ حیات",
+            "meaningUrdu": "زندگی کا معجزہ"
+          },
+          {
+            "term": "مسیحائی",
+            "meaningUrdu": "مسیحا جیسا کام، شفا دینا"
+          }
+        ]
+      },
+      {
+        "verseIndex": 3,
+        "explanationUrdu": "شاعر خودی کی اہمیت پر زور دیتے ہوئے کہتا ہے کہ دوسروں سے مانگنے کے بجائے اپنے اندر کی آگ کو پہچاننا چاہیے۔",
+        "englishTranslation": "How long will you beg on Mount Sinai like Moses? Manifest the flame of Sinai from your own existence.",
+        "difficultWords": [
+          {
+            "term": "دریُوزہ گری",
+            "meaningUrdu": "بھیک مانگنا"
+          },
+          {
+            "term": "شعلۂ سینائی",
+            "meaningUrdu": "کوہِ طور کی آگ"
+          }
+        ]
+      },
+      {
+        "verseIndex": 4,
+        "explanationUrdu": "شاعر اپنی تعمیر اور اپنی اقدار پر قائم رہنے کی تلقین کر رہا ہے اور غیروں کے طور طریقوں سے بچنے کا مشورہ دے رہا ہے۔",
+        "englishTranslation": "May the construction of the sanctuary be from every particle of your dust; make your heart a stranger to the ways of the church.",
+        "difficultWords": [
+          {
+            "term": "تعمیرِ حرم",
+            "meaningUrdu": "مقدس مقام کی تعمیر"
+          },
+          {
+            "term": "بیگانۂ",
+            "meaningUrdu": "ناواقف"
+          },
+          {
+            "term": "کلیسائی",
+            "meaningUrdu": "چرچ سے متعلق"
+          }
+        ]
+      },
+      {
+        "verseIndex": 5,
+        "explanationUrdu": "اس شعر میں اعتدال کی تلقین کی گئی ہے کہ ناز و انداز میں بھی ایک حد اور خوبصورتی ہونی چاہیے۔",
+        "englishTranslation": "In this garden, exceeding the limit is not good; even if you show pride, do it with the measure of grace.",
+        "difficultWords": [
+          {
+            "term": "گُلستاں",
+            "meaningUrdu": "باغ"
+          },
+          {
+            "term": "رعنائی",
+            "meaningUrdu": "خوبصورتی"
+          }
+        ]
+      },
+      {
+        "verseIndex": 6,
+        "explanationUrdu": "شاعر دنیاوی طاقت اور حکمرانی کی خواہش سے پہلے اپنی ذات کی خودداری اور مضبوطی کو ضروری قرار دے رہا ہے۔",
+        "englishTranslation": "First, become self-respecting like Alexander, then desire the splendor of sovereignty in the world.",
+        "difficultWords": [
+          {
+            "term": "خوددار",
+            "meaningUrdu": "غیرت مند"
+          },
+          {
+            "term": "ہَوسِ شوکتِ دارائی",
+            "meaningUrdu": "حکمرانی کی شان و شوکت کی خواہش"
+          }
+        ]
+      },
+      {
+        "verseIndex": 7,
+        "explanationUrdu": "یہ مقطع ہے جس میں شاعر صبر اور مسلسل جدوجہد کی تلقین کر رہا ہے کہ منزل آخر کار مل ہی جائے گی۔",
+        "englishTranslation": "The destination of Laila will be found eventually, Iqbal! Keep wandering in the desert for a few more days.",
+        "difficultWords": [
+          {
+            "term": "منزلِ لیلیٰ",
+            "meaningUrdu": "محبوب کی منزل"
+          },
+          {
+            "term": "بادیہ پیمائی",
+            "meaningUrdu": "صحرا نوردی، سفر کرنا"
+          }
+        ]
+      }
+    ],
+    "reflectionQuestion": "How does the poet balance the themes of individual self-respect and the pursuit of a higher spiritual or social goal?",
+    "takeaway": "The poem emphasizes that true greatness and success come from self-realization, inner strength, and persistent effort rather than external imitation or begging.",
+    "themes": [
+      "Self-realization (Khudi)",
+      "Persistence",
+      "Spiritual growth",
+      "Dignity",
+      "Moderation"
+    ],
+    "historicalContext": {
+      "period": "1908 onwards",
+      "place": "Unknown",
+      "summaryUrdu": "یہ نظم بانگِ درا کے تیسرے حصے میں شامل ہے جو ۱۹۰۸ء کے بعد کی تخلیقات پر مشتمل ہے۔",
+      "summaryEnglish": "This poem is part of the third section of Bang-e-Dara, which contains works written from 1908 onwards.",
+      "confidence": "likely",
+      "sourceNote": "Context derived from the collection title provided in the metadata."
+    },
+    "editorialWarnings": [
+      "The interpretation of 'Laila' as a spiritual metaphor is a common literary reading but remains an interpretation.",
+      "The historical context is based on the collection's general publication timeframe and does not specify the exact date of composition for this specific ghazal."
+    ]
+  }
+}

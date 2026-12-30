@@ -1,0 +1,134 @@
+{
+  "schemaVersion": 1,
+  "id": "bang-e-dra-part3-zarifana-01",
+  "status": "draft",
+  "generatedAt": "2026-12-30T05:50:46.361Z",
+  "generator": {
+    "provider": "google-gemini-ai-studio",
+    "model": "gemini-3.1-flash-lite"
+  },
+  "usage": {
+    "source": "generateContent.usageMetadata",
+    "inputTokens": 770,
+    "cachedInputTokens": 0,
+    "outputTokens": 721,
+    "thinkingTokens": 0,
+    "totalTokens": 1491
+  },
+  "cost": {
+    "currency": "USD",
+    "tier": "paid-standard",
+    "inputUsd": 0.0001925,
+    "uncachedInputUsd": 0.0001925,
+    "cachedInputUsd": 0,
+    "outputUsd": 0.0010815,
+    "totalUsd": 0.001274,
+    "rates": {
+      "inputPerMillionTokens": 0.25,
+      "cachedInputPerMillionTokens": 0.025,
+      "outputPerMillionTokens": 1.5,
+      "outputIncludesThinking": true
+    },
+    "pricingCheckedOn": "2026-06-25",
+    "pricingSourceUrl": "https://ai.google.dev/gemini-api/docs/pricing"
+  },
+  "source": {
+    "id": "bang-e-dra-part3-zarifana-01",
+    "title": "مشرق میں اصول دین بن جاتے ہیں",
+    "sourceUrl": "https://www.allamaiqbal.com/poetry.php?bookbup=22&conType=ur&lang=4&lang_code=ur&orderno=172",
+    "legacySourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bang/text/part03/Zarifana/01.htm",
+    "sequence": 172,
+    "section": {
+      "key": "part3-zarifana",
+      "kind": "zarifana",
+      "collection": "بانگِ درا · حصہ سوم (۱۹۰۸ء سے) · ظریفانہ"
+    },
+    "collection": "بانگِ درا · حصہ سوم (۱۹۰۸ء سے) · ظریفانہ",
+    "sourceChecked": true,
+    "importStatus": "reviewed_against_iqbal_academy_html",
+    "reviewNotes": [
+      "Promoted from full-book Academy import for batch generation.",
+      "Generated explanation, translation, context, and word meanings still require editorial review before public use."
+    ],
+    "lineCount": 4,
+    "comparedLineCount": 4,
+    "verses": [
+      {
+        "lines": [
+          "مشرق میں اصول دین بن جاتے ہیں",
+          "مغرب میں مگر مشین بن جاتے ہیں"
+        ]
+      },
+      {
+        "lines": [
+          "رہتا نہیں ایک بھی ہمارے پلّے",
+          "واں ایک کے تین تین بن جاتے ہیں"
+        ]
+      }
+    ],
+    "verification": {
+      "source": "Iqbal Academy Pakistan Unicode HTML",
+      "checkedOn": "2026-12-30",
+      "note": "Promoted from the full-book Academy import for batch generation."
+    }
+  },
+  "annotations": {
+    "verseAnnotations": [
+      {
+        "verseIndex": 0,
+        "explanationUrdu": "اس شعر میں شاعر مشرق اور مغرب کے رویوں کا موازنہ کر رہے ہیں۔ مشرق میں دین کے اصولوں پر بحث و مباحثہ زیادہ ہوتا ہے جبکہ مغرب میں انہی اصولوں یا نظریات کو عملی شکل دے کر مشین یا ٹیکنالوجی میں ڈھال دیا جاتا ہے۔",
+        "englishTranslation": "In the East, they become principles of religion; in the West, however, they become machines.",
+        "difficultWords": [
+          {
+            "term": "مشرق",
+            "meaningUrdu": "مشرقی ممالک"
+          },
+          {
+            "term": "اصول",
+            "meaningUrdu": "بنیادی قاعدے"
+          },
+          {
+            "term": "مغرب",
+            "meaningUrdu": "مغربی ممالک"
+          }
+        ]
+      },
+      {
+        "verseIndex": 1,
+        "explanationUrdu": "شاعر یہاں طنزیہ انداز میں کہہ رہے ہیں کہ ہمارے پاس کوئی بھی چیز یا اصول ٹھہرتا نہیں ہے، جبکہ مغرب میں ایک چیز سے تین نئی چیزیں بن جاتی ہیں، یعنی وہاں ترقی کی رفتار بہت تیز ہے۔",
+        "englishTranslation": "Not even one remains in our possession; there, one becomes three.",
+        "difficultWords": [
+          {
+            "term": "پلّے",
+            "meaningUrdu": "پاس یا قبضے میں"
+          },
+          {
+            "term": "واں",
+            "meaningUrdu": "وہاں"
+          }
+        ]
+      }
+    ],
+    "reflectionQuestion": "How does the poet contrast the Eastern focus on theoretical religion with the Western focus on practical application and industrial progress?",
+    "takeaway": "The poem uses satire to highlight the difference between the Eastern tendency to dwell on abstract principles and the Western tendency to transform ideas into tangible, productive technology.",
+    "themes": [
+      "Satire",
+      "East-West Comparison",
+      "Technological Progress",
+      "Cultural Critique"
+    ],
+    "historicalContext": {
+      "period": "1908 onwards",
+      "place": "Unknown",
+      "summaryUrdu": "یہ نظم بانگِ درا کے تیسرے حصے 'ظریفانہ' میں شامل ہے جو ۱۹۰۸ء کے بعد کی تخلیقات پر مشتمل ہے۔",
+      "summaryEnglish": "This poem is included in the third part of Bang-e-Dara titled 'Zarifana' (Humorous/Satirical), which contains works from 1908 onwards.",
+      "confidence": "likely",
+      "sourceNote": "Context is derived from the collection-level metadata provided for Bang-e-Dara Part 3."
+    },
+    "editorialWarnings": [
+      "The interpretation of 'machine' as purely technological is a common reading but may be subject to broader metaphorical analysis.",
+      "The term 'Zarifana' suggests a satirical tone, which should be considered when analyzing the poet's intent.",
+      "Historical context is based on the collection publication date; specific composition date for this poem is not provided."
+    ]
+  }
+}

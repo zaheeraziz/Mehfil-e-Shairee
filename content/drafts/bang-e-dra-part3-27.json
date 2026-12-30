@@ -1,0 +1,296 @@
+{
+  "schemaVersion": 1,
+  "id": "bang-e-dra-part3-27",
+  "status": "draft",
+  "generatedAt": "2026-12-30T05:33:17.905Z",
+  "generator": {
+    "provider": "google-gemini-ai-studio",
+    "model": "gemini-3.1-flash-lite"
+  },
+  "usage": {
+    "source": "generateContent.usageMetadata",
+    "inputTokens": 968,
+    "cachedInputTokens": 0,
+    "outputTokens": 1796,
+    "thinkingTokens": 0,
+    "totalTokens": 2764
+  },
+  "cost": {
+    "currency": "USD",
+    "tier": "paid-standard",
+    "inputUsd": 0.000242,
+    "uncachedInputUsd": 0.000242,
+    "cachedInputUsd": 0,
+    "outputUsd": 0.002694,
+    "totalUsd": 0.0029360000000000002,
+    "rates": {
+      "inputPerMillionTokens": 0.25,
+      "cachedInputPerMillionTokens": 0.025,
+      "outputPerMillionTokens": 1.5,
+      "outputIncludesThinking": true
+    },
+    "pricingCheckedOn": "2026-06-25",
+    "pricingSourceUrl": "https://ai.google.dev/gemini-api/docs/pricing"
+  },
+  "source": {
+    "id": "bang-e-dra-part3-27",
+    "title": "شفاخانۂ حجاز",
+    "sourceUrl": "https://www.allamaiqbal.com/poetry.php?bookbup=22&conType=ur&lang=4&lang_code=ur&orderno=120",
+    "legacySourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bang/text/part03/27.htm",
+    "sequence": 120,
+    "section": {
+      "key": "part3",
+      "kind": "poem",
+      "collection": "بانگِ درا · حصہ سوم (۱۹۰۸ء سے)"
+    },
+    "collection": "بانگِ درا · حصہ سوم (۱۹۰۸ء سے)",
+    "sourceChecked": true,
+    "importStatus": "reviewed_against_iqbal_academy_html",
+    "reviewNotes": [
+      "Promoted from full-book Academy import for batch generation.",
+      "Generated explanation, translation, context, and word meanings still require editorial review before public use."
+    ],
+    "lineCount": 16,
+    "comparedLineCount": 16,
+    "verses": [
+      {
+        "lines": [
+          "اک پیشوائے قوم نے اقبالؔ سے کہا",
+          "کھُلنے کو جدّہ میں ہے شفاخانۂ حجاز"
+        ],
+        "stanza": 1
+      },
+      {
+        "lines": [
+          "ہوتا ہے تیری خاک کا ہر ذرّہ بے قرار",
+          "سُنتا ہے تُو کسی سے جو افسانۂ حجاز"
+        ],
+        "stanza": 1
+      },
+      {
+        "lines": [
+          "دستِ جُنوں کو اپنے بڑھا جیب کی طرف",
+          "مشہور تُو جہاں میں ہے دیوانۂ حجاز"
+        ],
+        "stanza": 1
+      },
+      {
+        "lines": [
+          "دارالشّفا حوالیِ بطحا میں چاہیے",
+          "نبضِ مریض پنجۂ عیسیٰ میں چاہیے"
+        ],
+        "stanza": 1
+      },
+      {
+        "lines": [
+          "مَیں نے کہا کہ موت کے پردے میں ہے حیات",
+          "پوشیدہ جس طرح ہو حقیقت مجاز میں"
+        ],
+        "stanza": 2
+      },
+      {
+        "lines": [
+          "تلخابۂ اجل میں جو عاشق کو مِل گیا",
+          "پایا نہ خِضر نے مئے عمرِ دراز میں"
+        ],
+        "stanza": 2
+      },
+      {
+        "lines": [
+          "اوروں کو دیں حضور! یہ پیغامِ زندگی",
+          "مَیں موت ڈھُونڈتا ہوں زمینِ حجاز میں"
+        ],
+        "stanza": 2
+      },
+      {
+        "lines": [
+          "آئے ہیں آپ لے کے شفا کا پیام کیا",
+          "رکھتے ہیں اہلِ درد مسیحا سے کام کیا!"
+        ],
+        "stanza": 2
+      }
+    ],
+    "verification": {
+      "source": "Iqbal Academy Pakistan Unicode HTML",
+      "checkedOn": "2026-12-30",
+      "note": "Promoted from the full-book Academy import for batch generation."
+    }
+  },
+  "annotations": {
+    "verseAnnotations": [
+      {
+        "verseIndex": 0,
+        "explanationUrdu": "ایک قوم کے رہنما نے اقبال سے کہا کہ جدہ میں حجاز کا شفاخانہ کھلنے والا ہے۔ یہ مصرع ایک خبر یا اطلاع کی طرف اشارہ کرتا ہے۔",
+        "englishTranslation": "A leader of the nation said to Iqbal, that a hospital of Hejaz is about to open in Jeddah.",
+        "difficultWords": [
+          {
+            "term": "پیشوائے قوم",
+            "meaningUrdu": "قوم کا رہنما"
+          },
+          {
+            "term": "شفاخانۂ حجاز",
+            "meaningUrdu": "حجاز کا ہسپتال"
+          }
+        ]
+      },
+      {
+        "verseIndex": 1,
+        "explanationUrdu": "شاعر سے کہا جا رہا ہے کہ تمہارے وجود کا ہر ذرہ حجاز کی کہانی سن کر بے چین ہو جاتا ہے۔",
+        "englishTranslation": "Every particle of your dust becomes restless, when you hear the tale of Hejaz from someone.",
+        "difficultWords": [
+          {
+            "term": "خاک",
+            "meaningUrdu": "مٹی"
+          },
+          {
+            "term": "بے قرار",
+            "meaningUrdu": "بے چین"
+          },
+          {
+            "term": "افسانۂ حجاز",
+            "meaningUrdu": "حجاز کی کہانی"
+          }
+        ]
+      },
+      {
+        "verseIndex": 2,
+        "explanationUrdu": "یہاں جنون اور دیوانگی کو حجاز کی محبت سے جوڑا گیا ہے، یعنی اپنی محبت کا اظہار کرو کیونکہ تم حجاز کے دیوانے کے طور پر مشہور ہو۔",
+        "englishTranslation": "Extend your hand of madness towards your pocket, you are famous in the world as the madman of Hejaz.",
+        "difficultWords": [
+          {
+            "term": "دستِ جُنوں",
+            "meaningUrdu": "جنون کا ہاتھ"
+          },
+          {
+            "term": "جیب",
+            "meaningUrdu": "گریبان یا جیب"
+          },
+          {
+            "term": "دیوانۂ حجاز",
+            "meaningUrdu": "حجاز کا دیوانہ"
+          }
+        ]
+      },
+      {
+        "verseIndex": 3,
+        "explanationUrdu": "یہاں بطحا (مکہ) کے قریب شفاخانے کی ضرورت اور مسیحا (عیسیٰ علیہ السلام) کے ہاتھوں نبض دیکھنے کی خواہش کا اظہار کیا گیا ہے۔",
+        "englishTranslation": "A hospital is needed in the vicinity of Batha, the patient's pulse should be in the grip of a Messiah.",
+        "difficultWords": [
+          {
+            "term": "دارالشّفا",
+            "meaningUrdu": "ہسپتال"
+          },
+          {
+            "term": "حوالیِ بطحا",
+            "meaningUrdu": "مکہ کے ارد گرد کا علاقہ"
+          },
+          {
+            "term": "نبضِ مریض",
+            "meaningUrdu": "بیمار کی نبض"
+          },
+          {
+            "term": "پنجۂ عیسیٰ",
+            "meaningUrdu": "عیسیٰ علیہ السلام کا ہاتھ"
+          }
+        ]
+      },
+      {
+        "verseIndex": 4,
+        "explanationUrdu": "شاعر جواب دیتا ہے کہ موت کے پردے میں زندگی چھپی ہے، جیسے حقیقت مجاز کے پردے میں چھپی ہوتی ہے۔",
+        "englishTranslation": "I said that life is hidden in the veil of death, just as reality is hidden in metaphor.",
+        "difficultWords": [
+          {
+            "term": "پردے",
+            "meaningUrdu": "اوٹ"
+          },
+          {
+            "term": "حیات",
+            "meaningUrdu": "زندگی"
+          },
+          {
+            "term": "پوشیدہ",
+            "meaningUrdu": "چھپا ہوا"
+          },
+          {
+            "term": "حقیقت",
+            "meaningUrdu": "اصل"
+          },
+          {
+            "term": "مجاز",
+            "meaningUrdu": "ظاہری شکل"
+          }
+        ]
+      },
+      {
+        "verseIndex": 5,
+        "explanationUrdu": "موت کے تلخ تجربے میں جو لذت عاشق کو ملتی ہے، وہ خضر کو بھی لمبی عمر میں نہیں ملی۔",
+        "englishTranslation": "What the lover found in the bitter drink of death, Khizr did not find in the wine of long life.",
+        "difficultWords": [
+          {
+            "term": "تلخابۂ اجل",
+            "meaningUrdu": "موت کا کڑوا پانی"
+          },
+          {
+            "term": "مئے عمرِ دراز",
+            "meaningUrdu": "لمبی عمر کی شراب"
+          }
+        ]
+      },
+      {
+        "verseIndex": 6,
+        "explanationUrdu": "شاعر کہتا ہے کہ آپ یہ پیغامِ زندگی دوسروں کو دیں، مجھے تو حجاز کی زمین میں موت کی تلاش ہے۔",
+        "englishTranslation": "Give this message of life to others, sir! I am searching for death in the land of Hejaz.",
+        "difficultWords": [
+          {
+            "term": "پیغامِ زندگی",
+            "meaningUrdu": "زندگی کا پیغام"
+          },
+          {
+            "term": "زمینِ حجاز",
+            "meaningUrdu": "حجاز کی سرزمین"
+          }
+        ]
+      },
+      {
+        "verseIndex": 7,
+        "explanationUrdu": "شاعر سوال اٹھاتا ہے کہ کیا آپ شفا کا پیغام لے کر آئے ہیں؟ اہلِ درد کو مسیحا کی ضرورت نہیں ہوتی۔",
+        "englishTranslation": "Have you come bringing a message of healing? What do the people of pain have to do with a Messiah!",
+        "difficultWords": [
+          {
+            "term": "شفا",
+            "meaningUrdu": "صحت"
+          },
+          {
+            "term": "اہلِ درد",
+            "meaningUrdu": "درد مند لوگ"
+          },
+          {
+            "term": "مسیحا",
+            "meaningUrdu": "علاج کرنے والا"
+          }
+        ]
+      }
+    ],
+    "reflectionQuestion": "How does the poet contrast the conventional idea of healing with his own spiritual pursuit in the land of Hejaz?",
+    "takeaway": "The poem explores the tension between worldly solutions (like a hospital) and the spiritual longing of a lover who finds life within the concept of death.",
+    "themes": [
+      "Spiritual longing",
+      "Hejaz",
+      "Life and Death",
+      "Mysticism"
+    ],
+    "historicalContext": {
+      "period": "1908 onwards",
+      "place": "Unknown",
+      "summaryUrdu": "یہ نظم بانگِ درا کے تیسرے حصے میں شامل ہے جو ۱۹۰۸ء کے بعد کے کلام پر مشتمل ہے۔",
+      "summaryEnglish": "This poem is included in the third part of Bang-e-Dara, which consists of works from 1908 onwards.",
+      "confidence": "likely",
+      "sourceNote": "Context derived from the collection title provided in the source metadata."
+    },
+    "editorialWarnings": [
+      "The interpretation of 'death' as a spiritual state is a common literary trope in Iqbal's work but remains an interpretive choice.",
+      "The identity of the 'leader of the nation' mentioned in the first verse is not explicitly stated in the text.",
+      "The poem's specific date and place of composition are not provided in the source metadata."
+    ]
+  }
+}

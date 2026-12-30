@@ -1,0 +1,196 @@
+{
+  "schemaVersion": 1,
+  "id": "bang-e-dra-part1-ghazal-03",
+  "status": "draft",
+  "generatedAt": "2026-12-30T05:12:02.465Z",
+  "generator": {
+    "provider": "google-gemini-ai-studio",
+    "model": "gemini-3.1-flash-lite"
+  },
+  "usage": {
+    "source": "generateContent.usageMetadata",
+    "inputTokens": 849,
+    "cachedInputTokens": 0,
+    "outputTokens": 1161,
+    "thinkingTokens": 0,
+    "totalTokens": 2010
+  },
+  "cost": {
+    "currency": "USD",
+    "tier": "paid-standard",
+    "inputUsd": 0.00021225,
+    "uncachedInputUsd": 0.00021225,
+    "cachedInputUsd": 0,
+    "outputUsd": 0.0017415,
+    "totalUsd": 0.00195375,
+    "rates": {
+      "inputPerMillionTokens": 0.25,
+      "cachedInputPerMillionTokens": 0.025,
+      "outputPerMillionTokens": 1.5,
+      "outputIncludesThinking": true
+    },
+    "pricingCheckedOn": "2026-06-25",
+    "pricingSourceUrl": "https://ai.google.dev/gemini-api/docs/pricing"
+  },
+  "source": {
+    "id": "bang-e-dra-part1-ghazal-03",
+    "title": "عجب واعظ کی دیں‌داری ہے یا رب!",
+    "sourceUrl": "https://www.allamaiqbal.com/poetry.php?bookbup=22&conType=ur&lang=4&lang_code=ur&orderno=52",
+    "legacySourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bang/text/part01/ghazals/03.htm",
+    "sequence": 52,
+    "section": {
+      "key": "part1-ghazal",
+      "kind": "ghazal",
+      "collection": "بانگِ درا · حصہ اول (۱۹۰۵ء تک) · غزلیات"
+    },
+    "collection": "بانگِ درا · حصہ اول (۱۹۰۵ء تک) · غزلیات",
+    "sourceChecked": true,
+    "importStatus": "reviewed_against_iqbal_academy_html",
+    "reviewNotes": [
+      "Promoted from full-book Academy import for batch generation.",
+      "Generated explanation, translation, context, and word meanings still require editorial review before public use."
+    ],
+    "lineCount": 10,
+    "comparedLineCount": 10,
+    "verses": [
+      {
+        "lines": [
+          "عجب واعظ کی دیں‌داری ہے یا رب!",
+          "عداوت ہے اسے سارے جہاں سے"
+        ]
+      },
+      {
+        "lines": [
+          "کوئی اب تک نہ یہ سمجھا کہ انساں",
+          "کہاں جاتا ہے، آتا ہے کہاں سے"
+        ]
+      },
+      {
+        "lines": [
+          "وہیں سے رات کو ظلمت ملی ہے",
+          "چمک تارے نے پائی ہے جہاں سے"
+        ]
+      },
+      {
+        "lines": [
+          "ہم اپنی دردمندی کا فسانہ",
+          "سُنا کرتے ہیں اپنے رازداں سے"
+        ]
+      },
+      {
+        "lines": [
+          "بڑی باریک ہیں واعظ کی چالیں",
+          "لَرز جاتا ہے آوازِ اذاں سے"
+        ]
+      }
+    ],
+    "verification": {
+      "source": "Iqbal Academy Pakistan Unicode HTML",
+      "checkedOn": "2026-12-30",
+      "note": "Promoted from the full-book Academy import for batch generation."
+    }
+  },
+  "annotations": {
+    "verseAnnotations": [
+      {
+        "verseIndex": 0,
+        "explanationUrdu": "شاعر اس شعر میں ایک ایسے واعظ کے رویے پر حیرت کا اظہار کر رہے ہیں جو بظاہر دین دار ہے مگر اس کے دل میں پوری دنیا کے لیے نفرت بھری ہوئی ہے۔ یہ ایک تنقیدی انداز ہے جس میں دین داری اور انسانی ہمدردی کے تضاد کو دکھایا گیا ہے۔",
+        "englishTranslation": "O Lord, what a strange piety this preacher has! He bears enmity towards the entire world.",
+        "difficultWords": [
+          {
+            "term": "واعظ",
+            "meaningUrdu": "وعظ کرنے والا"
+          },
+          {
+            "term": "دیں‌داری",
+            "meaningUrdu": "مذہبی ہونے کی حالت"
+          },
+          {
+            "term": "عداوت",
+            "meaningUrdu": "دشمنی"
+          }
+        ]
+      },
+      {
+        "verseIndex": 1,
+        "explanationUrdu": "یہاں انسانی زندگی کے ابدی سوال کی طرف اشارہ ہے کہ انسان کی حقیقت کیا ہے اور وہ اس دنیا میں کہاں سے آیا ہے اور کہاں جائے گا۔ یہ ایک فلسفیانہ سوال ہے جس کا جواب عام فہم نہیں ہے۔",
+        "englishTranslation": "No one has understood yet, where man comes from and where he goes.",
+        "difficultWords": [
+          {
+            "term": "انساں",
+            "meaningUrdu": "انسان"
+          }
+        ]
+      },
+      {
+        "verseIndex": 2,
+        "explanationUrdu": "شاعر کائنات کے تضادات کی طرف اشارہ کر رہے ہیں کہ ایک ہی جگہ سے روشنی اور تاریکی دونوں کا ظہور ہوتا ہے۔ یہ قدرت کے نظام کی پیچیدگی کو ظاہر کرتا ہے۔",
+        "englishTranslation": "From the same place the night received darkness, from where the star received its brightness.",
+        "difficultWords": [
+          {
+            "term": "ظلمت",
+            "meaningUrdu": "اندھیرا"
+          }
+        ]
+      },
+      {
+        "verseIndex": 3,
+        "explanationUrdu": "شاعر اپنے دکھوں اور جذبات کے اظہار کے لیے کسی ایسے شخص کا ذکر کر رہے ہیں جو ان کے رازوں سے واقف ہے اور ان کی دردمندی کو سمجھ سکتا ہے۔",
+        "englishTranslation": "We narrate the story of our sympathetic heart to our confidant.",
+        "difficultWords": [
+          {
+            "term": "دردمندی",
+            "meaningUrdu": "ہمدردی کا جذبہ"
+          },
+          {
+            "term": "فسانہ",
+            "meaningUrdu": "کہانی"
+          },
+          {
+            "term": "رازداں",
+            "meaningUrdu": "بھید جاننے والا"
+          }
+        ]
+      },
+      {
+        "verseIndex": 4,
+        "explanationUrdu": "اس شعر میں واعظ کے منافقانہ کردار پر طنز کیا گیا ہے کہ وہ بظاہر اذان جیسی مقدس آواز سے لرزتا ہے مگر اس کی اپنی چالیں بہت پیچیدہ اور مکارانہ ہیں۔",
+        "englishTranslation": "The preacher's tactics are very subtle; he trembles at the sound of the call to prayer.",
+        "difficultWords": [
+          {
+            "term": "باریک",
+            "meaningUrdu": "پوشیدہ یا پیچیدہ"
+          },
+          {
+            "term": "لَرز",
+            "meaningUrdu": "کانپنا"
+          },
+          {
+            "term": "اذاں",
+            "meaningUrdu": "نماز کے لیے پکار"
+          }
+        ]
+      }
+    ],
+    "reflectionQuestion": "How does the poet contrast the outward appearance of the preacher with his inner character?",
+    "takeaway": "The poem highlights the tension between performative piety and genuine human empathy, suggesting that true spirituality should be rooted in love rather than enmity.",
+    "themes": [
+      "Hypocrisy",
+      "Existential inquiry",
+      "Nature of piety",
+      "Human suffering"
+    ],
+    "historicalContext": {
+      "period": "1905ء تک",
+      "place": "Unknown",
+      "summaryUrdu": "یہ غزل بانگِ درا کے پہلے حصے میں شامل ہے جو ۱۹۰۵ء تک کی تخلیقات پر مشتمل ہے۔",
+      "summaryEnglish": "This ghazal is included in the first part of Bang-e-Dara, which contains works written up to 1905.",
+      "confidence": "likely",
+      "sourceNote": "The collection context is verified, but specific poem-level metadata regarding time and place of composition is not provided."
+    },
+    "editorialWarnings": [
+      "The interpretation of the preacher's character as 'hypocritical' is a common literary reading but remains an interpretation of the text.",
+      "The philosophical inquiry in the second verse is open-ended and should not be treated as a definitive theological statement by the poet."
+    ]
+  }
+}

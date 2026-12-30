@@ -1,0 +1,217 @@
+{
+  "schemaVersion": 1,
+  "id": "bang-e-dra-part1-ghazal-10",
+  "status": "draft",
+  "generatedAt": "2026-12-30T05:15:09.288Z",
+  "generator": {
+    "provider": "google-gemini-ai-studio",
+    "model": "gemini-3.1-flash-lite"
+  },
+  "usage": {
+    "source": "generateContent.usageMetadata",
+    "inputTokens": 870,
+    "cachedInputTokens": 0,
+    "outputTokens": 1248,
+    "thinkingTokens": 0,
+    "totalTokens": 2118
+  },
+  "cost": {
+    "currency": "USD",
+    "tier": "paid-standard",
+    "inputUsd": 0.0002175,
+    "uncachedInputUsd": 0.0002175,
+    "cachedInputUsd": 0,
+    "outputUsd": 0.001872,
+    "totalUsd": 0.0020894999999999998,
+    "rates": {
+      "inputPerMillionTokens": 0.25,
+      "cachedInputPerMillionTokens": 0.025,
+      "outputPerMillionTokens": 1.5,
+      "outputIncludesThinking": true
+    },
+    "pricingCheckedOn": "2026-06-25",
+    "pricingSourceUrl": "https://ai.google.dev/gemini-api/docs/pricing"
+  },
+  "source": {
+    "id": "bang-e-dra-part1-ghazal-10",
+    "title": "ترے عشق کی انتہا چاہتا ہوں",
+    "sourceUrl": "https://www.allamaiqbal.com/poetry.php?bookbup=22&conType=ur&lang=4&lang_code=ur&orderno=59",
+    "legacySourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bang/text/part01/ghazals/10.htm",
+    "sequence": 59,
+    "section": {
+      "key": "part1-ghazal",
+      "kind": "ghazal",
+      "collection": "بانگِ درا · حصہ اول (۱۹۰۵ء تک) · غزلیات"
+    },
+    "collection": "بانگِ درا · حصہ اول (۱۹۰۵ء تک) · غزلیات",
+    "sourceChecked": true,
+    "importStatus": "reviewed_against_iqbal_academy_html",
+    "reviewNotes": [
+      "Promoted from full-book Academy import for batch generation.",
+      "Generated explanation, translation, context, and word meanings still require editorial review before public use."
+    ],
+    "lineCount": 12,
+    "comparedLineCount": 12,
+    "verses": [
+      {
+        "lines": [
+          "ترے عشق کی انتہا چاہتا ہوں",
+          "مری سادگی دیکھ کیا چاہتا ہوں"
+        ]
+      },
+      {
+        "lines": [
+          "ستم ہو کہ ہو وعدۂ بے حجابی",
+          "کوئی بات صبرآزما چاہتا ہوں"
+        ]
+      },
+      {
+        "lines": [
+          "یہ جنّت مبارک رہے زاہدوں کو",
+          "کہ میں آپ کا سامنا چاہتا ہوں"
+        ]
+      },
+      {
+        "lines": [
+          "ذرا سا تو دل ہوں مگر شوخ اتنا",
+          "وہی لن ترانی سُنا چاہتا ہوں"
+        ]
+      },
+      {
+        "lines": [
+          "کوئی دَم کا مہماں ہوں اے اہلِ محفل",
+          "چراغِ سحَر ہوں، بُجھا چاہتا ہوں"
+        ]
+      },
+      {
+        "lines": [
+          "بھری بزم میں راز کی بات کہہ دی",
+          "بڑا بے ادب ہوں، سزا چاہتا ہوں"
+        ]
+      }
+    ],
+    "verification": {
+      "source": "Iqbal Academy Pakistan Unicode HTML",
+      "checkedOn": "2026-12-30",
+      "note": "Promoted from the full-book Academy import for batch generation."
+    }
+  },
+  "annotations": {
+    "verseAnnotations": [
+      {
+        "verseIndex": 0,
+        "explanationUrdu": "شاعر اپنے محبوب سے عشق کی انتہا کا طلبگار ہے اور اپنی اس خواہش کو اپنی سادگی یا نادانی سے تعبیر کرتا ہے۔",
+        "englishTranslation": "I desire the extremity of Your love; look at my simplicity, what is it that I desire.",
+        "difficultWords": [
+          {
+            "term": "انتہا",
+            "meaningUrdu": "آخری حد"
+          },
+          {
+            "term": "سادگی",
+            "meaningUrdu": "سادہ لوحی"
+          }
+        ]
+      },
+      {
+        "verseIndex": 1,
+        "explanationUrdu": "شاعر محبوب کی طرف سے چاہے ظلم ہو یا بے حجابی کا وعدہ، وہ ایسی صورتحال کا خواہاں ہے جو اس کے صبر کا امتحان لے۔",
+        "englishTranslation": "Whether it be tyranny or a promise of unveiling, I desire something that tests my patience.",
+        "difficultWords": [
+          {
+            "term": "ستم",
+            "meaningUrdu": "ظلم"
+          },
+          {
+            "term": "وعدۂ بے حجابی",
+            "meaningUrdu": "سامنے آنے کا وعدہ"
+          },
+          {
+            "term": "صبرآزما",
+            "meaningUrdu": "صبر کا امتحان لینے والا"
+          }
+        ]
+      },
+      {
+        "verseIndex": 2,
+        "explanationUrdu": "شاعر زاہدوں کے لیے جنت کی خواہش کو چھوڑ کر محبوب کے دیدار کو ترجیح دیتا ہے۔",
+        "englishTranslation": "May this paradise be blessed for the ascetics, for I desire to face You.",
+        "difficultWords": [
+          {
+            "term": "زاہدوں",
+            "meaningUrdu": "پرہیزگاروں"
+          },
+          {
+            "term": "سامنا",
+            "meaningUrdu": "روبرو ہونا"
+          }
+        ]
+      },
+      {
+        "verseIndex": 3,
+        "explanationUrdu": "شاعر اپنے دل کی شوخی کا ذکر کرتا ہے کہ وہ چھوٹا سا ہونے کے باوجود محبوب سے وہی مطالبہ کرنے کی جرات رکھتا ہے جو حضرت موسیٰ نے کیا تھا۔",
+        "englishTranslation": "I am but a small heart, yet so bold; I desire to hear the same 'lan tarani' (you shall not see me).",
+        "difficultWords": [
+          {
+            "term": "شوخ",
+            "meaningUrdu": "گستاخ"
+          },
+          {
+            "term": "لن ترانی",
+            "meaningUrdu": "تم مجھے نہیں دیکھ سکتے"
+          }
+        ]
+      },
+      {
+        "verseIndex": 4,
+        "explanationUrdu": "شاعر خود کو صبح کے چراغ سے تشبیہ دیتا ہے جو بجھنے کے قریب ہے، یعنی اپنی زندگی کے آخری لمحات کا ذکر کر رہا ہے۔",
+        "englishTranslation": "I am a guest for a few moments, O people of the gathering; I am the lamp of dawn, I desire to be extinguished.",
+        "difficultWords": [
+          {
+            "term": "کوئی دَم",
+            "meaningUrdu": "تھوڑی دیر"
+          },
+          {
+            "term": "چراغِ سحَر",
+            "meaningUrdu": "صبح کا دیا"
+          }
+        ]
+      },
+      {
+        "verseIndex": 5,
+        "explanationUrdu": "شاعر نے محفل میں راز کی بات کہہ کر اپنی بے ادبی کا اعتراف کیا ہے اور اس پر سزا کا طلبگار ہے۔",
+        "englishTranslation": "I have spoken the secret in a full gathering; I am very impolite, I desire punishment.",
+        "difficultWords": [
+          {
+            "term": "بزم",
+            "meaningUrdu": "محفل"
+          },
+          {
+            "term": "بے ادب",
+            "meaningUrdu": "گستاخ"
+          }
+        ]
+      }
+    ],
+    "reflectionQuestion": "How does the poet reconcile the desire for divine closeness with the admission of his own 'impoliteness' or 'simplicity'?",
+    "takeaway": "The poem explores the tension between human longing for the divine and the inherent limitations and boldness of the human heart.",
+    "themes": [
+      "Ishq-e-Haqiqi",
+      "Longing",
+      "Humility",
+      "Boldness in Love"
+    ],
+    "historicalContext": {
+      "period": "1905ء تک",
+      "place": "Unknown",
+      "summaryUrdu": "یہ غزل بانگِ درا کے پہلے حصے میں شامل ہے جو ۱۹۰۵ء تک کی شاعری پر مشتمل ہے۔",
+      "summaryEnglish": "This ghazal is included in the first part of Bang-e-Dara, which contains poetry written up to 1905.",
+      "confidence": "likely",
+      "sourceNote": "Context is derived from the collection title provided in the metadata."
+    },
+    "editorialWarnings": [
+      "The interpretation of 'lan tarani' as a reference to the Quranic account of Moses is a common literary convention but remains an interpretive choice.",
+      "The biographical state of the poet at the time of writing is not explicitly stated in the source metadata."
+    ]
+  }
+}

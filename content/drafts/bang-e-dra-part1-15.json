@@ -1,0 +1,348 @@
+{
+  "schemaVersion": 1,
+  "id": "bang-e-dra-part1-15",
+  "status": "draft",
+  "generatedAt": "2026-12-30T04:55:35.997Z",
+  "generator": {
+    "provider": "google-gemini-ai-studio",
+    "model": "gemini-3.1-flash-lite"
+  },
+  "usage": {
+    "source": "generateContent.usageMetadata",
+    "inputTokens": 1003,
+    "cachedInputTokens": 0,
+    "outputTokens": 2175,
+    "thinkingTokens": 0,
+    "totalTokens": 3178
+  },
+  "cost": {
+    "currency": "USD",
+    "tier": "paid-standard",
+    "inputUsd": 0.00025075,
+    "uncachedInputUsd": 0.00025075,
+    "cachedInputUsd": 0,
+    "outputUsd": 0.0032624999999999998,
+    "totalUsd": 0.00351325,
+    "rates": {
+      "inputPerMillionTokens": 0.25,
+      "cachedInputPerMillionTokens": 0.025,
+      "outputPerMillionTokens": 1.5,
+      "outputIncludesThinking": true
+    },
+    "pricingCheckedOn": "2026-06-25",
+    "pricingSourceUrl": "https://ai.google.dev/gemini-api/docs/pricing"
+  },
+  "source": {
+    "id": "bang-e-dra-part1-15",
+    "title": "عقل و دِل",
+    "sourceUrl": "https://www.allamaiqbal.com/poetry.php?bookbup=22&conType=ur&lang=4&lang_code=ur&orderno=15",
+    "legacySourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bang/text/part01/15.htm",
+    "sequence": 15,
+    "section": {
+      "key": "part1",
+      "kind": "poem",
+      "collection": "بانگِ درا · حصہ اول (۱۹۰۵ء تک)"
+    },
+    "collection": "بانگِ درا · حصہ اول (۱۹۰۵ء تک)",
+    "sourceChecked": true,
+    "importStatus": "reviewed_against_iqbal_academy_html",
+    "reviewNotes": [
+      "Promoted from full-book Academy import for batch generation.",
+      "Generated explanation, translation, context, and word meanings still require editorial review before public use."
+    ],
+    "lineCount": 26,
+    "comparedLineCount": 26,
+    "verses": [
+      {
+        "lines": [
+          "عقل نے ایک دن یہ دل سے کہا",
+          "بھُولے بھٹکے کی رہنما ہُوں میں"
+        ]
+      },
+      {
+        "lines": [
+          "ہوں زمیں پر، گزر فلک پہ مرا",
+          "دیکھ تو کس قدر رسا ہوں میں"
+        ]
+      },
+      {
+        "lines": [
+          "کام دنیا میں رہبری ہے مرا",
+          "مثل خضرِ خجستہ پا ہوں میں"
+        ]
+      },
+      {
+        "lines": [
+          "ہوں مفسِّر کتابِ ہستی کی",
+          "مظہرِ شانِ کبریا ہوں میں"
+        ]
+      },
+      {
+        "lines": [
+          "بوند اک خون کی ہے تُو لیکن",
+          "غیرتِ لعلِ بے بہا ہوں میں"
+        ]
+      },
+      {
+        "lines": [
+          "دل نے سُن کر کہا یہ سب سچ ہے",
+          "پر مجھے بھی تو دیکھ، کیا ہوں میں"
+        ]
+      },
+      {
+        "lines": [
+          "رازِ ہستی کو تُو سمجھتی ہے",
+          "اور آنکھوں سے دیکھتا ہوں میں!"
+        ]
+      },
+      {
+        "lines": [
+          "ہے تجھے واسطہ مظاہر سے",
+          "اور باطن سے آشنا ہوں میں"
+        ]
+      },
+      {
+        "lines": [
+          "عِلم تجھ سے تو معرفت مجھ سے",
+          "تُو خدا جُو، خدا نما ہوں میں"
+        ]
+      },
+      {
+        "lines": [
+          "علم کی انتہا ہے بے تابی",
+          "اس مرض کی مگر دوا ہوں میں"
+        ]
+      },
+      {
+        "lines": [
+          "شمع تُو محفلِ صداقت کی",
+          "حُسن کی بزم کا دِیا ہوں میں"
+        ]
+      },
+      {
+        "lines": [
+          "تُو زمان و مکاں سے رشتہ بپا",
+          "طائرِ سِدرہ آشنا ہوں میں"
+        ]
+      },
+      {
+        "lines": [
+          "کس بلندی پہ ہے مقام مرا",
+          "عرش ربِّ جلیل کا ہوں میں!"
+        ]
+      }
+    ],
+    "verification": {
+      "source": "Iqbal Academy Pakistan Unicode HTML",
+      "checkedOn": "2026-12-30",
+      "note": "Promoted from the full-book Academy import for batch generation."
+    }
+  },
+  "annotations": {
+    "verseAnnotations": [
+      {
+        "verseIndex": 0,
+        "explanationUrdu": "عقل اپنے آپ کو انسان کی رہنمائی کرنے والی طاقت کے طور پر پیش کر رہی ہے جو بھٹکے ہوئے لوگوں کو راستہ دکھاتی ہے۔",
+        "englishTranslation": "One day Reason said to the Heart, 'I am the guide for those who have lost their way.'",
+        "difficultWords": [
+          {
+            "term": "بھُولے بھٹکے",
+            "meaningUrdu": "گمراہ یا راستہ بھول جانے والے"
+          },
+          {
+            "term": "رہنما",
+            "meaningUrdu": "راستہ دکھانے والا"
+          }
+        ]
+      },
+      {
+        "verseIndex": 1,
+        "explanationUrdu": "عقل اپنی وسعت اور رسائی کا ذکر کر رہی ہے کہ اس کا تعلق زمین سے ہے مگر اس کی پہنچ آسمانوں تک ہے۔",
+        "englishTranslation": "I am on the earth, yet my passage is in the heavens; see how capable I am.",
+        "difficultWords": [
+          {
+            "term": "فلک",
+            "meaningUrdu": "آسمان"
+          },
+          {
+            "term": "رسا",
+            "meaningUrdu": "پہنچ رکھنے والا"
+          }
+        ]
+      },
+      {
+        "verseIndex": 2,
+        "explanationUrdu": "عقل خود کو حضرت خضر علیہ السلام سے تشبیہ دے رہی ہے جو لوگوں کو منزل تک پہنچانے میں مدد کرتے ہیں۔",
+        "englishTranslation": "My work in the world is guidance; I am like the auspicious-footed Khizr.",
+        "difficultWords": [
+          {
+            "term": "رہبری",
+            "meaningUrdu": "راستہ دکھانا"
+          },
+          {
+            "term": "خضرِ خجستہ پا",
+            "meaningUrdu": "مبارک قدموں والے حضرت خضر"
+          }
+        ]
+      },
+      {
+        "verseIndex": 3,
+        "explanationUrdu": "عقل کائنات کے اسرار کو سمجھنے اور خدا کی شان کو ظاہر کرنے کا دعویٰ کر رہی ہے۔",
+        "englishTranslation": "I am the interpreter of the book of existence; I am the manifestation of the glory of the Almighty.",
+        "difficultWords": [
+          {
+            "term": "مفسِّر",
+            "meaningUrdu": "تشریح کرنے والا"
+          },
+          {
+            "term": "مظہر",
+            "meaningUrdu": "ظاہر کرنے والا"
+          }
+        ]
+      },
+      {
+        "verseIndex": 4,
+        "explanationUrdu": "عقل دل کی حقارت کرتے ہوئے خود کو قیمتی لعل سے بہتر قرار دے رہی ہے۔",
+        "englishTranslation": "You are but a drop of blood, yet I am the envy of the priceless ruby.",
+        "difficultWords": [
+          {
+            "term": "غیرتِ",
+            "meaningUrdu": "حسد یا مقابلہ کرنے والی"
+          },
+          {
+            "term": "لعلِ بے بہا",
+            "meaningUrdu": "قیمتی پتھر"
+          }
+        ]
+      },
+      {
+        "verseIndex": 5,
+        "explanationUrdu": "دل عقل کی باتوں کو تسلیم کرنے کے بعد اب اپنی اہمیت اور مقام کے بارے میں سوال اٹھا رہا ہے۔",
+        "englishTranslation": "The Heart heard this and said, 'All this is true, but look at me too, what I am.'",
+        "difficultWords": []
+      },
+      {
+        "verseIndex": 6,
+        "explanationUrdu": "دل عقل اور اپنے درمیان فرق واضح کر رہا ہے کہ عقل صرف جانتی ہے جبکہ دل حقیقت کو براہِ راست دیکھتا ہے۔",
+        "englishTranslation": "You understand the secret of existence, and I see it with my eyes!",
+        "difficultWords": [
+          {
+            "term": "رازِ ہستی",
+            "meaningUrdu": "زندگی کا بھید"
+          }
+        ]
+      },
+      {
+        "verseIndex": 7,
+        "explanationUrdu": "دل کا کہنا ہے کہ عقل کا تعلق ظاہری چیزوں سے ہے جبکہ دل باطن کی گہرائیوں سے واقف ہے۔",
+        "englishTranslation": "You have a connection with the manifestations, and I am acquainted with the inner reality.",
+        "difficultWords": [
+          {
+            "term": "مظاہر",
+            "meaningUrdu": "ظاہری چیزیں"
+          },
+          {
+            "term": "باطن",
+            "meaningUrdu": "اندرونی حقیقت"
+          }
+        ]
+      },
+      {
+        "verseIndex": 8,
+        "explanationUrdu": "دل عقل اور اپنے مقام کا موازنہ کر رہا ہے کہ عقل علم دیتی ہے اور دل معرفت، عقل خدا کو تلاش کرتی ہے اور دل خدا کا جلوہ دکھاتا ہے۔",
+        "englishTranslation": "Knowledge is from you, but gnosis is from me; you are a seeker of God, I am the one who shows God.",
+        "difficultWords": [
+          {
+            "term": "معرفت",
+            "meaningUrdu": "پہچان یا عرفان"
+          },
+          {
+            "term": "خدا جُو",
+            "meaningUrdu": "خدا کو تلاش کرنے والا"
+          }
+        ]
+      },
+      {
+        "verseIndex": 9,
+        "explanationUrdu": "دل عقل کی بے چینی کا ذکر کر رہا ہے اور خود کو اس بے چینی کا علاج بتا رہا ہے۔",
+        "englishTranslation": "The end of knowledge is restlessness, but I am the cure for this ailment.",
+        "difficultWords": [
+          {
+            "term": "بے تابی",
+            "meaningUrdu": "بے چینی"
+          },
+          {
+            "term": "مرض",
+            "meaningUrdu": "بیماری"
+          }
+        ]
+      },
+      {
+        "verseIndex": 10,
+        "explanationUrdu": "دل عقل کو صداقت کی محفل کی شمع اور خود کو حسن کی بزم کا دیا قرار دے رہا ہے۔",
+        "englishTranslation": "You are the candle of the assembly of truth; I am the lamp of the gathering of beauty.",
+        "difficultWords": [
+          {
+            "term": "محفلِ صداقت",
+            "meaningUrdu": "سچائی کی محفل"
+          },
+          {
+            "term": "بزم",
+            "meaningUrdu": "محفل"
+          }
+        ]
+      },
+      {
+        "verseIndex": 11,
+        "explanationUrdu": "دل عقل کو دنیاوی حدود کا پابند اور خود کو بلند تر روحانی مقامات کا شناسا بتا رہا ہے۔",
+        "englishTranslation": "You are bound to time and space; I am acquainted with the bird of the Lote tree (Sidra).",
+        "difficultWords": [
+          {
+            "term": "زمان و مکاں",
+            "meaningUrdu": "وقت اور جگہ"
+          },
+          {
+            "term": "طائرِ سِدرہ",
+            "meaningUrdu": "سدرۃ المنتہیٰ کا پرندہ"
+          }
+        ]
+      },
+      {
+        "verseIndex": 12,
+        "explanationUrdu": "دل اپنے مقام کی بلندی کا اظہار کر رہا ہے کہ وہ ربِ جلیل کے عرش کا مسکن ہے۔",
+        "englishTranslation": "At what height is my station; I am the throne of the Majestic Lord!",
+        "difficultWords": [
+          {
+            "term": "بلندی",
+            "meaningUrdu": "اونچائی"
+          },
+          {
+            "term": "عرش",
+            "meaningUrdu": "تخت"
+          }
+        ]
+      }
+    ],
+    "reflectionQuestion": "How does the dialogue between Reason and Heart reflect the tension between intellectual analysis and spiritual intuition in human experience?",
+    "takeaway": "The poem illustrates that while Reason provides necessary guidance and knowledge of the material world, the Heart offers a deeper, intuitive connection to spiritual truth and divine presence.",
+    "themes": [
+      "Reason vs. Heart",
+      "Knowledge vs. Gnosis",
+      "Spiritual Intuition",
+      "Human Nature"
+    ],
+    "historicalContext": {
+      "period": "1905ء تک",
+      "place": "Unknown",
+      "summaryUrdu": "یہ نظم بانگِ درا کے پہلے حصے میں شامل ہے جو علامہ اقبال کی ۱۹۰۵ء تک کی شاعری پر مشتمل ہے۔",
+      "summaryEnglish": "This poem is included in the first part of Bang-e-Dara, which contains Allama Iqbal's poetry written up to 1905.",
+      "confidence": "likely",
+      "sourceNote": "Context derived from the collection title provided in the metadata."
+    },
+    "editorialWarnings": [
+      "The interpretation of 'Heart' as the throne of God is a metaphorical claim and should not be taken as a literal theological statement.",
+      "The identification of 'Reason' as 'Khizr' is a poetic device used by the author and is subject to multiple literary interpretations.",
+      "The historical context is based on the collection publication date; specific composition date and location are not provided."
+    ]
+  }
+}

@@ -1,0 +1,321 @@
+{
+  "schemaVersion": 1,
+  "id": "bang-e-dra-part3-ghazal-03",
+  "status": "draft",
+  "generatedAt": "2026-12-30T05:49:55.042Z",
+  "generator": {
+    "provider": "google-gemini-ai-studio",
+    "model": "gemini-3.1-flash-lite"
+  },
+  "usage": {
+    "source": "generateContent.usageMetadata",
+    "inputTokens": 1039,
+    "cachedInputTokens": 0,
+    "outputTokens": 2104,
+    "thinkingTokens": 0,
+    "totalTokens": 3143
+  },
+  "cost": {
+    "currency": "USD",
+    "tier": "paid-standard",
+    "inputUsd": 0.00025975,
+    "uncachedInputUsd": 0.00025975,
+    "cachedInputUsd": 0,
+    "outputUsd": 0.003156,
+    "totalUsd": 0.00341575,
+    "rates": {
+      "inputPerMillionTokens": 0.25,
+      "cachedInputPerMillionTokens": 0.025,
+      "outputPerMillionTokens": 1.5,
+      "outputIncludesThinking": true
+    },
+    "pricingCheckedOn": "2026-06-25",
+    "pricingSourceUrl": "https://ai.google.dev/gemini-api/docs/pricing"
+  },
+  "source": {
+    "id": "bang-e-dra-part3-ghazal-03",
+    "title": "نالہ ہے بُلبلِ شوریدہ ترا خام ابھی",
+    "sourceUrl": "https://www.allamaiqbal.com/poetry.php?bookbup=22&conType=ur&lang=4&lang_code=ur&orderno=166",
+    "legacySourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bang/text/part03/Ghazals/03.htm",
+    "sequence": 166,
+    "section": {
+      "key": "part3-ghazal",
+      "kind": "ghazal",
+      "collection": "بانگِ درا · حصہ سوم (۱۹۰۸ء سے) · غزلیات"
+    },
+    "collection": "بانگِ درا · حصہ سوم (۱۹۰۸ء سے) · غزلیات",
+    "sourceChecked": true,
+    "importStatus": "reviewed_against_iqbal_academy_html",
+    "reviewNotes": [
+      "Promoted from full-book Academy import for batch generation.",
+      "Generated explanation, translation, context, and word meanings still require editorial review before public use."
+    ],
+    "lineCount": 20,
+    "comparedLineCount": 20,
+    "verses": [
+      {
+        "lines": [
+          "نالہ ہے بُلبلِ شوریدہ ترا خام ابھی",
+          "اپنے سینے میں اسے اور ذرا تھام ابھی"
+        ]
+      },
+      {
+        "lines": [
+          "پُختہ ہوتی ہے اگر مصلحت اندیش ہو عقل",
+          "عشق ہو مصلحت اندیش تو ہے خام ابھی"
+        ]
+      },
+      {
+        "lines": [
+          "بے خطر کود پڑا آتشِ نمرود میں عشق",
+          "عقل ہے محوِ تماشائے لبِ بام ابھی"
+        ]
+      },
+      {
+        "lines": [
+          "عشق فرمودۂ قاصد سے سبک گامِ عمل",
+          "عقل سمجھی ہی نہیں معنیِ پیغام ابھی"
+        ]
+      },
+      {
+        "lines": [
+          "شیوۂ عشق ہے آزادی و دہر آشوبی",
+          "تو ہے زُنّاریِ بُت خانۂ ایّام ابھی"
+        ]
+      },
+      {
+        "lines": [
+          "عُذرِ پرہیز پہ کہتا ہے بگڑ کر ساقی",
+          "ہے ترے دل میں وہی کاوشِ انجام ابھی"
+        ]
+      },
+      {
+        "lines": [
+          "سعیِ پیہم ہے ترازُوئے کم و کیفِ حیات",
+          "تیری میزاں ہے شمارِ سحَر و شام ابھی"
+        ]
+      },
+      {
+        "lines": [
+          "ابرِ نیساں! یہ تنک بخشیِ شبنم کب تک",
+          "مرے کُہسار کے لالے ہیں تہی جام ابھی"
+        ]
+      },
+      {
+        "lines": [
+          "بادہ گردانِ عجَم وہ، عَربی میری شراب",
+          "مرے ساغر سے جھجکتے ہیں مے آشام ابھی"
+        ]
+      },
+      {
+        "lines": [
+          "خبر اقبالؔ کی لائی ہے گلستاں سے نسیم",
+          "نَو گرفتار پھڑکتا ہے تہِ دام ابھی"
+        ]
+      }
+    ],
+    "verification": {
+      "source": "Iqbal Academy Pakistan Unicode HTML",
+      "checkedOn": "2026-12-30",
+      "note": "Promoted from the full-book Academy import for batch generation."
+    }
+  },
+  "annotations": {
+    "verseAnnotations": [
+      {
+        "verseIndex": 0,
+        "explanationUrdu": "شاعر اپنے جذبات یا نالے کو مخاطب کر کے کہتا ہے کہ ابھی تمہارا اظہارِ غم مکمل نہیں ہے، اسے مزید گہرائی اور پختگی کی ضرورت ہے۔",
+        "englishTranslation": "Your lament, O restless nightingale, is still immature; hold it within your breast a little longer.",
+        "difficultWords": [
+          {
+            "term": "نالہ",
+            "meaningUrdu": "فریاد"
+          },
+          {
+            "term": "بُلبلِ شوریدہ",
+            "meaningUrdu": "بے چین بلبل"
+          },
+          {
+            "term": "خام",
+            "meaningUrdu": "ناپختہ"
+          }
+        ]
+      },
+      {
+        "verseIndex": 1,
+        "explanationUrdu": "یہاں عقل اور عشق کا موازنہ کیا گیا ہے۔ عقل مصلحت اندیش ہو تو پختہ ہوتی ہے، لیکن اگر عشق مصلحت اندیش ہو جائے تو وہ اپنی اصل روح کھو دیتا ہے۔",
+        "englishTranslation": "Reason becomes mature if it is prudent; if love is prudent, it remains immature.",
+        "difficultWords": [
+          {
+            "term": "پُختہ",
+            "meaningUrdu": "مضبوط"
+          },
+          {
+            "term": "مصلحت اندیش",
+            "meaningUrdu": "دور اندیش"
+          }
+        ]
+      },
+      {
+        "verseIndex": 2,
+        "explanationUrdu": "عشق کی بے باکی اور عقل کی احتیاط کا ذکر ہے۔ عشق نمرود کی آگ میں کودنے کی ہمت رکھتا ہے جبکہ عقل دور سے تماشا دیکھتی ہے۔",
+        "englishTranslation": "Love jumped into the fire of Nimrod without fear; reason is still busy watching the spectacle from the rooftop.",
+        "difficultWords": [
+          {
+            "term": "بے خطر",
+            "meaningUrdu": "بلا خوف"
+          },
+          {
+            "term": "آتشِ نمرود",
+            "meaningUrdu": "نمرود کی آگ"
+          },
+          {
+            "term": "محوِ تماشائے",
+            "meaningUrdu": "تماشا دیکھنے میں مصروف"
+          }
+        ]
+      },
+      {
+        "verseIndex": 3,
+        "explanationUrdu": "عشق پیغامِ حق پر فوراً عمل پیرا ہوتا ہے، جبکہ عقل ابھی تک اس پیغام کے گہرے مفہوم کو سمجھنے سے قاصر ہے۔",
+        "englishTranslation": "Love is swift in action upon the messenger's command; reason has not yet understood the meaning of the message.",
+        "difficultWords": [
+          {
+            "term": "سبک گامِ عمل",
+            "meaningUrdu": "عمل میں تیز"
+          },
+          {
+            "term": "پیغام",
+            "meaningUrdu": "سندیسہ"
+          }
+        ]
+      },
+      {
+        "verseIndex": 4,
+        "explanationUrdu": "عشق کا راستہ آزادی اور ہنگامہ خیزی ہے، جبکہ مخاطب ابھی تک دنیاوی بندھنوں میں جکڑا ہوا ہے۔",
+        "englishTranslation": "The way of love is freedom and world-shaking; you are still a devotee of the idol-house of time.",
+        "difficultWords": [
+          {
+            "term": "شیوۂ",
+            "meaningUrdu": "طریقہ"
+          },
+          {
+            "term": "دہر آشوبی",
+            "meaningUrdu": "دنیا میں ہنگامہ برپا کرنا"
+          },
+          {
+            "term": "زُنّاریِ",
+            "meaningUrdu": "زنار باندھنے والا"
+          }
+        ]
+      },
+      {
+        "verseIndex": 5,
+        "explanationUrdu": "ساقی پرہیز کے عذر پر ناراض ہوتا ہے کیونکہ وہ جانتا ہے کہ انسان کے دل میں ابھی بھی انجام کی فکر اور خواہشات باقی ہیں۔",
+        "englishTranslation": "The cup-bearer gets angry at the excuse of abstinence; there is still that anxiety of the end in your heart.",
+        "difficultWords": [
+          {
+            "term": "عُذرِ پرہیز",
+            "meaningUrdu": "پرہیز کا بہانہ"
+          },
+          {
+            "term": "کاوشِ انجام",
+            "meaningUrdu": "انجام کی فکر"
+          }
+        ]
+      },
+      {
+        "verseIndex": 6,
+        "explanationUrdu": "زندگی کی قدر و قیمت مسلسل جدوجہد سے ہے، لیکن مخاطب ابھی تک صرف صبح و شام کے شمار میں الجھا ہوا ہے۔",
+        "englishTranslation": "Constant struggle is the scale for the quality of life; your balance is still just a count of morning and evening.",
+        "difficultWords": [
+          {
+            "term": "سعیِ پیہم",
+            "meaningUrdu": "مسلسل کوشش"
+          },
+          {
+            "term": "ترازُوئے",
+            "meaningUrdu": "ترازو"
+          },
+          {
+            "term": "میزاں",
+            "meaningUrdu": "ترازو"
+          }
+        ]
+      },
+      {
+        "verseIndex": 7,
+        "explanationUrdu": "شاعر ابرِ نیساں سے مخاطب ہو کر کہتا ہے کہ کب تک معمولی فیض ملتا رہے گا، میرے پہاڑوں کے لالے ابھی تک پیاسے ہیں۔",
+        "englishTranslation": "O cloud of spring! How long this meager gift of dew? The tulips of my mountains are still empty-cupped.",
+        "difficultWords": [
+          {
+            "term": "ابرِ نیساں",
+            "meaningUrdu": "نیساں کا بادل"
+          },
+          {
+            "term": "تنک بخشیِ",
+            "meaningUrdu": "کم عطا کرنا"
+          },
+          {
+            "term": "تہی جام",
+            "meaningUrdu": "خالی پیالہ"
+          }
+        ]
+      },
+      {
+        "verseIndex": 8,
+        "explanationUrdu": "شاعر اپنی شاعری کی تاثیر اور اس کی انفرادیت کا ذکر کر رہا ہے کہ لوگ ابھی اس کے کلام سے پوری طرح فیض یاب ہونے میں ہچکچاتے ہیں۔",
+        "englishTranslation": "They are the wine-servers of Persia, my wine is Arabic; the wine-drinkers still hesitate at my cup.",
+        "difficultWords": [
+          {
+            "term": "بادہ گردانِ",
+            "meaningUrdu": "شراب پلانے والے"
+          },
+          {
+            "term": "مے آشام",
+            "meaningUrdu": "شراب پینے والے"
+          }
+        ]
+      },
+      {
+        "verseIndex": 9,
+        "explanationUrdu": "اقبال اپنی شاعری کی کیفیت بیان کرتے ہیں کہ وہ ابھی تک دنیاوی یا جذباتی قید میں گرفتار ہو کر تڑپ رہے ہیں۔",
+        "englishTranslation": "The breeze has brought news of Iqbal from the garden; the newly captured one still flutters under the net.",
+        "difficultWords": [
+          {
+            "term": "نسیم",
+            "meaningUrdu": "ٹھنڈی ہوا"
+          },
+          {
+            "term": "نَو گرفتار",
+            "meaningUrdu": "نیا قیدی"
+          },
+          {
+            "term": "تہِ دام",
+            "meaningUrdu": "جال کے نیچے"
+          }
+        ]
+      }
+    ],
+    "reflectionQuestion": "How does the poet contrast the nature of 'Reason' (Aql) and 'Love' (Ishq) throughout the poem?",
+    "takeaway": "The poem emphasizes that true spiritual and creative growth requires moving beyond mere worldly prudence and embracing the risks of passionate commitment.",
+    "themes": [
+      "Ishq vs Aql",
+      "Spiritual growth",
+      "Self-realization",
+      "The nature of struggle"
+    ],
+    "historicalContext": {
+      "period": "1908 onwards",
+      "place": "Unknown",
+      "summaryUrdu": "یہ غزل بانگِ درا کے تیسرے حصے میں شامل ہے جو ۱۹۰۸ء کے بعد کی تخلیقات پر مشتمل ہے۔",
+      "summaryEnglish": "This ghazal is part of the third section of Bang-e-Dara, which contains works written from 1908 onwards.",
+      "confidence": "likely",
+      "sourceNote": "Context derived from the collection title provided in the metadata."
+    },
+    "editorialWarnings": [
+      "The interpretation of 'Ishq' and 'Aql' as binary opposites is a common literary trope in Iqbal's work but should not be treated as a rigid philosophical definition.",
+      "The historical context is based on the collection's publication timeline and does not specify the exact date of this poem's composition."
+    ]
+  }
+}

@@ -1,0 +1,200 @@
+{
+  "schemaVersion": 1,
+  "id": "bang-e-dra-part2-20",
+  "status": "draft",
+  "generatedAt": "2026-12-30T05:22:35.431Z",
+  "generator": {
+    "provider": "google-gemini-ai-studio",
+    "model": "gemini-3.1-flash-lite"
+  },
+  "usage": {
+    "source": "generateContent.usageMetadata",
+    "inputTokens": 837,
+    "cachedInputTokens": 0,
+    "outputTokens": 1094,
+    "thinkingTokens": 0,
+    "totalTokens": 1931
+  },
+  "cost": {
+    "currency": "USD",
+    "tier": "paid-standard",
+    "inputUsd": 0.00020925,
+    "uncachedInputUsd": 0.00020925,
+    "cachedInputUsd": 0,
+    "outputUsd": 0.0016409999999999999,
+    "totalUsd": 0.00185025,
+    "rates": {
+      "inputPerMillionTokens": 0.25,
+      "cachedInputPerMillionTokens": 0.025,
+      "outputPerMillionTokens": 1.5,
+      "outputIncludesThinking": true
+    },
+    "pricingCheckedOn": "2026-06-25",
+    "pricingSourceUrl": "https://ai.google.dev/gemini-api/docs/pricing"
+  },
+  "source": {
+    "id": "bang-e-dra-part2-20",
+    "title": "تنہائی",
+    "sourceUrl": "https://www.allamaiqbal.com/poetry.php?bookbup=22&conType=ur&lang=4&lang_code=ur&orderno=82",
+    "legacySourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bang/text/part02/20.htm",
+    "sequence": 82,
+    "section": {
+      "key": "part2",
+      "kind": "poem",
+      "collection": "بانگِ درا · حصہ دوم (۱۹۰۵ء سے ۱۹۰۸ء تک)"
+    },
+    "collection": "بانگِ درا · حصہ دوم (۱۹۰۵ء سے ۱۹۰۸ء تک)",
+    "sourceChecked": true,
+    "importStatus": "reviewed_against_iqbal_academy_html",
+    "reviewNotes": [
+      "Promoted from full-book Academy import for batch generation.",
+      "Generated explanation, translation, context, and word meanings still require editorial review before public use."
+    ],
+    "lineCount": 10,
+    "comparedLineCount": 10,
+    "verses": [
+      {
+        "lines": [
+          "تنہائیِ شب میں ہے حزیں کیا",
+          "انجم نہیں تیرے ہم نشیں کیا؟"
+        ]
+      },
+      {
+        "lines": [
+          "یہ رفعتِ آسمانِ خاموش",
+          "خوابیدہ زمیں، جہانِ خاموش"
+        ]
+      },
+      {
+        "lines": [
+          "یہ چاند، یہ دشت و در، یہ کُہسار",
+          "فطرت ہے تمام نسترن زار"
+        ]
+      },
+      {
+        "lines": [
+          "موتی خوش رنگ، پیارے پیارے",
+          "یعنی ترے آنسوؤں کے تارے"
+        ]
+      },
+      {
+        "lines": [
+          "کس شے کی تجھے ہوَس ہے اے دل!",
+          "قُدرت تری ہم نفَس ہے اے دل!"
+        ]
+      }
+    ],
+    "verification": {
+      "source": "Iqbal Academy Pakistan Unicode HTML",
+      "checkedOn": "2026-12-30",
+      "note": "Promoted from the full-book Academy import for batch generation."
+    }
+  },
+  "annotations": {
+    "verseAnnotations": [
+      {
+        "verseIndex": 0,
+        "explanationUrdu": "شاعر رات کی تنہائی میں خود سے یا کسی اور سے سوال کر رہا ہے کہ کیا تم اداس ہو، جبکہ آسمان کے ستارے تمہارے ساتھ موجود ہیں۔",
+        "englishTranslation": "Why are you sad in the loneliness of the night? Are the stars not your companions?",
+        "difficultWords": [
+          {
+            "term": "تنہائیِ شب",
+            "meaningUrdu": "رات کا اکیلا پن"
+          },
+          {
+            "term": "حزیں",
+            "meaningUrdu": "غمگین"
+          },
+          {
+            "term": "انجم",
+            "meaningUrdu": "ستارے"
+          },
+          {
+            "term": "ہم نشیں",
+            "meaningUrdu": "ساتھ بیٹھنے والے"
+          }
+        ]
+      },
+      {
+        "verseIndex": 1,
+        "explanationUrdu": "یہاں کائنات کی خاموشی اور سکون کا ذکر ہے، جہاں آسمان بلند اور زمین سوئی ہوئی محسوس ہوتی ہے۔",
+        "englishTranslation": "This height of the silent sky, the sleeping earth, the silent world.",
+        "difficultWords": [
+          {
+            "term": "رفعت",
+            "meaningUrdu": "بلندی"
+          },
+          {
+            "term": "خوابیدہ",
+            "meaningUrdu": "سوئی ہوئی"
+          }
+        ]
+      },
+      {
+        "verseIndex": 2,
+        "explanationUrdu": "شاعر فطرت کے مختلف مناظر جیسے چاند، پہاڑ اور جنگل کا ذکر کر کے اسے ایک پھولوں سے بھرے باغ سے تشبیہ دے رہا ہے۔",
+        "englishTranslation": "This moon, these plains and doors, these mountains; nature is entirely a garden of narcissus.",
+        "difficultWords": [
+          {
+            "term": "دشت و در",
+            "meaningUrdu": "جنگل اور دروازے"
+          },
+          {
+            "term": "کُہسار",
+            "meaningUrdu": "پہاڑی سلسلہ"
+          },
+          {
+            "term": "نسترن زار",
+            "meaningUrdu": "نسترن کے پھولوں کا باغ"
+          }
+        ]
+      },
+      {
+        "verseIndex": 3,
+        "explanationUrdu": "یہاں آنسوؤں کو ستاروں سے تشبیہ دی گئی ہے، جو خوبصورت اور چمکدار ہیں۔",
+        "englishTranslation": "Beautiful, lovely pearls; that is to say, the stars of your tears.",
+        "difficultWords": [
+          {
+            "term": "خوش رنگ",
+            "meaningUrdu": "اچھے رنگ والے"
+          }
+        ]
+      },
+      {
+        "verseIndex": 4,
+        "explanationUrdu": "شاعر دل کو مخاطب کر کے پوچھتا ہے کہ اسے کس چیز کی خواہش ہے، جبکہ قدرت خود اس کی ساتھی ہے۔",
+        "englishTranslation": "For what thing do you have a desire, O heart! Nature is your companion, O heart!",
+        "difficultWords": [
+          {
+            "term": "ہوَس",
+            "meaningUrdu": "خواہش"
+          },
+          {
+            "term": "ہم نفَس",
+            "meaningUrdu": "ساتھ سانس لینے والا"
+          }
+        ]
+      }
+    ],
+    "reflectionQuestion": "How does the poet use the imagery of nature to address the feeling of human loneliness?",
+    "takeaway": "The poem suggests that nature is not an indifferent backdrop but a constant companion that can alleviate human sorrow.",
+    "themes": [
+      "Nature",
+      "Loneliness",
+      "Companionship",
+      "Reflection"
+    ],
+    "historicalContext": {
+      "period": "1905-1908",
+      "place": "Unknown",
+      "summaryUrdu": "یہ نظم بانگِ درا کے دوسرے حصے میں شامل ہے جو ۱۹۰۵ء سے ۱۹۰۸ء کے درمیان لکھی گئی تھی۔",
+      "summaryEnglish": "This poem is part of the second section of Bang-e-Dara, which covers the period from 1905 to 1908.",
+      "confidence": "likely",
+      "sourceNote": "Context derived from the collection title provided in the metadata."
+    },
+    "editorialWarnings": [
+      "The interpretation of 'nasteran-zar' as a metaphor for nature's beauty is a literary reading and may vary.",
+      "The exact date and location of composition for this specific poem are not explicitly stated in the provided metadata."
+    ]
+  }
+}

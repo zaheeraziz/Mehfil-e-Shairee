@@ -1,0 +1,251 @@
+{
+  "schemaVersion": 1,
+  "id": "bang-e-dra-part3-41",
+  "status": "draft",
+  "generatedAt": "2026-12-30T05:40:23.995Z",
+  "generator": {
+    "provider": "google-gemini-ai-studio",
+    "model": "gemini-3.1-flash-lite"
+  },
+  "usage": {
+    "source": "generateContent.usageMetadata",
+    "inputTokens": 935,
+    "cachedInputTokens": 0,
+    "outputTokens": 1582,
+    "thinkingTokens": 0,
+    "totalTokens": 2517
+  },
+  "cost": {
+    "currency": "USD",
+    "tier": "paid-standard",
+    "inputUsd": 0.00023375,
+    "uncachedInputUsd": 0.00023375,
+    "cachedInputUsd": 0,
+    "outputUsd": 0.002373,
+    "totalUsd": 0.00260675,
+    "rates": {
+      "inputPerMillionTokens": 0.25,
+      "cachedInputPerMillionTokens": 0.025,
+      "outputPerMillionTokens": 1.5,
+      "outputIncludesThinking": true
+    },
+    "pricingCheckedOn": "2026-06-25",
+    "pricingSourceUrl": "https://ai.google.dev/gemini-api/docs/pricing"
+  },
+  "source": {
+    "id": "bang-e-dra-part3-41",
+    "title": "مَیں اور تُو",
+    "sourceUrl": "https://www.allamaiqbal.com/poetry.php?bookbup=22&conType=ur&lang=4&lang_code=ur&orderno=134",
+    "legacySourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bang/text/part03/41.htm",
+    "sequence": 134,
+    "section": {
+      "key": "part3",
+      "kind": "poem",
+      "collection": "بانگِ درا · حصہ سوم (۱۹۰۸ء سے)"
+    },
+    "collection": "بانگِ درا · حصہ سوم (۱۹۰۸ء سے)",
+    "sourceChecked": true,
+    "importStatus": "reviewed_against_iqbal_academy_html",
+    "reviewNotes": [
+      "Promoted from full-book Academy import for batch generation.",
+      "Generated explanation, translation, context, and word meanings still require editorial review before public use."
+    ],
+    "lineCount": 14,
+    "comparedLineCount": 14,
+    "verses": [
+      {
+        "lines": [
+          "مذاقِ دید سے ناآشنا نظر ہے مری",
+          "تری نگاہ ہے فطرت کی راز داں، پھر کیا"
+        ]
+      },
+      {
+        "lines": [
+          "رہینِ شکوۂ ایّام ہے زبان مری",
+          "تری مراد پہ ہے دَورِ آسماں، پھر کیا"
+        ]
+      },
+      {
+        "lines": [
+          "رکھا مجھے چمن آوارہ مثلِ موجِ نسیم",
+          "عطا فلک نے کِیا تجھ کو آشیاں، پھر کیا"
+        ]
+      },
+      {
+        "lines": [
+          "فزوں ہے سُود سے سرمایۂ حیات ترا",
+          "مرے نصیب میں ہے کاوشِ زیاں، پھر کیا"
+        ]
+      },
+      {
+        "lines": [
+          "ہوا میں تیرتے پھرتے ہیں تیرے طیّارے",
+          "مرا جہاز ہے محرومِ بادباں، پھر کیا"
+        ]
+      },
+      {
+        "lines": [
+          "قوی شدیم چہ شد، ناتواں شدیم چہ شد",
+          "چنیں شدیم چہ شد یا چناں شدیم چہ شد"
+        ]
+      },
+      {
+        "lines": [
+          "بہیچ گونہ دریں گلستاں قرارے نیست",
+          "توگر بہار شدی، ما خزاں شدیم، چہ شد"
+        ]
+      }
+    ],
+    "verification": {
+      "source": "Iqbal Academy Pakistan Unicode HTML",
+      "checkedOn": "2026-12-30",
+      "note": "Promoted from the full-book Academy import for batch generation."
+    }
+  },
+  "annotations": {
+    "verseAnnotations": [
+      {
+        "verseIndex": 0,
+        "explanationUrdu": "شاعر اپنی اور محبوب کی نظر کے فرق کو بیان کر رہا ہے۔ شاعر کی نظر میں وہ بصیرت نہیں جو محبوب کی نظر میں ہے، جو فطرت کے اسرار کو سمجھ سکتی ہے۔",
+        "englishTranslation": "My sight is unacquainted with the taste of vision; your gaze is the confidant of nature, so what then?",
+        "difficultWords": [
+          {
+            "term": "مذاقِ دید",
+            "meaningUrdu": "دیکھنے کا ذوق یا صلاحیت"
+          },
+          {
+            "term": "ناآشنا",
+            "meaningUrdu": "ناواقف"
+          },
+          {
+            "term": "راز داں",
+            "meaningUrdu": "بھید جاننے والا"
+          }
+        ]
+      },
+      {
+        "verseIndex": 1,
+        "explanationUrdu": "شاعر اپنی زبان کو زمانے کی شکایتوں میں الجھا ہوا بتاتا ہے، جبکہ محبوب کی مرضی کے مطابق آسمان کا نظام چلتا دکھائی دیتا ہے۔",
+        "englishTranslation": "My tongue is pledged to the complaints of time; the cycle of the heavens is upon your desire, so what then?",
+        "difficultWords": [
+          {
+            "term": "رہینِ",
+            "meaningUrdu": "گرویدہ یا پابند"
+          },
+          {
+            "term": "شکوۂ ایّام",
+            "meaningUrdu": "زمانے کی شکایت"
+          },
+          {
+            "term": "دَورِ آسماں",
+            "meaningUrdu": "آسمانی گردش"
+          }
+        ]
+      },
+      {
+        "verseIndex": 2,
+        "explanationUrdu": "یہاں شاعر اپنی بے گھری اور محبوب کے ٹھکانے کا موازنہ کر رہا ہے۔ شاعر خود کو ہوا کے جھونکے کی طرح آوارہ اور محبوب کو ایک ٹھکانہ رکھنے والا بتاتا ہے۔",
+        "englishTranslation": "The garden kept me wandering like a breeze; the sky granted you a nest, so what then?",
+        "difficultWords": [
+          {
+            "term": "چمن آوارہ",
+            "meaningUrdu": "باغ میں بھٹکنے والا"
+          },
+          {
+            "term": "موجِ نسیم",
+            "meaningUrdu": "ہوا کی لہر"
+          },
+          {
+            "term": "آشیاں",
+            "meaningUrdu": "گھونسلا یا ٹھکانہ"
+          }
+        ]
+      },
+      {
+        "verseIndex": 3,
+        "explanationUrdu": "شاعر اپنی زندگی کو نقصان کی کوشش اور محبوب کی زندگی کو نفع سے بھرپور قرار دیتا ہے۔",
+        "englishTranslation": "Your capital of life is greater than profit; in my fate is the struggle of loss, so what then?",
+        "difficultWords": [
+          {
+            "term": "فزوں",
+            "meaningUrdu": "زیادہ"
+          },
+          {
+            "term": "سرمایۂ حیات",
+            "meaningUrdu": "زندگی کی پونجی"
+          },
+          {
+            "term": "کاوشِ زیاں",
+            "meaningUrdu": "نقصان کی کوشش"
+          }
+        ]
+      },
+      {
+        "verseIndex": 4,
+        "explanationUrdu": "شاعر اپنی بے بسی اور محبوب کی کامیابیوں کا موازنہ کر رہا ہے۔ محبوب کے پاس پرواز کے ذرائع ہیں جبکہ شاعر کا جہاز بادبان سے محروم ہے۔",
+        "englishTranslation": "Your aircraft are floating in the air; my ship is deprived of sails, so what then?",
+        "difficultWords": [
+          {
+            "term": "طیّارے",
+            "meaningUrdu": "اڑنے والی مشینیں"
+          },
+          {
+            "term": "محرومِ بادباں",
+            "meaningUrdu": "بادبان کے بغیر"
+          }
+        ]
+      },
+      {
+        "verseIndex": 5,
+        "explanationUrdu": "یہ فارسی کا شعر ہے جس میں شاعر کہتا ہے کہ اگر ہم طاقتور ہو گئے تو کیا ہوا، یا کمزور ہو گئے تو کیا ہوا، حالات بدلتے رہتے ہیں۔",
+        "englishTranslation": "If we became strong, so what? If we became weak, so what? If we became like this, so what? Or if we became like that, so what?",
+        "difficultWords": [
+          {
+            "term": "قوی",
+            "meaningUrdu": "طاقتور"
+          },
+          {
+            "term": "ناتواں",
+            "meaningUrdu": "کمزور"
+          }
+        ]
+      },
+      {
+        "verseIndex": 6,
+        "explanationUrdu": "اس دنیا میں کسی کو قرار نہیں ہے۔ اگر محبوب بہار بن گیا تو شاعر خزاں بن گیا، اس سے کوئی فرق نہیں پڑتا۔",
+        "englishTranslation": "In this garden, there is no stability in any way; if you became spring, we became autumn, so what?",
+        "difficultWords": [
+          {
+            "term": "قرارے",
+            "meaningUrdu": "سکون یا ٹھہراؤ"
+          },
+          {
+            "term": "خزاں",
+            "meaningUrdu": "پت جھڑ کا موسم"
+          }
+        ]
+      }
+    ],
+    "reflectionQuestion": "How does the poet use the contrast between his own state and the beloved's state to reflect on the nature of existence?",
+    "takeaway": "The poem explores the theme of existential inequality and the transient nature of human conditions through a series of contrasts.",
+    "themes": [
+      "Existentialism",
+      "Contrast",
+      "Transience",
+      "Fate"
+    ],
+    "historicalContext": {
+      "period": "1908 onwards",
+      "place": "Unknown",
+      "summaryUrdu": "یہ نظم بانگِ درا کے تیسرے حصے میں شامل ہے جو ۱۹۰۸ء کے بعد کی تخلیقات پر مشتمل ہے۔",
+      "summaryEnglish": "This poem is included in the third part of Bang-e-Dara, which consists of works written from 1908 onwards.",
+      "confidence": "likely",
+      "sourceNote": "Context is derived from the collection title provided in the source metadata."
+    },
+    "editorialWarnings": [
+      "The interpretation of 'beloved' (محبوب) is a conventional literary assumption and may not reflect the specific philosophical intent of the poet.",
+      "The Persian verses are translated literally; their deeper philosophical implications regarding the 'self' (khudi) require further scholarly analysis.",
+      "The poem's specific date and place of composition are not explicitly stated in the provided metadata."
+    ]
+  }
+}

@@ -1,0 +1,221 @@
+{
+  "schemaVersion": 1,
+  "id": "bang-e-dra-part2-ghazal-05",
+  "status": "draft",
+  "generatedAt": "2026-12-30T05:23:21.322Z",
+  "generator": {
+    "provider": "google-gemini-ai-studio",
+    "model": "gemini-3.1-flash-lite"
+  },
+  "usage": {
+    "source": "generateContent.usageMetadata",
+    "inputTokens": 913,
+    "cachedInputTokens": 0,
+    "outputTokens": 1424,
+    "thinkingTokens": 0,
+    "totalTokens": 2337
+  },
+  "cost": {
+    "currency": "USD",
+    "tier": "paid-standard",
+    "inputUsd": 0.00022825,
+    "uncachedInputUsd": 0.00022825,
+    "cachedInputUsd": 0,
+    "outputUsd": 0.002136,
+    "totalUsd": 0.00236425,
+    "rates": {
+      "inputPerMillionTokens": 0.25,
+      "cachedInputPerMillionTokens": 0.025,
+      "outputPerMillionTokens": 1.5,
+      "outputIncludesThinking": true
+    },
+    "pricingCheckedOn": "2026-06-25",
+    "pricingSourceUrl": "https://ai.google.dev/gemini-api/docs/pricing"
+  },
+  "source": {
+    "id": "bang-e-dra-part2-ghazal-05",
+    "title": "یوں تو اے بزمِ جہاں! دِلکش تھے ہنگامے ترے",
+    "sourceUrl": "https://www.allamaiqbal.com/poetry.php?bookbup=22&conType=ur&lang=4&lang_code=ur&orderno=91",
+    "legacySourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bang/text/part02/Ghazals/05.htm",
+    "sequence": 91,
+    "section": {
+      "key": "part2-ghazal",
+      "kind": "ghazal",
+      "collection": "بانگِ درا · حصہ دوم (۱۹۰۵ء سے ۱۹۰۸ء تک) · غزلیات"
+    },
+    "collection": "بانگِ درا · حصہ دوم (۱۹۰۵ء سے ۱۹۰۸ء تک) · غزلیات",
+    "sourceChecked": true,
+    "importStatus": "reviewed_against_iqbal_academy_html",
+    "reviewNotes": [
+      "Promoted from full-book Academy import for batch generation.",
+      "Generated explanation, translation, context, and word meanings still require editorial review before public use."
+    ],
+    "lineCount": 10,
+    "comparedLineCount": 10,
+    "verses": [
+      {
+        "lines": [
+          "یوں تو اے بزمِ جہاں! دِلکش تھے ہنگامے ترے",
+          "اک ذرا افسردگی تیرے تماشاؤں میں تھی"
+        ]
+      },
+      {
+        "lines": [
+          "پا گئی آسودگی کُوئے محبّت میں وہ خاک",
+          "مُدّتوں آوارہ جو حکمت کے صحراؤں میں تھی"
+        ]
+      },
+      {
+        "lines": [
+          "کس قدر اے مے! تجھے رسمِ حجاب آئی پسند",
+          "پردۂ انگور سے نکلی تو مِیناؤں میں تھی"
+        ]
+      },
+      {
+        "lines": [
+          "حُسن کی تاثیر پر غالب نہ آ سکتا تھا علم",
+          "اتنی نادانی جہاں کے سارے داناؤں میں تھی"
+        ]
+      },
+      {
+        "lines": [
+          "میں نے اے اقبالؔ یورپ میں اُسے ڈھونڈا عبث",
+          "بات جو ہندوستاں کے ماہ سیماؤں میں تھی"
+        ]
+      }
+    ],
+    "verification": {
+      "source": "Iqbal Academy Pakistan Unicode HTML",
+      "checkedOn": "2026-12-30",
+      "note": "Promoted from the full-book Academy import for batch generation."
+    }
+  },
+  "annotations": {
+    "verseAnnotations": [
+      {
+        "verseIndex": 0,
+        "explanationUrdu": "شاعر دنیا کی محفل کو مخاطب کر کے کہتا ہے کہ اگرچہ اس دنیا کے ہنگامے اور رونقیں دیکھنے میں بہت دلکش اور حسین ہیں، لیکن ان میں ایک طرح کی اداسی اور بے کیفی چھپی ہوئی ہے۔",
+        "englishTranslation": "Though, O assembly of the world! your spectacles were attractive, there was a touch of melancholy in your shows.",
+        "difficultWords": [
+          {
+            "term": "بزمِ جہاں",
+            "meaningUrdu": "دنیا کی محفل"
+          },
+          {
+            "term": "دِلکش",
+            "meaningUrdu": "خوبصورت"
+          },
+          {
+            "term": "ہنگامے",
+            "meaningUrdu": "رونقیں"
+          },
+          {
+            "term": "افسردگی",
+            "meaningUrdu": "اداسی"
+          }
+        ]
+      },
+      {
+        "verseIndex": 1,
+        "explanationUrdu": "یہاں شاعر کہتا ہے کہ جو روح یا حقیقت فلسفہ و حکمت کی خشک وادیوں میں بھٹک رہی تھی، اسے محبت کی گلی میں جا کر سکون اور اطمینان نصیب ہوا۔",
+        "englishTranslation": "That dust found tranquility in the street of love, which for ages was wandering in the deserts of wisdom.",
+        "difficultWords": [
+          {
+            "term": "آسودگی",
+            "meaningUrdu": "سکون"
+          },
+          {
+            "term": "کُوئے محبّت",
+            "meaningUrdu": "محبت کی گلی"
+          },
+          {
+            "term": "آوارہ",
+            "meaningUrdu": "بھٹکنے والی"
+          },
+          {
+            "term": "حکمت",
+            "meaningUrdu": "فلسفہ و دانائی"
+          }
+        ]
+      },
+      {
+        "verseIndex": 2,
+        "explanationUrdu": "شاعر شراب کو مخاطب کر کے کہتا ہے کہ اسے چھپ کر رہنے کا انداز بہت پسند ہے، کیونکہ انگور کے پردے سے نکل کر وہ مے خانے کے برتنوں میں جا چھپی۔",
+        "englishTranslation": "How much, O wine! you liked the custom of veiling; when you emerged from the veil of the grape, you were in the decanters.",
+        "difficultWords": [
+          {
+            "term": "مے",
+            "meaningUrdu": "شراب"
+          },
+          {
+            "term": "رسمِ حجاب",
+            "meaningUrdu": "پردہ داری کا طریقہ"
+          },
+          {
+            "term": "پردۂ انگور",
+            "meaningUrdu": "انگور کا چھلکا"
+          },
+          {
+            "term": "مِیناؤں",
+            "meaningUrdu": "شراب کے برتن"
+          }
+        ]
+      },
+      {
+        "verseIndex": 3,
+        "explanationUrdu": "شاعر کہتا ہے کہ دنیا کے بڑے بڑے عقلمند اور دانا لوگ بھی حسن کے اثر کو سمجھنے میں ناکام رہے، کیونکہ ان کی عقل اس تاثیر کے سامنے بے بس تھی۔",
+        "englishTranslation": "Knowledge could not prevail over the influence of beauty; such ignorance was in all the wise men of the world.",
+        "difficultWords": [
+          {
+            "term": "تاثیر",
+            "meaningUrdu": "اثر"
+          },
+          {
+            "term": "نادانی",
+            "meaningUrdu": "بے وقوفی"
+          },
+          {
+            "term": "داناؤں",
+            "meaningUrdu": "عقلمند لوگ"
+          }
+        ]
+      },
+      {
+        "verseIndex": 4,
+        "explanationUrdu": "اقبال کہتے ہیں کہ میں نے یورپ میں جس چیز کی تلاش کی وہ بے سود تھی، کیونکہ وہ خاص بات تو میرے اپنے وطن ہندوستان کے حسین لوگوں میں موجود تھی۔",
+        "englishTranslation": "I, O Iqbal, searched for it in Europe in vain; the thing that was in the moon-faced ones of Hindustan.",
+        "difficultWords": [
+          {
+            "term": "عبث",
+            "meaningUrdu": "بے فائدہ"
+          },
+          {
+            "term": "ماہ سیماؤں",
+            "meaningUrdu": "چاند جیسے چہرے والے"
+          }
+        ]
+      }
+    ],
+    "reflectionQuestion": "How does the poet contrast the intellectual pursuit of 'wisdom' with the emotional fulfillment found in 'love'?",
+    "takeaway": "The poem suggests that true contentment and the essence of beauty are often found closer to home and through intuition rather than through cold intellectualism or foreign travel.",
+    "themes": [
+      "Love vs. Wisdom",
+      "Melancholy of the World",
+      "Patriotism",
+      "Critique of Intellectualism"
+    ],
+    "historicalContext": {
+      "period": "1905-1908",
+      "place": "Unknown",
+      "summaryUrdu": "یہ غزل بانگِ درا کے دوسرے حصے میں شامل ہے جو اقبال کے یورپ سے واپسی کے بعد کے دور کی عکاسی کرتی ہے۔",
+      "summaryEnglish": "This ghazal is part of the second section of Bang-e-Dara, reflecting the period following Iqbal's return from Europe.",
+      "confidence": "likely",
+      "sourceNote": "The collection context is provided by the metadata, but specific poem composition details are not explicitly stated."
+    },
+    "editorialWarnings": [
+      "The interpretation of 'wine' and 'beauty' as purely metaphorical or spiritual is a common literary convention but remains a subjective reading.",
+      "The identification of 'moon-faced ones' as a specific cultural or national reference is an interpretive choice and not explicitly defined in the text.",
+      "The translation of 'dust' in the second verse is literal; its symbolic meaning as 'humanity' or 'the soul' is an inference."
+    ]
+  }
+}

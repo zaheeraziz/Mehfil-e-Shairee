@@ -1,0 +1,259 @@
+{
+  "schemaVersion": 1,
+  "id": "bang-e-dra-part1-14",
+  "status": "draft",
+  "generatedAt": "2026-12-30T04:55:30.952Z",
+  "generator": {
+    "provider": "google-gemini-ai-studio",
+    "model": "gemini-3.1-flash-lite"
+  },
+  "usage": {
+    "source": "generateContent.usageMetadata",
+    "inputTokens": 958,
+    "cachedInputTokens": 0,
+    "outputTokens": 1647,
+    "thinkingTokens": 0,
+    "totalTokens": 2605
+  },
+  "cost": {
+    "currency": "USD",
+    "tier": "paid-standard",
+    "inputUsd": 0.0002395,
+    "uncachedInputUsd": 0.0002395,
+    "cachedInputUsd": 0,
+    "outputUsd": 0.0024705,
+    "totalUsd": 0.00271,
+    "rates": {
+      "inputPerMillionTokens": 0.25,
+      "cachedInputPerMillionTokens": 0.025,
+      "outputPerMillionTokens": 1.5,
+      "outputIncludesThinking": true
+    },
+    "pricingCheckedOn": "2026-06-25",
+    "pricingSourceUrl": "https://ai.google.dev/gemini-api/docs/pricing"
+  },
+  "source": {
+    "id": "bang-e-dra-part1-14",
+    "title": "شمع و پروانہ",
+    "sourceUrl": "https://www.allamaiqbal.com/poetry.php?bookbup=22&conType=ur&lang=4&lang_code=ur&orderno=14",
+    "legacySourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bang/text/part01/14.htm",
+    "sequence": 14,
+    "section": {
+      "key": "part1",
+      "kind": "poem",
+      "collection": "بانگِ درا · حصہ اول (۱۹۰۵ء تک)"
+    },
+    "collection": "بانگِ درا · حصہ اول (۱۹۰۵ء تک)",
+    "sourceChecked": true,
+    "importStatus": "reviewed_against_iqbal_academy_html",
+    "reviewNotes": [
+      "Promoted from full-book Academy import for batch generation.",
+      "Generated explanation, translation, context, and word meanings still require editorial review before public use."
+    ],
+    "lineCount": 16,
+    "comparedLineCount": 16,
+    "verses": [
+      {
+        "lines": [
+          "پروانہ تجھ سے کرتا ہے اے شمع! پیار کیوں",
+          "یہ جانِ بے قرار ہے تجھ پر نثار کیوں"
+        ]
+      },
+      {
+        "lines": [
+          "سیماب وار رکھتی ہے تیری ادا اسے",
+          "آدابِ عشق تُو نے سِکھائے ہیں کیا اسے؟"
+        ]
+      },
+      {
+        "lines": [
+          "کرتا ہے یہ طواف تری جلوہ گاہ کا",
+          "پھُونکا ہُوا ہے کیا تری برقِ نگاہ کا؟"
+        ]
+      },
+      {
+        "lines": [
+          "آزارِ موت میں اسے آرامِ جاں ہے کیا؟",
+          "شعلے میں تیرے زندگیِ جاوداں ہے کیا؟"
+        ]
+      },
+      {
+        "lines": [
+          "غم خانۂ جہاں میں جو تیری ضیا نہ ہو",
+          "اس تفتہ دل کا نخلِ تمنا ہرا نہ ہو"
+        ]
+      },
+      {
+        "lines": [
+          "گِرنا ترے حضور میں اس کی نماز ہے",
+          "ننھّے سے دل میں لذّتِ سوز و گداز ہے"
+        ]
+      },
+      {
+        "lines": [
+          "کچھ اس میں جوشِ عاشقِ حُسنِ قدیم ہے",
+          "چھوٹا سا طُور تُو، یہ ذرا سا کلیمِ ہے"
+        ]
+      },
+      {
+        "lines": [
+          "پروانہ، اور ذوقِ تماشائے روشنی",
+          "کِیڑا ذرا سا، اور تمنّائے روشنی!"
+        ]
+      }
+    ],
+    "verification": {
+      "source": "Iqbal Academy Pakistan Unicode HTML",
+      "checkedOn": "2026-12-30",
+      "note": "Promoted from the full-book Academy import for batch generation."
+    }
+  },
+  "annotations": {
+    "verseAnnotations": [
+      {
+        "verseIndex": 0,
+        "explanationUrdu": "اس شعر میں شاعر پروانے سے مخاطب ہو کر اس کی شمع سے محبت اور اس پر جان قربان کرنے کی وجہ پوچھ رہا ہے۔",
+        "englishTranslation": "O candle! Why does the moth love you? Why is this restless soul ready to sacrifice itself upon you?",
+        "difficultWords": [
+          {
+            "term": "پروانہ",
+            "meaningUrdu": "ایک چھوٹا کیڑا جو روشنی کی طرف کھنچا چلا آتا ہے"
+          },
+          {
+            "term": "نثار",
+            "meaningUrdu": "قربان"
+          }
+        ]
+      },
+      {
+        "verseIndex": 1,
+        "explanationUrdu": "شاعر کہتا ہے کہ پروانے کی بے چینی اور حرکت شمع کی اداؤں کی وجہ سے ہے، گویا شمع نے اسے عشق کے آداب سکھا دیے ہیں۔",
+        "englishTranslation": "Your style keeps it like quicksilver; have you taught it the etiquettes of love?",
+        "difficultWords": [
+          {
+            "term": "سیماب وار",
+            "meaningUrdu": "پارے کی طرح بے چین"
+          },
+          {
+            "term": "آدابِ عشق",
+            "meaningUrdu": "محبت کے طریقے"
+          }
+        ]
+      },
+      {
+        "verseIndex": 2,
+        "explanationUrdu": "پروانہ شمع کے گرد گھومتا ہے، شاعر پوچھتا ہے کہ کیا یہ اس کی نظر کی تیزی سے متاثر ہو کر جل گیا ہے۔",
+        "englishTranslation": "It performs the circumambulation of your place of manifestation; has it been scorched by your lightning-like gaze?",
+        "difficultWords": [
+          {
+            "term": "طواف",
+            "meaningUrdu": "گرد گھومنا"
+          },
+          {
+            "term": "برقِ نگاہ",
+            "meaningUrdu": "بجلی جیسی تیز نظر"
+          }
+        ]
+      },
+      {
+        "verseIndex": 3,
+        "explanationUrdu": "شاعر حیران ہے کہ کیا پروانے کو موت کے اس عمل میں سکون ملتا ہے یا اسے شمع کے شعلے میں ابدی زندگی نظر آتی ہے۔",
+        "englishTranslation": "Does it find comfort of soul in the agony of death? Is there eternal life in your flame?",
+        "difficultWords": [
+          {
+            "term": "آزارِ موت",
+            "meaningUrdu": "موت کی تکلیف"
+          },
+          {
+            "term": "زندگیِ جاوداں",
+            "meaningUrdu": "ہمیشہ کی زندگی"
+          }
+        ]
+      },
+      {
+        "verseIndex": 4,
+        "explanationUrdu": "اس دنیا کے غموں میں اگر شمع کی روشنی نہ ہو تو پروانے کے دل کی خواہشات کا پودا کبھی سرسبز نہیں ہو سکتا۔",
+        "englishTranslation": "If your light were not in this house of sorrow of the world, the tree of desire of this scorched heart would not be green.",
+        "difficultWords": [
+          {
+            "term": "غم خانۂ جہاں",
+            "meaningUrdu": "دنیا جو غموں کا گھر ہے"
+          },
+          {
+            "term": "تفتہ دل",
+            "meaningUrdu": "جلا ہوا دل"
+          },
+          {
+            "term": "نخلِ تمنا",
+            "meaningUrdu": "خواہش کا پودا"
+          }
+        ]
+      },
+      {
+        "verseIndex": 5,
+        "explanationUrdu": "شمع کے سامنے گرنا پروانے کی عبادت ہے اور اس کے چھوٹے سے دل میں جلنے اور پگھلنے کا احساس موجود ہے۔",
+        "englishTranslation": "Falling in your presence is its prayer; in its tiny heart is the pleasure of burning and melting.",
+        "difficultWords": [
+          {
+            "term": "حضور",
+            "meaningUrdu": "سامنے"
+          },
+          {
+            "term": "سوز و گداز",
+            "meaningUrdu": "جلنا اور پگھلنا"
+          }
+        ]
+      },
+      {
+        "verseIndex": 6,
+        "explanationUrdu": "پروانے میں قدیم حسن کی محبت کا جوش ہے، شاعر اسے چھوٹے پیمانے پر طور اور کلیم کی مثال سے تشبیہ دیتا ہے۔",
+        "englishTranslation": "There is in it some fervor of the lover of ancient beauty; you are a small Mount Sinai, and this is a tiny Moses.",
+        "difficultWords": [
+          {
+            "term": "جوشِ عاشقِ حُسنِ قدیم",
+            "meaningUrdu": "ازلی حسن کے عاشق کا جذبہ"
+          },
+          {
+            "term": "طُور",
+            "meaningUrdu": "وہ پہاڑ جہاں حضرت موسیٰ علیہ السلام گئے تھے"
+          }
+        ]
+      },
+      {
+        "verseIndex": 7,
+        "explanationUrdu": "شاعر پروانے کی حقارت اور اس کی بڑی خواہش کے تضاد کو بیان کر رہا ہے کہ ایک معمولی سا کیڑا روشنی دیکھنے کا کتنا شوق رکھتا ہے۔",
+        "englishTranslation": "A moth, and the desire for the spectacle of light; a tiny insect, and the longing for light!",
+        "difficultWords": [
+          {
+            "term": "ذوقِ تماشائے روشنی",
+            "meaningUrdu": "روشنی دیکھنے کا شوق"
+          },
+          {
+            "term": "تمنّائے روشنی",
+            "meaningUrdu": "روشنی کی خواہش"
+          }
+        ]
+      }
+    ],
+    "reflectionQuestion": "How does the poet use the relationship between the moth and the candle to explore the nature of sacrifice and longing?",
+    "takeaway": "The poem illustrates the paradox of love where the seeker finds fulfillment and eternal meaning through the act of self-annihilation in the presence of the beloved.",
+    "themes": [
+      "Love",
+      "Sacrifice",
+      "Longing",
+      "Spiritual devotion"
+    ],
+    "historicalContext": {
+      "period": "1905ء تک",
+      "place": "Unknown",
+      "summaryUrdu": "یہ نظم بانگِ درا کے پہلے حصے میں شامل ہے جو ۱۹۰۵ء تک کی تخلیقات پر مشتمل ہے۔",
+      "summaryEnglish": "This poem is included in the first part of Bang-e-Dara, which consists of works written up to 1905.",
+      "confidence": "likely",
+      "sourceNote": "Context derived from the collection title 'بانگِ درا · حصہ اول (۱۹۰۵ء تک)'."
+    },
+    "editorialWarnings": [
+      "The interpretation of the moth and candle as a metaphor for spiritual seeker and divine light is a common literary reading but remains an interpretation.",
+      "The historical context is based on the collection publication date; specific composition date and location for this poem are not explicitly provided in the source metadata."
+    ]
+  }
+}

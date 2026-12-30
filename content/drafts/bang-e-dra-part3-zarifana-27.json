@@ -1,0 +1,134 @@
+{
+  "schemaVersion": 1,
+  "id": "bang-e-dra-part3-zarifana-27",
+  "status": "draft",
+  "generatedAt": "2026-12-30T05:58:11.229Z",
+  "generator": {
+    "provider": "google-gemini-ai-studio",
+    "model": "gemini-3.1-flash-lite"
+  },
+  "usage": {
+    "source": "generateContent.usageMetadata",
+    "inputTokens": 813,
+    "cachedInputTokens": 0,
+    "outputTokens": 747,
+    "thinkingTokens": 0,
+    "totalTokens": 1560
+  },
+  "cost": {
+    "currency": "USD",
+    "tier": "paid-standard",
+    "inputUsd": 0.00020325,
+    "uncachedInputUsd": 0.00020325,
+    "cachedInputUsd": 0,
+    "outputUsd": 0.0011205,
+    "totalUsd": 0.00132375,
+    "rates": {
+      "inputPerMillionTokens": 0.25,
+      "cachedInputPerMillionTokens": 0.025,
+      "outputPerMillionTokens": 1.5,
+      "outputIncludesThinking": true
+    },
+    "pricingCheckedOn": "2026-06-25",
+    "pricingSourceUrl": "https://ai.google.dev/gemini-api/docs/pricing"
+  },
+  "source": {
+    "id": "bang-e-dra-part3-zarifana-27",
+    "title": "کارخانے کا ہے مالک مَردکِ ناکردہ کار",
+    "sourceUrl": "https://www.allamaiqbal.com/poetry.php?bookbup=22&conType=ur&lang=4&lang_code=ur&orderno=198",
+    "legacySourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bang/text/part03/Zarifana/27.htm",
+    "sequence": 198,
+    "section": {
+      "key": "part3-zarifana",
+      "kind": "zarifana",
+      "collection": "بانگِ درا · حصہ سوم (۱۹۰۸ء سے) · ظریفانہ"
+    },
+    "collection": "بانگِ درا · حصہ سوم (۱۹۰۸ء سے) · ظریفانہ",
+    "sourceChecked": true,
+    "importStatus": "reviewed_against_iqbal_academy_html",
+    "reviewNotes": [
+      "Promoted from full-book Academy import for batch generation.",
+      "Generated explanation, translation, context, and word meanings still require editorial review before public use."
+    ],
+    "lineCount": 4,
+    "comparedLineCount": 4,
+    "verses": [
+      {
+        "lines": [
+          "کارخانے کا ہے مالک مَردکِ ناکردہ کار",
+          "عیش کا پُتلا ہے، محنت ہے اسے ناسازگار"
+        ]
+      },
+      {
+        "lines": [
+          "حکمِ حق ہے لَیْسَ لِلْاِنْسَانِ اِلَّا مَاسَعیٰ",
+          "کھائے کیوں مزدور کی محنت کا پھل سرمایہ دار"
+        ]
+      }
+    ],
+    "verification": {
+      "source": "Iqbal Academy Pakistan Unicode HTML",
+      "checkedOn": "2026-12-30",
+      "note": "Promoted from the full-book Academy import for batch generation."
+    }
+  },
+  "annotations": {
+    "verseAnnotations": [
+      {
+        "verseIndex": 0,
+        "explanationUrdu": "اس شعر میں اقبال ایک ایسے کارخانے کے مالک کی طرف اشارہ کر رہے ہیں جو خود کوئی کام نہیں کرتا اور عملی تجربے سے عاری ہے۔ شاعر اس کے آرام طلب رویے پر تنقید کر رہے ہیں۔",
+        "englishTranslation": "The owner of the factory is a man who has never done any work; he is an embodiment of luxury, and hard labor is incompatible with his nature.",
+        "difficultWords": [
+          {
+            "term": "مَردکِ",
+            "meaningUrdu": "چھوٹا آدمی یا حقیر شخص"
+          },
+          {
+            "term": "ناکردہ کار",
+            "meaningUrdu": "جس نے کوئی کام نہ کیا ہو"
+          },
+          {
+            "term": "ناسازگار",
+            "meaningUrdu": "موافق نہ ہونا"
+          }
+        ]
+      },
+      {
+        "verseIndex": 1,
+        "explanationUrdu": "یہاں اقبال قرآنی اصول کا حوالہ دیتے ہوئے سوال اٹھاتے ہیں کہ جب محنت ہی انسان کا حق ہے تو سرمایہ دار کو مزدور کی محنت کا پھل کھانے کا کیا جواز ہے۔",
+        "englishTranslation": "The divine command is 'man shall have nothing but what he strives for'; why then should the capitalist consume the fruit of the laborer's toil?",
+        "difficultWords": [
+          {
+            "term": "حکمِ حق",
+            "meaningUrdu": "اللہ کا حکم"
+          },
+          {
+            "term": "سرمایہ دار",
+            "meaningUrdu": "دولت مند شخص"
+          }
+        ]
+      }
+    ],
+    "reflectionQuestion": "How does the poet use a religious principle to critique the economic structure of his time?",
+    "takeaway": "The poem highlights the ethical conflict between unearned wealth and the dignity of labor, grounded in the concept of personal effort.",
+    "themes": [
+      "Social Justice",
+      "Labor Rights",
+      "Critique of Capitalism",
+      "Dignity of Work"
+    ],
+    "historicalContext": {
+      "period": "1908 onwards",
+      "place": "Unknown",
+      "summaryUrdu": "یہ نظم بانگِ درا کے تیسرے حصے 'ظریفانہ' میں شامل ہے جو ۱۹۰۸ء کے بعد کے کلام پر مشتمل ہے۔",
+      "summaryEnglish": "This poem is included in the third part of Bang-e-Dara titled 'Zarifana', which contains works written from 1908 onwards.",
+      "confidence": "likely",
+      "sourceNote": "Context derived from the collection title and publication metadata provided in the source."
+    },
+    "editorialWarnings": [
+      "The interpretation of 'مَردکِ' as a derogatory term for the owner is a common reading but may be subject to stylistic debate.",
+      "The application of the Quranic verse to modern economic systems is the poet's rhetorical device and should not be treated as a formal theological exegesis.",
+      "The poem is categorized under 'Zarifana' (humorous/satirical), which suggests the tone may be intended as biting satire rather than a purely academic economic treatise."
+    ]
+  }
+}

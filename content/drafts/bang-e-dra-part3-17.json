@@ -1,0 +1,412 @@
+{
+  "schemaVersion": 1,
+  "id": "bang-e-dra-part3-17",
+  "status": "draft",
+  "generatedAt": "2026-12-30T05:31:20.605Z",
+  "generator": {
+    "provider": "google-gemini-ai-studio",
+    "model": "gemini-3.1-flash-lite"
+  },
+  "usage": {
+    "source": "generateContent.usageMetadata",
+    "inputTokens": 1102,
+    "cachedInputTokens": 0,
+    "outputTokens": 2459,
+    "thinkingTokens": 0,
+    "totalTokens": 3561
+  },
+  "cost": {
+    "currency": "USD",
+    "tier": "paid-standard",
+    "inputUsd": 0.0002755,
+    "uncachedInputUsd": 0.0002755,
+    "cachedInputUsd": 0,
+    "outputUsd": 0.0036885,
+    "totalUsd": 0.003964,
+    "rates": {
+      "inputPerMillionTokens": 0.25,
+      "cachedInputPerMillionTokens": 0.025,
+      "outputPerMillionTokens": 1.5,
+      "outputIncludesThinking": true
+    },
+    "pricingCheckedOn": "2026-06-25",
+    "pricingSourceUrl": "https://ai.google.dev/gemini-api/docs/pricing"
+  },
+  "source": {
+    "id": "bang-e-dra-part3-17",
+    "title": "سیرِ فلک",
+    "sourceUrl": "https://www.allamaiqbal.com/poetry.php?bookbup=22&conType=ur&lang=4&lang_code=ur&orderno=110",
+    "legacySourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bang/text/part03/17.htm",
+    "sequence": 110,
+    "section": {
+      "key": "part3",
+      "kind": "poem",
+      "collection": "بانگِ درا · حصہ سوم (۱۹۰۸ء سے)"
+    },
+    "collection": "بانگِ درا · حصہ سوم (۱۹۰۸ء سے)",
+    "sourceChecked": true,
+    "importStatus": "reviewed_against_iqbal_academy_html",
+    "reviewNotes": [
+      "Promoted from full-book Academy import for batch generation.",
+      "Generated explanation, translation, context, and word meanings still require editorial review before public use."
+    ],
+    "lineCount": 28,
+    "comparedLineCount": 28,
+    "verses": [
+      {
+        "lines": [
+          "تھا تخیُّل جو ہم سفر میرا",
+          "آسماں پر ہُوا گزر میرا"
+        ],
+        "stanza": 1
+      },
+      {
+        "lines": [
+          "اُڑتا جاتا تھا اور نہ تھا کوئی",
+          "جاننے والا چرخ پر میرا"
+        ],
+        "stanza": 1
+      },
+      {
+        "lines": [
+          "تارے حیرت سے دیکھتے تھے مجھے",
+          "رازِ سر بستہ تھا سفر میرا"
+        ],
+        "stanza": 1
+      },
+      {
+        "lines": [
+          "حلقۂ صُبح و شام سے نکلا",
+          "اس پُرانے نظام سے نکلا"
+        ],
+        "stanza": 1
+      },
+      {
+        "lines": [
+          "کیا سُناؤں تمھیں اِرم کیا ہے",
+          "خاتمِ آرزُوئے دیدہ و گوش"
+        ],
+        "stanza": 2
+      },
+      {
+        "lines": [
+          "شاخِ طُوبیٰ پہ نغمہ ریز طُیور",
+          "بے حجابانہ حُور جلوہ فروش"
+        ],
+        "stanza": 2
+      },
+      {
+        "lines": [
+          "ساقیانِ جمیل جام بدست",
+          "پینے والوں میں شورِ نوشانوش"
+        ],
+        "stanza": 2
+      },
+      {
+        "lines": [
+          "دُور جنّت سے آنکھ نے دیکھا",
+          "ایک تاریک خانہ، سرد و خموش"
+        ],
+        "stanza": 2
+      },
+      {
+        "lines": [
+          "طالعِ قیس و گیسوئے لیلیٰ",
+          "اُس کی تاریکیوں سے دوش بدوش"
+        ],
+        "stanza": 2
+      },
+      {
+        "lines": [
+          "خُنک ایسا کہ جس سے شرما کر",
+          "کُرۂ زمہریر ہو رُوپوش"
+        ],
+        "stanza": 2
+      },
+      {
+        "lines": [
+          "مَیں نے پوچھی جو کیفیت اُس کی",
+          "حیرت انگیز تھا جوابِ سروش"
+        ],
+        "stanza": 2
+      },
+      {
+        "lines": [
+          "یہ مقامِ خُنک جہنّم ہے",
+          "نار سے، نُور سے تہی آغوش"
+        ],
+        "stanza": 2
+      },
+      {
+        "lines": [
+          "شعلے ہوتے ہیں مُستعار اس کے",
+          "جن سے لرزاں ہیں مردِ عبرت کوش"
+        ],
+        "stanza": 2
+      },
+      {
+        "lines": [
+          "اہلِ دنیا یہاں جو آتے ہیں",
+          "اپنے انگار ساتھ لاتے ہیں"
+        ],
+        "stanza": 2
+      }
+    ],
+    "verification": {
+      "source": "Iqbal Academy Pakistan Unicode HTML",
+      "checkedOn": "2026-12-30",
+      "note": "Promoted from the full-book Academy import for batch generation."
+    }
+  },
+  "annotations": {
+    "verseAnnotations": [
+      {
+        "verseIndex": 0,
+        "explanationUrdu": "شاعر یہاں بیان کر رہے ہیں کہ ان کا تخیل ان کا ساتھی بنا اور وہ اس کی مدد سے آسمان کی بلندیوں تک پہنچ گئے۔",
+        "englishTranslation": "My imagination was my companion, and my journey took place in the sky.",
+        "difficultWords": [
+          {
+            "term": "تخیُّل",
+            "meaningUrdu": "تصور"
+          },
+          {
+            "term": "ہم سفر",
+            "meaningUrdu": "ساتھ چلنے والا"
+          }
+        ]
+      },
+      {
+        "verseIndex": 1,
+        "explanationUrdu": "شاعر کہتے ہیں کہ وہ آسمان کی بلندیوں پر اڑتے جا رہے تھے اور وہاں کوئی ایسا نہیں تھا جو ان کے اس سفر سے واقف ہو۔",
+        "englishTranslation": "I was flying along, and there was no one on the celestial sphere to know of me.",
+        "difficultWords": [
+          {
+            "term": "چرخ",
+            "meaningUrdu": "آسمان"
+          }
+        ]
+      },
+      {
+        "verseIndex": 2,
+        "explanationUrdu": "آسمانی تارے شاعر کے اس سفر کو حیرت سے دیکھ رہے تھے کیونکہ یہ سفر ایک چھپا ہوا اور پراسرار عمل تھا۔",
+        "englishTranslation": "The stars were looking at me with astonishment; my journey was a hidden secret.",
+        "difficultWords": [
+          {
+            "term": "حیرت",
+            "meaningUrdu": "تعجب"
+          },
+          {
+            "term": "رازِ سر بستہ",
+            "meaningUrdu": "چھپا ہوا راز"
+          }
+        ]
+      },
+      {
+        "verseIndex": 3,
+        "explanationUrdu": "شاعر اس دنیا کے وقت اور معمولات کے چکر سے باہر نکل کر ایک نئی وسعت میں داخل ہونے کا ذکر کر رہے ہیں۔",
+        "englishTranslation": "I emerged from the circle of morning and evening, I emerged from this old system.",
+        "difficultWords": [
+          {
+            "term": "حلقۂ",
+            "meaningUrdu": "دائرہ"
+          },
+          {
+            "term": "نظام",
+            "meaningUrdu": "طریقہ کار"
+          }
+        ]
+      },
+      {
+        "verseIndex": 4,
+        "explanationUrdu": "شاعر جنت (ارم) کی کیفیت بیان کرنے سے قاصر ہیں، اسے وہ آنکھ اور کان کی خواہشات کی انتہا قرار دیتے ہیں۔",
+        "englishTranslation": "How can I tell you what Iram is? It is the seal of the desires of the eye and the ear.",
+        "difficultWords": [
+          {
+            "term": "اِرم",
+            "meaningUrdu": "جنت"
+          },
+          {
+            "term": "خاتمِ",
+            "meaningUrdu": "مہر یا انتہا"
+          }
+        ]
+      },
+      {
+        "verseIndex": 5,
+        "explanationUrdu": "یہاں جنت کے مناظر کا ذکر ہے جہاں طوبیٰ کے درخت پر پرندے گیت گا رہے ہیں اور حوریں بے حجاب جلوہ گر ہیں۔",
+        "englishTranslation": "On the branch of Tuba are singing birds, and unveiled houris are displaying their beauty.",
+        "difficultWords": [
+          {
+            "term": "شاخِ طُوبیٰ",
+            "meaningUrdu": "جنت کا ایک درخت"
+          },
+          {
+            "term": "نغمہ ریز",
+            "meaningUrdu": "گانے والے"
+          },
+          {
+            "term": "بے حجابانہ",
+            "meaningUrdu": "بغیر پردے کے"
+          }
+        ]
+      },
+      {
+        "verseIndex": 6,
+        "explanationUrdu": "جنت میں ساقیوں کے ہاتھوں میں جام ہیں اور پینے والے مستی میں شور مچا رہے ہیں۔",
+        "englishTranslation": "The beautiful cup-bearers are holding cups, and there is a clamor of drinking among those who drink.",
+        "difficultWords": [
+          {
+            "term": "ساقیانِ جمیل",
+            "meaningUrdu": "خوبصورت پلانے والے"
+          },
+          {
+            "term": "جام بدست",
+            "meaningUrdu": "ہاتھ میں جام لیے ہوئے"
+          }
+        ]
+      },
+      {
+        "verseIndex": 7,
+        "explanationUrdu": "شاعر نے جنت سے دور ایک ایسی جگہ دیکھی جو تاریک، ٹھنڈی اور خاموش تھی۔",
+        "englishTranslation": "Far from paradise, the eye saw a dark place, cold and silent.",
+        "difficultWords": [
+          {
+            "term": "تاریک",
+            "meaningUrdu": "اندھیرا"
+          },
+          {
+            "term": "سرد",
+            "meaningUrdu": "ٹھنڈا"
+          },
+          {
+            "term": "خموش",
+            "meaningUrdu": "خاموش"
+          }
+        ]
+      },
+      {
+        "verseIndex": 8,
+        "explanationUrdu": "اس تاریک جگہ کی تاریکی قیس کی قسمت اور لیلیٰ کے بالوں کی سیاہی سے بھی زیادہ گہری ہے۔",
+        "englishTranslation": "The fate of Qais and the tresses of Laila were shoulder-to-shoulder with its darkness.",
+        "difficultWords": [
+          {
+            "term": "طالعِ",
+            "meaningUrdu": "قسمت"
+          },
+          {
+            "term": "گیسوئے",
+            "meaningUrdu": "بال"
+          },
+          {
+            "term": "دوش بدوش",
+            "meaningUrdu": "ساتھ ساتھ"
+          }
+        ]
+      },
+      {
+        "verseIndex": 9,
+        "explanationUrdu": "یہ جگہ اتنی ٹھنڈی ہے کہ قطب شمالی کا علاقہ بھی اس کے سامنے شرمندہ ہو جائے۔",
+        "englishTranslation": "So cold that, feeling ashamed by it, the frozen sphere would hide itself.",
+        "difficultWords": [
+          {
+            "term": "خُنک",
+            "meaningUrdu": "ٹھنڈا"
+          },
+          {
+            "term": "کُرۂ زمہریر",
+            "meaningUrdu": "انتہائی ٹھنڈا علاقہ"
+          },
+          {
+            "term": "رُوپوش",
+            "meaningUrdu": "چھپ جانا"
+          }
+        ]
+      },
+      {
+        "verseIndex": 10,
+        "explanationUrdu": "جب شاعر نے اس جگہ کے بارے میں پوچھا تو فرشتے کا جواب حیران کن تھا۔",
+        "englishTranslation": "When I asked about its nature, the answer of the angel was astonishing.",
+        "difficultWords": [
+          {
+            "term": "کیفیت",
+            "meaningUrdu": "حالت"
+          },
+          {
+            "term": "سروش",
+            "meaningUrdu": "فرشتہ"
+          }
+        ]
+      },
+      {
+        "verseIndex": 11,
+        "explanationUrdu": "فرشتے نے بتایا کہ یہ ٹھنڈا مقام جہنم ہے جو آگ اور روشنی دونوں سے خالی ہے۔",
+        "englishTranslation": "This cold place is Hell, devoid of fire and light.",
+        "difficultWords": [
+          {
+            "term": "مقامِ خُنک",
+            "meaningUrdu": "ٹھنڈی جگہ"
+          },
+          {
+            "term": "تہی آغوش",
+            "meaningUrdu": "خالی"
+          }
+        ]
+      },
+      {
+        "verseIndex": 12,
+        "explanationUrdu": "اس جہنم کی آگ مستعار (ادھار لی ہوئی) ہے جس سے عبرت حاصل کرنے والے لوگ کانپ اٹھتے ہیں۔",
+        "englishTranslation": "Its flames are borrowed, by which those who seek a lesson are trembling.",
+        "difficultWords": [
+          {
+            "term": "مُستعار",
+            "meaningUrdu": "ادھار لی ہوئی"
+          },
+          {
+            "term": "لرزاں",
+            "meaningUrdu": "کانپنے والے"
+          },
+          {
+            "term": "عبرت کوش",
+            "meaningUrdu": "عبرت حاصل کرنے والا"
+          }
+        ]
+      },
+      {
+        "verseIndex": 13,
+        "explanationUrdu": "جو لوگ دنیا سے یہاں آتے ہیں، وہ اپنے اعمال کی آگ خود ساتھ لاتے ہیں۔",
+        "englishTranslation": "The people of the world who come here, bring their own embers with them.",
+        "difficultWords": [
+          {
+            "term": "اہلِ دنیا",
+            "meaningUrdu": "دنیا والے"
+          },
+          {
+            "term": "انگار",
+            "meaningUrdu": "چنگاریاں"
+          }
+        ]
+      }
+    ],
+    "reflectionQuestion": "How does the poet's depiction of Hell as a cold, dark place challenge traditional imagery, and what might this suggest about the nature of human actions?",
+    "takeaway": "The poem suggests that spiritual or moral states are not merely external punishments but are reflections of the inner condition and actions that individuals carry with them.",
+    "themes": [
+      "Imagination",
+      "Spiritual Journey",
+      "Nature of Hell",
+      "Human Responsibility"
+    ],
+    "historicalContext": {
+      "period": "1908ء سے",
+      "place": "Unknown",
+      "summaryUrdu": "یہ نظم بانگِ درا کے تیسرے حصے میں شامل ہے جو ۱۹۰۸ء کے بعد کے کلام پر مشتمل ہے۔",
+      "summaryEnglish": "This poem is included in the third part of Bang-e-Dara, which consists of works from 1908 onwards.",
+      "confidence": "likely",
+      "sourceNote": "Context derived from the collection title provided in the metadata."
+    },
+    "editorialWarnings": [
+      "The interpretation of 'Hell' as a cold place is a specific poetic device used by Iqbal and should not be taken as a theological statement.",
+      "The identity of the 'Surosh' (angel) is inferred from context and is not explicitly named in the text.",
+      "The historical context is based on the collection publication period, not a specific date of composition for this poem."
+    ]
+  }
+}

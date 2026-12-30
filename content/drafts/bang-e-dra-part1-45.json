@@ -1,0 +1,253 @@
+{
+  "schemaVersion": 1,
+  "id": "bang-e-dra-part1-45",
+  "status": "draft",
+  "generatedAt": "2026-12-30T05:58:28.779Z",
+  "generator": {
+    "provider": "google-gemini-ai-studio",
+    "model": "gemini-3.1-flash-lite"
+  },
+  "usage": {
+    "source": "generateContent.usageMetadata",
+    "inputTokens": 928,
+    "cachedInputTokens": 0,
+    "outputTokens": 1556,
+    "thinkingTokens": 0,
+    "totalTokens": 2484
+  },
+  "cost": {
+    "currency": "USD",
+    "tier": "paid-standard",
+    "inputUsd": 0.000232,
+    "uncachedInputUsd": 0.000232,
+    "cachedInputUsd": 0,
+    "outputUsd": 0.002334,
+    "totalUsd": 0.002566,
+    "rates": {
+      "inputPerMillionTokens": 0.25,
+      "cachedInputPerMillionTokens": 0.025,
+      "outputPerMillionTokens": 1.5,
+      "outputIncludesThinking": true
+    },
+    "pricingCheckedOn": "2026-06-25",
+    "pricingSourceUrl": "https://ai.google.dev/gemini-api/docs/pricing"
+  },
+  "source": {
+    "id": "bang-e-dra-part1-45",
+    "title": "ابر",
+    "sourceUrl": "https://www.allamaiqbal.com/poetry.php?bookbup=22&conType=ur&lang=4&lang_code=ur&orderno=45",
+    "legacySourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bang/text/part01/45.htm",
+    "sequence": 45,
+    "section": {
+      "key": "part1",
+      "kind": "poem",
+      "collection": "بانگِ درا · حصہ اول (۱۹۰۵ء تک)"
+    },
+    "collection": "بانگِ درا · حصہ اول (۱۹۰۵ء تک)",
+    "sourceChecked": true,
+    "importStatus": "reviewed_against_iqbal_academy_html",
+    "reviewNotes": [
+      "Promoted from full-book Academy import for batch generation.",
+      "Generated explanation, translation, context, and word meanings still require editorial review before public use."
+    ],
+    "lineCount": 14,
+    "comparedLineCount": 14,
+    "verses": [
+      {
+        "lines": [
+          "اُٹھی پھر آج وہ پُورب سے کالی کالی گھٹا",
+          "سیاہ پوش ہُوا پھر پہاڑ سربن کا"
+        ]
+      },
+      {
+        "lines": [
+          "نہاں ہُوا جو رخِ مہر زیرِ دامنِ ابر",
+          "ہوائے سرد بھی آئی سوارِ توسنِ ابر"
+        ]
+      },
+      {
+        "lines": [
+          "گرج کا شور نہیں ہے، خموش ہے یہ گھٹا",
+          "عجیب مے کدۂ بے خروش ہے یہ گھٹا"
+        ]
+      },
+      {
+        "lines": [
+          "چمن میں حکمِ نشاطِ مدام لائی ہے",
+          "قبائے گُل میں گُہر ٹانکنے کو آئی ہے"
+        ]
+      },
+      {
+        "lines": [
+          "جو پھُول مہر کی گرمی سے سو چلے تھے، اُٹھے",
+          "زمیں کی گود میں جو پڑ کے سو رہے تھے، اُٹھے"
+        ]
+      },
+      {
+        "lines": [
+          "ہوا کے زور سے اُبھرا، بڑھا، اُڑا بادل",
+          "اُٹھی وہ اور گھٹا، لو! برس پڑا بادل"
+        ]
+      },
+      {
+        "lines": [
+          "عجیب خیمہ ہے کُہسار کے نہالوں کا",
+          "یہیں قیام ہو وادی میں پھِرنے والوں کا"
+        ]
+      }
+    ],
+    "verification": {
+      "source": "Iqbal Academy Pakistan Unicode HTML",
+      "checkedOn": "2026-12-30",
+      "note": "Promoted from the full-book Academy import for batch generation."
+    }
+  },
+  "annotations": {
+    "verseAnnotations": [
+      {
+        "verseIndex": 0,
+        "explanationUrdu": "اس شعر میں شاعر مشرق سے اٹھنے والی کالی گھٹا کا ذکر کر رہے ہیں جس کی وجہ سے سربن کا پہاڑ سیاہ لباس پہنے ہوئے معلوم ہوتا ہے۔",
+        "englishTranslation": "Today, that dark black cloud has risen again from the east, the Sarban mountain has once again become clad in black.",
+        "difficultWords": [
+          {
+            "term": "پُورب",
+            "meaningUrdu": "مشرق"
+          },
+          {
+            "term": "سیاہ پوش",
+            "meaningUrdu": "کالے لباس والا"
+          },
+          {
+            "term": "سربن",
+            "meaningUrdu": "پہاڑ کا نام"
+          }
+        ]
+      },
+      {
+        "verseIndex": 1,
+        "explanationUrdu": "بادلوں کے نیچے سورج کا چہرہ چھپ جانے سے موسم میں تبدیلی آئی ہے اور ٹھنڈی ہوا چلنے لگی ہے۔",
+        "englishTranslation": "The face of the sun, which was hidden under the skirt of the cloud, and the cold breeze also came riding on the steed of the cloud.",
+        "difficultWords": [
+          {
+            "term": "نہاں",
+            "meaningUrdu": "چھپا ہوا"
+          },
+          {
+            "term": "رخِ مہر",
+            "meaningUrdu": "سورج کا چہرہ"
+          },
+          {
+            "term": "توسنِ ابر",
+            "meaningUrdu": "بادل کا گھوڑا"
+          }
+        ]
+      },
+      {
+        "verseIndex": 2,
+        "explanationUrdu": "یہاں بادل کی خاموشی اور اس کے پرسکون انداز کو ایک ایسے مے کدے سے تشبیہ دی گئی ہے جہاں شور و غل نہیں ہے۔",
+        "englishTranslation": "There is no sound of thunder, this cloud is silent; this cloud is a strange tavern without noise.",
+        "difficultWords": [
+          {
+            "term": "خموش",
+            "meaningUrdu": "خاموش"
+          },
+          {
+            "term": "مے کدۂ",
+            "meaningUrdu": "شراب خانہ"
+          },
+          {
+            "term": "بے خروش",
+            "meaningUrdu": "شور کے بغیر"
+          }
+        ]
+      },
+      {
+        "verseIndex": 3,
+        "explanationUrdu": "شاعر کہتے ہیں کہ یہ بادل چمن میں ہمیشہ کی خوشی کا پیغام لایا ہے اور پھولوں پر شبنم کے قطرے بکھیرنے آیا ہے۔",
+        "englishTranslation": "It has brought the command of eternal joy into the garden; it has come to stitch pearls into the robe of the flower.",
+        "difficultWords": [
+          {
+            "term": "نشاطِ مدام",
+            "meaningUrdu": "ہمیشہ کی خوشی"
+          },
+          {
+            "term": "قبائے گُل",
+            "meaningUrdu": "پھول کا لباس"
+          },
+          {
+            "term": "گُہر",
+            "meaningUrdu": "موتی"
+          }
+        ]
+      },
+      {
+        "verseIndex": 4,
+        "explanationUrdu": "بارش کے اثر سے مرجھائے ہوئے پھول دوبارہ تروتازہ ہو گئے ہیں اور زمین پر پڑے ہوئے بیجوں میں بھی زندگی کی لہر دوڑ گئی ہے۔",
+        "englishTranslation": "The flowers that had withered from the heat of the sun rose up; those that were sleeping in the lap of the earth rose up.",
+        "difficultWords": [
+          {
+            "term": "مہر",
+            "meaningUrdu": "سورج"
+          },
+          {
+            "term": "سو چلے تھے",
+            "meaningUrdu": "مرجھا گئے تھے"
+          }
+        ]
+      },
+      {
+        "verseIndex": 5,
+        "explanationUrdu": "ہوا کے دباؤ سے بادل کا حرکت کرنا اور پھر بارش کا برس پڑنا فطرت کے ایک خوبصورت منظر کی عکاسی کرتا ہے۔",
+        "englishTranslation": "With the force of the wind, the cloud rose, grew, and flew; that cloud rose, and look! It started raining.",
+        "difficultWords": [
+          {
+            "term": "اُبھرا",
+            "meaningUrdu": "اوپر اٹھا"
+          },
+          {
+            "term": "برس پڑا",
+            "meaningUrdu": "بارش شروع ہو گئی"
+          }
+        ]
+      },
+      {
+        "verseIndex": 6,
+        "explanationUrdu": "پہاڑی علاقے میں بادلوں کا قیام ایسا لگتا ہے جیسے پہاڑوں کے درختوں کے لیے کوئی خیمہ تان دیا گیا ہو۔",
+        "englishTranslation": "It is a strange tent for the saplings of the mountain; this is where the wanderers of the valley will stay.",
+        "difficultWords": [
+          {
+            "term": "کُہسار",
+            "meaningUrdu": "پہاڑی سلسلہ"
+          },
+          {
+            "term": "نہالوں",
+            "meaningUrdu": "نئے پودے"
+          },
+          {
+            "term": "قیام",
+            "meaningUrdu": "ٹھہرنا"
+          }
+        ]
+      }
+    ],
+    "reflectionQuestion": "How does the poet use the imagery of the cloud to transform the atmosphere of the garden and the mountain?",
+    "takeaway": "The poem illustrates the rejuvenating power of nature, where a silent, gentle rain brings life and joy to the landscape.",
+    "themes": [
+      "Nature",
+      "Rejuvenation",
+      "Observation of natural phenomena"
+    ],
+    "historicalContext": {
+      "period": "1905ء تک",
+      "place": "Unknown",
+      "summaryUrdu": "یہ نظم بانگِ درا کے پہلے حصے میں شامل ہے جو ۱۹۰۵ء تک کی تخلیقات پر مشتمل ہے۔",
+      "summaryEnglish": "This poem is included in the first part of Bang-e-Dara, which contains works written up to 1905.",
+      "confidence": "likely",
+      "sourceNote": "Context derived from the collection title provided in the source metadata."
+    },
+    "editorialWarnings": [
+      "The interpretation of the cloud as a 'tavern' is a metaphorical reading of the poet's imagery and should be treated as one possible perspective.",
+      "The specific geographical location of 'Sarban' is not explicitly defined in the poem's text."
+    ]
+  }
+}

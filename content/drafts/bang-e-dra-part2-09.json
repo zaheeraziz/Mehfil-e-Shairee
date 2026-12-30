@@ -1,0 +1,301 @@
+{
+  "schemaVersion": 1,
+  "id": "bang-e-dra-part2-09",
+  "status": "draft",
+  "generatedAt": "2026-12-30T05:16:21.582Z",
+  "generator": {
+    "provider": "google-gemini-ai-studio",
+    "model": "gemini-3.1-flash-lite"
+  },
+  "usage": {
+    "source": "generateContent.usageMetadata",
+    "inputTokens": 1023,
+    "cachedInputTokens": 0,
+    "outputTokens": 1853,
+    "thinkingTokens": 0,
+    "totalTokens": 2876
+  },
+  "cost": {
+    "currency": "USD",
+    "tier": "paid-standard",
+    "inputUsd": 0.00025575,
+    "uncachedInputUsd": 0.00025575,
+    "cachedInputUsd": 0,
+    "outputUsd": 0.0027795,
+    "totalUsd": 0.0030352499999999998,
+    "rates": {
+      "inputPerMillionTokens": 0.25,
+      "cachedInputPerMillionTokens": 0.025,
+      "outputPerMillionTokens": 1.5,
+      "outputIncludesThinking": true
+    },
+    "pricingCheckedOn": "2026-06-25",
+    "pricingSourceUrl": "https://ai.google.dev/gemini-api/docs/pricing"
+  },
+  "source": {
+    "id": "bang-e-dra-part2-09",
+    "title": "کلی",
+    "sourceUrl": "https://www.allamaiqbal.com/poetry.php?bookbup=22&conType=ur&lang=4&lang_code=ur&orderno=71",
+    "legacySourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bang/text/part02/09.htm",
+    "sequence": 71,
+    "section": {
+      "key": "part2",
+      "kind": "poem",
+      "collection": "بانگِ درا · حصہ دوم (۱۹۰۵ء سے ۱۹۰۸ء تک)"
+    },
+    "collection": "بانگِ درا · حصہ دوم (۱۹۰۵ء سے ۱۹۰۸ء تک)",
+    "sourceChecked": true,
+    "importStatus": "reviewed_against_iqbal_academy_html",
+    "reviewNotes": [
+      "Promoted from full-book Academy import for batch generation.",
+      "Generated explanation, translation, context, and word meanings still require editorial review before public use."
+    ],
+    "lineCount": 18,
+    "comparedLineCount": 18,
+    "verses": [
+      {
+        "lines": [
+          "جب دِکھاتی ہے سحَر عارضِ رنگیں اپنا",
+          "کھول دیتی ہے کلی سینۂ زرّیں اپنا"
+        ],
+        "stanza": 1
+      },
+      {
+        "lines": [
+          "جلوہ آشام ہے صبح کے مے خانے میں",
+          "زندگی اس کی ہے خورشید کے پیمانے میں"
+        ],
+        "stanza": 1
+      },
+      {
+        "lines": [
+          "سامنے مہر کے دل چیر کے رکھ دیتی ہے",
+          "کس قدر سینہ شگافی کے مزے لیتی ہے"
+        ],
+        "stanza": 1
+      },
+      {
+        "lines": [
+          "مرے خورشید! کبھی تو بھی اُٹھا اپنی نقاب",
+          "بہرِ نظّارہ تڑپتی ہے نگاہِ بے تاب"
+        ],
+        "stanza": 2
+      },
+      {
+        "lines": [
+          "تیرے جلوے کا نشیمن ہو مرے سینے میں",
+          "عکس آباد ہو تیرا مرے آئینے میں"
+        ],
+        "stanza": 2
+      },
+      {
+        "lines": [
+          "زندگی ہو ترا نظّارہ مرے دل کے لیے",
+          "روشنی ہو تری گہوارہ مرے دل کے لیے"
+        ],
+        "stanza": 2
+      },
+      {
+        "lines": [
+          "ذرّہ ذرّہ ہو مرا پھر طرب اندوزِ حیات",
+          "ہو عیاں جوہرِ اندیشہ میں پھر سوزِ حیات"
+        ],
+        "stanza": 2
+      },
+      {
+        "lines": [
+          "اپنے خورشید کا نظّارہ کروں دُور سے میں",
+          "صفَتِ غُنچہ ہم آغوش رہوں نُور سے میں"
+        ],
+        "stanza": 2
+      },
+      {
+        "lines": [
+          "جانِ مضطر کی حقیقت کو نمایاں کر دوں",
+          "دل کے پوشیدہ خیالوں کو بھی عُریاں کر دوں"
+        ],
+        "stanza": 2
+      }
+    ],
+    "verification": {
+      "source": "Iqbal Academy Pakistan Unicode HTML",
+      "checkedOn": "2026-12-30",
+      "note": "Promoted from the full-book Academy import for batch generation."
+    }
+  },
+  "annotations": {
+    "verseAnnotations": [
+      {
+        "verseIndex": 0,
+        "explanationUrdu": "اس شعر میں شاعر صبح کے وقت کلی کے کھلنے کے عمل کو بیان کر رہا ہے۔ ایسا لگتا ہے جیسے سورج کی روشنی پڑتے ہی کلی اپنے اندر چھپے ہوئے سنہری رنگ کو ظاہر کر دیتی ہے۔",
+        "englishTranslation": "When the dawn reveals its colorful cheek, the bud opens its golden bosom.",
+        "difficultWords": [
+          {
+            "term": "سحَر",
+            "meaningUrdu": "صبح"
+          },
+          {
+            "term": "عارضِ",
+            "meaningUrdu": "رخسار"
+          },
+          {
+            "term": "زرّیں",
+            "meaningUrdu": "سنہری"
+          }
+        ]
+      },
+      {
+        "verseIndex": 1,
+        "explanationUrdu": "کلی کا کھلنا گویا صبح کے وقت روشنی کو جذب کرنا ہے۔ شاعر اسے ایک ایسے عمل سے تشبیہ دے رہا ہے جیسے کلی سورج کی روشنی کو ایک پیالے کی طرح اپنے اندر سمو رہی ہو۔",
+        "englishTranslation": "It is a drinker of radiance in the tavern of the morning; its life is in the cup of the sun.",
+        "difficultWords": [
+          {
+            "term": "جلوہ آشام",
+            "meaningUrdu": "روشنی پینے والا"
+          },
+          {
+            "term": "خورشید",
+            "meaningUrdu": "سورج"
+          },
+          {
+            "term": "پیمانے",
+            "meaningUrdu": "پیالہ"
+          }
+        ]
+      },
+      {
+        "verseIndex": 2,
+        "explanationUrdu": "یہاں کلی کے کھلنے کو ایک جذباتی کیفیت سے جوڑا گیا ہے۔ سورج کے سامنے کھلنا کلی کے لیے ایک طرح کا قرب حاصل کرنے کا عمل معلوم ہوتا ہے۔",
+        "englishTranslation": "It tears its heart open before the sun; how much it enjoys this act of splitting the chest.",
+        "difficultWords": [
+          {
+            "term": "مہر",
+            "meaningUrdu": "سورج"
+          },
+          {
+            "term": "سینہ شگافی",
+            "meaningUrdu": "سینے کا چاک ہونا"
+          }
+        ]
+      },
+      {
+        "verseIndex": 3,
+        "explanationUrdu": "شاعر یہاں کلی کی مثال دے کر اپنے محبوبِ حقیقی یعنی خدا یا مرشد سے التجا کر رہا ہے کہ وہ بھی اپنے جلوے دکھائے تاکہ مشتاق نگاہوں کو سکون مل سکے۔",
+        "englishTranslation": "O my sun! Sometimes lift your veil too; for the sake of a glimpse, the restless eye yearns.",
+        "difficultWords": [
+          {
+            "term": "نقاب",
+            "meaningUrdu": "پردہ"
+          },
+          {
+            "term": "نظّارہ",
+            "meaningUrdu": "دیکھنا"
+          },
+          {
+            "term": "بے تاب",
+            "meaningUrdu": "بے چین"
+          }
+        ]
+      },
+      {
+        "verseIndex": 4,
+        "explanationUrdu": "شاعر خواہش مند ہے کہ اس کا دل اس جلوے کا ٹھکانہ بن جائے اور اس کے باطن میں وہ نور منعکس ہو سکے جو حقیقت کو روشن کرتا ہے۔",
+        "englishTranslation": "May the abode of your radiance be in my chest; may your reflection be settled in my mirror.",
+        "difficultWords": [
+          {
+            "term": "نشیمن",
+            "meaningUrdu": "گھر"
+          },
+          {
+            "term": "عکس",
+            "meaningUrdu": "پرتو"
+          }
+        ]
+      },
+      {
+        "verseIndex": 5,
+        "explanationUrdu": "شاعر اپنے دل کے لیے اس نور اور مشاہدے کی تمنا کر رہا ہے جو زندگی کو ایک نئی سمت اور سکون عطا کر سکے۔",
+        "englishTranslation": "May your sight be life for my heart; may your light be a cradle for my heart.",
+        "difficultWords": [
+          {
+            "term": "گہوارہ",
+            "meaningUrdu": "جھولا"
+          }
+        ]
+      },
+      {
+        "verseIndex": 6,
+        "explanationUrdu": "یہاں شاعر روحانی بیداری کی بات کر رہا ہے کہ جب وہ نور حاصل ہو جائے تو انسان کا ہر ذرہ زندگی کی خوشی محسوس کرنے لگے اور فکر میں سوز پیدا ہو۔",
+        "englishTranslation": "May every particle of mine again be joyful with life; may the burning of life be evident in the essence of thought.",
+        "difficultWords": [
+          {
+            "term": "طرب اندوزِ حیات",
+            "meaningUrdu": "زندگی سے خوش ہونے والا"
+          },
+          {
+            "term": "جوہرِ اندیشہ",
+            "meaningUrdu": "سوچ کی حقیقت"
+          },
+          {
+            "term": "سوزِ حیات",
+            "meaningUrdu": "زندگی کی تڑپ"
+          }
+        ]
+      },
+      {
+        "verseIndex": 7,
+        "explanationUrdu": "شاعر کلی کی طرح خود کو بھی اس نور کے قریب دیکھنا چاہتا ہے، اگرچہ وہ دوری کا اعتراف بھی کر رہا ہے، مگر تعلق کی خواہش برقرار ہے۔",
+        "englishTranslation": "May I behold my sun from afar; like a bud, may I remain in embrace with the light.",
+        "difficultWords": [
+          {
+            "term": "صفَتِ",
+            "meaningUrdu": "طرح"
+          },
+          {
+            "term": "غُنچہ",
+            "meaningUrdu": "کلی"
+          },
+          {
+            "term": "ہم آغوش",
+            "meaningUrdu": "گلے ملنا"
+          }
+        ]
+      },
+      {
+        "verseIndex": 8,
+        "explanationUrdu": "آخری شعر میں شاعر اپنے اندر چھپے ہوئے جذبات اور خیالات کو ظاہر کرنے کی بات کر رہا ہے تاکہ وہ بھی کلی کی طرح کھل کر حقیقت کا اظہار کر سکے۔",
+        "englishTranslation": "May I reveal the reality of the restless soul; may I expose even the hidden thoughts of the heart.",
+        "difficultWords": [
+          {
+            "term": "جانِ مضطر",
+            "meaningUrdu": "بے چین روح"
+          },
+          {
+            "term": "عُریاں",
+            "meaningUrdu": "ننگا"
+          }
+        ]
+      }
+    ],
+    "reflectionQuestion": "How does the poet use the natural process of a bud blooming as a metaphor for the human soul's desire for spiritual enlightenment?",
+    "takeaway": "The poem illustrates the longing of the human heart to mirror divine light, suggesting that true growth and expression come from opening oneself to the 'sun' of spiritual truth.",
+    "themes": [
+      "Nature as a metaphor",
+      "Spiritual longing",
+      "Self-revelation",
+      "Divine light"
+    ],
+    "historicalContext": {
+      "period": "1905-1908",
+      "place": "Unknown",
+      "summaryUrdu": "یہ نظم بانگِ درا کے دوسرے حصے میں شامل ہے جو ۱۹۰۵ء سے ۱۹۰۸ء کے دوران لکھی گئی تھی۔",
+      "summaryEnglish": "This poem is included in the second part of Bang-e-Dara, which covers the period from 1905 to 1908.",
+      "confidence": "likely",
+      "sourceNote": "Context derived from the collection title provided in the metadata."
+    },
+    "editorialWarnings": [
+      "The interpretation of 'sun' as a divine entity is a common literary reading but remains a subjective interpretation of the poet's intent.",
+      "The poem's specific composition date and location are not explicitly provided in the source metadata beyond the collection's date range."
+    ]
+  }
+}

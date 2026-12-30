@@ -1,0 +1,583 @@
+{
+  "schemaVersion": 1,
+  "id": "bang-e-dra-part1-27",
+  "status": "draft",
+  "generatedAt": "2026-12-30T05:02:25.927Z",
+  "generator": {
+    "provider": "google-gemini-ai-studio",
+    "model": "gemini-3.1-flash-lite"
+  },
+  "usage": {
+    "source": "generateContent.usageMetadata",
+    "inputTokens": 1416,
+    "cachedInputTokens": 0,
+    "outputTokens": 3470,
+    "thinkingTokens": 0,
+    "totalTokens": 4886
+  },
+  "cost": {
+    "currency": "USD",
+    "tier": "paid-standard",
+    "inputUsd": 0.000354,
+    "uncachedInputUsd": 0.000354,
+    "cachedInputUsd": 0,
+    "outputUsd": 0.0052049999999999996,
+    "totalUsd": 0.005559,
+    "rates": {
+      "inputPerMillionTokens": 0.25,
+      "cachedInputPerMillionTokens": 0.025,
+      "outputPerMillionTokens": 1.5,
+      "outputIncludesThinking": true
+    },
+    "pricingCheckedOn": "2026-06-25",
+    "pricingSourceUrl": "https://ai.google.dev/gemini-api/docs/pricing"
+  },
+  "source": {
+    "id": "bang-e-dra-part1-27",
+    "title": "عشق اور موت",
+    "subtitle": "ماخوذ از ٹینی سن",
+    "sourceUrl": "https://www.allamaiqbal.com/poetry.php?bookbup=22&conType=ur&lang=4&lang_code=ur&orderno=27",
+    "legacySourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bang/text/part01/27.htm",
+    "sequence": 27,
+    "section": {
+      "key": "part1",
+      "kind": "poem",
+      "collection": "بانگِ درا · حصہ اول (۱۹۰۵ء تک)"
+    },
+    "collection": "بانگِ درا · حصہ اول (۱۹۰۵ء تک)",
+    "sourceChecked": true,
+    "importStatus": "reviewed_against_iqbal_academy_html",
+    "reviewNotes": [
+      "Promoted from full-book Academy import for batch generation.",
+      "Generated explanation, translation, context, and word meanings still require editorial review before public use."
+    ],
+    "lineCount": 46,
+    "comparedLineCount": 46,
+    "verses": [
+      {
+        "lines": [
+          "سُہانی نمودِ جہاں کی گھڑی تھی",
+          "تبسّم فشاں زندگی کی کلی تھی"
+        ],
+        "stanza": 1
+      },
+      {
+        "lines": [
+          "کہیں مہر کو تاجِ زر مِل رہا تھا",
+          "عطا چاند کو چاندنی ہو رہی تھی"
+        ],
+        "stanza": 1
+      },
+      {
+        "lines": [
+          "سِیَہ پیرہن شام کو دے رہے تھے",
+          "ستاروں کو تعلیمِ تابندگی تھی"
+        ],
+        "stanza": 1
+      },
+      {
+        "lines": [
+          "کہیں شاخِ ہستی کو لگتے تھے پتّے",
+          "کہیں زندگی کی کلی پھُوٹتی تھی"
+        ],
+        "stanza": 1
+      },
+      {
+        "lines": [
+          "فرشتے سِکھاتے تھے شبنم کو رونا",
+          "ہنسی گُل کو پہلے پہل آ رہی تھی"
+        ],
+        "stanza": 1
+      },
+      {
+        "lines": [
+          "عطا درد ہوتا تھا شاعر کے دل کو",
+          "خودی تَشنہ کامِ مئے بے خودی تھی"
+        ],
+        "stanza": 1
+      },
+      {
+        "lines": [
+          "اُٹھی اوّل اوّل گھٹا کالی کالی",
+          "کوئی حُور چوٹی کو کھولے کھڑی تھی"
+        ],
+        "stanza": 1
+      },
+      {
+        "lines": [
+          "زمیں کو تھا دعویٰ کہ مَیں آسماں ہوں",
+          "مکاں کہہ رہا تھا کہ مَیں لا مکاں ہوں"
+        ],
+        "stanza": 1
+      },
+      {
+        "lines": [
+          "غَرض اس قدر یہ نظارہ تھا پیارا",
+          "کہ نظّارگی ہو سراپا نظارا"
+        ],
+        "stanza": 2
+      },
+      {
+        "lines": [
+          "ملَک آزماتے تھے پرواز اپنی",
+          "جبینوں سے نورِ ازل آشکارا"
+        ],
+        "stanza": 2
+      },
+      {
+        "lines": [
+          "فرشتہ تھا اک، عشق تھا نام جس کا",
+          "کہ تھی رہبری اُس کی سب کا سہارا"
+        ],
+        "stanza": 2
+      },
+      {
+        "lines": [
+          "فرشتہ کہ پُتلا تھا بے تابیوں کا",
+          "مَلک کا مَلک اور پارے کا پارا"
+        ],
+        "stanza": 2
+      },
+      {
+        "lines": [
+          "پئے سیر فردوس کو جا رہا تھا",
+          "قضا سے مِلا راہ میں وہ قضا را"
+        ],
+        "stanza": 2
+      },
+      {
+        "lines": [
+          "یہ پُوچھا ترا نام کیا، کام کیا ہے",
+          "نہیں آنکھ کو دید تیری گوارا"
+        ],
+        "stanza": 2
+      },
+      {
+        "lines": [
+          "ہُوا سُن کے گویا قضا کا فرشتہ",
+          "اجل ہوں، مرا کام ہے آشکارا"
+        ],
+        "stanza": 2
+      },
+      {
+        "lines": [
+          "اُڑاتی ہوں مَیں رختِ ہستی کے پُرزے",
+          "بُجھاتی ہوں مَیں زندگی کا شرارا"
+        ],
+        "stanza": 2
+      },
+      {
+        "lines": [
+          "مری آنکھ میں جادوئے نیستی ہے",
+          "پیامِ فنا ہے اسی کا اشارا"
+        ],
+        "stanza": 2
+      },
+      {
+        "lines": [
+          "مگر ایک ہستی ہے دنیا میں ایسی",
+          "وہ آتش ہے مَیں سامنے اُس کے پارا"
+        ],
+        "stanza": 2
+      },
+      {
+        "lines": [
+          "شرر بن کے رہتی ہے انساں کے دل میں",
+          "وہ ہے نورِ مطلق کی آنکھوں کا تارا"
+        ],
+        "stanza": 2
+      },
+      {
+        "lines": [
+          "ٹپکتی ہے آنکھوں سے بن بن کے آنسُو",
+          "وہ آنسو کہ ہو جن کی تلخی گوارا"
+        ],
+        "stanza": 2
+      },
+      {
+        "lines": [
+          "سُنی عشق نے گفتگو جب قضا کی",
+          "ہنسی اُس کے لب پر ہوئی آشکارا"
+        ],
+        "stanza": 2
+      },
+      {
+        "lines": [
+          "گری اُس تبسّم کی بجلی اجل پر",
+          "اندھیرے کا ہو نور میں کیا گزارا"
+        ],
+        "stanza": 2
+      },
+      {
+        "lines": [
+          "بقا کو جو دیکھا فنا ہو گئی وہ",
+          "قضا تھی، شکارِ قضا ہو گئی وہ"
+        ],
+        "stanza": 2
+      }
+    ],
+    "verification": {
+      "source": "Iqbal Academy Pakistan Unicode HTML",
+      "checkedOn": "2026-12-30",
+      "note": "Promoted from the full-book Academy import for batch generation."
+    }
+  },
+  "annotations": {
+    "verseAnnotations": [
+      {
+        "verseIndex": 0,
+        "explanationUrdu": "اس شعر میں کائنات کے آغاز کے ایک خوبصورت اور پرسکون منظر کی عکاسی کی گئی ہے، جہاں زندگی اپنی ابتدائی اور شگفتہ حالت میں تھی۔",
+        "englishTranslation": "It was the pleasant moment of the world's appearance, life was a smiling bud.",
+        "difficultWords": [
+          {
+            "term": "نمودِ",
+            "meaningUrdu": "ظہور، ظاہر ہونا"
+          },
+          {
+            "term": "تبسّم فشاں",
+            "meaningUrdu": "مسکراتی ہوئی"
+          }
+        ]
+      },
+      {
+        "verseIndex": 1,
+        "explanationUrdu": "یہاں قدرت کے نظام کی تقسیم کا ذکر ہے، جہاں سورج اور چاند کو ان کی روشنی اور شان عطا کی جا رہی تھی۔",
+        "englishTranslation": "Somewhere the sun was receiving a golden crown, moonlight was being bestowed upon the moon.",
+        "difficultWords": [
+          {
+            "term": "مہر",
+            "meaningUrdu": "سورج"
+          },
+          {
+            "term": "تاجِ زر",
+            "meaningUrdu": "سونے کا تاج"
+          }
+        ]
+      },
+      {
+        "verseIndex": 2,
+        "explanationUrdu": "شام کے وقت کا منظر ہے جہاں اندھیرا چھا رہا ہے اور ستاروں کو چمکنے کا ہنر سکھایا جا رہا ہے۔",
+        "englishTranslation": "They were giving a black robe to the evening, the stars were being taught brilliance.",
+        "difficultWords": [
+          {
+            "term": "سِیَہ پیرہن",
+            "meaningUrdu": "کالا لباس"
+          },
+          {
+            "term": "تابندگی",
+            "meaningUrdu": "چمک"
+          }
+        ]
+      },
+      {
+        "verseIndex": 3,
+        "explanationUrdu": "کائنات میں زندگی کے پھیلنے اور نشوونما پانے کے عمل کو شاخوں پر پتوں کے لگنے سے تشبیہ دی گئی ہے۔",
+        "englishTranslation": "Somewhere leaves were appearing on the branch of existence, somewhere the bud of life was blossoming.",
+        "difficultWords": [
+          {
+            "term": "شاخِ ہستی",
+            "meaningUrdu": "وجود کی شاخ"
+          }
+        ]
+      },
+      {
+        "verseIndex": 4,
+        "explanationUrdu": "فطرت کے متضاد جذبات جیسے رونا اور ہنسنا، کائنات میں اپنی جگہ بنا رہے تھے۔",
+        "englishTranslation": "Angels were teaching the dew to weep, the flower was smiling for the first time.",
+        "difficultWords": [
+          {
+            "term": "شبنم",
+            "meaningUrdu": "اوس"
+          },
+          {
+            "term": "گُل",
+            "meaningUrdu": "پھول"
+          }
+        ]
+      },
+      {
+        "verseIndex": 5,
+        "explanationUrdu": "شاعر کے دل میں درد کی کیفیت اور خودی کی بے خودی کی طلب کا ذکر ہے۔",
+        "englishTranslation": "Pain was being bestowed upon the poet's heart, the self was thirsty for the wine of self-oblivion.",
+        "difficultWords": [
+          {
+            "term": "تَشنہ کامِ",
+            "meaningUrdu": "پیاسا"
+          },
+          {
+            "term": "مئے بے خودی",
+            "meaningUrdu": "بے خودی کی شراب"
+          }
+        ]
+      },
+      {
+        "verseIndex": 6,
+        "explanationUrdu": "ایک پراسرار اور دلکش منظر کی تصویر کشی ہے جو کسی حور کی خوبصورتی سے مشابہ ہے۔",
+        "englishTranslation": "First of all a black cloud rose, some houri was standing with her hair unbraided.",
+        "difficultWords": [
+          {
+            "term": "اوّل اوّل",
+            "meaningUrdu": "سب سے پہلے"
+          },
+          {
+            "term": "حُور",
+            "meaningUrdu": "جنت کی عورت"
+          }
+        ]
+      },
+      {
+        "verseIndex": 7,
+        "explanationUrdu": "یہاں زمین اور مکاں کے غرور اور وسعت کا ذکر ہے جو اپنی حدود سے تجاوز کر رہے ہیں۔",
+        "englishTranslation": "The earth claimed that I am the sky, the place was saying that I am placeless.",
+        "difficultWords": [
+          {
+            "term": "مکاں",
+            "meaningUrdu": "جگہ"
+          },
+          {
+            "term": "لا مکاں",
+            "meaningUrdu": "جس کی کوئی جگہ نہ ہو"
+          }
+        ]
+      },
+      {
+        "verseIndex": 8,
+        "explanationUrdu": "اس منظر کی دلکشی اتنی زیادہ تھی کہ دیکھنے والا خود اس منظر کا حصہ بن گیا تھا۔",
+        "englishTranslation": "In short, this sight was so lovely, that the observer became the sight itself.",
+        "difficultWords": [
+          {
+            "term": "نظّارگی",
+            "meaningUrdu": "دیکھنے والا"
+          },
+          {
+            "term": "سراپا",
+            "meaningUrdu": "مکمل طور پر"
+          }
+        ]
+      },
+      {
+        "verseIndex": 9,
+        "explanationUrdu": "فرشتے اپنی پرواز کی مشق کر رہے تھے اور ان کے چہروں سے ازلی نور جھلک رہا تھا۔",
+        "englishTranslation": "Angels were testing their flight, the light of eternity was manifest from their foreheads.",
+        "difficultWords": [
+          {
+            "term": "ملَک",
+            "meaningUrdu": "فرشتے"
+          },
+          {
+            "term": "جبینوں",
+            "meaningUrdu": "پیشانیوں"
+          }
+        ]
+      },
+      {
+        "verseIndex": 10,
+        "explanationUrdu": "عشق نامی ایک فرشتے کا تعارف ہے جو سب کے لیے رہبر اور سہارا تھا۔",
+        "englishTranslation": "There was an angel, whose name was Love, for his guidance was the support of all.",
+        "difficultWords": [
+          {
+            "term": "رہبری",
+            "meaningUrdu": "رہنمائی"
+          }
+        ]
+      },
+      {
+        "verseIndex": 11,
+        "explanationUrdu": "عشق کی بے تابی اور اس کی فطرت کو بیان کیا گیا ہے۔",
+        "englishTranslation": "An angel who was a statue of restlessness, an angel of angels and mercury of mercury.",
+        "difficultWords": [
+          {
+            "term": "بے تابیوں",
+            "meaningUrdu": "بے چینیوں"
+          },
+          {
+            "term": "پارے",
+            "meaningUrdu": "مرکری"
+          }
+        ]
+      },
+      {
+        "verseIndex": 12,
+        "explanationUrdu": "عشق سیر کے لیے جا رہا تھا کہ راستے میں اس کی ملاقات قضا (موت) سے ہوئی۔",
+        "englishTranslation": "He was going to tour paradise, on the way he met Qaza (death).",
+        "difficultWords": [
+          {
+            "term": "فردوس",
+            "meaningUrdu": "جنت"
+          },
+          {
+            "term": "قضا",
+            "meaningUrdu": "موت"
+          }
+        ]
+      },
+      {
+        "verseIndex": 13,
+        "explanationUrdu": "قضا نے عشق سے اس کا نام اور کام پوچھا اور اپنی ناپسندیدگی کا اظہار کیا۔",
+        "englishTranslation": "She asked what is your name, what is your work, your sight is not acceptable to the eye.",
+        "difficultWords": [
+          {
+            "term": "دید",
+            "meaningUrdu": "دیکھنا"
+          },
+          {
+            "term": "گوارا",
+            "meaningUrdu": "پسندیدہ"
+          }
+        ]
+      },
+      {
+        "verseIndex": 14,
+        "explanationUrdu": "قضا نے اپنا تعارف کرایا کہ وہ اجل ہے اور اس کا کام سب پر ظاہر ہے۔",
+        "englishTranslation": "Hearing this, the angel of death spoke, I am death, my work is manifest.",
+        "difficultWords": [
+          {
+            "term": "اجل",
+            "meaningUrdu": "موت"
+          },
+          {
+            "term": "آشکارا",
+            "meaningUrdu": "ظاہر"
+          }
+        ]
+      },
+      {
+        "verseIndex": 15,
+        "explanationUrdu": "قضا اپنی طاقت کا ذکر کر رہی ہے کہ وہ زندگی کو ختم کرنے والی ہے۔",
+        "englishTranslation": "I tear apart the clothes of existence, I extinguish the spark of life.",
+        "difficultWords": [
+          {
+            "term": "رختِ ہستی",
+            "meaningUrdu": "وجود کا لباس"
+          },
+          {
+            "term": "شرارا",
+            "meaningUrdu": "چنگاری"
+          }
+        ]
+      },
+      {
+        "verseIndex": 16,
+        "explanationUrdu": "قضا اپنی آنکھوں کے جادو اور فنا کے پیغام کا ذکر کر رہی ہے۔",
+        "englishTranslation": "In my eye is the magic of non-existence, the message of destruction is the sign of it.",
+        "difficultWords": [
+          {
+            "term": "نیستی",
+            "meaningUrdu": "عدم"
+          },
+          {
+            "term": "پیامِ فنا",
+            "meaningUrdu": "موت کا پیغام"
+          }
+        ]
+      },
+      {
+        "verseIndex": 17,
+        "explanationUrdu": "قضا عشق کی طاقت سے خوفزدہ ہے اور اسے اپنے لیے خطرہ سمجھتی ہے۔",
+        "englishTranslation": "But there is one existence in the world like this, it is fire and I am mercury before it.",
+        "difficultWords": [
+          {
+            "term": "آتش",
+            "meaningUrdu": "آگ"
+          }
+        ]
+      },
+      {
+        "verseIndex": 18,
+        "explanationUrdu": "عشق کی اہمیت اور اس کے نورانی پہلو کو بیان کیا گیا ہے۔",
+        "englishTranslation": "It lives as a spark in the heart of man, it is the star of the eyes of absolute light.",
+        "difficultWords": [
+          {
+            "term": "شرر",
+            "meaningUrdu": "چنگاری"
+          },
+          {
+            "term": "نورِ مطلق",
+            "meaningUrdu": "خالص روشنی"
+          }
+        ]
+      },
+      {
+        "verseIndex": 19,
+        "explanationUrdu": "عشق کے آنسوؤں کی تلخی اور ان کی قبولیت کا ذکر ہے۔",
+        "englishTranslation": "It drips from the eyes becoming tears, those tears whose bitterness is acceptable.",
+        "difficultWords": [
+          {
+            "term": "آنسُو",
+            "meaningUrdu": "اشک"
+          },
+          {
+            "term": "تلخی",
+            "meaningUrdu": "کڑواہٹ"
+          }
+        ]
+      },
+      {
+        "verseIndex": 20,
+        "explanationUrdu": "عشق نے جب قضا کی باتیں سنیں تو وہ مسکرا دیا۔",
+        "englishTranslation": "When Love heard the conversation of death, a smile appeared on his lips.",
+        "difficultWords": [
+          {
+            "term": "گفتگو",
+            "meaningUrdu": "بات چیت"
+          },
+          {
+            "term": "لب",
+            "meaningUrdu": "ہونٹ"
+          }
+        ]
+      },
+      {
+        "verseIndex": 21,
+        "explanationUrdu": "عشق کی مسکراہٹ قضا پر بجلی بن کر گری، یعنی عشق کی طاقت موت سے زیادہ ہے۔",
+        "englishTranslation": "The lightning of that smile fell upon death, how can darkness survive in light?",
+        "difficultWords": [
+          {
+            "term": "تبسّم",
+            "meaningUrdu": "مسکراہٹ"
+          },
+          {
+            "term": "بجلی",
+            "meaningUrdu": "کڑک"
+          }
+        ]
+      },
+      {
+        "verseIndex": 22,
+        "explanationUrdu": "عشق کے سامنے موت خود فنا ہو گئی، یعنی عشق لافانی ہے۔",
+        "englishTranslation": "When she saw eternity, she became non-existent, she was death, she became the prey of death.",
+        "difficultWords": [
+          {
+            "term": "بقا",
+            "meaningUrdu": "ہمیشگی"
+          },
+          {
+            "term": "فنا",
+            "meaningUrdu": "موت"
+          }
+        ]
+      }
+    ],
+    "reflectionQuestion": "How does the poem contrast the transient nature of physical death with the eternal power of love?",
+    "takeaway": "The poem suggests that while death (Qaza) has power over physical existence, Love (Ishq) possesses a divine, eternal quality that transcends and ultimately overcomes the finality of death.",
+    "themes": [
+      "Love vs. Death",
+      "Eternity",
+      "Divine Light",
+      "The nature of existence"
+    ],
+    "historicalContext": {
+      "period": "1905ء تک",
+      "place": "Unknown",
+      "summaryUrdu": "یہ نظم بانگِ درا کے پہلے حصے میں شامل ہے جو ۱۹۰۵ء سے پہلے کی تخلیقات پر مشتمل ہے۔",
+      "summaryEnglish": "This poem is included in the first part of Bang-e-Dara, which contains works written before 1905.",
+      "confidence": "likely",
+      "sourceNote": "Context derived from the collection title 'بانگِ درا · حصہ اول (۱۹۰۵ء تک)'."
+    },
+    "editorialWarnings": [
+      "The poem is noted as 'ماخوذ از ٹینی سن' (Adapted from Tennyson), suggesting it may be a translation or adaptation rather than an original composition. This requires further literary research.",
+      "The interpretation of 'Love' and 'Death' as characters is a literary device and should not be taken as a literal theological statement.",
+      "The historical context is based on the collection publication date; the specific date of composition for this poem is not provided in the metadata."
+    ]
+  }
+}

@@ -1,0 +1,355 @@
+{
+  "schemaVersion": 1,
+  "id": "bang-e-dra-part1-05",
+  "status": "draft",
+  "generatedAt": "2026-12-30T04:54:41.801Z",
+  "generator": {
+    "provider": "google-gemini-ai-studio",
+    "model": "gemini-3.1-flash-lite"
+  },
+  "usage": {
+    "source": "generateContent.usageMetadata",
+    "inputTokens": 1132,
+    "cachedInputTokens": 0,
+    "outputTokens": 2275,
+    "thinkingTokens": 0,
+    "totalTokens": 3407
+  },
+  "cost": {
+    "currency": "USD",
+    "tier": "paid-standard",
+    "inputUsd": 0.000283,
+    "uncachedInputUsd": 0.000283,
+    "cachedInputUsd": 0,
+    "outputUsd": 0.0034125,
+    "totalUsd": 0.0036955,
+    "rates": {
+      "inputPerMillionTokens": 0.25,
+      "cachedInputPerMillionTokens": 0.025,
+      "outputPerMillionTokens": 1.5,
+      "outputIncludesThinking": true
+    },
+    "pricingCheckedOn": "2026-06-25",
+    "pricingSourceUrl": "https://ai.google.dev/gemini-api/docs/pricing"
+  },
+  "source": {
+    "id": "bang-e-dra-part1-05",
+    "title": "ابرِ کوہسار",
+    "sourceUrl": "https://www.allamaiqbal.com/poetry.php?bookbup=22&conType=ur&lang=4&lang_code=ur&orderno=5",
+    "legacySourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bang/text/part01/05.htm",
+    "sequence": 5,
+    "section": {
+      "key": "part1",
+      "kind": "poem",
+      "collection": "بانگِ درا · حصہ اول (۱۹۰۵ء تک)"
+    },
+    "collection": "بانگِ درا · حصہ اول (۱۹۰۵ء تک)",
+    "sourceChecked": true,
+    "importStatus": "reviewed_against_iqbal_academy_html",
+    "reviewNotes": [
+      "Promoted from full-book Academy import for batch generation.",
+      "Generated explanation, translation, context, and word meanings still require editorial review before public use."
+    ],
+    "lineCount": 24,
+    "comparedLineCount": 24,
+    "verses": [
+      {
+        "lines": [
+          "ہے بلندی سے فلک بوس نشیمن میرا",
+          "ابرِ کُہسار ہوں گُل پاش ہے دامن میرا"
+        ],
+        "stanza": 1
+      },
+      {
+        "lines": [
+          "کبھی صحرا، کبھی گُلزار ہے مسکن میرا",
+          "شہر و ویرانہ مرا، بحر مرا، بَن میرا"
+        ],
+        "stanza": 1
+      },
+      {
+        "lines": [
+          "کسی وادی میں جو منظور ہو سونا مجھ کو",
+          "سبزۂ کوہ ہے مخمل کا بچھونا مجھ کو"
+        ],
+        "stanza": 1
+      },
+      {
+        "lines": [
+          "مجھ کو قُدرت نے سِکھایا ہے دُرافشاں ہونا",
+          "ناقۂ شاہدِ رحمت کا حُدی خواں ہونا"
+        ],
+        "stanza": 2
+      },
+      {
+        "lines": [
+          "غم زدائے دلِ افسُردۂ دہقاں ہونا",
+          "رونقِ بزمِ جوانانِ گُلستاں ہونا"
+        ],
+        "stanza": 2
+      },
+      {
+        "lines": [
+          "بن کے گیسو رُخِ ہستی پہ بکھر جاتا ہوں",
+          "شانۂ موجۂ صرصر سے سنور جاتا ہوں"
+        ],
+        "stanza": 2
+      },
+      {
+        "lines": [
+          "دُور سے دیدۂ امیّد کو ترساتا ہوں",
+          "کسی بستی سے جو خاموش گزر جاتا ہوں"
+        ],
+        "stanza": 3
+      },
+      {
+        "lines": [
+          "سَیر کرتا ہُوا جس دم لبِ جُو آتا ہوں",
+          "بالیاں نہر کو گرداب کی پہناتا ہوں"
+        ],
+        "stanza": 3
+      },
+      {
+        "lines": [
+          "سبزۂ مزرعِ نوخیز کی امّید ہوں میں",
+          "زادۂ بحر ہوں، پروردۂ خورشید ہوں میں"
+        ],
+        "stanza": 3
+      },
+      {
+        "lines": [
+          "چشمۂ کوہ کو دی شورشِ قلزُم میں نے",
+          "اور پرندوں کو کیا محوِ ترنّم میں نے"
+        ],
+        "stanza": 4
+      },
+      {
+        "lines": [
+          "سر پہ سبزے کے کھڑے ہو کے کہا قُم میں نے",
+          "غنچۂ گُل کو دیا ذوقِ تبسّم میں نے"
+        ],
+        "stanza": 4
+      },
+      {
+        "lines": [
+          "فیض سے میرے نمونے ہیں شبستانوں کے",
+          "جھونپڑے دامنِ کُہسار میں دہقانوں کے"
+        ],
+        "stanza": 4
+      }
+    ],
+    "verification": {
+      "source": "Iqbal Academy Pakistan Unicode HTML",
+      "checkedOn": "2026-12-30",
+      "note": "Promoted from the full-book Academy import for batch generation."
+    }
+  },
+  "annotations": {
+    "verseAnnotations": [
+      {
+        "verseIndex": 0,
+        "explanationUrdu": "شاعر بادل کی زبانی کہتا ہے کہ اس کا ٹھکانہ پہاڑوں کی بلندیوں پر ہے اور وہ جہاں سے گزرتا ہے وہاں پھولوں کی طرح خوشبو اور تازگی بکھیرتا ہے۔",
+        "englishTranslation": "My dwelling is sky-high, touching the heavens; I am a mountain cloud, my skirt is scattering flowers.",
+        "difficultWords": [
+          {
+            "term": "فلک بوس",
+            "meaningUrdu": "آسمان کو چھونے والا"
+          },
+          {
+            "term": "نشیمن",
+            "meaningUrdu": "گھر"
+          },
+          {
+            "term": "گُل پاش",
+            "meaningUrdu": "پھول بکھیرنے والا"
+          }
+        ]
+      },
+      {
+        "verseIndex": 1,
+        "explanationUrdu": "بادل اپنی وسعت کا ذکر کر رہا ہے کہ اس کے لیے صحرا، باغ، شہر، ویرانے اور سمندر سب ایک جیسے ہیں اور وہ ہر جگہ پہنچ سکتا ہے۔",
+        "englishTranslation": "Sometimes the desert, sometimes the garden is my abode; the city and the wilderness are mine, the ocean is mine, the forest is mine.",
+        "difficultWords": [
+          {
+            "term": "مسکن",
+            "meaningUrdu": "رہنے کی جگہ"
+          },
+          {
+            "term": "بحر",
+            "meaningUrdu": "سمندر"
+          }
+        ]
+      },
+      {
+        "verseIndex": 2,
+        "explanationUrdu": "بادل کہتا ہے کہ جب وہ کسی وادی میں آرام کرنا چاہتا ہے تو پہاڑوں کی ہری بھری گھاس اس کے لیے نرم بستر کا کام دیتی ہے۔",
+        "englishTranslation": "In any valley where I desire to sleep, the mountain greenery is a velvet bed for me.",
+        "difficultWords": [
+          {
+            "term": "سبزۂ کوہ",
+            "meaningUrdu": "پہاڑ کی گھاس"
+          },
+          {
+            "term": "بچھونا",
+            "meaningUrdu": "بستر"
+          }
+        ]
+      },
+      {
+        "verseIndex": 3,
+        "explanationUrdu": "بادل اپنی فطری ذمہ داریوں کا ذکر کرتا ہے کہ قدرت نے اسے موتی برسانے اور رحمت کے قافلے کے لیے نغمہ سرا ہونے کی صلاحیت دی ہے۔",
+        "englishTranslation": "Nature has taught me to be pearl-scattering, and to be the singer for the camel-driver of the witness of mercy.",
+        "difficultWords": [
+          {
+            "term": "دُرافشاں",
+            "meaningUrdu": "موتی برسانے والا"
+          },
+          {
+            "term": "حُدی خواں",
+            "meaningUrdu": "اونٹوں کو ہانکنے والا گیت گانے والا"
+          }
+        ]
+      },
+      {
+        "verseIndex": 4,
+        "explanationUrdu": "یہاں بادل کے انسانی زندگی پر اثرات کا ذکر ہے کہ وہ کسانوں کے غم دور کرتا ہے اور باغوں میں جوانوں کی محفلوں کو رونق بخشتا ہے۔",
+        "englishTranslation": "To be the remover of the sorrow of the farmer's depressed heart, to be the splendor of the assembly of the garden's youth.",
+        "difficultWords": [
+          {
+            "term": "غم زدائے",
+            "meaningUrdu": "غم دور کرنے والا"
+          },
+          {
+            "term": "افسُردہ",
+            "meaningUrdu": "اداس"
+          }
+        ]
+      },
+      {
+        "verseIndex": 5,
+        "explanationUrdu": "بادل ہوا کے جھونکوں کے ساتھ اپنی شکل بدلنے اور بکھر جانے کے عمل کو خوبصورتی سے بیان کر رہا ہے۔",
+        "englishTranslation": "I become like hair and scatter over the face of existence, I am groomed by the comb of the gusty wind.",
+        "difficultWords": [
+          {
+            "term": "گیسو",
+            "meaningUrdu": "بال"
+          },
+          {
+            "term": "شانۂ",
+            "meaningUrdu": "کنگھی"
+          },
+          {
+            "term": "صرصر",
+            "meaningUrdu": "تیز ہوا"
+          }
+        ]
+      },
+      {
+        "verseIndex": 6,
+        "explanationUrdu": "بادل کہتا ہے کہ جب وہ کسی بستی کے اوپر سے خاموشی سے گزر جاتا ہے تو وہاں کے لوگوں کی امیدیں اس سے وابستہ ہو جاتی ہیں جو اسے دیکھ کر ترس جاتے ہیں۔",
+        "englishTranslation": "I make the eye of hope yearn from afar, when I pass silently by any settlement.",
+        "difficultWords": [
+          {
+            "term": "دیدۂ امیّد",
+            "meaningUrdu": "امید بھری نظر"
+          }
+        ]
+      },
+      {
+        "verseIndex": 7,
+        "explanationUrdu": "جب بادل نہر کے کنارے پہنچتا ہے تو بارش کے قطروں سے پانی میں جو بھنور بنتے ہیں، انہیں وہ نہر کے لیے زیور یا بالیاں قرار دیتا ہے۔",
+        "englishTranslation": "While wandering, when I reach the riverbank, I adorn the canal with earrings of whirlpools.",
+        "difficultWords": [
+          {
+            "term": "لبِ جُو",
+            "meaningUrdu": "نہر کا کنارہ"
+          },
+          {
+            "term": "گرداب",
+            "meaningUrdu": "بھنور"
+          }
+        ]
+      },
+      {
+        "verseIndex": 8,
+        "explanationUrdu": "بادل اپنی اصل اور پرورش کا ذکر کرتا ہے کہ وہ سمندر سے پیدا ہوا اور سورج کی تپش سے بخارات بن کر اوپر اٹھا۔",
+        "englishTranslation": "I am the hope of the newly sprouted crop, I am born of the ocean, and nurtured by the sun.",
+        "difficultWords": [
+          {
+            "term": "مزرعِ نوخیز",
+            "meaningUrdu": "نئی اگنے والی کھیتی"
+          },
+          {
+            "term": "زادۂ بحر",
+            "meaningUrdu": "سمندر کی اولاد"
+          }
+        ]
+      },
+      {
+        "verseIndex": 9,
+        "explanationUrdu": "بادل کی تاثیر کا ذکر ہے کہ اس نے پہاڑی چشموں کو سمندر جیسی موجیں دیں اور پرندوں کو گانے پر مجبور کیا۔",
+        "englishTranslation": "I gave the mountain spring the turbulence of the ocean, and I made the birds absorbed in melody.",
+        "difficultWords": [
+          {
+            "term": "شورشِ قلزُم",
+            "meaningUrdu": "سمندر کا شور و غل"
+          },
+          {
+            "term": "محوِ ترنّم",
+            "meaningUrdu": "گانے میں مگن"
+          }
+        ]
+      },
+      {
+        "verseIndex": 10,
+        "explanationUrdu": "بادل کی زندگی بخشنے والی طاقت کا ذکر ہے کہ وہ سبزے کو اٹھنے کا حکم دیتا ہے اور پھولوں کو مسکرانے کا ذوق دیتا ہے۔",
+        "englishTranslation": "Standing over the greenery, I said 'rise', and I gave the flower bud the taste for smiling.",
+        "difficultWords": [
+          {
+            "term": "قُم",
+            "meaningUrdu": "اٹھ کھڑے ہو"
+          },
+          {
+            "term": "غنچۂ گُل",
+            "meaningUrdu": "پھول کی کلی"
+          }
+        ]
+      },
+      {
+        "verseIndex": 11,
+        "explanationUrdu": "بادل کہتا ہے کہ اس کے فیض سے پہاڑوں کے دامن میں کسانوں کے چھوٹے گھر بھی کسی محل سے کم نہیں لگتے۔",
+        "englishTranslation": "Through my bounty, the farmers' huts in the mountain's skirt are like royal chambers.",
+        "difficultWords": [
+          {
+            "term": "فیض",
+            "meaningUrdu": "بخشش"
+          },
+          {
+            "term": "شبستانوں",
+            "meaningUrdu": "خواب گاہیں"
+          }
+        ]
+      }
+    ],
+    "reflectionQuestion": "How does the poet use the persona of a cloud to reflect on the relationship between nature and human prosperity?",
+    "takeaway": "The poem illustrates the interconnectedness of nature, where the cloud acts as a benevolent force providing life, hope, and beauty to both the wilderness and human settlements.",
+    "themes": [
+      "Nature",
+      "Benevolence",
+      "Interconnectedness",
+      "Hope"
+    ],
+    "historicalContext": {
+      "period": "1905ء تک",
+      "place": "Unknown",
+      "summaryUrdu": "یہ نظم بانگِ درا کے پہلے حصے میں شامل ہے جو ۱۹۰۵ء تک کی علامہ اقبال کی ابتدائی شاعری پر مشتمل ہے۔",
+      "summaryEnglish": "This poem is included in the first part of Bang-e-Dara, which contains Allama Iqbal's early poetry up to 1905.",
+      "confidence": "likely",
+      "sourceNote": "Context derived from the collection title 'بانگِ درا · حصہ اول (۱۹۰۵ء تک)'."
+    },
+    "editorialWarnings": [
+      "The interpretation of 'شاہدِ رحمت' as a specific religious or metaphysical entity is subjective and not explicitly defined in the text.",
+      "The poem-specific writing date and location are not provided in the source metadata."
+    ]
+  }
+}

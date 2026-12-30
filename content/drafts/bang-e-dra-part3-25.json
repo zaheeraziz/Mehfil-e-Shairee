@@ -1,0 +1,542 @@
+{
+  "schemaVersion": 1,
+  "id": "bang-e-dra-part3-25",
+  "status": "draft",
+  "generatedAt": "2026-12-30T05:33:07.772Z",
+  "generator": {
+    "provider": "google-gemini-ai-studio",
+    "model": "gemini-3.1-flash-lite"
+  },
+  "usage": {
+    "source": "generateContent.usageMetadata",
+    "inputTokens": 1354,
+    "cachedInputTokens": 0,
+    "outputTokens": 3638,
+    "thinkingTokens": 0,
+    "totalTokens": 4992
+  },
+  "cost": {
+    "currency": "USD",
+    "tier": "paid-standard",
+    "inputUsd": 0.0003385,
+    "uncachedInputUsd": 0.0003385,
+    "cachedInputUsd": 0,
+    "outputUsd": 0.005457,
+    "totalUsd": 0.0057955,
+    "rates": {
+      "inputPerMillionTokens": 0.25,
+      "cachedInputPerMillionTokens": 0.025,
+      "outputPerMillionTokens": 1.5,
+      "outputIncludesThinking": true
+    },
+    "pricingCheckedOn": "2026-06-25",
+    "pricingSourceUrl": "https://ai.google.dev/gemini-api/docs/pricing"
+  },
+  "source": {
+    "id": "bang-e-dra-part3-25",
+    "title": "مسلم",
+    "subtitle": "جون1912ء",
+    "sourceUrl": "https://www.allamaiqbal.com/poetry.php?bookbup=22&conType=ur&lang=4&lang_code=ur&orderno=118",
+    "legacySourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bang/text/part03/25.htm",
+    "sequence": 118,
+    "section": {
+      "key": "part3",
+      "kind": "poem",
+      "collection": "بانگِ درا · حصہ سوم (۱۹۰۸ء سے)"
+    },
+    "collection": "بانگِ درا · حصہ سوم (۱۹۰۸ء سے)",
+    "sourceChecked": true,
+    "importStatus": "reviewed_against_iqbal_academy_html",
+    "reviewNotes": [
+      "Promoted from full-book Academy import for batch generation.",
+      "Generated explanation, translation, context, and word meanings still require editorial review before public use."
+    ],
+    "lineCount": 36,
+    "comparedLineCount": 36,
+    "verses": [
+      {
+        "lines": [
+          "ہر نفَس اقبالؔ تیرا آہ میں مستور ہے",
+          "سینۂ سوزاں ترا فریاد سے معمور ہے"
+        ],
+        "stanza": 1
+      },
+      {
+        "lines": [
+          "نغمۂ اُمّید تیری بربطِ دل میں نہیں",
+          "ہم سمجھتے ہیں یہ لیلیٰ تیرے محمل میں نہیں"
+        ],
+        "stanza": 1
+      },
+      {
+        "lines": [
+          "گوش آوازِ سرودِ رفتہ کا جویا ترا",
+          "اور دل ہنگامۂ حاضر سے بے پروا ترا"
+        ],
+        "stanza": 1
+      },
+      {
+        "lines": [
+          "قصّۂ گُل ہم نوایانِ چمن سُنتے نہیں",
+          "اہلِ محفل تیرا پیغامِ کُہن سُنتے نہیں"
+        ],
+        "stanza": 1
+      },
+      {
+        "lines": [
+          "اے درائے کاروانِ خُفتہ پا! خاموش رہ",
+          "ہے بہت یاس آفریں تیری صدا خاموش رہ"
+        ],
+        "stanza": 1
+      },
+      {
+        "lines": [
+          "زندہ پھر وہ محفلِ دیرینہ ہو سکتی نہیں",
+          "شمع سے روشن شبِ دوشینہ ہوسکتی نہیں"
+        ],
+        "stanza": 1
+      },
+      {
+        "lines": [
+          "ہم نشیں! مسلم ہوں مَیں، توحید کا حامل ہوں مَیں",
+          "اس صداقت پر ازل سے شاہدِ عادل ہوں مَیں"
+        ],
+        "stanza": 2
+      },
+      {
+        "lines": [
+          "نبضِ موجودات میں پیدا حرارت اس سے ہے",
+          "اور مسلم کے تخیّل میں جسارت اس سے ہے"
+        ],
+        "stanza": 2
+      },
+      {
+        "lines": [
+          "حق نے عالم اس صداقت کے لیے پیدا کیا",
+          "اور مجھے اس کی حفاظت کے لیے پیدا کیا"
+        ],
+        "stanza": 2
+      },
+      {
+        "lines": [
+          "دہر میں غارت گرِ باطل پرستی مَیں ہُوا",
+          "حق تو یہ ہے حافظِ ناموسِ ہستی مَیں ہُوا"
+        ],
+        "stanza": 2
+      },
+      {
+        "lines": [
+          "میری ہستی پیرہن عُریانیِ عالم کی ہے",
+          "میرے مِٹ جانے سے رُسوائی بنی آدم کی ہے"
+        ],
+        "stanza": 2
+      },
+      {
+        "lines": [
+          "قسمتِ عالم کا مسلم کوکبِ تابندہ ہے",
+          "جس کی تابانی سے افسونِ سحَر شرمندہ ہے"
+        ],
+        "stanza": 2
+      },
+      {
+        "lines": [
+          "آشکارا ہیں مری آنکھوں پہ اسرارِ حیات",
+          "کہہ نہیں سکتے مجھے نومیدِ پیکارِ حیات"
+        ],
+        "stanza": 2
+      },
+      {
+        "lines": [
+          "کب ڈرا سکتا ہے غم کا عارضی منظر مجھے",
+          "ہے بھروسا اپنی ملّت کے مقّدر پر مجھے"
+        ],
+        "stanza": 2
+      },
+      {
+        "lines": [
+          "یاس کے عُنصر سے ہے آزاد میرا روزگار",
+          "فتحِ کامل کی خبر دتیا ہے جوشِ کارزار"
+        ],
+        "stanza": 2
+      },
+      {
+        "lines": [
+          "ہاں یہ سچ ہے چشم بر عہدِ کُہن رہتا ہوں مَیں",
+          "اہلِ محفل سے پُرانی داستاں کہتا ہوں مَیں"
+        ],
+        "stanza": 2
+      },
+      {
+        "lines": [
+          "یادِ عہدِ رفتہ میری خاک کو اِکسیر ہے",
+          "میرا ماضی میرے استقبال کی تفسیر ہے"
+        ],
+        "stanza": 2
+      },
+      {
+        "lines": [
+          "سامنے رکھتا ہوں اُس دورِ نشاط افزا کو مَیں",
+          "دیکھتا ہوں دوش کے آئینے میں فردا کو مَیں"
+        ],
+        "stanza": 2
+      }
+    ],
+    "verification": {
+      "source": "Iqbal Academy Pakistan Unicode HTML",
+      "checkedOn": "2026-12-30",
+      "note": "Promoted from the full-book Academy import for batch generation."
+    }
+  },
+  "annotations": {
+    "verseAnnotations": [
+      {
+        "verseIndex": 0,
+        "explanationUrdu": "شاعر خود سے مخاطب ہو کر کہتا ہے کہ تمہاری ہر سانس میں ایک آہ چھپی ہے اور تمہارا دل درد و غم سے بھرا ہوا ہے۔ یہ کیفیت مایوسی یا کسی گہرے دکھ کی عکاس ہو سکتی ہے۔",
+        "englishTranslation": "Every breath of yours, Iqbal, is veiled in a sigh; your burning breast is filled with lamentation.",
+        "difficultWords": [
+          {
+            "term": "نفَس",
+            "meaningUrdu": "سانس"
+          },
+          {
+            "term": "مستور",
+            "meaningUrdu": "چھپا ہوا"
+          },
+          {
+            "term": "سینۂ سوزاں",
+            "meaningUrdu": "جلتا ہوا سینہ"
+          },
+          {
+            "term": "معمور",
+            "meaningUrdu": "بھرا ہوا"
+          }
+        ]
+      },
+      {
+        "verseIndex": 1,
+        "explanationUrdu": "شاعر کہتا ہے کہ تمہارے دل کے ساز میں امید کے نغمے نہیں ہیں اور ایسا لگتا ہے کہ تمہاری منزل یا مقصد (لیلیٰ) تمہارے قافلے میں موجود نہیں ہے۔",
+        "englishTranslation": "The melody of hope is not in the harp of your heart; we understand that this Laila is not in your caravan.",
+        "difficultWords": [
+          {
+            "term": "بربطِ دل",
+            "meaningUrdu": "دل کا ساز"
+          },
+          {
+            "term": "محمل",
+            "meaningUrdu": "اونٹ پر رکھا جانے والا کجاوہ"
+          }
+        ]
+      },
+      {
+        "verseIndex": 2,
+        "explanationUrdu": "تمہارا کان ماضی کے گیتوں کی تلاش میں ہے، جبکہ تمہارا دل موجودہ دور کے ہنگاموں سے لاتعلق ہے۔",
+        "englishTranslation": "Your ear is a seeker of the songs of the past, and your heart is indifferent to the tumult of the present.",
+        "difficultWords": [
+          {
+            "term": "گوش",
+            "meaningUrdu": "کان"
+          },
+          {
+            "term": "سرودِ رفتہ",
+            "meaningUrdu": "گزرا ہوا گیت"
+          },
+          {
+            "term": "جویا",
+            "meaningUrdu": "تلاش کرنے والا"
+          },
+          {
+            "term": "ہنگامۂ حاضر",
+            "meaningUrdu": "موجودہ دور کا شور"
+          }
+        ]
+      },
+      {
+        "verseIndex": 3,
+        "explanationUrdu": "لوگ اب پرانی باتوں یا چمن کی کہانیوں میں دلچسپی نہیں رکھتے اور تمہارا پرانا پیغام سننے کے لیے تیار نہیں ہیں۔",
+        "englishTranslation": "The companions of the gathering do not listen to the story of the garden; the people of the assembly do not listen to your ancient message.",
+        "difficultWords": [
+          {
+            "term": "قصّۂ گُل",
+            "meaningUrdu": "پھول کی کہانی"
+          },
+          {
+            "term": "ہم نوایانِ چمن",
+            "meaningUrdu": "چمن کے گانے والے"
+          },
+          {
+            "term": "پیغامِ کُہن",
+            "meaningUrdu": "پرانا پیغام"
+          }
+        ]
+      },
+      {
+        "verseIndex": 4,
+        "explanationUrdu": "اے سوئے ہوئے قافلے کو جگانے والے! تم خاموش ہو جاؤ، کیونکہ تمہاری آواز اب لوگوں میں مایوسی پیدا کرنے والی ہے۔",
+        "englishTranslation": "O caller of the sleeping caravan! Remain silent; your voice is very despair-inducing, remain silent.",
+        "difficultWords": [
+          {
+            "term": "درائے کاروانِ خُفتہ پا",
+            "meaningUrdu": "سوئے ہوئے قافلے کی گھنٹی"
+          },
+          {
+            "term": "یاس آفریں",
+            "meaningUrdu": "مایوسی پیدا کرنے والی"
+          }
+        ]
+      },
+      {
+        "verseIndex": 5,
+        "explanationUrdu": "گزرا ہوا دور دوبارہ زندہ نہیں ہو سکتا، جیسے کل رات کی شمع سے آج کی رات روشن نہیں کی جا سکتی۔",
+        "englishTranslation": "That ancient gathering cannot become alive again; the night of the past cannot be illuminated by a candle.",
+        "difficultWords": [
+          {
+            "term": "محفلِ دیرینہ",
+            "meaningUrdu": "پرانی محفل"
+          },
+          {
+            "term": "شبِ دوشینہ",
+            "meaningUrdu": "گزری ہوئی رات"
+          }
+        ]
+      },
+      {
+        "verseIndex": 6,
+        "explanationUrdu": "یہاں سے شاعر کا لہجہ بدلتا ہے۔ وہ کہتا ہے کہ میں مسلمان ہوں اور توحید کا علمبردار ہوں، اور اس سچائی کا گواہ ازل سے ہوں۔",
+        "englishTranslation": "O companion! I am a Muslim, I am the bearer of Oneness; I am the just witness to this truth from eternity.",
+        "difficultWords": [
+          {
+            "term": "ہم نشیں",
+            "meaningUrdu": "ساتھ بیٹھنے والا"
+          },
+          {
+            "term": "توحید",
+            "meaningUrdu": "خدا کو ایک ماننا"
+          },
+          {
+            "term": "شاہدِ عادل",
+            "meaningUrdu": "انصاف کرنے والا گواہ"
+          }
+        ]
+      },
+      {
+        "verseIndex": 7,
+        "explanationUrdu": "کائنات کی نبض میں جو حرارت ہے وہ اسی توحید کی وجہ سے ہے، اور مسلمان کے تخیل میں جو ہمت ہے وہ بھی اسی سے ہے۔",
+        "englishTranslation": "The heat in the pulse of existence is from this, and the boldness in the imagination of the Muslim is from this.",
+        "difficultWords": [
+          {
+            "term": "نبضِ موجودات",
+            "meaningUrdu": "موجودات کی نبض"
+          },
+          {
+            "term": "تخیّل",
+            "meaningUrdu": "سوچ"
+          },
+          {
+            "term": "جسارت",
+            "meaningUrdu": "ہمت"
+          }
+        ]
+      },
+      {
+        "verseIndex": 8,
+        "explanationUrdu": "خدا نے اس دنیا کو اسی سچائی (توحید) کے لیے پیدا کیا ہے اور مجھے اس کی حفاظت کے لیے چنا ہے۔",
+        "englishTranslation": "God created the world for this truth, and created me for its protection.",
+        "difficultWords": [
+          {
+            "term": "عالم",
+            "meaningUrdu": "دنیا"
+          },
+          {
+            "term": "حفاظت",
+            "meaningUrdu": "دیکھ بھال"
+          }
+        ]
+      },
+      {
+        "verseIndex": 9,
+        "explanationUrdu": "میں دنیا میں باطل پرستوں کو مٹانے والا بنا ہوں اور حقیقت میں، میں انسانیت کی عزت و ناموس کا محافظ ہوں۔",
+        "englishTranslation": "I became the destroyer of falsehood-worship in the world; the truth is that I became the guardian of the honor of existence.",
+        "difficultWords": [
+          {
+            "term": "غارت گرِ",
+            "meaningUrdu": "تباہ کرنے والا"
+          },
+          {
+            "term": "باطل پرستی",
+            "meaningUrdu": "جھوٹ کی پوجا"
+          },
+          {
+            "term": "حافظِ ناموسِ ہستی",
+            "meaningUrdu": "وجود کی عزت کا محافظ"
+          }
+        ]
+      },
+      {
+        "verseIndex": 10,
+        "explanationUrdu": "میری ہستی دنیا کے عریانی (خالی پن) کو ڈھانپنے والا لباس ہے، اور اگر میں مٹ گیا تو یہ بنی آدم کے لیے رسوائی کا باعث ہوگا۔",
+        "englishTranslation": "My existence is the garment for the nakedness of the world; my erasure is the disgrace of the children of Adam.",
+        "difficultWords": [
+          {
+            "term": "پیرہن",
+            "meaningUrdu": "لباس"
+          },
+          {
+            "term": "عُریانیِ عالم",
+            "meaningUrdu": "دنیا کا ننگا پن"
+          },
+          {
+            "term": "رُسوائی",
+            "meaningUrdu": "بدنامی"
+          }
+        ]
+      },
+      {
+        "verseIndex": 11,
+        "explanationUrdu": "مسلمان دنیا کی قسمت کا وہ چمکتا ہوا ستارہ ہے جس کی روشنی کے سامنے صبح کا جادو بھی شرمندہ ہے۔",
+        "englishTranslation": "The Muslim is the shining star of the world's destiny, whose radiance puts the magic of dawn to shame.",
+        "difficultWords": [
+          {
+            "term": "کوکبِ تابندہ",
+            "meaningUrdu": "چمکتا ستارہ"
+          },
+          {
+            "term": "تابانی",
+            "meaningUrdu": "چمک"
+          },
+          {
+            "term": "افسونِ سحَر",
+            "meaningUrdu": "صبح کا جادو"
+          }
+        ]
+      },
+      {
+        "verseIndex": 12,
+        "explanationUrdu": "زندگی کے راز میری آنکھوں پر کھلے ہوئے ہیں، اس لیے کوئی مجھے زندگی کی جدوجہد سے مایوس نہیں کہہ سکتا۔",
+        "englishTranslation": "The secrets of life are manifest to my eyes; they cannot call me hopeless of the struggle of life.",
+        "difficultWords": [
+          {
+            "term": "آشکارا",
+            "meaningUrdu": "ظاہر"
+          },
+          {
+            "term": "اسرارِ حیات",
+            "meaningUrdu": "زندگی کے راز"
+          },
+          {
+            "term": "نومیدِ پیکارِ حیات",
+            "meaningUrdu": "زندگی کی جنگ سے مایوس"
+          }
+        ]
+      },
+      {
+        "verseIndex": 13,
+        "explanationUrdu": "غم کا کوئی عارضی منظر مجھے ڈرا نہیں سکتا، کیونکہ مجھے اپنی قوم کے مقدر پر پورا بھروسا ہے۔",
+        "englishTranslation": "How can the temporary scene of grief frighten me? I have trust in the destiny of my nation.",
+        "difficultWords": [
+          {
+            "term": "عارضی منظر",
+            "meaningUrdu": "تھوڑی دیر کا نظارہ"
+          },
+          {
+            "term": "ملّت",
+            "meaningUrdu": "قوم"
+          }
+        ]
+      },
+      {
+        "verseIndex": 14,
+        "explanationUrdu": "میری زندگی مایوسی کے عناصر سے آزاد ہے، اور میری جدوجہد کا جوش مجھے مکمل فتح کی خبر دیتا ہے۔",
+        "englishTranslation": "My life is free from the elements of despair; the fervor of the struggle gives news of complete victory.",
+        "difficultWords": [
+          {
+            "term": "یاس",
+            "meaningUrdu": "مایوسی"
+          },
+          {
+            "term": "روزگار",
+            "meaningUrdu": "زندگی"
+          },
+          {
+            "term": "جوشِ کارزار",
+            "meaningUrdu": "جنگ کا جوش"
+          }
+        ]
+      },
+      {
+        "verseIndex": 15,
+        "explanationUrdu": "ہاں یہ سچ ہے کہ میں پرانے دور کی طرف دیکھتا ہوں اور محفل میں پرانی کہانیاں سناتا ہوں۔",
+        "englishTranslation": "Yes, it is true that I remain looking at the ancient era; I tell the old stories to the people of the assembly.",
+        "difficultWords": [
+          {
+            "term": "چشم بر عہدِ کُہن",
+            "meaningUrdu": "پرانے دور پر نظر"
+          },
+          {
+            "term": "داستاں",
+            "meaningUrdu": "کہانی"
+          }
+        ]
+      },
+      {
+        "verseIndex": 16,
+        "explanationUrdu": "گزری ہوئی یادیں میری مٹی کے لیے اکسیر (کیمیا) کا کام کرتی ہیں، اور میرا ماضی میرے مستقبل کی تفسیر ہے۔",
+        "englishTranslation": "The memory of the past era is an elixir for my dust; my past is the interpretation of my future.",
+        "difficultWords": [
+          {
+            "term": "عہدِ رفتہ",
+            "meaningUrdu": "گزرا ہوا دور"
+          },
+          {
+            "term": "اِکسیر",
+            "meaningUrdu": "کیمیا"
+          },
+          {
+            "term": "استقبال",
+            "meaningUrdu": "مستقبل"
+          }
+        ]
+      },
+      {
+        "verseIndex": 17,
+        "explanationUrdu": "میں اس خوشگوار دور کو اپنے سامنے رکھتا ہوں اور ماضی کے آئینے میں مستقبل کو دیکھتا ہوں۔",
+        "englishTranslation": "I keep that joy-increasing era before me; I see the tomorrow in the mirror of yesterday.",
+        "difficultWords": [
+          {
+            "term": "دورِ نشاط افزا",
+            "meaningUrdu": "خوشی بڑھانے والا دور"
+          },
+          {
+            "term": "دوش",
+            "meaningUrdu": "گزرا ہوا کل"
+          },
+          {
+            "term": "فردا",
+            "meaningUrdu": "آنے والا کل"
+          }
+        ]
+      }
+    ],
+    "reflectionQuestion": "How does the poet reconcile his focus on the 'ancient era' with his belief in the 'struggle of life'?",
+    "takeaway": "The poem emphasizes that remembering one's heritage and spiritual foundations (Tawhid) is not a sign of stagnation, but a source of strength and purpose for future action.",
+    "themes": [
+      "Identity",
+      "Tawhid",
+      "History",
+      "Hope",
+      "Resilience"
+    ],
+    "historicalContext": {
+      "period": "1912",
+      "place": "Unknown",
+      "summaryUrdu": "یہ نظم بانگِ درا کے تیسرے حصے میں شامل ہے جو ۱۹۰۸ء کے بعد کی تخلیقات پر مشتمل ہے۔ جون ۱۹۱۲ء اس نظم کی تحریر کا وقت ہے۔",
+      "summaryEnglish": "This poem is included in the third part of Bang-e-Dara, which consists of works written after 1908. June 1912 is the specific time of writing for this poem.",
+      "confidence": "verified",
+      "sourceNote": "The date and collection context are explicitly provided in the poem's metadata."
+    },
+    "editorialWarnings": [
+      "The interpretation of 'Laila' and 'Mahmil' as symbolic of a lost goal or identity is a common literary reading but remains an interpretation.",
+      "The transition in the poem from a self-critical tone to a confident, assertive tone regarding the Muslim identity is a thematic shift that requires careful reading.",
+      "The term 'Muslim' in the poem is used as a representative of a universal spiritual ideal rather than a purely historical or sectarian label."
+    ]
+  }
+}

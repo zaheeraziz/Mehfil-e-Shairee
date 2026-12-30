@@ -1,0 +1,217 @@
+{
+  "schemaVersion": 1,
+  "id": "bang-e-dra-part3-68",
+  "status": "draft",
+  "generatedAt": "2026-12-30T05:43:50.440Z",
+  "generator": {
+    "provider": "google-gemini-ai-studio",
+    "model": "gemini-3.1-flash-lite"
+  },
+  "usage": {
+    "source": "generateContent.usageMetadata",
+    "inputTokens": 868,
+    "cachedInputTokens": 0,
+    "outputTokens": 1317,
+    "thinkingTokens": 0,
+    "totalTokens": 2185
+  },
+  "cost": {
+    "currency": "USD",
+    "tier": "paid-standard",
+    "inputUsd": 0.000217,
+    "uncachedInputUsd": 0.000217,
+    "cachedInputUsd": 0,
+    "outputUsd": 0.0019755,
+    "totalUsd": 0.0021925,
+    "rates": {
+      "inputPerMillionTokens": 0.25,
+      "cachedInputPerMillionTokens": 0.025,
+      "outputPerMillionTokens": 1.5,
+      "outputIncludesThinking": true
+    },
+    "pricingCheckedOn": "2026-06-25",
+    "pricingSourceUrl": "https://ai.google.dev/gemini-api/docs/pricing"
+  },
+  "source": {
+    "id": "bang-e-dra-part3-68",
+    "title": "ہمایوں",
+    "subtitle": "مسٹر جسٹسں شاہ دین مرحوم",
+    "sourceUrl": "https://www.allamaiqbal.com/poetry.php?bookbup=22&conType=ur&lang=4&lang_code=ur&orderno=161",
+    "legacySourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bang/text/part03/68.htm",
+    "sequence": 161,
+    "section": {
+      "key": "part3",
+      "kind": "poem",
+      "collection": "بانگِ درا · حصہ سوم (۱۹۰۸ء سے)"
+    },
+    "collection": "بانگِ درا · حصہ سوم (۱۹۰۸ء سے)",
+    "sourceChecked": true,
+    "importStatus": "reviewed_against_iqbal_academy_html",
+    "reviewNotes": [
+      "Promoted from full-book Academy import for batch generation.",
+      "Generated explanation, translation, context, and word meanings still require editorial review before public use."
+    ],
+    "lineCount": 10,
+    "comparedLineCount": 10,
+    "verses": [
+      {
+        "lines": [
+          "اے ہمایوں! زندگی تیری سراپا سوز تھی",
+          "تیری چنگاری چراغِ انجمن افروز تھی"
+        ]
+      },
+      {
+        "lines": [
+          "گرچہ تھا تیرا تنِ خاکی نزار و دردمند",
+          "تھی ستارے کی طرح روشن تری طبعِ بلند"
+        ]
+      },
+      {
+        "lines": [
+          "کس قدر بے باک دل اس ناتواں پیکر میں تھا",
+          "شعلۂ گردُوں نَورد اک مُشتِ خاکستر میں تھا"
+        ]
+      },
+      {
+        "lines": [
+          "موت کی لیکن دلِ دانا کو کچھ پروا نہیں",
+          "شب کی خاموشی میں جُز ہنگامۂ فردا نہیں"
+        ]
+      },
+      {
+        "lines": [
+          "موت کو سمجھے ہیں غافل اختتامِ زندگی",
+          "ہے یہ شامِ زندگی، صبحِ دوامِ زندگی"
+        ]
+      }
+    ],
+    "verification": {
+      "source": "Iqbal Academy Pakistan Unicode HTML",
+      "checkedOn": "2026-12-30",
+      "note": "Promoted from the full-book Academy import for batch generation."
+    }
+  },
+  "annotations": {
+    "verseAnnotations": [
+      {
+        "verseIndex": 0,
+        "explanationUrdu": "اس شعر میں اقبال مرحوم جسٹس شاہ دین کی زندگی کو ایک جلتی ہوئی شمع سے تشبیہ دے رہے ہیں، جس کا مقصد دوسروں کو روشنی پہنچانا تھا۔",
+        "englishTranslation": "O Humayun! Your life was entirely composed of burning passion; your spark was a lamp that illuminated the gathering.",
+        "difficultWords": [
+          {
+            "term": "سراپا",
+            "meaningUrdu": "مکمل طور پر"
+          },
+          {
+            "term": "سوز",
+            "meaningUrdu": "جلن، تپش"
+          },
+          {
+            "term": "انجمن افروز",
+            "meaningUrdu": "محفل کو روشن کرنے والا"
+          }
+        ]
+      },
+      {
+        "verseIndex": 1,
+        "explanationUrdu": "یہاں جسمانی کمزوری کے باوجود ان کی بلند ہمتی اور روشن خیالی کی تعریف کی گئی ہے۔",
+        "englishTranslation": "Although your earthly body was frail and suffering, your lofty nature was bright like a star.",
+        "difficultWords": [
+          {
+            "term": "تنِ خاکی",
+            "meaningUrdu": "مٹی کا جسم"
+          },
+          {
+            "term": "نزار",
+            "meaningUrdu": "کمزور، لاغر"
+          },
+          {
+            "term": "طبعِ بلند",
+            "meaningUrdu": "اونچی طبیعت، عالی ہمتی"
+          }
+        ]
+      },
+      {
+        "verseIndex": 2,
+        "explanationUrdu": "شاعر اس بات پر حیرت کا اظہار کر رہے ہیں کہ ایک کمزور جسم میں کس قدر بہادر اور آسمانوں تک پہنچنے والی روح موجود تھی۔",
+        "englishTranslation": "How fearless was the heart in that weak frame; a flame traversing the heavens was contained within a handful of ashes.",
+        "difficultWords": [
+          {
+            "term": "بے باک",
+            "meaningUrdu": "نڈر، بے خوف"
+          },
+          {
+            "term": "ناتواں پیکر",
+            "meaningUrdu": "کمزور جسم"
+          },
+          {
+            "term": "گردُوں نَورد",
+            "meaningUrdu": "آسمان کی سیر کرنے والا"
+          },
+          {
+            "term": "مُشتِ خاکستر",
+            "meaningUrdu": "مٹھی بھر راکھ"
+          }
+        ]
+      },
+      {
+        "verseIndex": 3,
+        "explanationUrdu": "یہاں موت کے بارے میں ایک فلسفیانہ نقطہ نظر پیش کیا گیا ہے کہ دانشمند انسان موت سے نہیں گھبراتا کیونکہ وہ اسے ایک نئی شروعات سمجھتا ہے۔",
+        "englishTranslation": "But the wise heart has no fear of death; in the silence of the night, there is nothing but the clamor of tomorrow.",
+        "difficultWords": [
+          {
+            "term": "دلِ دانا",
+            "meaningUrdu": "عقلمند دل"
+          },
+          {
+            "term": "جُز",
+            "meaningUrdu": "سوائے"
+          },
+          {
+            "term": "ہنگامۂ فردا",
+            "meaningUrdu": "آنے والے کل کا شور"
+          }
+        ]
+      },
+      {
+        "verseIndex": 4,
+        "explanationUrdu": "شاعر موت کو زندگی کا خاتمہ نہیں بلکہ ایک نئی اور ابدی زندگی کی صبح قرار دے رہے ہیں۔",
+        "englishTranslation": "The ignorant consider death the end of life; it is the evening of life, the morning of eternal life.",
+        "difficultWords": [
+          {
+            "term": "غافل",
+            "meaningUrdu": "بے خبر، نادان"
+          },
+          {
+            "term": "اختتامِ زندگی",
+            "meaningUrdu": "زندگی کا خاتمہ"
+          },
+          {
+            "term": "صبحِ دوامِ زندگی",
+            "meaningUrdu": "ہمیشہ رہنے والی زندگی کی صبح"
+          }
+        ]
+      }
+    ],
+    "reflectionQuestion": "How does the poet reconcile the physical frailty of the subject with the concept of an eternal, luminous legacy?",
+    "takeaway": "The poem suggests that true greatness lies in the spirit's intensity and vision, which transcends the limitations of the physical body and the finality of death.",
+    "themes": [
+      "Eulogy",
+      "Philosophy of Death",
+      "Human Potential",
+      "Spiritual Resilience"
+    ],
+    "historicalContext": {
+      "period": "1908 onwards",
+      "place": "Unknown",
+      "summaryUrdu": "یہ نظم بانگِ درا کے تیسرے حصے میں شامل ہے جو ۱۹۰۸ء کے بعد کی تخلیقات پر مشتمل ہے۔ یہ جسٹس شاہ دین کی وفات پر لکھی گئی ایک مرثیہ نما نظم ہے۔",
+      "summaryEnglish": "This poem is included in the third part of Bang-e-Dara, which contains works from 1908 onwards. It is an elegiac poem written on the passing of Justice Shah Din.",
+      "confidence": "likely",
+      "sourceNote": "Context derived from the collection title and subtitle provided in the source metadata."
+    },
+    "editorialWarnings": [
+      "The interpretation of 'death' as 'morning of eternal life' reflects the poet's specific philosophical outlook and should not be taken as a universal theological statement.",
+      "The identification of the subject as 'Justice Shah Din' is based on the poem's subtitle provided in the source metadata."
+    ]
+  }
+}

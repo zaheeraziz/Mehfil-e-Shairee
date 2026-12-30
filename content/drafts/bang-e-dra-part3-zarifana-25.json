@@ -1,0 +1,175 @@
+{
+  "schemaVersion": 1,
+  "id": "bang-e-dra-part3-zarifana-25",
+  "status": "draft",
+  "generatedAt": "2026-12-30T05:58:05.359Z",
+  "generator": {
+    "provider": "google-gemini-ai-studio",
+    "model": "gemini-3.1-flash-lite"
+  },
+  "usage": {
+    "source": "generateContent.usageMetadata",
+    "inputTokens": 854,
+    "cachedInputTokens": 0,
+    "outputTokens": 974,
+    "thinkingTokens": 0,
+    "totalTokens": 1828
+  },
+  "cost": {
+    "currency": "USD",
+    "tier": "paid-standard",
+    "inputUsd": 0.0002135,
+    "uncachedInputUsd": 0.0002135,
+    "cachedInputUsd": 0,
+    "outputUsd": 0.001461,
+    "totalUsd": 0.0016745,
+    "rates": {
+      "inputPerMillionTokens": 0.25,
+      "cachedInputPerMillionTokens": 0.025,
+      "outputPerMillionTokens": 1.5,
+      "outputIncludesThinking": true
+    },
+    "pricingCheckedOn": "2026-06-25",
+    "pricingSourceUrl": "https://ai.google.dev/gemini-api/docs/pricing"
+  },
+  "source": {
+    "id": "bang-e-dra-part3-zarifana-25",
+    "title": "تکرار تھی مزارع و مالک میں ایک روز",
+    "sourceUrl": "https://www.allamaiqbal.com/poetry.php?bookbup=22&conType=ur&lang=4&lang_code=ur&orderno=196",
+    "legacySourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bang/text/part03/Zarifana/25.htm",
+    "sequence": 196,
+    "section": {
+      "key": "part3-zarifana",
+      "kind": "zarifana",
+      "collection": "بانگِ درا · حصہ سوم (۱۹۰۸ء سے) · ظریفانہ"
+    },
+    "collection": "بانگِ درا · حصہ سوم (۱۹۰۸ء سے) · ظریفانہ",
+    "sourceChecked": true,
+    "importStatus": "reviewed_against_iqbal_academy_html",
+    "reviewNotes": [
+      "Promoted from full-book Academy import for batch generation.",
+      "Generated explanation, translation, context, and word meanings still require editorial review before public use."
+    ],
+    "lineCount": 8,
+    "comparedLineCount": 8,
+    "verses": [
+      {
+        "lines": [
+          "تکرار تھی مزارع و مالک میں ایک روز",
+          "دونوں یہ کہہ رہے تھے، مرا مال ہے زمیں"
+        ]
+      },
+      {
+        "lines": [
+          "کہتا تھا وہ، کرے جو زراعت اُسی کا کھیت",
+          "کہتا تھا یہ کہ عقل ٹھکانے تری نہیں"
+        ]
+      },
+      {
+        "lines": [
+          "پُوچھا زمیں سے مَیں نے کہ ہے کس کا مال تُو",
+          "بولی مجھے تو ہے فقط اس بات کا یقیں"
+        ]
+      },
+      {
+        "lines": [
+          "مالک ہے یا مزارعِ شوریدہ حال ہے",
+          "جو زیرِ آسماں ہے، وہ دھَرتی کا مال ہے"
+        ]
+      }
+    ],
+    "verification": {
+      "source": "Iqbal Academy Pakistan Unicode HTML",
+      "checkedOn": "2026-12-30",
+      "note": "Promoted from the full-book Academy import for batch generation."
+    }
+  },
+  "annotations": {
+    "verseAnnotations": [
+      {
+        "verseIndex": 0,
+        "explanationUrdu": "اس شعر میں شاعر ایک کسان اور زمین کے مالک کے درمیان ہونے والی بحث کا ذکر کر رہا ہے، جس میں دونوں زمین کی ملکیت کا دعویٰ کر رہے ہیں۔",
+        "englishTranslation": "One day there was an argument between the tenant and the landlord; both were saying, 'The land is mine.'",
+        "difficultWords": [
+          {
+            "term": "تکرار",
+            "meaningUrdu": "بحث"
+          },
+          {
+            "term": "مزارع",
+            "meaningUrdu": "کاشتکار"
+          }
+        ]
+      },
+      {
+        "verseIndex": 1,
+        "explanationUrdu": "ایک فریق کا موقف ہے کہ محنت کرنے والا ہی زمین کا حقدار ہے، جبکہ دوسرا فریق اس بات کو حماقت قرار دیتا ہے۔",
+        "englishTranslation": "One said, 'The field belongs to the one who cultivates it,' the other said, 'Your mind is not in the right place.'",
+        "difficultWords": [
+          {
+            "term": "زراعت",
+            "meaningUrdu": "کھیتی باڑی"
+          },
+          {
+            "term": "عقل ٹھکانے",
+            "meaningUrdu": "ہوش میں"
+          }
+        ]
+      },
+      {
+        "verseIndex": 2,
+        "explanationUrdu": "شاعر نے زمین سے خود سوال کیا کہ اس کا اصل مالک کون ہے، جس پر زمین نے ایک غیر جانبدارانہ جواب دیا۔",
+        "englishTranslation": "I asked the earth, 'Whose property are you?' It replied, 'I am only certain of this one thing:'",
+        "difficultWords": [
+          {
+            "term": "پُوچھا",
+            "meaningUrdu": "سوال کیا"
+          },
+          {
+            "term": "یقیں",
+            "meaningUrdu": "یقین"
+          }
+        ]
+      },
+      {
+        "verseIndex": 3,
+        "explanationUrdu": "زمین کا جواب یہ ہے کہ جو بھی اس دنیا میں موجود ہے، آخرکار وہ زمین کا ہی حصہ بن جاتا ہے، یعنی زمین کسی ایک فرد کی نہیں بلکہ سب کی ہے۔",
+        "englishTranslation": "'Whether it is the landlord or the troubled tenant, whoever is under the sky, is the property of the earth.'",
+        "difficultWords": [
+          {
+            "term": "مزارعِ",
+            "meaningUrdu": "کاشتکار"
+          },
+          {
+            "term": "شوریدہ حال",
+            "meaningUrdu": "پریشان حال"
+          },
+          {
+            "term": "زیرِ آسماں",
+            "meaningUrdu": "آسمان کے نیچے"
+          }
+        ]
+      }
+    ],
+    "reflectionQuestion": "How does the personification of the earth change the perspective on human claims of ownership?",
+    "takeaway": "The poem suggests that human conflicts over material ownership are transient when viewed from the perspective of the earth, which eventually claims all who dwell upon it.",
+    "themes": [
+      "Ownership",
+      "Transience of life",
+      "Social conflict",
+      "Nature"
+    ],
+    "historicalContext": {
+      "period": "1908 onwards",
+      "place": "Unknown",
+      "summaryUrdu": "یہ نظم بانگِ درا کے تیسرے حصے 'ظریفانہ' میں شامل ہے۔ یہ حصہ ۱۹۰۸ء کے بعد کی تخلیقات پر مشتمل ہے۔",
+      "summaryEnglish": "This poem is included in the third part of Bang-e-Dara, titled 'Zarifana'. This section consists of works written from 1908 onwards.",
+      "confidence": "likely",
+      "sourceNote": "Context is derived from the collection-level metadata provided for Bang-e-Dara Part 3."
+    },
+    "editorialWarnings": [
+      "The interpretation of the earth's response as a commentary on human mortality is a common literary reading but remains an interpretation.",
+      "The specific date and place of composition for this individual poem are not explicitly provided in the source metadata."
+    ]
+  }
+}

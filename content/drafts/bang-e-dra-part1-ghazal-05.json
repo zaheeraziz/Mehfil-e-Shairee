@@ -1,0 +1,314 @@
+{
+  "schemaVersion": 1,
+  "id": "bang-e-dra-part1-ghazal-05",
+  "status": "draft",
+  "generatedAt": "2026-12-30T05:14:43.159Z",
+  "generator": {
+    "provider": "google-gemini-ai-studio",
+    "model": "gemini-3.1-flash-lite"
+  },
+  "usage": {
+    "source": "generateContent.usageMetadata",
+    "inputTokens": 1064,
+    "cachedInputTokens": 0,
+    "outputTokens": 1939,
+    "thinkingTokens": 0,
+    "totalTokens": 3003
+  },
+  "cost": {
+    "currency": "USD",
+    "tier": "paid-standard",
+    "inputUsd": 0.000266,
+    "uncachedInputUsd": 0.000266,
+    "cachedInputUsd": 0,
+    "outputUsd": 0.0029085,
+    "totalUsd": 0.0031745000000000002,
+    "rates": {
+      "inputPerMillionTokens": 0.25,
+      "cachedInputPerMillionTokens": 0.025,
+      "outputPerMillionTokens": 1.5,
+      "outputIncludesThinking": true
+    },
+    "pricingCheckedOn": "2026-06-25",
+    "pricingSourceUrl": "https://ai.google.dev/gemini-api/docs/pricing"
+  },
+  "source": {
+    "id": "bang-e-dra-part1-ghazal-05",
+    "title": "کیا کہوں اپنے چمن سے مَیں جُدا کیونکر ہوا",
+    "sourceUrl": "https://www.allamaiqbal.com/poetry.php?bookbup=22&conType=ur&lang=4&lang_code=ur&orderno=54",
+    "legacySourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bang/text/part01/ghazals/05.htm",
+    "sequence": 54,
+    "section": {
+      "key": "part1-ghazal",
+      "kind": "ghazal",
+      "collection": "بانگِ درا · حصہ اول (۱۹۰۵ء تک) · غزلیات"
+    },
+    "collection": "بانگِ درا · حصہ اول (۱۹۰۵ء تک) · غزلیات",
+    "sourceChecked": true,
+    "importStatus": "reviewed_against_iqbal_academy_html",
+    "reviewNotes": [
+      "Promoted from full-book Academy import for batch generation.",
+      "Generated explanation, translation, context, and word meanings still require editorial review before public use."
+    ],
+    "lineCount": 20,
+    "comparedLineCount": 20,
+    "verses": [
+      {
+        "lines": [
+          "کیا کہوں اپنے چمن سے مَیں جُدا کیونکر ہوا",
+          "اور اسیرِ حلقۂ دامِ ہَوا کیونکر ہوا"
+        ]
+      },
+      {
+        "lines": [
+          "جائے حیرت ہے بُرا سارے زمانے کا ہوں میں",
+          "مجھ کو یہ خلعت شرافت کا عطا کیونکر ہوا"
+        ]
+      },
+      {
+        "lines": [
+          "کچھ دکھانے دیکھنے کا تھا تقاضا طُور پر",
+          "کیا خبر ہے تجھ کو اے دل فیصلا کیونکر ہوا"
+        ]
+      },
+      {
+        "lines": [
+          "ہے طلب بے مدّعا ہونے کی بھی اک مدّعا",
+          "مرغِ دل دامِ تمنّا سے رِہا کیونکر ہوا"
+        ]
+      },
+      {
+        "lines": [
+          "دیکھنے والے یہاں بھی دیکھ لیتے ہیں تجھے",
+          "پھر یہ وعدہ حشر کا صبر آزما کیونکر ہوا"
+        ]
+      },
+      {
+        "lines": [
+          "حُسنِ کامل ہی نہ ہو اس بے حجابی کا سبب",
+          "وہ جو تھا پردوں میں پنہاں، خود نما کیونکر ہوا"
+        ]
+      },
+      {
+        "lines": [
+          "موت کا نسخہ ابھی باقی ہے اے دردِ فراق!",
+          "چارہ گر دیوانہ ہے، مَیں لا دوا کیونکر ہوا"
+        ]
+      },
+      {
+        "lines": [
+          "تُو نے دیکھا ہے کبھی اے دیدۂ عبرت کہ گُل",
+          "ہو کے پیدا خاک سے رنگیں قبا کیونکر ہوا"
+        ]
+      },
+      {
+        "lines": [
+          "پُرسشِ اعمال سے مقصد تھا رُسوائی مری",
+          "ورنہ ظاہر تھا سبھی کچھ، کیا ہوا، کیونکر ہوا"
+        ]
+      },
+      {
+        "lines": [
+          "میرے مِٹنے کا تماشا دیکھنے کی چیز تھی",
+          "کیا بتاؤں اُن کا میرا سامنا کیونکر ہوا"
+        ]
+      }
+    ],
+    "verification": {
+      "source": "Iqbal Academy Pakistan Unicode HTML",
+      "checkedOn": "2026-12-30",
+      "note": "Promoted from the full-book Academy import for batch generation."
+    }
+  },
+  "annotations": {
+    "verseAnnotations": [
+      {
+        "verseIndex": 0,
+        "explanationUrdu": "شاعر اپنے وطن یا اصل مقام سے دوری پر افسوس کا اظہار کر رہا ہے اور یہ سوچ رہا ہے کہ وہ خواہشات کے جال میں کیسے پھنس گیا۔",
+        "englishTranslation": "How can I say how I became separated from my garden, and how I became a prisoner in the circle of the net of desire.",
+        "difficultWords": [
+          {
+            "term": "چمن",
+            "meaningUrdu": "باغ"
+          },
+          {
+            "term": "اسیر",
+            "meaningUrdu": "قیدی"
+          },
+          {
+            "term": "دامِ ہَوا",
+            "meaningUrdu": "خواہش کا جال"
+          }
+        ]
+      },
+      {
+        "verseIndex": 1,
+        "explanationUrdu": "شاعر اپنی ذات پر حیران ہے کہ وہ خود کو برا سمجھتا ہے مگر پھر بھی اسے شرافت کا درجہ کیسے مل گیا۔",
+        "englishTranslation": "It is a place of wonder that I am bad to the whole world, how was this robe of nobility bestowed upon me.",
+        "difficultWords": [
+          {
+            "term": "جائے حیرت",
+            "meaningUrdu": "حیرانی کی جگہ"
+          },
+          {
+            "term": "خلعت",
+            "meaningUrdu": "لباسِ اعزاز"
+          }
+        ]
+      },
+      {
+        "verseIndex": 2,
+        "explanationUrdu": "طور پر موسیٰ علیہ السلام کے واقعے کی طرف اشارہ ہے، جہاں دیکھنے اور دکھانے کی خواہش کا ذکر ہے۔",
+        "englishTranslation": "There was a demand to see and be seen at Tur, what news do you have, O heart, of how the decision was made.",
+        "difficultWords": [
+          {
+            "term": "تقاضا",
+            "meaningUrdu": "مطالبہ"
+          },
+          {
+            "term": "طُور",
+            "meaningUrdu": "کوہِ طور"
+          }
+        ]
+      },
+      {
+        "verseIndex": 3,
+        "explanationUrdu": "یہاں خواہش سے آزاد ہونے کی خواہش کو بھی ایک خواہش قرار دیا گیا ہے، جو ایک تضاد ہے۔",
+        "englishTranslation": "The desire to be without desire is also a desire, how did the bird of the heart become free from the net of longing.",
+        "difficultWords": [
+          {
+            "term": "مدّعا",
+            "meaningUrdu": "مقصد"
+          },
+          {
+            "term": "مرغِ دل",
+            "meaningUrdu": "دل کا پرندہ"
+          },
+          {
+            "term": "دامِ تمنّا",
+            "meaningUrdu": "خواہش کا جال"
+          }
+        ]
+      },
+      {
+        "verseIndex": 4,
+        "explanationUrdu": "شاعر محبوب کے دیدار کے حوالے سے قیامت کے وعدے کے طویل انتظار پر سوال اٹھا رہا ہے۔",
+        "englishTranslation": "Those who see can see You even here, then how did this promise of the Day of Judgment become a test of patience.",
+        "difficultWords": [
+          {
+            "term": "وعدہ حشر",
+            "meaningUrdu": "قیامت کا وعدہ"
+          },
+          {
+            "term": "صبر آزما",
+            "meaningUrdu": "صبر کا امتحان لینے والا"
+          }
+        ]
+      },
+      {
+        "verseIndex": 5,
+        "explanationUrdu": "شاعر محبوب کے بے نقاب ہونے پر غور کر رہا ہے کہ جو پہلے پردوں میں تھا وہ اب خود کو ظاہر کیسے کر رہا ہے۔",
+        "englishTranslation": "May it not be that the perfection of beauty itself is the cause of this unveiling, how did He who was hidden in veils become self-manifesting.",
+        "difficultWords": [
+          {
+            "term": "بے حجابی",
+            "meaningUrdu": "پردہ نہ ہونا"
+          },
+          {
+            "term": "پنہاں",
+            "meaningUrdu": "چھپا ہوا"
+          },
+          {
+            "term": "خود نما",
+            "meaningUrdu": "اپنے آپ کو دکھانے والا"
+          }
+        ]
+      },
+      {
+        "verseIndex": 6,
+        "explanationUrdu": "دردِ فراق کے علاج کے لیے موت کو واحد حل سمجھا جا رہا ہے، مگر چارہ گر کی بے بسی پر سوال ہے۔",
+        "englishTranslation": "The prescription of death still remains, O pain of separation! The healer is mad, how did I become incurable.",
+        "difficultWords": [
+          {
+            "term": "نسخہ",
+            "meaningUrdu": "علاج کا طریقہ"
+          },
+          {
+            "term": "چارہ گر",
+            "meaningUrdu": "علاج کرنے والا"
+          },
+          {
+            "term": "لا دوا",
+            "meaningUrdu": "جس کی دوا نہ ہو"
+          }
+        ]
+      },
+      {
+        "verseIndex": 7,
+        "explanationUrdu": "فطرت کے مظاہر میں عبرت کا پہلو تلاش کیا جا رہا ہے کہ مٹی سے پھول کیسے رنگین لباس پہن لیتا ہے۔",
+        "englishTranslation": "Have you ever seen, O eye of admonition, how the flower, having been born from dust, became a colorful robe.",
+        "difficultWords": [
+          {
+            "term": "دیدۂ عبرت",
+            "meaningUrdu": "عبرت کی آنکھ"
+          },
+          {
+            "term": "رنگیں قبا",
+            "meaningUrdu": "رنگین لباس"
+          }
+        ]
+      },
+      {
+        "verseIndex": 8,
+        "explanationUrdu": "اعمال کی پوچھ گچھ کے پیچھے اصل مقصد رسوائی معلوم ہوتا ہے، کیونکہ سب کچھ پہلے سے ہی ظاہر ہے۔",
+        "englishTranslation": "The purpose of the questioning of deeds was my disgrace, otherwise everything was already apparent, what happened, how it happened.",
+        "difficultWords": [
+          {
+            "term": "پُرسشِ اعمال",
+            "meaningUrdu": "اعمال کے بارے میں سوال"
+          },
+          {
+            "term": "رُسوائی",
+            "meaningUrdu": "بدنامی"
+          }
+        ]
+      },
+      {
+        "verseIndex": 9,
+        "explanationUrdu": "شاعر اپنے محبوب سے ملاقات کے لمحے کو ایک تماشے سے تشبیہ دے رہا ہے جو دیکھنے کے قابل تھا۔",
+        "englishTranslation": "My destruction was a thing worth watching, how can I tell how our encounter took place.",
+        "difficultWords": [
+          {
+            "term": "مِٹنے",
+            "meaningUrdu": "ختم ہونے"
+          },
+          {
+            "term": "تماشا",
+            "meaningUrdu": "نظارہ"
+          }
+        ]
+      }
+    ],
+    "reflectionQuestion": "How does the poet reconcile the concept of human desire with the desire for spiritual liberation?",
+    "takeaway": "The poem explores themes of separation, the paradox of desire, and the mystery of divine manifestation through a reflective and questioning tone.",
+    "themes": [
+      "Separation",
+      "Desire",
+      "Divine manifestation",
+      "Self-reflection",
+      "Transience"
+    ],
+    "historicalContext": {
+      "period": "1905ء تک",
+      "place": "Unknown",
+      "summaryUrdu": "یہ غزل بانگِ درا کے حصہ اول میں شامل ہے جو ۱۹۰۵ء تک کی شاعری پر مشتمل ہے۔",
+      "summaryEnglish": "This ghazal is included in the first part of Bang-e-Dra, which contains poetry written up to 1905.",
+      "confidence": "likely",
+      "sourceNote": "Context derived from the collection title provided in the metadata."
+    },
+    "editorialWarnings": [
+      "The interpretations provided are subjective and based on common literary readings of Iqbal's early poetry.",
+      "The historical context is based on the collection publication date and does not specify the exact date of composition for this individual ghazal."
+    ]
+  }
+}

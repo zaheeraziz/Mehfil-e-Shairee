@@ -9,6 +9,8 @@
     "enrich:check": "node scripts/enrich-readings.mjs --dry-run",
     "import:iqbal-academy": "node scripts/import-iqbal-academy.mjs",
     "import:iqbal-academy:full": "node scripts/import-iqbal-academy-full.mjs",
+    "import:book": "node scripts/import-academy-book.mjs",
+    "check:import": "node scripts/check-import.mjs",
     "promote:range": "node scripts/promote-full-import-range.mjs",
     "draft:batch": "node scripts/generate-import-batch.mjs",
     "repair:imports": "node scripts/repair-known-import-quirks.mjs",

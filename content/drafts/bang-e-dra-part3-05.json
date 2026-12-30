@@ -1,0 +1,312 @@
+{
+  "schemaVersion": 1,
+  "id": "bang-e-dra-part3-05",
+  "status": "draft",
+  "generatedAt": "2026-12-30T05:29:37.276Z",
+  "generator": {
+    "provider": "google-gemini-ai-studio",
+    "model": "gemini-3.1-flash-lite"
+  },
+  "usage": {
+    "source": "generateContent.usageMetadata",
+    "inputTokens": 994,
+    "cachedInputTokens": 0,
+    "outputTokens": 2091,
+    "thinkingTokens": 0,
+    "totalTokens": 3085
+  },
+  "cost": {
+    "currency": "USD",
+    "tier": "paid-standard",
+    "inputUsd": 0.0002485,
+    "uncachedInputUsd": 0.0002485,
+    "cachedInputUsd": 0,
+    "outputUsd": 0.0031365,
+    "totalUsd": 0.003385,
+    "rates": {
+      "inputPerMillionTokens": 0.25,
+      "cachedInputPerMillionTokens": 0.025,
+      "outputPerMillionTokens": 1.5,
+      "outputIncludesThinking": true
+    },
+    "pricingCheckedOn": "2026-06-25",
+    "pricingSourceUrl": "https://ai.google.dev/gemini-api/docs/pricing"
+  },
+  "source": {
+    "id": "bang-e-dra-part3-05",
+    "title": "نمودِ صبح",
+    "sourceUrl": "https://www.allamaiqbal.com/poetry.php?bookbup=22&conType=ur&lang=4&lang_code=ur&orderno=98",
+    "legacySourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bang/text/part03/05.htm",
+    "sequence": 98,
+    "section": {
+      "key": "part3",
+      "kind": "poem",
+      "collection": "بانگِ درا · حصہ سوم (۱۹۰۸ء سے)"
+    },
+    "collection": "بانگِ درا · حصہ سوم (۱۹۰۸ء سے)",
+    "sourceChecked": true,
+    "importStatus": "reviewed_against_iqbal_academy_html",
+    "reviewNotes": [
+      "Promoted from full-book Academy import for batch generation.",
+      "Generated explanation, translation, context, and word meanings still require editorial review before public use."
+    ],
+    "lineCount": 18,
+    "comparedLineCount": 18,
+    "verses": [
+      {
+        "lines": [
+          "ہو رہی ہے زیرِ دامانِ اُفُق سے آشکار",
+          "صبح یعنی دخترِ دوشیزۂ لیل و نہار"
+        ]
+      },
+      {
+        "lines": [
+          "پا چُکا فرصت درُودِ فصلِ انجم سے سپہر",
+          "کشتِ خاور میں ہُوا ہے آفتاب آئینہ کار"
+        ]
+      },
+      {
+        "lines": [
+          "آسماں نے آمدِ خورشید کی پا کر خبر",
+          "محملِ پروازِ شب باندھا سرِ دوشِ غبار"
+        ]
+      },
+      {
+        "lines": [
+          "شعلۂ خورشید گویا حاصل اس کھیتی کا ہے",
+          "بوئے تھے دہقانِ گردُوں نے جو تاروں کے شرار"
+        ]
+      },
+      {
+        "lines": [
+          "ہے رواں نجمِ سحَر، جیسے عبادت خانے سے",
+          "سب سے پیچھے جائے کوئی عابدِ شب زندہ دار"
+        ]
+      },
+      {
+        "lines": [
+          "کیا سماں ہے جس طرح آہستہ آہستہ کوئی",
+          "کھینچتا ہو میان کی ظلمت سے تیغِ آب دار"
+        ]
+      },
+      {
+        "lines": [
+          "مطلعِ خورشید میں مُضمر ہے یوں مضمونِ صبح",
+          "جیسے خلوت گاہِ مینا میں شرابِ خوش گوار"
+        ]
+      },
+      {
+        "lines": [
+          "ہے تہِ دامانِ بادِ اختلاط انگیزِ صبح",
+          "شورشِ ناقوس، آوازِ اذاں سے ہمکنار"
+        ]
+      },
+      {
+        "lines": [
+          "جاگے کوئل کی اذاں سے طائرانِ نغمہ سنج",
+          "ہے ترنّم ریز قانونِ سحَر کا تار تار"
+        ]
+      }
+    ],
+    "verification": {
+      "source": "Iqbal Academy Pakistan Unicode HTML",
+      "checkedOn": "2026-12-30",
+      "note": "Promoted from the full-book Academy import for batch generation."
+    }
+  },
+  "annotations": {
+    "verseAnnotations": [
+      {
+        "verseIndex": 0,
+        "explanationUrdu": "اس شعر میں شاعر صبح کے طلوع ہونے کے منظر کو بیان کر رہا ہے۔ افق کے دامن سے صبح کا ظاہر ہونا ایک دوشیزہ کے نمودار ہونے جیسا ہے۔",
+        "englishTranslation": "From beneath the skirt of the horizon, it is becoming visible, the morning, that is, the virgin daughter of day and night.",
+        "difficultWords": [
+          {
+            "term": "زیرِ دامانِ اُفُق",
+            "meaningUrdu": "افق کے دامن کے نیچے"
+          },
+          {
+            "term": "آشکار",
+            "meaningUrdu": "ظاہر"
+          },
+          {
+            "term": "دخترِ دوشیزۂ",
+            "meaningUrdu": "کنواری بیٹی"
+          }
+        ]
+      },
+      {
+        "verseIndex": 1,
+        "explanationUrdu": "آسمان نے ستاروں کی فصل کاٹنے سے فرصت پا لی ہے اور اب مشرق کی زمین پر سورج ایک آئینہ ساز کی طرح چمک رہا ہے۔",
+        "englishTranslation": "The sky has found respite from the harvest of stars; in the field of the East, the sun has become a mirror-maker.",
+        "difficultWords": [
+          {
+            "term": "درُودِ فصلِ انجم",
+            "meaningUrdu": "ستاروں کی فصل کاٹنا"
+          },
+          {
+            "term": "سپہر",
+            "meaningUrdu": "آسمان"
+          },
+          {
+            "term": "کشتِ خاور",
+            "meaningUrdu": "مشرق کی کھیتی"
+          },
+          {
+            "term": "آئینہ کار",
+            "meaningUrdu": "آئینہ بنانے والا"
+          }
+        ]
+      },
+      {
+        "verseIndex": 2,
+        "explanationUrdu": "سورج کی آمد کی خبر پا کر آسمان نے رات کے سفر کا سامان سمیٹ لیا ہے اور غبار کے کندھوں پر سوار ہو کر رخصت ہو رہا ہے۔",
+        "englishTranslation": "Having received news of the sun's arrival, the sky has packed the litter of night's flight upon the shoulder of dust.",
+        "difficultWords": [
+          {
+            "term": "آمدِ خورشید",
+            "meaningUrdu": "سورج کا آنا"
+          },
+          {
+            "term": "محملِ پروازِ شب",
+            "meaningUrdu": "رات کے سفر کی سواری"
+          },
+          {
+            "term": "سرِ دوشِ غبار",
+            "meaningUrdu": "گرد کے کندھے پر"
+          }
+        ]
+      },
+      {
+        "verseIndex": 3,
+        "explanationUrdu": "شاعر سورج کی روشنی کو ان ستاروں کی فصل کا نتیجہ قرار دیتا ہے جنہیں آسمان کے کسان نے بویا تھا۔",
+        "englishTranslation": "The flame of the sun is as if the harvest of that field, which the farmer of the sky had sown as sparks of stars.",
+        "difficultWords": [
+          {
+            "term": "شعلۂ خورشید",
+            "meaningUrdu": "سورج کی آگ"
+          },
+          {
+            "term": "دہقانِ گردُوں",
+            "meaningUrdu": "آسمان کا کسان"
+          },
+          {
+            "term": "شرار",
+            "meaningUrdu": "چنگاریاں"
+          }
+        ]
+      },
+      {
+        "verseIndex": 4,
+        "explanationUrdu": "صبح کا ستارہ ایسے چل رہا ہے جیسے کوئی عبادت گزار رات بھر کی عبادت کے بعد مسجد سے سب سے آخر میں نکل رہا ہو۔",
+        "englishTranslation": "The morning star is moving, just as from a place of worship, someone, the last of the night-worshippers, departs.",
+        "difficultWords": [
+          {
+            "term": "نجمِ سحَر",
+            "meaningUrdu": "صبح کا ستارہ"
+          },
+          {
+            "term": "عابدِ شب زندہ دار",
+            "meaningUrdu": "رات بھر عبادت کرنے والا"
+          }
+        ]
+      },
+      {
+        "verseIndex": 5,
+        "explanationUrdu": "یہ منظر ایسا ہے جیسے کوئی میان کی تاریکی سے چمکتی ہوئی تلوار آہستہ آہستہ باہر نکال رہا ہو۔",
+        "englishTranslation": "What a scene it is, as if slowly, slowly someone were drawing a bright sword from the darkness of a scabbard.",
+        "difficultWords": [
+          {
+            "term": "سماں",
+            "meaningUrdu": "منظر"
+          },
+          {
+            "term": "ظلمت",
+            "meaningUrdu": "اندھیرا"
+          },
+          {
+            "term": "تیغِ آب دار",
+            "meaningUrdu": "چمکدار تلوار"
+          }
+        ]
+      },
+      {
+        "verseIndex": 6,
+        "explanationUrdu": "سورج کے طلوع ہونے کی جگہ میں صبح کا مضمون ایسے چھپا ہے جیسے شراب خانے کی تنہائی میں عمدہ شراب۔",
+        "englishTranslation": "In the sunrise, the theme of morning is hidden, just as pleasant wine is hidden in the private chamber of the wine-house.",
+        "difficultWords": [
+          {
+            "term": "مطلعِ خورشید",
+            "meaningUrdu": "سورج نکلنے کی جگہ"
+          },
+          {
+            "term": "مُضمر",
+            "meaningUrdu": "چھپا ہوا"
+          },
+          {
+            "term": "خلوت گاہِ مینا",
+            "meaningUrdu": "شراب کی بوتل یا شراب خانے کی تنہائی"
+          }
+        ]
+      },
+      {
+        "verseIndex": 7,
+        "explanationUrdu": "صبح کی ہوا کے دامن میں مندر کے گھنٹوں کا شور اور اذان کی آوازیں ایک ساتھ مل رہی ہیں۔",
+        "englishTranslation": "Beneath the skirt of the morning breeze, which stirs mingling, the clamor of the temple bell is joined with the call to prayer.",
+        "difficultWords": [
+          {
+            "term": "بادِ اختلاط انگیزِ صبح",
+            "meaningUrdu": "صبح کی ملانے والی ہوا"
+          },
+          {
+            "term": "شورشِ ناقوس",
+            "meaningUrdu": "گھنٹے کا شور"
+          },
+          {
+            "term": "ہمکنار",
+            "meaningUrdu": "ملنا"
+          }
+        ]
+      },
+      {
+        "verseIndex": 8,
+        "explanationUrdu": "کوئل کی آواز سے پرندے جاگ اٹھے ہیں اور صبح کا قانون ہر طرف گونج رہا ہے۔",
+        "englishTranslation": "Awakened by the call of the cuckoo are the song-singing birds; the melody-raining law of the dawn is in every string.",
+        "difficultWords": [
+          {
+            "term": "طائرانِ نغمہ سنج",
+            "meaningUrdu": "گانے والے پرندے"
+          },
+          {
+            "term": "ترنّم ریز",
+            "meaningUrdu": "گیت برسانے والا"
+          },
+          {
+            "term": "قانونِ سحَر",
+            "meaningUrdu": "صبح کا قانون یا ساز"
+          }
+        ]
+      }
+    ],
+    "reflectionQuestion": "How does the poet use the imagery of the 'farmer of the sky' and the 'mirror-maker' to describe the transition from night to day?",
+    "takeaway": "The poem illustrates the transition of dawn as a harmonious, rhythmic, and almost divine process, blending natural phenomena with human-like actions.",
+    "themes": [
+      "Nature",
+      "Dawn",
+      "Harmony",
+      "Cosmic order"
+    ],
+    "historicalContext": {
+      "period": "1908 onwards",
+      "place": "Unknown",
+      "summaryUrdu": "یہ نظم بانگِ درا کے تیسرے حصے میں شامل ہے جو ۱۹۰۸ء کے بعد کی تخلیقات پر مشتمل ہے۔",
+      "summaryEnglish": "This poem is included in the third part of Bang-e-Dara, which contains works written from 1908 onwards.",
+      "confidence": "likely",
+      "sourceNote": "Context derived from the collection title and publication metadata."
+    },
+    "editorialWarnings": [
+      "The interpretation of 'خلوت گاہِ مینا' as a wine-house is a traditional literary reading; however, in Iqbal's context, it may carry deeper spiritual connotations that are not explicitly defined here.",
+      "The term 'قانون' in the final verse may refer to a musical instrument (qanun) or a metaphorical law of nature; both interpretations are possible."
+    ]
+  }
+}

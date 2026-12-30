@@ -1,0 +1,526 @@
+{
+  "schemaVersion": 1,
+  "id": "bang-e-dra-part1-41",
+  "status": "draft",
+  "generatedAt": "2026-12-30T06:13:06.650Z",
+  "generator": {
+    "provider": "google-gemini-ai-studio",
+    "model": "gemini-3.1-flash-lite"
+  },
+  "usage": {
+    "source": "generateContent.usageMetadata",
+    "inputTokens": 1440,
+    "cachedInputTokens": 0,
+    "outputTokens": 3216,
+    "thinkingTokens": 0,
+    "totalTokens": 4656
+  },
+  "cost": {
+    "currency": "USD",
+    "tier": "paid-standard",
+    "inputUsd": 0.00036,
+    "uncachedInputUsd": 0.00036,
+    "cachedInputUsd": 0,
+    "outputUsd": 0.004824,
+    "totalUsd": 0.005184,
+    "rates": {
+      "inputPerMillionTokens": 0.25,
+      "cachedInputPerMillionTokens": 0.025,
+      "outputPerMillionTokens": 1.5,
+      "outputIncludesThinking": true
+    },
+    "pricingCheckedOn": "2026-06-25",
+    "pricingSourceUrl": "https://ai.google.dev/gemini-api/docs/pricing"
+  },
+  "source": {
+    "id": "bang-e-dra-part1-41",
+    "title": "صُبح کا ستارہ",
+    "sourceUrl": "https://www.allamaiqbal.com/poetry.php?bookbup=22&conType=ur&lang=4&lang_code=ur&orderno=41",
+    "legacySourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bang/text/part01/41.htm",
+    "sequence": 41,
+    "section": {
+      "key": "part1",
+      "kind": "poem",
+      "collection": "بانگِ درا · حصہ اول (۱۹۰۵ء تک)"
+    },
+    "collection": "بانگِ درا · حصہ اول (۱۹۰۵ء تک)",
+    "sourceChecked": true,
+    "importStatus": "reviewed_against_iqbal_academy_html",
+    "reviewNotes": [
+      "Promoted from full-book Academy import for batch generation.",
+      "Generated explanation, translation, context, and word meanings still require editorial review before public use.",
+      "Importer repair: Replaced the Academy HTML encoding artifact کس مظلوم with کسی مظلوم."
+    ],
+    "lineCount": 40,
+    "comparedLineCount": 40,
+    "verses": [
+      {
+        "lines": [
+          "لُطفِ ہمسایگیِ شمس و قمر کو چھوڑوں",
+          "اور اس خدمتِ پیغامِ سحَر کو چھوڑوں"
+        ],
+        "stanza": 1
+      },
+      {
+        "lines": [
+          "میرے حق میں تو نہیں تاروں کی بستی اچھّی",
+          "اس بلندی سے زمیں والوں کی پستی اچھّی"
+        ],
+        "stanza": 1
+      },
+      {
+        "lines": [
+          "آسماں کیا، عدم آباد وطن ہے میرا",
+          "صبح کا دامنِ صد چاک کفن ہے میرا"
+        ],
+        "stanza": 1
+      },
+      {
+        "lines": [
+          "میری قسمت میں ہے ہر روز کا مرنا جینا",
+          "ساقیِ موت کے ہاتھوں سے صبُوحی پینا"
+        ],
+        "stanza": 1
+      },
+      {
+        "lines": [
+          "نہ یہ خدمت، نہ یہ عزّت، نہ یہ رفعت اچھّی",
+          "اس گھڑی بھر کے چمکنے سے تو ظُلمت اچھّی"
+        ],
+        "stanza": 1
+      },
+      {
+        "lines": [
+          "میری قُدرت میں جو ہوتا تو نہ اختر بنتا",
+          "قعرِ دریا میں چمکتا ہُوا گوہر بنتا"
+        ],
+        "stanza": 1
+      },
+      {
+        "lines": [
+          "واں بھی موجوں کی کشاکش سے جو دل گھبراتا",
+          "چھوڑ کر بحر کہیں زیبِ گلُو ہو جاتا"
+        ],
+        "stanza": 2
+      },
+      {
+        "lines": [
+          "ہے چمکنے میں مزا حُسن کا زیور بن کر",
+          "زینتِ تاجِ سرِ بانوئے قیصر بن کر"
+        ],
+        "stanza": 2
+      },
+      {
+        "lines": [
+          "ایک پتھّر کے جو ٹکڑے کا نصیبا جاگا",
+          "خاتمِ دستِ سلیماں کا نگیں بن کے رہا"
+        ],
+        "stanza": 2
+      },
+      {
+        "lines": [
+          "ایسی چنروں کا مگر دہر میں ہے کام شکست",
+          "ہے گُہر ہائے گراں مایہ کا انجام شکست"
+        ],
+        "stanza": 2
+      },
+      {
+        "lines": [
+          "زندگی وہ ہے کہ جو ہو نہ شناسائے اجل",
+          "کیا وہ جینا ہے کہ ہو جس میں تقاضائے اجل"
+        ],
+        "stanza": 2
+      },
+      {
+        "lines": [
+          "ہے یہ انجام اگر زینتِ عالم ہو کر",
+          "کیوں نہ گر جاؤں کسی پھول پہ شبنم ہو کر!"
+        ],
+        "stanza": 2
+      },
+      {
+        "lines": [
+          "کسی پیشانی کے افشاں کے ستاروں میں رہوں",
+          "کسی مظلوم کی آہوں کے شراروں میں رہوں"
+        ],
+        "stanza": 3
+      },
+      {
+        "lines": [
+          "اشک بن کر سرِمژگاں سے اٹک جاؤں میں",
+          "کیوں نہ اُس بیوی کی آنکھوں سے ٹپک جاؤں میں"
+        ],
+        "stanza": 3
+      },
+      {
+        "lines": [
+          "جس کا شوہر ہو رواں ہو کے زرہ میں مستور",
+          "سُوئے میدان وغا، حُبِّ وطن سے مجبور"
+        ],
+        "stanza": 3,
+        "marker": "ق"
+      },
+      {
+        "lines": [
+          "یاس و اُمیّد کا نظّارہ جو دِکھلاتی ہو",
+          "جس کی خاموشی سے تقریر بھی شرماتی ہو"
+        ],
+        "stanza": 3
+      },
+      {
+        "lines": [
+          "جس کو شوہر کی رضا تابِ شکیبائی دے",
+          "اور نگاہوں کو حیا طاقتِ گویائی دے"
+        ],
+        "stanza": 3
+      },
+      {
+        "lines": [
+          "زرد، رُخصت کی گھڑی، عارضِ گُلگوں ہو جائے",
+          "کششِ حُسن غمِ ہجر سے افزوں ہو جائے"
+        ],
+        "stanza": 3
+      },
+      {
+        "lines": [
+          "لاکھ وہ ضبط کرے پر میں ٹپک ہی جاؤں",
+          "ساغرِ دیدۂ پُرنم سے چھلک ہی جاؤں"
+        ],
+        "stanza": 3
+      },
+      {
+        "lines": [
+          "خاک میں مل کے حیاتِ ابدی پا جاؤں",
+          "عشق کا سوز زمانے کو دِکھاتا جاؤں"
+        ],
+        "stanza": 3
+      }
+    ],
+    "verification": {
+      "source": "Iqbal Academy Pakistan Unicode HTML",
+      "checkedOn": "2026-12-30",
+      "note": "Promoted from the full-book Academy import for batch generation."
+    }
+  },
+  "annotations": {
+    "verseAnnotations": [
+      {
+        "verseIndex": 0,
+        "explanationUrdu": "ستارہ اپنی ہمسائیگی اور پیغام سحری کی ذمہ داریوں سے بیزاری کا اظہار کر رہا ہے۔",
+        "englishTranslation": "Should I leave the joy of being neighbors with the sun and moon, and abandon this service of delivering the dawn's message?",
+        "difficultWords": [
+          {
+            "term": "لُطفِ",
+            "meaningUrdu": "مزہ"
+          },
+          {
+            "term": "ہمسایگیِ",
+            "meaningUrdu": "پڑوس"
+          },
+          {
+            "term": "سحَر",
+            "meaningUrdu": "صبح"
+          }
+        ]
+      },
+      {
+        "verseIndex": 1,
+        "explanationUrdu": "ستارے کو بلندی پر تنہائی محسوس ہو رہی ہے اور وہ زمین کے لوگوں کی زندگی کو ترجیح دے رہا ہے۔",
+        "englishTranslation": "The settlement of stars is not good for me; compared to this height, the lowliness of the earth-dwellers is better.",
+        "difficultWords": [
+          {
+            "term": "بستی",
+            "meaningUrdu": "آبادی"
+          },
+          {
+            "term": "پستی",
+            "meaningUrdu": "نیچائی"
+          }
+        ]
+      },
+      {
+        "verseIndex": 2,
+        "explanationUrdu": "ستارہ آسمان کو ایک ویران جگہ سمجھتا ہے اور اپنی صبح کی روشنی کو ایک پھٹا ہوا کفن قرار دیتا ہے۔",
+        "englishTranslation": "What is the sky? It is a desolate homeland for me; the dawn's torn garment is my shroud.",
+        "difficultWords": [
+          {
+            "term": "عدم آباد",
+            "meaningUrdu": "ویران جگہ"
+          },
+          {
+            "term": "صد چاک",
+            "meaningUrdu": "سو ٹکڑے"
+          }
+        ]
+      },
+      {
+        "verseIndex": 3,
+        "explanationUrdu": "ستارہ اپنی روزانہ کی طلوع و غروب کو موت اور زندگی کے چکر سے تشبیہ دے رہا ہے۔",
+        "englishTranslation": "In my fate is the dying and living of every day, to drink the morning cup from the hands of the cupbearer of death.",
+        "difficultWords": [
+          {
+            "term": "صبُوحی",
+            "meaningUrdu": "صبح کی شراب"
+          }
+        ]
+      },
+      {
+        "verseIndex": 4,
+        "explanationUrdu": "ستارہ اپنی بلندی اور چمک کو بے معنی سمجھ کر تاریکی کو ترجیح دیتا ہے۔",
+        "englishTranslation": "Neither this service, nor this honor, nor this height is good; darkness is better than this momentary shining.",
+        "difficultWords": [
+          {
+            "term": "رفعت",
+            "meaningUrdu": "بلندی"
+          },
+          {
+            "term": "ظُلمت",
+            "meaningUrdu": "اندھیرا"
+          }
+        ]
+      },
+      {
+        "verseIndex": 5,
+        "explanationUrdu": "ستارہ خواہش ظاہر کرتا ہے کہ اگر اس کے اختیار میں ہوتا تو وہ ستارہ بننے کے بجائے سمندر کی تہہ میں موتی بنتا۔",
+        "englishTranslation": "If it were in my power, I would not have become a star; I would have become a pearl shining in the depths of the sea.",
+        "difficultWords": [
+          {
+            "term": "اختر",
+            "meaningUrdu": "ستارہ"
+          },
+          {
+            "term": "قعرِ",
+            "meaningUrdu": "گہرائی"
+          },
+          {
+            "term": "گوہر",
+            "meaningUrdu": "موتی"
+          }
+        ]
+      },
+      {
+        "verseIndex": 6,
+        "explanationUrdu": "سمندر کی تہہ میں بھی موجوں کی کشمکش سے تنگ آ کر ستارہ کہیں اور جانے کی خواہش کرتا ہے۔",
+        "englishTranslation": "Even there, if the heart gets troubled by the struggle of the waves, I would leave the sea and become an ornament for a throat somewhere.",
+        "difficultWords": [
+          {
+            "term": "کشاکش",
+            "meaningUrdu": "کشمکش"
+          },
+          {
+            "term": "بحر",
+            "meaningUrdu": "سمندر"
+          },
+          {
+            "term": "زیبِ گلُو",
+            "meaningUrdu": "گلے کی زینت"
+          }
+        ]
+      },
+      {
+        "verseIndex": 7,
+        "explanationUrdu": "ستارہ کسی ملکہ کے تاج میں جڑ کر چمکنے کی خواہش کا اظہار کر رہا ہے۔",
+        "englishTranslation": "There is pleasure in shining by becoming a jewel of beauty, by becoming the ornament of the crown of Caesar's lady.",
+        "difficultWords": [
+          {
+            "term": "زینتِ",
+            "meaningUrdu": "آرائش"
+          }
+        ]
+      },
+      {
+        "verseIndex": 8,
+        "explanationUrdu": "ایک پتھر کے ٹکڑے کی قسمت بدلنے کا ذکر ہے جو حضرت سلیمان کی انگوٹھی کا نگینہ بن گیا۔",
+        "englishTranslation": "The fortune of a piece of stone awakened, and it remained as the gem of Solomon's ring.",
+        "difficultWords": [
+          {
+            "term": "خاتمِ",
+            "meaningUrdu": "انگوٹھی"
+          },
+          {
+            "term": "نگیں",
+            "meaningUrdu": "نگینہ"
+          }
+        ]
+      },
+      {
+        "verseIndex": 9,
+        "explanationUrdu": "ستارہ کہتا ہے کہ دنیا میں قیمتی چیزوں کا انجام ٹوٹ جانا ہی ہے۔",
+        "englishTranslation": "But such things are destined to break in this world; the end of precious gems is breakage.",
+        "difficultWords": [
+          {
+            "term": "دہر",
+            "meaningUrdu": "دنیا"
+          },
+          {
+            "term": "گُہر ہائے گراں مایہ",
+            "meaningUrdu": "قیمتی موتی"
+          }
+        ]
+      },
+      {
+        "verseIndex": 10,
+        "explanationUrdu": "زندگی کی تعریف موت سے بے خبر رہنے میں کی گئی ہے۔",
+        "englishTranslation": "Life is that which is not acquainted with death; is that living which has the demand of death?",
+        "difficultWords": [
+          {
+            "term": "شناسائے",
+            "meaningUrdu": "جاننے والا"
+          },
+          {
+            "term": "اجل",
+            "meaningUrdu": "موت"
+          }
+        ]
+      },
+      {
+        "verseIndex": 11,
+        "explanationUrdu": "اگر دنیا کی زینت بننے کا انجام یہی ہے تو ستارہ شبنم بن کر پھول پر گرنے کو ترجیح دیتا ہے۔",
+        "englishTranslation": "If this is the end of being the ornament of the world, why should I not fall on a flower by becoming dew?",
+        "difficultWords": [
+          {
+            "term": "زینتِ عالم",
+            "meaningUrdu": "دنیا کی خوبصورتی"
+          }
+        ]
+      },
+      {
+        "verseIndex": 12,
+        "explanationUrdu": "ستارہ کسی مظلوم کی آہوں میں شامل ہونے کی خواہش کرتا ہے۔",
+        "englishTranslation": "I would remain among the stars of someone's forehead ornament, I would remain among the sparks of a victim's sighs.",
+        "difficultWords": [
+          {
+            "term": "افشاں",
+            "meaningUrdu": "پیشانی کا زیور"
+          },
+          {
+            "term": "شراروں",
+            "meaningUrdu": "چنگاریوں"
+          }
+        ]
+      },
+      {
+        "verseIndex": 13,
+        "explanationUrdu": "ستارہ آنسو بن کر کسی بیوی کی آنکھوں سے ٹپکنے کی خواہش کرتا ہے۔",
+        "englishTranslation": "I would get stuck on the eyelashes as a tear, why should I not drip from the eyes of that wife?",
+        "difficultWords": [
+          {
+            "term": "سرِمژگاں",
+            "meaningUrdu": "پلکوں کے کنارے"
+          }
+        ]
+      },
+      {
+        "verseIndex": 14,
+        "explanationUrdu": "یہاں اس بیوی کا ذکر ہے جس کا شوہر حب الوطنی کے جذبے سے مجبور ہو کر جنگ پر جا رہا ہے۔",
+        "englishTranslation": "Whose husband is moving, covered in armor, towards the battlefield, compelled by the love of the homeland.",
+        "difficultWords": [
+          {
+            "term": "مستور",
+            "meaningUrdu": "چھپا ہوا"
+          },
+          {
+            "term": "میدان وغا",
+            "meaningUrdu": "جنگ کا میدان"
+          }
+        ]
+      },
+      {
+        "verseIndex": 15,
+        "explanationUrdu": "اس بیوی کی کیفیت کا بیان ہے جو امید اور مایوسی کے درمیان ہے۔",
+        "englishTranslation": "Who shows the spectacle of despair and hope, whose silence puts even speech to shame.",
+        "difficultWords": [
+          {
+            "term": "یاس",
+            "meaningUrdu": "مایوسی"
+          },
+          {
+            "term": "تقریر",
+            "meaningUrdu": "گفتگو"
+          }
+        ]
+      },
+      {
+        "verseIndex": 16,
+        "explanationUrdu": "بیوی کی حیا اور شوہر کی رضا کا ذکر ہے۔",
+        "englishTranslation": "To whom the husband's pleasure gives the power of patience, and whose eyes give the power of speech to her modesty.",
+        "difficultWords": [
+          {
+            "term": "تابِ شکیبائی",
+            "meaningUrdu": "صبر کی طاقت"
+          },
+          {
+            "term": "گویائی",
+            "meaningUrdu": "بولنے کی صلاحیت"
+          }
+        ]
+      },
+      {
+        "verseIndex": 17,
+        "explanationUrdu": "رخصتی کے وقت بیوی کے چہرے کی کیفیت کا بیان ہے۔",
+        "englishTranslation": "At the time of departure, her rosy cheeks turn pale, the attraction of beauty increases due to the grief of separation.",
+        "difficultWords": [
+          {
+            "term": "عارضِ گُلگوں",
+            "meaningUrdu": "گلابی رخسار"
+          },
+          {
+            "term": "غمِ ہجر",
+            "meaningUrdu": "جدائی کا غم"
+          }
+        ]
+      },
+      {
+        "verseIndex": 18,
+        "explanationUrdu": "ستارہ کہتا ہے کہ وہ لاکھ ضبط کرے لیکن آنسو بن کر چھلک ہی جائے گا۔",
+        "englishTranslation": "Even if she tries to control herself, I will drip, I will spill from the cup of her tearful eyes.",
+        "difficultWords": [
+          {
+            "term": "ضبط",
+            "meaningUrdu": "قابو پانا"
+          },
+          {
+            "term": "ساغرِ دیدۂ پُرنم",
+            "meaningUrdu": "آنسو بھری آنکھوں کا پیالہ"
+          }
+        ]
+      },
+      {
+        "verseIndex": 19,
+        "explanationUrdu": "ستارہ خاک میں مل کر ابدی زندگی پانے اور عشق کا سوز دکھانے کی خواہش کرتا ہے۔",
+        "englishTranslation": "By mixing with the dust, I would attain eternal life, I would keep showing the passion of love to the world.",
+        "difficultWords": [
+          {
+            "term": "حیاتِ ابدی",
+            "meaningUrdu": "ہمیشہ کی زندگی"
+          },
+          {
+            "term": "سوز",
+            "meaningUrdu": "جلن"
+          }
+        ]
+      }
+    ],
+    "reflectionQuestion": "How does the star's desire to transform from a celestial body into a human tear reflect the poet's view on the value of suffering and empathy?",
+    "takeaway": "The poem explores the tension between high, detached existence and the meaningful, albeit painful, experiences of human life, suggesting that true significance is found in empathy and shared human emotion.",
+    "themes": [
+      "Nature",
+      "Human Emotion",
+      "Sacrifice",
+      "Transience",
+      "Empathy"
+    ],
+    "historicalContext": {
+      "period": "1905ء تک",
+      "place": "Unknown",
+      "summaryUrdu": "یہ نظم بانگِ درا کے پہلے حصے میں شامل ہے جو ۱۹۰۵ء تک کی شاعری پر مشتمل ہے۔",
+      "summaryEnglish": "This poem is included in the first part of Bang-e-Dara, which covers poetry written up to 1905.",
+      "confidence": "likely",
+      "sourceNote": "Context derived from the collection title 'بانگِ درا · حصہ اول (۱۹۰۵ء تک)'."
+    },
+    "editorialWarnings": [
+      "The interpretation of the star's desire as a critique of detachment is a thematic reading and not explicitly stated in the text.",
+      "The identification of the 'wife' and 'husband' in the final stanzas is a literal reading of the narrative; the poem may also be read as a broader allegory for human sacrifice."
+    ]
+  }
+}

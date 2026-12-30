@@ -1,0 +1,273 @@
+{
+  "schemaVersion": 1,
+  "id": "bang-e-dra-part3-46",
+  "status": "draft",
+  "generatedAt": "2026-12-30T05:40:49.319Z",
+  "generator": {
+    "provider": "google-gemini-ai-studio",
+    "model": "gemini-3.1-flash-lite"
+  },
+  "usage": {
+    "source": "generateContent.usageMetadata",
+    "inputTokens": 1010,
+    "cachedInputTokens": 0,
+    "outputTokens": 1786,
+    "thinkingTokens": 0,
+    "totalTokens": 2796
+  },
+  "cost": {
+    "currency": "USD",
+    "tier": "paid-standard",
+    "inputUsd": 0.0002525,
+    "uncachedInputUsd": 0.0002525,
+    "cachedInputUsd": 0,
+    "outputUsd": 0.002679,
+    "totalUsd": 0.0029315,
+    "rates": {
+      "inputPerMillionTokens": 0.25,
+      "cachedInputPerMillionTokens": 0.025,
+      "outputPerMillionTokens": 1.5,
+      "outputIncludesThinking": true
+    },
+    "pricingCheckedOn": "2026-06-25",
+    "pricingSourceUrl": "https://ai.google.dev/gemini-api/docs/pricing"
+  },
+  "source": {
+    "id": "bang-e-dra-part3-46",
+    "title": "تہذیبِ حاضر",
+    "subtitle": "تضمین بر شعر فیضی",
+    "sourceUrl": "https://www.allamaiqbal.com/poetry.php?bookbup=22&conType=ur&lang=4&lang_code=ur&orderno=139",
+    "legacySourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bang/text/part03/46.htm",
+    "sequence": 139,
+    "section": {
+      "key": "part3",
+      "kind": "poem",
+      "collection": "بانگِ درا · حصہ سوم (۱۹۰۸ء سے)"
+    },
+    "collection": "بانگِ درا · حصہ سوم (۱۹۰۸ء سے)",
+    "sourceChecked": true,
+    "importStatus": "reviewed_against_iqbal_academy_html",
+    "reviewNotes": [
+      "Promoted from full-book Academy import for batch generation.",
+      "Generated explanation, translation, context, and word meanings still require editorial review before public use."
+    ],
+    "lineCount": 16,
+    "comparedLineCount": 16,
+    "verses": [
+      {
+        "lines": [
+          "حرارت ہے بلا کی بادۂ تہذیبِ حاضر میں",
+          "بھڑک اُٹھّا بھبُوکا بن کے مُسلم کا تنِ خاکی"
+        ]
+      },
+      {
+        "lines": [
+          "کِیا ذرّے کو جُگنو دے کے تابِ مُستعار اس نے",
+          "کوئی دیکھے تو شوخی آفتابِ جلوہ فرما کی"
+        ]
+      },
+      {
+        "lines": [
+          "نئے انداز پائے نوجوانوں کی طبیعت نے",
+          "یہ رعنائی، یہ بیداری، یہ آزادی، یہ بے باکی"
+        ]
+      },
+      {
+        "lines": [
+          "تغیّر آگیا ایسا تدبّر میں، تخیّل میں",
+          "ہنسی سمجھی گئی گُلشن میں غُنچوں کی جگر چاکی"
+        ]
+      },
+      {
+        "lines": [
+          "کِیا گُم تازہ پروازوں نے اپنا آشیاں لیکن",
+          "مناظر دِلکُشا دِکھلا گئی ساحر کی چالاکی"
+        ]
+      },
+      {
+        "lines": [
+          "حیاتِ تازہ اپنے ساتھ لائی لذّتیں کیا کیا",
+          "رقابت، خودفروشی، ناشکیبائی، ہوسناکی"
+        ]
+      },
+      {
+        "lines": [
+          "فروغِ شمعِ نَو سے بزمِ مسلم جگمگا اُٹھّی",
+          "مگر کہتی ہے پروانوں سے میری کُہنہ اِدراکی"
+        ]
+      },
+      {
+        "lines": [
+          "“تو اے پروانہ! ایں گرمی ز شمع محفلے داری",
+          "چو من در آتشِ خود سوز اگر سوزِ دلے داری”"
+        ]
+      }
+    ],
+    "verification": {
+      "source": "Iqbal Academy Pakistan Unicode HTML",
+      "checkedOn": "2026-12-30",
+      "note": "Promoted from the full-book Academy import for batch generation."
+    }
+  },
+  "annotations": {
+    "verseAnnotations": [
+      {
+        "verseIndex": 0,
+        "explanationUrdu": "اس شعر میں شاعر موجودہ تہذیب کو ایک ایسی شراب سے تشبیہ دے رہا ہے جس میں شدید حرارت ہے۔ اس کا اثر یہ ہے کہ مسلمان کا خاکی وجود اس سے متاثر ہو کر بھڑک اٹھا ہے۔",
+        "englishTranslation": "There is a terrible heat in the wine of modern civilization; the earthly body of the Muslim has flared up like a flame.",
+        "difficultWords": [
+          {
+            "term": "حرارت",
+            "meaningUrdu": "گرمی"
+          },
+          {
+            "term": "بادۂ",
+            "meaningUrdu": "شراب"
+          },
+          {
+            "term": "تنِ خاکی",
+            "meaningUrdu": "مٹی کا جسم"
+          }
+        ]
+      },
+      {
+        "verseIndex": 1,
+        "explanationUrdu": "شاعر کہتا ہے کہ اس تہذیب نے ایک معمولی ذرے کو عارضی چمک دے کر جگنو بنا دیا ہے، اور یہ اس کی جلوہ گری کی شوخی ہے۔",
+        "englishTranslation": "It has turned a particle into a firefly by giving it borrowed light; if one looks, one sees the playfulness of the manifesting sun.",
+        "difficultWords": [
+          {
+            "term": "تابِ مُستعار",
+            "meaningUrdu": "عارضی چمک"
+          },
+          {
+            "term": "شوخی",
+            "meaningUrdu": "شرارت یا چنچل پن"
+          }
+        ]
+      },
+      {
+        "verseIndex": 2,
+        "explanationUrdu": "نوجوانوں کی طبیعت میں نئے انداز پیدا ہوئے ہیں، جس میں آزادی، بے باکی اور رعنائی نمایاں ہے۔",
+        "englishTranslation": "The nature of the youth has acquired new styles; this elegance, this awakening, this freedom, this boldness.",
+        "difficultWords": [
+          {
+            "term": "رعنائی",
+            "meaningUrdu": "خوبصورتی"
+          },
+          {
+            "term": "بے باکی",
+            "meaningUrdu": "نڈر پن"
+          }
+        ]
+      },
+      {
+        "verseIndex": 3,
+        "explanationUrdu": "سوچ اور تخیل میں تبدیلی آ گئی ہے، اب گلشن میں پھولوں کا کھلنا (جگر چاکی) ایک مذاق یا ہنسی کی بات سمجھا جاتا ہے۔",
+        "englishTranslation": "Such a change has come in reflection and imagination; the tearing of the heart of flower buds in the garden is considered a joke.",
+        "difficultWords": [
+          {
+            "term": "تغیّر",
+            "meaningUrdu": "تبدیلی"
+          },
+          {
+            "term": "تدبّر",
+            "meaningUrdu": "سوچ بچار"
+          },
+          {
+            "term": "جگر چاکی",
+            "meaningUrdu": "دل کا پھٹنا یا کلی کا کھلنا"
+          }
+        ]
+      },
+      {
+        "verseIndex": 4,
+        "explanationUrdu": "نئی پرواز کرنے والوں نے اپنا اصل ٹھکانہ کھو دیا ہے، لیکن اس تہذیب کی چالاکی نے انہیں دلکش مناظر دکھا کر گمراہ کر دیا ہے۔",
+        "englishTranslation": "The new flyers have lost their nest, but the sorcerer's craftiness has shown them heart-pleasing scenes.",
+        "difficultWords": [
+          {
+            "term": "تازہ پروازوں",
+            "meaningUrdu": "نئے اڑنے والے"
+          },
+          {
+            "term": "آشیاں",
+            "meaningUrdu": "گھونسلا"
+          },
+          {
+            "term": "ساحر",
+            "meaningUrdu": "جادوگر"
+          }
+        ]
+      },
+      {
+        "verseIndex": 5,
+        "explanationUrdu": "نئی زندگی اپنے ساتھ کچھ منفی لذتیں بھی لائی ہے جیسے رقابت، خود فروشی اور ہوسناکی۔",
+        "englishTranslation": "What pleasures has this new life brought with it; rivalry, self-selling, impatience, and lustfulness.",
+        "difficultWords": [
+          {
+            "term": "رقابت",
+            "meaningUrdu": "حسد یا مقابلہ"
+          },
+          {
+            "term": "خودفروشی",
+            "meaningUrdu": "اپنے آپ کو بیچنا"
+          },
+          {
+            "term": "ہوسناکی",
+            "meaningUrdu": "خواہشات کی پیروی"
+          }
+        ]
+      },
+      {
+        "verseIndex": 6,
+        "explanationUrdu": "نئی تہذیب کی روشنی سے بزمِ مسلم چمک تو اٹھی ہے، لیکن پرانی بصیرت اسے خبردار کر رہی ہے۔",
+        "englishTranslation": "The assembly of the Muslim has glittered with the light of the new candle, but my old insight says to the moths.",
+        "difficultWords": [
+          {
+            "term": "فروغِ شمعِ نَو",
+            "meaningUrdu": "نئی شمع کی روشنی"
+          },
+          {
+            "term": "کُہنہ اِدراکی",
+            "meaningUrdu": "پرانی سمجھ بوجھ"
+          }
+        ]
+      },
+      {
+        "verseIndex": 7,
+        "explanationUrdu": "یہ فارسی شعر پروانے کو مخاطب کر کے کہتا ہے کہ اگر تمہارے پاس دل کی سوزش ہے تو اپنی ہی آگ میں جل جاؤ، نہ کہ کسی محفل کی شمع میں۔",
+        "englishTranslation": "O moth! You possess this heat from the candle of the assembly; if you have the burning of a heart, burn in your own fire like me.",
+        "difficultWords": [
+          {
+            "term": "پروانہ",
+            "meaningUrdu": "کیڑا جو شمع پر گرتا ہے"
+          },
+          {
+            "term": "سوزِ دلے",
+            "meaningUrdu": "دل کی جلن"
+          }
+        ]
+      }
+    ],
+    "reflectionQuestion": "How does the poet contrast the external glitter of modern civilization with the internal state of the individual?",
+    "takeaway": "The poem serves as a critique of modern superficiality, warning that adopting external trends without internal wisdom leads to the loss of one's true identity.",
+    "themes": [
+      "Modernity",
+      "Identity",
+      "Cultural Critique",
+      "Spiritual Insight"
+    ],
+    "historicalContext": {
+      "period": "1908 onwards",
+      "place": "Unknown",
+      "summaryUrdu": "یہ نظم بانگِ درا کے تیسرے حصے میں شامل ہے جو ۱۹۰۸ء کے بعد کی تخلیقات پر مشتمل ہے۔",
+      "summaryEnglish": "This poem is included in the third part of Bang-e-Dra, which consists of works written from 1908 onwards.",
+      "confidence": "likely",
+      "sourceNote": "Context derived from the collection title 'بانگِ درا · حصہ سوم (۱۹۰۸ء سے)'."
+    },
+    "editorialWarnings": [
+      "The interpretation of 'جگر چاکی' as both a physical and metaphorical state is a subjective reading.",
+      "The poem uses a Persian verse at the end; its translation is provided for context but may not capture the full linguistic nuance of the original Persian.",
+      "The historical context is based on the collection's general timeframe and does not specify the exact date of composition for this specific poem."
+    ]
+  }
+}

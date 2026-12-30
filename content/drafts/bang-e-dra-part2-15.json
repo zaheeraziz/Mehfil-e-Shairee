@@ -1,0 +1,301 @@
+{
+  "schemaVersion": 1,
+  "id": "bang-e-dra-part2-15",
+  "status": "draft",
+  "generatedAt": "2026-12-30T05:16:55.497Z",
+  "generator": {
+    "provider": "google-gemini-ai-studio",
+    "model": "gemini-3.1-flash-lite"
+  },
+  "usage": {
+    "source": "generateContent.usageMetadata",
+    "inputTokens": 993,
+    "cachedInputTokens": 0,
+    "outputTokens": 1934,
+    "thinkingTokens": 0,
+    "totalTokens": 2927
+  },
+  "cost": {
+    "currency": "USD",
+    "tier": "paid-standard",
+    "inputUsd": 0.00024825,
+    "uncachedInputUsd": 0.00024825,
+    "cachedInputUsd": 0,
+    "outputUsd": 0.002901,
+    "totalUsd": 0.00314925,
+    "rates": {
+      "inputPerMillionTokens": 0.25,
+      "cachedInputPerMillionTokens": 0.025,
+      "outputPerMillionTokens": 1.5,
+      "outputIncludesThinking": true
+    },
+    "pricingCheckedOn": "2026-06-25",
+    "pricingSourceUrl": "https://ai.google.dev/gemini-api/docs/pricing"
+  },
+  "source": {
+    "id": "bang-e-dra-part2-15",
+    "title": "نوائے غم",
+    "sourceUrl": "https://www.allamaiqbal.com/poetry.php?bookbup=22&conType=ur&lang=4&lang_code=ur&orderno=77",
+    "legacySourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bang/text/part02/15.htm",
+    "sequence": 77,
+    "section": {
+      "key": "part2",
+      "kind": "poem",
+      "collection": "بانگِ درا · حصہ دوم (۱۹۰۵ء سے ۱۹۰۸ء تک)"
+    },
+    "collection": "بانگِ درا · حصہ دوم (۱۹۰۵ء سے ۱۹۰۸ء تک)",
+    "sourceChecked": true,
+    "importStatus": "reviewed_against_iqbal_academy_html",
+    "reviewNotes": [
+      "Promoted from full-book Academy import for batch generation.",
+      "Generated explanation, translation, context, and word meanings still require editorial review before public use."
+    ],
+    "lineCount": 16,
+    "comparedLineCount": 16,
+    "verses": [
+      {
+        "lines": [
+          "زندگانی ہے مری مثلِ ربابِ خاموش",
+          "جس کی ہر رنگ کے نغموں سے ہے لبریز آغوش"
+        ],
+        "stanza": 1
+      },
+      {
+        "lines": [
+          "بربطِ کون و مکاں جس کی خموشی پہ نثار",
+          "جس کے ہر تار میں ہیں سینکڑوں نغموں کے مزار"
+        ],
+        "stanza": 1
+      },
+      {
+        "lines": [
+          "محشرستانِ نوا کا ہے امیں جس کا سکُوت",
+          "اور منّت کشِ ہنگامہ نہیں جس کا سکُوت"
+        ],
+        "stanza": 1
+      },
+      {
+        "lines": [
+          "آہ! اُمیّد محبت کی بر آئی نہ کبھی",
+          "چوٹ مضراب کی اس ساز نے کھائی نہ کبھی"
+        ],
+        "stanza": 1
+      },
+      {
+        "lines": [
+          "مگر آتی ہے نسیمِ چمنِ طُور کبھی",
+          "سمتِ گردُوں سے ہوائے نفَسِ حُور کبھی"
+        ],
+        "stanza": 2
+      },
+      {
+        "lines": [
+          "چھیڑ آہستہ سے دیتی ہے مرا تارِ حیات",
+          "جس سے ہوتی ہے رِہا رُوحِ گرفتارِ حیات"
+        ],
+        "stanza": 2
+      },
+      {
+        "lines": [
+          "نغمۂ یاس کی دھیمی سی صدا اُٹھتی ہے",
+          "اشک کے قافلے کو بانگِ درا اُٹھتی ہے"
+        ],
+        "stanza": 2
+      },
+      {
+        "lines": [
+          "جس طرح رفعتِ شبنم ہے مذاقِ رم سے",
+          "میری فطرت کی بلندی ہے نوائے غم سے"
+        ],
+        "stanza": 2
+      }
+    ],
+    "verification": {
+      "source": "Iqbal Academy Pakistan Unicode HTML",
+      "checkedOn": "2026-12-30",
+      "note": "Promoted from the full-book Academy import for batch generation."
+    }
+  },
+  "annotations": {
+    "verseAnnotations": [
+      {
+        "verseIndex": 0,
+        "explanationUrdu": "شاعر اپنی زندگی کو ایک خاموش رباب سے تشبیہ دے رہا ہے جس کے اندر بہت سے نغمے چھپے ہوئے ہیں۔ یہ ممکن ہے کہ شاعر اپنے اندر موجود تخلیقی صلاحیتوں یا جذبات کی بات کر رہا ہو جو ابھی ظاہر نہیں ہوئے۔",
+        "englishTranslation": "My life is like a silent lute, whose embrace is overflowing with melodies of every hue.",
+        "difficultWords": [
+          {
+            "term": "مثل",
+            "meaningUrdu": "مانند"
+          },
+          {
+            "term": "رباب",
+            "meaningUrdu": "ایک ساز"
+          },
+          {
+            "term": "لبریز",
+            "meaningUrdu": "بھرا ہوا"
+          },
+          {
+            "term": "آغوش",
+            "meaningUrdu": "گود"
+          }
+        ]
+      },
+      {
+        "verseIndex": 1,
+        "explanationUrdu": "یہاں کائنات کو ایک بربط (ساز) کہا گیا ہے جو اس خاموشی پر قربان ہے، اور اس خاموشی کے ہر تار میں بہت سے نغمے دفن ہیں۔ یہ کائنات کی گہرائی اور اس میں چھپے ہوئے جذبات کی طرف اشارہ ہو سکتا ہے۔",
+        "englishTranslation": "The lute of the universe is sacrificed upon its silence, in whose every string lie the graves of hundreds of melodies.",
+        "difficultWords": [
+          {
+            "term": "بربط",
+            "meaningUrdu": "ایک ساز"
+          },
+          {
+            "term": "کون و مکاں",
+            "meaningUrdu": "کائنات"
+          },
+          {
+            "term": "نثار",
+            "meaningUrdu": "قربان"
+          },
+          {
+            "term": "مزار",
+            "meaningUrdu": "قبریں"
+          }
+        ]
+      },
+      {
+        "verseIndex": 2,
+        "explanationUrdu": "شاعر کہتا ہے کہ اس کی خاموشی نغموں کے محشر کا امین ہے اور اسے کسی ہنگامے کی ضرورت نہیں ہے۔ یہ خودداری اور اندرونی سکون کی کیفیت کو ظاہر کر سکتا ہے۔",
+        "englishTranslation": "Its silence is the custodian of a gathering place of melodies, and its silence is not dependent on any commotion.",
+        "difficultWords": [
+          {
+            "term": "محشرستان",
+            "meaningUrdu": "محشر کی جگہ"
+          },
+          {
+            "term": "امیں",
+            "meaningUrdu": "امین"
+          },
+          {
+            "term": "سکُوت",
+            "meaningUrdu": "خاموشی"
+          },
+          {
+            "term": "منّت کش",
+            "meaningUrdu": "محتاج"
+          }
+        ]
+      },
+      {
+        "verseIndex": 3,
+        "explanationUrdu": "یہاں شاعر اپنی محرومی کا ذکر کر رہا ہے کہ محبت کی امید پوری نہ ہوئی اور اس ساز نے کبھی مضراب کی چوٹ نہیں کھائی۔ یہ ممکنہ طور پر کسی گہرے دکھ یا تنہائی کی کیفیت ہے۔",
+        "englishTranslation": "Alas! The hope of love was never fulfilled, this instrument never felt the strike of a plectrum.",
+        "difficultWords": [
+          {
+            "term": "مضراب",
+            "meaningUrdu": "ساز بجانے کا آلہ"
+          },
+          {
+            "term": "ساز",
+            "meaningUrdu": "آلہ موسیقی"
+          }
+        ]
+      },
+      {
+        "verseIndex": 4,
+        "explanationUrdu": "شاعر کہتا ہے کہ کبھی کبھی طور کی ہوا یا حور کی سانس کی طرح کوئی غیبی اثر اسے متاثر کرتا ہے۔ یہ روحانی یا الہامی کیفیت کی طرف اشارہ ہو سکتا ہے۔",
+        "englishTranslation": "But sometimes the breeze of the garden of Tur comes, or sometimes the breath of a Houri from the direction of the heavens.",
+        "difficultWords": [
+          {
+            "term": "نسیم",
+            "meaningUrdu": "ٹھنڈی ہوا"
+          },
+          {
+            "term": "چمنِ طُور",
+            "meaningUrdu": "کوہ طور کا باغ"
+          },
+          {
+            "term": "گردُوں",
+            "meaningUrdu": "آسمان"
+          }
+        ]
+      },
+      {
+        "verseIndex": 5,
+        "explanationUrdu": "وہ غیبی اثر شاعر کے تارِ حیات کو چھیڑتا ہے جس سے روح قید سے آزاد ہوتی ہے۔ یہ تخلیقی بیداری یا روحانی رہائی کا استعارہ ہو سکتا ہے۔",
+        "englishTranslation": "It gently plucks the string of my life, by which the soul imprisoned in life is set free.",
+        "difficultWords": [
+          {
+            "term": "تارِ حیات",
+            "meaningUrdu": "زندگی کا تار"
+          },
+          {
+            "term": "رِہا",
+            "meaningUrdu": "آزاد"
+          }
+        ]
+      },
+      {
+        "verseIndex": 6,
+        "explanationUrdu": "اس کیفیت میں مایوسی کا نغمہ اٹھتا ہے اور آنسوؤں کا قافلہ چل پڑتا ہے۔ یہ غم کی شدت اور اس کے اظہار کا بیان ہے۔",
+        "englishTranslation": "A soft sound of the melody of despair arises, a call of the caravan (bang-e-dara) arises for the caravan of tears.",
+        "difficultWords": [
+          {
+            "term": "یاس",
+            "meaningUrdu": "مایوسی"
+          },
+          {
+            "term": "اشک",
+            "meaningUrdu": "آنسو"
+          },
+          {
+            "term": "بانگِ درا",
+            "meaningUrdu": "قافلے کے چلنے کی آواز"
+          }
+        ]
+      },
+      {
+        "verseIndex": 7,
+        "explanationUrdu": "شاعر کہتا ہے کہ جس طرح شبنم کی بلندی اس کے گرنے میں ہے، اسی طرح میری فطرت کی بلندی نوائے غم میں ہے۔ یہ غم کو ایک اعلیٰ مقام دینے کی کوشش ہے۔",
+        "englishTranslation": "Just as the height of the dew lies in the inclination to fall, the loftiness of my nature lies in the melody of grief.",
+        "difficultWords": [
+          {
+            "term": "رفعت",
+            "meaningUrdu": "بلندی"
+          },
+          {
+            "term": "مذاقِ رم",
+            "meaningUrdu": "گرنے کا ذوق"
+          },
+          {
+            "term": "فطرت",
+            "meaningUrdu": "طبیعت"
+          }
+        ]
+      }
+    ],
+    "reflectionQuestion": "How does the poet reconcile the concept of silence with the presence of hidden melodies in his life?",
+    "takeaway": "The poem explores the idea that deep sorrow and silence are not signs of emptiness, but rather vessels for profound, unexpressed creative and spiritual potential.",
+    "themes": [
+      "Silence",
+      "Grief",
+      "Spirituality",
+      "Nature of Life",
+      "Creativity"
+    ],
+    "historicalContext": {
+      "period": "بانگِ درا · حصہ دوم (۱۹۰۵ء سے ۱۹۰۸ء تک)",
+      "place": "Unknown",
+      "summaryUrdu": "یہ نظم بانگِ درا کے دوسرے حصے میں شامل ہے جو ۱۹۰۵ء سے ۱۹۰۸ء کے درمیان کی تخلیقات پر مشتمل ہے۔",
+      "summaryEnglish": "This poem is included in the second part of Bang-e-Dara, which covers works written between 1905 and 1908.",
+      "confidence": "likely",
+      "sourceNote": "Context derived from the collection title provided in the source metadata."
+    },
+    "editorialWarnings": [
+      "The interpretation of 'Tur' and 'Houri' as spiritual or divine inspiration is a common literary reading but remains an interpretation.",
+      "The connection between the 'melody of grief' and 'loftiness of nature' is metaphorical and subjective.",
+      "The poem's specific date and place of composition are not explicitly provided in the source metadata."
+    ]
+  }
+}

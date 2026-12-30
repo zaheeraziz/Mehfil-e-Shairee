@@ -1,0 +1,159 @@
+{
+  "schemaVersion": 1,
+  "id": "bang-e-dra-part3-zarifana-10",
+  "status": "draft",
+  "generatedAt": "2026-12-30T05:51:11.468Z",
+  "generator": {
+    "provider": "google-gemini-ai-studio",
+    "model": "gemini-3.1-flash-lite"
+  },
+  "usage": {
+    "source": "generateContent.usageMetadata",
+    "inputTokens": 833,
+    "cachedInputTokens": 0,
+    "outputTokens": 957,
+    "thinkingTokens": 0,
+    "totalTokens": 1790
+  },
+  "cost": {
+    "currency": "USD",
+    "tier": "paid-standard",
+    "inputUsd": 0.00020825,
+    "uncachedInputUsd": 0.00020825,
+    "cachedInputUsd": 0,
+    "outputUsd": 0.0014355,
+    "totalUsd": 0.0016437499999999998,
+    "rates": {
+      "inputPerMillionTokens": 0.25,
+      "cachedInputPerMillionTokens": 0.025,
+      "outputPerMillionTokens": 1.5,
+      "outputIncludesThinking": true
+    },
+    "pricingCheckedOn": "2026-06-25",
+    "pricingSourceUrl": "https://ai.google.dev/gemini-api/docs/pricing"
+  },
+  "source": {
+    "id": "bang-e-dra-part3-zarifana-10",
+    "title": "“اصلِ شہود و شاہد و مشہود ایک ہے”",
+    "sourceUrl": "https://www.allamaiqbal.com/poetry.php?bookbup=22&conType=ur&lang=4&lang_code=ur&orderno=181",
+    "legacySourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bang/text/part03/Zarifana/10.htm",
+    "sequence": 181,
+    "section": {
+      "key": "part3-zarifana",
+      "kind": "zarifana",
+      "collection": "بانگِ درا · حصہ سوم (۱۹۰۸ء سے) · ظریفانہ"
+    },
+    "collection": "بانگِ درا · حصہ سوم (۱۹۰۸ء سے) · ظریفانہ",
+    "sourceChecked": true,
+    "importStatus": "reviewed_against_iqbal_academy_html",
+    "reviewNotes": [
+      "Promoted from full-book Academy import for batch generation.",
+      "Generated explanation, translation, context, and word meanings still require editorial review before public use."
+    ],
+    "lineCount": 6,
+    "comparedLineCount": 6,
+    "verses": [
+      {
+        "lines": [
+          "“اصلِ شہود و شاہد و مشہود ایک ہے”",
+          "غالبؔ کا قول سچ ہے تو پھر ذکرِ غیر کیا"
+        ]
+      },
+      {
+        "lines": [
+          "کیوں اے جنابِ شیخ! سُنا آپ نے بھی کچھ",
+          "کہتے تھے کعبے والوں سے کل اہلِ دَیر کیا"
+        ]
+      },
+      {
+        "lines": [
+          "ہم پُوچھتے ہیں مسلمِ عاشق مزاج سے",
+          "اُلفت بُتوں سے ہے تو بَرہمن سے بَیر کیا!"
+        ]
+      }
+    ],
+    "verification": {
+      "source": "Iqbal Academy Pakistan Unicode HTML",
+      "checkedOn": "2026-12-30",
+      "note": "Promoted from the full-book Academy import for batch generation."
+    }
+  },
+  "annotations": {
+    "verseAnnotations": [
+      {
+        "verseIndex": 0,
+        "explanationUrdu": "اس شعر میں غالب کے ایک مشہور فلسفیانہ قول کا حوالہ دیا گیا ہے۔ شاعر یہ سوال اٹھا رہے ہیں کہ اگر کائنات کی حقیقت اور دیکھنے والا اور دیکھی جانے والی چیز سب ایک ہی ہیں، تو پھر کسی غیر یا دوسری ہستی کا ذکر کیوں کیا جاتا ہے۔",
+        "englishTranslation": "If Ghalib's saying that 'the essence of witnessing, the witness, and the witnessed is one' is true, then why speak of the 'other'?",
+        "difficultWords": [
+          {
+            "term": "اصلِ شہود",
+            "meaningUrdu": "مشاہدے کی حقیقت"
+          },
+          {
+            "term": "شاہد",
+            "meaningUrdu": "گواہ یا دیکھنے والا"
+          },
+          {
+            "term": "مشہود",
+            "meaningUrdu": "دیکھی جانے والی چیز"
+          }
+        ]
+      },
+      {
+        "verseIndex": 1,
+        "explanationUrdu": "شاعر یہاں شیخ سے مخاطب ہو کر ایک طنزیہ سوال پوچھ رہے ہیں۔ وہ پوچھتے ہیں کہ کیا آپ نے سنا ہے کہ کل کعبے کے رہنے والوں سے مندر کے لوگوں نے کیا کہا تھا۔",
+        "englishTranslation": "Why, O respected Sheikh! Have you also heard something? What was it that the people of the temple were saying to the people of the Kaaba yesterday?",
+        "difficultWords": [
+          {
+            "term": "جنابِ شیخ",
+            "meaningUrdu": "شیخ صاحب"
+          },
+          {
+            "term": "اہلِ دَیر",
+            "meaningUrdu": "مندر والے"
+          }
+        ]
+      },
+      {
+        "verseIndex": 2,
+        "explanationUrdu": "یہاں شاعر ایک عاشق مزاج مسلمان سے سوال کرتے ہیں کہ اگر تم بتوں سے محبت کرتے ہو تو پھر برہمن سے دشمنی کیوں رکھتے ہو۔ یہ تضاد پر مبنی ایک تنقیدی سوال ہے۔",
+        "englishTranslation": "We ask the love-natured Muslim: if you have affection for idols, then why this enmity with the Brahmin?",
+        "difficultWords": [
+          {
+            "term": "مسلمِ عاشق مزاج",
+            "meaningUrdu": "عاشقانہ طبیعت رکھنے والا مسلمان"
+          },
+          {
+            "term": "اُلفت",
+            "meaningUrdu": "محبت"
+          },
+          {
+            "term": "بَیر",
+            "meaningUrdu": "دشمنی"
+          }
+        ]
+      }
+    ],
+    "reflectionQuestion": "How does the poet use the concept of unity of existence to challenge the social and religious divisions between different groups?",
+    "takeaway": "The poem uses irony and philosophical references to question the consistency of religious and social attitudes, highlighting the contradiction between spiritual claims and actual behavior.",
+    "themes": [
+      "Unity of Existence",
+      "Religious Irony",
+      "Social Critique",
+      "Human Contradictions"
+    ],
+    "historicalContext": {
+      "period": "1908 onwards",
+      "place": "Unknown",
+      "summaryUrdu": "یہ نظم بانگِ درا کے تیسرے حصے 'ظریفانہ' میں شامل ہے جو ۱۹۰۸ء کے بعد کی تخلیقات پر مشتمل ہے۔",
+      "summaryEnglish": "This poem is included in the third part of Bang-e-Dara, titled 'Zarifana', which contains works written from 1908 onwards.",
+      "confidence": "likely",
+      "sourceNote": "Context derived from the collection title and section metadata provided."
+    },
+    "editorialWarnings": [
+      "The interpretation of Ghalib's philosophical quote is a subject of extensive literary debate and should not be taken as a singular theological stance.",
+      "The tone is 'Zarifana' (humorous/satirical), which implies that the questions posed may be rhetorical or provocative rather than literal theological inquiries.",
+      "The historical context is based on the collection's publication metadata and does not confirm the specific date or location of composition for this individual poem."
+    ]
+  }
+}

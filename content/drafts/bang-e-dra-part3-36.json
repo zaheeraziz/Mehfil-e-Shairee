@@ -1,0 +1,353 @@
+{
+  "schemaVersion": 1,
+  "id": "bang-e-dra-part3-36",
+  "status": "draft",
+  "generatedAt": "2026-12-30T05:39:59.238Z",
+  "generator": {
+    "provider": "google-gemini-ai-studio",
+    "model": "gemini-3.1-flash-lite"
+  },
+  "usage": {
+    "source": "generateContent.usageMetadata",
+    "inputTokens": 1174,
+    "cachedInputTokens": 0,
+    "outputTokens": 2178,
+    "thinkingTokens": 0,
+    "totalTokens": 3352
+  },
+  "cost": {
+    "currency": "USD",
+    "tier": "paid-standard",
+    "inputUsd": 0.0002935,
+    "uncachedInputUsd": 0.0002935,
+    "cachedInputUsd": 0,
+    "outputUsd": 0.003267,
+    "totalUsd": 0.0035605,
+    "rates": {
+      "inputPerMillionTokens": 0.25,
+      "cachedInputPerMillionTokens": 0.025,
+      "outputPerMillionTokens": 1.5,
+      "outputIncludesThinking": true
+    },
+    "pricingCheckedOn": "2026-06-25",
+    "pricingSourceUrl": "https://ai.google.dev/gemini-api/docs/pricing"
+  },
+  "source": {
+    "id": "bang-e-dra-part3-36",
+    "title": "فاطمہ بنت عبداللہ",
+    "subtitle": "عرب لڑکی جو طرابلس کی جنگ میں غازیوں کو پانی پلاتی ہوئی شہید ہوئی",
+    "sourceUrl": "https://www.allamaiqbal.com/poetry.php?bookbup=22&conType=ur&lang=4&lang_code=ur&orderno=129",
+    "legacySourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bang/text/part03/36.htm",
+    "sequence": 129,
+    "section": {
+      "key": "part3",
+      "kind": "poem",
+      "collection": "بانگِ درا · حصہ سوم (۱۹۰۸ء سے)"
+    },
+    "collection": "بانگِ درا · حصہ سوم (۱۹۰۸ء سے)",
+    "sourceChecked": true,
+    "importStatus": "reviewed_against_iqbal_academy_html",
+    "reviewNotes": [
+      "Promoted from full-book Academy import for batch generation.",
+      "Generated explanation, translation, context, and word meanings still require editorial review before public use."
+    ],
+    "lineCount": 24,
+    "comparedLineCount": 24,
+    "verses": [
+      {
+        "lines": [
+          "فاطمہ! تُو آبرُوئے اُمّتِ مرحوم ہے",
+          "ذرّہ ذرّہ تیری مُشتِ خاک کا معصوم ہے"
+        ],
+        "stanza": 1
+      },
+      {
+        "lines": [
+          "یہ سعادت، حُورِ صحرائی! تری قسمت میں تھی",
+          "غازیانِ دیں کی سقّائی تری قسمت میں تھی"
+        ],
+        "stanza": 1
+      },
+      {
+        "lines": [
+          "یہ جہاد اللہ کے رستے میں بے تیغ و سِپَر",
+          "ہے جسارت آفریں شوقِ شہادت کس قدر"
+        ],
+        "stanza": 1
+      },
+      {
+        "lines": [
+          "یہ کلی بھی اس گُلستانِ خزاں منظر میں تھی",
+          "ایسی چنگاری بھی یا رب، اپنی خاکستر میں تھی!"
+        ],
+        "stanza": 1
+      },
+      {
+        "lines": [
+          "اپنے صحرا میں بہت آہُو ابھی پوشیدہ ہیں",
+          "بجلیاں برسے ہُوئے بادل میں بھی خوابیدہ ہیں!"
+        ],
+        "stanza": 1
+      },
+      {
+        "lines": [
+          "فاطمہ! گو شبنم افشاں آنکھ تیرے غم میں ہے",
+          "نغمۂ عشرت بھی اپنے نالۂ ماتم میں ہے"
+        ],
+        "stanza": 2
+      },
+      {
+        "lines": [
+          "رقص تیری خاک کا کتنا نشاط انگیز ہے",
+          "ذرّہ ذرّہ زندگی کے سوز سے لبریز ہے"
+        ],
+        "stanza": 2
+      },
+      {
+        "lines": [
+          "ہے کوئی ہنگامہ تیری تُربتِ خاموش میں",
+          "پل رہی ہے ایک قومِ تازہ اس آغوش میں"
+        ],
+        "stanza": 2
+      },
+      {
+        "lines": [
+          "بے خبر ہوں گرچہ اُن کی وسعتِ مقصد سے میں",
+          "آفرینش دیکھتا ہوں اُن کی اس مرقد سے میں"
+        ],
+        "stanza": 2
+      },
+      {
+        "lines": [
+          "تازہ انجم کا فضائے آسماں میں ہے ظہور",
+          "دیدۂ انساں سے نامحرم ہے جن کی موجِ نور"
+        ],
+        "stanza": 2
+      },
+      {
+        "lines": [
+          "جو ابھی اُبھرے ہیں ظُلمت خانۂ ایّام سے",
+          "جن کی ضَو ناآشنا ہے قیدِ صبح و شام سے"
+        ],
+        "stanza": 2
+      },
+      {
+        "lines": [
+          "جن کی تابانی میں اندازِ کُہن بھی، نَو بھی ہے",
+          "اور تیرے کوکبِ تقدیر کا پرتَو بھی ہے"
+        ],
+        "stanza": 2
+      }
+    ],
+    "verification": {
+      "source": "Iqbal Academy Pakistan Unicode HTML",
+      "checkedOn": "2026-12-30",
+      "note": "Promoted from the full-book Academy import for batch generation."
+    }
+  },
+  "annotations": {
+    "verseAnnotations": [
+      {
+        "verseIndex": 0,
+        "explanationUrdu": "شاعر فاطمہ کو مخاطب کر کے کہتے ہیں کہ تم امت مسلمہ کے لیے عزت و وقار کا باعث ہو۔ تمہارے جسم کا ہر ذرہ پاکیزہ اور بے گناہ ہے۔",
+        "englishTranslation": "Fatima! You are the honor of the deceased nation; every particle of your handful of dust is innocent.",
+        "difficultWords": [
+          {
+            "term": "آبرُوئے",
+            "meaningUrdu": "عزت"
+          },
+          {
+            "term": "مُشتِ خاک",
+            "meaningUrdu": "مٹھی بھر مٹی"
+          }
+        ]
+      },
+      {
+        "verseIndex": 1,
+        "explanationUrdu": "یہ سعادت صرف تمہارے ہی نصیب میں تھی کہ تم نے صحرا میں مجاہدین کو پانی پلانے کی خدمت انجام دی۔",
+        "englishTranslation": "This good fortune, O desert nymph! was in your destiny; the water-bearing for the warriors of faith was in your destiny.",
+        "difficultWords": [
+          {
+            "term": "حُورِ صحرائی",
+            "meaningUrdu": "صحرا کی حور"
+          },
+          {
+            "term": "سقّائی",
+            "meaningUrdu": "پانی پلانا"
+          }
+        ]
+      },
+      {
+        "verseIndex": 2,
+        "explanationUrdu": "بغیر تلوار اور ڈھال کے اللہ کی راہ میں لڑنا اور شہادت کا شوق رکھنا بہت بڑی جرات کی بات ہے۔",
+        "englishTranslation": "This struggle in the path of God without sword and shield; how much courage-inspiring is the desire for martyrdom.",
+        "difficultWords": [
+          {
+            "term": "بے تیغ و سِپَر",
+            "meaningUrdu": "بغیر تلوار اور ڈھال کے"
+          },
+          {
+            "term": "جسارت آفریں",
+            "meaningUrdu": "جرات پیدا کرنے والا"
+          }
+        ]
+      },
+      {
+        "verseIndex": 3,
+        "explanationUrdu": "شاعر حیرت کا اظہار کرتے ہیں کہ اس زوال پذیر دور میں بھی ایسی باہمت ہستیاں موجود تھیں۔",
+        "englishTranslation": "This bud was also in this autumn-stricken garden; O Lord, such a spark was also in our ashes!",
+        "difficultWords": [
+          {
+            "term": "خزاں منظر",
+            "meaningUrdu": "خزاں کا منظر رکھنے والا"
+          },
+          {
+            "term": "خاکستر",
+            "meaningUrdu": "راکھ"
+          }
+        ]
+      },
+      {
+        "verseIndex": 4,
+        "explanationUrdu": "ہمارے معاشرے میں ابھی بھی بہت سے باصلاحیت لوگ موجود ہیں جو وقت آنے پر اپنی صلاحیتوں کا مظاہرہ کریں گے۔",
+        "englishTranslation": "Many gazelles are still hidden in our desert; lightnings are also sleeping in the rained-upon clouds!",
+        "difficultWords": [
+          {
+            "term": "آہُو",
+            "meaningUrdu": "ہرن"
+          },
+          {
+            "term": "خوابیدہ",
+            "meaningUrdu": "سوئے ہوئے"
+          }
+        ]
+      },
+      {
+        "verseIndex": 5,
+        "explanationUrdu": "تمہاری شہادت پر آنکھیں اشکبار ہیں لیکن تمہاری قربانی میں ایک خوشی کا پہلو بھی پوشیدہ ہے۔",
+        "englishTranslation": "Fatima! Although the eye is shedding dew in your grief; the song of joy is also in our lament of mourning.",
+        "difficultWords": [
+          {
+            "term": "شبنم افشاں",
+            "meaningUrdu": "شبنم بکھیرنے والی"
+          },
+          {
+            "term": "نغمۂ عشرت",
+            "meaningUrdu": "خوشی کا گیت"
+          }
+        ]
+      },
+      {
+        "verseIndex": 6,
+        "explanationUrdu": "تمہاری قربانی سے جو زندگی کا پیغام ملا ہے وہ بہت پرجوش اور متحرک ہے۔",
+        "englishTranslation": "How joy-inspiring is the dance of your dust; every particle is overflowing with the burning of life.",
+        "difficultWords": [
+          {
+            "term": "نشاط انگیز",
+            "meaningUrdu": "خوشی پیدا کرنے والا"
+          },
+          {
+            "term": "سوز",
+            "meaningUrdu": "جلن"
+          }
+        ]
+      },
+      {
+        "verseIndex": 7,
+        "explanationUrdu": "تمہاری خاموش قبر سے ایک نئی قوم کے ابھرنے کے آثار دکھائی دے رہے ہیں۔",
+        "englishTranslation": "There is some commotion in your silent grave; a new nation is being nurtured in this lap.",
+        "difficultWords": [
+          {
+            "term": "تُربتِ خاموش",
+            "meaningUrdu": "خاموش قبر"
+          },
+          {
+            "term": "آغوش",
+            "meaningUrdu": "گود"
+          }
+        ]
+      },
+      {
+        "verseIndex": 8,
+        "explanationUrdu": "اگرچہ میں ان کے مقصد کی وسعت کو پوری طرح نہیں سمجھ پا رہا، لیکن تمہاری قبر سے ایک نئی تخلیق کے آثار دیکھ رہا ہوں۔",
+        "englishTranslation": "Although I am unaware of the vastness of their purpose; I see their creation from this grave.",
+        "difficultWords": [
+          {
+            "term": "آفرینش",
+            "meaningUrdu": "تخلیق"
+          },
+          {
+            "term": "مرقد",
+            "meaningUrdu": "قبر"
+          }
+        ]
+      },
+      {
+        "verseIndex": 9,
+        "explanationUrdu": "آسمان پر نئے ستاروں کا ظہور ہو رہا ہے جن کی روشنی عام انسانی آنکھ سے پوشیدہ ہے۔",
+        "englishTranslation": "There is an appearance of fresh stars in the expanse of the sky; whose wave of light is unfamiliar to human sight.",
+        "difficultWords": [
+          {
+            "term": "انجم",
+            "meaningUrdu": "ستارے"
+          },
+          {
+            "term": "نامحرم",
+            "meaningUrdu": "ناواقف"
+          }
+        ]
+      },
+      {
+        "verseIndex": 10,
+        "explanationUrdu": "یہ وہ لوگ ہیں جو وقت کی تاریکیوں سے نکلے ہیں اور صبح و شام کی قید سے آزاد ہیں۔",
+        "englishTranslation": "Those who have just emerged from the dark house of time; whose light is unacquainted with the prison of morning and evening.",
+        "difficultWords": [
+          {
+            "term": "ظُلمت خانۂ ایّام",
+            "meaningUrdu": "وقت کا اندھیرا گھر"
+          },
+          {
+            "term": "ضَو",
+            "meaningUrdu": "روشنی"
+          }
+        ]
+      },
+      {
+        "verseIndex": 11,
+        "explanationUrdu": "ان کی تابانی میں پرانے اور نئے انداز کا امتزاج ہے اور اس میں تمہاری تقدیر کا عکس بھی شامل ہے۔",
+        "englishTranslation": "In whose radiance there is both the old style and the new; and there is also the reflection of your star of destiny.",
+        "difficultWords": [
+          {
+            "term": "تابانی",
+            "meaningUrdu": "چمک"
+          },
+          {
+            "term": "کوکبِ تقدیر",
+            "meaningUrdu": "قسمت کا ستارہ"
+          }
+        ]
+      }
+    ],
+    "reflectionQuestion": "How does the poet transform the personal tragedy of Fatima's death into a symbol of national revival and hope?",
+    "takeaway": "The poem illustrates how individual sacrifices in the path of faith can serve as a catalyst for the spiritual and collective awakening of a nation.",
+    "themes": [
+      "Martyrdom",
+      "National Revival",
+      "Sacrifice",
+      "Hope",
+      "Spiritual Awakening"
+    ],
+    "historicalContext": {
+      "period": "1908",
+      "place": "Unknown",
+      "summaryUrdu": "یہ نظم بانگِ درا کے تیسرے حصے میں شامل ہے جو ۱۹۰۸ء کے بعد کی تخلیقات پر مشتمل ہے۔ یہ طرابلس کی جنگ کے پس منظر میں لکھی گئی ہے۔",
+      "summaryEnglish": "This poem is part of the third section of Bang-e-Dara, which contains works from 1908 onwards. It is written against the backdrop of the war in Tripoli.",
+      "confidence": "likely",
+      "sourceNote": "The poem is explicitly identified as being about the girl who died in the Tripoli war within the provided metadata."
+    },
+    "editorialWarnings": [
+      "The interpretation of 'new nation' and 'fresh stars' as a specific political or social movement is speculative and depends on the reader's understanding of Iqbal's philosophy.",
+      "The historical accuracy of the specific event (Fatima's death in Tripoli) is based on the poem's subtitle provided in the source, not independent historical verification."
+    ]
+  }
+}

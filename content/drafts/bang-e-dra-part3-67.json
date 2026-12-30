@@ -1,0 +1,188 @@
+{
+  "schemaVersion": 1,
+  "id": "bang-e-dra-part3-67",
+  "status": "draft",
+  "generatedAt": "2026-12-30T05:43:46.967Z",
+  "generator": {
+    "provider": "google-gemini-ai-studio",
+    "model": "gemini-3.1-flash-lite"
+  },
+  "usage": {
+    "source": "generateContent.usageMetadata",
+    "inputTokens": 810,
+    "cachedInputTokens": 0,
+    "outputTokens": 1098,
+    "thinkingTokens": 0,
+    "totalTokens": 1908
+  },
+  "cost": {
+    "currency": "USD",
+    "tier": "paid-standard",
+    "inputUsd": 0.0002025,
+    "uncachedInputUsd": 0.0002025,
+    "cachedInputUsd": 0,
+    "outputUsd": 0.001647,
+    "totalUsd": 0.0018495,
+    "rates": {
+      "inputPerMillionTokens": 0.25,
+      "cachedInputPerMillionTokens": 0.025,
+      "outputPerMillionTokens": 1.5,
+      "outputIncludesThinking": true
+    },
+    "pricingCheckedOn": "2026-06-25",
+    "pricingSourceUrl": "https://ai.google.dev/gemini-api/docs/pricing"
+  },
+  "source": {
+    "id": "bang-e-dra-part3-67",
+    "title": "دریُوزۂ خلافت",
+    "sourceUrl": "https://www.allamaiqbal.com/poetry.php?bookbup=22&conType=ur&lang=4&lang_code=ur&orderno=160",
+    "legacySourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bang/text/part03/67.htm",
+    "sequence": 160,
+    "section": {
+      "key": "part3",
+      "kind": "poem",
+      "collection": "بانگِ درا · حصہ سوم (۱۹۰۸ء سے)"
+    },
+    "collection": "بانگِ درا · حصہ سوم (۱۹۰۸ء سے)",
+    "sourceChecked": true,
+    "importStatus": "reviewed_against_iqbal_academy_html",
+    "reviewNotes": [
+      "Promoted from full-book Academy import for batch generation.",
+      "Generated explanation, translation, context, and word meanings still require editorial review before public use."
+    ],
+    "lineCount": 8,
+    "comparedLineCount": 8,
+    "verses": [
+      {
+        "lines": [
+          "اگر مُلک ہاتھوں سے جاتا ہے، جائے",
+          "تُو احکامِ حق سے نہ کر بےوفائی"
+        ]
+      },
+      {
+        "lines": [
+          "نہیں تجھ کو تاریخ سے آگہی کیا",
+          "خلافت کی کرنے لگا تُو گدائی"
+        ]
+      },
+      {
+        "lines": [
+          "خریدیں نہ جس کو ہم اپنے لہُو سے",
+          "مسلماں کو ہے ننگ وہ پادشائی"
+        ]
+      },
+      {
+        "lines": [
+          "“مرا از شکستن چُناں عار ناید",
+          "کہ از دیگراں خواستن مومیائی”"
+        ]
+      }
+    ],
+    "verification": {
+      "source": "Iqbal Academy Pakistan Unicode HTML",
+      "checkedOn": "2026-12-30",
+      "note": "Promoted from the full-book Academy import for batch generation."
+    }
+  },
+  "annotations": {
+    "verseAnnotations": [
+      {
+        "verseIndex": 0,
+        "explanationUrdu": "اس شعر میں شاعر نصیحت کر رہا ہے کہ اگر دنیاوی اقتدار یا ملک ہاتھ سے نکل جائے تو کوئی بڑی بات نہیں، لیکن اللہ کے احکامات سے روگردانی کرنا اصل نقصان ہے۔",
+        "englishTranslation": "If the country goes out of your hands, let it go; do not be unfaithful to the commandments of Truth.",
+        "difficultWords": [
+          {
+            "term": "مُلک",
+            "meaningUrdu": "سلطنت یا ریاست"
+          },
+          {
+            "term": "احکامِ حق",
+            "meaningUrdu": "اللہ کے احکامات"
+          },
+          {
+            "term": "بےوفائی",
+            "meaningUrdu": "غداری یا نافرمانی"
+          }
+        ]
+      },
+      {
+        "verseIndex": 1,
+        "explanationUrdu": "شاعر مخاطب کو تاریخ کے تناظر میں یاد دلا رہا ہے کہ خلافت مانگ کر حاصل کرنے والی چیز نہیں ہے، اور اس طرح کی گدائی تاریخ کے سبق کو بھلانے کے مترادف ہے۔",
+        "englishTranslation": "Are you not aware of history? You have started begging for the Caliphate.",
+        "difficultWords": [
+          {
+            "term": "آگہی",
+            "meaningUrdu": "جانکاری یا علم"
+          },
+          {
+            "term": "خلافت",
+            "meaningUrdu": "نیابت یا حکمرانی"
+          },
+          {
+            "term": "گدائی",
+            "meaningUrdu": "مانگنا یا بھیک"
+          }
+        ]
+      },
+      {
+        "verseIndex": 2,
+        "explanationUrdu": "یہاں اس بات پر زور دیا گیا ہے کہ جو حکمرانی اپنی قربانی اور خون سے حاصل نہ کی گئی ہو، وہ مسلمان کے لیے باعثِ شرم ہے۔",
+        "englishTranslation": "That kingship which we do not buy with our own blood, is a shame for a Muslim.",
+        "difficultWords": [
+          {
+            "term": "لہُو",
+            "meaningUrdu": "خون"
+          },
+          {
+            "term": "ننگ",
+            "meaningUrdu": "شرم یا عار"
+          },
+          {
+            "term": "پادشائی",
+            "meaningUrdu": "بادشاہت یا حکمرانی"
+          }
+        ]
+      },
+      {
+        "verseIndex": 3,
+        "explanationUrdu": "فارسی شعر میں یہ کہا گیا ہے کہ مجھے شکست کھانے سے اتنی شرم نہیں آتی جتنی دوسروں سے مدد یا سہارا مانگنے سے آتی ہے۔",
+        "englishTranslation": "I am not as ashamed of being defeated as I am of asking others for a remedy.",
+        "difficultWords": [
+          {
+            "term": "شکستن",
+            "meaningUrdu": "ٹوٹنا یا شکست"
+          },
+          {
+            "term": "عار",
+            "meaningUrdu": "شرم"
+          },
+          {
+            "term": "مومیائی",
+            "meaningUrdu": "زخم بھرنے والی دوا یا سہارا"
+          }
+        ]
+      }
+    ],
+    "reflectionQuestion": "How does the poet differentiate between the loss of political power and the loss of moral integrity?",
+    "takeaway": "True leadership and dignity are earned through sacrifice and adherence to principles, not through begging or external dependence.",
+    "themes": [
+      "Self-respect",
+      "Political integrity",
+      "Historical awareness",
+      "Divine law"
+    ],
+    "historicalContext": {
+      "period": "1908 onwards",
+      "place": "Unknown",
+      "summaryUrdu": "یہ نظم بانگِ درا کے تیسرے حصے میں شامل ہے جو ۱۹۰۸ء کے بعد کے کلام پر مشتمل ہے۔",
+      "summaryEnglish": "This poem is part of the third section of Bang-e-Dara, which contains works from 1908 onwards.",
+      "confidence": "likely",
+      "sourceNote": "The collection context is provided by the Iqbal Academy metadata for Bang-e-Dara Part 3."
+    },
+    "editorialWarnings": [
+      "The interpretation of 'Caliphate' in this poem is specific to the poet's political philosophy and should not be conflated with historical definitions without further research.",
+      "The Persian verse is a direct quotation; its translation is provided for context but may not capture the full nuance of the original Persian idiom.",
+      "The historical context is based on the collection's publication timeline and does not specify the exact date of composition for this specific poem."
+    ]
+  }
+}

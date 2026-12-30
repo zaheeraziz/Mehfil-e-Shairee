@@ -1,0 +1,725 @@
+{
+  "schemaVersion": 1,
+  "id": "bang-e-dra-part1-01",
+  "status": "draft",
+  "generatedAt": "2026-12-30T04:41:13.019Z",
+  "generator": {
+    "provider": "google-gemini-ai-studio",
+    "model": "gemini-3.1-flash-lite"
+  },
+  "usage": {
+    "source": "generateContent.usageMetadata",
+    "inputTokens": 1608,
+    "cachedInputTokens": 0,
+    "outputTokens": 3827,
+    "thinkingTokens": 0,
+    "totalTokens": 5435
+  },
+  "cost": {
+    "currency": "USD",
+    "tier": "paid-standard",
+    "inputUsd": 0.000402,
+    "uncachedInputUsd": 0.000402,
+    "cachedInputUsd": 0,
+    "outputUsd": 0.0057405,
+    "totalUsd": 0.0061425,
+    "rates": {
+      "inputPerMillionTokens": 0.25,
+      "cachedInputPerMillionTokens": 0.025,
+      "outputPerMillionTokens": 1.5,
+      "outputIncludesThinking": true
+    },
+    "pricingCheckedOn": "2026-06-25",
+    "pricingSourceUrl": "https://ai.google.dev/gemini-api/docs/pricing"
+  },
+  "source": {
+    "id": "bang-e-dra-part1-01",
+    "title": "ہمالہ",
+    "sourceUrl": "https://www.allamaiqbal.com/poetry.php?bookbup=22&conType=ur&lang=4&lang_code=ur&orderno=1",
+    "legacySourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bang/text/part01/01.htm",
+    "sequence": 1,
+    "section": {
+      "key": "part1",
+      "kind": "poem",
+      "collection": "بانگِ درا · حصہ اول (۱۹۰۵ء تک)"
+    },
+    "collection": "بانگِ درا · حصہ اول (۱۹۰۵ء تک)",
+    "sourceChecked": true,
+    "importStatus": "reviewed_against_iqbal_academy_html",
+    "reviewNotes": [
+      "Promoted from full-book Academy import for batch generation.",
+      "Generated explanation, translation, context, and word meanings still require editorial review before public use."
+    ],
+    "lineCount": 48,
+    "comparedLineCount": 48,
+    "verses": [
+      {
+        "lines": [
+          "اے ہمالہ! اے فصیلِ کشورِ ہندوستاں",
+          "چُومتا ہے تیری پیشانی کو جھُک کر آسماں"
+        ],
+        "stanza": 1
+      },
+      {
+        "lines": [
+          "تجھ میں کُچھ پیدا نہیں دیرینہ روزی کے نشاں",
+          "تُو جواں ہے گردشِ شام و سحَر کے درمیاں"
+        ],
+        "stanza": 1
+      },
+      {
+        "lines": [
+          "ایک جلوہ تھا کلیمِ طُورِ سینا کے لیے",
+          "تُو تجلّی ہے سراپا چشمِ بینا کے لیے"
+        ],
+        "stanza": 1
+      },
+      {
+        "lines": [
+          "امتحانِ دیدۂ ظاہر میں کوہستاں ہے تُو",
+          "پاسباں اپنا ہے تو، دیوارِ ہندُستاں ہے تُو"
+        ],
+        "stanza": 2
+      },
+      {
+        "lines": [
+          "مطلعِ اوّل فلک جس کا ہو وہ دِیواں ہے تُو",
+          "سُوئے خلوت گاہِ دل دامن کشِ انساں ہے تُو"
+        ],
+        "stanza": 2
+      },
+      {
+        "lines": [
+          "برف نے باندھی ہے دستارِ فضیلت تیرے سر",
+          "خندہ زن ہے جو کُلاہِ مہرِ عالم تاب پر"
+        ],
+        "stanza": 2
+      },
+      {
+        "lines": [
+          "تیری عمرِ رفتہ کی اک آن ہے عہدِ کُہن",
+          "وادیوں میں ہیں تری کالی گھٹائیں خیمہ زن"
+        ],
+        "stanza": 3
+      },
+      {
+        "lines": [
+          "چوٹیاں تیری ثریّا سے ہیں سرگرمِ سخن",
+          "تُو زمیں پر اور پہنائے فلک تیرا وطن"
+        ],
+        "stanza": 3
+      },
+      {
+        "lines": [
+          "چشمۂ دامن ترا آئینۂ سیّال ہے",
+          "دامنِ موجِ ہوا جس کے لیے رُومال ہے"
+        ],
+        "stanza": 3
+      },
+      {
+        "lines": [
+          "ابر کے ہاتھوں میں رہوارِ ہوا کے واسطے",
+          "تازیانہ دے دیا برقِ سرِ کُہسار نے"
+        ],
+        "stanza": 4
+      },
+      {
+        "lines": [
+          "اے ہمالہ کوئی بازی گاہ ہے تُو بھی، جسے",
+          "دستِ قُدرت نے بنایا ہے عناصِر کے لیے"
+        ],
+        "stanza": 4
+      },
+      {
+        "lines": [
+          "ہائے کیا فرطِ طرب میں جھُومتا جاتا ہے ابر",
+          "فیلِ بے زنجیر کی صُورت اُڑا جاتا ہے ابر"
+        ],
+        "stanza": 4
+      },
+      {
+        "lines": [
+          "جُنبشِ موجِ نسیمِ صبح گہوارہ بنی",
+          "جھُومتی ہے نشّۂ ہستی میں ہر گُل کی کلی"
+        ],
+        "stanza": 5
+      },
+      {
+        "lines": [
+          "یوں زبانِ برگ سے گویا ہے اس کی خامشی",
+          "دستِ گُلچیں کی جھٹک مَیں نے نہیں دیکھی کبھی"
+        ],
+        "stanza": 5
+      },
+      {
+        "lines": [
+          "کہہ رہی ہے میری خاموشی ہی افسانہ مرا",
+          "کُنجِ خلوت خانۂ قُدرت ہے کاشانہ مرا"
+        ],
+        "stanza": 5
+      },
+      {
+        "lines": [
+          "آتی ہے ندّی فرازِ کوہ سے گاتی ہوئی",
+          "کوثر و تسنیم کی موجوں کو شرماتی ہوئی"
+        ],
+        "stanza": 6
+      },
+      {
+        "lines": [
+          "آئنہ سا شاہدِ قُدرت کو دِکھلاتی ہوئی",
+          "سنگِ رہ سے گاہ بچتی گاہ ٹکراتی ہوئی"
+        ],
+        "stanza": 6
+      },
+      {
+        "lines": [
+          "چھیڑتی جا اس عراقِ دل نشیں کے ساز کو",
+          "اے مُسافر دل سمجھتا ہے تری آواز کو"
+        ],
+        "stanza": 6
+      },
+      {
+        "lines": [
+          "لیلیِ شب کھولتی ہے آ کے جب زُلفِ رسا",
+          "دامنِ دل کھینچتی ہے آبشاروں کی صدا"
+        ],
+        "stanza": 7
+      },
+      {
+        "lines": [
+          "وہ خموشی شام کی جس پر تکلّم ہو فدا",
+          "وہ درختوں پر تفکّر کا سماں چھایا ہُوا"
+        ],
+        "stanza": 7
+      },
+      {
+        "lines": [
+          "کانپتا پھرتا ہے کیا رنگِ شفَق کُہسار پر",
+          "خوشنما لگتا ہے یہ غازہ ترے رُخسار پر"
+        ],
+        "stanza": 7
+      },
+      {
+        "lines": [
+          "اے ہمالہ! داستاں اُس وقت کی کوئی سُنا",
+          "مسکنِ آبائے انساں جب بنا دامن ترا"
+        ],
+        "stanza": 8
+      },
+      {
+        "lines": [
+          "کچھ بتا اُس سیدھی سادی زندگی کا ماجرا",
+          "داغ جس پر غازۂ رنگِ تکلّف کا نہ تھا"
+        ],
+        "stanza": 8
+      },
+      {
+        "lines": [
+          "ہاں دکھا دے اے تصوّر پھر وہ صبح و شام تُو",
+          "دوڑ پیچھے کی طرف اے گردشِ ایّام تُو"
+        ],
+        "stanza": 8
+      }
+    ],
+    "verification": {
+      "source": "Iqbal Academy Pakistan Unicode HTML",
+      "checkedOn": "2026-12-30",
+      "note": "Promoted from the full-book Academy import for batch generation."
+    }
+  },
+  "annotations": {
+    "verseAnnotations": [
+      {
+        "verseIndex": 0,
+        "explanationUrdu": "شاعر ہمالیہ کو ہندوستان کی حفاظت کرنے والی ایک بلند دیوار قرار دیتا ہے، جس کی عظمت کے سامنے آسمان بھی جھکتا ہے۔",
+        "englishTranslation": "O Himalaya! O rampart of the land of India, the sky bows down to kiss your forehead.",
+        "difficultWords": [
+          {
+            "term": "فصیلِ",
+            "meaningUrdu": "دیوارِ حصار"
+          },
+          {
+            "term": "کشورِ",
+            "meaningUrdu": "ملک"
+          }
+        ]
+      },
+      {
+        "verseIndex": 1,
+        "explanationUrdu": "ہمالیہ پر وقت گزرنے کا کوئی اثر نہیں ہوتا، یہ ہمیشہ جوان اور تازہ دم دکھائی دیتا ہے۔",
+        "englishTranslation": "In you there are no signs of old age; you remain young amidst the cycle of day and night.",
+        "difficultWords": [
+          {
+            "term": "دیرینہ",
+            "meaningUrdu": "پرانا"
+          },
+          {
+            "term": "گردشِ",
+            "meaningUrdu": "پھرنا"
+          }
+        ]
+      },
+      {
+        "verseIndex": 2,
+        "explanationUrdu": "حضرت موسیٰؑ کو کوہِ طور پر ایک جلوہ دکھائی دیا تھا، لیکن دیکھنے والی آنکھ کے لیے ہمالہ سر سے پاؤں تک تجلی ہے۔",
+        "englishTranslation": "For Moses at Mount Sinai there was a single glimpse; for the seeing eye, you are radiance from head to foot.",
+        "difficultWords": [
+          {
+            "term": "کلیمِ",
+            "meaningUrdu": "حضرت موسیٰ علیہ السلام"
+          },
+          {
+            "term": "تجلّی",
+            "meaningUrdu": "نور کا ظہور"
+          }
+        ]
+      },
+      {
+        "verseIndex": 3,
+        "explanationUrdu": "ظاہری آنکھ کے لیے یہ صرف ایک پہاڑ ہے، لیکن حقیقت میں یہ ہندوستان کا محافظ ہے۔",
+        "englishTranslation": "To the outward eye you are a mountain range; you are our guardian, you are the wall of India.",
+        "difficultWords": [
+          {
+            "term": "دیدۂ",
+            "meaningUrdu": "آنکھ"
+          },
+          {
+            "term": "پاسباں",
+            "meaningUrdu": "محافظ"
+          }
+        ]
+      },
+      {
+        "verseIndex": 4,
+        "explanationUrdu": "ہمالہ ایسا دیوان ہے جس کا پہلا شعر خود آسمان ہے، اور یہ انسان کو اپنے دل کی تنہائی کی طرف کھینچتا ہے۔",
+        "englishTranslation": "You are a book of poems whose opening couplet is the sky; you draw people towards the private retreat of the heart.",
+        "difficultWords": [
+          {
+            "term": "مطلعِ",
+            "meaningUrdu": "غزل یا نظم کا پہلا شعر"
+          },
+          {
+            "term": "دامن کشِ",
+            "meaningUrdu": "کھینچنے والا"
+          }
+        ]
+      },
+      {
+        "verseIndex": 5,
+        "explanationUrdu": "برف کی چوٹی ہمالیہ کے لیے ایک ایسی دستار کی طرح ہے جو سورج کی روشنی پر بھی فوقیت رکھتی ہے۔",
+        "englishTranslation": "Snow has tied a turban of excellence upon your head, which mocks the crown of the world-illuminating sun.",
+        "difficultWords": [
+          {
+            "term": "دستارِ",
+            "meaningUrdu": "پگڑی"
+          },
+          {
+            "term": "خندہ زن",
+            "meaningUrdu": "ہنسنے والا"
+          }
+        ]
+      },
+      {
+        "verseIndex": 6,
+        "explanationUrdu": "ہمالیہ کی عمر کے سامنے انسانی تاریخ کا ایک طویل عرصہ بھی ایک لمحے کے برابر ہے۔",
+        "englishTranslation": "An instant of your past age is the ancient era; black clouds are camping in your valleys.",
+        "difficultWords": [
+          {
+            "term": "عہدِ",
+            "meaningUrdu": "زمانہ"
+          },
+          {
+            "term": "خیمہ زن",
+            "meaningUrdu": "قیام پذیر"
+          }
+        ]
+      },
+      {
+        "verseIndex": 7,
+        "explanationUrdu": "ہمالیہ کی چوٹیاں اتنی بلند ہیں کہ وہ ستاروں سے ہم کلام معلوم ہوتی ہیں۔",
+        "englishTranslation": "Your peaks are engaged in conversation with the Pleiades; you are on earth, but the expanse of the sky is your home.",
+        "difficultWords": [
+          {
+            "term": "ثریّا",
+            "meaningUrdu": "ستاروں کا ایک جھرمٹ"
+          },
+          {
+            "term": "پہنائے",
+            "meaningUrdu": "وسعت"
+          }
+        ]
+      },
+      {
+        "verseIndex": 8,
+        "explanationUrdu": "پہاڑ کا چشمہ ایک صاف شفاف آئینے کی طرح ہے جس پر ہوا کی لہریں رومال کا کام کرتی ہیں۔",
+        "englishTranslation": "Your fountain at the base is a liquid mirror, for which the skirt of the wind's wave is a handkerchief.",
+        "difficultWords": [
+          {
+            "term": "آئینۂ",
+            "meaningUrdu": "شیشہ"
+          },
+          {
+            "term": "سیّال",
+            "meaningUrdu": "بہنے والا"
+          }
+        ]
+      },
+      {
+        "verseIndex": 9,
+        "explanationUrdu": "بجلی کی چمک ہوا کے تیز رفتار گھوڑے کو مزید تیز کرنے کے لیے تازیانے کا کام کرتی ہے۔",
+        "englishTranslation": "In the hands of the clouds, for the sake of the wind's steed, the lightning of the mountain top has given a whip.",
+        "difficultWords": [
+          {
+            "term": "رہوارِ",
+            "meaningUrdu": "تیز رفتار گھوڑا"
+          },
+          {
+            "term": "تازیانہ",
+            "meaningUrdu": "کوڑا"
+          }
+        ]
+      },
+      {
+        "verseIndex": 10,
+        "explanationUrdu": "ہمالیہ قدرت کا ایک ایسا شاہکار ہے جسے عناصرِ فطرت کے لیے تخلیق کیا گیا ہے۔",
+        "englishTranslation": "O Himalaya! You too are a playground, which the hand of nature has created for the elements.",
+        "difficultWords": [
+          {
+            "term": "بازی گاہ",
+            "meaningUrdu": "کھیلنے کی جگہ"
+          },
+          {
+            "term": "عناصِر",
+            "meaningUrdu": "بنیادی اجزاء"
+          }
+        ]
+      },
+      {
+        "verseIndex": 11,
+        "explanationUrdu": "بادلوں کی حرکت کو ایک مست ہاتھی سے تشبیہ دی گئی ہے جو خوشی میں جھوم رہا ہے۔",
+        "englishTranslation": "Ah, how the cloud sways along in its joy! It drifts by like an elephant without a chain.",
+        "difficultWords": [
+          {
+            "term": "فرطِ",
+            "meaningUrdu": "زیادتی"
+          },
+          {
+            "term": "طرب",
+            "meaningUrdu": "خوشی"
+          }
+        ]
+      },
+      {
+        "verseIndex": 12,
+        "explanationUrdu": "صبح کی ہوا پھولوں میں زندگی کی لہر دوڑا دیتی ہے اور ہر کلی خوشی سے جھوم اٹھتی ہے۔",
+        "englishTranslation": "The movement of the morning breeze became a cradle; every flower bud is swaying in the intoxication of existence.",
+        "difficultWords": [
+          {
+            "term": "جُنبشِ",
+            "meaningUrdu": "حرکت"
+          },
+          {
+            "term": "گہوارہ",
+            "meaningUrdu": "جھولا"
+          }
+        ]
+      },
+      {
+        "verseIndex": 13,
+        "explanationUrdu": "کلی کی خاموشی گویا پتی کی زبان سے کہہ رہی ہے کہ میں نے پھول توڑنے والے کے ہاتھ کا جھٹکا کبھی نہیں دیکھا۔",
+        "englishTranslation": "So its silence speaks with the tongue of a petal: “I have never known the snatch of the flower-picker's hand.”",
+        "difficultWords": [
+          {
+            "term": "برگ",
+            "meaningUrdu": "پتہ"
+          },
+          {
+            "term": "گُلچیں",
+            "meaningUrdu": "پھول توڑنے والا"
+          }
+        ]
+      },
+      {
+        "verseIndex": 14,
+        "explanationUrdu": "کلی کہتی ہے کہ میری خاموشی ہی میری کہانی ہے، اور قدرت کی تنہائی کا یہ گوشہ میرا گھر ہے۔",
+        "englishTranslation": "My silence itself is telling my story; my abode is the corner of the sanctuary of nature.",
+        "difficultWords": [
+          {
+            "term": "کُنجِ",
+            "meaningUrdu": "کونا"
+          },
+          {
+            "term": "کاشانہ",
+            "meaningUrdu": "گھر"
+          }
+        ]
+      },
+      {
+        "verseIndex": 15,
+        "explanationUrdu": "پہاڑ سے گرتی ہوئی ندی کی آواز جنت کی نہروں کو بھی شرما دیتی ہے۔",
+        "englishTranslation": "The stream comes singing from the mountain height, putting the waves of Kauthar and Tasneem to shame.",
+        "difficultWords": [
+          {
+            "term": "فرازِ",
+            "meaningUrdu": "اونچائی"
+          },
+          {
+            "term": "کوثر",
+            "meaningUrdu": "جنت کی نہر"
+          }
+        ]
+      },
+      {
+        "verseIndex": 16,
+        "explanationUrdu": "ندی کا صاف پانی قدرت کے حسن کو آئینہ دکھاتا ہے، اور وہ راستے کے پتھروں سے کبھی بچ کر اور کبھی ٹکرا کر آگے بڑھتی ہے۔",
+        "englishTranslation": "Holding up a mirror to the beauty of nature, now slipping past the stones in its path, now striking them.",
+        "difficultWords": [
+          {
+            "term": "شاہدِ",
+            "meaningUrdu": "محبوب، حسین"
+          },
+          {
+            "term": "سنگِ",
+            "meaningUrdu": "پتھر"
+          }
+        ]
+      },
+      {
+        "verseIndex": 17,
+        "explanationUrdu": "شاعر ندی کو مسافر کہہ کر کہتا ہے کہ اپنا دلکش راگ چھیڑتی جا، میرا دل تیری آواز سمجھتا ہے۔",
+        "englishTranslation": "Keep playing this heart-pleasing melody; O traveller, the heart understands your voice.",
+        "difficultWords": [
+          {
+            "term": "عراقِ",
+            "meaningUrdu": "موسیقی کا ایک راگ"
+          },
+          {
+            "term": "دل نشیں",
+            "meaningUrdu": "دل کو اچھا لگنے والا"
+          }
+        ]
+      },
+      {
+        "verseIndex": 18,
+        "explanationUrdu": "رات کو لیلیٰ کہا گیا ہے جو اپنی لمبی سیاہ زلفیں کھولتی ہے، اور اس وقت آبشاروں کی آواز دل کو اپنی طرف کھینچتی ہے۔",
+        "englishTranslation": "When the Laila of the night comes and opens her long tresses, the sound of the waterfalls pulls the skirt of the heart.",
+        "difficultWords": [
+          {
+            "term": "لیلیِ",
+            "meaningUrdu": "لیلیٰ، محبوبہ"
+          },
+          {
+            "term": "زُلفِ",
+            "meaningUrdu": "بال"
+          }
+        ]
+      },
+      {
+        "verseIndex": 19,
+        "explanationUrdu": "شام کی خاموشی اور درختوں پر چھایا ہوا تفکر کا عالم ایک پرسکون منظر پیش کرتا ہے۔",
+        "englishTranslation": "That silence of the evening upon which speech is sacrificed, that atmosphere of contemplation spread over the trees.",
+        "difficultWords": [
+          {
+            "term": "تکلّم",
+            "meaningUrdu": "گفتگو"
+          },
+          {
+            "term": "تفکّر",
+            "meaningUrdu": "سوچ بچار"
+          }
+        ]
+      },
+      {
+        "verseIndex": 20,
+        "explanationUrdu": "شفق کی سرخی پہاڑوں پر ایسے لگ رہی ہے جیسے کسی نے رخسار پر غازہ مل دیا ہو۔",
+        "englishTranslation": "What is this color of twilight trembling upon the mountain? This rouge looks beautiful on your cheek.",
+        "difficultWords": [
+          {
+            "term": "شَفَق",
+            "meaningUrdu": "شام کی سرخی"
+          },
+          {
+            "term": "غازہ",
+            "meaningUrdu": "سرخی"
+          }
+        ]
+      },
+      {
+        "verseIndex": 21,
+        "explanationUrdu": "شاعر ہمالیہ سے درخواست کرتا ہے کہ وہ اس وقت کی داستان سنائے جب انسان کی ابتدا ہوئی تھی۔",
+        "englishTranslation": "O Himalaya! Tell some story of that time, when your base became the dwelling place of the ancestors of man.",
+        "difficultWords": [
+          {
+            "term": "داستاں",
+            "meaningUrdu": "کہانی"
+          },
+          {
+            "term": "مسکنِ",
+            "meaningUrdu": "رہنے کی جگہ"
+          }
+        ]
+      },
+      {
+        "verseIndex": 22,
+        "explanationUrdu": "اس قدیم زندگی کا ذکر کیا جا رہا ہے جو تکلفات اور بناوٹ سے پاک تھی۔",
+        "englishTranslation": "Tell something of the story of that simple life, upon which there was no stain of the rouge of affectation.",
+        "difficultWords": [
+          {
+            "term": "ماجرا",
+            "meaningUrdu": "واقعہ"
+          },
+          {
+            "term": "تکلّف",
+            "meaningUrdu": "بناوٹ"
+          }
+        ]
+      },
+      {
+        "verseIndex": 23,
+        "explanationUrdu": "شاعر تصور کی آنکھ سے ماضی کے ان لمحات کو دوبارہ دیکھنا چاہتا ہے۔",
+        "englishTranslation": "Yes, show me again that morning and evening, O imagination; run backwards, O cycle of time.",
+        "difficultWords": [
+          {
+            "term": "تصوّر",
+            "meaningUrdu": "خیال"
+          },
+          {
+            "term": "گردشِ",
+            "meaningUrdu": "پھرنا"
+          }
+        ]
+      }
+    ],
+    "reflectionQuestion": "How does the poet use the physical grandeur of the Himalayas to explore the themes of human history and spiritual contemplation?",
+    "takeaway": "The poem serves as an ode to the majesty of nature, using the Himalayas as a symbol of timelessness and a witness to the simplicity of early human existence.",
+    "themes": [
+      "Nature",
+      "History",
+      "Spirituality",
+      "Simplicity",
+      "Time"
+    ],
+    "historicalContext": {
+      "period": "1905",
+      "place": "Unknown",
+      "summaryUrdu": "یہ نظم علامہ اقبال کی ابتدائی شاعری کا حصہ ہے جو بانگِ درا میں شامل ہے۔",
+      "summaryEnglish": "This poem is part of Allama Iqbal's early poetry, included in the collection Bang-e-Dara (1905).",
+      "confidence": "likely",
+      "sourceNote": "The poem is verified as part of the Bang-e-Dara collection (1905) via Iqbal Academy Pakistan."
+    },
+    "editorialWarnings": [
+      "The interpretation of the Himalayas as a 'symbol of spiritual contemplation' is a common literary reading but remains an interpretation.",
+      "The specific historical 'ancestors of man' mentioned in the poem is a poetic reference and should not be treated as a scientific or anthropological claim.",
+      "The translation of 'Laila-e-Shab' is metaphorical and refers to the personification of night."
+    ]
+  },
+  "editorialEdits": {
+    "by": "Claude Code",
+    "on": "2026-12-29",
+    "changes": [
+      {
+        "couplet": 3,
+        "field": "englishTranslation",
+        "before": "You were a manifestation for the Moses of the Mount Sinai; you are a spectacle for the discerning eye.",
+        "after": "For Moses at Mount Sinai there was a single glimpse; for the seeing eye, you are radiance from head to foot."
+      },
+      {
+        "couplet": 3,
+        "field": "explanationUrdu",
+        "before": "شاعر ہمالیہ کو ایک ایسی تجلی قرار دیتا ہے جو بصیرت رکھنے والوں کے لیے روحانی مشاہدے کا سامان ہے۔",
+        "after": "حضرت موسیٰؑ کو کوہِ طور پر ایک جلوہ دکھائی دیا تھا، لیکن دیکھنے والی آنکھ کے لیے ہمالہ سر سے پاؤں تک تجلی ہے۔"
+      },
+      {
+        "couplet": 5,
+        "field": "englishTranslation",
+        "before": "You are a poetic collection whose first verse is the sky; you draw the human heart toward the sanctuary of solitude.",
+        "after": "You are a book of poems whose opening couplet is the sky; you draw people towards the private retreat of the heart."
+      },
+      {
+        "couplet": 5,
+        "field": "explanationUrdu",
+        "before": "ہمالیہ کی بلندی اور شان و شوکت اسے ایک دیوان کی طرح بناتی ہے جو انسان کو اپنی طرف کھینچتا ہے۔",
+        "after": "ہمالہ ایسا دیوان ہے جس کا پہلا شعر خود آسمان ہے، اور یہ انسان کو اپنے دل کی تنہائی کی طرف کھینچتا ہے۔"
+      },
+      {
+        "couplet": 5,
+        "field": "مطلعِ",
+        "before": "شروعات",
+        "after": "غزل یا نظم کا پہلا شعر"
+      },
+      {
+        "couplet": 9,
+        "field": "explanationUrdu",
+        "before": "پہاڑ کا چشمہ ایک صاف شفاف آئینے کی طرح ہے جس پر ہوا کی لہریں رمال کا کام کرتی ہیں۔",
+        "after": "پہاڑ کا چشمہ ایک صاف شفاف آئینے کی طرح ہے جس پر ہوا کی لہریں رومال کا کام کرتی ہیں۔"
+      },
+      {
+        "couplet": 12,
+        "field": "englishTranslation",
+        "before": "Alas! How the cloud goes along dancing in the excess of joy; the cloud goes flying like an unchained elephant.",
+        "after": "Ah, how the cloud sways along in its joy! It drifts by like an elephant without a chain."
+      },
+      {
+        "couplet": 14,
+        "field": "englishTranslation",
+        "before": "Thus, its silence speaks through the language of the leaf; I have never seen the hand of a flower-picker.",
+        "after": "So its silence speaks with the tongue of a petal: “I have never known the snatch of the flower-picker's hand.”"
+      },
+      {
+        "couplet": 14,
+        "field": "explanationUrdu",
+        "before": "فطرت کی خاموشی میں بھی ایک زبان ہے جو یہ بتاتی ہے کہ یہاں کبھی کسی نے پھول نہیں توڑے ہیں۔",
+        "after": "کلی کی خاموشی گویا پتی کی زبان سے کہہ رہی ہے کہ میں نے پھول توڑنے والے کے ہاتھ کا جھٹکا کبھی نہیں دیکھا۔"
+      },
+      {
+        "couplet": 15,
+        "field": "explanationUrdu",
+        "before": "ہمالیہ خود اپنی خاموشی کے ذریعے اپنی کہانی بیان کر رہا ہے کہ یہ قدرت کا ایک گوشہ ہے۔",
+        "after": "کلی کہتی ہے کہ میری خاموشی ہی میری کہانی ہے، اور قدرت کی تنہائی کا یہ گوشہ میرا گھر ہے۔"
+      },
+      {
+        "couplet": 17,
+        "field": "englishTranslation",
+        "before": "Showing the witness of nature like a mirror, sometimes avoiding and sometimes colliding with the stones of the path.",
+        "after": "Holding up a mirror to the beauty of nature, now slipping past the stones in its path, now striking them."
+      },
+      {
+        "couplet": 17,
+        "field": "explanationUrdu",
+        "before": "ندی کا بہاؤ قدرت کے حسن کو ظاہر کرتا ہے اور راستے کے پتھروں سے ٹکراتا ہوا آگے بڑھتا ہے۔",
+        "after": "ندی کا صاف پانی قدرت کے حسن کو آئینہ دکھاتا ہے، اور وہ راستے کے پتھروں سے کبھی بچ کر اور کبھی ٹکرا کر آگے بڑھتی ہے۔"
+      },
+      {
+        "couplet": 17,
+        "field": "شاہدِ",
+        "before": "گواہ",
+        "after": "محبوب، حسین"
+      },
+      {
+        "couplet": 18,
+        "field": "englishTranslation",
+        "before": "Keep playing the instrument of this heart-pleasing Iraq; O traveler, the heart understands your voice.",
+        "after": "Keep playing this heart-pleasing melody; O traveller, the heart understands your voice."
+      },
+      {
+        "couplet": 18,
+        "field": "explanationUrdu",
+        "before": "شاعر مسافر کو مخاطب کر کے کہتا ہے کہ اس ندی کی آواز دل کو چھو لینے والی ہے۔",
+        "after": "شاعر ندی کو مسافر کہہ کر کہتا ہے کہ اپنا دلکش راگ چھیڑتی جا، میرا دل تیری آواز سمجھتا ہے۔"
+      },
+      {
+        "couplet": 19,
+        "field": "explanationUrdu",
+        "before": "رات کا منظر اور آبشاروں کی آواز انسان کے دل کو اپنی طرف کھینچتی ہے۔",
+        "after": "رات کو لیلیٰ کہا گیا ہے جو اپنی لمبی سیاہ زلفیں کھولتی ہے، اور اس وقت آبشاروں کی آواز دل کو اپنی طرف کھینچتی ہے۔"
+      },
+      {
+        "couplet": 19,
+        "field": "لیلیِ",
+        "before": "رات",
+        "after": "لیلیٰ، محبوبہ"
+      }
+    ]
+  }
+}

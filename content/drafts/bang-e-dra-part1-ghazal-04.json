@@ -1,0 +1,248 @@
+{
+  "schemaVersion": 1,
+  "id": "bang-e-dra-part1-ghazal-04",
+  "status": "draft",
+  "generatedAt": "2026-12-30T05:12:07.269Z",
+  "generator": {
+    "provider": "google-gemini-ai-studio",
+    "model": "gemini-3.1-flash-lite"
+  },
+  "usage": {
+    "source": "generateContent.usageMetadata",
+    "inputTokens": 944,
+    "cachedInputTokens": 0,
+    "outputTokens": 1612,
+    "thinkingTokens": 0,
+    "totalTokens": 2556
+  },
+  "cost": {
+    "currency": "USD",
+    "tier": "paid-standard",
+    "inputUsd": 0.000236,
+    "uncachedInputUsd": 0.000236,
+    "cachedInputUsd": 0,
+    "outputUsd": 0.002418,
+    "totalUsd": 0.002654,
+    "rates": {
+      "inputPerMillionTokens": 0.25,
+      "cachedInputPerMillionTokens": 0.025,
+      "outputPerMillionTokens": 1.5,
+      "outputIncludesThinking": true
+    },
+    "pricingCheckedOn": "2026-06-25",
+    "pricingSourceUrl": "https://ai.google.dev/gemini-api/docs/pricing"
+  },
+  "source": {
+    "id": "bang-e-dra-part1-ghazal-04",
+    "title": "لاؤں وہ تنکے کہیں سے آشیانے کے لیے",
+    "sourceUrl": "https://www.allamaiqbal.com/poetry.php?bookbup=22&conType=ur&lang=4&lang_code=ur&orderno=53",
+    "legacySourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bang/text/part01/ghazals/04.htm",
+    "sequence": 53,
+    "section": {
+      "key": "part1-ghazal",
+      "kind": "ghazal",
+      "collection": "بانگِ درا · حصہ اول (۱۹۰۵ء تک) · غزلیات"
+    },
+    "collection": "بانگِ درا · حصہ اول (۱۹۰۵ء تک) · غزلیات",
+    "sourceChecked": true,
+    "importStatus": "reviewed_against_iqbal_academy_html",
+    "reviewNotes": [
+      "Promoted from full-book Academy import for batch generation.",
+      "Generated explanation, translation, context, and word meanings still require editorial review before public use."
+    ],
+    "lineCount": 14,
+    "comparedLineCount": 14,
+    "verses": [
+      {
+        "lines": [
+          "لاؤں وہ تنکے کہیں سے آشیانے کے لیے",
+          "بجلیاں بے تاب ہوں جن کو جَلانے کے لیے"
+        ]
+      },
+      {
+        "lines": [
+          "وائے ناکامی، فلک نے تاک کر توڑا اُسے",
+          "میں نے جس ڈالی کو تاڑا آشیانے کے لیے"
+        ]
+      },
+      {
+        "lines": [
+          "آنکھ مل جاتی ہے ہفتاد و دو ملّت سے تری",
+          "ایک پیمانہ ترا سارے زمانے کے لیے"
+        ]
+      },
+      {
+        "lines": [
+          "دل میں کوئی اس طرح کی آرزو پیدا کروں",
+          "لوٹ جائے آسماں میرے مٹانے کے لیے"
+        ]
+      },
+      {
+        "lines": [
+          "جمع کر خرمن تو پہلے دانہ دانہ چُن کے تُو",
+          "آ ہی نکلے گی کوئی بجلی جلانے کے لیے"
+        ]
+      },
+      {
+        "lines": [
+          "پاس تھا ناکامیِ صیّاد کا اے ہم صفیر",
+          "ورنہ مَیں، اور اُڑ کے آتا ایک دانے کے لیے!"
+        ]
+      },
+      {
+        "lines": [
+          "اس چمن میں مرغِ دل گائے نہ آزادی کا گیت",
+          "آہ! یہ گُلشن نہیں ایسے ترانے کے لیے"
+        ]
+      }
+    ],
+    "verification": {
+      "source": "Iqbal Academy Pakistan Unicode HTML",
+      "checkedOn": "2026-12-30",
+      "note": "Promoted from the full-book Academy import for batch generation."
+    }
+  },
+  "annotations": {
+    "verseAnnotations": [
+      {
+        "verseIndex": 0,
+        "explanationUrdu": "شاعر ایک ایسے آشیانے کی تعمیر کی خواہش کا اظہار کر رہا ہے جو اتنا مضبوط اور پرخلوص ہو کہ اس کی تڑپ اور شدت سے بجلیاں بھی اسے جلانے کے لیے بے تاب ہو جائیں۔ یہ ایک ایسی جستجو کی علامت ہے جو خطرات سے گھبراتی نہیں۔",
+        "englishTranslation": "May I bring straws from somewhere for a nest, for which lightnings are restless to burn.",
+        "difficultWords": [
+          {
+            "term": "تنکے",
+            "meaningUrdu": "گھاس پھوس کے چھوٹے ٹکڑے"
+          },
+          {
+            "term": "آشیانے",
+            "meaningUrdu": "گھونسلا"
+          },
+          {
+            "term": "بے تاب",
+            "meaningUrdu": "بے چین"
+          }
+        ]
+      },
+      {
+        "verseIndex": 1,
+        "explanationUrdu": "یہاں شاعر اپنی بدقسمتی کا ذکر کر رہا ہے۔ جس شاخ کو اس نے اپنے گھروندے کے لیے منتخب کیا، آسمان نے اسے پہلے ہی توڑ دیا، جس سے اس کی کوششیں ناکام ہو گئیں۔",
+        "englishTranslation": "Alas for failure, the sky aimed and broke it; the branch I had marked for a nest.",
+        "difficultWords": [
+          {
+            "term": "وائے",
+            "meaningUrdu": "افسوس"
+          },
+          {
+            "term": "فلک",
+            "meaningUrdu": "آسمان"
+          },
+          {
+            "term": "تاک",
+            "meaningUrdu": "نشانہ لینا"
+          }
+        ]
+      },
+      {
+        "verseIndex": 2,
+        "explanationUrdu": "شاعر محبوب کی نظر کی وسعت کو بیان کر رہا ہے کہ اس کی ایک نظر میں پوری دنیا کی تمام ملتیں سما جاتی ہیں، گویا اس کا پیمانہ پوری کائنات کے لیے کافی ہے۔",
+        "englishTranslation": "Your eye meets with seventy-two nations; one cup of yours is for the whole world.",
+        "difficultWords": [
+          {
+            "term": "ہفتاد و دو",
+            "meaningUrdu": "بہتر"
+          },
+          {
+            "term": "ملّت",
+            "meaningUrdu": "قوم"
+          },
+          {
+            "term": "پیمانہ",
+            "meaningUrdu": "شراب کا پیالہ"
+          }
+        ]
+      },
+      {
+        "verseIndex": 3,
+        "explanationUrdu": "شاعر ایسی بلند آرزو اور جذبے کی تمنا کرتا ہے جو آسمان کو بھی مجبور کر دے کہ وہ اسے مٹانے کے لیے متوجہ ہو، یعنی اس کی تڑپ میں ایک خاص اثر ہو۔",
+        "englishTranslation": "May I create such a desire in my heart, that the sky returns to destroy me.",
+        "difficultWords": [
+          {
+            "term": "آرزو",
+            "meaningUrdu": "خواہش"
+          },
+          {
+            "term": "مٹانے",
+            "meaningUrdu": "ختم کرنے"
+          }
+        ]
+      },
+      {
+        "verseIndex": 4,
+        "explanationUrdu": "یہاں صبر اور محنت کی تلقین ہے۔ شاعر کہتا ہے کہ پہلے محنت سے اپنا کام مکمل کرو، کیونکہ جب کوئی چیز مکمل ہوتی ہے تو اس کا امتحان یا اس پر آزمائش (بجلی) کا آنا فطری ہے۔",
+        "englishTranslation": "Gather the harvest, you, by picking grain by grain first; some lightning will surely come to burn it.",
+        "difficultWords": [
+          {
+            "term": "خرمن",
+            "meaningUrdu": "فصل کا ڈھیر"
+          },
+          {
+            "term": "دانہ دانہ",
+            "meaningUrdu": "ایک ایک کر کے"
+          }
+        ]
+      },
+      {
+        "verseIndex": 5,
+        "explanationUrdu": "شاعر اپنے ہم نشیں سے مخاطب ہو کر کہتا ہے کہ اگر شکاری کی ناکامی کا پاس نہ ہوتا تو میں محض ایک دانے کے لیے اتنی دور نہ آتا، یعنی میری خودداری اس کی اجازت نہیں دیتی۔",
+        "englishTranslation": "It was out of regard for the hunter's failure, O companion; otherwise, I, and coming flying for a single grain!",
+        "difficultWords": [
+          {
+            "term": "صیّاد",
+            "meaningUrdu": "شکاری"
+          },
+          {
+            "term": "ہم صفیر",
+            "meaningUrdu": "ساتھی پرندہ"
+          }
+        ]
+      },
+      {
+        "verseIndex": 6,
+        "explanationUrdu": "شاعر اس چمن (دنیا یا ماحول) کی حالت پر افسوس کر رہا ہے جہاں آزادی کا گیت گانا ممکن نہیں، کیونکہ یہ ماحول اس طرح کے بلند ترانوں کے لیے سازگار نہیں۔",
+        "englishTranslation": "May the bird of the heart not sing the song of freedom in this garden; alas! this garden is not for such anthems.",
+        "difficultWords": [
+          {
+            "term": "مرغِ دل",
+            "meaningUrdu": "دل کا پرندہ"
+          },
+          {
+            "term": "گُلشن",
+            "meaningUrdu": "باغ"
+          }
+        ]
+      }
+    ],
+    "reflectionQuestion": "How does the poet balance the themes of individual ambition and the inevitability of external opposition?",
+    "takeaway": "The poem suggests that high aspirations and diligent effort are inherently linked to trials and opposition, yet these challenges are what define the value of the pursuit.",
+    "themes": [
+      "Ambition",
+      "Resilience",
+      "Fate",
+      "Freedom",
+      "Self-respect"
+    ],
+    "historicalContext": {
+      "period": "1905ء تک",
+      "place": "Unknown",
+      "summaryUrdu": "یہ غزل بانگِ درا کے پہلے حصے میں شامل ہے جو علامہ اقبال کے ۱۹۰۵ء تک کے کلام پر مشتمل ہے۔",
+      "summaryEnglish": "This ghazal is part of the first section of Bang-e-Dara, which contains Allama Iqbal's poetry written up to 1905.",
+      "confidence": "likely",
+      "sourceNote": "The collection context is verified via Iqbal Academy Pakistan, but specific poem-level composition details are not provided."
+    },
+    "editorialWarnings": [
+      "The interpretation of 'seventy-two nations' is a common literary reference but requires careful historical study to avoid over-simplification.",
+      "The metaphor of 'lightning' as a test of one's efforts is a subjective reading and should be treated as one of several possible interpretations.",
+      "The poem-specific date and place of composition are not explicitly stated in the source metadata."
+    ]
+  }
+}

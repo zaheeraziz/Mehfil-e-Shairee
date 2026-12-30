@@ -1,0 +1,622 @@
+{
+  "schemaVersion": 1,
+  "id": "bang-e-dra-part1-08",
+  "status": "draft",
+  "generatedAt": "2026-12-30T04:55:02.806Z",
+  "generator": {
+    "provider": "google-gemini-ai-studio",
+    "model": "gemini-3.1-flash-lite"
+  },
+  "usage": {
+    "source": "generateContent.usageMetadata",
+    "inputTokens": 1399,
+    "cachedInputTokens": 0,
+    "outputTokens": 3715,
+    "thinkingTokens": 0,
+    "totalTokens": 5114
+  },
+  "cost": {
+    "currency": "USD",
+    "tier": "paid-standard",
+    "inputUsd": 0.00034975,
+    "uncachedInputUsd": 0.00034975,
+    "cachedInputUsd": 0,
+    "outputUsd": 0.0055725,
+    "totalUsd": 0.00592225,
+    "rates": {
+      "inputPerMillionTokens": 0.25,
+      "cachedInputPerMillionTokens": 0.025,
+      "outputPerMillionTokens": 1.5,
+      "outputIncludesThinking": true
+    },
+    "pricingCheckedOn": "2026-06-25",
+    "pricingSourceUrl": "https://ai.google.dev/gemini-api/docs/pricing"
+  },
+  "source": {
+    "id": "bang-e-dra-part1-08",
+    "title": "ایک گائے اور بکری",
+    "subtitle": "ماخوذ · بچوں کے لیے",
+    "sourceUrl": "https://www.allamaiqbal.com/poetry.php?bookbup=22&conType=ur&lang=4&lang_code=ur&orderno=8",
+    "legacySourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bang/text/part01/08.htm",
+    "sequence": 8,
+    "section": {
+      "key": "part1",
+      "kind": "poem",
+      "collection": "بانگِ درا · حصہ اول (۱۹۰۵ء تک)"
+    },
+    "collection": "بانگِ درا · حصہ اول (۱۹۰۵ء تک)",
+    "sourceChecked": true,
+    "importStatus": "reviewed_against_iqbal_academy_html",
+    "reviewNotes": [
+      "Promoted from full-book Academy import for batch generation.",
+      "Generated explanation, translation, context, and word meanings still require editorial review before public use."
+    ],
+    "lineCount": 58,
+    "comparedLineCount": 58,
+    "verses": [
+      {
+        "lines": [
+          "اک چراگہ ہری بھری تھی کہیں",
+          "تھی سراپا بہار جس کی زمیں"
+        ]
+      },
+      {
+        "lines": [
+          "کیا سماں اُس بہار کا ہو بیاں",
+          "ہر طرف صاف ندّیاں تھیں رواں"
+        ]
+      },
+      {
+        "lines": [
+          "تھے اناروں کے بے شمار درخت",
+          "اور پیپل کے سایہ دار درخت"
+        ]
+      },
+      {
+        "lines": [
+          "ٹھنڈی ٹھنڈی ہوائیں آتی تھیں",
+          "طائروں کی صدائیں آتی تھیں"
+        ]
+      },
+      {
+        "lines": [
+          "کسی ندّی کے پاس اک بکری",
+          "چَرتے چَرتے کہیں سے آ نکلی"
+        ]
+      },
+      {
+        "lines": [
+          "جب ٹھہر کر اِدھر اُدھر دیکھا",
+          "پاس اک گائے کو کھڑے پایا"
+        ]
+      },
+      {
+        "lines": [
+          "پہلے جھُک کر اُسے سلام کیا",
+          "پھر سلیقے سے یوں کلام کیا"
+        ]
+      },
+      {
+        "lines": [
+          "کیوں بڑی بی! مزاج کیسے ہیں",
+          "گائے بولی کہ خیر اچھّے ہیں"
+        ]
+      },
+      {
+        "lines": [
+          "کٹ رہی ہے بُری بھلی اپنی",
+          "ہے مصیبت میں زندگی اپنی"
+        ]
+      },
+      {
+        "lines": [
+          "جان پر آ بنی ہے، کیا کہیے",
+          "اپنی قِسمت بُری ہے، کیا کہیے"
+        ]
+      },
+      {
+        "lines": [
+          "دیکھتی ہوں خدا کی شان کو مَیں",
+          "رو رہی ہوں بُروں کی جان کو مَیں"
+        ]
+      },
+      {
+        "lines": [
+          "زور چلتا نہیں غریبوں کا",
+          "پیش آیا لِکھا نصیبوں کا"
+        ]
+      },
+      {
+        "lines": [
+          "آدمی سے کوئی بھلا نہ کرے",
+          "اس سے پالا پڑے، خدا نہ کرے"
+        ]
+      },
+      {
+        "lines": [
+          "دُودھ کم دوں تو بڑبڑاتا ہے",
+          "ہوں جو دُبلی تو بیچ کھاتا ہے"
+        ]
+      },
+      {
+        "lines": [
+          "ہتھکنڈوں سے غلام کرتا ہے",
+          "کِن فریبوں سے رام کرتا ہے"
+        ]
+      },
+      {
+        "lines": [
+          "اس کے بچوں کو پالتی ہوں مَیں",
+          "دُودھ سے جان ڈالتی ہوں مَیں"
+        ]
+      },
+      {
+        "lines": [
+          "بدلے نیکی کے یہ بُرائی ہے",
+          "میرے اللہ! تری دُہائی ہے"
+        ]
+      },
+      {
+        "lines": [
+          "سُن کے بکری یہ ماجرا سارا",
+          "بولی، ایسا گِلہ نہیں اچھّا"
+        ]
+      },
+      {
+        "lines": [
+          "بات سچّی ہے بے مزا لگتی",
+          "مَیں کہوں گی مگر خدا لگتی"
+        ]
+      },
+      {
+        "lines": [
+          "یہ چراگہ، یہ ٹھنڈی ٹھنڈی ہوا",
+          "یہ ہری گھاس اور یہ سایا"
+        ]
+      },
+      {
+        "lines": [
+          "ایسی خوشیاں ہمیں نصیب کہاں",
+          "یہ کہاں، بے زباں غریب کہاں!"
+        ]
+      },
+      {
+        "lines": [
+          "یہ مزے آدمی کے دَم سے ہیں",
+          "لُطف سارے اسی کے دَم سے ہیں"
+        ]
+      },
+      {
+        "lines": [
+          "اس کے دَم سے ہے اپنی آبادی",
+          "قید ہم کو بھلی کہ آزادی!"
+        ]
+      },
+      {
+        "lines": [
+          "سَو طرح کا بَنوں میں ہے کھٹکا",
+          "واں کی گُزران سے بچائے خُدا"
+        ]
+      },
+      {
+        "lines": [
+          "ہم پہ احسان ہے بڑا اس کا",
+          "ہم کو زیبا نہیں گِلا اس کا"
+        ]
+      },
+      {
+        "lines": [
+          "قدر آرام کی اگر سمجھو",
+          "آدمی کا کبھی گِلہ نہ کرو"
+        ]
+      },
+      {
+        "lines": [
+          "گائے سُن کر یہ بات شرمائی",
+          "آدمی کے گِلے سے پچھتائی"
+        ]
+      },
+      {
+        "lines": [
+          "دل میں پرکھا بھلا بُرا اُس نے",
+          "اور کچھ سوچ کر کہا اُس نے"
+        ]
+      },
+      {
+        "lines": [
+          "یوں تو چھوٹی ہے ذات بکری کی",
+          "دل کو لگتی ہے بات بکری کی"
+        ]
+      }
+    ],
+    "verification": {
+      "source": "Iqbal Academy Pakistan Unicode HTML",
+      "checkedOn": "2026-12-30",
+      "note": "Promoted from the full-book Academy import for batch generation."
+    }
+  },
+  "annotations": {
+    "verseAnnotations": [
+      {
+        "verseIndex": 0,
+        "explanationUrdu": "شاعر ایک سرسبز و شاداب چراگاہ کا منظر بیان کر رہا ہے جہاں ہر طرف بہار کا سماں تھا۔",
+        "englishTranslation": "There was a lush green pasture somewhere, whose land was entirely spring-like.",
+        "difficultWords": [
+          {
+            "term": "چراگہ",
+            "meaningUrdu": "وہ جگہ جہاں مویشی چرتے ہیں"
+          },
+          {
+            "term": "سراپا",
+            "meaningUrdu": "مکمل طور پر"
+          }
+        ]
+      },
+      {
+        "verseIndex": 1,
+        "explanationUrdu": "اس منظر کی خوبصورتی کا بیان مشکل ہے، جہاں ہر طرف صاف شفاف ندیاں بہہ رہی تھیں۔",
+        "englishTranslation": "How can the scene of that spring be described, clear streams were flowing on every side.",
+        "difficultWords": [
+          {
+            "term": "سماں",
+            "meaningUrdu": "منظر"
+          },
+          {
+            "term": "رواں",
+            "meaningUrdu": "بہتی ہوئی"
+          }
+        ]
+      },
+      {
+        "verseIndex": 2,
+        "explanationUrdu": "وہاں انار اور پیپل کے بے شمار درخت موجود تھے جو سایہ فراہم کر رہے تھے۔",
+        "englishTranslation": "There were countless pomegranate trees, and shady peepal trees.",
+        "difficultWords": [
+          {
+            "term": "بے شمار",
+            "meaningUrdu": "بہت زیادہ"
+          }
+        ]
+      },
+      {
+        "verseIndex": 3,
+        "explanationUrdu": "وہاں ٹھنڈی ہوائیں چل رہی تھیں اور پرندوں کی آوازیں سنائی دے رہی تھیں۔",
+        "englishTranslation": "Cool breezes were coming, and the sounds of birds were coming.",
+        "difficultWords": [
+          {
+            "term": "طائروں",
+            "meaningUrdu": "پرندوں"
+          },
+          {
+            "term": "صدائیں",
+            "meaningUrdu": "آوازیں"
+          }
+        ]
+      },
+      {
+        "verseIndex": 4,
+        "explanationUrdu": "ایک بکری چرتے چرتے ندی کے پاس آ پہنچی۔",
+        "englishTranslation": "A goat, while grazing, came from somewhere near a stream.",
+        "difficultWords": [
+          {
+            "term": "چرتے",
+            "meaningUrdu": "گھاس کھاتے ہوئے"
+          }
+        ]
+      },
+      {
+        "verseIndex": 5,
+        "explanationUrdu": "بکری نے رک کر دیکھا تو وہاں ایک گائے کھڑی تھی۔",
+        "englishTranslation": "When she stopped and looked around, she found a cow standing nearby.",
+        "difficultWords": [
+          {
+            "term": "ٹھہر",
+            "meaningUrdu": "رک"
+          }
+        ]
+      },
+      {
+        "verseIndex": 6,
+        "explanationUrdu": "بکری نے گائے کو سلام کیا اور تمیز سے بات شروع کی۔",
+        "englishTranslation": "First she bowed and greeted her, then she spoke with etiquette.",
+        "difficultWords": [
+          {
+            "term": "سلیقے",
+            "meaningUrdu": "تمیز یا ڈھنگ"
+          },
+          {
+            "term": "کلام",
+            "meaningUrdu": "بات چیت"
+          }
+        ]
+      },
+      {
+        "verseIndex": 7,
+        "explanationUrdu": "بکری نے گائے سے اس کا حال پوچھا، گائے نے جواب دیا کہ سب ٹھیک ہے۔",
+        "englishTranslation": "Why, elder sister! How are you? The cow said that all is well.",
+        "difficultWords": [
+          {
+            "term": "بڑی بی",
+            "meaningUrdu": "بڑی عمر کی خاتون (یہاں گائے کے لیے)"
+          },
+          {
+            "term": "مزاج",
+            "meaningUrdu": "حال احوال"
+          }
+        ]
+      },
+      {
+        "verseIndex": 8,
+        "explanationUrdu": "گائے اپنی زندگی کی مشکلات کا ذکر کر رہی ہے۔",
+        "englishTranslation": "My life is passing somehow, my life is in trouble.",
+        "difficultWords": [
+          {
+            "term": "بُری بھلی",
+            "meaningUrdu": "جیسے تیسے"
+          }
+        ]
+      },
+      {
+        "verseIndex": 9,
+        "explanationUrdu": "گائے اپنی قسمت کو برا کہہ رہی ہے اور اپنی مشکل حالت پر افسوس کر رہی ہے۔",
+        "englishTranslation": "My life is at stake, what to say, my luck is bad, what to say.",
+        "difficultWords": [
+          {
+            "term": "جان پر آ بنی",
+            "meaningUrdu": "مشکل میں پڑ جانا"
+          }
+        ]
+      },
+      {
+        "verseIndex": 10,
+        "explanationUrdu": "گائے خدا کی قدرت پر غور کر رہی ہے اور کمزوروں کی حالت پر رو رہی ہے۔",
+        "englishTranslation": "I am looking at the glory of God, I am crying for the lives of the poor/weak.",
+        "difficultWords": [
+          {
+            "term": "شان",
+            "meaningUrdu": "عظمت یا قدرت"
+          }
+        ]
+      },
+      {
+        "verseIndex": 11,
+        "explanationUrdu": "گائے کہتی ہے کہ غریبوں کا کوئی زور نہیں چلتا، جو نصیب میں لکھا ہے وہی ہوتا ہے۔",
+        "englishTranslation": "The poor have no power, what was written in destiny has happened.",
+        "difficultWords": [
+          {
+            "term": "نصیبوں",
+            "meaningUrdu": "قسمت"
+          }
+        ]
+      },
+      {
+        "verseIndex": 12,
+        "explanationUrdu": "گائے انسان سے بچنے کی دعا کر رہی ہے کیونکہ انسان سے پالا پڑنا مشکل ہے۔",
+        "englishTranslation": "May no one do good to a human, may one not have to deal with him, God forbid.",
+        "difficultWords": [
+          {
+            "term": "پالا پڑے",
+            "meaningUrdu": "واسطہ پڑنا"
+          }
+        ]
+      },
+      {
+        "verseIndex": 13,
+        "explanationUrdu": "گائے انسان کی ناشکری کا ذکر کر رہی ہے کہ دودھ کم ہو تو وہ ناراض ہوتا ہے اور کمزور ہونے پر بیچ دیتا ہے۔",
+        "englishTranslation": "If I give less milk, he grumbles, if I am thin, he sells me off.",
+        "difficultWords": [
+          {
+            "term": "بڑبڑاتا",
+            "meaningUrdu": "شکایت کرنا"
+          },
+          {
+            "term": "دُبلی",
+            "meaningUrdu": "کمزور"
+          }
+        ]
+      },
+      {
+        "verseIndex": 14,
+        "explanationUrdu": "گائے بتاتی ہے کہ انسان مختلف طریقوں سے غلام بناتا ہے اور فریب سے قابو کرتا ہے۔",
+        "englishTranslation": "He makes me a slave through tactics, with what deceptions he tames me.",
+        "difficultWords": [
+          {
+            "term": "ہتھکنڈوں",
+            "meaningUrdu": "چالوں"
+          },
+          {
+            "term": "رام",
+            "meaningUrdu": "قابو میں کرنا"
+          }
+        ]
+      },
+      {
+        "verseIndex": 15,
+        "explanationUrdu": "گائے کہتی ہے کہ میں اس کے بچوں کو پالتی ہوں اور دودھ دے کر انہیں طاقت دیتی ہوں۔",
+        "englishTranslation": "I raise his children, I put life into them with my milk.",
+        "difficultWords": [
+          {
+            "term": "پالتی",
+            "meaningUrdu": "پرورش کرنا"
+          }
+        ]
+      },
+      {
+        "verseIndex": 16,
+        "explanationUrdu": "گائے نیکی کے بدلے برائی ملنے پر اللہ سے فریاد کر رہی ہے۔",
+        "englishTranslation": "This is the evil in return for kindness, O my God, I cry out to You.",
+        "difficultWords": [
+          {
+            "term": "دُہائی",
+            "meaningUrdu": "فریاد"
+          }
+        ]
+      },
+      {
+        "verseIndex": 17,
+        "explanationUrdu": "بکری گائے کی شکایت سن کر اسے سمجھاتی ہے کہ ایسا گلہ کرنا مناسب نہیں۔",
+        "englishTranslation": "Hearing this whole story from the goat, she said, such a complaint is not good.",
+        "difficultWords": [
+          {
+            "term": "ماجرا",
+            "meaningUrdu": "قصہ"
+          },
+          {
+            "term": "گِلہ",
+            "meaningUrdu": "شکایت"
+          }
+        ]
+      },
+      {
+        "verseIndex": 18,
+        "explanationUrdu": "بکری کہتی ہے کہ سچ بات کڑوی لگتی ہے لیکن میں سچ ہی کہوں گی۔",
+        "englishTranslation": "The true word feels unpleasant, but I will speak the truth.",
+        "difficultWords": [
+          {
+            "term": "بے مزا",
+            "meaningUrdu": "ناگوار"
+          }
+        ]
+      },
+      {
+        "verseIndex": 19,
+        "explanationUrdu": "بکری چراگاہ، ہوا اور گھاس کی نعمتوں کا ذکر کر رہی ہے۔",
+        "englishTranslation": "This pasture, this cool breeze, this green grass and this shade.",
+        "difficultWords": [
+          {
+            "term": "سایا",
+            "meaningUrdu": "سایہ"
+          }
+        ]
+      },
+      {
+        "verseIndex": 20,
+        "explanationUrdu": "بکری سوال کرتی ہے کہ ہم جیسی بے زبانوں کو یہ خوشیاں کہاں نصیب تھیں۔",
+        "englishTranslation": "Where would we be destined for such joys, where are these, where are the speechless poor!",
+        "difficultWords": [
+          {
+            "term": "بے زباں",
+            "meaningUrdu": "جو بول نہ سکیں"
+          }
+        ]
+      },
+      {
+        "verseIndex": 21,
+        "explanationUrdu": "بکری کہتی ہے کہ یہ تمام سہولتیں انسان کی وجہ سے ہیں۔",
+        "englishTranslation": "These pleasures are because of man, all comforts are because of him.",
+        "difficultWords": [
+          {
+            "term": "دَم",
+            "meaningUrdu": "وجود یا سبب"
+          }
+        ]
+      },
+      {
+        "verseIndex": 22,
+        "explanationUrdu": "بکری کہتی ہے کہ انسان کی وجہ سے ہی ہماری آبادی ہے اور ہمیں قید ہی بھلی لگتی ہے۔",
+        "englishTranslation": "Because of him is our population, is captivity better for us or freedom!",
+        "difficultWords": [
+          {
+            "term": "آبادی",
+            "meaningUrdu": "بڑھنا یا زندگی کا سہارا"
+          }
+        ]
+      },
+      {
+        "verseIndex": 23,
+        "explanationUrdu": "بکری کہتی ہے کہ جنگلوں میں سو طرح کے خطرات ہیں، خدا وہاں کی زندگی سے بچائے۔",
+        "englishTranslation": "There is fear of a hundred kinds in the forests, may God save us from the living there.",
+        "difficultWords": [
+          {
+            "term": "بَنوں",
+            "meaningUrdu": "جنگلوں"
+          },
+          {
+            "term": "کھٹکا",
+            "meaningUrdu": "ڈر یا خطرہ"
+          }
+        ]
+      },
+      {
+        "verseIndex": 24,
+        "explanationUrdu": "بکری کہتی ہے کہ ہم پر انسان کا احسان ہے، اس لیے اس کی شکایت کرنا ہمیں زیب نہیں دیتا۔",
+        "englishTranslation": "We are under his great favor, it does not suit us to complain about him.",
+        "difficultWords": [
+          {
+            "term": "احسان",
+            "meaningUrdu": "مہربانی"
+          },
+          {
+            "term": "زیبا",
+            "meaningUrdu": "مناسب"
+          }
+        ]
+      },
+      {
+        "verseIndex": 25,
+        "explanationUrdu": "بکری نصیحت کرتی ہے کہ اگر آرام کی قدر ہے تو انسان کی شکایت نہ کرو۔",
+        "englishTranslation": "If you understand the value of comfort, never complain about man.",
+        "difficultWords": [
+          {
+            "term": "قدر",
+            "meaningUrdu": "اہمیت"
+          }
+        ]
+      },
+      {
+        "verseIndex": 26,
+        "explanationUrdu": "گائے بکری کی بات سن کر شرمندہ ہوئی اور اپنی شکایت پر پچھتائی۔",
+        "englishTranslation": "Hearing this, the cow felt ashamed, and regretted complaining about man.",
+        "difficultWords": [
+          {
+            "term": "شرمائی",
+            "meaningUrdu": "شرمندہ ہوئی"
+          }
+        ]
+      },
+      {
+        "verseIndex": 27,
+        "explanationUrdu": "گائے نے دل میں سوچا اور بات کی حقیقت کو پرکھا۔",
+        "englishTranslation": "She weighed the good and bad in her heart, and thinking something, she said.",
+        "difficultWords": [
+          {
+            "term": "پرکھا",
+            "meaningUrdu": "جانچا"
+          }
+        ]
+      },
+      {
+        "verseIndex": 28,
+        "explanationUrdu": "گائے مانتی ہے کہ بکری چھوٹی ہے لیکن اس کی بات بہت وزن رکھتی ہے۔",
+        "englishTranslation": "Although the goat is small in stature, the goat's words touch the heart.",
+        "difficultWords": [
+          {
+            "term": "ذات",
+            "meaningUrdu": "حیثیت یا وجود"
+          }
+        ]
+      }
+    ],
+    "reflectionQuestion": "How does the dialogue between the cow and the goat reflect the tension between personal hardship and the recognition of systemic benefits?",
+    "takeaway": "The poem uses a fable-like dialogue to illustrate that perspective often changes when one considers the broader context of one's circumstances, suggesting that gratitude can arise from acknowledging the source of one's security.",
+    "themes": [
+      "Gratitude",
+      "Perspective",
+      "Nature",
+      "Human-Animal Relationship",
+      "Wisdom"
+    ],
+    "historicalContext": {
+      "period": "1905ء تک",
+      "place": "Unknown",
+      "summaryUrdu": "یہ نظم بانگِ درا کے پہلے حصے میں شامل ہے جو ۱۹۰۵ء سے پہلے کی تخلیقات پر مشتمل ہے۔",
+      "summaryEnglish": "This poem is included in the first part of Bang-e-Dara, which consists of works written before 1905.",
+      "confidence": "likely",
+      "sourceNote": "Context derived from the collection title 'بانگِ درا · حصہ اول (۱۹۰۵ء تک)'."
+    },
+    "editorialWarnings": [
+      "The interpretation of the cow and goat as symbols for different human social classes is a common literary reading but is not explicitly stated in the text.",
+      "The poem is explicitly labeled 'ماخوذ · بچوں کے لیے' (Adapted for children), which suggests the tone is didactic and simplified."
+    ]
+  }
+}

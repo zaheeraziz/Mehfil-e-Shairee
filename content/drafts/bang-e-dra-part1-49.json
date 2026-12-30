@@ -1,0 +1,551 @@
+{
+  "schemaVersion": 1,
+  "id": "bang-e-dra-part1-49",
+  "status": "draft",
+  "generatedAt": "2026-12-30T05:11:52.177Z",
+  "generator": {
+    "provider": "google-gemini-ai-studio",
+    "model": "gemini-3.1-flash-lite"
+  },
+  "usage": {
+    "source": "generateContent.usageMetadata",
+    "inputTokens": 1467,
+    "cachedInputTokens": 0,
+    "outputTokens": 3526,
+    "thinkingTokens": 0,
+    "totalTokens": 4993
+  },
+  "cost": {
+    "currency": "USD",
+    "tier": "paid-standard",
+    "inputUsd": 0.00036675,
+    "uncachedInputUsd": 0.00036675,
+    "cachedInputUsd": 0,
+    "outputUsd": 0.005289,
+    "totalUsd": 0.00565575,
+    "rates": {
+      "inputPerMillionTokens": 0.25,
+      "cachedInputPerMillionTokens": 0.025,
+      "outputPerMillionTokens": 1.5,
+      "outputIncludesThinking": true
+    },
+    "pricingCheckedOn": "2026-06-25",
+    "pricingSourceUrl": "https://ai.google.dev/gemini-api/docs/pricing"
+  },
+  "source": {
+    "id": "bang-e-dra-part1-49",
+    "title": "اِلتجائے مُسافر",
+    "subtitle": "بہ درگاہ حضرت محبوب الٰہی، دہلی",
+    "sourceUrl": "https://www.allamaiqbal.com/poetry.php?bookbup=22&conType=ur&lang=4&lang_code=ur&orderno=49",
+    "legacySourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bang/text/part01/49.htm",
+    "sequence": 49,
+    "section": {
+      "key": "part1",
+      "kind": "poem",
+      "collection": "بانگِ درا · حصہ اول (۱۹۰۵ء تک)"
+    },
+    "collection": "بانگِ درا · حصہ اول (۱۹۰۵ء تک)",
+    "sourceChecked": true,
+    "importStatus": "reviewed_against_iqbal_academy_html",
+    "reviewNotes": [
+      "Promoted from full-book Academy import for batch generation.",
+      "Generated explanation, translation, context, and word meanings still require editorial review before public use."
+    ],
+    "lineCount": 42,
+    "comparedLineCount": 42,
+    "verses": [
+      {
+        "lines": [
+          "فرشتے پڑھتے ہیں جس کو وہ نام ہے تیرا",
+          "بڑی جناب تری، فیض عام ہے تیرا"
+        ],
+        "stanza": 1
+      },
+      {
+        "lines": [
+          "ستارے عشق کے تیری کشش سے ہیں قائم",
+          "نظامِ مہر کی صورت نظام ہے تیرا"
+        ],
+        "stanza": 1
+      },
+      {
+        "lines": [
+          "تری لحد کی زیارت ہے زندگی دل کی",
+          "مسیح و خضر سے اُونچا مقام ہے تیرا"
+        ],
+        "stanza": 1
+      },
+      {
+        "lines": [
+          "نہاں ہے تیری محبّت میں رنگِ محبوبی",
+          "بڑی ہے شان، بڑا احترام ہے تیرا"
+        ],
+        "stanza": 1
+      },
+      {
+        "lines": [
+          "اگر سیاہ دلم، داغِ لالہ زارِ تو ام",
+          "وگر کُشادہ جبینم، گُلِ بہارِ تو ام"
+        ],
+        "stanza": 1
+      },
+      {
+        "lines": [
+          "چمن کو چھوڑ کے نِکلا ہوں مثلِ نکہتِ گُل",
+          "ہُوا ہے صبر کا منظور امتحاں مجھ کو"
+        ],
+        "stanza": 2
+      },
+      {
+        "lines": [
+          "چلی ہے لے کے وطن کے نگار خانے سے",
+          "شرابِ علم کی لذّت کشاں کشاں مجھ کو"
+        ],
+        "stanza": 2
+      },
+      {
+        "lines": [
+          "نظر ہے ابرِ کرم پر، درختِ صحرا ہُوں",
+          "کِیا خدا نے نہ محتاجِ باغباں مجھ کو"
+        ],
+        "stanza": 2
+      },
+      {
+        "lines": [
+          "فلک نشیں صفَتِ مہر ہُوں زمانے میں",
+          "تری دعا سے عطا ہو وہ نردباں مجھ کو"
+        ],
+        "stanza": 2
+      },
+      {
+        "lines": [
+          "مقام ہم سفروں سے ہو اس قدر آگے",
+          "کہ سمجھے منزلِ مقصود کارواں مجھ کو"
+        ],
+        "stanza": 2
+      },
+      {
+        "lines": [
+          "مری زبانِ قلم سے کسی کا دل نہ دُکھے",
+          "کسی سے شکوہ نہ ہو زیرِ آسماں مجھ کو"
+        ],
+        "stanza": 2
+      },
+      {
+        "lines": [
+          "دلوں کو چاک کرے مثلِ شانہ جس کا اثر",
+          "تری جناب سے ایسی مِلے فغاں مجھ کو"
+        ],
+        "stanza": 2
+      },
+      {
+        "lines": [
+          "بنایا تھا جسے چُن چُن کے خار و خس میں نے",
+          "چمن میں پھر نظر آئے وہ آشیاں مجھ کو"
+        ],
+        "stanza": 2
+      },
+      {
+        "lines": [
+          "پھر آ رکھوں قدمِ مادر و پدر پہ جبیں",
+          "کِیا جنھوں نے محبّت کا رازداں مجھ کو"
+        ],
+        "stanza": 2
+      },
+      {
+        "lines": [
+          "وہ شمعِ بارگہِ خاندانِ مرتضوی",
+          "رہے گا مثلِ حرم جس کا آستاں مجھ کو"
+        ],
+        "stanza": 2
+      },
+      {
+        "lines": [
+          "نفَس سے جس کے کھِلی میری آرزو کی کلی",
+          "بنایا جس کی مروّت نے نکتہ داں مجھ کو"
+        ],
+        "stanza": 2
+      },
+      {
+        "lines": [
+          "دعا یہ کر کہ خداوندِ آسمان و زمیں",
+          "کرے پھر اس کی زیارت سے شادماں مجھ کو"
+        ],
+        "stanza": 2
+      },
+      {
+        "lines": [
+          "وہ میرا یوسفِ ثانی، وہ شمعِ محفلِ عشق",
+          "ہُوئی ہے جس کی اخوّت قرارِ جاں مجھ کو"
+        ],
+        "stanza": 2
+      },
+      {
+        "lines": [
+          "جَلا کے جس کی محبّت نے دفترِ من و تو",
+          "ہوائے عیش میں پالا، کِیا جواں مجھ کو"
+        ],
+        "stanza": 2
+      },
+      {
+        "lines": [
+          "ریاضِ دہر میں مانندِ گُل رہے خنداں",
+          "کہ ہے عزیز تر از جاں وہ جانِ جاں مجھ کو"
+        ],
+        "stanza": 2
+      },
+      {
+        "lines": [
+          "شگفتہ ہو کے کلی دل کی پھُول ہو جائے!",
+          "یہ التجائے مسافر قبول ہو جائے!"
+        ],
+        "stanza": 2
+      }
+    ],
+    "verification": {
+      "source": "Iqbal Academy Pakistan Unicode HTML",
+      "checkedOn": "2026-12-30",
+      "note": "Promoted from the full-book Academy import for batch generation."
+    }
+  },
+  "annotations": {
+    "verseAnnotations": [
+      {
+        "verseIndex": 0,
+        "explanationUrdu": "شاعر یہاں حضرت محبوب الٰہی کی بارگاہ میں عقیدت کا اظہار کر رہا ہے کہ آپ کا نام اتنا بلند ہے کہ فرشتے بھی اس کا ذکر کرتے ہیں اور آپ کا فیض ہر خاص و عام کے لیے ہے۔",
+        "englishTranslation": "The name that the angels recite is yours; your presence is great, and your bounty is universal.",
+        "difficultWords": [
+          {
+            "term": "جناب",
+            "meaningUrdu": "بارگاہ، مقام"
+          },
+          {
+            "term": "فیض",
+            "meaningUrdu": "بخشیش، فائدہ"
+          }
+        ]
+      },
+      {
+        "verseIndex": 1,
+        "explanationUrdu": "اس شعر میں شاعر آپ کی روحانی کشش کو کائناتی نظام سے تشبیہ دے رہا ہے کہ جس طرح سورج کے گرد نظام قائم ہے، اسی طرح آپ کی روحانیت کا اثر ہے۔",
+        "englishTranslation": "The stars of love are established by your attraction; your system is like the system of the sun.",
+        "difficultWords": [
+          {
+            "term": "کشش",
+            "meaningUrdu": "کھنچاؤ، جاذبیت"
+          },
+          {
+            "term": "نظامِ مہر",
+            "meaningUrdu": "سورج کا نظام"
+          }
+        ]
+      },
+      {
+        "verseIndex": 2,
+        "explanationUrdu": "شاعر آپ کے مزار کی زیارت کو دل کے لیے حیات بخش قرار دیتا ہے اور آپ کے روحانی مقام کو انبیاء کے مرتبے کے قریب بتاتا ہے۔",
+        "englishTranslation": "The pilgrimage to your grave is the life of the heart; your status is higher than the Messiah and Khizr.",
+        "difficultWords": [
+          {
+            "term": "لحد",
+            "meaningUrdu": "قبر"
+          },
+          {
+            "term": "زیارت",
+            "meaningUrdu": "دیکھنا، ملاقات"
+          }
+        ]
+      },
+      {
+        "verseIndex": 3,
+        "explanationUrdu": "شاعر کہتا ہے کہ آپ کی محبت میں ایک خاص محبوبیت کا رنگ پوشیدہ ہے اور آپ کا احترام بہت بلند ہے۔",
+        "englishTranslation": "The color of belovedness is hidden in your love; your dignity is great, and your respect is immense.",
+        "difficultWords": [
+          {
+            "term": "نہاں",
+            "meaningUrdu": "چھپا ہوا"
+          },
+          {
+            "term": "احترام",
+            "meaningUrdu": "عزت"
+          }
+        ]
+      },
+      {
+        "verseIndex": 4,
+        "explanationUrdu": "یہ شعر فارسی زبان میں ہے، جس میں شاعر اپنے آپ کو آپ کی نسبت سے منسوب کر رہا ہے، چاہے وہ سیاہ دل ہو یا کشادہ جبین۔",
+        "englishTranslation": "If I am black-hearted, I am a stain of your tulip field; if I am open-browed, I am a flower of your spring.",
+        "difficultWords": [
+          {
+            "term": "سیاہ دلم",
+            "meaningUrdu": "میرا دل کالا ہے"
+          },
+          {
+            "term": "کُشادہ جبینم",
+            "meaningUrdu": "میری پیشانی کشادہ ہے"
+          }
+        ]
+      },
+      {
+        "verseIndex": 5,
+        "explanationUrdu": "شاعر کہتا ہے کہ میں پھول کی خوشبو کی طرح وطن سے نکلا ہوں اور صبر کا امتحان دینے کے لیے تیار ہوں۔",
+        "englishTranslation": "Leaving the garden, I have emerged like the fragrance of a flower; the test of patience has been ordained for me.",
+        "difficultWords": [
+          {
+            "term": "نکہتِ گُل",
+            "meaningUrdu": "پھول کی خوشبو"
+          },
+          {
+            "term": "امتحاں",
+            "meaningUrdu": "آزمائش"
+          }
+        ]
+      },
+      {
+        "verseIndex": 6,
+        "explanationUrdu": "شاعر علم کی طلب میں اپنے وطن سے دور نکل آیا ہے اور یہ سفر اس کے لیے ایک کشش رکھتا ہے۔",
+        "englishTranslation": "Carrying me away from the gallery of my homeland, the pleasure of the wine of knowledge pulls me along.",
+        "difficultWords": [
+          {
+            "term": "نگار خانے",
+            "meaningUrdu": "تصویر خانہ، خوبصورت جگہ"
+          },
+          {
+            "term": "کشاں کشاں",
+            "meaningUrdu": "کھنچتا ہوا"
+          }
+        ]
+      },
+      {
+        "verseIndex": 7,
+        "explanationUrdu": "شاعر خود کو صحرا کے درخت سے تشبیہ دیتا ہے جو صرف خدا کے فضل کا منتظر ہے اور کسی باغبان کا محتاج نہیں۔",
+        "englishTranslation": "My gaze is on the cloud of grace, I am a tree of the desert; God has made me independent of any gardener.",
+        "difficultWords": [
+          {
+            "term": "ابرِ کرم",
+            "meaningUrdu": "فضل کا بادل"
+          },
+          {
+            "term": "باغباں",
+            "meaningUrdu": "مالی"
+          }
+        ]
+      },
+      {
+        "verseIndex": 8,
+        "explanationUrdu": "شاعر اپنی خواہش کا اظہار کر رہا ہے کہ وہ سورج کی طرح بلند ہو اور اسے ترقی کی سیڑھی ملے۔",
+        "englishTranslation": "I am like the sun in the sky of the world; may your prayer grant me that ladder.",
+        "difficultWords": [
+          {
+            "term": "فلک نشیں",
+            "meaningUrdu": "آسمان پر بیٹھنے والا"
+          },
+          {
+            "term": "نردباں",
+            "meaningUrdu": "سیڑھی"
+          }
+        ]
+      },
+      {
+        "verseIndex": 9,
+        "explanationUrdu": "شاعر دعا گو ہے کہ وہ اپنے ہم سفروں سے اتنا آگے نکل جائے کہ لوگ اسے ہی منزل سمجھنے لگیں۔",
+        "englishTranslation": "May my position be so far ahead of my companions that the caravan considers me the destination.",
+        "difficultWords": [
+          {
+            "term": "ہم سفروں",
+            "meaningUrdu": "ساتھ چلنے والے"
+          },
+          {
+            "term": "منزلِ مقصود",
+            "meaningUrdu": "مطلوبہ منزل"
+          }
+        ]
+      },
+      {
+        "verseIndex": 10,
+        "explanationUrdu": "شاعر دعا کرتا ہے کہ اس کی تحریر سے کسی کو تکلیف نہ پہنچے اور وہ کسی سے شکایت نہ کرے۔",
+        "englishTranslation": "May no one's heart be hurt by my pen's tongue; may I have no complaint against anyone under the sky.",
+        "difficultWords": [
+          {
+            "term": "زبانِ قلم",
+            "meaningUrdu": "قلم کی زبان"
+          },
+          {
+            "term": "شکوہ",
+            "meaningUrdu": "شکایت"
+          }
+        ]
+      },
+      {
+        "verseIndex": 11,
+        "explanationUrdu": "شاعر ایسی فریاد یا کلام کی خواہش کرتا ہے جو دلوں کو متاثر کر سکے۔",
+        "englishTranslation": "May I receive such a lament from your presence that, like a comb, it tears through hearts.",
+        "difficultWords": [
+          {
+            "term": "شانہ",
+            "meaningUrdu": "کنگھی"
+          },
+          {
+            "term": "فغاں",
+            "meaningUrdu": "فریاد"
+          }
+        ]
+      },
+      {
+        "verseIndex": 12,
+        "explanationUrdu": "شاعر اپنے پرانے گھر یا مقام کی طرف واپسی کی خواہش کا اظہار کر رہا ہے۔",
+        "englishTranslation": "May I see that nest again in the garden, which I had built by gathering thorns and straws.",
+        "difficultWords": [
+          {
+            "term": "خار و خس",
+            "meaningUrdu": "کانٹے اور تنکے"
+          },
+          {
+            "term": "آشیاں",
+            "meaningUrdu": "گھونسلا"
+          }
+        ]
+      },
+      {
+        "verseIndex": 13,
+        "explanationUrdu": "شاعر اپنے والدین کے قدموں میں دوبارہ حاضری کی تمنا کر رہا ہے۔",
+        "englishTranslation": "May I again place my forehead on the feet of my mother and father, who made me the confidant of love.",
+        "difficultWords": [
+          {
+            "term": "جبیں",
+            "meaningUrdu": "پیشانی"
+          },
+          {
+            "term": "رازداں",
+            "meaningUrdu": "راز جاننے والا"
+          }
+        ]
+      },
+      {
+        "verseIndex": 14,
+        "explanationUrdu": "شاعر کسی بزرگ یا خاندانِ مرتضوی کے کسی فرد کی بارگاہ کی عظمت بیان کر رہا ہے۔",
+        "englishTranslation": "That candle of the court of the Murtazavi family, whose threshold will remain for me like a sanctuary.",
+        "difficultWords": [
+          {
+            "term": "بارگہِ",
+            "meaningUrdu": "درگاہ"
+          },
+          {
+            "term": "آستاں",
+            "meaningUrdu": "دروازہ، دہلیز"
+          }
+        ]
+      },
+      {
+        "verseIndex": 15,
+        "explanationUrdu": "شاعر کسی شخصیت کا ذکر کر رہا ہے جس کی مروت نے اسے نکتہ رس بنایا۔",
+        "englishTranslation": "Whose breath caused the bud of my desire to bloom, whose kindness made me a connoisseur of subtleties.",
+        "difficultWords": [
+          {
+            "term": "نفَس",
+            "meaningUrdu": "سانس"
+          },
+          {
+            "term": "نکتہ داں",
+            "meaningUrdu": "باریک بین"
+          }
+        ]
+      },
+      {
+        "verseIndex": 16,
+        "explanationUrdu": "شاعر خدا سے دعا کرتا ہے کہ اسے دوبارہ اس بزرگ کی زیارت نصیب ہو۔",
+        "englishTranslation": "Pray that the Lord of the heavens and the earth makes me happy again with his visit.",
+        "difficultWords": [
+          {
+            "term": "خداوند",
+            "meaningUrdu": "مالک"
+          },
+          {
+            "term": "شادماں",
+            "meaningUrdu": "خوش"
+          }
+        ]
+      },
+      {
+        "verseIndex": 17,
+        "explanationUrdu": "شاعر کسی عزیز شخصیت کو یوسفِ ثانی کہہ کر مخاطب کر رہا ہے جس کی دوستی اس کے لیے سکونِ جان ہے۔",
+        "englishTranslation": "That second Joseph of mine, that candle of the assembly of love, whose brotherhood has become the peace of my soul.",
+        "difficultWords": [
+          {
+            "term": "اخوّت",
+            "meaningUrdu": "بھائی چارہ"
+          },
+          {
+            "term": "قرارِ جاں",
+            "meaningUrdu": "جان کا سکون"
+          }
+        ]
+      },
+      {
+        "verseIndex": 18,
+        "explanationUrdu": "شاعر اس شخصیت کے احسانات کا ذکر کر رہا ہے جس نے اسے تربیت دی اور جوان کیا۔",
+        "englishTranslation": "Whose love burned the record of 'I and you', nurtured me in the air of joy, and made me a youth.",
+        "difficultWords": [
+          {
+            "term": "دفترِ من و تو",
+            "meaningUrdu": "میں اور تم کا حساب"
+          },
+          {
+            "term": "جواں",
+            "meaningUrdu": "جوان"
+          }
+        ]
+      },
+      {
+        "verseIndex": 19,
+        "explanationUrdu": "شاعر اس عزیز شخصیت کے لیے دعا گو ہے کہ وہ دنیا میں پھول کی طرح ہنستا مسکراتا رہے۔",
+        "englishTranslation": "May he remain smiling like a flower in the garden of the world, for that life of my soul is dearer to me than life.",
+        "difficultWords": [
+          {
+            "term": "ریاضِ دہر",
+            "meaningUrdu": "دنیا کا باغ"
+          },
+          {
+            "term": "خنداں",
+            "meaningUrdu": "ہنستا ہوا"
+          }
+        ]
+      },
+      {
+        "verseIndex": 20,
+        "explanationUrdu": "شاعر اپنی آخری دعا میں کہتا ہے کہ اس مسافر کی التجا قبول ہو اور اس کے دل کی کلی کھل جائے۔",
+        "englishTranslation": "May the bud of the heart bloom and become a flower! May this plea of the traveler be accepted!",
+        "difficultWords": [
+          {
+            "term": "شگفتہ",
+            "meaningUrdu": "کھلا ہوا"
+          },
+          {
+            "term": "التجائے",
+            "meaningUrdu": "درخواست"
+          }
+        ]
+      }
+    ],
+    "reflectionQuestion": "How does the poet use the metaphor of a 'traveler' to express his spiritual and intellectual aspirations?",
+    "takeaway": "The poem reflects a deep sense of longing, spiritual devotion, and the pursuit of knowledge, framed within the traditional structure of a prayer or plea.",
+    "themes": [
+      "Spiritual devotion",
+      "Longing for guidance",
+      "The pursuit of knowledge",
+      "Gratitude towards mentors",
+      "Humility"
+    ],
+    "historicalContext": {
+      "period": "1905ء تک",
+      "place": "دہلی",
+      "summaryUrdu": "یہ نظم بانگِ درا کے پہلے حصے میں شامل ہے، جو ۱۹۰۵ء سے پہلے کی تخلیقات پر مشتمل ہے۔ اس کا عنوان دہلی میں حضرت محبوب الٰہی کی درگاہ سے منسوب ہے۔",
+      "summaryEnglish": "This poem is included in the first part of Bang-e-Dara, which contains works written up to 1905. The title indicates it is addressed to the shrine of Hazrat Mahboob-e-Ilahi in Delhi.",
+      "confidence": "verified",
+      "sourceNote": "The source metadata explicitly links the poem to the collection 'Bang-e-Dara Part 1' and the location 'Delhi' in the subtitle."
+    },
+    "editorialWarnings": [
+      "The interpretation of 'Yusuf-e-Sani' and other specific figures mentioned in the poem is symbolic and requires further biographical research to identify the exact individuals Iqbal may have been addressing.",
+      "The poem contains a mix of Urdu and Persian verses; the translation provided is a literal rendering of the poetic intent."
+    ]
+  }
+}

@@ -3,9 +3,13 @@ import { fileURLToPath } from "node:url";
 import path from "node:path";
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
-const fullImportPath = path.join(root, "content", "imports", "bal-e-jibril-academy-full.json");
-
 const args = process.argv.slice(2);
+const book = readArg("--book") || "bal-e-jibril";
+if (!/^[a-z][a-z-]*$/.test(book)) {
+  throw new Error("Pass --book as a book id, for example bang-e-dra.");
+}
+const fullImportPath = path.join(root, "content", "imports", `${book}-academy-full.json`);
+
 const start = Number(readArg("--start"));
 const count = Number(readArg("--count"));
 const name = readArg("--name");
@@ -24,7 +28,8 @@ const outputPath = path.join(root, "content", "imports", `${name}.json`);
 const fullImport = JSON.parse(await readFile(fullImportPath, "utf8"));
 const promoted = fullImport.readings
   .slice(start - 1, start - 1 + count)
-  .map(reading => ({
+  // Edition differences stay in the full import, so misspelt variants never reach the draft prompt.
+  .map(({ sourceDifferences, ...reading }) => ({
     ...reading,
     sourceChecked: true,
     importStatus: "reviewed_against_iqbal_academy_html",

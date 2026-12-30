@@ -1,0 +1,276 @@
+{
+  "schemaVersion": 1,
+  "id": "bang-e-dra-part3-06",
+  "status": "draft",
+  "generatedAt": "2026-12-30T05:29:42.148Z",
+  "generator": {
+    "provider": "google-gemini-ai-studio",
+    "model": "gemini-3.1-flash-lite"
+  },
+  "usage": {
+    "source": "generateContent.usageMetadata",
+    "inputTokens": 1013,
+    "cachedInputTokens": 0,
+    "outputTokens": 1785,
+    "thinkingTokens": 0,
+    "totalTokens": 2798
+  },
+  "cost": {
+    "currency": "USD",
+    "tier": "paid-standard",
+    "inputUsd": 0.00025325,
+    "uncachedInputUsd": 0.00025325,
+    "cachedInputUsd": 0,
+    "outputUsd": 0.0026774999999999998,
+    "totalUsd": 0.0029307499999999998,
+    "rates": {
+      "inputPerMillionTokens": 0.25,
+      "cachedInputPerMillionTokens": 0.025,
+      "outputPerMillionTokens": 1.5,
+      "outputIncludesThinking": true
+    },
+    "pricingCheckedOn": "2026-06-25",
+    "pricingSourceUrl": "https://ai.google.dev/gemini-api/docs/pricing"
+  },
+  "source": {
+    "id": "bang-e-dra-part3-06",
+    "title": "تضمین بر شعرِ انیسی شاملوؔ",
+    "sourceUrl": "https://www.allamaiqbal.com/poetry.php?bookbup=22&conType=ur&lang=4&lang_code=ur&orderno=99",
+    "legacySourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bang/text/part03/06.htm",
+    "sequence": 99,
+    "section": {
+      "key": "part3",
+      "kind": "poem",
+      "collection": "بانگِ درا · حصہ سوم (۱۹۰۸ء سے)"
+    },
+    "collection": "بانگِ درا · حصہ سوم (۱۹۰۸ء سے)",
+    "sourceChecked": true,
+    "importStatus": "reviewed_against_iqbal_academy_html",
+    "reviewNotes": [
+      "Promoted from full-book Academy import for batch generation.",
+      "Generated explanation, translation, context, and word meanings still require editorial review before public use."
+    ],
+    "lineCount": 18,
+    "comparedLineCount": 18,
+    "verses": [
+      {
+        "lines": [
+          "ہمیشہ صورتِ بادِ سحَر آوارہ رہتا ہوں",
+          "محبّت میں ہے منزل سے بھی خوشتر جادہ پیمائی"
+        ]
+      },
+      {
+        "lines": [
+          "دلِ بے تاب جا پہنچا دیارِ پیرِ سنجر میں",
+          "میسّر ہے جہاں درمانِ دردِ ناشکیبائی"
+        ]
+      },
+      {
+        "lines": [
+          "ابھی ناآشنائے لب تھا حرفِ آرزو میرا",
+          "زباں ہونے کو تھی منّت پذیرِ تابِ گویائی"
+        ]
+      },
+      {
+        "lines": [
+          "یہ مرقد سے صدا آئی، حرم کے رہنے والوں کو",
+          "شکایت تجھ سے ہے اے تارکِ آئینِ آبائی!"
+        ]
+      },
+      {
+        "lines": [
+          "ترا اے قیس کیونکر ہوگیا سوزِ درُوں ٹھنڈا",
+          "کہ لیلیٰ میں تو ہیں اب تک وہی اندازِ لیلائی"
+        ]
+      },
+      {
+        "lines": [
+          "نہ تخمِ ’لا الہ‘ تیری زمینِ شور سے پھُوٹا",
+          "زمانے بھر میں رُسوا ہے تری فطرت کی نازائی"
+        ]
+      },
+      {
+        "lines": [
+          "تجھے معلوم ہے غافل کہ تیری زندگی کیا ہے",
+          "کُنِشتی ساز، معمورِ نوا ہائے کلیسائی"
+        ]
+      },
+      {
+        "lines": [
+          "ہُوئی ہے تربیت آغوشِ بیت اللہ میں تیری",
+          "دلِ شوریدہ ہے لیکن صنم خانے کا سودائی"
+        ]
+      },
+      {
+        "lines": [
+          "“وفا آموختی از ما، بکارِ دیگراں کر دی",
+          "ربودی گوہرے از ما نثارِ دیگراں کر دی”"
+        ]
+      }
+    ],
+    "verification": {
+      "source": "Iqbal Academy Pakistan Unicode HTML",
+      "checkedOn": "2026-12-30",
+      "note": "Promoted from the full-book Academy import for batch generation."
+    }
+  },
+  "annotations": {
+    "verseAnnotations": [
+      {
+        "verseIndex": 0,
+        "explanationUrdu": "شاعر اپنی کیفیت کو صبح کی ہوا سے تشبیہ دے رہا ہے جو مسلسل سفر میں رہتی ہے۔ یہاں منزل پر پہنچنے سے زیادہ سفر جاری رکھنے کی لذت کا ذکر ہے۔",
+        "englishTranslation": "I remain a wanderer always like the morning breeze; in love, the journeying is more pleasant than the destination.",
+        "difficultWords": [
+          {
+            "term": "صورتِ",
+            "meaningUrdu": "طرح"
+          },
+          {
+            "term": "جادہ پیمائی",
+            "meaningUrdu": "سفر کرنا"
+          }
+        ]
+      },
+      {
+        "verseIndex": 1,
+        "explanationUrdu": "شاعر کہتا ہے کہ اس کا بے چین دل پیرِ سنجر (سنائی غزنوی) کے مقام پر پہنچ گیا ہے، جہاں اسے اپنی بے تابی کا علاج مل سکتا ہے۔",
+        "englishTranslation": "My restless heart has reached the abode of the Saint of Sanjar, where the remedy for the pain of impatience is available.",
+        "difficultWords": [
+          {
+            "term": "دیارِ",
+            "meaningUrdu": "علاقہ یا شہر"
+          },
+          {
+            "term": "ناشکیبائی",
+            "meaningUrdu": "بے صبری"
+          }
+        ]
+      },
+      {
+        "verseIndex": 2,
+        "explanationUrdu": "یہاں شاعر اپنی کیفیت بیان کر رہا ہے کہ ابھی اس کے لبوں پر خواہش کے الفاظ نہیں آئے تھے کہ اس کی زبان گویائی کی طاقت مانگنے لگی۔",
+        "englishTranslation": "My word of desire was still unfamiliar to my lips; my tongue was about to become indebted to the power of speech.",
+        "difficultWords": [
+          {
+            "term": "ناآشنائے",
+            "meaningUrdu": "ناواقف"
+          },
+          {
+            "term": "منّت پذیرِ",
+            "meaningUrdu": "احسان مند"
+          }
+        ]
+      },
+      {
+        "verseIndex": 3,
+        "explanationUrdu": "قبر سے ایک آواز آتی ہے جو حرم والوں کو مخاطب کر کے ان کے آبائی اصولوں کو چھوڑنے پر ملامت کرتی ہے۔",
+        "englishTranslation": "A voice came from the grave, to the dwellers of the Haram: 'I have a complaint against you, O abandoner of ancestral traditions!'",
+        "difficultWords": [
+          {
+            "term": "مرقد",
+            "meaningUrdu": "قبر"
+          },
+          {
+            "term": "تارکِ",
+            "meaningUrdu": "چھوڑنے والا"
+          }
+        ]
+      },
+      {
+        "verseIndex": 4,
+        "explanationUrdu": "شاعر قیس (مجنوں) کے حوالے سے پوچھتا ہے کہ تمہارا سوزِ دروں کیسے ختم ہو گیا جبکہ لیلیٰ کے انداز آج بھی وہی ہیں۔",
+        "englishTranslation": "O Qais, how did your inner fire grow cold, when in Laila there are still the same ways of Laila-hood?",
+        "difficultWords": [
+          {
+            "term": "سوزِ درُوں",
+            "meaningUrdu": "اندرونی جلن یا تڑپ"
+          },
+          {
+            "term": "اندازِ لیلائی",
+            "meaningUrdu": "لیلیٰ جیسے انداز"
+          }
+        ]
+      },
+      {
+        "verseIndex": 5,
+        "explanationUrdu": "یہاں ایمان کی کمزوری پر تنقید کی گئی ہے کہ تمہاری زمین سے توحید کا بیج نہیں اگ سکا اور تمہاری فطرت کی بانجھ پن دنیا میں مشہور ہے۔",
+        "englishTranslation": "The seed of 'There is no god but God' did not sprout from your barren soil; your nature's sterility is infamous in the whole world.",
+        "difficultWords": [
+          {
+            "term": "تخمِ",
+            "meaningUrdu": "بیج"
+          },
+          {
+            "term": "زمینِ شور",
+            "meaningUrdu": "بنجر زمین"
+          }
+        ]
+      },
+      {
+        "verseIndex": 6,
+        "explanationUrdu": "شاعر مخاطب کو اس کی حقیقت یاد دلا رہا ہے کہ وہ اپنی اصل چھوڑ کر کلیسا کے سازوں اور آوازوں میں مگن ہو گیا ہے۔",
+        "englishTranslation": "Do you know, O heedless one, what your life is? A maker of church-instruments, filled with the melodies of the church.",
+        "difficultWords": [
+          {
+            "term": "کُنِشتی",
+            "meaningUrdu": "گرجا گھر سے متعلق"
+          },
+          {
+            "term": "معمورِ",
+            "meaningUrdu": "بھرا ہوا"
+          }
+        ]
+      },
+      {
+        "verseIndex": 7,
+        "explanationUrdu": "انسان کی تربیت تو بیت اللہ (خانہ کعبہ) کے سائے میں ہوئی لیکن اس کا دل بت خانے کی طرف مائل ہے۔",
+        "englishTranslation": "Your upbringing has been in the lap of the House of God, yet your restless heart is a seeker of the idol-house.",
+        "difficultWords": [
+          {
+            "term": "تربیت",
+            "meaningUrdu": "پرورش"
+          },
+          {
+            "term": "شوریدہ",
+            "meaningUrdu": "بے چین"
+          }
+        ]
+      },
+      {
+        "verseIndex": 8,
+        "explanationUrdu": "یہ فارسی اشعار ہیں جن میں کہا گیا ہے کہ تم نے ہم سے وفا سیکھی لیکن اسے دوسروں کے کام میں لائے، اور ہم سے گوہر لے کر دوسروں پر نچھاور کر دیا۔",
+        "englishTranslation": "You learned loyalty from us, but used it for others; you stole a jewel from us, and sacrificed it for others.",
+        "difficultWords": [
+          {
+            "term": "وفا",
+            "meaningUrdu": "عہد نبھانا"
+          },
+          {
+            "term": "گوہرے",
+            "meaningUrdu": "موتی"
+          }
+        ]
+      }
+    ],
+    "reflectionQuestion": "How does the poet contrast the spiritual heritage of the 'Haram' with the current state of the individual?",
+    "takeaway": "The poem serves as a critique of spiritual stagnation and the abandonment of one's core values in favor of external influences.",
+    "themes": [
+      "Spiritual awakening",
+      "Cultural identity",
+      "Critique of modernity",
+      "Loyalty to tradition"
+    ],
+    "historicalContext": {
+      "period": "1908 onwards",
+      "place": "Unknown",
+      "summaryUrdu": "یہ نظم بانگِ درا کے تیسرے حصے میں شامل ہے جو ۱۹۰۸ء کے بعد کی تخلیقات پر مشتمل ہے۔",
+      "summaryEnglish": "This poem is included in the third part of Bang-e-Dara, which contains works written from 1908 onwards.",
+      "confidence": "likely",
+      "sourceNote": "Context derived from the collection title provided in the metadata."
+    },
+    "editorialWarnings": [
+      "The interpretation of 'Pire-Sanjar' as Sana'i Ghaznavi is a common scholarly assumption but not explicitly stated in the text.",
+      "The poem is a 'Tazmeen' (incorporation), meaning it relies on the context of the original Persian verses by Anisi Shamlu, which may alter the intended meaning if read in isolation."
+    ]
+  }
+}

@@ -1,0 +1,273 @@
+{
+  "schemaVersion": 1,
+  "id": "bang-e-dra-part1-26",
+  "status": "draft",
+  "generatedAt": "2026-12-30T05:02:17.180Z",
+  "generator": {
+    "provider": "google-gemini-ai-studio",
+    "model": "gemini-3.1-flash-lite"
+  },
+  "usage": {
+    "source": "generateContent.usageMetadata",
+    "inputTokens": 1042,
+    "cachedInputTokens": 0,
+    "outputTokens": 1781,
+    "thinkingTokens": 0,
+    "totalTokens": 2823
+  },
+  "cost": {
+    "currency": "USD",
+    "tier": "paid-standard",
+    "inputUsd": 0.0002605,
+    "uncachedInputUsd": 0.0002605,
+    "cachedInputUsd": 0,
+    "outputUsd": 0.0026715000000000003,
+    "totalUsd": 0.002932,
+    "rates": {
+      "inputPerMillionTokens": 0.25,
+      "cachedInputPerMillionTokens": 0.025,
+      "outputPerMillionTokens": 1.5,
+      "outputIncludesThinking": true
+    },
+    "pricingCheckedOn": "2026-06-25",
+    "pricingSourceUrl": "https://ai.google.dev/gemini-api/docs/pricing"
+  },
+  "source": {
+    "id": "bang-e-dra-part1-26",
+    "title": "پیامِ صبح",
+    "subtitle": "ماخوذ از لانگ فیلو",
+    "sourceUrl": "https://www.allamaiqbal.com/poetry.php?bookbup=22&conType=ur&lang=4&lang_code=ur&orderno=26",
+    "legacySourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bang/text/part01/26.htm",
+    "sequence": 26,
+    "section": {
+      "key": "part1",
+      "kind": "poem",
+      "collection": "بانگِ درا · حصہ اول (۱۹۰۵ء تک)"
+    },
+    "collection": "بانگِ درا · حصہ اول (۱۹۰۵ء تک)",
+    "sourceChecked": true,
+    "importStatus": "reviewed_against_iqbal_academy_html",
+    "reviewNotes": [
+      "Promoted from full-book Academy import for batch generation.",
+      "Generated explanation, translation, context, and word meanings still require editorial review before public use."
+    ],
+    "lineCount": 18,
+    "comparedLineCount": 18,
+    "verses": [
+      {
+        "lines": [
+          "اُجالا جب ہُوا رخصت جبینِ شب کی افشاں کا",
+          "نسیمِ زندگی پیغام لائی صبحِ خنداں کا"
+        ]
+      },
+      {
+        "lines": [
+          "جگایا بُلبلِ رنگیں نوا کو آشیانے میں",
+          "کنارے کھیت کے شانہ ہِلایا اُس نے دہقاں کا"
+        ]
+      },
+      {
+        "lines": [
+          "طلسمِ ظلمتِ شب سُورۂ والنُّور سے توڑا",
+          "اندھیرے میں اُڑایا تاجِ زر شمعِ شبستاں کا"
+        ]
+      },
+      {
+        "lines": [
+          "پڑھا خوابیدگانِ دَیر پر افسونِ بیداری",
+          "برہمن کو دیا پیغام خورشیدِ دُرَخشاں کا"
+        ]
+      },
+      {
+        "lines": [
+          "ہُوئی بامِ حرم پر آ کے یوں گویا مؤذّن سے",
+          "نہیں کھٹکا ترے دل میں نمودِ مہرِ تاباں کا؟"
+        ]
+      },
+      {
+        "lines": [
+          "پُکاری اس طرح دیوارِ گلشن پر کھڑے ہو کر",
+          "چٹک او غنچہ گُل! تُو مؤذّن ہے گُلستاں کا"
+        ]
+      },
+      {
+        "lines": [
+          "دیا یہ حکم صحرا میں چلو اے قافلے والو!",
+          "چمکنے کو ہے جُگنو بن کے ہر ذرّہ بیاباں کا"
+        ]
+      },
+      {
+        "lines": [
+          "سوئے گورِ غریباں جب گئی زندوں کی بستی سے",
+          "تو یوں بولی نظارا دیکھ کر شہرِ خموشاں کا"
+        ]
+      },
+      {
+        "lines": [
+          "ابھی آرام سے لیٹے رہو، مَیں پھر بھی آؤں گی",
+          "سُلادوں گی جہاں کو، خواب سے تم کو جگاؤں گی"
+        ]
+      }
+    ],
+    "verification": {
+      "source": "Iqbal Academy Pakistan Unicode HTML",
+      "checkedOn": "2026-12-30",
+      "note": "Promoted from the full-book Academy import for batch generation."
+    }
+  },
+  "annotations": {
+    "verseAnnotations": [
+      {
+        "verseIndex": 0,
+        "explanationUrdu": "اس شعر میں صبح کے طلوع ہونے کے منظر کو بیان کیا گیا ہے۔ جب رات کا اندھیرا ختم ہوتا ہے تو زندگی کی ہوا ایک نئی امید اور خوشی کا پیغام لے کر آتی ہے۔",
+        "englishTranslation": "When the light of the night's forehead-ornament departed, the breeze of life brought the message of the smiling morning.",
+        "difficultWords": [
+          {
+            "term": "جبینِ شب",
+            "meaningUrdu": "رات کی پیشانی"
+          },
+          {
+            "term": "افشاں",
+            "meaningUrdu": "چمکدار ذرات"
+          },
+          {
+            "term": "صبحِ خنداں",
+            "meaningUrdu": "مسکراتی ہوئی صبح"
+          }
+        ]
+      },
+      {
+        "verseIndex": 1,
+        "explanationUrdu": "صبح کی آمد پر پرندے جاگ اٹھے ہیں اور کسان کو بھی اس کے کام کے لیے بیدار کیا جا رہا ہے۔",
+        "englishTranslation": "It awakened the colorful singing nightingale in its nest, and at the edge of the field, it shook the shoulder of the farmer.",
+        "difficultWords": [
+          {
+            "term": "بُلبلِ رنگیں نوا",
+            "meaningUrdu": "خوش الحان بلبل"
+          },
+          {
+            "term": "دہقاں",
+            "meaningUrdu": "کسان"
+          }
+        ]
+      },
+      {
+        "verseIndex": 2,
+        "explanationUrdu": "یہاں روشنی کے ذریعے اندھیرے کے طلسم کو ختم کرنے کا ذکر ہے۔ شمع کی روشنی کا زوال صبح کے اجالے کی علامت ہے۔",
+        "englishTranslation": "It broke the spell of the night's darkness with the Surah An-Nur, and in the darkness, it blew away the golden crown of the night-lamp.",
+        "difficultWords": [
+          {
+            "term": "طلسمِ ظلمتِ شب",
+            "meaningUrdu": "رات کے اندھیرے کا جادو"
+          },
+          {
+            "term": "شمعِ شبستاں",
+            "meaningUrdu": "رات کی محفل کی شمع"
+          }
+        ]
+      },
+      {
+        "verseIndex": 3,
+        "explanationUrdu": "صبح کا پیغام ہر ایک کے لیے ہے، چاہے وہ دیر میں رہنے والا ہو یا برہمن، سب کو بیداری کی دعوت دی جا رہی ہے۔",
+        "englishTranslation": "It recited the spell of awakening upon the sleepers of the temple, and gave the Brahmin the message of the shining sun.",
+        "difficultWords": [
+          {
+            "term": "خوابیدگانِ دَیر",
+            "meaningUrdu": "مندر میں سوئے ہوئے لوگ"
+          },
+          {
+            "term": "افسونِ بیداری",
+            "meaningUrdu": "بیداری کا منتر"
+          }
+        ]
+      },
+      {
+        "verseIndex": 4,
+        "explanationUrdu": "یہاں مؤذن کو مخاطب کر کے سورج کے طلوع ہونے کی اہمیت اور اس کی آمد کی طرف توجہ دلائی گئی ہے۔",
+        "englishTranslation": "Coming upon the roof of the sanctuary, it spoke thus to the Muezzin: 'Is there no anxiety in your heart about the appearance of the shining sun?'",
+        "difficultWords": [
+          {
+            "term": "بامِ حرم",
+            "meaningUrdu": "حرم کی چھت"
+          },
+          {
+            "term": "نمودِ مہرِ تاباں",
+            "meaningUrdu": "چمکتے سورج کا ظاہر ہونا"
+          }
+        ]
+      },
+      {
+        "verseIndex": 5,
+        "explanationUrdu": "شاعر گلشن کے غنچوں کو مخاطب کر کے انہیں بیداری کا پیغام دے رہا ہے کہ وہ بھی اپنے کھلنے کے عمل سے باغ کو بیدار کریں۔",
+        "englishTranslation": "Standing on the wall of the garden, it called out in this way: 'Bloom, O flower bud! You are the Muezzin of the garden.'",
+        "difficultWords": [
+          {
+            "term": "غنچہ گُل",
+            "meaningUrdu": "پھول کی کلی"
+          },
+          {
+            "term": "گُلستاں",
+            "meaningUrdu": "باغ"
+          }
+        ]
+      },
+      {
+        "verseIndex": 6,
+        "explanationUrdu": "یہ سفر اور حرکت کا حکم ہے، جہاں ہر ذرہ ایک نئی روشنی اور چمک کے ساتھ آگے بڑھنے کے لیے تیار ہے۔",
+        "englishTranslation": "It gave this command: 'Walk in the desert, O travelers! Every particle of the wilderness is about to shine like a firefly.'",
+        "difficultWords": [
+          {
+            "term": "ذرّہ بیاباں",
+            "meaningUrdu": "صحرا کا ذرہ"
+          }
+        ]
+      },
+      {
+        "verseIndex": 7,
+        "explanationUrdu": "یہاں قبرستان کے منظر کو ایک خاموش شہر سے تشبیہ دی گئی ہے، جہاں زندگی کی بیداری کا پیغام پہنچ رہا ہے۔",
+        "englishTranslation": "When it went from the city of the living towards the graveyard of the poor, it spoke thus after seeing the sight of the city of the silent.",
+        "difficultWords": [
+          {
+            "term": "گورِ غریباں",
+            "meaningUrdu": "غریبوں کی قبریں"
+          },
+          {
+            "term": "شہرِ خموشاں",
+            "meaningUrdu": "قبرستان"
+          }
+        ]
+      },
+      {
+        "verseIndex": 8,
+        "explanationUrdu": "یہ آخری شعر زندگی اور موت کے چکر اور بیداری کے تسلسل کو ظاہر کرتا ہے۔",
+        "englishTranslation": "'Stay lying in peace for now, I will come again; I will put the world to sleep, and I will awaken you from sleep.'",
+        "difficultWords": [
+          {
+            "term": "خواب",
+            "meaningUrdu": "نیند"
+          }
+        ]
+      }
+    ],
+    "reflectionQuestion": "How does the poet use the metaphor of the morning to represent a broader social or spiritual awakening?",
+    "takeaway": "The poem uses the imagery of dawn to symbolize the necessity of constant vigilance, spiritual renewal, and the awakening of society from the slumber of ignorance.",
+    "themes": [
+      "Awakening",
+      "Nature",
+      "Spiritual Renewal",
+      "Hope"
+    ],
+    "historicalContext": {
+      "period": "1905ء تک",
+      "place": "Unknown",
+      "summaryUrdu": "یہ نظم بانگِ درا کے پہلے حصے میں شامل ہے جو ۱۹۰۵ء تک کی شاعری پر مشتمل ہے۔",
+      "summaryEnglish": "This poem is included in the first part of Bang-e-Dara, which contains poetry written up to 1905.",
+      "confidence": "likely",
+      "sourceNote": "Context derived from the collection title provided in the metadata."
+    },
+    "editorialWarnings": [
+      "The poem is noted as being 'derived from Longfellow' (ماخوذ از لانگ فیلو), which suggests it may be a translation or adaptation. This analysis treats the Urdu text as an independent literary work.",
+      "The interpretation of religious symbols like 'Surah An-Nur' and 'Muezzin' as metaphors for enlightenment is a common literary reading but remains subjective."
+    ]
+  }
+}

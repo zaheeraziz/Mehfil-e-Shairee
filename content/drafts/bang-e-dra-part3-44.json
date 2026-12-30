@@ -1,0 +1,262 @@
+{
+  "schemaVersion": 1,
+  "id": "bang-e-dra-part3-44",
+  "status": "draft",
+  "generatedAt": "2026-12-30T05:40:37.826Z",
+  "generator": {
+    "provider": "google-gemini-ai-studio",
+    "model": "gemini-3.1-flash-lite"
+  },
+  "usage": {
+    "source": "generateContent.usageMetadata",
+    "inputTokens": 925,
+    "cachedInputTokens": 0,
+    "outputTokens": 1628,
+    "thinkingTokens": 0,
+    "totalTokens": 2553
+  },
+  "cost": {
+    "currency": "USD",
+    "tier": "paid-standard",
+    "inputUsd": 0.00023125,
+    "uncachedInputUsd": 0.00023125,
+    "cachedInputUsd": 0,
+    "outputUsd": 0.002442,
+    "totalUsd": 0.0026732500000000003,
+    "rates": {
+      "inputPerMillionTokens": 0.25,
+      "cachedInputPerMillionTokens": 0.025,
+      "outputPerMillionTokens": 1.5,
+      "outputIncludesThinking": true
+    },
+    "pricingCheckedOn": "2026-06-25",
+    "pricingSourceUrl": "https://ai.google.dev/gemini-api/docs/pricing"
+  },
+  "source": {
+    "id": "bang-e-dra-part3-44",
+    "title": "اِرتقا",
+    "sourceUrl": "https://www.allamaiqbal.com/poetry.php?bookbup=22&conType=ur&lang=4&lang_code=ur&orderno=137",
+    "legacySourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bang/text/part03/44.htm",
+    "sequence": 137,
+    "section": {
+      "key": "part3",
+      "kind": "poem",
+      "collection": "بانگِ درا · حصہ سوم (۱۹۰۸ء سے)"
+    },
+    "collection": "بانگِ درا · حصہ سوم (۱۹۰۸ء سے)",
+    "sourceChecked": true,
+    "importStatus": "reviewed_against_iqbal_academy_html",
+    "reviewNotes": [
+      "Promoted from full-book Academy import for batch generation.",
+      "Generated explanation, translation, context, and word meanings still require editorial review before public use."
+    ],
+    "lineCount": 14,
+    "comparedLineCount": 14,
+    "verses": [
+      {
+        "lines": [
+          "ستیزہ کار رہا ہے ازل سے تا امروز",
+          "چراغِ مُصطفویؐ سے شرارِ بُولہبی"
+        ]
+      },
+      {
+        "lines": [
+          "حیات شُعلہ مزاج و غیور و شور انگیز",
+          "سرِشت اس کی ہے مشکل کشی، جفا طلبی"
+        ]
+      },
+      {
+        "lines": [
+          "سکُوتِ شام سے تا نغمۂ سحَرگاہی",
+          "ہزار مرحلہ ہائے فعانِ نیم شبی"
+        ]
+      },
+      {
+        "lines": [
+          "کشا کشِ زم و گرما، تپ و تراش و خراش",
+          "ز خاکِ تِیرہ درُوں تا بہ شیشۂ حلبی"
+        ]
+      },
+      {
+        "lines": [
+          "مقامِ بست و شکست و فشار و سوز و کشید",
+          "میانِ قطرۂ نیسان و آتشِ عِنبی"
+        ]
+      },
+      {
+        "lines": [
+          "اسی کشاکشِ پیہم سے زندہ ہیں اقوام",
+          "یہی ہے رازِ تب و تابِ مِلّتِ عربی"
+        ]
+      },
+      {
+        "lines": [
+          "“مغاں کہ دانۂ انگور آب می سازند",
+          "ستارہ می شکنند، آفتاب می سازند”"
+        ]
+      }
+    ],
+    "verification": {
+      "source": "Iqbal Academy Pakistan Unicode HTML",
+      "checkedOn": "2026-12-30",
+      "note": "Promoted from the full-book Academy import for batch generation."
+    }
+  },
+  "annotations": {
+    "verseAnnotations": [
+      {
+        "verseIndex": 0,
+        "explanationUrdu": "اس شعر میں اقبال حق اور باطل کی ازلی کشمکش کی طرف اشارہ کر رہے ہیں۔ مصطفوی چراغ سے مراد ہدایت کا نور ہے اور شرارِ بولہبی سے مراد کفر و ظلمت کی قوتیں ہیں۔",
+        "englishTranslation": "From the beginning until today, there has been a conflict between the light of the Prophet and the sparks of Abu Lahab.",
+        "difficultWords": [
+          {
+            "term": "ستیزہ کار",
+            "meaningUrdu": "لڑنے والا"
+          },
+          {
+            "term": "ازل",
+            "meaningUrdu": "ابتدا"
+          },
+          {
+            "term": "امروز",
+            "meaningUrdu": "آج"
+          },
+          {
+            "term": "شرار",
+            "meaningUrdu": "چنگاری"
+          }
+        ]
+      },
+      {
+        "verseIndex": 1,
+        "explanationUrdu": "زندگی کی فطرت کو اقبال نے شعلہ مزاج اور مشکلات پسند قرار دیا ہے۔ یہ زندگی سکون میں نہیں بلکہ جدوجہد میں پوشیدہ ہے۔",
+        "englishTranslation": "Life is flame-tempered, jealous, and tumultuous; its nature is to solve difficulties and seek hardship.",
+        "difficultWords": [
+          {
+            "term": "شعلہ مزاج",
+            "meaningUrdu": "آگ کی طرح تند"
+          },
+          {
+            "term": "غیور",
+            "meaningUrdu": "غیرت مند"
+          },
+          {
+            "term": "سرِشت",
+            "meaningUrdu": "فطرت"
+          },
+          {
+            "term": "جفا طلبی",
+            "meaningUrdu": "مشکلات کی خواہش"
+          }
+        ]
+      },
+      {
+        "verseIndex": 2,
+        "explanationUrdu": "یہاں وقت کے مختلف ادوار اور انسانی زندگی کے مختلف مراحل کا ذکر ہے جو مسلسل حرکت میں ہیں۔",
+        "englishTranslation": "From the silence of the evening to the song of the dawn, there are a thousand stages of midnight lamentation.",
+        "difficultWords": [
+          {
+            "term": "سکُوتِ شام",
+            "meaningUrdu": "شام کی خاموشی"
+          },
+          {
+            "term": "نغمۂ سحَرگاہی",
+            "meaningUrdu": "صبح کا گیت"
+          },
+          {
+            "term": "فعانِ نیم شبی",
+            "meaningUrdu": "آدھی رات کی فریاد"
+          }
+        ]
+      },
+      {
+        "verseIndex": 3,
+        "explanationUrdu": "اقبال کائنات میں موجود تضادات اور تبدیلیوں کے عمل کو بیان کر رہے ہیں جو مٹی سے لے کر شیشے تک جاری ہے۔",
+        "englishTranslation": "The struggle of cold and heat, fever, carving and scratching, from the dark-hearted earth to the Aleppo glass.",
+        "difficultWords": [
+          {
+            "term": "کشا کشِ",
+            "meaningUrdu": "کھینچا تانی"
+          },
+          {
+            "term": "تِیرہ درُوں",
+            "meaningUrdu": "اندھیرے دل والی"
+          },
+          {
+            "term": "شیشۂ حلبی",
+            "meaningUrdu": "حلب کا شیشہ"
+          }
+        ]
+      },
+      {
+        "verseIndex": 4,
+        "explanationUrdu": "یہ شعر زندگی کے اتار چڑھاؤ اور متضاد کیفیات کے امتزاج کو ظاہر کرتا ہے۔",
+        "englishTranslation": "The place of binding and breaking, pressure, burning and pulling, between the raindrop of Nisan and the fire of grapes.",
+        "difficultWords": [
+          {
+            "term": "بست و شکست",
+            "meaningUrdu": "جوڑنا اور توڑنا"
+          },
+          {
+            "term": "قطرۂ نیسان",
+            "meaningUrdu": "نیسان کی بارش کا قطرہ"
+          },
+          {
+            "term": "آتشِ عِنبی",
+            "meaningUrdu": "انگور کی آگ یعنی شراب"
+          }
+        ]
+      },
+      {
+        "verseIndex": 5,
+        "explanationUrdu": "اقبال کا نظریہ ہے کہ قومیں اسی مسلسل جدوجہد اور کشمکش سے زندہ رہتی ہیں اور یہی ان کی ترقی کا راز ہے۔",
+        "englishTranslation": "Nations are alive because of this constant struggle; this is the secret of the heat and radiance of the Arab nation.",
+        "difficultWords": [
+          {
+            "term": "کشاکشِ پیہم",
+            "meaningUrdu": "مسلسل کھینچا تانی"
+          },
+          {
+            "term": "تب و تاب",
+            "meaningUrdu": "گرمی اور چمک"
+          }
+        ]
+      },
+      {
+        "verseIndex": 6,
+        "explanationUrdu": "یہ فارسی اشعار اس بات کی علامت ہیں کہ تخلیقی عمل میں پرانی چیزوں کو توڑ کر نئی چیزیں بنانا ضروری ہے۔",
+        "englishTranslation": "The magi who make water from grape seeds, they break stars and create suns.",
+        "difficultWords": [
+          {
+            "term": "مغاں",
+            "meaningUrdu": "آتش پرست"
+          },
+          {
+            "term": "دانۂ انگور",
+            "meaningUrdu": "انگور کا دانہ"
+          }
+        ]
+      }
+    ],
+    "reflectionQuestion": "How does the poet's view of 'struggle' as a source of life challenge the common desire for peace and stability?",
+    "takeaway": "The poem posits that life is defined by constant conflict and transformation, suggesting that stagnation is equivalent to death for both individuals and nations.",
+    "themes": [
+      "Struggle",
+      "Life and Death",
+      "Transformation",
+      "Historical Conflict"
+    ],
+    "historicalContext": {
+      "period": "1908 onwards",
+      "place": "Unknown",
+      "summaryUrdu": "یہ نظم بانگِ درا کے تیسرے حصے میں شامل ہے جو ۱۹۰۸ء کے بعد کے کلام پر مشتمل ہے۔",
+      "summaryEnglish": "This poem is included in the third part of Bang-e-Dara, which contains works from 1908 onwards.",
+      "confidence": "likely",
+      "sourceNote": "Context derived from the collection title provided in the source metadata."
+    },
+    "editorialWarnings": [
+      "The interpretation of 'Mughan' and the Persian couplet as a metaphor for spiritual or creative transformation is a common literary reading but remains an interpretation.",
+      "The historical context is based on the collection's publication timeline and does not specify the exact date of composition for this specific poem."
+    ]
+  }
+}

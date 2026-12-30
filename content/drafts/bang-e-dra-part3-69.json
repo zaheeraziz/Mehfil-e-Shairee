@@ -1,0 +1,2192 @@
+{
+  "schemaVersion": 1,
+  "id": "bang-e-dra-part3-69",
+  "status": "draft",
+  "generatedAt": "2026-12-30T06:01:40.492Z",
+  "generator": {
+    "provider": "google-gemini-ai-studio",
+    "model": "gemini-3.1-flash-lite"
+  },
+  "usage": {
+    "source": "summed generateContent.usageMetadata",
+    "inputTokens": 10993,
+    "cachedInputTokens": 0,
+    "outputTokens": 15633,
+    "thinkingTokens": 0,
+    "totalTokens": 26626
+  },
+  "cost": {
+    "currency": "USD",
+    "tier": "paid-standard",
+    "inputUsd": 0.00274825,
+    "uncachedInputUsd": 0.00274825,
+    "cachedInputUsd": 0,
+    "outputUsd": 0.0234495,
+    "totalUsd": 0.026197750000000002,
+    "rates": {
+      "inputPerMillionTokens": 0.25,
+      "cachedInputPerMillionTokens": 0.025,
+      "outputPerMillionTokens": 1.5,
+      "outputIncludesThinking": true
+    },
+    "pricingCheckedOn": "2026-06-25",
+    "pricingSourceUrl": "https://ai.google.dev/gemini-api/docs/pricing"
+  },
+  "source": {
+    "id": "bang-e-dra-part3-69",
+    "title": "خِضرِ راہ",
+    "sourceUrl": "https://www.allamaiqbal.com/poetry.php?bookbup=22&conType=ur&lang=4&lang_code=ur&orderno=162",
+    "legacySourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bang/text/part03/69.htm",
+    "sequence": 162,
+    "section": {
+      "key": "part3",
+      "kind": "poem",
+      "collection": "بانگِ درا · حصہ سوم (۱۹۰۸ء سے)"
+    },
+    "collection": "بانگِ درا · حصہ سوم (۱۹۰۸ء سے)",
+    "sourceChecked": true,
+    "importStatus": "reviewed_against_iqbal_academy_html",
+    "reviewNotes": [
+      "Promoted from full-book Academy import for batch generation.",
+      "Generated explanation, translation, context, and word meanings still require editorial review before public use."
+    ],
+    "lineCount": 170,
+    "comparedLineCount": 170,
+    "verses": [
+      {
+        "lines": [
+          "ساحلِ دریا پہ مَیں اک رات تھا محوِ نظر",
+          "گوشۂ دل میں چھُپائے اک جہانِ اضطراب"
+        ],
+        "stanza": 1,
+        "heading": "شاعر",
+        "speaker": "شاعر"
+      },
+      {
+        "lines": [
+          "شب سکُوت افزا، ہَوا آسودہ، دریا نرم سَیر",
+          "تھی نظر حیراں کہ یہ دریا ہے یا تصویرِ آب"
+        ],
+        "stanza": 1
+      },
+      {
+        "lines": [
+          "جیسے گہوارے میں سو جاتا ہے طفلِ شِیرخوار",
+          "موجِ مُضطر تھی کہیں گہرائیوں میں مستِ خواب"
+        ],
+        "stanza": 1
+      },
+      {
+        "lines": [
+          "رات کے افسوں سے طائر آشیانوں میں اسیر",
+          "انجمِ کم‌ضَو گرفتارِ طلسمِ ماہتاب"
+        ],
+        "stanza": 1
+      },
+      {
+        "lines": [
+          "دیکھتا کیا ہوں کہ وہ پیکِ جہاں‌پیما خضَر",
+          "جس کی پِیری میں ہے مانندِ سحَر رنگِ شباب"
+        ],
+        "stanza": 1
+      },
+      {
+        "lines": [
+          "کہہ رہا ہے مجھ سے، اے جویائے اسرارِ ازل!",
+          "چشمِ دل وا ہو تو ہے تقدیرِ عالم بے حجاب"
+        ],
+        "stanza": 1
+      },
+      {
+        "lines": [
+          "دل میں یہ سُن کر بَپا ہنگامۂ محشر ہُوا",
+          "مَیں شہیدِ جُستجو تھا، یوں سخن گستر ہُوا"
+        ],
+        "stanza": 1
+      },
+      {
+        "lines": [
+          "اے تری چشمِ جہاں‌بیں پر وہ طوفاں آشکار",
+          "جن کے ہنگامے ابھی دریا میں سوتے ہیں خموش"
+        ],
+        "stanza": 2
+      },
+      {
+        "lines": [
+          "’کشتیِ مسکین‘ و ’جانِ پاک‘ و ’دیوارِ یتیم‘",
+          "علمِ مُوسیٰؑ بھی ہے تیرے سامنے حیرت فروش"
+        ],
+        "stanza": 2
+      },
+      {
+        "lines": [
+          "چھوڑ کر آبادیاں رہتا ہے تُو صحرا نَورد",
+          "زندگی تیری ہے بے روز و شب و فردا و دوش"
+        ],
+        "stanza": 2
+      },
+      {
+        "lines": [
+          "زندگی کا راز کیا ہے، سلطنت کیا چیز ہے",
+          "اور یہ سرمایہ و محنت میں ہے کیسا خروش"
+        ],
+        "stanza": 2
+      },
+      {
+        "lines": [
+          "ہو رہا ہے ایشیا کا خرقۂ دیرینہ چاک",
+          "نوجواں اقوامِ نَو دولت کے ہیں پَیرایہ پوش"
+        ],
+        "stanza": 2
+      },
+      {
+        "lines": [
+          "گرچہ اسکندر رہا محرومِ آبِ زندگی",
+          "فطرتِ اسکندری اب تک ہے گرمِ ناؤنوش"
+        ],
+        "stanza": 2
+      },
+      {
+        "lines": [
+          "بیچتا ہے ہاشمی ناموسِ دینِ مصطفیؐ",
+          "خاک و خُوں میں مِل رہا ہے ترکمانِ سخت کوش"
+        ],
+        "stanza": 2
+      },
+      {
+        "lines": [
+          "آگ ہے، اولادِ ابراہیمؑ ہے، نمرُود ہے",
+          "کیا کسی کو پھر کسی کا امتحاں مقصُود ہے!"
+        ],
+        "stanza": 2
+      },
+      {
+        "lines": [
+          "کیوں تعجّب ہے مری صحرا نَوردی پر تجھے",
+          "یہ تگا پوئے دمادم زندگی کی ہے دلیل"
+        ],
+        "stanza": 3,
+        "heading": "جوابِ خِضر · صحرا نَوردی",
+        "speaker": "جوابِ خِضر · صحرا نَوردی"
+      },
+      {
+        "lines": [
+          "اے رہینِ خانہ تُو نے وہ سماں دیکھا نہیں",
+          "گُونجتی ہے جب فضائے دشت میں بانگِ رحیل"
+        ],
+        "stanza": 3
+      },
+      {
+        "lines": [
+          "ریت کے ٹیلے پہ وہ آہُو کا بے پروا خرام",
+          "وہ حضَر بے برگ و ساماں، وہ سفر بے سنگ و مِیل"
+        ],
+        "stanza": 3
+      },
+      {
+        "lines": [
+          "وہ نمودِ اخترِ سیماب پا ہنگامِ صُبح",
+          "یا نمایاں بامِ گردُوں سے جبینِ جبرئیلؑ"
+        ],
+        "stanza": 3
+      },
+      {
+        "lines": [
+          "وہ سکُوتِ شامِ صحرا میں غروبِ آفتاب",
+          "جس سے روشن تر ہُوئی چشمِ جہاں بینِ خلیلؑ"
+        ],
+        "stanza": 3
+      },
+      {
+        "lines": [
+          "اور وہ پانی کے چشمے پر مقامِ کارواں",
+          "اہلِ ایماں جس طرح جنّت میں گِردِ سلسبیل"
+        ],
+        "stanza": 3
+      },
+      {
+        "lines": [
+          "تازہ ویرانے کی سودائے محبّت کو تلاش",
+          "اور آبادی میں تُو زنجیریِ کِشت و نخیل"
+        ],
+        "stanza": 3
+      },
+      {
+        "lines": [
+          "پُختہ تر ہے گردشِ پیہم سے جامِ زندگی",
+          "ہے یہی اے بےخبر رازِ دوامِ زندگی"
+        ],
+        "stanza": 3
+      },
+      {
+        "lines": [
+          "برتر از اندیشۂ سُود و زیاں ہے زندگی",
+          "ہے کبھی جاں اور کبھی تسلیمِ جاں ہے زندگی"
+        ],
+        "stanza": 4,
+        "heading": "زندگی",
+        "speaker": "زندگی"
+      },
+      {
+        "lines": [
+          "تُو اسے پیمانۂ امروز و فردا سے نہ ناپ",
+          "جاوداں، پیہم‌دواں، ہر دم جواں ہے زندگی"
+        ],
+        "stanza": 4
+      },
+      {
+        "lines": [
+          "اپنی دُنیا آپ پیدا کر اگر زِندوں میں ہے",
+          "سرِّ آدم ہے، ضمیر کُن فکاں ہے زندگی"
+        ],
+        "stanza": 4
+      },
+      {
+        "lines": [
+          "زندگانی کی حقیقت کوہکن کے دل سے پُوچھ",
+          "جُوئے شِیر و تیشہ و سنگِ گراں ہے زندگی"
+        ],
+        "stanza": 4
+      },
+      {
+        "lines": [
+          "بندگی میں گھَٹ کے رہ جاتی ہے اک جُوئے کم آب",
+          "اور آزادی میں بحرِ بے کراں ہے زندگی"
+        ],
+        "stanza": 4
+      },
+      {
+        "lines": [
+          "آشکارا ہے یہ اپنی قُوّتِ تسخیر سے",
+          "گرچہ اک مٹّی کے پیکر میں نہاں ہے زندگی"
+        ],
+        "stanza": 4
+      },
+      {
+        "lines": [
+          "قلزمِ ہستی سے تُو اُبھرا ہے مانندِ حباب",
+          "اس زیاں خانے میں تیرا امتحاں ہے زندگی"
+        ],
+        "stanza": 4
+      },
+      {
+        "lines": [
+          "خام ہے جب تک تو ہے مٹّی کا اک انبار تُو",
+          "پُختہ ہو جائے تو ہے شمشیرِ بے زنہار تُو"
+        ],
+        "stanza": 4
+      },
+      {
+        "lines": [
+          "ہو صداقت کے لیے جس دل میں مرنے کی تڑپ",
+          "پہلے اپنے پیکرِ خاکی میں جاں پیدا کرے"
+        ],
+        "stanza": 5
+      },
+      {
+        "lines": [
+          "پھُونک ڈالے یہ زمین و آسمانِ مستعار",
+          "اور خاکستر سے آپ اپنا جہاں پیدا کرے"
+        ],
+        "stanza": 5
+      },
+      {
+        "lines": [
+          "زندگی کی قُوّتِ پنہاں کو کر دے آشکار",
+          "تا یہ چنگاری فروغِ جاوداں پیدا کرے"
+        ],
+        "stanza": 5
+      },
+      {
+        "lines": [
+          "خاکِ مشرق پر چمک جائے مثالِ آفتاب",
+          "تا بدخشاں پھر وہی لعلِ گراں پیدا کرے"
+        ],
+        "stanza": 5
+      },
+      {
+        "lines": [
+          "سُوئے گردُوں نالۂ شب گیر کا بھیجے سفیر",
+          "رات کے تاروں میں اپنے رازداں پیدا کرے"
+        ],
+        "stanza": 5
+      },
+      {
+        "lines": [
+          "یہ گھڑی محشر کی ہے، تُو عرصۂ محشر میں ہے",
+          "پیش کر غافل، عمل کوئی اگر دفتر میں ہے!"
+        ],
+        "stanza": 5
+      },
+      {
+        "lines": [
+          "آ بتاؤں تُجھ کو رمز آیۂ اِنَّ الْمُلُوْک",
+          "سلطنت اقوامِ غالب کی ہے اک جادُوگری"
+        ],
+        "stanza": 6,
+        "heading": "سلطنت",
+        "speaker": "سلطنت"
+      },
+      {
+        "lines": [
+          "خواب سے بیدار ہوتا ہے ذرا محکوم اگر",
+          "پھر سُلا دیتی ہے اُس کو حُکمراں کی ساحری"
+        ],
+        "stanza": 6
+      },
+      {
+        "lines": [
+          "جادوئے محمود کی تاثیر سے چشمِ ایاز",
+          "دیکھتی ہے حلقۂ گردن میں سازِ دلبری"
+        ],
+        "stanza": 6
+      },
+      {
+        "lines": [
+          "خُونِ اسرائیل آجاتا ہے آخر جوش میں",
+          "توڑ دیتا ہے کوئی مُوسیٰ طلسمِ سامری"
+        ],
+        "stanza": 6
+      },
+      {
+        "lines": [
+          "سروَری زیبا فقط اُس ذاتِ بے ہمتا کو ہے",
+          "حُکمراں ہے اک وہی، باقی بُتانِ آزری"
+        ],
+        "stanza": 6
+      },
+      {
+        "lines": [
+          "از غلامی فطرتِ آزاد را رُسوا مکُن",
+          "تا تراشی خواجۂ از برہَمن کافر تری"
+        ],
+        "stanza": 6
+      },
+      {
+        "lines": [
+          "ہے وہی سازِ کُہن مغرب کا جمہوری نظام",
+          "جس کے پردوں میں نہیں غیر از نوائے قیصری"
+        ],
+        "stanza": 6
+      },
+      {
+        "lines": [
+          "دیو استبداد جمہوری قبا میں پاے کوب",
+          "تُو سمجھتا ہے یہ آزادی کی ہے نیلم پری"
+        ],
+        "stanza": 6
+      },
+      {
+        "lines": [
+          "مجلسِ آئین و اصلاح و رعایات و حقوق",
+          "طِبِّ مغرب میں مزے میٹھے، اثر خواب آوری"
+        ],
+        "stanza": 6
+      },
+      {
+        "lines": [
+          "گرمیِ گفتارِ اعضائے مجالس، الاماں!",
+          "یہ بھی اک سرمایہ‌داروں کی ہے جنگِ زرگری"
+        ],
+        "stanza": 6
+      },
+      {
+        "lines": [
+          "اس سرابِ رنگ و بو کو گُلِستاں سمجھا ہے تُو",
+          "آہ اے ناداں! قفَس کو آشیاں سمجھا ہے تُو"
+        ],
+        "stanza": 6
+      },
+      {
+        "lines": [
+          "بندۂ مزدور کو جا کر مرا پیغام دے",
+          "خِضر کا پیغام کیا، ہے یہ پیامِ کائنات"
+        ],
+        "stanza": 7,
+        "heading": "سرمایہ و محنت",
+        "speaker": "سرمایہ و محنت"
+      },
+      {
+        "lines": [
+          "اے کہ تجھ کو کھا گیا سرمایہ‌دارِ حیلہ گر",
+          "شاخِ آہُو پر رہی صدیوں تلک تیری برات"
+        ],
+        "stanza": 7
+      },
+      {
+        "lines": [
+          "دستِ دولت آفریں کو مزد یوں مِلتی رہی",
+          "اہلِ ثروت جیسے دیتے ہیں غریبوں کو زکات"
+        ],
+        "stanza": 7
+      },
+      {
+        "lines": [
+          "ساحرِ المُوط نے تجھ کو دیا برگِ حشیش",
+          "اور تُو اے بے خبر سمجھا اسے شاخِ نبات"
+        ],
+        "stanza": 7
+      },
+      {
+        "lines": [
+          "نسل، قومیّت، کلیسا، سلطنت، تہذیب، رنگ",
+          "خواجگی نے خوب چُن چُن کے بنائے مُسکِرات"
+        ],
+        "stanza": 7
+      },
+      {
+        "lines": [
+          "کَٹ مَرا ناداں خیالی دیوتاؤں کے لیے",
+          "سُکرکی لذّت میں تُو لُٹوا گیا نقدِ حیات"
+        ],
+        "stanza": 7
+      },
+      {
+        "lines": [
+          "مکر کی چالوں سے بازی لے گیا سرمایہ‌دار",
+          "انتہائے سادگی سے کھا گیا مزدور مات"
+        ],
+        "stanza": 7
+      },
+      {
+        "lines": [
+          "اُٹھ کہ اب بزمِ جہاں کا اور ہی انداز ہے",
+          "مشرق و مغرب میں تیرے دَور کا آغاز ہے"
+        ],
+        "stanza": 7
+      },
+      {
+        "lines": [
+          "ہمّتِ عالی تو دریا بھی نہیں کرتی قبول",
+          "غُنچہ‌ساں غافل ترے دامن میں شبنم کب تلک"
+        ],
+        "stanza": 8
+      },
+      {
+        "lines": [
+          "نغمۂ بیداریِ جمہور ہے سامانِ عیش",
+          "قِصّۂ خواب‌آورِ اسکندر و جم کب تلک"
+        ],
+        "stanza": 8
+      },
+      {
+        "lines": [
+          "آفتابِ تازہ پیدا بطنِ گیتی سے ہُوا",
+          "آسماں! ڈُوبے ہوئے تاروں کا ماتم کب تلک"
+        ],
+        "stanza": 8
+      },
+      {
+        "lines": [
+          "توڑ ڈالیں فطرتِ انساں نے زنجیریں تمام",
+          "دُوریِ جنّت سے روتی چشمِ آدم کب تلک"
+        ],
+        "stanza": 8
+      },
+      {
+        "lines": [
+          "باغبانِ چارہ فرما سے یہ کہتی ہے بہار",
+          "زخمِ گُل کے واسطے تدبیرِ مرہم کب تلک"
+        ],
+        "stanza": 8
+      },
+      {
+        "lines": [
+          "کرمکِ ناداں! طوافِ شمع سے آزاد ہو",
+          "اپنی فطرت کے تجلّی زار میں آباد ہو"
+        ],
+        "stanza": 8
+      },
+      {
+        "lines": [
+          "کیا سُناتا ہے مجھے تُرک و عرب کی داستاں",
+          "مجھ سے کچھ پنہاں نہیں اسلامیوں کا سوز و ساز"
+        ],
+        "stanza": 9,
+        "heading": "دُنیائے اِسلام",
+        "speaker": "دُنیائے اِسلام"
+      },
+      {
+        "lines": [
+          "لے گئے تثلیث کے فرزند میراثِ خلیلؑ",
+          "خشتِ بنیادِ کلیسا بن گئی خاکِ حجاز"
+        ],
+        "stanza": 9
+      },
+      {
+        "lines": [
+          "ہوگئی رُسوا زمانے میں کُلاہِ لالہ رنگ",
+          "جو سراپا ناز تھے، ہیں آج مجبورِ نیاز"
+        ],
+        "stanza": 9
+      },
+      {
+        "lines": [
+          "لے رہا ہے مے فروشانِ فرنگستاں سے پارس",
+          "وہ مئے سرکش حرارت جس کی ہے مِینا گداز"
+        ],
+        "stanza": 9
+      },
+      {
+        "lines": [
+          "حکمتِ مغرب سے مِلّت کی یہ کیفیّت ہوئی",
+          "ٹُکڑے ٹُکڑے جس طرح سونے کو کر دیتا ہے گاز"
+        ],
+        "stanza": 9
+      },
+      {
+        "lines": [
+          "ہوگیا مانندِ آب ارزاں مسلماں کا لہُو",
+          "مُضطرب ہے تُو کہ تیرا دل نہیں دانائے راز"
+        ],
+        "stanza": 9
+      },
+      {
+        "lines": [
+          "گُفت رومیؔ “ہر بِناے کُہنہ کآباداں کنند”",
+          "می ندانی “اوّل آں بنیاد را ویراں کنند”"
+        ],
+        "stanza": 9
+      },
+      {
+        "lines": [
+          "“مُلک ہاتھوں سے گیا مِلّت کی آنکھیں کھُل گئیں”",
+          "حق ترا چشمے عطا کردست غافل در نگر"
+        ],
+        "stanza": 10
+      },
+      {
+        "lines": [
+          "مومیائی کی گدائی سے تو بہتر ہے شکست",
+          "مُورِ بے پر! حاجتے پیشِ سلیمانے مبر"
+        ],
+        "stanza": 10
+      },
+      {
+        "lines": [
+          "ربط و ضبطِ مِلّتِ بیضا ہے مشرق کی نجات",
+          "ایشیا والے ہیں اس نکتے سے اب تک بے خبر"
+        ],
+        "stanza": 10
+      },
+      {
+        "lines": [
+          "پھر سیاست چھوڑ کر داخل حصارِ دیں میں ہو",
+          "مُلک و دولت ہے فقط حِفظِ حرم کا اک ثمر"
+        ],
+        "stanza": 10
+      },
+      {
+        "lines": [
+          "ایک ہوں مسلم حرم کی پاسبانی کے لیے",
+          "نِیل کے ساحل سے لے کر تا بخاکِ کاشغر"
+        ],
+        "stanza": 10
+      },
+      {
+        "lines": [
+          "جو کرے گا امتیازِ رنگ و خُوں، مِٹ جائے گا",
+          "تُرکِ خرگاہی ہو یا اعرابیِ والا گُہر"
+        ],
+        "stanza": 10
+      },
+      {
+        "lines": [
+          "نسل اگر مسلم کی مذہب پر مُقّدم ہوگئی",
+          "اُڑ گیا دُنیا سے تُو مانندِ خاکِ رہ گزر"
+        ],
+        "stanza": 10
+      },
+      {
+        "lines": [
+          "تا خلافت کی بِنا دُنیا میں ہو پھر اُستوار",
+          "لا کہیں سے ڈھُونڈ کر اسلاف کا قلب و جگر"
+        ],
+        "stanza": 10
+      },
+      {
+        "lines": [
+          "اے کہ نشناسی خفی را از جلی ہُشیار باش",
+          "اے گرفتارِ ابُوبکرؓ و علیؓ ہُشیار باش"
+        ],
+        "stanza": 10
+      },
+      {
+        "lines": [
+          "عشق کو فریاد لازم تھی سو وہ بھی ہو چُکی",
+          "اب ذرا دل تھام کر فریاد کی تاثیر دیکھ"
+        ],
+        "stanza": 11
+      },
+      {
+        "lines": [
+          "تُو نے دیکھا سطوَتِ رفتارِ دریا کا عروج",
+          "موجِ مُضطر کس طرح بنتی ہے اب زنجیر دیکھ"
+        ],
+        "stanza": 11
+      },
+      {
+        "lines": [
+          "عام حُریّت کا جو دیکھا تھا خواب اسلام نے",
+          "اے مسلماں آج تُو اُس خواب کی تعبیر دیکھ"
+        ],
+        "stanza": 11
+      },
+      {
+        "lines": [
+          "اپنی خاکستر سمندر کو ہے سامانِ وجود",
+          "مر کے پھر ہوتا ہے پیدا یہ جہانِ پِیر، دیکھ"
+        ],
+        "stanza": 11
+      },
+      {
+        "lines": [
+          "کھول کر آنکھیں مرے آئینۂ گفتار میں",
+          "آنے والے دَور کی دھُندلی سی اک تصویر دیکھ"
+        ],
+        "stanza": 11
+      },
+      {
+        "lines": [
+          "آزمودہ فتنہ ہے اک اور بھی گردُوں کے پاس",
+          "سامنے تقدیر کے رُسوائیِ تدبیر دیکھ"
+        ],
+        "stanza": 11
+      },
+      {
+        "lines": [
+          "مسلم استی سینہ را از آرزو آباد دار",
+          "ہر زماں پیشِ نظر، ’لاَیُخْلِفُ المِیعَاد‘ دار"
+        ],
+        "stanza": 11
+      }
+    ],
+    "verification": {
+      "source": "Iqbal Academy Pakistan Unicode HTML",
+      "checkedOn": "2026-12-30",
+      "note": "Promoted from the full-book Academy import for batch generation."
+    }
+  },
+  "annotations": {
+    "reflectionQuestion": "How does the dialogue between the poet and Khizr challenge the reader to redefine their understanding of 'progress' and 'sovereignty' in the context of a changing world?",
+    "takeaway": "True life is defined by constant struggle, self-reliance, and the pursuit of spiritual and moral integrity rather than the accumulation of material wealth or the imitation of decaying political systems.",
+    "themes": [
+      "Self-actualization",
+      "Critique of Western political systems",
+      "Islamic unity",
+      "The nature of life and struggle",
+      "Anti-colonialism",
+      "Spiritual awakening"
+    ],
+    "historicalContext": {
+      "period": "Early 20th century (post-1908)",
+      "place": "British India",
+      "summaryUrdu": "یہ نظم علامہ اقبال کی کتاب بانگِ درا کے تیسرے حصے میں شامل ہے، جو بیسویں صدی کے اوائل میں لکھی گئی تھی۔ اس دور میں عالمِ اسلام نوآبادیاتی نظام اور سیاسی زوال کا شکار تھا۔",
+      "summaryEnglish": "This poem is part of the third section of Bang-e-Dara, written in the early 20th century. During this period, the Muslim world was grappling with the impact of colonial rule and political decline.",
+      "confidence": "verified",
+      "sourceNote": "The poem is part of the collection 'Bang-e-Dara' (Part 3), which contains works from 1908 onwards."
+    },
+    "editorialWarnings": [
+      "The poem contains complex philosophical and political metaphors that require deep familiarity with Iqbal's specific terminology (e.g., 'Khizr', 'Sarmaya-dari').",
+      "Interpretations of the political critique within the poem should be balanced against the historical context of the early 20th-century geopolitical landscape.",
+      "The translation of Persian verses within the poem requires careful attention to maintain the intended theological and philosophical nuance."
+    ],
+    "verseAnnotations": [
+      {
+        "verseIndex": 0,
+        "explanationUrdu": "شاعر کہتا ہے کہ میں رات کے وقت دریا کے کنارے کھڑا کچھ دیکھ رہا تھا اور میرے دل میں بے چینی کا ایک پورا جہاں چھپا ہوا تھا۔",
+        "englishTranslation": "I was absorbed in sight on the riverbank one night, hiding a world of restlessness in the corner of my heart.",
+        "difficultWords": [
+          {
+            "term": "محوِ نظر",
+            "meaningUrdu": "دیکھنے میں مگن"
+          },
+          {
+            "term": "اضطراب",
+            "meaningUrdu": "بے چینی"
+          }
+        ]
+      },
+      {
+        "verseIndex": 1,
+        "explanationUrdu": "رات خاموش تھی، ہوا رکی ہوئی تھی اور دریا آہستہ بہہ رہا تھا۔ منظر اتنا ساکت تھا کہ مجھے شک ہوا کہ یہ واقعی دریا ہے یا پانی کی کوئی تصویر ہے۔",
+        "englishTranslation": "The night was silence-enhancing, the air calm, the river slow-moving; my gaze was bewildered whether this is a river or a picture of water.",
+        "difficultWords": [
+          {
+            "term": "سکُوت افزا",
+            "meaningUrdu": "خاموشی بڑھانے والی"
+          },
+          {
+            "term": "آسودہ",
+            "meaningUrdu": "پر سکون"
+          },
+          {
+            "term": "حیراں",
+            "meaningUrdu": "حیران"
+          }
+        ]
+      },
+      {
+        "verseIndex": 2,
+        "explanationUrdu": "جس طرح چھوٹا بچہ پالنے میں سو جاتا ہے، اسی طرح دریا کی لہریں بھی گہرائی میں سوئی ہوئی تھیں۔",
+        "englishTranslation": "Just as a suckling child falls asleep in a cradle, the restless wave was asleep somewhere in the depths.",
+        "difficultWords": [
+          {
+            "term": "گہوارے",
+            "meaningUrdu": "پالنا"
+          },
+          {
+            "term": "طفلِ شِیرخوار",
+            "meaningUrdu": "دودھ پیتا بچہ"
+          },
+          {
+            "term": "مُضطر",
+            "meaningUrdu": "بے چین"
+          }
+        ]
+      },
+      {
+        "verseIndex": 3,
+        "explanationUrdu": "رات کے جادو کی وجہ سے پرندے اپنے گھونسلوں میں بند تھے اور ستارے چاند کی روشنی کے طلسم میں گرفتار تھے۔",
+        "englishTranslation": "Due to the magic of the night, birds are captive in their nests, the dim-lighted stars are prisoners of the moonlight's spell.",
+        "difficultWords": [
+          {
+            "term": "افسوں",
+            "meaningUrdu": "جادو"
+          },
+          {
+            "term": "طائر",
+            "meaningUrdu": "پرندہ"
+          },
+          {
+            "term": "کم‌ضَو",
+            "meaningUrdu": "مدھم روشنی والے"
+          }
+        ]
+      },
+      {
+        "verseIndex": 4,
+        "explanationUrdu": "میں نے دیکھا کہ حضرت خضر نمودار ہوئے، جن کی عمر تو بہت زیادہ ہے لیکن ان کے چہرے پر صبح کی طرح تازگی ہے۔",
+        "englishTranslation": "What do I see but that world-traveling messenger Khizr, in whose old age there is the color of youth like the dawn.",
+        "difficultWords": [
+          {
+            "term": "پیکِ جہاں‌پیما",
+            "meaningUrdu": "دنیا کا سفر کرنے والا قاصد"
+          },
+          {
+            "term": "پِیری",
+            "meaningUrdu": "بڑھاپا"
+          }
+        ]
+      },
+      {
+        "verseIndex": 5,
+        "explanationUrdu": "خضر مجھ سے کہہ رہے ہیں کہ اے ازلی رازوں کے متلاشی! اگر دل کی آنکھ کھلی ہو تو کائنات کی تقدیر سامنے واضح ہو جاتی ہے۔",
+        "englishTranslation": "He is saying to me, O seeker of eternal secrets! If the eye of the heart is open, then the destiny of the world is unveiled.",
+        "difficultWords": [
+          {
+            "term": "جویائے",
+            "meaningUrdu": "تلاش کرنے والا"
+          },
+          {
+            "term": "بے حجاب",
+            "meaningUrdu": "نقاب کے بغیر"
+          }
+        ]
+      },
+      {
+        "verseIndex": 6,
+        "explanationUrdu": "یہ سن کر میرے دل میں ایک ہلچل مچ گئی، میں تلاش کا مارا ہوا تھا اور اب میں نے بات کرنا شروع کی۔",
+        "englishTranslation": "Hearing this, a commotion of the Day of Judgment arose in my heart; I was a martyr of search, thus I began to speak.",
+        "difficultWords": [
+          {
+            "term": "بَپا",
+            "meaningUrdu": "برپا"
+          },
+          {
+            "term": "سخن گستر",
+            "meaningUrdu": "بات کرنے والا"
+          }
+        ]
+      },
+      {
+        "verseIndex": 7,
+        "explanationUrdu": "اے خضر! تمہاری بصیرت والی آنکھ پر وہ طوفان ظاہر ہیں جو ابھی دریا میں خاموش سوئے ہوئے ہیں۔",
+        "englishTranslation": "O, those storms are manifest to your world-seeing eye, whose commotions are still sleeping silently in the river.",
+        "difficultWords": [
+          {
+            "term": "چشمِ جہاں‌بیں",
+            "meaningUrdu": "دنیا کو دیکھنے والی آنکھ"
+          },
+          {
+            "term": "آشکار",
+            "meaningUrdu": "ظاہر"
+          }
+        ]
+      },
+      {
+        "verseIndex": 8,
+        "explanationUrdu": "حضرت موسیٰ کا علم بھی تمہارے سامنے حیران کر دینے والا ہے، جس میں کشتی کا واقعہ، بچے کا واقعہ اور دیوار کا واقعہ شامل ہے۔",
+        "englishTranslation": "The knowledge of Moses is also wonder-selling before you, regarding the 'poor man's boat', the 'pure soul', and the 'orphan's wall'.",
+        "difficultWords": [
+          {
+            "term": "حیرت فروش",
+            "meaningUrdu": "حیرت پیدا کرنے والا"
+          }
+        ]
+      },
+      {
+        "verseIndex": 9,
+        "explanationUrdu": "تم آبادیوں کو چھوڑ کر صحراؤں میں پھرتے ہو، تمہاری زندگی دن رات اور کل آج کی قید سے آزاد ہے۔",
+        "englishTranslation": "Leaving the settlements, you wander in the wilderness; your life is without day and night and tomorrow and yesterday.",
+        "difficultWords": [
+          {
+            "term": "صحرا نَورد",
+            "meaningUrdu": "صحرا میں گھومنے والا"
+          },
+          {
+            "term": "فردا",
+            "meaningUrdu": "آنے والا کل"
+          },
+          {
+            "term": "دوش",
+            "meaningUrdu": "گزرا ہوا کل"
+          }
+        ]
+      },
+      {
+        "verseIndex": 10,
+        "explanationUrdu": "شاعر زندگی کی حقیقت اور حکومت کے مفہوم کے بارے میں سوال اٹھا رہا ہے اور پوچھ رہا ہے کہ سرمایہ دار اور محنت کش طبقے کے درمیان یہ کشمکش کیوں ہے۔",
+        "englishTranslation": "What is the secret of life, what is the nature of empire, and what is this agitation between capital and labor?",
+        "difficultWords": [
+          {
+            "term": "سلطنت",
+            "meaningUrdu": "حکومت"
+          },
+          {
+            "term": "سرمایہ",
+            "meaningUrdu": "دولت"
+          },
+          {
+            "term": "خروش",
+            "meaningUrdu": "شور و غوغا"
+          }
+        ]
+      },
+      {
+        "verseIndex": 11,
+        "explanationUrdu": "ایشیا کی پرانی تہذیب اور نظام ٹوٹ پھوٹ کا شکار ہے اور نئی قومیں جدید دور کے لباس اور طور طریقے اپنا رہی ہیں۔",
+        "englishTranslation": "The ancient cloak of Asia is being torn, and young nations are wearing the attire of new wealth.",
+        "difficultWords": [
+          {
+            "term": "خرقۂ",
+            "meaningUrdu": "لباس"
+          },
+          {
+            "term": "دیرینہ",
+            "meaningUrdu": "پرانا"
+          },
+          {
+            "term": "پَیرایہ",
+            "meaningUrdu": "لباس"
+          }
+        ]
+      },
+      {
+        "verseIndex": 12,
+        "explanationUrdu": "اگرچہ سکندرِ اعظم آبِ حیات نہ پا سکا لیکن دنیا میں سکندر جیسی فتوحات کی ہوس اور عیش و عشرت کی خواہش آج بھی موجود ہے۔",
+        "englishTranslation": "Although Alexander remained deprived of the water of life, the Alexandrian nature is still eager for feasting and drinking.",
+        "difficultWords": [
+          {
+            "term": "محروم",
+            "meaningUrdu": "ناکام"
+          },
+          {
+            "term": "ناؤنوش",
+            "meaningUrdu": "کھانا پینا"
+          }
+        ]
+      },
+      {
+        "verseIndex": 13,
+        "explanationUrdu": "مسلمانوں کی زبوں حالی کا ذکر ہے کہ ہاشمی خاندان کا فرد دین کی عزت بیچ رہا ہے اور محنتی ترک قوم تباہی کا شکار ہے۔",
+        "englishTranslation": "A Hashmi is selling the honor of the religion of Mustafa, and the hard-working Turk is being mingled with dust and blood.",
+        "difficultWords": [
+          {
+            "term": "ناموس",
+            "meaningUrdu": "عزت"
+          },
+          {
+            "term": "سخت کوش",
+            "meaningUrdu": "محنتی"
+          }
+        ]
+      },
+      {
+        "verseIndex": 14,
+        "explanationUrdu": "یہاں حضرت ابراہیم علیہ السلام کے واقعے کی طرف اشارہ ہے کہ آج بھی حق اور باطل کا معرکہ برپا ہے اور کیا یہ کسی آزمائش کا وقت ہے۔",
+        "englishTranslation": "There is fire, there is the progeny of Ibrahim, and there is Nimrod; is someone's trial intended once again?",
+        "difficultWords": [
+          {
+            "term": "امتحاں",
+            "meaningUrdu": "آزمائش"
+          },
+          {
+            "term": "مقصُود",
+            "meaningUrdu": "مطلوب"
+          }
+        ]
+      },
+      {
+        "verseIndex": 15,
+        "explanationUrdu": "خضر علیہ السلام کہتے ہیں کہ میری صحرا نوردی پر حیران نہ ہو، کیونکہ مسلسل جدوجہد اور حرکت ہی زندگی کی اصل نشانی ہے۔",
+        "englishTranslation": "Why are you surprised at my desert wandering? This constant struggle is the proof of life.",
+        "difficultWords": [
+          {
+            "term": "صحرا نَوردی",
+            "meaningUrdu": "صحرا میں پھرنا"
+          },
+          {
+            "term": "تگا پوئے",
+            "meaningUrdu": "دوڑ دھوپ"
+          },
+          {
+            "term": "دمادم",
+            "meaningUrdu": "مسلسل"
+          }
+        ]
+      },
+      {
+        "verseIndex": 16,
+        "explanationUrdu": "گھر میں رہنے والے شخص نے وہ منظر نہیں دیکھا جب صحرا میں کوچ کرنے کی آواز گونجتی ہے۔",
+        "englishTranslation": "O dweller of the house, you have not seen that scene when the call to depart echoes in the desert space.",
+        "difficultWords": [
+          {
+            "term": "رہینِ خانہ",
+            "meaningUrdu": "گھر میں رہنے والا"
+          },
+          {
+            "term": "سماں",
+            "meaningUrdu": "منظر"
+          },
+          {
+            "term": "بانگِ رحیل",
+            "meaningUrdu": "کوچ کی آواز"
+          }
+        ]
+      },
+      {
+        "verseIndex": 17,
+        "explanationUrdu": "صحرا میں ہرن کی بے فکری اور بغیر کسی سامان یا راستے کے سفر کرنے کا اپنا ہی لطف ہے۔",
+        "englishTranslation": "That carefree gait of the deer on the sand dune, that stay without provisions, that journey without milestones.",
+        "difficultWords": [
+          {
+            "term": "آہُو",
+            "meaningUrdu": "ہرن"
+          },
+          {
+            "term": "خرام",
+            "meaningUrdu": "چلنا"
+          },
+          {
+            "term": "حضَر",
+            "meaningUrdu": "قیام"
+          }
+        ]
+      },
+      {
+        "verseIndex": 18,
+        "explanationUrdu": "صبح کے وقت ستارے کا چمکنا یا آسمان سے جبرئیل علیہ السلام کی تجلی کا ظاہر ہونا ایک روحانی منظر پیش کرتا ہے۔",
+        "englishTranslation": "That appearance of the quicksilver-footed star at dawn, or when the forehead of Gabriel becomes visible from the roof of the sky.",
+        "difficultWords": [
+          {
+            "term": "نمود",
+            "meaningUrdu": "ظاہر ہونا"
+          },
+          {
+            "term": "بامِ گردُوں",
+            "meaningUrdu": "آسمان کی چھت"
+          },
+          {
+            "term": "جبین",
+            "meaningUrdu": "پیشانی"
+          }
+        ]
+      },
+      {
+        "verseIndex": 19,
+        "explanationUrdu": "صحرا میں شام کے وقت سورج کا غروب ہونا ایک ایسا منظر ہے جس نے حضرت ابراہیم علیہ السلام کی بصیرت کو مزید روشن کیا۔",
+        "englishTranslation": "That sunset in the silence of the desert evening, by which the world-seeing eye of Khalil became more enlightened.",
+        "difficultWords": [
+          {
+            "term": "سکُوت",
+            "meaningUrdu": "خاموشی"
+          },
+          {
+            "term": "چشم",
+            "meaningUrdu": "آنکھ"
+          },
+          {
+            "term": "جہاں بین",
+            "meaningUrdu": "دنیا کو دیکھنے والی"
+          }
+        ]
+      },
+      {
+        "verseIndex": 20,
+        "explanationUrdu": "قافلہ پانی کے چشمے کے پاس اس طرح ٹھہرا ہوا ہے جیسے اہل ایمان جنت میں سلسبیل کے گرد جمع ہوتے ہیں۔",
+        "englishTranslation": "And that station of the caravan at the water spring, just as the people of faith are around Salsabil in Paradise.",
+        "difficultWords": [
+          {
+            "term": "مقامِ کارواں",
+            "meaningUrdu": "قافلے کے ٹھہرنے کی جگہ"
+          },
+          {
+            "term": "اہلِ ایماں",
+            "meaningUrdu": "ایمان والے"
+          },
+          {
+            "term": "سلسبیل",
+            "meaningUrdu": "جنت کی ایک نہر"
+          }
+        ]
+      },
+      {
+        "verseIndex": 21,
+        "explanationUrdu": "محبت کرنے والے کو ویران جگہوں کی تلاش ہوتی ہے جبکہ تم دنیاوی کھیتی اور باغبانی کے کاموں میں الجھے ہوئے ہو۔",
+        "englishTranslation": "The passion of love seeks a fresh wilderness, and you are in the populated world, chained to crops and palm trees.",
+        "difficultWords": [
+          {
+            "term": "سودائے محبّت",
+            "meaningUrdu": "محبت کا جنون"
+          },
+          {
+            "term": "زنجیریِ",
+            "meaningUrdu": "قید میں مبتلا"
+          },
+          {
+            "term": "کِشت و نخیل",
+            "meaningUrdu": "کھیتی اور کھجور کے درخت"
+          }
+        ]
+      },
+      {
+        "verseIndex": 22,
+        "explanationUrdu": "مسلسل جدوجہد اور گردش سے زندگی کا جام اور زیادہ پختہ ہوتا ہے، اے بے خبر یہی زندگی کے ہمیشہ قائم رہنے کا راز ہے۔",
+        "englishTranslation": "The cup of life becomes more mature through constant rotation; this, O ignorant one, is the secret of the eternity of life.",
+        "difficultWords": [
+          {
+            "term": "پُختہ تر",
+            "meaningUrdu": "زیادہ مضبوط"
+          },
+          {
+            "term": "گردشِ پیہم",
+            "meaningUrdu": "مسلسل حرکت"
+          },
+          {
+            "term": "رازِ دوامِ",
+            "meaningUrdu": "ہمیشہ رہنے کا بھید"
+          }
+        ]
+      },
+      {
+        "verseIndex": 23,
+        "explanationUrdu": "زندگی نفع اور نقصان کے معمولی حساب کتاب سے بلند ہے، یہ کبھی اپنی جان بچانے کا نام ہے اور کبھی جان قربان کر دینے کا۔",
+        "englishTranslation": "Life is beyond the thought of profit and loss; life is sometimes the soul itself and sometimes the surrender of the soul.",
+        "difficultWords": [
+          {
+            "term": "برتر",
+            "meaningUrdu": "بلند"
+          },
+          {
+            "term": "اندیشۂ سُود و زیاں",
+            "meaningUrdu": "نفع اور نقصان کا خیال"
+          },
+          {
+            "term": "تسلیمِ جاں",
+            "meaningUrdu": "جان سونپ دینا"
+          }
+        ]
+      },
+      {
+        "verseIndex": 24,
+        "explanationUrdu": "تم زندگی کو آج اور کل کے پیمانوں سے مت ناپو، یہ ہمیشہ رہنے والی، مسلسل چلنے والی اور ہر لمحہ نئی اور جوان ہے۔",
+        "englishTranslation": "Do not measure it with the scale of today and tomorrow; life is eternal, constantly moving, and forever young.",
+        "difficultWords": [
+          {
+            "term": "پیمانۂ",
+            "meaningUrdu": "ناپنے کا برتن"
+          },
+          {
+            "term": "جاوداں",
+            "meaningUrdu": "ہمیشہ رہنے والی"
+          },
+          {
+            "term": "پیہم‌دواں",
+            "meaningUrdu": "مسلسل چلنے والی"
+          }
+        ]
+      },
+      {
+        "verseIndex": 25,
+        "explanationUrdu": "اگر تم زندہ لوگوں میں شامل ہو تو اپنی دنیا خود بناؤ، زندگی انسان کا راز ہے اور یہ اللہ کے حکم 'ہو جا' کی صفت رکھتی ہے۔",
+        "englishTranslation": "Create your own world if you are among the living; life is the secret of Adam, it is the conscience of 'Be, and it is'.",
+        "difficultWords": [
+          {
+            "term": "سرِّ آدم",
+            "meaningUrdu": "انسان کا بھید"
+          },
+          {
+            "term": "ضمیر",
+            "meaningUrdu": "باطن"
+          },
+          {
+            "term": "کُن فکاں",
+            "meaningUrdu": "اللہ کا حکم جس سے کائنات وجود میں آتی ہے"
+          }
+        ]
+      },
+      {
+        "verseIndex": 26,
+        "explanationUrdu": "زندگی کی حقیقت کو کوہکن (فرہاد) کے دل سے پوچھو، زندگی شیر کی نہر، تیشہ اور بھاری پتھر کا نام ہے۔",
+        "englishTranslation": "Ask the reality of life from the heart of the mountain-digger; life is the stream of milk, the pickaxe, and the heavy stone.",
+        "difficultWords": [
+          {
+            "term": "کوہکن",
+            "meaningUrdu": "پہاڑ کھودنے والا"
+          },
+          {
+            "term": "جُوئے شِیر",
+            "meaningUrdu": "دودھ کی نہر"
+          },
+          {
+            "term": "سنگِ گراں",
+            "meaningUrdu": "بھاری پتھر"
+          }
+        ]
+      },
+      {
+        "verseIndex": 27,
+        "explanationUrdu": "غلامی میں زندگی ایک کم پانی والی ندی کی طرح سکڑ کر رہ جاتی ہے، جبکہ آزادی میں یہ ایک بے کنار سمندر کی طرح وسیع ہے۔",
+        "englishTranslation": "In servitude, life remains shrunken like a shallow stream, and in freedom, life is a boundless ocean.",
+        "difficultWords": [
+          {
+            "term": "بندگی",
+            "meaningUrdu": "غلامی"
+          },
+          {
+            "term": "جُوئے کم آب",
+            "meaningUrdu": "تھوڑے پانی والی ندی"
+          },
+          {
+            "term": "بحرِ بے کراں",
+            "meaningUrdu": "بے حد سمندر"
+          }
+        ]
+      },
+      {
+        "verseIndex": 28,
+        "explanationUrdu": "زندگی اپنی تسخیر کرنے کی طاقت سے ظاہر ہوتی ہے، اگرچہ یہ مٹی کے جسم میں چھپی ہوئی ہے۔",
+        "englishTranslation": "It is manifest through its power of conquest, although life is hidden in a body of clay.",
+        "difficultWords": [
+          {
+            "term": "آشکارا",
+            "meaningUrdu": "ظاہر"
+          },
+          {
+            "term": "قُوّتِ تسخیر",
+            "meaningUrdu": "فتح کرنے کی طاقت"
+          },
+          {
+            "term": "پیکر",
+            "meaningUrdu": "جسم"
+          }
+        ]
+      },
+      {
+        "verseIndex": 29,
+        "explanationUrdu": "تم ہستی کے سمندر سے بلبلے کی طرح ابھرے ہو، اس نقصان کے گھر (دنیا) میں تمہاری زندگی ایک امتحان ہے۔",
+        "englishTranslation": "You have emerged from the ocean of existence like a bubble; in this house of loss, life is your test.",
+        "difficultWords": [
+          {
+            "term": "قلزمِ ہستی",
+            "meaningUrdu": "وجود کا سمندر"
+          },
+          {
+            "term": "مانندِ حباب",
+            "meaningUrdu": "بلبلے کی طرح"
+          },
+          {
+            "term": "زیاں خانے",
+            "meaningUrdu": "نقصان کی جگہ"
+          }
+        ]
+      },
+      {
+        "verseIndex": 30,
+        "explanationUrdu": "جب تک انسان اپنی صلاحیتوں کو نکھارتا نہیں، وہ محض مٹی کے ڈھیر کی طرح ہے، لیکن جب وہ پختہ کردار بن جائے تو وہ ایک ایسی تلوار کی مانند ہے جو کسی سے ڈرتی نہیں۔",
+        "englishTranslation": "As long as you are raw, you are but a heap of clay; once you become mature, you are a sword that knows no fear.",
+        "difficultWords": [
+          {
+            "term": "خام",
+            "meaningUrdu": "ناپختہ"
+          },
+          {
+            "term": "انبار",
+            "meaningUrdu": "ڈھیر"
+          },
+          {
+            "term": "پُختہ",
+            "meaningUrdu": "مضبوط"
+          },
+          {
+            "term": "شمشیرِ بے زنہار",
+            "meaningUrdu": "وہ تلوار جو کسی سے پناہ نہ مانگے"
+          }
+        ]
+      },
+      {
+        "verseIndex": 31,
+        "explanationUrdu": "اگر کسی کے دل میں سچائی کی خاطر قربان ہونے کا جذبہ ہے، تو اسے چاہیے کہ پہلے اپنے جسم میں روحانی زندگی پیدا کرے۔",
+        "englishTranslation": "Whoever has the yearning to die for the sake of truth in their heart, let them first create life within their earthly frame.",
+        "difficultWords": [
+          {
+            "term": "صداقت",
+            "meaningUrdu": "سچائی"
+          },
+          {
+            "term": "پیکرِ خاکی",
+            "meaningUrdu": "مٹی کا جسم"
+          }
+        ]
+      },
+      {
+        "verseIndex": 32,
+        "explanationUrdu": "انسان کو چاہیے کہ اس عارضی دنیا کی محبت کو ختم کر دے اور اپنی محنت سے ایک نئی دنیا تعمیر کرے۔",
+        "englishTranslation": "Let them burn down this borrowed earth and sky, and from the ashes create their own world.",
+        "difficultWords": [
+          {
+            "term": "پھُونک ڈالے",
+            "meaningUrdu": "جلا دے"
+          },
+          {
+            "term": "مستعار",
+            "meaningUrdu": "عارضی"
+          },
+          {
+            "term": "خاکستر",
+            "meaningUrdu": "راکھ"
+          }
+        ]
+      },
+      {
+        "verseIndex": 33,
+        "explanationUrdu": "انسان کو اپنی چھپی ہوئی صلاحیتوں کو ظاہر کرنا چاہیے تاکہ اس کی چھوٹی سی کوشش ایک دائمی روشنی بن جائے۔",
+        "englishTranslation": "Let them reveal the hidden power of life, so that this spark may create an eternal radiance.",
+        "difficultWords": [
+          {
+            "term": "قُوّتِ پنہاں",
+            "meaningUrdu": "چھپی ہوئی طاقت"
+          },
+          {
+            "term": "آشکار",
+            "meaningUrdu": "ظاہر"
+          },
+          {
+            "term": "فروغِ جاوداں",
+            "meaningUrdu": "ہمیشہ رہنے والی روشنی"
+          }
+        ]
+      },
+      {
+        "verseIndex": 34,
+        "explanationUrdu": "مشرق کی سرزمین پر سورج کی طرح چمک پیدا کر تاکہ یہاں پھر سے قیمتی ہیرے پیدا ہو سکیں۔",
+        "englishTranslation": "Shine like the sun upon the soil of the East, so that Badakhshan may once again produce that precious ruby.",
+        "difficultWords": [
+          {
+            "term": "مثالِ آفتاب",
+            "meaningUrdu": "سورج کی طرح"
+          },
+          {
+            "term": "لعلِ گراں",
+            "meaningUrdu": "قیمتی ہیرا"
+          }
+        ]
+      },
+      {
+        "verseIndex": 35,
+        "explanationUrdu": "اپنی رات کی دعاؤں کو آسمان تک پہنچا اور ستاروں میں اپنے ہم خیال لوگ تلاش کر۔",
+        "englishTranslation": "Send the messenger of your night-time lamentation towards the heavens, and find your confidants among the stars of the night.",
+        "difficultWords": [
+          {
+            "term": "گردُوں",
+            "meaningUrdu": "آسمان"
+          },
+          {
+            "term": "نالۂ شب گیر",
+            "meaningUrdu": "رات کی فریاد"
+          },
+          {
+            "term": "رازداں",
+            "meaningUrdu": "بھید جاننے والا"
+          }
+        ]
+      },
+      {
+        "verseIndex": 36,
+        "explanationUrdu": "یہ وقت امتحان کا ہے، اگر تیرے پاس کوئی نیک عمل ہے تو اسے پیش کر۔",
+        "englishTranslation": "This is the moment of judgment, you are in the field of resurrection; present, O heedless one, any deed if it is in your record!",
+        "difficultWords": [
+          {
+            "term": "محشر",
+            "meaningUrdu": "قیامت کا میدان"
+          },
+          {
+            "term": "عرصۂ محشر",
+            "meaningUrdu": "قیامت کا میدان"
+          },
+          {
+            "term": "غافل",
+            "meaningUrdu": "بے خبر"
+          }
+        ]
+      },
+      {
+        "verseIndex": 37,
+        "explanationUrdu": "میں تمہیں بادشاہوں کے بارے میں قرآن کی آیت کا مطلب بتاتا ہوں کہ غالب قوموں کی حکومت دراصل ایک دھوکہ ہے۔",
+        "englishTranslation": "Let me tell you the secret of the verse 'Indeed, kings...', the rule of dominant nations is a form of sorcery.",
+        "difficultWords": [
+          {
+            "term": "رمز",
+            "meaningUrdu": "راز"
+          },
+          {
+            "term": "سلطنت",
+            "meaningUrdu": "حکومت"
+          },
+          {
+            "term": "جادُوگری",
+            "meaningUrdu": "دھوکہ"
+          }
+        ]
+      },
+      {
+        "verseIndex": 38,
+        "explanationUrdu": "جب کوئی محکوم قوم بیدار ہونے لگتی ہے تو حکمران اپنے ہتھکنڈوں سے اسے دوبارہ غفلت میں سلا دیتے ہیں۔",
+        "englishTranslation": "If the subject wakes up from sleep even slightly, the sorcery of the ruler puts them back to sleep.",
+        "difficultWords": [
+          {
+            "term": "محکوم",
+            "meaningUrdu": "غلام"
+          },
+          {
+            "term": "ساحری",
+            "meaningUrdu": "جادو"
+          }
+        ]
+      },
+      {
+        "verseIndex": 39,
+        "explanationUrdu": "محمود کے جادو کے اثر سے ایاز کی آنکھیں غلامی کو بھی خوبصورتی سمجھنے لگتی ہیں۔",
+        "englishTranslation": "Due to the influence of Mahmud's magic, the eyes of Ayaz see the instrument of beauty in the collar of servitude.",
+        "difficultWords": [
+          {
+            "term": "تاثیر",
+            "meaningUrdu": "اثر"
+          },
+          {
+            "term": "حلقۂ گردن",
+            "meaningUrdu": "گلے کا طوق"
+          },
+          {
+            "term": "سازِ دلبری",
+            "meaningUrdu": "دلربائی کا ساز"
+          }
+        ]
+      },
+      {
+        "verseIndex": 40,
+        "explanationUrdu": "جب بنی اسرائیل پر ظلم حد سے بڑھ جاتا ہے تو قدرت کی طرف سے کوئی موسیٰ پیدا ہوتا ہے جو باطل کے جادو اور طاقت کو ختم کر دیتا ہے۔",
+        "englishTranslation": "When the blood of the Israelites eventually boils over, some Moses breaks the spell of the Samiri.",
+        "difficultWords": [
+          {
+            "term": "جوش",
+            "meaningUrdu": "ہیجان، غصہ"
+          },
+          {
+            "term": "طلسم",
+            "meaningUrdu": "جادو، کرشمہ"
+          }
+        ]
+      },
+      {
+        "verseIndex": 41,
+        "explanationUrdu": "حقیقی بادشاہی اور سرداری صرف اللہ تعالیٰ کی ذات کے لیے ہے جو بے مثال ہے، باقی سب خود ساختہ بتوں کی طرح ہیں۔",
+        "englishTranslation": "Sovereignty is becoming only to that Peerless Being; He alone is the Ruler, the rest are idols of Azar.",
+        "difficultWords": [
+          {
+            "term": "سروَری",
+            "meaningUrdu": "سرداری، حاکمیت"
+          },
+          {
+            "term": "بے ہمتا",
+            "meaningUrdu": "بے مثال، لاثانی"
+          },
+          {
+            "term": "بُتانِ آزری",
+            "meaningUrdu": "آزر کے بت، جھوٹے معبود"
+          }
+        ]
+      },
+      {
+        "verseIndex": 42,
+        "explanationUrdu": "غلامی کے ذریعے اپنی آزاد فطرت کو رسوا نہ کرو، ورنہ تم ایک ایسے آقا کو تراش لو گے جو برہمن سے بھی زیادہ کافرانہ رویہ رکھے گا۔",
+        "englishTranslation": "Do not disgrace the free nature through slavery, lest you carve out a master more infidel than a Brahmin.",
+        "difficultWords": [
+          {
+            "term": "فطرت",
+            "meaningUrdu": "طبیعت، سرشت"
+          },
+          {
+            "term": "رُسوا",
+            "meaningUrdu": "بدنام"
+          },
+          {
+            "term": "خواجہ",
+            "meaningUrdu": "آقا، مالک"
+          }
+        ]
+      },
+      {
+        "verseIndex": 43,
+        "explanationUrdu": "مغرب کا جمہوری نظام وہی پرانا ساز ہے جس کے اندر سے صرف بادشاہوں والی آواز ہی سنائی دیتی ہے۔",
+        "englishTranslation": "The democratic system of the West is that same old instrument, in whose chords there is nothing but the melody of Caesarism.",
+        "difficultWords": [
+          {
+            "term": "سازِ کُہن",
+            "meaningUrdu": "پرانا ساز"
+          },
+          {
+            "term": "نوائے قیصری",
+            "meaningUrdu": "بادشاہوں والی آواز"
+          }
+        ]
+      },
+      {
+        "verseIndex": 44,
+        "explanationUrdu": "جمہوریت کے لباس میں استبداد کا دیو رقص کر رہا ہے اور تم اسے آزادی کی خوبصورت پری سمجھ رہے ہو۔",
+        "englishTranslation": "The demon of tyranny is dancing in democratic attire; you think this is the fairy of freedom.",
+        "difficultWords": [
+          {
+            "term": "دیو استبداد",
+            "meaningUrdu": "ظلم کا جن"
+          },
+          {
+            "term": "جمہوری قبا",
+            "meaningUrdu": "جمہوریت کا لباس"
+          },
+          {
+            "term": "پاے کوب",
+            "meaningUrdu": "رقص کناں"
+          }
+        ]
+      },
+      {
+        "verseIndex": 45,
+        "explanationUrdu": "آئین، اصلاحات اور حقوق کی باتیں مغرب کی ایسی دوا ہیں جو ذائقے میں تو میٹھی ہیں لیکن ان کا اثر غفلت میں ڈالنے والا ہے۔",
+        "englishTranslation": "The assembly of constitution, reform, concessions, and rights; in Western medicine, they are sweet in taste, but sleep-inducing in effect.",
+        "difficultWords": [
+          {
+            "term": "مجلسِ آئین",
+            "meaningUrdu": "قانون ساز اسمبلی"
+          },
+          {
+            "term": "خواب آوری",
+            "meaningUrdu": "نیند لانے والی"
+          }
+        ]
+      },
+      {
+        "verseIndex": 46,
+        "explanationUrdu": "اسمبلی کے ارکان کی تقریروں کی گرمی سے اللہ بچائے، یہ دراصل سرمایہ داروں کی آپس کی ایک دکھاوے کی لڑائی ہے۔",
+        "englishTranslation": "God save us from the heat of the speeches of assembly members! This too is a war of gold-making by the capitalists.",
+        "difficultWords": [
+          {
+            "term": "الاماں",
+            "meaningUrdu": "اللہ بچائے"
+          },
+          {
+            "term": "جنگِ زرگری",
+            "meaningUrdu": "بناوٹی لڑائی"
+          }
+        ]
+      },
+      {
+        "verseIndex": 47,
+        "explanationUrdu": "تم نے اس دنیا کی ظاہری چمک دمک کو باغ سمجھ لیا ہے، اے نادان! تم نے قید خانے کو اپنا گھر سمجھ لیا ہے۔",
+        "englishTranslation": "You have taken this mirage of color and scent for a garden; alas, O ignorant one! You have taken the cage for a nest.",
+        "difficultWords": [
+          {
+            "term": "سراب",
+            "meaningUrdu": "دھوکا، فریب"
+          },
+          {
+            "term": "قفَس",
+            "meaningUrdu": "پنجرہ"
+          },
+          {
+            "term": "آشیاں",
+            "meaningUrdu": "گھونسلا"
+          }
+        ]
+      },
+      {
+        "verseIndex": 48,
+        "explanationUrdu": "مزدور کو جا کر میرا پیغام پہنچا دو، یہ صرف خضر کا پیغام نہیں بلکہ پوری کائنات کا پیغام ہے۔",
+        "englishTranslation": "Go and deliver my message to the laborer; what is the message of Khizr, it is the message of the universe.",
+        "difficultWords": [
+          {
+            "term": "بندۂ مزدور",
+            "meaningUrdu": "مزدور انسان"
+          },
+          {
+            "term": "پیام",
+            "meaningUrdu": "پیغام"
+          }
+        ]
+      },
+      {
+        "verseIndex": 49,
+        "explanationUrdu": "اے مزدور! تجھے مکار سرمایہ دار کھا گیا ہے اور تیری زندگی کی خوشیاں صدیوں سے محض ایک خواب کی طرح دور رہی ہیں۔",
+        "englishTranslation": "O you who have been devoured by the deceitful capitalist; your wedding procession remained on the deer's horn for centuries.",
+        "difficultWords": [
+          {
+            "term": "سرمایہ‌دارِ حیلہ گر",
+            "meaningUrdu": "مکار سرمایہ دار"
+          },
+          {
+            "term": "شاخِ آہُو",
+            "meaningUrdu": "ہرن کا سینگ"
+          },
+          {
+            "term": "برات",
+            "meaningUrdu": "شادی کا جلوس"
+          }
+        ]
+      },
+      {
+        "verseIndex": 50,
+        "explanationUrdu": "محنت کش طبقے کو ان کی محنت کا صلہ اس طرح دیا جاتا ہے جیسے کوئی امیر آدمی کسی غریب کو زکوٰۃ دیتا ہے، یعنی اسے حق سمجھ کر نہیں بلکہ احسان کے طور پر دیا جاتا ہے۔",
+        "englishTranslation": "The hand that creates wealth continues to receive wages in such a way, as if the wealthy give alms to the poor.",
+        "difficultWords": [
+          {
+            "term": "دستِ دولت آفریں",
+            "meaningUrdu": "دولت پیدا کرنے والا ہاتھ"
+          },
+          {
+            "term": "اہلِ ثروت",
+            "meaningUrdu": "دولت مند لوگ"
+          }
+        ]
+      },
+      {
+        "verseIndex": 51,
+        "explanationUrdu": "مغربی فلسفے یا استعماری طاقتوں نے تجھے نشہ آور چیزیں دیں اور تو نے اسے نباتات کی شاخ یعنی فائدہ مند چیز سمجھ لیا۔",
+        "englishTranslation": "The magician of the 'Muwatta' gave you a leaf of hashish, and you, O unaware one, considered it a branch of a plant.",
+        "difficultWords": [
+          {
+            "term": "ساحرِ المُوط",
+            "meaningUrdu": "جادوگر"
+          },
+          {
+            "term": "برگِ حشیش",
+            "meaningUrdu": "بھنگ کا پتہ"
+          },
+          {
+            "term": "شاخِ نبات",
+            "meaningUrdu": "پودے کی شاخ"
+          }
+        ]
+      },
+      {
+        "verseIndex": 52,
+        "explanationUrdu": "حکمران طبقے نے نسل، قومیت اور مذہب جیسی چیزوں کو لوگوں کو بہکانے اور تقسیم کرنے کے لیے استعمال کیا ہے۔",
+        "englishTranslation": "Race, nationality, church, empire, civilization, color; the masters have chosen and created these intoxicants well.",
+        "difficultWords": [
+          {
+            "term": "خواجگی",
+            "meaningUrdu": "حکمرانی"
+          },
+          {
+            "term": "مُسکِرات",
+            "meaningUrdu": "نشہ آور چیزیں"
+          }
+        ]
+      },
+      {
+        "verseIndex": 53,
+        "explanationUrdu": "انسان خیالی نظریات کے پیچھے اپنی جان گنوا بیٹھا اور اس نشے میں اپنی زندگی کی اصل پونجی ضائع کر دی۔",
+        "englishTranslation": "The ignorant one died fighting for imaginary deities; in the pleasure of intoxication, you squandered the cash of life.",
+        "difficultWords": [
+          {
+            "term": "ناداں",
+            "meaningUrdu": "بے وقوف"
+          },
+          {
+            "term": "سُکر",
+            "meaningUrdu": "نشہ"
+          },
+          {
+            "term": "نقدِ حیات",
+            "meaningUrdu": "زندگی کی اصل پونجی"
+          }
+        ]
+      },
+      {
+        "verseIndex": 54,
+        "explanationUrdu": "سرمایہ دار اپنی چالاکیوں سے جیت گیا اور مزدور اپنی سادگی کی وجہ سے ہار گیا۔",
+        "englishTranslation": "The capitalist won the game through deceitful moves; the laborer was defeated due to extreme simplicity.",
+        "difficultWords": [
+          {
+            "term": "مکر",
+            "meaningUrdu": "فریب"
+          },
+          {
+            "term": "سرمایہ‌دار",
+            "meaningUrdu": "دولت مند طبقہ"
+          }
+        ]
+      },
+      {
+        "verseIndex": 55,
+        "explanationUrdu": "اب دنیا کا نظام بدل رہا ہے اور مشرق و مغرب میں ایک نئے دور کا آغاز ہو رہا ہے۔",
+        "englishTranslation": "Rise, for now the assembly of the world has a different style; in the East and the West, your era is beginning.",
+        "difficultWords": [
+          {
+            "term": "بزمِ جہاں",
+            "meaningUrdu": "دنیا کی محفل"
+          },
+          {
+            "term": "دَور",
+            "meaningUrdu": "زمانہ"
+          }
+        ]
+      },
+      {
+        "verseIndex": 56,
+        "explanationUrdu": "بلند ہمت انسان معمولی چیزوں پر قناعت نہیں کرتا، تو کب تک چھوٹی چیزوں میں خوش رہے گا۔",
+        "englishTranslation": "High ambition does not even accept the ocean; like a bud, O heedless one, how long will you keep dew in your skirt?",
+        "difficultWords": [
+          {
+            "term": "ہمّتِ عالی",
+            "meaningUrdu": "بلند حوصلہ"
+          },
+          {
+            "term": "غُنچہ‌ساں",
+            "meaningUrdu": "کلی کی طرح"
+          }
+        ]
+      },
+      {
+        "verseIndex": 57,
+        "explanationUrdu": "اب عوام کی بیداری کا وقت ہے، پرانے قصے کہانیوں میں وقت ضائع کرنے کا فائدہ نہیں۔",
+        "englishTranslation": "The song of the awakening of the masses is the means of joy; how long the sleep-inducing tales of Alexander and Jam?",
+        "difficultWords": [
+          {
+            "term": "بیداریِ جمہور",
+            "meaningUrdu": "عوام کا جاگنا"
+          },
+          {
+            "term": "سامانِ عیش",
+            "meaningUrdu": "خوشی کا سامان"
+          }
+        ]
+      },
+      {
+        "verseIndex": 58,
+        "explanationUrdu": "ایک نیا سورج طلوع ہو رہا ہے، اب پرانے ختم ہونے والے ستاروں پر رونے کا وقت نہیں۔",
+        "englishTranslation": "A fresh sun has been born from the womb of the world; O sky! How long the mourning for the sunken stars?",
+        "difficultWords": [
+          {
+            "term": "بطنِ گیتی",
+            "meaningUrdu": "دنیا کا پیٹ"
+          },
+          {
+            "term": "ماتم",
+            "meaningUrdu": "غم منانا"
+          }
+        ]
+      },
+      {
+        "verseIndex": 59,
+        "explanationUrdu": "انسان نے غلامی کی زنجیریں توڑ دی ہیں، اب اسے جنت سے دوری کا غم نہیں کرنا چاہیے۔",
+        "englishTranslation": "Human nature has broken all chains; how long will the eye of Adam weep over the distance from Paradise?",
+        "difficultWords": [
+          {
+            "term": "فطرتِ انساں",
+            "meaningUrdu": "انسان کی طبیعت"
+          },
+          {
+            "term": "چشمِ آدم",
+            "meaningUrdu": "انسان کی آنکھ"
+          }
+        ]
+      },
+      {
+        "verseIndex": 60,
+        "explanationUrdu": "بہار باغبان سے پوچھ رہی ہے کہ پھولوں کے زخموں پر مرہم رکھنے کا یہ سلسلہ کب تک جاری رہے گا، یعنی کب تک یہ تکلیفیں ختم ہوں گی۔",
+        "englishTranslation": "Spring says to the remedy-seeking gardener, how long will you continue to seek a cure for the wounds of the flowers?",
+        "difficultWords": [
+          {
+            "term": "چارہ فرما",
+            "meaningUrdu": "علاج کرنے والا"
+          },
+          {
+            "term": "تدبیرِ مرہم",
+            "meaningUrdu": "مرہم لگانے کا طریقہ"
+          }
+        ]
+      },
+      {
+        "verseIndex": 61,
+        "explanationUrdu": "اے نادان کیڑے، شمع کے گرد گھومنا چھوڑ دے اور اپنی فطرت کی روشنی میں خود کو آباد کر۔",
+        "englishTranslation": "O ignorant worm! Be free from the circling of the candle, and dwell within the illuminating field of your own nature.",
+        "difficultWords": [
+          {
+            "term": "کرمکِ ناداں",
+            "meaningUrdu": "نا سمجھ کیڑا"
+          },
+          {
+            "term": "طوافِ شمع",
+            "meaningUrdu": "شمع کے گرد گھومنا"
+          },
+          {
+            "term": "تجلّی زار",
+            "meaningUrdu": "روشنی کا مقام"
+          }
+        ]
+      },
+      {
+        "verseIndex": 62,
+        "explanationUrdu": "مجھے ترک و عرب کی کہانیاں سنانے کی ضرورت نہیں، کیونکہ مسلمانوں کا درد اور ان کی کیفیت مجھ سے چھپی ہوئی نہیں ہے۔",
+        "englishTranslation": "Why do you tell me the tales of the Turks and Arabs? The passion and harmony of the Muslims is not hidden from me.",
+        "difficultWords": [
+          {
+            "term": "پنہاں",
+            "meaningUrdu": "چھپا ہوا"
+          },
+          {
+            "term": "سوز و ساز",
+            "meaningUrdu": "درد اور کیفیت"
+          }
+        ]
+      },
+      {
+        "verseIndex": 63,
+        "explanationUrdu": "عیسائیوں نے حضرت ابراہیم علیہ السلام کی میراث پر قبضہ کر لیا ہے اور حجاز کی مٹی اب کلیسا کی بنیاد بن گئی ہے۔",
+        "englishTranslation": "The children of the Trinity have taken away the heritage of Abraham; the dust of Hijaz has become the foundation brick of the church.",
+        "difficultWords": [
+          {
+            "term": "تثلیث",
+            "meaningUrdu": "عیسائی عقیدہ تین خدا"
+          },
+          {
+            "term": "میراثِ خلیل",
+            "meaningUrdu": "حضرت ابراہیم کی وراثت"
+          },
+          {
+            "term": "خشتِ بنیاد",
+            "meaningUrdu": "بنیاد کی اینٹ"
+          }
+        ]
+      },
+      {
+        "verseIndex": 64,
+        "explanationUrdu": "مسلمانوں کی شان و شوکت ختم ہو گئی ہے اور جو لوگ کبھی ناز و انداز والے تھے، آج وہ دوسروں کے محتاج ہو گئے ہیں۔",
+        "englishTranslation": "The tulip-colored crown has been disgraced in the world; those who were all pride are today forced into supplication.",
+        "difficultWords": [
+          {
+            "term": "رُسوا",
+            "meaningUrdu": "بدنام"
+          },
+          {
+            "term": "کُلاہِ لالہ رنگ",
+            "meaningUrdu": "سرخ رنگ کی ٹوپی یا شان و شوکت"
+          },
+          {
+            "term": "مجبورِ نیاز",
+            "meaningUrdu": "عاجزی کرنے پر مجبور"
+          }
+        ]
+      },
+      {
+        "verseIndex": 65,
+        "explanationUrdu": "مسلمان اب مغرب کی شراب (فکری گمراہی) لے رہے ہیں، جس کی حرارت اتنی تیز ہے کہ وہ ایمان کی مٹکوں کو پگھلا دیتی ہے۔",
+        "englishTranslation": "Persia is taking from the wine-sellers of the West that rebellious wine whose heat melts the wine-jar.",
+        "difficultWords": [
+          {
+            "term": "مے فروشانِ فرنگستاں",
+            "meaningUrdu": "مغربی شراب بیچنے والے"
+          },
+          {
+            "term": "مِینا گداز",
+            "meaningUrdu": "شراب کی صراحی کو پگھلانے والی"
+          }
+        ]
+      },
+      {
+        "verseIndex": 66,
+        "explanationUrdu": "مغربی حکمت نے ملت کو اس طرح ٹکڑے ٹکڑے کر دیا ہے جیسے سہاگہ سونے کو ریزہ ریزہ کر دیتا ہے۔",
+        "englishTranslation": "This has been the state of the nation due to Western wisdom, just as borax breaks gold into pieces.",
+        "difficultWords": [
+          {
+            "term": "حکمتِ مغرب",
+            "meaningUrdu": "مغربی فلسفہ و دانش"
+          },
+          {
+            "term": "گاز",
+            "meaningUrdu": "سہاگہ"
+          }
+        ]
+      },
+      {
+        "verseIndex": 67,
+        "explanationUrdu": "مسلمانوں کا خون پانی کی طرح سستا ہو گیا ہے، اور تم اس پر پریشان ہو کیونکہ تم حقیقت سے ناواقف ہو۔",
+        "englishTranslation": "The blood of the Muslim has become cheap like water; you are restless because your heart does not know the secret.",
+        "difficultWords": [
+          {
+            "term": "مانندِ آب",
+            "meaningUrdu": "پانی کی طرح"
+          },
+          {
+            "term": "ارزاں",
+            "meaningUrdu": "سستا"
+          },
+          {
+            "term": "مُضطرب",
+            "meaningUrdu": "بے چین"
+          },
+          {
+            "term": "دانائے راز",
+            "meaningUrdu": "راز جاننے والا"
+          }
+        ]
+      },
+      {
+        "verseIndex": 68,
+        "explanationUrdu": "مولانا رومی فرماتے ہیں کہ جب کوئی پرانی عمارت کو آباد کرتے ہیں تو وہ پہلے اس کی بنیاد کو گرا دیتے ہیں۔",
+        "englishTranslation": "Rumi said, 'Whoever builds an old structure, do you not know that they first destroy that foundation?'",
+        "difficultWords": [
+          {
+            "term": "بِناے کُہنہ",
+            "meaningUrdu": "پرانی عمارت"
+          },
+          {
+            "term": "ویراں",
+            "meaningUrdu": "برباد"
+          }
+        ]
+      },
+      {
+        "verseIndex": 69,
+        "explanationUrdu": "ملک تو ہاتھ سے نکل گیا لیکن اس سے ملت کی آنکھیں کھل گئیں۔ اے غافل، خدا نے تجھے بصیرت دی ہے، اس پر غور کر۔",
+        "englishTranslation": "'The country was lost from the hands, but the eyes of the nation opened.' God has given you eyes, O heedless one, look into it.",
+        "difficultWords": [
+          {
+            "term": "مِلّت",
+            "meaningUrdu": "قوم"
+          },
+          {
+            "term": "چشمے",
+            "meaningUrdu": "آنکھیں"
+          },
+          {
+            "term": "غافل",
+            "meaningUrdu": "بے خبر"
+          }
+        ]
+      },
+      {
+        "verseIndex": 70,
+        "explanationUrdu": "شاعر کہتا ہے کہ کسی کے سامنے ہاتھ پھیلانے سے بہتر ہے کہ انسان اپنی عزتِ نفس کو برقرار رکھے، چاہے اسے شکست ہی کیوں نہ ہو۔ اے کمزور انسان، اپنی ضرورتیں کسی بادشاہ کے سامنے پیش نہ کر۔",
+        "englishTranslation": "Better is defeat than the begging of a mummy-seeker; O wingless ant, do not take your needs before a Solomon.",
+        "difficultWords": [
+          {
+            "term": "مومیائی",
+            "meaningUrdu": "ایک دوا جو ہڈی جوڑنے کے کام آتی ہے، یہاں مراد معمولی چیز ہے"
+          },
+          {
+            "term": "گدائی",
+            "meaningUrdu": "مانگنا"
+          },
+          {
+            "term": "مُورِ بے پر",
+            "meaningUrdu": "پروں کے بغیر چیونٹی، کمزور انسان"
+          },
+          {
+            "term": "حاجتے",
+            "meaningUrdu": "ضرورت"
+          }
+        ]
+      },
+      {
+        "verseIndex": 71,
+        "explanationUrdu": "مشرق کی کامیابی کا راز مسلمانوں کے باہمی اتحاد اور نظم و ضبط میں پوشیدہ ہے، لیکن ایشیا کے لوگ ابھی تک اس حقیقت سے ناواقف ہیں۔",
+        "englishTranslation": "The connection and discipline of the white (pure) nation is the salvation of the East; the people of Asia are still unaware of this point.",
+        "difficultWords": [
+          {
+            "term": "ربط و ضبط",
+            "meaningUrdu": "میل جول اور نظم و نسق"
+          },
+          {
+            "term": "مِلّتِ بیضا",
+            "meaningUrdu": "روشن ملت، اسلام"
+          },
+          {
+            "term": "نکتے",
+            "meaningUrdu": "باریک بات"
+          }
+        ]
+      },
+      {
+        "verseIndex": 72,
+        "explanationUrdu": "سیاست کو چھوڑ کر دین کے دائرے میں آ جاؤ، کیونکہ دنیاوی دولت اور حکومت صرف دین کی حفاظت کا ایک نتیجہ ہے۔",
+        "englishTranslation": "Then leave politics and enter the fortress of religion; country and wealth are only a fruit of the protection of the sanctuary.",
+        "difficultWords": [
+          {
+            "term": "حصارِ دیں",
+            "meaningUrdu": "دین کا قلعہ"
+          },
+          {
+            "term": "حِفظِ حرم",
+            "meaningUrdu": "مقدس مقامات کی حفاظت"
+          },
+          {
+            "term": "ثمر",
+            "meaningUrdu": "پھل"
+          }
+        ]
+      },
+      {
+        "verseIndex": 73,
+        "explanationUrdu": "تمام مسلمانوں کو چاہیے کہ وہ نیل کے کنارے سے لے کر کاشغر کی زمین تک، اسلام کے مقدس مقامات کی حفاظت کے لیے ایک ہو جائیں۔",
+        "englishTranslation": "Let Muslims be one for the protection of the sanctuary, from the shores of the Nile to the land of Kashgar.",
+        "difficultWords": [
+          {
+            "term": "پاسبانی",
+            "meaningUrdu": "حفاظت"
+          },
+          {
+            "term": "ساحل",
+            "meaningUrdu": "کنارہ"
+          },
+          {
+            "term": "خاکِ کاشغر",
+            "meaningUrdu": "کاشغر کی زمین"
+          }
+        ]
+      },
+      {
+        "verseIndex": 74,
+        "explanationUrdu": "جو بھی رنگ و نسل کا فرق کرے گا وہ تباہ ہو جائے گا، چاہے وہ خیمہ نشین ترک ہو یا اعلیٰ خاندان کا عرب۔",
+        "englishTranslation": "Whoever makes a distinction of color and blood will be erased; whether he is a tent-dwelling Turk or an Arab of noble lineage.",
+        "difficultWords": [
+          {
+            "term": "امتیاز",
+            "meaningUrdu": "فرق"
+          },
+          {
+            "term": "تُرکِ خرگاہی",
+            "meaningUrdu": "خیمے میں رہنے والا ترک"
+          },
+          {
+            "term": "والا گُہر",
+            "meaningUrdu": "اعلیٰ نسل کا"
+          }
+        ]
+      },
+      {
+        "verseIndex": 75,
+        "explanationUrdu": "اگر مسلمانوں نے اپنی نسل کو مذہب پر ترجیح دی تو وہ دنیا سے اس طرح مٹ جائیں گے جیسے راستے کی دھول اڑ جاتی ہے۔",
+        "englishTranslation": "If the race of the Muslim becomes superior to religion, you will fly away from the world like the dust of the path.",
+        "difficultWords": [
+          {
+            "term": "مُقّدم",
+            "meaningUrdu": "پہلے، فوقیت رکھنے والا"
+          },
+          {
+            "term": "مانند",
+            "meaningUrdu": "طرح"
+          },
+          {
+            "term": "خاکِ رہ گزر",
+            "meaningUrdu": "راستے کی مٹی"
+          }
+        ]
+      },
+      {
+        "verseIndex": 76,
+        "explanationUrdu": "خلافت کو دوبارہ قائم کرنے کے لیے ضروری ہے کہ کہیں سے اپنے بزرگوں جیسا جذبہ اور ہمت تلاش کر کے لاؤ۔",
+        "englishTranslation": "So that the foundation of the Caliphate may be established in the world again, go find and bring the heart and courage of the ancestors from somewhere.",
+        "difficultWords": [
+          {
+            "term": "بِنا",
+            "meaningUrdu": "بنیاد"
+          },
+          {
+            "term": "اُستوار",
+            "meaningUrdu": "مضبوط"
+          },
+          {
+            "term": "اسلاف",
+            "meaningUrdu": "بزرگ"
+          }
+        ]
+      },
+      {
+        "verseIndex": 77,
+        "explanationUrdu": "اے وہ شخص جو ظاہر اور باطن میں فرق نہیں کر سکتا، ہوشیار ہو جا۔ اے ابوبکر اور علی کے نام لیوا، ہوشیار ہو جا۔",
+        "englishTranslation": "O you who do not distinguish the hidden from the manifest, be alert; O captive of Abu Bakr and Ali, be alert.",
+        "difficultWords": [
+          {
+            "term": "نشناسی",
+            "meaningUrdu": "نہیں پہچانتے"
+          },
+          {
+            "term": "خفی",
+            "meaningUrdu": "چھپی ہوئی چیز"
+          },
+          {
+            "term": "جلی",
+            "meaningUrdu": "ظاہر چیز"
+          },
+          {
+            "term": "ہُشیار باش",
+            "meaningUrdu": "خبردار ہو جاؤ"
+          }
+        ]
+      },
+      {
+        "verseIndex": 78,
+        "explanationUrdu": "عشق کا کام فریاد کرنا تھا وہ تو ہو چکا، اب ذرا صبر سے کام لے کر دیکھ کہ اس فریاد کا کیا اثر ہوتا ہے۔",
+        "englishTranslation": "It was necessary for love to cry out, and that has been done; now hold your heart and see the effect of the cry.",
+        "difficultWords": [
+          {
+            "term": "لازم",
+            "meaningUrdu": "ضروری"
+          },
+          {
+            "term": "تاثیر",
+            "meaningUrdu": "اثر"
+          }
+        ]
+      },
+      {
+        "verseIndex": 79,
+        "explanationUrdu": "تم نے دریا کے بہاؤ کی تیزی دیکھی، اب دیکھو کہ وہی بے چین لہر کس طرح زنجیر بن جاتی ہے۔",
+        "englishTranslation": "You saw the rise of the river's speed; now see how the restless wave becomes a chain.",
+        "difficultWords": [
+          {
+            "term": "سطوَتِ رفتار",
+            "meaningUrdu": "چلنے کی شان و شوکت"
+          },
+          {
+            "term": "عروج",
+            "meaningUrdu": "بلندی"
+          },
+          {
+            "term": "موجِ مُضطر",
+            "meaningUrdu": "بے چین لہر"
+          }
+        ]
+      },
+      {
+        "verseIndex": 80,
+        "explanationUrdu": "اسلام نے جس آزادی کا خواب دیکھا تھا، اے مسلمان! اب تو اس خواب کا عملی نتیجہ اور حقیقت دیکھ۔",
+        "englishTranslation": "The dream of universal freedom that Islam had seen, O Muslim, look today at the interpretation of that dream.",
+        "difficultWords": [
+          {
+            "term": "حُریّت",
+            "meaningUrdu": "آزادی"
+          },
+          {
+            "term": "تعبیر",
+            "meaningUrdu": "خواب کا نتیجہ یا حقیقت"
+          }
+        ]
+      },
+      {
+        "verseIndex": 81,
+        "explanationUrdu": "یہ پرانی دنیا اپنی راکھ سے دوبارہ زندگی حاصل کرتی ہے، جس طرح سمندر اپنی لہروں سے وجود پاتا ہے، اس تجدید کو دیکھ۔",
+        "englishTranslation": "The ocean finds the means of existence from its own ashes; look at this ancient world, which is born again after dying.",
+        "difficultWords": [
+          {
+            "term": "خاکستر",
+            "meaningUrdu": "راکھ"
+          },
+          {
+            "term": "سامانِ وجود",
+            "meaningUrdu": "ہونے کا سامان"
+          },
+          {
+            "term": "جہانِ پِیر",
+            "meaningUrdu": "پرانی دنیا"
+          }
+        ]
+      },
+      {
+        "verseIndex": 82,
+        "explanationUrdu": "میری باتوں کے آئینے میں غور سے دیکھ، تجھے مستقبل کے آنے والے وقت کی ایک دھندلی سی جھلک نظر آئے گی۔",
+        "englishTranslation": "Opening your eyes, in the mirror of my speech, look at a faint image of the coming age.",
+        "difficultWords": [
+          {
+            "term": "آئینۂ گفتار",
+            "meaningUrdu": "بات چیت کا آئینہ"
+          },
+          {
+            "term": "دَور",
+            "meaningUrdu": "زمانہ"
+          }
+        ]
+      },
+      {
+        "verseIndex": 83,
+        "explanationUrdu": "آسمان کے پاس ایک اور آزمایا ہوا فتنہ موجود ہے، تقدیر کے سامنے انسان کی تدبیر کی ناکامی کو دیکھ۔",
+        "englishTranslation": "The sky has yet another tested trial; look at the disgrace of human planning before destiny.",
+        "difficultWords": [
+          {
+            "term": "آزمودہ",
+            "meaningUrdu": "پرکھا ہوا"
+          },
+          {
+            "term": "گردُوں",
+            "meaningUrdu": "آسمان"
+          },
+          {
+            "term": "رُسوائیِ تدبیر",
+            "meaningUrdu": "تدبیر کی ناکامی"
+          }
+        ]
+      },
+      {
+        "verseIndex": 84,
+        "explanationUrdu": "اے مسلمان! تو مسلمان ہے، اپنے دل کو آرزو سے آباد رکھ اور ہر وقت اللہ کے اس وعدے کو یاد رکھ کہ وہ وعدہ خلافی نہیں کرتا۔",
+        "englishTranslation": "You are a Muslim, keep your heart inhabited by desire; keep the 'He does not break the promise' before your eyes at all times.",
+        "difficultWords": [
+          {
+            "term": "مسلم استی",
+            "meaningUrdu": "تو مسلمان ہے"
+          },
+          {
+            "term": "آرزو",
+            "meaningUrdu": "خواہش"
+          },
+          {
+            "term": "پیشِ نظر",
+            "meaningUrdu": "سامنے"
+          }
+        ]
+      }
+    ]
+  }
+}

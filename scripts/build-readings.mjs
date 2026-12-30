@@ -122,6 +122,16 @@ function normalizeHistoricalContext(draft) {
 
 function collectionLevelHistoricalContext(draft) {
   const collection = draft.source?.collection || "";
+  if (collection.includes("بانگِ درا")) {
+    return {
+      period: "Published in Bang-e-Dra, 1924",
+      place: "Unknown",
+      summaryUrdu: "یہ نظم بانگِ درا میں شامل ہے، جو ۱۹۲۴ میں شائع ہوئی۔ اس نظم کے لکھے جانے کی خاص تاریخ اور مقام کی ابھی تصدیق نہیں ہوئی، اس لیے یہ پوری کتاب کا عمومی پس منظر ہے۔",
+      summaryEnglish: "This poem appears in Bang-e-Dra, published in 1924. The exact writing date and place for this specific poem are not verified in the local source metadata, so this is collection-level context rather than a poem-specific claim.",
+      confidence: "likely",
+      sourceNote: "Collection-level publication context only; exact poem-specific writing date and place are unknown."
+    };
+  }
   if (!collection.includes("بالِ جبریل")) return null;
 
   return {

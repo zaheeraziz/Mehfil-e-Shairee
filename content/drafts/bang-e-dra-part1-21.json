@@ -1,0 +1,402 @@
+{
+  "schemaVersion": 1,
+  "id": "bang-e-dra-part1-21",
+  "status": "draft",
+  "generatedAt": "2026-12-30T05:01:48.301Z",
+  "generator": {
+    "provider": "google-gemini-ai-studio",
+    "model": "gemini-3.1-flash-lite"
+  },
+  "usage": {
+    "source": "generateContent.usageMetadata",
+    "inputTokens": 1151,
+    "cachedInputTokens": 0,
+    "outputTokens": 2582,
+    "thinkingTokens": 0,
+    "totalTokens": 3733
+  },
+  "cost": {
+    "currency": "USD",
+    "tier": "paid-standard",
+    "inputUsd": 0.00028775,
+    "uncachedInputUsd": 0.00028775,
+    "cachedInputUsd": 0,
+    "outputUsd": 0.003873,
+    "totalUsd": 0.00416075,
+    "rates": {
+      "inputPerMillionTokens": 0.25,
+      "cachedInputPerMillionTokens": 0.025,
+      "outputPerMillionTokens": 1.5,
+      "outputIncludesThinking": true
+    },
+    "pricingCheckedOn": "2026-06-25",
+    "pricingSourceUrl": "https://ai.google.dev/gemini-api/docs/pricing"
+  },
+  "source": {
+    "id": "bang-e-dra-part1-21",
+    "title": "درد عشق",
+    "sourceUrl": "https://www.allamaiqbal.com/poetry.php?bookbup=22&conType=ur&lang=4&lang_code=ur&orderno=21",
+    "legacySourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bang/text/part01/21.htm",
+    "sequence": 21,
+    "section": {
+      "key": "part1",
+      "kind": "poem",
+      "collection": "بانگِ درا · حصہ اول (۱۹۰۵ء تک)"
+    },
+    "collection": "بانگِ درا · حصہ اول (۱۹۰۵ء تک)",
+    "sourceChecked": true,
+    "importStatus": "reviewed_against_iqbal_academy_html",
+    "reviewNotes": [
+      "Promoted from full-book Academy import for batch generation.",
+      "Generated explanation, translation, context, and word meanings still require editorial review before public use."
+    ],
+    "lineCount": 26,
+    "comparedLineCount": 26,
+    "verses": [
+      {
+        "lines": [
+          "اے دردِ عشق! ہے گُہرِ آب دار تُو",
+          "نامحرموں میں دیکھ نہ ہو آشکار تُو!"
+        ],
+        "stanza": 1
+      },
+      {
+        "lines": [
+          "پنہاں تہِ نقاب تری جلوہ گاہ ہے",
+          "ظاہر پرست محفلِ نَو کی نگاہ ہے"
+        ],
+        "stanza": 1
+      },
+      {
+        "lines": [
+          "آئی نئی ہوا چمنِ ہست و بود میں",
+          "اے دردِ عشق! اب نہیں لذّت نمود میں"
+        ],
+        "stanza": 1
+      },
+      {
+        "lines": [
+          "ہاں، خود نمائیوں کی تجھے جُستجو نہ ہو",
+          "منّت پذیر نالۂ بُلبل کا تُو نہ ہو!"
+        ],
+        "stanza": 1
+      },
+      {
+        "lines": [
+          "خالی شرابِ عشق سے لالے کا جام ہو",
+          "پانی کی بوند گریۂ شبنم کا نام ہو"
+        ],
+        "stanza": 1
+      },
+      {
+        "lines": [
+          "پنہاں دُرونِ سینہ کہیں راز ہو ترا",
+          "اشکِ جگر گداز نہ غمّاز ہو ترا"
+        ],
+        "stanza": 1
+      },
+      {
+        "lines": [
+          "گویا زبانِ شاعرِ رنگیں بیاں نہ ہو",
+          "آوازِ نَے میں شکوۂ فُرقت نہاں نہ ہو"
+        ],
+        "stanza": 1
+      },
+      {
+        "lines": [
+          "یہ دَور نُکتہ چیں ہے، کہیں چھُپ کے بیٹھ رہ",
+          "جس دل میں تُو مکیں ہے، وہیں چھپ کے بیٹھ رہ"
+        ],
+        "stanza": 1
+      },
+      {
+        "lines": [
+          "غافل ہے تجھ سے حیرتِ علم آفریدہ دیکھ!",
+          "جویا نہیں تری نگہِ نا رسیدہ دیکھ"
+        ],
+        "stanza": 2
+      },
+      {
+        "lines": [
+          "رہنے دے جُستجو میں خیالِ بلند کو",
+          "حیرت میں چھوڑ دیدۂ حکمت پسند کو"
+        ],
+        "stanza": 2
+      },
+      {
+        "lines": [
+          "جس کی بہار تُو ہو یہ ایسا چمن نہیں",
+          "قابل تری نمود کے یہ انجمن نہیں"
+        ],
+        "stanza": 2
+      },
+      {
+        "lines": [
+          "یہ انجمن ہے کُشتۂ نظّارۂ مجاز",
+          "مقصد تری نگاہ کا خلوت سرائے راز"
+        ],
+        "stanza": 2
+      },
+      {
+        "lines": [
+          "ہر دل مئے خیال کی مستی سے چُور ہے",
+          "کچھ اور آجکل کے کلیموں کا طُور ہے"
+        ],
+        "stanza": 2
+      }
+    ],
+    "verification": {
+      "source": "Iqbal Academy Pakistan Unicode HTML",
+      "checkedOn": "2026-12-30",
+      "note": "Promoted from the full-book Academy import for batch generation."
+    }
+  },
+  "annotations": {
+    "verseAnnotations": [
+      {
+        "verseIndex": 0,
+        "explanationUrdu": "شاعر دردِ عشق کو ایک قیمتی موتی سے تشبیہ دے رہا ہے اور اسے نصیحت کر رہا ہے کہ وہ غیروں کے سامنے ظاہر نہ ہو۔",
+        "englishTranslation": "O pain of love! You are a lustrous pearl; see that you are not revealed among the uninitiated!",
+        "difficultWords": [
+          {
+            "term": "گُہرِ آب دار",
+            "meaningUrdu": "چمکدار موتی"
+          },
+          {
+            "term": "نامحرموں",
+            "meaningUrdu": "ناواقف لوگ"
+          },
+          {
+            "term": "آشکار",
+            "meaningUrdu": "ظاہر"
+          }
+        ]
+      },
+      {
+        "verseIndex": 1,
+        "explanationUrdu": "یہاں دردِ عشق کی پوشیدگی پر زور دیا گیا ہے کہ اس کا مقام پردے کے پیچھے ہے، جبکہ موجودہ دور کے لوگ صرف ظاہری چیزوں کو دیکھتے ہیں۔",
+        "englishTranslation": "Your place of manifestation is hidden beneath a veil; the gaze of the new assembly is a worshipper of the external.",
+        "difficultWords": [
+          {
+            "term": "پنہاں",
+            "meaningUrdu": "چھپا ہوا"
+          },
+          {
+            "term": "جلوہ گاہ",
+            "meaningUrdu": "ظہور کی جگہ"
+          },
+          {
+            "term": "ظاہر پرست",
+            "meaningUrdu": "صرف ظاہری شکل و صورت کو اہمیت دینے والا"
+          }
+        ]
+      },
+      {
+        "verseIndex": 2,
+        "explanationUrdu": "دنیا کی بدلتی ہوئی ہواؤں کے تناظر میں شاعر کہتا ہے کہ اب دکھاوے میں وہ لطف باقی نہیں رہا۔",
+        "englishTranslation": "A new wind has come into the garden of existence; O pain of love! Now there is no pleasure in display.",
+        "difficultWords": [
+          {
+            "term": "چمنِ ہست و بود",
+            "meaningUrdu": "دنیا کا باغ"
+          },
+          {
+            "term": "نمود",
+            "meaningUrdu": "دکھاوا"
+          }
+        ]
+      },
+      {
+        "verseIndex": 3,
+        "explanationUrdu": "دردِ عشق کو تلقین کی جا رہی ہے کہ وہ خود کو ظاہر کرنے کی کوشش نہ کرے اور نہ ہی کسی کی تعریف کا محتاج ہو۔",
+        "englishTranslation": "Yes, may you not have a desire for self-display; may you not be beholden to the lament of the nightingale!",
+        "difficultWords": [
+          {
+            "term": "خود نمائیوں",
+            "meaningUrdu": "اپنے آپ کو دکھانے کے عمل"
+          },
+          {
+            "term": "منّت پذیر",
+            "meaningUrdu": "احسان مند"
+          }
+        ]
+      },
+      {
+        "verseIndex": 4,
+        "explanationUrdu": "یہاں عشق کی حقیقت کے کھو جانے کا ذکر ہے، جہاں اب صرف ظاہری اشکال باقی رہ گئی ہیں۔",
+        "englishTranslation": "May the cup of the tulip be empty of the wine of love; may the drop of water be merely the name of the dew's weeping.",
+        "difficultWords": [
+          {
+            "term": "لالے کا جام",
+            "meaningUrdu": "لالہ کے پھول کی پیالی"
+          },
+          {
+            "term": "گریۂ شبنم",
+            "meaningUrdu": "شبنم کا رونا"
+          }
+        ]
+      },
+      {
+        "verseIndex": 5,
+        "explanationUrdu": "شاعر نصیحت کرتا ہے کہ دردِ عشق کو سینے میں چھپا کر رکھنا چاہیے، اسے آنسوؤں کے ذریعے ظاہر نہیں کرنا چاہیے۔",
+        "englishTranslation": "May your secret be hidden somewhere within the breast; may your heart-melting tear not be an informer.",
+        "difficultWords": [
+          {
+            "term": "دُرونِ سینہ",
+            "meaningUrdu": "سینے کے اندر"
+          },
+          {
+            "term": "جگر گداز",
+            "meaningUrdu": "جگر کو پگھلانے والا"
+          },
+          {
+            "term": "غمّاز",
+            "meaningUrdu": "چغلی کھانے والا"
+          }
+        ]
+      },
+      {
+        "verseIndex": 6,
+        "explanationUrdu": "دردِ عشق کو شاعر کی زبان یا بانسری کی آواز سے دور رہنے کا مشورہ دیا گیا ہے تاکہ اس کا راز فاش نہ ہو۔",
+        "englishTranslation": "May you not be the tongue of the colorful-speaking poet; may the complaint of separation not be hidden in the sound of the flute.",
+        "difficultWords": [
+          {
+            "term": "رنگیں بیاں",
+            "meaningUrdu": "خوبصورت بیان کرنے والا"
+          },
+          {
+            "term": "شکوۂ فُرقت",
+            "meaningUrdu": "جدائی کی شکایت"
+          }
+        ]
+      },
+      {
+        "verseIndex": 7,
+        "explanationUrdu": "موجودہ دور کو نکتہ چینی کرنے والا قرار دے کر دردِ عشق کو چھپ کر رہنے کی تاکید کی گئی ہے۔",
+        "englishTranslation": "This age is critical, stay hidden somewhere; in whichever heart you reside, stay hidden right there.",
+        "difficultWords": [
+          {
+            "term": "دَور",
+            "meaningUrdu": "زمانہ"
+          },
+          {
+            "term": "نُکتہ چیں",
+            "meaningUrdu": "عیب نکالنے والا"
+          },
+          {
+            "term": "مکیں",
+            "meaningUrdu": "رہنے والا"
+          }
+        ]
+      },
+      {
+        "verseIndex": 8,
+        "explanationUrdu": "علم اور عقل کے دعویداروں کی غفلت کی طرف اشارہ ہے کہ وہ عشق کی حقیقت سے ناواقف ہیں۔",
+        "englishTranslation": "See, the wonder created by knowledge is oblivious to you! See, it is not a seeker of your unreached gaze.",
+        "difficultWords": [
+          {
+            "term": "غافل",
+            "meaningUrdu": "بے خبر"
+          },
+          {
+            "term": "حیرتِ علم آفریدہ",
+            "meaningUrdu": "علم سے پیدا ہونے والی حیرت"
+          },
+          {
+            "term": "جویا",
+            "meaningUrdu": "تلاش کرنے والا"
+          }
+        ]
+      },
+      {
+        "verseIndex": 9,
+        "explanationUrdu": "عقل اور حکمت کے پیروکاروں کو عشق کی تلاش سے دور رہنے کا مشورہ دیا گیا ہے۔",
+        "englishTranslation": "Let the high thought remain in search; leave the wisdom-loving eye in wonder.",
+        "difficultWords": [
+          {
+            "term": "جُستجو",
+            "meaningUrdu": "تلاش"
+          },
+          {
+            "term": "خیالِ بلند",
+            "meaningUrdu": "اونچا خیال"
+          },
+          {
+            "term": "دیدۂ حکمت پسند",
+            "meaningUrdu": "حکمت کو پسند کرنے والی آنکھ"
+          }
+        ]
+      },
+      {
+        "verseIndex": 10,
+        "explanationUrdu": "یہ دنیا عشق کے اظہار کے قابل نہیں ہے، اس لیے اسے یہاں ظاہر نہیں ہونا چاہیے۔",
+        "englishTranslation": "This is not such a garden of which you are the spring; this assembly is not worthy of your manifestation.",
+        "difficultWords": [
+          {
+            "term": "بہار",
+            "meaningUrdu": "موسمِ بہار"
+          },
+          {
+            "term": "انجمن",
+            "meaningUrdu": "محفل"
+          }
+        ]
+      },
+      {
+        "verseIndex": 11,
+        "explanationUrdu": "یہ محفل صرف ظاہری نظاروں میں کھوئی ہوئی ہے، جبکہ عشق کا مقام خلوت ہے۔",
+        "englishTranslation": "This assembly is a victim of the spectacle of the metaphorical; the goal of your gaze is the private chamber of the secret.",
+        "difficultWords": [
+          {
+            "term": "کُشتۂ نظّارۂ مجاز",
+            "meaningUrdu": "ظاہری نظاروں کا مارا ہوا"
+          },
+          {
+            "term": "خلوت سرائے راز",
+            "meaningUrdu": "راز کی تنہائی کی جگہ"
+          }
+        ]
+      },
+      {
+        "verseIndex": 12,
+        "explanationUrdu": "آج کل کے لوگوں کے عشق اور ان کے طور طریقوں پر طنز کیا گیا ہے۔",
+        "englishTranslation": "Every heart is intoxicated with the wine of imagination; the Mount Sinai of today's Moseses is something else.",
+        "difficultWords": [
+          {
+            "term": "مئے خیال",
+            "meaningUrdu": "خیال کی شراب"
+          },
+          {
+            "term": "کلیموں",
+            "meaningUrdu": "حضرت موسیٰ علیہ السلام کے پیروکار"
+          },
+          {
+            "term": "طُور",
+            "meaningUrdu": "کوہِ طور"
+          }
+        ]
+      }
+    ],
+    "reflectionQuestion": "Why does the poet suggest that 'pain of love' should remain hidden rather than being expressed or displayed in the current age?",
+    "takeaway": "The poem emphasizes the sanctity and inward nature of true love, suggesting that it is often misunderstood or trivialized by a world obsessed with external appearances and superficial knowledge.",
+    "themes": [
+      "Mysticism",
+      "Purity of Love",
+      "Critique of Materialism",
+      "Secrecy of Spiritual Experience"
+    ],
+    "historicalContext": {
+      "period": "بانگِ درا · حصہ اول (۱۹۰۵ء تک)",
+      "place": "Unknown",
+      "summaryUrdu": "یہ نظم علامہ اقبال کے ابتدائی کلام کے مجموعے 'بانگِ درا' کا حصہ ہے۔",
+      "summaryEnglish": "This poem is part of Allama Iqbal's early collection 'Bang-e-Dara'.",
+      "confidence": "likely",
+      "sourceNote": "The collection context is verified via Iqbal Academy Pakistan, but specific poem-level composition details are not provided."
+    },
+    "editorialWarnings": [
+      "The interpretation of 'pain of love' as a purely spiritual entity is a common literary reading but remains an interpretation.",
+      "The reference to 'Moseses' (کلیموں) is a metaphorical allusion and should not be taken as a literal historical claim.",
+      "The poem's tone is highly subjective and reflects the poet's philosophical stance during his early period."
+    ]
+  }
+}

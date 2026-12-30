@@ -1,0 +1,212 @@
+{
+  "schemaVersion": 1,
+  "id": "bang-e-dra-part1-03",
+  "status": "draft",
+  "generatedAt": "2026-12-30T04:54:28.843Z",
+  "generator": {
+    "provider": "google-gemini-ai-studio",
+    "model": "gemini-3.1-flash-lite"
+  },
+  "usage": {
+    "source": "generateContent.usageMetadata",
+    "inputTokens": 926,
+    "cachedInputTokens": 0,
+    "outputTokens": 1253,
+    "thinkingTokens": 0,
+    "totalTokens": 2179
+  },
+  "cost": {
+    "currency": "USD",
+    "tier": "paid-standard",
+    "inputUsd": 0.0002315,
+    "uncachedInputUsd": 0.0002315,
+    "cachedInputUsd": 0,
+    "outputUsd": 0.0018795,
+    "totalUsd": 0.002111,
+    "rates": {
+      "inputPerMillionTokens": 0.25,
+      "cachedInputPerMillionTokens": 0.025,
+      "outputPerMillionTokens": 1.5,
+      "outputIncludesThinking": true
+    },
+    "pricingCheckedOn": "2026-06-25",
+    "pricingSourceUrl": "https://ai.google.dev/gemini-api/docs/pricing"
+  },
+  "source": {
+    "id": "bang-e-dra-part1-03",
+    "title": "عہدِ طفلی",
+    "sourceUrl": "https://www.allamaiqbal.com/poetry.php?bookbup=22&conType=ur&lang=4&lang_code=ur&orderno=3",
+    "legacySourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bang/text/part01/03.htm",
+    "sequence": 3,
+    "section": {
+      "key": "part1",
+      "kind": "poem",
+      "collection": "بانگِ درا · حصہ اول (۱۹۰۵ء تک)"
+    },
+    "collection": "بانگِ درا · حصہ اول (۱۹۰۵ء تک)",
+    "sourceChecked": true,
+    "importStatus": "reviewed_against_iqbal_academy_html",
+    "reviewNotes": [
+      "Promoted from full-book Academy import for batch generation.",
+      "Generated explanation, translation, context, and word meanings still require editorial review before public use."
+    ],
+    "lineCount": 12,
+    "comparedLineCount": 12,
+    "verses": [
+      {
+        "lines": [
+          "تھے دیارِ نَو زمین و آسماں میرے لیے",
+          "وسعتِ آغوشِ مادَر اک جہاں میرے لیے"
+        ],
+        "stanza": 1
+      },
+      {
+        "lines": [
+          "تھی ہر اک جُنبش نشانِ لطفِ جاں میرے لیے",
+          "حرفِ بے مطلب تھی خود میری زباں میرے لیے"
+        ],
+        "stanza": 1
+      },
+      {
+        "lines": [
+          "درد، طفلی میں اگر کوئی رُلاتا تھا مجھے",
+          "شورشِ زنجیرِ در میں لُطف آتا تھا مجھے"
+        ],
+        "stanza": 1
+      },
+      {
+        "lines": [
+          "تکتے رہنا ہائے! وہ پہروں تلک سُوئے قمر",
+          "وہ پھٹے بادل میں بے آوازِ پا اُس کا سفر"
+        ],
+        "stanza": 2
+      },
+      {
+        "lines": [
+          "پُوچھنا رہ رہ کے اُس کے کوہ و صحرا کی خبر",
+          "اور وہ حیرت دروغِ مصلحت آمیز پر"
+        ],
+        "stanza": 2
+      },
+      {
+        "lines": [
+          "آنکھ وقفِ دید تھی، لب مائلِ گُفتار تھا",
+          "دل نہ تھا میرا، سراپا ذوقِ استفسار تھا"
+        ],
+        "stanza": 2
+      }
+    ],
+    "verification": {
+      "source": "Iqbal Academy Pakistan Unicode HTML",
+      "checkedOn": "2026-12-30",
+      "note": "Promoted from the full-book Academy import for batch generation."
+    }
+  },
+  "annotations": {
+    "verseAnnotations": [
+      {
+        "verseIndex": 0,
+        "explanationUrdu": "شاعر اپنے بچپن کے زمانے کو یاد کرتے ہوئے کہتا ہے کہ اس وقت دنیا بہت وسیع اور نئی معلوم ہوتی تھی، اور ماں کی گود ہی پوری کائنات کی وسعت رکھتی تھی۔",
+        "englishTranslation": "The earth and sky were new lands for me, the vastness of mother's embrace was a whole world for me.",
+        "difficultWords": [
+          {
+            "term": "دیارِ نَو",
+            "meaningUrdu": "نیا ملک یا نئی جگہ"
+          },
+          {
+            "term": "وسعتِ آغوشِ مادَر",
+            "meaningUrdu": "ماں کی گود کا پھیلاؤ"
+          }
+        ]
+      },
+      {
+        "verseIndex": 1,
+        "explanationUrdu": "بچپن میں ہر حرکت ایک نیا تجربہ اور خوشی کا باعث ہوتی تھی، اور اپنی زبان کے الفاظ کا مطلب سمجھنا ابھی باقی تھا۔",
+        "englishTranslation": "Every movement was a sign of the joy of life for me, my own language was a meaningless utterance for me.",
+        "difficultWords": [
+          {
+            "term": "جُنبش",
+            "meaningUrdu": "حرکت"
+          },
+          {
+            "term": "حرفِ بے مطلب",
+            "meaningUrdu": "بے معنی لفظ"
+          }
+        ]
+      },
+      {
+        "verseIndex": 2,
+        "explanationUrdu": "اگر بچپن میں کوئی تکلیف ہوتی تو رونا فطری تھا، لیکن دروازے کی زنجیر کی آواز میں ایک عجیب کشش محسوس ہوتی تھی۔",
+        "englishTranslation": "Pain, if it made me cry in childhood, the noise of the door chain used to bring me pleasure.",
+        "difficultWords": [
+          {
+            "term": "شورشِ زنجیرِ در",
+            "meaningUrdu": "دروازے کی زنجیر کا شور"
+          }
+        ]
+      },
+      {
+        "verseIndex": 3,
+        "explanationUrdu": "چاند کو گھنٹوں تک ٹکٹکی باندھ کر دیکھنا اور بادلوں کے پیچھے اس کی خاموش حرکت کا مشاہدہ کرنا بچپن کی یادگار سرگرمی تھی۔",
+        "englishTranslation": "Alas! That staring for hours at the moon, that journey of it through torn clouds without the sound of footsteps.",
+        "difficultWords": [
+          {
+            "term": "پہروں تلک",
+            "meaningUrdu": "کافی دیر تک"
+          },
+          {
+            "term": "سُوئے قمر",
+            "meaningUrdu": "چاند کی طرف"
+          }
+        ]
+      },
+      {
+        "verseIndex": 4,
+        "explanationUrdu": "چاند کے بارے میں سوالات کرنا اور اس کے بارے میں سنی ہوئی فرضی کہانیوں پر حیران ہونا بچپن کی معصومیت کی عکاسی کرتا ہے۔",
+        "englishTranslation": "Asking repeatedly for news of its mountains and deserts, and that wonder at the white lie told for convenience.",
+        "difficultWords": [
+          {
+            "term": "دروغِ مصلحت آمیز",
+            "meaningUrdu": "مصلحت کے تحت بولا گیا جھوٹ"
+          }
+        ]
+      },
+      {
+        "verseIndex": 5,
+        "explanationUrdu": "شاعر کہتا ہے کہ اس وقت میری آنکھیں صرف دیکھنے کے لیے تھیں اور دل میں ہر چیز کو جاننے کی شدید خواہش تھی۔",
+        "englishTranslation": "The eye was devoted to seeing, the lip was inclined to speech, my heart was not a heart, it was entirely a desire for inquiry.",
+        "difficultWords": [
+          {
+            "term": "وقفِ دید",
+            "meaningUrdu": "دیکھنے کے لیے مختص"
+          },
+          {
+            "term": "ذوقِ استفسار",
+            "meaningUrdu": "پوچھنے کا شوق"
+          }
+        ]
+      }
+    ],
+    "reflectionQuestion": "How does the poet's description of childhood curiosity reflect the transition from a state of wonder to a state of knowledge?",
+    "takeaway": "The poem illustrates how childhood is defined by sensory exploration, emotional simplicity, and an innate, unburdened desire to understand the world.",
+    "themes": [
+      "Childhood",
+      "Innocence",
+      "Curiosity",
+      "Nature",
+      "Nostalgia"
+    ],
+    "historicalContext": {
+      "period": "1905ء تک",
+      "place": "Unknown",
+      "summaryUrdu": "یہ نظم بانگِ درا کے پہلے حصے میں شامل ہے جو ۱۹۰۵ء تک کی تخلیقات پر مشتمل ہے۔",
+      "summaryEnglish": "This poem is included in the first part of Bang-e-Dara, which consists of works written up to 1905.",
+      "confidence": "likely",
+      "sourceNote": "Context derived from the collection title and publication metadata provided by Iqbal Academy Pakistan."
+    },
+    "editorialWarnings": [
+      "The interpretation of 'دروغِ مصلحت آمیز' as a reference to fairy tales told to children is a common literary reading but remains an interpretation.",
+      "The poem's specific composition date is not provided in the source metadata, only the collection period."
+    ]
+  }
+}

@@ -1,0 +1,129 @@
+{
+  "schemaVersion": 1,
+  "id": "bang-e-dra-part3-zarifana-15",
+  "status": "draft",
+  "generatedAt": "2026-12-30T05:56:02.196Z",
+  "generator": {
+    "provider": "google-gemini-ai-studio",
+    "model": "gemini-3.1-flash-lite"
+  },
+  "usage": {
+    "source": "generateContent.usageMetadata",
+    "inputTokens": 806,
+    "cachedInputTokens": 0,
+    "outputTokens": 771,
+    "thinkingTokens": 0,
+    "totalTokens": 1577
+  },
+  "cost": {
+    "currency": "USD",
+    "tier": "paid-standard",
+    "inputUsd": 0.0002015,
+    "uncachedInputUsd": 0.0002015,
+    "cachedInputUsd": 0,
+    "outputUsd": 0.0011565,
+    "totalUsd": 0.001358,
+    "rates": {
+      "inputPerMillionTokens": 0.25,
+      "cachedInputPerMillionTokens": 0.025,
+      "outputPerMillionTokens": 1.5,
+      "outputIncludesThinking": true
+    },
+    "pricingCheckedOn": "2026-06-25",
+    "pricingSourceUrl": "https://ai.google.dev/gemini-api/docs/pricing"
+  },
+  "source": {
+    "id": "bang-e-dra-part3-zarifana-15",
+    "title": "ممبری امپِیریَل کونسل کی کچھ مشکل نہیں",
+    "sourceUrl": "https://www.allamaiqbal.com/poetry.php?bookbup=22&conType=ur&lang=4&lang_code=ur&orderno=186",
+    "legacySourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bang/text/part03/Zarifana/15.htm",
+    "sequence": 186,
+    "section": {
+      "key": "part3-zarifana",
+      "kind": "zarifana",
+      "collection": "بانگِ درا · حصہ سوم (۱۹۰۸ء سے) · ظریفانہ"
+    },
+    "collection": "بانگِ درا · حصہ سوم (۱۹۰۸ء سے) · ظریفانہ",
+    "sourceChecked": true,
+    "importStatus": "reviewed_against_iqbal_academy_html",
+    "reviewNotes": [
+      "Promoted from full-book Academy import for batch generation.",
+      "Generated explanation, translation, context, and word meanings still require editorial review before public use."
+    ],
+    "lineCount": 4,
+    "comparedLineCount": 4,
+    "verses": [
+      {
+        "lines": [
+          "ممبری امپِیریَل کونسل کی کچھ مشکل نہیں",
+          "ووٹ تو مِل جائیں گے، پیسے بھی دِلوائیں گے کیا؟"
+        ]
+      },
+      {
+        "lines": [
+          "میرزا غالبؔ خُدا بخشے، بجا فرما گئے",
+          "“ہم نے یہ ماناکہ دِلّی میں رہیں، کھائیں گے کیا؟”"
+        ]
+      }
+    ],
+    "verification": {
+      "source": "Iqbal Academy Pakistan Unicode HTML",
+      "checkedOn": "2026-12-30",
+      "note": "Promoted from the full-book Academy import for batch generation."
+    }
+  },
+  "annotations": {
+    "verseAnnotations": [
+      {
+        "verseIndex": 0,
+        "explanationUrdu": "اس شعر میں شاعر طنزیہ انداز میں امپیریل کونسل کی ممبری کے حصول کے لیے درکار وسائل اور طریقہ کار پر تبصرہ کر رہے ہیں۔ ایسا لگتا ہے کہ وہ سیاسی عہدوں کے حصول میں پیسے اور ووٹ کے کردار پر سوال اٹھا رہے ہیں۔",
+        "englishTranslation": "It is not difficult to get membership of the Imperial Council; votes will be obtained, but will you also provide the money?",
+        "difficultWords": [
+          {
+            "term": "ممبری",
+            "meaningUrdu": "رکنیت"
+          },
+          {
+            "term": "امپِیریَل کونسل",
+            "meaningUrdu": "برطانوی دور کا قانون ساز ادارہ"
+          }
+        ]
+      },
+      {
+        "verseIndex": 1,
+        "explanationUrdu": "شاعر نے مرزا غالب کے ایک مشہور مصرعے کو یہاں استعمال کیا ہے۔ غالب کا اصل مصرع معاشی تنگی کی طرف اشارہ تھا، جبکہ یہاں اسے سیاسی عہدے کے حصول کے بعد کے اخراجات یا مفادات کے تناظر میں طنزیہ طور پر استعمال کیا گیا ہے۔",
+        "englishTranslation": "May God forgive Mirza Ghalib, he rightly said: 'We have accepted that we live in Delhi, but what will we eat?'",
+        "difficultWords": [
+          {
+            "term": "بجا",
+            "meaningUrdu": "درست"
+          },
+          {
+            "term": "فرما گئے",
+            "meaningUrdu": "کہہ گئے"
+          }
+        ]
+      }
+    ],
+    "reflectionQuestion": "How does the poet use Ghalib's original context of economic struggle to critique the political ambitions of his contemporary era?",
+    "takeaway": "The poem uses irony to highlight the transactional nature of political power and the potential disconnect between holding office and the actual needs of the people.",
+    "themes": [
+      "Political Satire",
+      "Social Commentary",
+      "Intertextuality",
+      "Economic Realism"
+    ],
+    "historicalContext": {
+      "period": "1908 onwards",
+      "place": "Unknown",
+      "summaryUrdu": "یہ نظم بانگِ درا کے تیسرے حصے 'ظریفانہ' میں شامل ہے جو ۱۹۰۸ء کے بعد کے کلام پر مشتمل ہے۔ یہ مجموعہ اقبال کے فکری ارتقاء کے اس دور کی نمائندگی کرتا ہے جہاں وہ سماجی اور سیاسی مسائل پر طنزیہ کلام بھی لکھ رہے تھے۔",
+      "summaryEnglish": "This poem is included in the third part of Bang-e-Dara, titled 'Zarifana', which contains works from 1908 onwards. This collection represents a period in Iqbal's intellectual development where he engaged with social and political issues through satire.",
+      "confidence": "likely",
+      "sourceNote": "The collection context is derived from the Bang-e-Dara publication metadata provided."
+    },
+    "editorialWarnings": [
+      "The interpretation of the second verse relies on the reader's familiarity with Ghalib's original ghazal; the satirical application here is an inference.",
+      "The specific political context of the 'Imperial Council' mentioned in the poem is not explicitly detailed in the source text and requires external historical knowledge for full comprehension."
+    ]
+  }
+}

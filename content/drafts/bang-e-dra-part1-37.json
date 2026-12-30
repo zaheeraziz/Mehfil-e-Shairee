@@ -1,0 +1,377 @@
+{
+  "schemaVersion": 1,
+  "id": "bang-e-dra-part1-37",
+  "status": "draft",
+  "generatedAt": "2026-12-30T05:04:31.010Z",
+  "generator": {
+    "provider": "google-gemini-ai-studio",
+    "model": "gemini-3.1-flash-lite"
+  },
+  "usage": {
+    "source": "generateContent.usageMetadata",
+    "inputTokens": 1128,
+    "cachedInputTokens": 0,
+    "outputTokens": 2327,
+    "thinkingTokens": 0,
+    "totalTokens": 3455
+  },
+  "cost": {
+    "currency": "USD",
+    "tier": "paid-standard",
+    "inputUsd": 0.000282,
+    "uncachedInputUsd": 0.000282,
+    "cachedInputUsd": 0,
+    "outputUsd": 0.0034905,
+    "totalUsd": 0.0037725000000000002,
+    "rates": {
+      "inputPerMillionTokens": 0.25,
+      "cachedInputPerMillionTokens": 0.025,
+      "outputPerMillionTokens": 1.5,
+      "outputIncludesThinking": true
+    },
+    "pricingCheckedOn": "2026-06-25",
+    "pricingSourceUrl": "https://ai.google.dev/gemini-api/docs/pricing"
+  },
+  "source": {
+    "id": "bang-e-dra-part1-37",
+    "title": "بلالؓ",
+    "sourceUrl": "https://www.allamaiqbal.com/poetry.php?bookbup=22&conType=ur&lang=4&lang_code=ur&orderno=37",
+    "legacySourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bang/text/part01/37.htm",
+    "sequence": 37,
+    "section": {
+      "key": "part1",
+      "kind": "poem",
+      "collection": "بانگِ درا · حصہ اول (۱۹۰۵ء تک)"
+    },
+    "collection": "بانگِ درا · حصہ اول (۱۹۰۵ء تک)",
+    "sourceChecked": true,
+    "importStatus": "reviewed_against_iqbal_academy_html",
+    "reviewNotes": [
+      "Promoted from full-book Academy import for batch generation.",
+      "Generated explanation, translation, context, and word meanings still require editorial review before public use."
+    ],
+    "lineCount": 26,
+    "comparedLineCount": 26,
+    "verses": [
+      {
+        "lines": [
+          "چمک اُٹھا جو ستارہ ترے مقدّر کا",
+          "حبَش سے تجھ کو اُٹھا کر حجاز میں لایا"
+        ],
+        "stanza": 1
+      },
+      {
+        "lines": [
+          "ہُوئی اسی سے ترے غم کدے کی آبادی",
+          "تری غلامی کے صدقے ہزار آزادی"
+        ],
+        "stanza": 1
+      },
+      {
+        "lines": [
+          "وہ آستاں نہ چھُٹا تجھ سے ایک دم کے لیے",
+          "کسی کے شوق میں تو نے مزے ستم کے لیے"
+        ],
+        "stanza": 1
+      },
+      {
+        "lines": [
+          "جفا جو عشق میں ہوتی ہے وہ جفا ہی نہیں",
+          "ستم نہ ہو تو محبت میں کچھ مزا ہی نہیں"
+        ],
+        "stanza": 1
+      },
+      {
+        "lines": [
+          "نظر تھی صورتِ سلماںؓ ادا شناس تری",
+          "شرابِ دید سے بڑھتی تھی اور پیاس تری"
+        ],
+        "stanza": 2
+      },
+      {
+        "lines": [
+          "تجھے نظارے کا مثلِ کلیمؑ سودا تھا",
+          "اویسؓ طاقتِ دیدار کو ترستا تھا"
+        ],
+        "stanza": 2
+      },
+      {
+        "lines": [
+          "مدینہ تیری نگاہوں کا نور تھا گویا",
+          "ترے لیے تو یہ صحرا ہی طُور تھا گویا"
+        ],
+        "stanza": 2
+      },
+      {
+        "lines": [
+          "تری نظر کو رہی دید میں بھی حسرتِ دید",
+          "خُنَک دلے کہ تپید و دمے نیا سائید"
+        ],
+        "stanza": 2
+      },
+      {
+        "lines": [
+          "گری وہ برق تری جانِ ناشکیبا پر",
+          "کہ خندہ زن تری ظُلمت تھی دستِ موسیٰ پر"
+        ],
+        "stanza": 2
+      },
+      {
+        "lines": [
+          "تپش ز شعلہ گر فتند و بر دلِ تو زدند",
+          "چہ برقِ جلوہ بخاشاکِ حاصلِ تو زدند!"
+        ],
+        "stanza": 2
+      },
+      {
+        "lines": [
+          "ادائے دید سراپا نیاز تھی تیری",
+          "کسی کو دیکھتے رہنا نماز تھی تیری"
+        ],
+        "stanza": 3
+      },
+      {
+        "lines": [
+          "اذاں ازل سے ترے عشق کا ترانہ بنی",
+          "نماز اس کے نظارے کا اک بہانہ بنی"
+        ],
+        "stanza": 3
+      },
+      {
+        "lines": [
+          "خوشا وہ وقت کہ یثرِب مقام تھا اس کا",
+          "خوشا وہ دور کہ دیدار عام تھا اس کا"
+        ],
+        "stanza": 3
+      }
+    ],
+    "verification": {
+      "source": "Iqbal Academy Pakistan Unicode HTML",
+      "checkedOn": "2026-12-30",
+      "note": "Promoted from the full-book Academy import for batch generation."
+    }
+  },
+  "annotations": {
+    "verseAnnotations": [
+      {
+        "verseIndex": 0,
+        "explanationUrdu": "اس شعر میں حضرت بلالؓ کی تقدیر اور ان کے حبش سے حجاز منتقل ہونے کی طرف اشارہ ہے۔ یہ تبدیلی ان کے لیے روحانی بلندی کا باعث بنی۔",
+        "englishTranslation": "When the star of your destiny shone, it brought you from Abyssinia to the Hejaz.",
+        "difficultWords": [
+          {
+            "term": "مقدّر",
+            "meaningUrdu": "قسمت"
+          },
+          {
+            "term": "حبَش",
+            "meaningUrdu": "ایتھوپیا کا قدیم نام"
+          },
+          {
+            "term": "حجاز",
+            "meaningUrdu": "عرب کا وہ خطہ جہاں مکہ اور مدینہ واقع ہیں"
+          }
+        ]
+      },
+      {
+        "verseIndex": 1,
+        "explanationUrdu": "شاعر کہتا ہے کہ حضرت بلالؓ کی غلامی نے ان کے غم کدے کو آباد کر دیا، اور ان کی یہ غلامی ہزاروں آزادیوں سے بہتر ثابت ہوئی۔",
+        "englishTranslation": "Your house of sorrow was populated by this very thing; a thousand freedoms are a sacrifice to your slavery.",
+        "difficultWords": [
+          {
+            "term": "غم کدے",
+            "meaningUrdu": "غم کا گھر"
+          },
+          {
+            "term": "صدقے",
+            "meaningUrdu": "قربان"
+          }
+        ]
+      },
+      {
+        "verseIndex": 2,
+        "explanationUrdu": "یہاں حضرت بلالؓ کی استقامت اور محبوبِ حقیقی کی چوکھٹ سے وابستگی کا ذکر ہے، جہاں وہ ہر قسم کے ستم کو شوق سے قبول کرتے تھے۔",
+        "englishTranslation": "You did not leave that threshold for even a moment; you endured the pleasures of oppression for the sake of someone.",
+        "difficultWords": [
+          {
+            "term": "آستاں",
+            "meaningUrdu": "دروازہ یا چوکھٹ"
+          },
+          {
+            "term": "ستم",
+            "meaningUrdu": "ظلم"
+          }
+        ]
+      },
+      {
+        "verseIndex": 3,
+        "explanationUrdu": "محبت میں ملنے والی تکلیف کو شاعر جفا نہیں بلکہ محبت کا لازمی حصہ قرار دیتا ہے، جس کے بغیر محبت کا لطف ادھورا ہے۔",
+        "englishTranslation": "The oppression that occurs in love is not oppression at all; there is no pleasure in love without suffering.",
+        "difficultWords": [
+          {
+            "term": "جفا",
+            "meaningUrdu": "ظلم یا بے وفائی"
+          }
+        ]
+      },
+      {
+        "verseIndex": 4,
+        "explanationUrdu": "حضرت بلالؓ کی بصیرت کو حضرت سلمان فارسیؓ کی طرح حق شناس قرار دیا گیا ہے، جن کی دیدار کی پیاس مسلسل بڑھتی رہتی تھی۔",
+        "englishTranslation": "Your vision was like that of Salman, recognizing the truth; your thirst increased with the wine of seeing.",
+        "difficultWords": [
+          {
+            "term": "ادا شناس",
+            "meaningUrdu": "طرز یا حقیقت کو پہچاننے والا"
+          },
+          {
+            "term": "شرابِ دید",
+            "meaningUrdu": "دیدار کا نشہ"
+          }
+        ]
+      },
+      {
+        "verseIndex": 5,
+        "explanationUrdu": "حضرت بلالؓ کے شوقِ دیدار کا موازنہ حضرت موسیٰؑ اور حضرت اویس قرنیؓ کی کیفیات سے کیا گیا ہے۔",
+        "englishTranslation": "You had a desire for sight like Moses; Uwais yearned for the power of vision.",
+        "difficultWords": [
+          {
+            "term": "نظارے",
+            "meaningUrdu": "دیکھنا"
+          },
+          {
+            "term": "سودا",
+            "meaningUrdu": "جنون"
+          }
+        ]
+      },
+      {
+        "verseIndex": 6,
+        "explanationUrdu": "مدینہ منورہ کی موجودگی نے حضرت بلالؓ کے لیے صحرا کو بھی کوہِ طور بنا دیا تھا جہاں تجلیات کا نزول ہوتا تھا۔",
+        "englishTranslation": "Medina was the light of your eyes; for you, this desert was like Mount Sinai.",
+        "difficultWords": [
+          {
+            "term": "گویا",
+            "meaningUrdu": "جیسے کہ"
+          },
+          {
+            "term": "طُور",
+            "meaningUrdu": "وہ پہاڑ جہاں حضرت موسیٰؑ نے تجلی دیکھی"
+          }
+        ]
+      },
+      {
+        "verseIndex": 7,
+        "explanationUrdu": "فارسی مصرعے میں اس دل کی تعریف ہے جو مسلسل تڑپتا رہے اور ایک لمحے کے لیے بھی سکون نہ پائے۔",
+        "englishTranslation": "Your vision remained a longing for sight even while seeing; blessed is the heart that throbbed and did not rest for a moment.",
+        "difficultWords": [
+          {
+            "term": "حسرتِ دید",
+            "meaningUrdu": "دیکھنے کی خواہش"
+          },
+          {
+            "term": "خُنَک",
+            "meaningUrdu": "مبارک یا ٹھنڈا"
+          }
+        ]
+      },
+      {
+        "verseIndex": 8,
+        "explanationUrdu": "یہاں حضرت بلالؓ کی کیفیت پر پڑنے والی تجلی کا ذکر ہے جو موسیٰؑ کے ہاتھ کی طرح روشن تھی۔",
+        "englishTranslation": "That lightning fell upon your restless soul, that your darkness was laughing at the hand of Moses.",
+        "difficultWords": [
+          {
+            "term": "برق",
+            "meaningUrdu": "بجلی"
+          },
+          {
+            "term": "ناشکیبا",
+            "meaningUrdu": "بے چین"
+          },
+          {
+            "term": "خندہ زن",
+            "meaningUrdu": "ہنسنے والا"
+          }
+        ]
+      },
+      {
+        "verseIndex": 9,
+        "explanationUrdu": "فارسی اشعار میں اس تجلی کا ذکر ہے جو شعلے کی طرح دل پر گری اور حاصلِ زندگی کو جلا کر راکھ کر دیا۔",
+        "englishTranslation": "They took heat from the flame and struck it upon your heart; what a flash of glory they struck upon the straw of your harvest!",
+        "difficultWords": [
+          {
+            "term": "تپش",
+            "meaningUrdu": "گرمی"
+          },
+          {
+            "term": "خاشاک",
+            "meaningUrdu": "تنکے یا کوڑا کرکٹ"
+          }
+        ]
+      },
+      {
+        "verseIndex": 10,
+        "explanationUrdu": "حضرت بلالؓ کا محبوب کو دیکھنا محض ایک عمل نہیں بلکہ ایک عبادت اور نیاز مندی کا اظہار تھا۔",
+        "englishTranslation": "Your manner of seeing was entirely humility; to keep looking at someone was your prayer.",
+        "difficultWords": [
+          {
+            "term": "سراپا",
+            "meaningUrdu": "مکمل طور پر"
+          },
+          {
+            "term": "نیاز",
+            "meaningUrdu": "عاجزی"
+          }
+        ]
+      },
+      {
+        "verseIndex": 11,
+        "explanationUrdu": "اذان کو حضرت بلالؓ کے عشق کا ترانہ اور نماز کو محبوب کے دیدار کا ذریعہ قرار دیا گیا ہے۔",
+        "englishTranslation": "The call to prayer became the anthem of your love from eternity; prayer became a pretext for the sight of Him.",
+        "difficultWords": [
+          {
+            "term": "ازل",
+            "meaningUrdu": "شروعات کا وقت"
+          },
+          {
+            "term": "ترانہ",
+            "meaningUrdu": "گیت"
+          }
+        ]
+      },
+      {
+        "verseIndex": 12,
+        "explanationUrdu": "اس دور کی یاد تازہ کی گئی ہے جب مدینہ منورہ میں محبوبِ خدا کا دیدار عام تھا۔",
+        "englishTranslation": "Blessed is the time when Yathrib was His abode; blessed is that era when the sight of Him was common.",
+        "difficultWords": [
+          {
+            "term": "خوشا",
+            "meaningUrdu": "مبارک ہو"
+          },
+          {
+            "term": "یثرِب",
+            "meaningUrdu": "مدینہ کا قدیم نام"
+          }
+        ]
+      }
+    ],
+    "reflectionQuestion": "How does the poet transform the historical figure of Bilal (RA) into a symbol of spiritual longing and devotion?",
+    "takeaway": "The poem illustrates that true devotion involves enduring hardship and that spiritual proximity is achieved through constant longing and humility.",
+    "themes": [
+      "Devotion",
+      "Spiritual Longing",
+      "Sacrifice",
+      "Historical Reverence"
+    ],
+    "historicalContext": {
+      "period": "1905",
+      "place": "Unknown",
+      "summaryUrdu": "یہ نظم بانگِ درا کے پہلے حصے میں شامل ہے جو ۱۹۰۵ء تک کی تخلیقات پر مشتمل ہے۔",
+      "summaryEnglish": "This poem is included in the first part of Bang-e-Dara, which contains works written up to 1905.",
+      "confidence": "likely",
+      "sourceNote": "The collection context is provided by the Bang-e-Dara publication metadata."
+    },
+    "editorialWarnings": [
+      "The interpretation of the Persian verses relies on standard literary translation and may not capture the full mystical depth intended by the poet.",
+      "The poem uses historical figures as archetypes; the reader should distinguish between the historical Bilal (RA) and the poetic persona constructed by Iqbal."
+    ]
+  }
+}

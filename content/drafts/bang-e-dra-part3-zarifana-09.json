@@ -1,0 +1,176 @@
+{
+  "schemaVersion": 1,
+  "id": "bang-e-dra-part3-zarifana-09",
+  "status": "draft",
+  "generatedAt": "2026-12-30T05:51:07.966Z",
+  "generator": {
+    "provider": "google-gemini-ai-studio",
+    "model": "gemini-3.1-flash-lite"
+  },
+  "usage": {
+    "source": "generateContent.usageMetadata",
+    "inputTokens": 889,
+    "cachedInputTokens": 0,
+    "outputTokens": 1096,
+    "thinkingTokens": 0,
+    "totalTokens": 1985
+  },
+  "cost": {
+    "currency": "USD",
+    "tier": "paid-standard",
+    "inputUsd": 0.00022225,
+    "uncachedInputUsd": 0.00022225,
+    "cachedInputUsd": 0,
+    "outputUsd": 0.001644,
+    "totalUsd": 0.00186625,
+    "rates": {
+      "inputPerMillionTokens": 0.25,
+      "cachedInputPerMillionTokens": 0.025,
+      "outputPerMillionTokens": 1.5,
+      "outputIncludesThinking": true
+    },
+    "pricingCheckedOn": "2026-06-25",
+    "pricingSourceUrl": "https://ai.google.dev/gemini-api/docs/pricing"
+  },
+  "source": {
+    "id": "bang-e-dra-part3-zarifana-09",
+    "title": "ہم مشرق کے مسکینوں کا دل مغرب میں جا اٹکا ہے",
+    "sourceUrl": "https://www.allamaiqbal.com/poetry.php?bookbup=22&conType=ur&lang=4&lang_code=ur&orderno=180",
+    "legacySourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bang/text/part03/Zarifana/09.htm",
+    "sequence": 180,
+    "section": {
+      "key": "part3-zarifana",
+      "kind": "zarifana",
+      "collection": "بانگِ درا · حصہ سوم (۱۹۰۸ء سے) · ظریفانہ"
+    },
+    "collection": "بانگِ درا · حصہ سوم (۱۹۰۸ء سے) · ظریفانہ",
+    "sourceChecked": true,
+    "importStatus": "reviewed_against_iqbal_academy_html",
+    "reviewNotes": [
+      "Promoted from full-book Academy import for batch generation.",
+      "Generated explanation, translation, context, and word meanings still require editorial review before public use."
+    ],
+    "lineCount": 8,
+    "comparedLineCount": 8,
+    "verses": [
+      {
+        "lines": [
+          "ہم مشرق کے مسکینوں کا دل مغرب میں جا اٹکا ہے",
+          "واں کنڑ سب بلّوری ہیں یاں ایک پُرانا مٹکا ہے"
+        ]
+      },
+      {
+        "lines": [
+          "اس دَور میں سب مٹ جائیں گے، ہاں! باقی وہ رہ جائے گا",
+          "جو قائم اپنی راہ پہ ہے اور پکّا اپنی ہَٹ کا ہے"
+        ]
+      },
+      {
+        "lines": [
+          "اے شیخ و برہمن، سُنتے ہو! کیا اہلِ بصیرت کہتے ہیں",
+          "گردُوں نے کتنی بلندی سے ان قوموں کو دے پٹکا ہے"
+        ]
+      },
+      {
+        "lines": [
+          "یا باہم پیار کے جلسے تھے، دستورِ محبّت قائم تھا",
+          "یا بحث میں اُردو ہندی ہے یا قربانی یا جھٹکا ہے"
+        ]
+      }
+    ],
+    "verification": {
+      "source": "Iqbal Academy Pakistan Unicode HTML",
+      "checkedOn": "2026-12-30",
+      "note": "Promoted from the full-book Academy import for batch generation."
+    }
+  },
+  "annotations": {
+    "verseAnnotations": [
+      {
+        "verseIndex": 0,
+        "explanationUrdu": "شاعر یہاں مشرق کے لوگوں کی مغرب کی طرف مائل ہونے کی کیفیت پر طنز کر رہے ہیں۔ وہ کہتے ہیں کہ ہم اپنی سادہ اور قدیم روایات کو چھوڑ کر مغرب کی ظاہری چمک دمک کے دیوانے ہو گئے ہیں۔",
+        "englishTranslation": "The hearts of us poor people of the East have become stuck in the West; there, all the pitchers are crystal, while here, there is only an old earthen pot.",
+        "difficultWords": [
+          {
+            "term": "مسکینوں",
+            "meaningUrdu": "غریبوں یا عاجز لوگوں"
+          },
+          {
+            "term": "کنڑ",
+            "meaningUrdu": "گھڑے یا برتن"
+          },
+          {
+            "term": "بلّوری",
+            "meaningUrdu": "شیشے کے بنے ہوئے"
+          }
+        ]
+      },
+      {
+        "verseIndex": 1,
+        "explanationUrdu": "اس شعر میں استقامت کی اہمیت بیان کی گئی ہے۔ شاعر کا خیال ہے کہ بدلتے ہوئے حالات میں وہی قوم یا فرد باقی رہ سکتا ہے جو اپنے اصولوں پر ثابت قدم رہے۔",
+        "englishTranslation": "In this era, everyone will perish; yes, only that one will remain who is firm on his path and stubborn in his resolve.",
+        "difficultWords": [
+          {
+            "term": "دَور",
+            "meaningUrdu": "زمانہ"
+          },
+          {
+            "term": "ہَٹ",
+            "meaningUrdu": "ضد یا پختہ ارادہ"
+          }
+        ]
+      },
+      {
+        "verseIndex": 2,
+        "explanationUrdu": "شاعر مذہبی پیشواؤں کو مخاطب کر کے کہتے ہیں کہ تاریخ کا مشاہدہ کرنے والے بتاتے ہیں کہ جو قومیں اپنی حقیقت سے دور ہوئیں، آسمان نے انہیں بلندی سے گرا کر ذلیل کر دیا۔",
+        "englishTranslation": "O Sheikh and Brahmin, do you hear what the people of insight say? The heavens have thrown these nations down from such a height.",
+        "difficultWords": [
+          {
+            "term": "اہلِ بصیرت",
+            "meaningUrdu": "بصیرت رکھنے والے یا دور اندیش لوگ"
+          },
+          {
+            "term": "گردُوں",
+            "meaningUrdu": "آسمان"
+          }
+        ]
+      },
+      {
+        "verseIndex": 3,
+        "explanationUrdu": "یہاں معاشرتی زوال کی عکاسی ہے۔ شاعر افسوس کا اظہار کرتے ہیں کہ پہلے محبت اور اتحاد کا دور تھا، اب صرف فضول بحثوں اور چھوٹے چھوٹے مسائل میں قوم الجھ کر رہ گئی ہے۔",
+        "englishTranslation": "Either there were gatherings of mutual love, and the custom of affection was established; or in debate, there is Urdu-Hindi, or sacrifice, or the method of slaughter.",
+        "difficultWords": [
+          {
+            "term": "باہم",
+            "meaningUrdu": "آپس میں"
+          },
+          {
+            "term": "دستورِ",
+            "meaningUrdu": "طریقہ یا رواج"
+          }
+        ]
+      }
+    ],
+    "reflectionQuestion": "How does the poet contrast the material allure of the West with the internal state of the East?",
+    "takeaway": "The poem emphasizes that true survival and dignity for a nation lie in steadfastness and internal unity rather than blindly imitating external cultures or engaging in trivial disputes.",
+    "themes": [
+      "Social critique",
+      "Cultural identity",
+      "Steadfastness",
+      "Unity",
+      "Historical decline"
+    ],
+    "historicalContext": {
+      "period": "1908 onwards",
+      "place": "Unknown",
+      "summaryUrdu": "یہ نظم بانگِ درا کے تیسرے حصے 'ظریفانہ' میں شامل ہے۔ یہ حصہ ۱۹۰۸ء کے بعد کی شاعری پر مشتمل ہے۔",
+      "summaryEnglish": "This poem is included in the third part of Bang-e-Dara titled 'Zarifana', which contains poetry written from 1908 onwards.",
+      "confidence": "likely",
+      "sourceNote": "The collection context is provided by the Iqbal Academy metadata, but the specific date and place of composition for this poem are not explicitly stated."
+    },
+    "editorialWarnings": [
+      "The interpretation of 'Urdu-Hindi' and 'Qurbani/Jhatka' as specific socio-political references requires historical verification beyond the text.",
+      "The tone is satirical; readers should be cautious not to interpret the imagery of 'crystal pitchers' as a literal endorsement of Western technology."
+    ]
+  }
+}

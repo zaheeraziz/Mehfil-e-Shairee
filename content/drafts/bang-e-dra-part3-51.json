@@ -1,0 +1,255 @@
+{
+  "schemaVersion": 1,
+  "id": "bang-e-dra-part3-51",
+  "status": "draft",
+  "generatedAt": "2026-12-30T05:41:44.714Z",
+  "generator": {
+    "provider": "google-gemini-ai-studio",
+    "model": "gemini-3.1-flash-lite"
+  },
+  "usage": {
+    "source": "generateContent.usageMetadata",
+    "inputTokens": 949,
+    "cachedInputTokens": 0,
+    "outputTokens": 1612,
+    "thinkingTokens": 0,
+    "totalTokens": 2561
+  },
+  "cost": {
+    "currency": "USD",
+    "tier": "paid-standard",
+    "inputUsd": 0.00023725,
+    "uncachedInputUsd": 0.00023725,
+    "cachedInputUsd": 0,
+    "outputUsd": 0.002418,
+    "totalUsd": 0.00265525,
+    "rates": {
+      "inputPerMillionTokens": 0.25,
+      "cachedInputPerMillionTokens": 0.025,
+      "outputPerMillionTokens": 1.5,
+      "outputIncludesThinking": true
+    },
+    "pricingCheckedOn": "2026-06-25",
+    "pricingSourceUrl": "https://ai.google.dev/gemini-api/docs/pricing"
+  },
+  "source": {
+    "id": "bang-e-dra-part3-51",
+    "title": "نانک",
+    "sourceUrl": "https://www.allamaiqbal.com/poetry.php?bookbup=22&conType=ur&lang=4&lang_code=ur&orderno=144",
+    "legacySourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bang/text/part03/51.htm",
+    "sequence": 144,
+    "section": {
+      "key": "part3",
+      "kind": "poem",
+      "collection": "بانگِ درا · حصہ سوم (۱۹۰۸ء سے)"
+    },
+    "collection": "بانگِ درا · حصہ سوم (۱۹۰۸ء سے)",
+    "sourceChecked": true,
+    "importStatus": "reviewed_against_iqbal_academy_html",
+    "reviewNotes": [
+      "Promoted from full-book Academy import for batch generation.",
+      "Generated explanation, translation, context, and word meanings still require editorial review before public use."
+    ],
+    "lineCount": 16,
+    "comparedLineCount": 16,
+    "verses": [
+      {
+        "lines": [
+          "قوم نے پیغامِ گوتم کی ذرا پروا نہ کی",
+          "قدر پہچانی نہ اپنے گوہرِ یک دانہ کی"
+        ]
+      },
+      {
+        "lines": [
+          "آہ! بد قسمت رہے آوازِ حق سے بے خبر",
+          "غافل اپنے پھل کی شیرینی سے ہوتا ہے شجر"
+        ]
+      },
+      {
+        "lines": [
+          "آشکار اُس نے کِیا جو زندگی کا راز تھا",
+          "ہند کو لیکن خیالی فلسفے پر ناز تھا"
+        ]
+      },
+      {
+        "lines": [
+          "شمعِ حق سے جو منّور ہو یہ وہ محفل نہ تھی",
+          "بارشِ رحمت ہوئی لیکن زمیں قابل نہ تھی"
+        ]
+      },
+      {
+        "lines": [
+          "آہ! شُودر کے لیے ہندوستاں غم خانہ ہے",
+          "دردِ انسانی سے اس بستی کا دل بیگانہ ہے"
+        ]
+      },
+      {
+        "lines": [
+          "برہَمن سرشار ہے اب تک مئے پندار میں",
+          "شمعِ گوتم جل رہی ہے محفلِ اغیار میں"
+        ]
+      },
+      {
+        "lines": [
+          "بُت کدہ پھر بعد مُدّت کے مگر روشن ہُوا",
+          "نُورِ ابراہیمؑ سے آزر کا گھر روشن ہُوا"
+        ]
+      },
+      {
+        "lines": [
+          "پھر اُٹھی آخر صدا توحید کی پنجاب سے",
+          "ہند کو اک مردِ کامل نے جگایا خواب سے"
+        ]
+      }
+    ],
+    "verification": {
+      "source": "Iqbal Academy Pakistan Unicode HTML",
+      "checkedOn": "2026-12-30",
+      "note": "Promoted from the full-book Academy import for batch generation."
+    }
+  },
+  "annotations": {
+    "verseAnnotations": [
+      {
+        "verseIndex": 0,
+        "explanationUrdu": "اس شعر میں شاعر کہتا ہے کہ قوم نے گوتم بدھ کے پیغام کو اہمیت نہیں دی اور اپنے اس انمول موتی جیسی شخصیت کی قدر نہ پہچانی۔",
+        "englishTranslation": "The nation paid little heed to Gautama's message, failing to recognize the worth of its unique jewel.",
+        "difficultWords": [
+          {
+            "term": "پیغامِ",
+            "meaningUrdu": "سندیسہ"
+          },
+          {
+            "term": "گوہرِ یک دانہ",
+            "meaningUrdu": "اکلوتا موتی"
+          }
+        ]
+      },
+      {
+        "verseIndex": 1,
+        "explanationUrdu": "شاعر افسوس کا اظہار کرتا ہے کہ لوگ سچائی کی آواز سے ناواقف رہے، جیسے درخت اپنے ہی پھل کی مٹھاس سے بے خبر رہتا ہے۔",
+        "englishTranslation": "Alas! They remained unfortunate and unaware of the voice of truth; a tree remains oblivious to the sweetness of its own fruit.",
+        "difficultWords": [
+          {
+            "term": "آوازِ حق",
+            "meaningUrdu": "سچائی کی پکار"
+          },
+          {
+            "term": "غافل",
+            "meaningUrdu": "بے خبر"
+          }
+        ]
+      },
+      {
+        "verseIndex": 2,
+        "explanationUrdu": "گوتم نے زندگی کی حقیقت کو واضح کیا لیکن ہندوستان کے لوگ خیالی اور نظریاتی فلسفوں میں ہی الجھے رہے۔",
+        "englishTranslation": "He revealed what was the secret of life, but India took pride in imaginary philosophy.",
+        "difficultWords": [
+          {
+            "term": "آشکار",
+            "meaningUrdu": "ظاہر"
+          },
+          {
+            "term": "خیالی فلسفے",
+            "meaningUrdu": "تصوراتی نظریات"
+          }
+        ]
+      },
+      {
+        "verseIndex": 3,
+        "explanationUrdu": "یہاں شاعر کہتا ہے کہ اس وقت کا معاشرہ سچائی کی روشنی قبول کرنے کے لیے تیار نہیں تھا، گویا زمین بارش کے لیے زرخیز نہ تھی۔",
+        "englishTranslation": "This was not a gathering illuminated by the candle of truth; the rain of mercy fell, but the soil was not receptive.",
+        "difficultWords": [
+          {
+            "term": "منّور",
+            "meaningUrdu": "روشن"
+          },
+          {
+            "term": "بارشِ رحمت",
+            "meaningUrdu": "فیض کی برسات"
+          }
+        ]
+      },
+      {
+        "verseIndex": 4,
+        "explanationUrdu": "شاعر ہندوستان کے سماجی نظام پر تنقید کرتے ہوئے کہتا ہے کہ نچلی ذات کے لوگوں کے لیے یہ ملک دکھوں کا گھر بن چکا ہے جہاں انسانی ہمدردی کا فقدان ہے۔",
+        "englishTranslation": "Alas! For the Shudra, Hindustan is a house of sorrow; the heart of this settlement is a stranger to human pain.",
+        "difficultWords": [
+          {
+            "term": "شُودر",
+            "meaningUrdu": "ہندو سماج کی نچلی ذات"
+          },
+          {
+            "term": "غم خانہ",
+            "meaningUrdu": "دکھوں کا گھر"
+          }
+        ]
+      },
+      {
+        "verseIndex": 5,
+        "explanationUrdu": "برہمن طبقہ اب بھی تکبر میں مبتلا ہے، جبکہ گوتم بدھ کی تعلیمات کی روشنی اب غیروں کے پاس چلی گئی ہے۔",
+        "englishTranslation": "The Brahmin is still intoxicated with the wine of pride; Gautama's candle is burning in the gathering of strangers.",
+        "difficultWords": [
+          {
+            "term": "مئے پندار",
+            "meaningUrdu": "تکبر کی شراب"
+          },
+          {
+            "term": "اغیار",
+            "meaningUrdu": "غیر لوگ"
+          }
+        ]
+      },
+      {
+        "verseIndex": 6,
+        "explanationUrdu": "یہاں گرو نانک کی آمد کی طرف اشارہ ہے کہ ایک طویل عرصے بعد توحید کی روشنی سے ہندوستان کا یہ بت کدہ دوبارہ روشن ہوا۔",
+        "englishTranslation": "Yet, after a long time, the idol-house became illuminated; Azar's house was lit by the light of Abraham.",
+        "difficultWords": [
+          {
+            "term": "بُت کدہ",
+            "meaningUrdu": "مندر یا بتوں کی جگہ"
+          },
+          {
+            "term": "نُورِ ابراہیمؑ",
+            "meaningUrdu": "توحید کی روشنی"
+          }
+        ]
+      },
+      {
+        "verseIndex": 7,
+        "explanationUrdu": "آخر کار پنجاب کی سرزمین سے توحید کی آواز اٹھی اور ایک کامل انسان نے ہندوستان کو غفلت کی نیند سے جگایا۔",
+        "englishTranslation": "Finally, the call of monotheism arose from Punjab; a perfect man awakened India from its slumber.",
+        "difficultWords": [
+          {
+            "term": "صدا",
+            "meaningUrdu": "آواز"
+          },
+          {
+            "term": "مردِ کامل",
+            "meaningUrdu": "مکمل انسان"
+          }
+        ]
+      }
+    ],
+    "reflectionQuestion": "How does the poet contrast the reception of Gautama Buddha's message with the later impact of the call to monotheism from Punjab?",
+    "takeaway": "The poem highlights the historical struggle of India in accepting spiritual truths and the role of transformative figures in awakening a society from social and spiritual stagnation.",
+    "themes": [
+      "Spiritual awakening",
+      "Social critique",
+      "Monotheism",
+      "Historical transformation"
+    ],
+    "historicalContext": {
+      "period": "1908 onwards",
+      "place": "Unknown",
+      "summaryUrdu": "یہ نظم بانگِ درا کے تیسرے حصے میں شامل ہے جو ۱۹۰۸ء کے بعد کی تخلیقات پر مشتمل ہے۔",
+      "summaryEnglish": "This poem is part of the third section of Bang-e-Dara, which contains works written from 1908 onwards.",
+      "confidence": "likely",
+      "sourceNote": "Context derived from the collection title provided in the metadata."
+    },
+    "editorialWarnings": [
+      "The interpretation of 'Azar's house' as a metaphor for India and 'Abraham's light' as a metaphor for Guru Nanak's message is a common literary reading but remains an interpretation.",
+      "The identification of the 'perfect man' (mard-e-kamil) as Guru Nanak is based on the poem's title and thematic content, which is widely accepted but requires contextual verification."
+    ]
+  }
+}

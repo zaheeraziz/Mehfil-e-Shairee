@@ -1,0 +1,524 @@
+{
+  "schemaVersion": 1,
+  "id": "bang-e-dra-part2-01",
+  "status": "draft",
+  "generatedAt": "2026-12-30T06:00:15.881Z",
+  "generator": {
+    "provider": "google-gemini-ai-studio",
+    "model": "gemini-3.1-flash-lite"
+  },
+  "usage": {
+    "source": "generateContent.usageMetadata",
+    "inputTokens": 1292,
+    "cachedInputTokens": 0,
+    "outputTokens": 3614,
+    "thinkingTokens": 0,
+    "totalTokens": 4906
+  },
+  "cost": {
+    "currency": "USD",
+    "tier": "paid-standard",
+    "inputUsd": 0.000323,
+    "uncachedInputUsd": 0.000323,
+    "cachedInputUsd": 0,
+    "outputUsd": 0.0054210000000000005,
+    "totalUsd": 0.005744000000000001,
+    "rates": {
+      "inputPerMillionTokens": 0.25,
+      "cachedInputPerMillionTokens": 0.025,
+      "outputPerMillionTokens": 1.5,
+      "outputIncludesThinking": true
+    },
+    "pricingCheckedOn": "2026-06-25",
+    "pricingSourceUrl": "https://ai.google.dev/gemini-api/docs/pricing"
+  },
+  "source": {
+    "id": "bang-e-dra-part2-01",
+    "title": "محبّت",
+    "sourceUrl": "https://www.allamaiqbal.com/poetry.php?bookbup=22&conType=ur&lang=4&lang_code=ur&orderno=63",
+    "legacySourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bang/text/part02/01.htm",
+    "sequence": 63,
+    "section": {
+      "key": "part2",
+      "kind": "poem",
+      "collection": "بانگِ درا · حصہ دوم (۱۹۰۵ء سے ۱۹۰۸ء تک)"
+    },
+    "collection": "بانگِ درا · حصہ دوم (۱۹۰۵ء سے ۱۹۰۸ء تک)",
+    "sourceChecked": true,
+    "importStatus": "reviewed_against_iqbal_academy_html",
+    "reviewNotes": [
+      "Promoted from full-book Academy import for batch generation.",
+      "Generated explanation, translation, context, and word meanings still require editorial review before public use."
+    ],
+    "lineCount": 32,
+    "comparedLineCount": 32,
+    "verses": [
+      {
+        "lines": [
+          "عروسِ شب کی زُلفیں تھیں ابھی ناآشنا خَم سے",
+          "ستارے آسماں کے بے خبر تھے لذّتِ رم سے"
+        ]
+      },
+      {
+        "lines": [
+          "قمر اپنے لباسِ نَو میں بیگانہ سا لگتا تھا",
+          "نہ تھا واقف ابھی گردش کے آئینِ مسلّم سے"
+        ]
+      },
+      {
+        "lines": [
+          "ابھی امکاں کے ظُلمت خانے سے اُبھری ہی تھی دنیا",
+          "مذاقِ زندگی پوشیدہ تھا پہنائے عالم سے"
+        ]
+      },
+      {
+        "lines": [
+          "کمالِ نظمِ ہستی کی ابھی تھی ابتدا گویا",
+          "ہوَیدا تھی نگینے کی تمنّا چشمِ خاتم سے"
+        ]
+      },
+      {
+        "lines": [
+          "سُنا ہے عالمِ بالا میں کوئی کیمیاگر تھا",
+          "صفا تھی جس کی خاکِ پا میں بڑھ کر ساغرِ جم سے"
+        ]
+      },
+      {
+        "lines": [
+          "لِکھا تھا عرش کے پائے پہ اک اِکسیر کا نسخہ",
+          "چھُپاتے تھے فرشتے جس کو چشمِ رُوحِ آدم سے"
+        ]
+      },
+      {
+        "lines": [
+          "نگاہیں تاک میں رہتی تھیں لیکن کیمیاگر کی",
+          "وہ اس نسخے کو بڑھ کر جانتا تھا اسمِ اعظم سے"
+        ]
+      },
+      {
+        "lines": [
+          "بڑھا تسبیح خوانی کے بہانے عرش کی جانب",
+          "تمنّائے دلی آخر بر آئی سعیِ پیہم سے"
+        ]
+      },
+      {
+        "lines": [
+          "پھرایا فکرِ اجزا نے اُسے میدانِ امکاں میں",
+          "چھُپے گی کیا کوئی شے بارگاہِ حق کے مَحرم سے"
+        ]
+      },
+      {
+        "lines": [
+          "چمک تارے سے مانگی، چاند سے داغِ جگر مانگا",
+          "اُڑائی تیرگی تھوڑی سی شب کی زُلفِ برہم سے"
+        ]
+      },
+      {
+        "lines": [
+          "تڑپ بجلی سے پائی، حُور سے پاکیزگی پائی",
+          "حرارت لی نفَسہائے مسیحِ ابنِ مریمؑ سے"
+        ]
+      },
+      {
+        "lines": [
+          "ذرا سی پھر ربوبِیّت سے شانِ بے نیازی لی",
+          "مَلک سے عاجزی، اُفتادگی تقدیرِ شبنم سے"
+        ]
+      },
+      {
+        "lines": [
+          "پھر ان اجزا کو گھولا چشمۂ حیواں کے پانی میں",
+          "مرکّب نے محبّت نام پایا عرشِ اعظم سے"
+        ]
+      },
+      {
+        "lines": [
+          "مُہوّس نے یہ پانی ہستیِ نوخیز پر چھِڑکا",
+          "گرہ کھولی ہُنر نے اُس کے گویا کارِ عالم سے"
+        ]
+      },
+      {
+        "lines": [
+          "ہوئی جُنبش عیاں، ذرّوں نے لُطفِ خواب کو چھوڑا",
+          "گلے ملنے لگے اُٹھ اُٹھ کے اپنے اپنے ہمدم سے"
+        ]
+      },
+      {
+        "lines": [
+          "خرامِ ناز پایا آفتابوں نے، ستاروں نے",
+          "چٹک غُنچوں نے پائی، داغ پائے لالہ زاروں نے"
+        ]
+      }
+    ],
+    "verification": {
+      "source": "Iqbal Academy Pakistan Unicode HTML",
+      "checkedOn": "2026-12-30",
+      "note": "Promoted from the full-book Academy import for batch generation."
+    }
+  },
+  "annotations": {
+    "verseAnnotations": [
+      {
+        "verseIndex": 0,
+        "explanationUrdu": "اس شعر میں کائنات کی تخلیق سے پہلے کے وقت کا ذکر ہے۔ شاعر تصور کرتا ہے کہ رات کی دلہن کے بال ابھی بل کھائے ہوئے نہیں تھے اور ستارے حرکت کی لذت سے ناواقف تھے۔",
+        "englishTranslation": "The tresses of the bride of night were yet unfamiliar with curls; the stars of the sky were unaware of the pleasure of motion.",
+        "difficultWords": [
+          {
+            "term": "عروسِ شب",
+            "meaningUrdu": "رات کی دلہن"
+          },
+          {
+            "term": "ناآشنا",
+            "meaningUrdu": "ناواقف"
+          },
+          {
+            "term": "خَم",
+            "meaningUrdu": "بل، ٹیڑھ"
+          },
+          {
+            "term": "لذّتِ رم",
+            "meaningUrdu": "چلنے یا حرکت کرنے کا مزہ"
+          }
+        ]
+      },
+      {
+        "verseIndex": 1,
+        "explanationUrdu": "چاند اپنی نئی حالت میں اجنبی معلوم ہوتا تھا اور اسے کائنات کے گردش کرنے کے مسلمہ اصولوں کا علم نہیں تھا۔",
+        "englishTranslation": "The moon in its new attire seemed like a stranger; it was not yet aware of the established law of revolution.",
+        "difficultWords": [
+          {
+            "term": "قمر",
+            "meaningUrdu": "چاند"
+          },
+          {
+            "term": "لباسِ نَو",
+            "meaningUrdu": "نیا لباس"
+          },
+          {
+            "term": "گردش",
+            "meaningUrdu": "گھومنا"
+          },
+          {
+            "term": "آئینِ مسلّم",
+            "meaningUrdu": "تسلیم شدہ قانون"
+          }
+        ]
+      },
+      {
+        "verseIndex": 2,
+        "explanationUrdu": "دنیا ابھی امکان کے اندھیرے سے نکلی ہی تھی اور زندگی کا ذوق کائنات کی وسعتوں میں چھپا ہوا تھا۔",
+        "englishTranslation": "The world had just emerged from the dark chamber of possibility; the taste of life was hidden from the expanse of the universe.",
+        "difficultWords": [
+          {
+            "term": "امکاں",
+            "meaningUrdu": "ہونے کی صلاحیت"
+          },
+          {
+            "term": "ظُلمت خانے",
+            "meaningUrdu": "اندھیرا گھر"
+          },
+          {
+            "term": "مذاقِ زندگی",
+            "meaningUrdu": "زندگی کا ذوق"
+          },
+          {
+            "term": "پہنائے عالم",
+            "meaningUrdu": "کائنات کی وسعت"
+          }
+        ]
+      },
+      {
+        "verseIndex": 3,
+        "explanationUrdu": "یہ کائنات کے نظم و ضبط کی ابتدا کا وقت تھا، جیسے انگوٹھی کے نگینے کی خواہش انگوٹھی کی آنکھ میں موجود ہو۔",
+        "englishTranslation": "It was as if the perfection of the order of existence was just beginning; the desire of the jewel was evident from the eye of the ring.",
+        "difficultWords": [
+          {
+            "term": "کمالِ نظمِ ہستی",
+            "meaningUrdu": "وجود کے نظام کی تکمیل"
+          },
+          {
+            "term": "ہوَیدا",
+            "meaningUrdu": "ظاہر"
+          },
+          {
+            "term": "نگینے",
+            "meaningUrdu": "انگوٹھی کا پتھر"
+          },
+          {
+            "term": "خاتم",
+            "meaningUrdu": "انگوٹھی"
+          }
+        ]
+      },
+      {
+        "verseIndex": 4,
+        "explanationUrdu": "عالمِ بالا میں ایک کیمیاگر کا ذکر ہے جس کی خاکِ پا جمشید کے پیالے سے بھی زیادہ قیمتی تھی۔",
+        "englishTranslation": "I have heard that there was an alchemist in the higher realm, whose dust of feet was superior to the cup of Jamshid.",
+        "difficultWords": [
+          {
+            "term": "عالمِ بالا",
+            "meaningUrdu": "اوپر کی دنیا"
+          },
+          {
+            "term": "کیمیاگر",
+            "meaningUrdu": "کیمیا بنانے والا"
+          },
+          {
+            "term": "خاکِ پا",
+            "meaningUrdu": "پاؤں کی مٹی"
+          },
+          {
+            "term": "ساغرِ جم",
+            "meaningUrdu": "جمشید کا پیالہ"
+          }
+        ]
+      },
+      {
+        "verseIndex": 5,
+        "explanationUrdu": "عرش پر ایک نسخہ لکھا تھا جسے فرشتے انسان کی روح سے چھپاتے تھے۔",
+        "englishTranslation": "A recipe for an elixir was written on the foot of the Throne, which the angels used to hide from the eye of the human soul.",
+        "difficultWords": [
+          {
+            "term": "عرش",
+            "meaningUrdu": "تختِ الہی"
+          },
+          {
+            "term": "اِکسیر",
+            "meaningUrdu": "کیمیا"
+          },
+          {
+            "term": "نسخہ",
+            "meaningUrdu": "فارمولا"
+          },
+          {
+            "term": "رُوحِ آدم",
+            "meaningUrdu": "انسان کی روح"
+          }
+        ]
+      },
+      {
+        "verseIndex": 6,
+        "explanationUrdu": "کیمیاگر کی نظر اس نسخے پر تھی اور وہ اسے اسمِ اعظم سے بھی زیادہ اہم سمجھتا تھا۔",
+        "englishTranslation": "But the eyes of the alchemist were on the lookout; he knew that recipe to be greater than the Greatest Name.",
+        "difficultWords": [
+          {
+            "term": "تاک",
+            "meaningUrdu": "گھات"
+          },
+          {
+            "term": "اسمِ اعظم",
+            "meaningUrdu": "خدا کا سب سے بڑا نام"
+          }
+        ]
+      },
+      {
+        "verseIndex": 7,
+        "explanationUrdu": "وہ تسبیح پڑھنے کے بہانے عرش کی طرف بڑھا اور مسلسل کوشش سے اپنی خواہش پوری کر لی۔",
+        "englishTranslation": "He advanced towards the Throne under the pretext of reciting the rosary; the heart's desire was finally fulfilled through constant effort.",
+        "difficultWords": [
+          {
+            "term": "تسبیح خوانی",
+            "meaningUrdu": "تسبیح پڑھنا"
+          },
+          {
+            "term": "سعیِ پیہم",
+            "meaningUrdu": "مسلسل کوشش"
+          }
+        ]
+      },
+      {
+        "verseIndex": 8,
+        "explanationUrdu": "اس نے کائنات کے میدان میں اجزاء کو تلاش کیا، کیونکہ خدا کے محرم سے کوئی چیز چھپی نہیں رہ سکتی۔",
+        "englishTranslation": "Then the thought of components led him into the field of possibility; what can remain hidden from the confidant of the Divine Court?",
+        "difficultWords": [
+          {
+            "term": "فکرِ اجزا",
+            "meaningUrdu": "حصوں کی تلاش"
+          },
+          {
+            "term": "میدانِ امکاں",
+            "meaningUrdu": "ممکنات کی دنیا"
+          },
+          {
+            "term": "بارگاہِ حق",
+            "meaningUrdu": "خدا کی بارگاہ"
+          },
+          {
+            "term": "مَحرم",
+            "meaningUrdu": "رازدار"
+          }
+        ]
+      },
+      {
+        "verseIndex": 9,
+        "explanationUrdu": "اس نے ستاروں سے چمک، چاند سے داغ اور رات سے تاریکی لی۔",
+        "englishTranslation": "He asked for brightness from the star, asked for the scar of the heart from the moon; he stole a little darkness from the disheveled tresses of the night.",
+        "difficultWords": [
+          {
+            "term": "تیرگی",
+            "meaningUrdu": "اندھیرا"
+          },
+          {
+            "term": "زُلفِ برہم",
+            "meaningUrdu": "بکھرے ہوئے بال"
+          }
+        ]
+      },
+      {
+        "verseIndex": 10,
+        "explanationUrdu": "اس نے بجلی سے تڑپ، حور سے پاکیزگی اور حضرت عیسیٰ کے دم سے حرارت حاصل کی۔",
+        "englishTranslation": "He obtained restlessness from lightning, purity from the houri; he took warmth from the breaths of the Messiah, son of Mary.",
+        "difficultWords": [
+          {
+            "term": "تڑپ",
+            "meaningUrdu": "بے چینی"
+          },
+          {
+            "term": "پاکیزگی",
+            "meaningUrdu": "طہارت"
+          },
+          {
+            "term": "حرارت",
+            "meaningUrdu": "گرمی"
+          },
+          {
+            "term": "نفَسہائے مسیح",
+            "meaningUrdu": "عیسیٰ کی سانسیں"
+          }
+        ]
+      },
+      {
+        "verseIndex": 11,
+        "explanationUrdu": "اس نے ربوبیت سے بے نیازی، فرشتوں سے عاجزی اور شبنم سے انکساری لی۔",
+        "englishTranslation": "Then he took a little of the quality of self-sufficiency from Providence, humility from the angel, and lowliness from the destiny of the dew.",
+        "difficultWords": [
+          {
+            "term": "ربوبِیّت",
+            "meaningUrdu": "پرورش کرنے کی صفت"
+          },
+          {
+            "term": "شانِ بے نیازی",
+            "meaningUrdu": "بے پرواہی کا انداز"
+          },
+          {
+            "term": "مَلک",
+            "meaningUrdu": "فرشتہ"
+          },
+          {
+            "term": "اُفتادگی",
+            "meaningUrdu": "عاجزی"
+          }
+        ]
+      },
+      {
+        "verseIndex": 12,
+        "explanationUrdu": "ان تمام اجزاء کو آبِ حیات میں گھولا تو اس مرکب کا نام عرش سے 'محبت' رکھا گیا۔",
+        "englishTranslation": "Then he dissolved these components in the water of the Fountain of Life; the compound received the name 'Love' from the Highest Throne.",
+        "difficultWords": [
+          {
+            "term": "اجزا",
+            "meaningUrdu": "حصے"
+          },
+          {
+            "term": "چشمۂ حیواں",
+            "meaningUrdu": "آبِ حیات کا چشمہ"
+          },
+          {
+            "term": "مرکّب",
+            "meaningUrdu": "ملا ہوا مادہ"
+          },
+          {
+            "term": "عرشِ اعظم",
+            "meaningUrdu": "سب سے بڑا عرش"
+          }
+        ]
+      },
+      {
+        "verseIndex": 13,
+        "explanationUrdu": "کیمیاگر نے یہ پانی نئی تخلیق پر چھڑکا تو کائنات کے کاموں کی گرہ کھل گئی۔",
+        "englishTranslation": "The alchemist sprinkled this water on the nascent existence; it was as if the skill opened the knot of the work of the world.",
+        "difficultWords": [
+          {
+            "term": "مُہوّس",
+            "meaningUrdu": "کیمیاگر"
+          },
+          {
+            "term": "ہستیِ نوخیز",
+            "meaningUrdu": "نئی تخلیق"
+          },
+          {
+            "term": "گرہ کھولی",
+            "meaningUrdu": "مشکل حل کی"
+          }
+        ]
+      },
+      {
+        "verseIndex": 14,
+        "explanationUrdu": "ہر چیز میں حرکت پیدا ہوئی اور ذروں نے خواب چھوڑ کر ایک دوسرے سے ملنا شروع کیا۔",
+        "englishTranslation": "Movement became manifest, the particles left the pleasure of sleep; they began to embrace each other, rising up to meet their companions.",
+        "difficultWords": [
+          {
+            "term": "جُنبش",
+            "meaningUrdu": "حرکت"
+          },
+          {
+            "term": "ذرّوں",
+            "meaningUrdu": "چھوٹے ذرات"
+          },
+          {
+            "term": "لُطفِ خواب",
+            "meaningUrdu": "نیند کا مزہ"
+          },
+          {
+            "term": "ہمدم",
+            "meaningUrdu": "ساتھی"
+          }
+        ]
+      },
+      {
+        "verseIndex": 15,
+        "explanationUrdu": "سورجوں اور ستاروں کو چلنے کا انداز ملا اور پھولوں کو کھلنے کی صلاحیت ملی۔",
+        "englishTranslation": "The suns and stars attained a graceful gait; the buds found the ability to bloom, and the tulip fields found their scars.",
+        "difficultWords": [
+          {
+            "term": "خرامِ ناز",
+            "meaningUrdu": "ناز سے چلنا"
+          },
+          {
+            "term": "چٹک",
+            "meaningUrdu": "پھول کا کھلنا"
+          },
+          {
+            "term": "غُنچوں",
+            "meaningUrdu": "کلیاں"
+          },
+          {
+            "term": "لالہ زاروں",
+            "meaningUrdu": "لالہ کے کھیت"
+          }
+        ]
+      }
+    ],
+    "reflectionQuestion": "How does the poet's personification of 'Love' as a chemical compound created from diverse cosmic elements change your understanding of its nature?",
+    "takeaway": "The poem suggests that love is not merely an emotion but a fundamental, active force that brings order, movement, and connection to the chaotic elements of the universe.",
+    "themes": [
+      "Cosmic creation",
+      "The nature of Love",
+      "Metaphysical alchemy",
+      "Unity of existence"
+    ],
+    "historicalContext": {
+      "period": "1905-1908",
+      "place": "Unknown",
+      "summaryUrdu": "یہ نظم بانگِ درا کے دوسرے حصے میں شامل ہے، جو اقبال کے یورپ میں قیام اور واپسی کے ابتدائی دور کی عکاسی کرتی ہے۔",
+      "summaryEnglish": "This poem is included in the second part of Bang-e-Dara, which reflects the period of Iqbal's stay in Europe and his early years after returning.",
+      "confidence": "likely",
+      "sourceNote": "Context derived from the collection metadata provided in the source."
+    },
+    "editorialWarnings": [
+      "The identification of the 'alchemist' is metaphorical and should not be interpreted as a literal historical or mythological figure.",
+      "The term 'Love' (محبت) in this poem carries a specific philosophical weight that transcends common romantic definitions; the explanation provided is one possible reading.",
+      "The sequence of events described is poetic and symbolic, not a scientific or theological account of creation."
+    ]
+  }
+}

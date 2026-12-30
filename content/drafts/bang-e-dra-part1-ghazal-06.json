@@ -1,0 +1,252 @@
+{
+  "schemaVersion": 1,
+  "id": "bang-e-dra-part1-ghazal-06",
+  "status": "draft",
+  "generatedAt": "2026-12-30T05:14:47.582Z",
+  "generator": {
+    "provider": "google-gemini-ai-studio",
+    "model": "gemini-3.1-flash-lite"
+  },
+  "usage": {
+    "source": "generateContent.usageMetadata",
+    "inputTokens": 1021,
+    "cachedInputTokens": 0,
+    "outputTokens": 1579,
+    "thinkingTokens": 0,
+    "totalTokens": 2600
+  },
+  "cost": {
+    "currency": "USD",
+    "tier": "paid-standard",
+    "inputUsd": 0.00025525,
+    "uncachedInputUsd": 0.00025525,
+    "cachedInputUsd": 0,
+    "outputUsd": 0.0023685,
+    "totalUsd": 0.0026237499999999998,
+    "rates": {
+      "inputPerMillionTokens": 0.25,
+      "cachedInputPerMillionTokens": 0.025,
+      "outputPerMillionTokens": 1.5,
+      "outputIncludesThinking": true
+    },
+    "pricingCheckedOn": "2026-06-25",
+    "pricingSourceUrl": "https://ai.google.dev/gemini-api/docs/pricing"
+  },
+  "source": {
+    "id": "bang-e-dra-part1-ghazal-06",
+    "title": "انوکھی وضع ہے، سارے زمانے سے نرالے ہیں",
+    "sourceUrl": "https://www.allamaiqbal.com/poetry.php?bookbup=22&conType=ur&lang=4&lang_code=ur&orderno=55",
+    "legacySourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bang/text/part01/ghazals/06.htm",
+    "sequence": 55,
+    "section": {
+      "key": "part1-ghazal",
+      "kind": "ghazal",
+      "collection": "بانگِ درا · حصہ اول (۱۹۰۵ء تک) · غزلیات"
+    },
+    "collection": "بانگِ درا · حصہ اول (۱۹۰۵ء تک) · غزلیات",
+    "sourceChecked": true,
+    "importStatus": "reviewed_against_iqbal_academy_html",
+    "reviewNotes": [
+      "Promoted from full-book Academy import for batch generation.",
+      "Generated explanation, translation, context, and word meanings still require editorial review before public use."
+    ],
+    "lineCount": 16,
+    "comparedLineCount": 16,
+    "verses": [
+      {
+        "lines": [
+          "انوکھی وضع ہے، سارے زمانے سے نرالے ہیں",
+          "یہ عاشق کون سی بستی کے یا رب رہنے والے ہیں"
+        ]
+      },
+      {
+        "lines": [
+          "علاجِ درد میں بھی درد کی لذّت پہ مرتا ہُوں",
+          "جو تھے چھالوں میں کانٹے، نوکِ سوزن سے نکالے ہیں"
+        ]
+      },
+      {
+        "lines": [
+          "پھلا پھُولا رہے یا رب! چمن میری اُمیدوں کا",
+          "جگر کا خون دے دے کر یہ بُوٹے مَیں نے پالے ہیں"
+        ]
+      },
+      {
+        "lines": [
+          "رُلاتی ہے مجھے راتوں کو خاموشی ستاروں کی",
+          "نرالا عشق ہے میرا، نرالے میرے نالے ہیں"
+        ]
+      },
+      {
+        "lines": [
+          "نہ پُوچھو مجھ سے لذّت خانماں برباد رہنے کی",
+          "نشیمن سینکڑوں میں نے بنا کر پھونک ڈالے ہیں"
+        ]
+      },
+      {
+        "lines": [
+          "نہیں بیگانگی اچھّی رفیقِ راہِ منزل سے",
+          "ٹھہر جا اے شرر، ہم بھی تو آخر مِٹنے والے ہیں"
+        ]
+      },
+      {
+        "lines": [
+          "اُمیدِ حور نے سب کچھ سِکھا رکھا ہے واعظ کو",
+          "یہ حضرت دیکھنے میںسیدھے سادے، بھولے بھالے ہیں"
+        ]
+      },
+      {
+        "lines": [
+          "مرے اشعار اے اقبالؔ! کیوں پیارے نہ ہوں مجھ کو",
+          "مرے ٹُوٹے ہُوئے دل کے یہ درد انگیز نالے ہیں"
+        ]
+      }
+    ],
+    "verification": {
+      "source": "Iqbal Academy Pakistan Unicode HTML",
+      "checkedOn": "2026-12-30",
+      "note": "Promoted from the full-book Academy import for batch generation."
+    }
+  },
+  "annotations": {
+    "verseAnnotations": [
+      {
+        "verseIndex": 0,
+        "explanationUrdu": "شاعر اپنے محبوب یا عاشقوں کے گروہ کی انوکھی اور منفرد طرزِ زندگی پر حیرت کا اظہار کر رہا ہے۔ یہ اندازِ فکر عام دنیاوی لوگوں سے بالکل الگ ہے۔",
+        "englishTranslation": "The style is unique, they are distinct from the entire world; O Lord, to which settlement do these lovers belong?",
+        "difficultWords": [
+          {
+            "term": "انوکھی",
+            "meaningUrdu": "عجیب"
+          },
+          {
+            "term": "وضع",
+            "meaningUrdu": "طرزِ عمل"
+          },
+          {
+            "term": "نرالے",
+            "meaningUrdu": "منفرد"
+          }
+        ]
+      },
+      {
+        "verseIndex": 1,
+        "explanationUrdu": "یہاں درد کے علاج میں بھی درد کی لذت ڈھونڈنے کا ذکر ہے۔ کانٹے نکالنے کے عمل کو سوزن (سوئی) سے تشبیہ دی گئی ہے، جو تکلیف میں بھی ایک خاص کیفیت کو ظاہر کرتی ہے۔",
+        "englishTranslation": "I die for the pleasure of pain even in the cure of pain; the thorns that were in the blisters, I have extracted with the tip of a needle.",
+        "difficultWords": [
+          {
+            "term": "علاجِ درد",
+            "meaningUrdu": "تکلیف کا مداوا"
+          },
+          {
+            "term": "لذّت",
+            "meaningUrdu": "مزہ"
+          },
+          {
+            "term": "سوزن",
+            "meaningUrdu": "سوئی"
+          }
+        ]
+      },
+      {
+        "verseIndex": 2,
+        "explanationUrdu": "شاعر اپنی امیدوں کو ایک باغ سے تشبیہ دیتا ہے جسے اس نے اپنے خونِ جگر سے سینچا ہے۔ یہ محنت اور لگن کی علامت ہے۔",
+        "englishTranslation": "May the garden of my hopes flourish, O Lord! I have nurtured these saplings by giving the blood of my liver.",
+        "difficultWords": [
+          {
+            "term": "چمن",
+            "meaningUrdu": "باغ"
+          },
+          {
+            "term": "بُوٹے",
+            "meaningUrdu": "چھوٹے پودے"
+          }
+        ]
+      },
+      {
+        "verseIndex": 3,
+        "explanationUrdu": "رات کی خاموشی میں ستاروں کو دیکھ کر شاعر کے اندر کا درد بیدار ہوتا ہے۔ اس کا عشق اور اس کے اظہار کا انداز عام لوگوں سے مختلف ہے۔",
+        "englishTranslation": "The silence of the stars makes me weep at night; my love is unique, and my cries are unique.",
+        "difficultWords": [
+          {
+            "term": "نالے",
+            "meaningUrdu": "فریادیں"
+          }
+        ]
+      },
+      {
+        "verseIndex": 4,
+        "explanationUrdu": "یہاں خانماں بربادی کی لذت کا ذکر ہے۔ شاعر نے بار بار گھر بنا کر انہیں خود ہی ختم کرنے کے عمل کو اپنے عشق کی ایک کیفیت کے طور پر پیش کیا ہے۔",
+        "englishTranslation": "Do not ask me about the pleasure of remaining homeless; I have built and burned down hundreds of nests.",
+        "difficultWords": [
+          {
+            "term": "خانماں برباد",
+            "meaningUrdu": "بے گھر"
+          },
+          {
+            "term": "نشیمن",
+            "meaningUrdu": "گھر"
+          }
+        ]
+      },
+      {
+        "verseIndex": 5,
+        "explanationUrdu": "شاعر شرر (چنگاری) کو مخاطب کر کے کہتا ہے کہ منزل کے ساتھی سے دوری اچھی نہیں، کیونکہ ہم سب کا انجام مٹ جانا ہی ہے۔",
+        "englishTranslation": "Estrangement from the companion of the journey is not good; stay, O spark, for we too are eventually to be extinguished.",
+        "difficultWords": [
+          {
+            "term": "بیگانگی",
+            "meaningUrdu": "اجنبیت"
+          },
+          {
+            "term": "شرر",
+            "meaningUrdu": "چنگاری"
+          }
+        ]
+      },
+      {
+        "verseIndex": 6,
+        "explanationUrdu": "یہاں واعظ (نصیحت کرنے والے) پر طنز ہے کہ وہ حور کی امید میں بظاہر سادہ نظر آتا ہے لیکن درحقیقت اس کی ترغیبات کچھ اور ہیں۔",
+        "englishTranslation": "The hope of the houri has taught the preacher everything; these gentlemen appear simple and innocent to look at.",
+        "difficultWords": [
+          {
+            "term": "واعظ",
+            "meaningUrdu": "نصیحت کرنے والا"
+          }
+        ]
+      },
+      {
+        "verseIndex": 7,
+        "explanationUrdu": "شاعر اپنے کلام کو اپنے ٹوٹے ہوئے دل کی آواز قرار دیتا ہے، اسی لیے اسے اپنے اشعار سے گہرا لگاؤ ہے۔",
+        "englishTranslation": "Why should my poems not be dear to me, O Iqbal! These are the pain-inducing cries of my broken heart.",
+        "difficultWords": [
+          {
+            "term": "درد انگیز",
+            "meaningUrdu": "درد پیدا کرنے والے"
+          }
+        ]
+      }
+    ],
+    "reflectionQuestion": "How does the poet reconcile the concept of 'pleasure' with the experience of 'pain' throughout these verses?",
+    "takeaway": "The poem explores the unique, often paradoxical nature of the lover's experience, where suffering, homelessness, and emotional intensity are embraced as essential parts of a meaningful existence.",
+    "themes": [
+      "Love and longing",
+      "Pain as a source of pleasure",
+      "Transience of life",
+      "Critique of hypocrisy",
+      "Self-expression"
+    ],
+    "historicalContext": {
+      "period": "1905ء تک",
+      "place": "Unknown",
+      "summaryUrdu": "یہ نظم بانگِ درا کے پہلے حصے میں شامل ہے جو ۱۹۰۵ء تک کی تخلیقات پر مشتمل ہے۔",
+      "summaryEnglish": "This poem is part of the first section of Bang-e-Dara, which contains works written up to 1905.",
+      "confidence": "likely",
+      "sourceNote": "Context derived from the collection title provided in the metadata."
+    },
+    "editorialWarnings": [
+      "The interpretation of 'pain' and 'pleasure' is subjective and may vary based on the reader's philosophical perspective.",
+      "The historical context is based on the collection's publication timeline, not a specific date of composition for this poem."
+    ]
+  }
+}

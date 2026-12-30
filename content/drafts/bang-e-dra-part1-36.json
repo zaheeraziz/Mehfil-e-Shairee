@@ -1,0 +1,369 @@
+{
+  "schemaVersion": 1,
+  "id": "bang-e-dra-part1-36",
+  "status": "draft",
+  "generatedAt": "2026-12-30T06:12:58.621Z",
+  "generator": {
+    "provider": "google-gemini-ai-studio",
+    "model": "gemini-3.1-flash-lite"
+  },
+  "usage": {
+    "source": "generateContent.usageMetadata",
+    "inputTokens": 1154,
+    "cachedInputTokens": 0,
+    "outputTokens": 2324,
+    "thinkingTokens": 0,
+    "totalTokens": 3478
+  },
+  "cost": {
+    "currency": "USD",
+    "tier": "paid-standard",
+    "inputUsd": 0.0002885,
+    "uncachedInputUsd": 0.0002885,
+    "cachedInputUsd": 0,
+    "outputUsd": 0.0034860000000000004,
+    "totalUsd": 0.0037745000000000005,
+    "rates": {
+      "inputPerMillionTokens": 0.25,
+      "cachedInputPerMillionTokens": 0.025,
+      "outputPerMillionTokens": 1.5,
+      "outputIncludesThinking": true
+    },
+    "pricingCheckedOn": "2026-06-25",
+    "pricingSourceUrl": "https://ai.google.dev/gemini-api/docs/pricing"
+  },
+  "source": {
+    "id": "bang-e-dra-part1-36",
+    "title": "چاند",
+    "sourceUrl": "https://www.allamaiqbal.com/poetry.php?bookbup=22&conType=ur&lang=4&lang_code=ur&orderno=36",
+    "legacySourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bang/text/part01/36.htm",
+    "sequence": 36,
+    "section": {
+      "key": "part1",
+      "kind": "poem",
+      "collection": "بانگِ درا · حصہ اول (۱۹۰۵ء تک)"
+    },
+    "collection": "بانگِ درا · حصہ اول (۱۹۰۵ء تک)",
+    "sourceChecked": true,
+    "importStatus": "reviewed_against_iqbal_academy_html",
+    "reviewNotes": [
+      "Promoted from full-book Academy import for batch generation.",
+      "Generated explanation, translation, context, and word meanings still require editorial review before public use.",
+      "Importer repair: Replaced the Academy HTML encoding artifact آفرنیش with آفرینش."
+    ],
+    "lineCount": 26,
+    "comparedLineCount": 26,
+    "verses": [
+      {
+        "lines": [
+          "میرے ویرانے سے کوسوں دُور ہے تیرا وطن",
+          "ہے مگر دریائے دل تیری کشش سے موجزن"
+        ]
+      },
+      {
+        "lines": [
+          "قصد کس محفل کا ہے؟ آتا ہے کس محفل سے تو؟",
+          "زرد رُو شاید ہوا رنجِ رہِ منزل سے تو"
+        ]
+      },
+      {
+        "lines": [
+          "آفرینش میں سراپا نور تُو، ظُلمت ہوں میں",
+          "اس سیہ روزی پہ لیکن تیرا ہم قسمت ہوں میں"
+        ]
+      },
+      {
+        "lines": [
+          "آہ! مَیں جلتا ہوں سوزِ اشتیاقِ دید سے",
+          "تو سراپا سوز داغِ منّتِ خورشید سے"
+        ]
+      },
+      {
+        "lines": [
+          "ایک حلقے پر اگر قائم تری رفتار ہے",
+          "میری گردش بھی مثالِ گردشِ پَرکار ہے"
+        ]
+      },
+      {
+        "lines": [
+          "زندگی کی رہ میں سرگرداں ہے تُو، حیراں ہوں مَیں",
+          "تُو فروزاں محفلِ ہستی میں ہے، سوزاں ہوں مَیں"
+        ]
+      },
+      {
+        "lines": [
+          "مَیں رہِ منزل میں ہوں، تُو بھی رہِ منزل میں ہے",
+          "تیری محفل میں جو خاموشی ہے، میرے دل میں ہے"
+        ]
+      },
+      {
+        "lines": [
+          "تُو طلب خُو ہے تو میرا بھی یہی دستور ہے",
+          "چاندنی ہے نور تیرا، عشق میرا نور ہے"
+        ]
+      },
+      {
+        "lines": [
+          "انجمن ہے ایک میری بھی جہاں رہتا ہوں میں",
+          "بزم میں اپنی اگر یکتا ہے تُو، تنہا ہوں مَیں"
+        ]
+      },
+      {
+        "lines": [
+          "مہرِ کا پرتَو ترے حق میں ہے پیغامِ اجل",
+          "محو کر دیتا ہے مجھ کو جلوۂ حُسنِ ازل"
+        ]
+      },
+      {
+        "lines": [
+          "پھر بھی اے ماہِ مبیں! مَیں اور ہوں تُو اور ہے",
+          "درد جس پہلو میں اُٹھتا ہو، وہ پہلو اور ہے"
+        ]
+      },
+      {
+        "lines": [
+          "گرچہ مَیں ظلمت سراپا ہوں، سراپا نور تو",
+          "سینکڑوں منزل ہے ذوقِ آگہی سے دُور تو"
+        ]
+      },
+      {
+        "lines": [
+          "جو مری ہستی کا مقصد ہے، مجھے معلوم ہے",
+          "یہ چمک وہ ہے، جبیں جس سے تری محروم ہے"
+        ]
+      }
+    ],
+    "verification": {
+      "source": "Iqbal Academy Pakistan Unicode HTML",
+      "checkedOn": "2026-12-30",
+      "note": "Promoted from the full-book Academy import for batch generation."
+    }
+  },
+  "annotations": {
+    "verseAnnotations": [
+      {
+        "verseIndex": 0,
+        "explanationUrdu": "شاعر چاند سے مخاطب ہو کر کہتا ہے کہ اگرچہ تمہارا مسکن مجھ سے بہت دور ہے، مگر میرے دل کے جذبات تمہاری کشش سے متاثر ہوتے ہیں۔",
+        "englishTranslation": "Your home is leagues away from my wilderness, yet the river of my heart is surging due to your attraction.",
+        "difficultWords": [
+          {
+            "term": "ویرانے",
+            "meaningUrdu": "بنجر جگہ"
+          },
+          {
+            "term": "کوسوں",
+            "meaningUrdu": "بہت دور"
+          },
+          {
+            "term": "موجزن",
+            "meaningUrdu": "لہریں اٹھنا"
+          }
+        ]
+      },
+      {
+        "verseIndex": 1,
+        "explanationUrdu": "شاعر چاند سے اس کے سفر کے بارے میں پوچھتا ہے اور قیاس کرتا ہے کہ شاید سفر کی تھکن اور رنج نے اس کا رنگ زرد کر دیا ہے۔",
+        "englishTranslation": "What gathering are you headed to? From which gathering do you come? Perhaps you have turned pale due to the hardship of the journey.",
+        "difficultWords": [
+          {
+            "term": "قصد",
+            "meaningUrdu": "ارادہ"
+          },
+          {
+            "term": "زرد رُو",
+            "meaningUrdu": "پیلے رنگ کا"
+          }
+        ]
+      },
+      {
+        "verseIndex": 2,
+        "explanationUrdu": "شاعر کہتا ہے کہ تم روشنی کا پیکر ہو اور میں تاریکی کا، لیکن اس کے باوجود ہم دونوں ایک ہی قسم کی قسمت رکھتے ہیں۔",
+        "englishTranslation": "In creation, you are entirely light, while I am darkness; yet, despite this wretchedness, I share your fate.",
+        "difficultWords": [
+          {
+            "term": "آفرینش",
+            "meaningUrdu": "تخلیق"
+          },
+          {
+            "term": "سراپا",
+            "meaningUrdu": "مکمل"
+          },
+          {
+            "term": "سیہ روزی",
+            "meaningUrdu": "بدقسمتی"
+          }
+        ]
+      },
+      {
+        "verseIndex": 3,
+        "explanationUrdu": "شاعر اپنے اندر کی تڑپ اور چاند کی سورج سے مستعار روشنی کے درمیان فرق بیان کر رہا ہے۔",
+        "englishTranslation": "Alas! I burn with the heat of the desire to see, while you are entirely the heat of the scar of the sun's favor.",
+        "difficultWords": [
+          {
+            "term": "سوزِ اشتیاقِ دید",
+            "meaningUrdu": "دیکھنے کی شدید خواہش کی جلن"
+          },
+          {
+            "term": "منّتِ خورشید",
+            "meaningUrdu": "سورج کا احسان"
+          }
+        ]
+      },
+      {
+        "verseIndex": 4,
+        "explanationUrdu": "شاعر چاند کی گردش اور اپنی زندگی کی حرکت میں مماثلت تلاش کر رہا ہے۔",
+        "englishTranslation": "If your movement is fixed on a circle, my wandering is also like the movement of a compass.",
+        "difficultWords": [
+          {
+            "term": "حلقے",
+            "meaningUrdu": "دائرہ"
+          },
+          {
+            "term": "پَرکار",
+            "meaningUrdu": "پرکار"
+          }
+        ]
+      },
+      {
+        "verseIndex": 5,
+        "explanationUrdu": "شاعر کہتا ہے کہ ہم دونوں زندگی کے سفر میں سرگرداں ہیں، مگر تم محفل میں چمک رہے ہو اور میں اندر سے جل رہا ہوں۔",
+        "englishTranslation": "You are wandering in the path of life, and I am bewildered; you are shining in the gathering of existence, while I am burning.",
+        "difficultWords": [
+          {
+            "term": "سرگرداں",
+            "meaningUrdu": "بھٹکنے والا"
+          },
+          {
+            "term": "فروزاں",
+            "meaningUrdu": "روشن"
+          },
+          {
+            "term": "سوزاں",
+            "meaningUrdu": "جلنے والا"
+          }
+        ]
+      },
+      {
+        "verseIndex": 6,
+        "explanationUrdu": "دونوں ایک ہی منزل کی تلاش میں ہیں، اور دونوں کے اندر ایک خاموشی اور تنہائی کا احساس مشترک ہے۔",
+        "englishTranslation": "I am on the path of the destination, and you are also on the path of the destination; the silence in your gathering is in my heart.",
+        "difficultWords": [
+          {
+            "term": "رہِ منزل",
+            "meaningUrdu": "منزل کا راستہ"
+          }
+        ]
+      },
+      {
+        "verseIndex": 7,
+        "explanationUrdu": "شاعر کہتا ہے کہ تم روشنی کے طلبگار ہو اور میں عشق کا، دونوں کی فطرت ایک جیسی ہے۔",
+        "englishTranslation": "If you are a seeker of light, then this is my custom too; moonlight is your light, love is my light.",
+        "difficultWords": [
+          {
+            "term": "طلب خُو",
+            "meaningUrdu": "طلب کرنے والا"
+          },
+          {
+            "term": "دستور",
+            "meaningUrdu": "طریقہ"
+          }
+        ]
+      },
+      {
+        "verseIndex": 8,
+        "explanationUrdu": "شاعر اپنی تنہائی اور چاند کی یکتائی کا موازنہ کر رہا ہے۔",
+        "englishTranslation": "I also have a gathering where I live; if you are unique in your assembly, I am lonely.",
+        "difficultWords": [
+          {
+            "term": "انجمن",
+            "meaningUrdu": "محفل"
+          },
+          {
+            "term": "یکتا",
+            "meaningUrdu": "اکیلا"
+          }
+        ]
+      },
+      {
+        "verseIndex": 9,
+        "explanationUrdu": "شاعر کہتا ہے کہ سورج کی روشنی چاند کے لیے موت کا پیغام ہے، جبکہ مجھے ازلی حسن کا جلوہ فنا کر دیتا ہے۔",
+        "englishTranslation": "The reflection of the sun is a message of death for you; the manifestation of eternal beauty annihilates me.",
+        "difficultWords": [
+          {
+            "term": "مہرِ",
+            "meaningUrdu": "سورج"
+          },
+          {
+            "term": "پرتَو",
+            "meaningUrdu": "عکس"
+          },
+          {
+            "term": "پیغامِ اجل",
+            "meaningUrdu": "موت کا پیغام"
+          }
+        ]
+      },
+      {
+        "verseIndex": 10,
+        "explanationUrdu": "شاعر کہتا ہے کہ ہم دونوں کی حقیقتیں الگ ہیں اور ہمارے درد کے مقامات بھی مختلف ہیں۔",
+        "englishTranslation": "Yet, O bright moon! I am different and you are different; the side on which the pain rises is a different side.",
+        "difficultWords": [
+          {
+            "term": "ماہِ مبیں",
+            "meaningUrdu": "روشن چاند"
+          }
+        ]
+      },
+      {
+        "verseIndex": 11,
+        "explanationUrdu": "شاعر کہتا ہے کہ اگرچہ میں تاریکی ہوں اور تم روشنی، مگر تم ابھی تک حقیقی آگہی سے بہت دور ہو۔",
+        "englishTranslation": "Although I am entirely darkness and you are entirely light, you are hundreds of stages away from the taste of awareness.",
+        "difficultWords": [
+          {
+            "term": "ظلمت",
+            "meaningUrdu": "اندھیرا"
+          },
+          {
+            "term": "ذوقِ آگہی",
+            "meaningUrdu": "جاننے کا شوق"
+          }
+        ]
+      },
+      {
+        "verseIndex": 12,
+        "explanationUrdu": "شاعر کہتا ہے کہ مجھے اپنی ہستی کا مقصد معلوم ہے، اور یہ وہ چمک ہے جو تمہارے پاس نہیں ہے۔",
+        "englishTranslation": "I know the purpose of my existence; this is the brightness that your forehead is deprived of.",
+        "difficultWords": [
+          {
+            "term": "ہستی",
+            "meaningUrdu": "وجود"
+          },
+          {
+            "term": "جبیں",
+            "meaningUrdu": "پیشانی"
+          }
+        ]
+      }
+    ],
+    "reflectionQuestion": "How does the poet use the contrast between light and darkness to define the difference between the moon's physical existence and his own human consciousness?",
+    "takeaway": "The poem explores the existential divide between the natural world and human self-awareness, suggesting that while the moon possesses physical light, the human spirit possesses a deeper, purposeful insight.",
+    "themes": [
+      "Existentialism",
+      "Nature",
+      "Self-awareness",
+      "Contrast between light and darkness"
+    ],
+    "historicalContext": {
+      "period": "1905ء تک",
+      "place": "Unknown",
+      "summaryUrdu": "یہ نظم بانگِ درا کے پہلے حصے میں شامل ہے جو ۱۹۰۵ء تک کی تخلیقات پر مشتمل ہے۔",
+      "summaryEnglish": "This poem is included in the first part of Bang-e-Dara, which contains works written up to 1905.",
+      "confidence": "likely",
+      "sourceNote": "Context derived from the collection title and metadata provided."
+    },
+    "editorialWarnings": [
+      "The interpretation of the moon as a symbol for physical existence versus the poet's human consciousness is a common literary reading but remains an interpretation.",
+      "The poem's specific date and place of composition are not explicitly stated in the provided metadata."
+    ]
+  }
+}

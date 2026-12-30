@@ -1,0 +1,297 @@
+{
+  "schemaVersion": 1,
+  "id": "bang-e-dra-part3-43",
+  "status": "draft",
+  "generatedAt": "2026-12-30T05:40:33.541Z",
+  "generator": {
+    "provider": "google-gemini-ai-studio",
+    "model": "gemini-3.1-flash-lite"
+  },
+  "usage": {
+    "source": "generateContent.usageMetadata",
+    "inputTokens": 1023,
+    "cachedInputTokens": 0,
+    "outputTokens": 1832,
+    "thinkingTokens": 0,
+    "totalTokens": 2855
+  },
+  "cost": {
+    "currency": "USD",
+    "tier": "paid-standard",
+    "inputUsd": 0.00025575,
+    "uncachedInputUsd": 0.00025575,
+    "cachedInputUsd": 0,
+    "outputUsd": 0.002748,
+    "totalUsd": 0.00300375,
+    "rates": {
+      "inputPerMillionTokens": 0.25,
+      "cachedInputPerMillionTokens": 0.025,
+      "outputPerMillionTokens": 1.5,
+      "outputIncludesThinking": true
+    },
+    "pricingCheckedOn": "2026-06-25",
+    "pricingSourceUrl": "https://ai.google.dev/gemini-api/docs/pricing"
+  },
+  "source": {
+    "id": "bang-e-dra-part3-43",
+    "title": "شبلیؔ و حالیؔ",
+    "sourceUrl": "https://www.allamaiqbal.com/poetry.php?bookbup=22&conType=ur&lang=4&lang_code=ur&orderno=136",
+    "legacySourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bang/text/part03/43.htm",
+    "sequence": 136,
+    "section": {
+      "key": "part3",
+      "kind": "poem",
+      "collection": "بانگِ درا · حصہ سوم (۱۹۰۸ء سے)"
+    },
+    "collection": "بانگِ درا · حصہ سوم (۱۹۰۸ء سے)",
+    "sourceChecked": true,
+    "importStatus": "reviewed_against_iqbal_academy_html",
+    "reviewNotes": [
+      "Promoted from full-book Academy import for batch generation.",
+      "Generated explanation, translation, context, and word meanings still require editorial review before public use."
+    ],
+    "lineCount": 20,
+    "comparedLineCount": 20,
+    "verses": [
+      {
+        "lines": [
+          "مسلم سے ایک روز یہ اقبالؔ نے کہا",
+          "دیوانِ جُزو و کُل میں ہے تیرا وجود فرد"
+        ]
+      },
+      {
+        "lines": [
+          "تیرے سرودِ رفتہ کے نغمے علومِ نَو",
+          "تہذیب تیرے قافلہ ہائے کُہن کی گرد"
+        ]
+      },
+      {
+        "lines": [
+          "پتھّر ہے اس کے واسطے موجِ نسیم بھی",
+          "نازک بہت ہے آئنۂ آبرُوئے مرد"
+        ]
+      },
+      {
+        "lines": [
+          "مردانِ کار، ڈھُونڈ کے اسبابِ حادثات",
+          "کرتے ہیں چارۂ ستَمِ چرخِ لاجورد"
+        ]
+      },
+      {
+        "lines": [
+          "پُوچھ اُن سے جو چمن کے ہیں دیرینہ رازدار",
+          "کیونکر ہوئی خزاں ترے گُلشن سے ہم نبرد"
+        ]
+      },
+      {
+        "lines": [
+          "مسلم مرے کلام سے بے تاب ہوگیا",
+          "غمّاز ہوگئی غمِ پنہاں کی آہِ سرد"
+        ]
+      },
+      {
+        "lines": [
+          "کہنے لگا کہ دیکھ تو کیفیّتِ خزاں",
+          "اوراق ہو گئے شجَرِ زندگی کے زرد"
+        ]
+      },
+      {
+        "lines": [
+          "خاموش ہو گئے چمَنِستاں کے رازدار",
+          "سرمایۂ گداز تھی جن کی نوائے درد"
+        ]
+      },
+      {
+        "lines": [
+          "شبلیؔ کو رو رہے تھے ابھی اہلِ گلستاں",
+          "حالیؔ بھی ہوگیا سوئے فردوس رہ نورد"
+        ]
+      },
+      {
+        "lines": [
+          "“اکنوں کرا دماغ کہ پُرسد زباغباں",
+          "بُلبل چہ گفت و گُل چہ شنید و صبا چہ کرد”"
+        ]
+      }
+    ],
+    "verification": {
+      "source": "Iqbal Academy Pakistan Unicode HTML",
+      "checkedOn": "2026-12-30",
+      "note": "Promoted from the full-book Academy import for batch generation."
+    }
+  },
+  "annotations": {
+    "verseAnnotations": [
+      {
+        "verseIndex": 0,
+        "explanationUrdu": "اقبال نے ایک مسلمان سے مخاطب ہو کر کہا کہ کائنات کے مجموعی نظام میں تمہاری حیثیت ایک الگ اور منفرد اکائی کی ہے۔",
+        "englishTranslation": "One day Iqbal said to a Muslim, 'Your existence is a unique individual in the record of the part and the whole.'",
+        "difficultWords": [
+          {
+            "term": "دیوانِ جُزو و کُل",
+            "meaningUrdu": "کائنات کا مجموعی ریکارڈ"
+          },
+          {
+            "term": "وجودِ فرد",
+            "meaningUrdu": "انفرادی ہستی"
+          }
+        ]
+      },
+      {
+        "verseIndex": 1,
+        "explanationUrdu": "شاعر کہتا ہے کہ تمہاری ماضی کی روایات اور علوم اب نئے دور کے سامنے محض گرد کی مانند رہ گئے ہیں۔",
+        "englishTranslation": "The songs of your past melodies are the new sciences, and civilization is the dust of your ancient caravans.",
+        "difficultWords": [
+          {
+            "term": "سرودِ رفتہ",
+            "meaningUrdu": "گزرا ہوا گیت"
+          },
+          {
+            "term": "قافلہ ہائے کُہن",
+            "meaningUrdu": "پرانے قافلے"
+          }
+        ]
+      },
+      {
+        "verseIndex": 2,
+        "explanationUrdu": "مرد کی عزت کا آئینہ بہت نازک ہوتا ہے، اس کے لیے ہوا کا ہلکا جھونکا بھی پتھر کی طرح سخت محسوس ہوتا ہے۔",
+        "englishTranslation": "Even the wave of a breeze is like a stone for him; the mirror of a man's honor is very fragile.",
+        "difficultWords": [
+          {
+            "term": "موجِ نسیم",
+            "meaningUrdu": "ہوا کی لہر"
+          },
+          {
+            "term": "آئنۂ آبرُوئے مرد",
+            "meaningUrdu": "مرد کی عزت کا آئینہ"
+          }
+        ]
+      },
+      {
+        "verseIndex": 3,
+        "explanationUrdu": "عمل کرنے والے لوگ حادثات کی وجوہات تلاش کرتے ہیں اور آسمان کے ظلم کا علاج ڈھونڈتے ہیں۔",
+        "englishTranslation": "Men of action, having searched for the causes of accidents, find a remedy for the tyranny of the azure sky.",
+        "difficultWords": [
+          {
+            "term": "مردانِ کار",
+            "meaningUrdu": "کام کرنے والے لوگ"
+          },
+          {
+            "term": "چرخِ لاجورد",
+            "meaningUrdu": "نیلا آسمان"
+          }
+        ]
+      },
+      {
+        "verseIndex": 4,
+        "explanationUrdu": "ان لوگوں سے پوچھو جو باغ کے پرانے راز جانتے ہیں کہ تمہارے گلشن پر خزاں کیسے مسلط ہوئی۔",
+        "englishTranslation": "Ask those who are the ancient confidants of the garden, how did autumn come to fight with your garden?",
+        "difficultWords": [
+          {
+            "term": "دیرینہ رازدار",
+            "meaningUrdu": "پرانے راز جاننے والے"
+          },
+          {
+            "term": "ہم نبرد",
+            "meaningUrdu": "لڑنے والا"
+          }
+        ]
+      },
+      {
+        "verseIndex": 5,
+        "explanationUrdu": "مسلمان میرے کلام کو سن کر بے چین ہو گیا اور اس کی ٹھنڈی آہ نے اس کے چھپے ہوئے غم کو ظاہر کر دیا۔",
+        "englishTranslation": "The Muslim became restless at my speech; the cold sigh became an indicator of the hidden grief.",
+        "difficultWords": [
+          {
+            "term": "بے تاب",
+            "meaningUrdu": "بے چین"
+          },
+          {
+            "term": "غمّاز",
+            "meaningUrdu": "ظاہر کرنے والا"
+          }
+        ]
+      },
+      {
+        "verseIndex": 6,
+        "explanationUrdu": "اس نے کہا کہ زندگی کے درخت کے پتے خزاں کی وجہ سے زرد ہو چکے ہیں۔",
+        "englishTranslation": "He began to say, 'Look at the condition of autumn, the leaves of the tree of life have turned yellow.'",
+        "difficultWords": [
+          {
+            "term": "کیفیّتِ خزاں",
+            "meaningUrdu": "خزاں کی حالت"
+          },
+          {
+            "term": "شجَرِ زندگی",
+            "meaningUrdu": "زندگی کا درخت"
+          }
+        ]
+      },
+      {
+        "verseIndex": 7,
+        "explanationUrdu": "وہ لوگ جو درد کے گیت گاتے تھے، اب خاموش ہو چکے ہیں۔",
+        "englishTranslation": "The confidants of the garden became silent, whose songs of pain were a source of melting the heart.",
+        "difficultWords": [
+          {
+            "term": "چمَنِستاں",
+            "meaningUrdu": "باغ"
+          },
+          {
+            "term": "سرمایۂ گداز",
+            "meaningUrdu": "پگھلانے کا سرمایہ"
+          }
+        ]
+      },
+      {
+        "verseIndex": 8,
+        "explanationUrdu": "اہلِ گلستاں ابھی شبلی کے غم میں تھے کہ حالی بھی دنیا سے رخصت ہو گئے۔",
+        "englishTranslation": "The people of the garden were still mourning Shibli, and Hali also became a traveler towards paradise.",
+        "difficultWords": [
+          {
+            "term": "اہلِ گلستاں",
+            "meaningUrdu": "باغ والے"
+          },
+          {
+            "term": "رہ نورد",
+            "meaningUrdu": "مسافر"
+          }
+        ]
+      },
+      {
+        "verseIndex": 9,
+        "explanationUrdu": "اب کس میں ہمت ہے کہ باغبان سے پوچھے کہ بلبل نے کیا کہا، پھول نے کیا سنا اور صبا نے کیا کیا۔",
+        "englishTranslation": "'Now who has the mind to ask the gardener, what the nightingale said, what the flower heard, and what the breeze did?'",
+        "difficultWords": [
+          {
+            "term": "اکنوں",
+            "meaningUrdu": "اب"
+          },
+          {
+            "term": "دماغ",
+            "meaningUrdu": "ہمت یا حوصلہ"
+          }
+        ]
+      }
+    ],
+    "reflectionQuestion": "How does the poet use the metaphor of a garden and autumn to describe the decline of a community?",
+    "takeaway": "The poem reflects on the loss of intellectual and spiritual leaders, emphasizing the need for a community to remain vigilant and active in the face of historical decline.",
+    "themes": [
+      "Community decline",
+      "Mourning intellectual loss",
+      "Historical change",
+      "Individual responsibility"
+    ],
+    "historicalContext": {
+      "period": "1908ء سے",
+      "place": "Unknown",
+      "summaryUrdu": "یہ نظم بانگِ درا کے تیسرے حصے میں شامل ہے جو ۱۹۰۸ء کے بعد کی تخلیقات پر مشتمل ہے۔",
+      "summaryEnglish": "This poem is included in the third part of Bang-e-Dara, which consists of works from 1908 onwards.",
+      "confidence": "likely",
+      "sourceNote": "Context derived from the collection title provided in the metadata."
+    },
+    "editorialWarnings": [
+      "The interpretation of the final Persian couplet as a lament for the loss of Shibli and Hali is a common literary reading but remains an interpretation.",
+      "The specific identity of the 'Muslim' addressed in the first verse is not historically verified and may be a literary device."
+    ]
+  }
+}

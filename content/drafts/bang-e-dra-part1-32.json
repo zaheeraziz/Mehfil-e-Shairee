@@ -1,0 +1,548 @@
+{
+  "schemaVersion": 1,
+  "id": "bang-e-dra-part1-32",
+  "status": "draft",
+  "generatedAt": "2026-12-30T05:02:58.373Z",
+  "generator": {
+    "provider": "google-gemini-ai-studio",
+    "model": "gemini-3.1-flash-lite"
+  },
+  "usage": {
+    "source": "generateContent.usageMetadata",
+    "inputTokens": 1578,
+    "cachedInputTokens": 0,
+    "outputTokens": 3668,
+    "thinkingTokens": 0,
+    "totalTokens": 5246
+  },
+  "cost": {
+    "currency": "USD",
+    "tier": "paid-standard",
+    "inputUsd": 0.0003945,
+    "uncachedInputUsd": 0.0003945,
+    "cachedInputUsd": 0,
+    "outputUsd": 0.005502,
+    "totalUsd": 0.0058965,
+    "rates": {
+      "inputPerMillionTokens": 0.25,
+      "cachedInputPerMillionTokens": 0.025,
+      "outputPerMillionTokens": 1.5,
+      "outputIncludesThinking": true
+    },
+    "pricingCheckedOn": "2026-06-25",
+    "pricingSourceUrl": "https://ai.google.dev/gemini-api/docs/pricing"
+  },
+  "source": {
+    "id": "bang-e-dra-part1-32",
+    "title": "رُخصت اے بزمِ جہاں!",
+    "subtitle": "ماخوذ از ایمرسن",
+    "sourceUrl": "https://www.allamaiqbal.com/poetry.php?bookbup=22&conType=ur&lang=4&lang_code=ur&orderno=32",
+    "legacySourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bang/text/part01/32.htm",
+    "sequence": 32,
+    "section": {
+      "key": "part1",
+      "kind": "poem",
+      "collection": "بانگِ درا · حصہ اول (۱۹۰۵ء تک)"
+    },
+    "collection": "بانگِ درا · حصہ اول (۱۹۰۵ء تک)",
+    "sourceChecked": true,
+    "importStatus": "reviewed_against_iqbal_academy_html",
+    "reviewNotes": [
+      "Promoted from full-book Academy import for batch generation.",
+      "Generated explanation, translation, context, and word meanings still require editorial review before public use."
+    ],
+    "refrain": "رخصت اے بزم جہاں! سوئے وطن جاتا ہوں میں",
+    "lineCount": 42,
+    "comparedLineCount": 42,
+    "verses": [
+      {
+        "lines": [
+          "رُخصت اے بزمِ جہاں! سُوئے وطن جاتا ہوں مَیں",
+          "آہ! اس آباد ویرانے میں گھبراتا ہوں مَیں"
+        ],
+        "stanza": 1
+      },
+      {
+        "lines": [
+          "بسکہ مَیں افسردہ دل ہوں، درخورِ محفل نہیں",
+          "تُو مرے قابل نہیں ہے، مَیں ترے قابل نہیں"
+        ],
+        "stanza": 1
+      },
+      {
+        "lines": [
+          "قید ہے، دربارِ سُلطان و شبستانِ وزیر",
+          "توڑ کر نکلے گا زنجیرِ طلائی کا اسیر"
+        ],
+        "stanza": 1
+      },
+      {
+        "lines": [
+          "گو بڑی لذّت تری ہنگامہ آرائی میں ہے",
+          "اجنبیّت سی مگر تیری شناسائی میں ہے"
+        ],
+        "stanza": 1
+      },
+      {
+        "lines": [
+          "مدّتوں تیرے خود آراؤں سے ہم صحبت رہا",
+          "مدّتوں بے تاب موجِ بحر کی صورت رہا"
+        ],
+        "stanza": 1
+      },
+      {
+        "lines": [
+          "مدّتوں بیٹھا ترے ہنگامۂ عشرت میں مَیں",
+          "روشنی کی جُستجو کرتا رہا ظُلمت میں مَیں"
+        ],
+        "stanza": 1
+      },
+      {
+        "lines": [
+          "مدّتوں ڈھُونڈا کِیا نظّارۂ گُل، خار میں",
+          "آہ، وہ یوسف نہ ہاتھ آیا ترے بازار میں"
+        ],
+        "stanza": 1
+      },
+      {
+        "lines": [
+          "چشمِ حیراں ڈھُونڈتی اب اور نظّارے کو ہے",
+          "آرزو ساحل کی مجھ طوفان کے مارے کو ہے"
+        ],
+        "stanza": 1
+      },
+      {
+        "lines": [
+          "چھوڑ کر مانندِ بُو تیرا چمن جاتا ہوں مَیں",
+          "رُخصت اے بزمِ جہاں! سُوئے وطن جاتا ہوں مَیں"
+        ],
+        "stanza": 1
+      },
+      {
+        "lines": [
+          "گھر بنایا ہے سکوتِ دامنِ کُہسار میں",
+          "آہ! یہ لذّت کہاں موسیقیِ گُفتار میں"
+        ],
+        "stanza": 2
+      },
+      {
+        "lines": [
+          "ہم نشینِ نرگسِ شہلا، رفیقِ گُل ہوں مَیں",
+          "ہے چمن میرا وطن، ہمسایۂ بُلبل ہوں مَیں"
+        ],
+        "stanza": 2
+      },
+      {
+        "lines": [
+          "شام کو آواز چشموں کی سُلاتی ہے مجھے",
+          "صبح فرشِ سبز سے کوئل جگاتی ہے مجھے"
+        ],
+        "stanza": 2
+      },
+      {
+        "lines": [
+          "بزمِ ہستی میں ہے سب کو محفل آرائی پسند",
+          "ہے دلِ شاعر کو لیکن کُنجِ تنہائی پسند"
+        ],
+        "stanza": 2
+      },
+      {
+        "lines": [
+          "ہے جُنوں مجھ کو کہ گھبراتا ہوں آبادی میں مَیں",
+          "ڈھُونڈتا پھرتا ہوں کس کو کوہ کی وادی میں مَیں؟"
+        ],
+        "stanza": 3
+      },
+      {
+        "lines": [
+          "شوق کس کا سبزہ زاروں میں پھراتا ہے مجھے؟",
+          "اور چشموں کے کناروں پر سُلاتا ہے مجھے؟"
+        ],
+        "stanza": 3
+      },
+      {
+        "lines": [
+          "طعنہ زن ہے تُو کہ شیدا کُنجِ عُزلت کا ہوں مَیں",
+          "دیکھ اے غافل! پیامی بزمِ قُدرت کا ہوں مَیں"
+        ],
+        "stanza": 3
+      },
+      {
+        "lines": [
+          "ہم وطن شمشاد کا، قُمری کا مَیں ہم راز ہوں",
+          "اس چمن کی خامشی میں گوش بر آواز ہوں"
+        ],
+        "stanza": 3
+      },
+      {
+        "lines": [
+          "کچھ جو سنتا ہوں تو اَوروں کو سُنانے کے لیے",
+          "دیکھتا ہوں کچھ تو اَوروں کو دِکھانے کے لیے"
+        ],
+        "stanza": 3
+      },
+      {
+        "lines": [
+          "عاشقِ عُزلت ہے دل، نازاں ہوں اپنے گھر پہ مَیں",
+          "خندہ زن ہوں مسندِ دارا و اسکندر پہ مَیں"
+        ],
+        "stanza": 3
+      },
+      {
+        "lines": [
+          "لیٹنا زیرِ شجر رکھتا ہے جادُو کا اثر",
+          "شام کے تارے پہ جب پڑتی ہو رہ رہ کر نظر"
+        ],
+        "stanza": 3
+      },
+      {
+        "lines": [
+          "عِلم کے حیرت کدے میں ہے کہاں اس کی نمود!",
+          "گُل کی پتّی میں نظر آتا ہے رازِ ہست و بود"
+        ],
+        "stanza": 3
+      }
+    ],
+    "verification": {
+      "source": "Iqbal Academy Pakistan Unicode HTML",
+      "checkedOn": "2026-12-30",
+      "note": "Promoted from the full-book Academy import for batch generation."
+    }
+  },
+  "annotations": {
+    "verseAnnotations": [
+      {
+        "verseIndex": 0,
+        "explanationUrdu": "شاعر دنیا کی محفل سے رخصت ہونے کا اعلان کر رہا ہے اور اپنے اصل وطن کی طرف لوٹنے کی خواہش کا اظہار کر رہا ہے۔ وہ اس دنیا کو ایک آباد ویرانہ قرار دیتا ہے جہاں اسے سکون نہیں ملتا۔",
+        "englishTranslation": "Farewell, O assembly of the world! I am going towards my homeland. Alas! I feel uneasy in this populated wilderness.",
+        "difficultWords": [
+          {
+            "term": "بزمِ جہاں",
+            "meaningUrdu": "دنیا کی محفل"
+          },
+          {
+            "term": "آباد ویرانے",
+            "meaningUrdu": "ایسی جگہ جو بظاہر آباد ہو مگر حقیقت میں ویران ہو"
+          }
+        ]
+      },
+      {
+        "verseIndex": 1,
+        "explanationUrdu": "شاعر خود کو اس دنیا کی محفل کے لیے غیر موزوں سمجھتا ہے کیونکہ اس کا دل افسردہ ہے۔ وہ کہتا ہے کہ نہ تو دنیا اس کے لیے ہے اور نہ وہ دنیا کے لیے۔",
+        "englishTranslation": "Since I am a sorrowful heart, I am not worthy of the gathering. You are not fit for me, and I am not fit for you.",
+        "difficultWords": [
+          {
+            "term": "افسردہ دل",
+            "meaningUrdu": "غمگین دل"
+          },
+          {
+            "term": "درخورِ محفل",
+            "meaningUrdu": "محفل کے لائق"
+          }
+        ]
+      },
+      {
+        "verseIndex": 2,
+        "explanationUrdu": "یہاں دنیاوی عہدوں اور طاقت کو قید سے تشبیہ دی گئی ہے۔ شاعر کا ماننا ہے کہ جو شخص حقیقت کو پا لیتا ہے وہ ان زنجیروں کو توڑ کر نکل جاتا ہے۔",
+        "englishTranslation": "The court of the king and the minister's chamber are a prison; the captive of the golden chain will break it and emerge.",
+        "difficultWords": [
+          {
+            "term": "شبستانِ وزیر",
+            "meaningUrdu": "وزیر کا کمرہ خواب"
+          },
+          {
+            "term": "زنجیرِ طلائی",
+            "meaningUrdu": "سونے کی زنجیر"
+          }
+        ]
+      },
+      {
+        "verseIndex": 3,
+        "explanationUrdu": "دنیا کی رونقوں میں بظاہر لذت تو ہے لیکن شاعر کو ان تعلقات میں ایک طرح کی اجنبیت محسوس ہوتی ہے۔",
+        "englishTranslation": "Though there is great pleasure in your hustle and bustle, there is a sense of strangeness in your familiarity.",
+        "difficultWords": [
+          {
+            "term": "ہنگامہ آرائی",
+            "meaningUrdu": "شور و غل"
+          },
+          {
+            "term": "شناسائی",
+            "meaningUrdu": "واقفیت"
+          }
+        ]
+      },
+      {
+        "verseIndex": 4,
+        "explanationUrdu": "شاعر بتاتا ہے کہ اس نے دنیا کے خود پسند لوگوں کے ساتھ وقت گزارا ہے اور وہ ہمیشہ سمندر کی لہر کی طرح بے چین رہا ہے۔",
+        "englishTranslation": "For long I remained in the company of your self-adorners; for long I remained restless like the wave of the sea.",
+        "difficultWords": [
+          {
+            "term": "خود آراؤں",
+            "meaningUrdu": "اپنی ذات کو سنوارنے والے"
+          },
+          {
+            "term": "بے تاب",
+            "meaningUrdu": "بے چین"
+          }
+        ]
+      },
+      {
+        "verseIndex": 5,
+        "explanationUrdu": "شاعر دنیا کی عیش و عشرت میں روشنی تلاش کرتا رہا لیکن اسے وہاں صرف تاریکی ہی ملی۔",
+        "englishTranslation": "For long I sat in your gathering of pleasure; I kept searching for light in the darkness.",
+        "difficultWords": [
+          {
+            "term": "ہنگامۂ عشرت",
+            "meaningUrdu": "عیش و آرام کا ہنگامہ"
+          },
+          {
+            "term": "جُستجو",
+            "meaningUrdu": "تلاش"
+          }
+        ]
+      },
+      {
+        "verseIndex": 6,
+        "explanationUrdu": "یہاں یوسف سے مراد وہ محبوبِ حقیقی یا سچائی ہے جسے شاعر دنیا کے بازار میں تلاش کرتا رہا مگر نہ پا سکا۔",
+        "englishTranslation": "For long I kept searching for the sight of the flower among the thorns; alas, that Joseph was not found in your market.",
+        "difficultWords": [
+          {
+            "term": "نظّارۂ گُل",
+            "meaningUrdu": "پھول کا نظارہ"
+          },
+          {
+            "term": "خار",
+            "meaningUrdu": "کانٹا"
+          }
+        ]
+      },
+      {
+        "verseIndex": 7,
+        "explanationUrdu": "شاعر کا دل اب دنیا سے بیزار ہو کر کسی اور نظارے کی تلاش میں ہے اور وہ طوفان سے نکل کر ساحل کا سکون چاہتا ہے۔",
+        "englishTranslation": "The astonished eye now searches for another sight; this storm-stricken one has a desire for the shore.",
+        "difficultWords": [
+          {
+            "term": "چشمِ حیراں",
+            "meaningUrdu": "حیران آنکھ"
+          },
+          {
+            "term": "طوفان کے مارے",
+            "meaningUrdu": "طوفان کا شکار"
+          }
+        ]
+      },
+      {
+        "verseIndex": 8,
+        "explanationUrdu": "شاعر دنیا سے ایسے رخصت ہو رہا ہے جیسے خوشبو پھول کو چھوڑ کر ہوا میں تحلیل ہو جاتی ہے۔",
+        "englishTranslation": "Leaving like fragrance, I am going from your garden; farewell, O assembly of the world! I am going towards my homeland.",
+        "difficultWords": [
+          {
+            "term": "مانندِ بُو",
+            "meaningUrdu": "خوشبو کی طرح"
+          },
+          {
+            "term": "چمن",
+            "meaningUrdu": "باغ"
+          }
+        ]
+      },
+      {
+        "verseIndex": 9,
+        "explanationUrdu": "شاعر نے پہاڑوں کے دامن میں سکون پا لیا ہے اور اسے اب انسانوں کی گفتگو میں وہ لذت محسوس نہیں ہوتی۔",
+        "englishTranslation": "I have made a home in the silence of the mountain's skirt; alas! where is this pleasure in the music of speech?",
+        "difficultWords": [
+          {
+            "term": "سکوتِ دامنِ کُہسار",
+            "meaningUrdu": "پہاڑ کے دامن کی خاموشی"
+          },
+          {
+            "term": "موسیقیِ گُفتار",
+            "meaningUrdu": "گفتگو کا آہنگ"
+          }
+        ]
+      },
+      {
+        "verseIndex": 10,
+        "explanationUrdu": "شاعر فطرت کے مناظر کے ساتھ اپنا تعلق ظاہر کر رہا ہے اور کہتا ہے کہ اب چمن ہی اس کا وطن ہے۔",
+        "englishTranslation": "I am a companion of the narcissus, a friend of the flower; the garden is my homeland, I am a neighbor to the nightingale.",
+        "difficultWords": [
+          {
+            "term": "ہم نشینِ نرگسِ شہلا",
+            "meaningUrdu": "نرگس کے پھول کا ساتھی"
+          },
+          {
+            "term": "ہمسایۂ بُلبل",
+            "meaningUrdu": "بلبل کا پڑوسی"
+          }
+        ]
+      },
+      {
+        "verseIndex": 11,
+        "explanationUrdu": "شاعر فطرت کے اوقات کے ساتھ اپنے دن کا ذکر کر رہا ہے جہاں چشمے اور کوئل اسے سکون دیتے ہیں۔",
+        "englishTranslation": "In the evening, the sound of the springs puts me to sleep; in the morning, the cuckoo wakes me from the green carpet.",
+        "difficultWords": [
+          {
+            "term": "فرشِ سبز",
+            "meaningUrdu": "سبز گھاس کا فرش"
+          },
+          {
+            "term": "کوئل",
+            "meaningUrdu": "ایک پرندہ"
+          }
+        ]
+      },
+      {
+        "verseIndex": 12,
+        "explanationUrdu": "دنیا محفلوں کی شوقین ہے لیکن شاعر کی طبیعت تنہائی کو ترجیح دیتی ہے۔",
+        "englishTranslation": "In the assembly of existence, everyone likes gathering; but the poet's heart likes the corner of solitude.",
+        "difficultWords": [
+          {
+            "term": "بزمِ ہستی",
+            "meaningUrdu": "زندگی کی محفل"
+          },
+          {
+            "term": "کُنجِ تنہائی",
+            "meaningUrdu": "تنہائی کا گوشہ"
+          }
+        ]
+      },
+      {
+        "verseIndex": 13,
+        "explanationUrdu": "شاعر آبادی سے گھبراتا ہے اور پہاڑوں کی وادیوں میں کسی نامعلوم چیز کی تلاش میں رہتا ہے۔",
+        "englishTranslation": "I have a madness that I feel uneasy in the population; whom am I searching for in the valley of the mountain?",
+        "difficultWords": [
+          {
+            "term": "جُنوں",
+            "meaningUrdu": "دیوانگی"
+          },
+          {
+            "term": "آبادی",
+            "meaningUrdu": "شہری زندگی"
+          }
+        ]
+      },
+      {
+        "verseIndex": 14,
+        "explanationUrdu": "شاعر فطرت کے مناظر کی طرف کھنچا چلا جاتا ہے اور یہ اس کے لیے ایک کشش کا باعث ہے۔",
+        "englishTranslation": "Whose longing makes me wander in the meadows? And makes me sleep on the banks of the springs?",
+        "difficultWords": [
+          {
+            "term": "سبزہ زاروں",
+            "meaningUrdu": "ہری بھری زمینیں"
+          },
+          {
+            "term": "کناروں",
+            "meaningUrdu": "ساحل"
+          }
+        ]
+      },
+      {
+        "verseIndex": 15,
+        "explanationUrdu": "شاعر دنیا والوں کو مخاطب کر کے کہتا ہے کہ وہ تنہائی پسند نہیں بلکہ قدرت کا پیغامبر ہے۔",
+        "englishTranslation": "You taunt me that I am a lover of the corner of seclusion; look, O heedless one! I am a messenger of the assembly of nature.",
+        "difficultWords": [
+          {
+            "term": "طعنہ زن",
+            "meaningUrdu": "طعنہ دینے والا"
+          },
+          {
+            "term": "کُنجِ عُزلت",
+            "meaningUrdu": "تنہائی کا گوشہ"
+          }
+        ]
+      },
+      {
+        "verseIndex": 16,
+        "explanationUrdu": "شاعر فطرت کے عناصر کے ساتھ ہم آہنگ ہے اور خاموشی میں بھی قدرت کی آواز سنتا ہے۔",
+        "englishTranslation": "I am a compatriot of the cypress, a confidant of the turtledove; I am listening in the silence of this garden.",
+        "difficultWords": [
+          {
+            "term": "شمشاد",
+            "meaningUrdu": "ایک لمبا درخت"
+          },
+          {
+            "term": "گوش بر آواز",
+            "meaningUrdu": "کان لگائے ہوئے"
+          }
+        ]
+      },
+      {
+        "verseIndex": 17,
+        "explanationUrdu": "شاعر کا مشاہدہ اور سننا دوسروں تک پیغام پہنچانے کے لیے ہے۔",
+        "englishTranslation": "Whatever I hear is to tell others; whatever I see is to show others.",
+        "difficultWords": [
+          {
+            "term": "اَوروں",
+            "meaningUrdu": "دوسروں"
+          }
+        ]
+      },
+      {
+        "verseIndex": 18,
+        "explanationUrdu": "شاعر اپنی تنہائی پر نازاں ہے اور دنیاوی بادشاہوں کے تخت و تاج کو حقارت کی نظر سے دیکھتا ہے۔",
+        "englishTranslation": "The heart is a lover of solitude, I am proud of my home; I am laughing at the throne of Dara and Alexander.",
+        "difficultWords": [
+          {
+            "term": "عاشقِ عُزلت",
+            "meaningUrdu": "تنہائی کا عاشق"
+          },
+          {
+            "term": "خندہ زن",
+            "meaningUrdu": "ہنسنے والا"
+          }
+        ]
+      },
+      {
+        "verseIndex": 19,
+        "explanationUrdu": "درخت کے نیچے لیٹ کر شام کے ستارے کو دیکھنا شاعر کے لیے ایک جادوئی کیفیت رکھتا ہے۔",
+        "englishTranslation": "Lying under a tree has a magical effect; when the gaze falls on the evening star again and again.",
+        "difficultWords": [
+          {
+            "term": "زیرِ شجر",
+            "meaningUrdu": "درخت کے نیچے"
+          },
+          {
+            "term": "شام کے تارے",
+            "meaningUrdu": "شام کا ستارہ"
+          }
+        ]
+      },
+      {
+        "verseIndex": 20,
+        "explanationUrdu": "شاعر کہتا ہے کہ علم کی دنیا میں وہ راز نہیں ملتے جو قدرت کی چھوٹی چھوٹی چیزوں میں پوشیدہ ہیں۔",
+        "englishTranslation": "Where is its manifestation in the wonder-house of knowledge! The secret of existence is seen in the petal of a flower.",
+        "difficultWords": [
+          {
+            "term": "حیرت کدے",
+            "meaningUrdu": "حیرت کا گھر"
+          },
+          {
+            "term": "رازِ ہست و بود",
+            "meaningUrdu": "زندگی کا راز"
+          }
+        ]
+      }
+    ],
+    "reflectionQuestion": "How does the poet contrast the artificiality of human society with the simplicity of nature to define his own sense of belonging?",
+    "takeaway": "The poem illustrates a transition from worldly disillusionment to finding spiritual and emotional solace in the quietude of nature, suggesting that true wisdom lies in observation rather than social participation.",
+    "themes": [
+      "Nature",
+      "Solitude",
+      "Disillusionment with society",
+      "Spiritual quest",
+      "Simplicity"
+    ],
+    "historicalContext": {
+      "period": "1905ء تک",
+      "place": "Unknown",
+      "summaryUrdu": "یہ نظم علامہ اقبال کے پہلے مجموعہ کلام 'بانگِ درا' (حصہ اول) میں شامل ہے۔ یہ مجموعہ ۱۹۰۵ء تک کی اقبال کی ابتدائی شاعری پر مشتمل ہے۔",
+      "summaryEnglish": "This poem is included in Allama Iqbal's first collection 'Bang-e-Dara' (Part 1). This collection contains Iqbal's early poetry up to 1905.",
+      "confidence": "likely",
+      "sourceNote": "Context derived from the collection title and publication metadata provided in the source."
+    },
+    "editorialWarnings": [
+      "The poem is noted as 'Ma'khuz az Emerson' (Adapted from Emerson), which suggests a thematic influence rather than a direct translation. Interpretations should account for this adaptation.",
+      "The term 'وطن' (homeland) in this poem is often interpreted by scholars in a spiritual or metaphysical sense rather than a strictly geographical one, though the text remains ambiguous."
+    ]
+  }
+}

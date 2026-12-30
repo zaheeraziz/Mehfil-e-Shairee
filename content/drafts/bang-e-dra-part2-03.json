@@ -1,0 +1,234 @@
+{
+  "schemaVersion": 1,
+  "id": "bang-e-dra-part2-03",
+  "status": "draft",
+  "generatedAt": "2026-12-30T05:15:52.433Z",
+  "generator": {
+    "provider": "google-gemini-ai-studio",
+    "model": "gemini-3.1-flash-lite"
+  },
+  "usage": {
+    "source": "generateContent.usageMetadata",
+    "inputTokens": 950,
+    "cachedInputTokens": 0,
+    "outputTokens": 1493,
+    "thinkingTokens": 0,
+    "totalTokens": 2443
+  },
+  "cost": {
+    "currency": "USD",
+    "tier": "paid-standard",
+    "inputUsd": 0.0002375,
+    "uncachedInputUsd": 0.0002375,
+    "cachedInputUsd": 0,
+    "outputUsd": 0.0022395,
+    "totalUsd": 0.002477,
+    "rates": {
+      "inputPerMillionTokens": 0.25,
+      "cachedInputPerMillionTokens": 0.025,
+      "outputPerMillionTokens": 1.5,
+      "outputIncludesThinking": true
+    },
+    "pricingCheckedOn": "2026-06-25",
+    "pricingSourceUrl": "https://ai.google.dev/gemini-api/docs/pricing"
+  },
+  "source": {
+    "id": "bang-e-dra-part2-03",
+    "title": "پیام",
+    "sourceUrl": "https://www.allamaiqbal.com/poetry.php?bookbup=22&conType=ur&lang=4&lang_code=ur&orderno=65",
+    "legacySourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bang/text/part02/03.htm",
+    "sequence": 65,
+    "section": {
+      "key": "part2",
+      "kind": "poem",
+      "collection": "بانگِ درا · حصہ دوم (۱۹۰۵ء سے ۱۹۰۸ء تک)"
+    },
+    "collection": "بانگِ درا · حصہ دوم (۱۹۰۵ء سے ۱۹۰۸ء تک)",
+    "sourceChecked": true,
+    "importStatus": "reviewed_against_iqbal_academy_html",
+    "reviewNotes": [
+      "Promoted from full-book Academy import for batch generation.",
+      "Generated explanation, translation, context, and word meanings still require editorial review before public use."
+    ],
+    "lineCount": 14,
+    "comparedLineCount": 14,
+    "verses": [
+      {
+        "lines": [
+          "عشق نے کر دیا تجھے ذوقِ تپش سے آشنا",
+          "بزم کو مثلِ شمعِ بزم حاصلِ سوز و ساز دے"
+        ]
+      },
+      {
+        "lines": [
+          "شانِ کرم پہ ہے مدار عشقِ گرہ کشاے کا",
+          "دَیر و حرم کی قید کیا! جس کو وہ بے نیاز دے"
+        ]
+      },
+      {
+        "lines": [
+          "صورتِ شمع نُور کی مِلتی نہیں قبا اُسے",
+          "جس کو خدا نہ دہر میں گریۂ جاں گداز دے"
+        ]
+      },
+      {
+        "lines": [
+          "تارے میں وہ، قمر میں وہ، جلوہ گہِ سحَر میں وہ",
+          "چشمِ نظارہ میں نہ تُو سُرمۂ امتیاز دے"
+        ]
+      },
+      {
+        "lines": [
+          "عشق بلند بال ہے رسم و رہِ نیاز سے",
+          "حُسن ہے مستِ ناز اگر تُو بھی جوابِ ناز دے"
+        ]
+      },
+      {
+        "lines": [
+          "پیرِ مغاں! فرنگ کی مے کا نشاط ہے اثر",
+          "اس میں وہ کیفِ غم نہیں، مجھ کو تو خانہ ساز دے"
+        ]
+      },
+      {
+        "lines": [
+          "تجھ کو خبر نہیں ہے کیا! بزم کُہن بدل گئی",
+          "اب نہ خدا کے واسطے ان کو مئے مجاز دے"
+        ]
+      }
+    ],
+    "verification": {
+      "source": "Iqbal Academy Pakistan Unicode HTML",
+      "checkedOn": "2026-12-30",
+      "note": "Promoted from the full-book Academy import for batch generation."
+    }
+  },
+  "annotations": {
+    "verseAnnotations": [
+      {
+        "verseIndex": 0,
+        "explanationUrdu": "اس شعر میں شاعر عشق کی کیفیت بیان کر رہا ہے کہ عشق انسان کو تپش اور تڑپ سے روشناس کراتا ہے۔ یہ تپش انسان کو بزم میں شمع کی طرح سوز و ساز پیدا کرنے کا حوصلہ دیتی ہے۔",
+        "englishTranslation": "Love has made you familiar with the taste of fervor; give the gathering the essence of burning and melody, like the candle of the assembly.",
+        "difficultWords": [
+          {
+            "term": "ذوقِ تپش",
+            "meaningUrdu": "تڑپ کا شوق"
+          },
+          {
+            "term": "سوز و ساز",
+            "meaningUrdu": "جلنا اور نغمہ پیدا کرنا"
+          }
+        ]
+      },
+      {
+        "verseIndex": 1,
+        "explanationUrdu": "یہاں عشق کی بے نیازی کا ذکر ہے۔ عشق کا دارومدار خدا کے کرم پر ہے، اس لیے اسے دیر و حرم کی قید سے کوئی سروکار نہیں۔",
+        "englishTranslation": "The resolution of the love that unties knots depends on the glory of grace; what is the constraint of temple and sanctuary to one whom He grants indifference?",
+        "difficultWords": [
+          {
+            "term": "گرہ کشاے",
+            "meaningUrdu": "مشکل حل کرنے والا"
+          },
+          {
+            "term": "دَیر و حرم",
+            "meaningUrdu": "مندر اور مسجد"
+          }
+        ]
+      },
+      {
+        "verseIndex": 2,
+        "explanationUrdu": "شاعر کہتا ہے کہ جس شخص کو خدا نے دل کو پگھلا دینے والا گریہ عطا نہیں کیا، وہ نور کی قبا پہننے کے قابل نہیں۔",
+        "englishTranslation": "The robe of light is not attained by one to whom God does not grant a soul-melting cry in this world.",
+        "difficultWords": [
+          {
+            "term": "قبا",
+            "meaningUrdu": "لباس"
+          },
+          {
+            "term": "گریۂ جاں گداز",
+            "meaningUrdu": "جان کو پگھلا دینے والا رونا"
+          }
+        ]
+      },
+      {
+        "verseIndex": 3,
+        "explanationUrdu": "خدا کا جلوہ ہر جگہ موجود ہے، اس لیے شاعر مشورہ دیتا ہے کہ اپنی نظر میں امتیاز یا فرق پیدا نہ کرو۔",
+        "englishTranslation": "He is in the star, He is in the moon, He is in the manifestation of the dawn; do not apply the kohl of discrimination to the eye of observation.",
+        "difficultWords": [
+          {
+            "term": "جلوہ گہِ سحَر",
+            "meaningUrdu": "صبح کے ظہور کی جگہ"
+          },
+          {
+            "term": "سُرمۂ امتیاز",
+            "meaningUrdu": "فرق کرنے والی نظر"
+          }
+        ]
+      },
+      {
+        "verseIndex": 4,
+        "explanationUrdu": "عشق رسم و رواج کی قید سے آزاد ہے۔ اگر حسن ناز دکھائے تو عشق کو بھی اس کا جواب دینے کا حق ہے۔",
+        "englishTranslation": "Love is high-winged above the customs and paths of supplication; beauty is intoxicated with pride, if you also give a response to the pride.",
+        "difficultWords": [
+          {
+            "term": "بلند بال",
+            "meaningUrdu": "اونچی پرواز والا"
+          },
+          {
+            "term": "مستِ ناز",
+            "meaningUrdu": "ناز میں ڈوبا ہوا"
+          }
+        ]
+      },
+      {
+        "verseIndex": 5,
+        "explanationUrdu": "شاعر فرنگی شراب کے اثر کو سطحی قرار دیتا ہے اور حقیقی غم اور کیف کی طلب کرتا ہے۔",
+        "englishTranslation": "O elder of the tavern! The pleasure of the wine of the West is an effect; it lacks that ecstasy of sorrow, give me the home-brewed one.",
+        "difficultWords": [
+          {
+            "term": "پیرِ مغاں",
+            "meaningUrdu": "شراب خانے کا بوڑھا"
+          },
+          {
+            "term": "نشاط",
+            "meaningUrdu": "خوشی"
+          }
+        ]
+      },
+      {
+        "verseIndex": 6,
+        "explanationUrdu": "یہاں پرانی بزم کے بدل جانے کا ذکر ہے اور مجازی شراب سے باز رہنے کی تلقین کی گئی ہے۔",
+        "englishTranslation": "Are you not aware that the old assembly has changed? Now, for God's sake, do not give them the wine of metaphor.",
+        "difficultWords": [
+          {
+            "term": "بزم کُہن",
+            "meaningUrdu": "پرانی محفل"
+          },
+          {
+            "term": "مئے مجاز",
+            "meaningUrdu": "عارضی یا ظاہری شراب"
+          }
+        ]
+      }
+    ],
+    "reflectionQuestion": "How does the poet contrast the 'wine of the West' with the 'ecstasy of sorrow' in the context of spiritual growth?",
+    "takeaway": "The poem emphasizes that true spiritual insight transcends formal religious boundaries and worldly customs, requiring a deep, soul-felt sincerity.",
+    "themes": [
+      "Ishq (Divine Love)",
+      "Spiritual Awakening",
+      "Critique of Western Materialism",
+      "Transcendence of Formalism"
+    ],
+    "historicalContext": {
+      "period": "1905-1908",
+      "place": "Unknown",
+      "summaryUrdu": "یہ نظم بانگِ درا کے دوسرے حصے میں شامل ہے جو ۱۹۰۵ء سے ۱۹۰۸ء کے درمیان لکھی گئی تھی۔",
+      "summaryEnglish": "This poem is part of the second section of Bang-e-Dara, which covers the period from 1905 to 1908.",
+      "confidence": "likely",
+      "sourceNote": "Context derived from the collection title provided in the metadata."
+    },
+    "editorialWarnings": [
+      "The interpretation of 'wine' as a metaphor for spiritual or worldly influence is a common literary convention but remains subjective.",
+      "The historical context is based on the collection's publication range rather than a specific date of composition for this poem."
+    ]
+  }
+}

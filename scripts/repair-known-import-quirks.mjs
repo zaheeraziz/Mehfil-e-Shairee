@@ -45,7 +45,16 @@ function repairRemainingBookQuirks(reading) {
     "bal-e-jibril-part06-39-ابوالعلامعری": reading => removeTrailingVerses(reading, 1, "Removed separator and lexical footnotes."),
     "bal-e-jibril-part06-47-ابلیس-کی-عرضداشت": repairIblisPetition,
     "bal-e-jibril-part06-58-شیر-اور-خچر": reading => repairDialogue(reading, ["شیر", "خچر"], 2),
-    "bal-e-jibril-part06-59-چیونٹی-اورعقاب": reading => repairDialogue(reading, ["چیونٹی", "عقاب"], 2)
+    "bal-e-jibril-part06-59-چیونٹی-اورعقاب": reading => repairDialogue(reading, ["چیونٹی", "عقاب"], 2),
+    // Typing slips in both Academy editions; spelling confirmed in other published texts of these poems.
+    "bang-e-dra-part1-12": reading => repairOnce(reading, "قفسں", "قفس"),
+    "bang-e-dra-part3-15": reading => repairOnce(reading, "گرادب", "گرداب"),
+    "bang-e-dra-part1-36": reading => repairOnce(reading, "آفرنیش", "آفرینش"),
+    "bang-e-dra-part1-41": reading => repairOnce(reading, "کس مظلوم", "کسی مظلوم"),
+    "bang-e-dra-part3-47": reading => repairOnce(reading, "بادِ صج دم", "بادِ صبح دم"),
+    "bang-e-dra-part3-54": reading => repairOnce(reading, "یک لحظ غافل", "یک لحظہ غافل"),
+    "bang-e-dra-part3-01": repairBiladIslamiya,
+    "bang-e-dra-part3-69": showHeadingsAsLabels
   };
 
   const repair = repairs[reading.id];
@@ -124,6 +133,24 @@ function repairDuaMetadata(reading) {
     poemSpecificPlaceEnglish: "Mosque of Cordoba"
   };
   addRepairNote(reading, "Moved the title and مسجد قرطبہ composition-place subtitle out of the poem lines and retained the place in verification metadata.");
+}
+
+function repairOnce(reading, artifact, replacement) {
+  if (!reading.verses.some(verse => verse.lines.some(line => line.includes(artifact)))) return;
+  replaceSourceEncodingArtifact(reading, artifact, replacement);
+}
+
+// The Academy's older edition of the same page reads ماوا (refuge), which also completes the rhyme.
+function repairBiladIslamiya(reading) {
+  if (reading.verses.some(verse => verse.lines.some(line => line.includes("ماوا ہے تُو")))) return;
+  replaceSourceEncodingArtifact(reading, "املاء ہے تُو", "ماوا ہے تُو");
+}
+
+// Khizr-e-Rah has part headings. The reader and email already display the speaker label.
+function showHeadingsAsLabels(reading) {
+  reading.verses.forEach(verse => {
+    if (verse.heading) verse.speaker = verse.heading;
+  });
 }
 
 function replaceSourceEncodingArtifact(reading, artifact, replacement) {

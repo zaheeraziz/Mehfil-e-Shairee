@@ -1,0 +1,310 @@
+{
+  "schemaVersion": 1,
+  "id": "bang-e-dra-part3-65",
+  "status": "draft",
+  "generatedAt": "2026-12-30T05:43:38.549Z",
+  "generator": {
+    "provider": "google-gemini-ai-studio",
+    "model": "gemini-3.1-flash-lite"
+  },
+  "usage": {
+    "source": "generateContent.usageMetadata",
+    "inputTokens": 1076,
+    "cachedInputTokens": 0,
+    "outputTokens": 2173,
+    "thinkingTokens": 0,
+    "totalTokens": 3249
+  },
+  "cost": {
+    "currency": "USD",
+    "tier": "paid-standard",
+    "inputUsd": 0.000269,
+    "uncachedInputUsd": 0.000269,
+    "cachedInputUsd": 0,
+    "outputUsd": 0.0032595000000000002,
+    "totalUsd": 0.0035285000000000004,
+    "rates": {
+      "inputPerMillionTokens": 0.25,
+      "cachedInputPerMillionTokens": 0.025,
+      "outputPerMillionTokens": 1.5,
+      "outputIncludesThinking": true
+    },
+    "pricingCheckedOn": "2026-06-25",
+    "pricingSourceUrl": "https://ai.google.dev/gemini-api/docs/pricing"
+  },
+  "source": {
+    "id": "bang-e-dra-part3-65",
+    "title": "میں اور تُو",
+    "sourceUrl": "https://www.allamaiqbal.com/poetry.php?bookbup=22&conType=ur&lang=4&lang_code=ur&orderno=158",
+    "legacySourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bang/text/part03/65.htm",
+    "sequence": 158,
+    "section": {
+      "key": "part3",
+      "kind": "poem",
+      "collection": "بانگِ درا · حصہ سوم (۱۹۰۸ء سے)"
+    },
+    "collection": "بانگِ درا · حصہ سوم (۱۹۰۸ء سے)",
+    "sourceChecked": true,
+    "importStatus": "reviewed_against_iqbal_academy_html",
+    "reviewNotes": [
+      "Promoted from full-book Academy import for batch generation.",
+      "Generated explanation, translation, context, and word meanings still require editorial review before public use."
+    ],
+    "lineCount": 18,
+    "comparedLineCount": 18,
+    "verses": [
+      {
+        "lines": [
+          "نہ سلیقہ مجھ میں کلیِم کا نہ قرینہ تجھ میں خلیل کا",
+          "میں ہلاکِ جادوئے سامری، تُو قتیلِ شیوۂ آزری"
+        ]
+      },
+      {
+        "lines": [
+          "میں نوائے سوختہ در گُلو، تو پریدہ رنگ، رمیدہ بُو",
+          "میں حکایتِ غمِ آرزو، تُو حدیثِ ماتمِ دلبری"
+        ]
+      },
+      {
+        "lines": [
+          "مرا عیش غم، مرا شہد سم، مری بود ہم نفَسِ عدم",
+          "ترا دل حرم، گِرَوِ عجم، ترا دیں خریدۂ کافری"
+        ]
+      },
+      {
+        "lines": [
+          "دمِ زندگی رمِ زندگی، غمِ زندگی سمِ زندگی",
+          "غمِ رم نہ کر، سمِ غم نہ کھا کہ یہی ہے شانِ قلندری"
+        ]
+      },
+      {
+        "lines": [
+          "تری خاک میں ہے اگر شرر تو خیالِ فقر و غنا نہ کر",
+          "کہ جہاں میں نانِ شعیر پر ہے مدارِ قوّتِ حیدری"
+        ]
+      },
+      {
+        "lines": [
+          "کوئی ایسی طرزِ طواف تُو مجھے اے چراغِ حرم بتا!",
+          "کہ ترے پتنگ کو پھر عطا ہو وہی سرشتِ سمندری"
+        ]
+      },
+      {
+        "lines": [
+          "گِلۂ جفائے وفا نما کہ حرم کو اہلِ حرم سے ہے",
+          "کسی بُت کدے میں بیاں کروں تو کہے صنم بھی ’ہَری ہَری‘"
+        ]
+      },
+      {
+        "lines": [
+          "نہ ستیزہ گاہِ جہاں نئی نہ حریفِ پنجہ فگن نئے",
+          "وہی فطرتِ اسَداللّہی، وہی مرحبی، وہی عنتری"
+        ]
+      },
+      {
+        "lines": [
+          "کرم اے شہِؐ عَرب و عجم کہ کھڑے ہیں منتظرِ کرم",
+          "وہ گدا کہ تُو نے عطا کِیا ہے جنھیں دماغِ سکندری"
+        ]
+      }
+    ],
+    "verification": {
+      "source": "Iqbal Academy Pakistan Unicode HTML",
+      "checkedOn": "2026-12-30",
+      "note": "Promoted from the full-book Academy import for batch generation."
+    }
+  },
+  "annotations": {
+    "verseAnnotations": [
+      {
+        "verseIndex": 0,
+        "explanationUrdu": "شاعر یہاں خود کو اور مخاطب کو روحانی اور اخلاقی معیاروں پر پورا نہ اترنے کا اظہار کر رہا ہے۔ کلیم اور خلیل کی نسبتیں حضرت موسیٰ اور حضرت ابراہیم کی طرف اشارہ ہو سکتی ہیں، جبکہ سامری اور آزری کا ذکر گمراہی اور بت پرستی کی علامت کے طور پر کیا گیا ہے۔",
+        "englishTranslation": "I lack the manner of Kalim (Moses), and you lack the style of Khalil (Abraham); I am destroyed by the magic of Samiri, and you are the victim of the ways of Azar.",
+        "difficultWords": [
+          {
+            "term": "سلیقہ",
+            "meaningUrdu": "طریقہ"
+          },
+          {
+            "term": "قرینہ",
+            "meaningUrdu": "ڈھنگ"
+          },
+          {
+            "term": "ہلاکِ",
+            "meaningUrdu": "تباہ شدہ"
+          },
+          {
+            "term": "قتیلِ",
+            "meaningUrdu": "مارا ہوا"
+          }
+        ]
+      },
+      {
+        "verseIndex": 1,
+        "explanationUrdu": "یہاں شاعر اپنی اور مخاطب کی کیفیت بیان کر رہا ہے، جہاں آواز دبی ہوئی ہے اور رنگ و بو میں وہ تازگی نہیں رہی۔ یہ غم اور دلبری کے ماتم کی کیفیت ہے۔",
+        "englishTranslation": "I am a burnt-out melody in the throat, you are a faded color and a fleeting scent; I am a tale of the sorrow of desire, you are a narrative of the mourning of beauty.",
+        "difficultWords": [
+          {
+            "term": "نوائے سوختہ",
+            "meaningUrdu": "جلی ہوئی آواز"
+          },
+          {
+            "term": "پریدہ رنگ",
+            "meaningUrdu": "اڑا ہوا رنگ"
+          },
+          {
+            "term": "رمیدہ بُو",
+            "meaningUrdu": "بھاگی ہوئی خوشبو"
+          }
+        ]
+      },
+      {
+        "verseIndex": 2,
+        "explanationUrdu": "شاعر اپنی زندگی کے تضادات بیان کر رہا ہے، جہاں عیش میں غم اور شہد میں زہر ملا ہوا ہے۔ مخاطب کے دل کی حالت اور اس کے دین کے سودے پر تنقید کی گئی ہے۔",
+        "englishTranslation": "My joy is sorrow, my honey is poison, my existence is the companion of non-existence; your heart is a sanctuary, pledged to Persia, your faith is bought by infidelity.",
+        "difficultWords": [
+          {
+            "term": "بود",
+            "meaningUrdu": "ہونا"
+          },
+          {
+            "term": "گِرَوِ",
+            "meaningUrdu": "گروی رکھا ہوا"
+          },
+          {
+            "term": "خریدۂ",
+            "meaningUrdu": "خریدا ہوا"
+          }
+        ]
+      },
+      {
+        "verseIndex": 3,
+        "explanationUrdu": "زندگی کے غم اور اس کی رفتار کو قلندری کی شان سے جوڑا گیا ہے۔ شاعر صبر اور استقامت کا درس دے رہا ہے۔",
+        "englishTranslation": "The breath of life is the flight of life, the sorrow of life is the poison of life; do not grieve over the flight, do not consume the poison of sorrow, for this is the glory of Qalandari.",
+        "difficultWords": [
+          {
+            "term": "رمِ",
+            "meaningUrdu": "بھاگنا"
+          },
+          {
+            "term": "سمِ",
+            "meaningUrdu": "زہر"
+          }
+        ]
+      },
+      {
+        "verseIndex": 4,
+        "explanationUrdu": "اگر انسان کے اندر کچھ کرنے کی تڑپ ہو تو اسے فقر و غنا کی فکر نہیں کرنی چاہیے۔ حضرت علی کی قوت کا حوالہ دے کر سادہ زندگی کی اہمیت بتائی گئی ہے۔",
+        "englishTranslation": "If there is a spark in your dust, then do not worry about poverty or wealth; for in this world, the strength of Haideri is sustained by barley bread.",
+        "difficultWords": [
+          {
+            "term": "شرر",
+            "meaningUrdu": "چنگاری"
+          },
+          {
+            "term": "نانِ شعیر",
+            "meaningUrdu": "جو کی روٹی"
+          },
+          {
+            "term": "مدارِ",
+            "meaningUrdu": "انحصار"
+          }
+        ]
+      },
+      {
+        "verseIndex": 5,
+        "explanationUrdu": "شاعر حرم کے چراغ سے ایسی رہنمائی مانگ رہا ہے جس سے پتنگے (عاشق) میں دوبارہ سمندری (بہادری یا جوش) کی صفت پیدا ہو سکے۔",
+        "englishTranslation": "O lamp of the sanctuary, show me such a way of circumambulation that your moth may be granted that same nature of the sea again.",
+        "difficultWords": [
+          {
+            "term": "طرزِ طواف",
+            "meaningUrdu": "گھومنے کا طریقہ"
+          },
+          {
+            "term": "سرشتِ",
+            "meaningUrdu": "فطرت"
+          }
+        ]
+      },
+      {
+        "verseIndex": 6,
+        "explanationUrdu": "یہاں حرم کے لوگوں کی طرف سے حرم کے ساتھ کی گئی بے وفائی کا ذکر ہے۔ یہ شکایت اتنی عام ہے کہ بت خانے کے بت بھی اسے سن کر حیران ہوتے ہیں۔",
+        "englishTranslation": "The complaint of the betrayal that the sanctuary receives from the people of the sanctuary; if I express it in some idol-house, even the idol would say 'Hari Hari'.",
+        "difficultWords": [
+          {
+            "term": "گِلۂ",
+            "meaningUrdu": "شکایت"
+          },
+          {
+            "term": "جفائے",
+            "meaningUrdu": "ظلم"
+          },
+          {
+            "term": "بُت کدے",
+            "meaningUrdu": "بت خانہ"
+          }
+        ]
+      },
+      {
+        "verseIndex": 7,
+        "explanationUrdu": "دنیا کی کشمکش اور حریفوں کی فطرت وہی پرانی ہے۔ شاعر اسد اللہ (حضرت علی) کی شجاعت اور تاریخی کرداروں کا حوالہ دے رہا ہے۔",
+        "englishTranslation": "Neither is the battlefield of the world new, nor are the opponents new; the same nature of Asadullah, the same Marhab, the same Antara.",
+        "difficultWords": [
+          {
+            "term": "ستیزہ گاہِ",
+            "meaningUrdu": "لڑائی کی جگہ"
+          },
+          {
+            "term": "حریفِ",
+            "meaningUrdu": "دشمن"
+          },
+          {
+            "term": "پنجہ فگن",
+            "meaningUrdu": "لڑنے والا"
+          }
+        ]
+      },
+      {
+        "verseIndex": 8,
+        "explanationUrdu": "آخر میں حضور اکرم صلی اللہ علیہ وسلم سے کرم کی دعا کی گئی ہے، ان گداگروں کے لیے جنہیں سکندر جیسا دماغ عطا کیا گیا ہے۔",
+        "englishTranslation": "Grace, O King of Arabia and Persia, for those are standing waiting for grace; those beggars to whom you have granted the intellect of Alexander.",
+        "difficultWords": [
+          {
+            "term": "شہِ",
+            "meaningUrdu": "بادشاہ"
+          },
+          {
+            "term": "منتظرِ",
+            "meaningUrdu": "انتظار کرنے والے"
+          },
+          {
+            "term": "دماغِ",
+            "meaningUrdu": "ذہن"
+          }
+        ]
+      }
+    ],
+    "reflectionQuestion": "How does the poet reconcile the concept of 'poverty' (faqr) with the 'intellect of Alexander' in the final verses?",
+    "takeaway": "The poem emphasizes that true strength and spiritual greatness are not found in material wealth, but in the inner spark of faith and the emulation of historical figures of courage and simplicity.",
+    "themes": [
+      "Spiritual struggle",
+      "Historical legacy",
+      "Self-reflection",
+      "Faqr (spiritual poverty)",
+      "Devotion"
+    ],
+    "historicalContext": {
+      "period": "1908ء سے",
+      "place": "Unknown",
+      "summaryUrdu": "یہ نظم بانگِ درا کے تیسرے حصے میں شامل ہے جو ۱۹۰۸ء کے بعد کے کلام پر مشتمل ہے۔",
+      "summaryEnglish": "This poem is included in the third part of Bang-e-Dra, which contains works written from 1908 onwards.",
+      "confidence": "likely",
+      "sourceNote": "Context derived from the collection title provided in the metadata."
+    },
+    "editorialWarnings": [
+      "The interpretation of specific historical figures like Samiri, Azar, and Antara as symbolic representations requires further literary analysis.",
+      "The phrase 'Hari Hari' in verse 6 is a cultural reference that may have multiple interpretations beyond simple surprise.",
+      "The poem's specific date and place of composition are not explicitly provided in the metadata."
+    ]
+  }
+}

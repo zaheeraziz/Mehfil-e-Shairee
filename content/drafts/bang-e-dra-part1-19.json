@@ -1,0 +1,564 @@
+{
+  "schemaVersion": 1,
+  "id": "bang-e-dra-part1-19",
+  "status": "draft",
+  "generatedAt": "2026-12-30T04:56:04.635Z",
+  "generator": {
+    "provider": "google-gemini-ai-studio",
+    "model": "gemini-3.1-flash-lite"
+  },
+  "usage": {
+    "source": "generateContent.usageMetadata",
+    "inputTokens": 1345,
+    "cachedInputTokens": 0,
+    "outputTokens": 3663,
+    "thinkingTokens": 0,
+    "totalTokens": 5008
+  },
+  "cost": {
+    "currency": "USD",
+    "tier": "paid-standard",
+    "inputUsd": 0.00033625,
+    "uncachedInputUsd": 0.00033625,
+    "cachedInputUsd": 0,
+    "outputUsd": 0.0054945,
+    "totalUsd": 0.00583075,
+    "rates": {
+      "inputPerMillionTokens": 0.25,
+      "cachedInputPerMillionTokens": 0.025,
+      "outputPerMillionTokens": 1.5,
+      "outputIncludesThinking": true
+    },
+    "pricingCheckedOn": "2026-06-25",
+    "pricingSourceUrl": "https://ai.google.dev/gemini-api/docs/pricing"
+  },
+  "source": {
+    "id": "bang-e-dra-part1-19",
+    "title": "ایک آرزو",
+    "sourceUrl": "https://www.allamaiqbal.com/poetry.php?bookbup=22&conType=ur&lang=4&lang_code=ur&orderno=19",
+    "legacySourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bang/text/part01/19.htm",
+    "sequence": 19,
+    "section": {
+      "key": "part1",
+      "kind": "poem",
+      "collection": "بانگِ درا · حصہ اول (۱۹۰۵ء تک)"
+    },
+    "collection": "بانگِ درا · حصہ اول (۱۹۰۵ء تک)",
+    "sourceChecked": true,
+    "importStatus": "reviewed_against_iqbal_academy_html",
+    "reviewNotes": [
+      "Promoted from full-book Academy import for batch generation.",
+      "Generated explanation, translation, context, and word meanings still require editorial review before public use."
+    ],
+    "lineCount": 40,
+    "comparedLineCount": 40,
+    "verses": [
+      {
+        "lines": [
+          "دُنیا کی محفلوں سے اُکتا گیا ہوں یا رب!",
+          "کیا لُطف انجمن کا جب دل ہی بُجھ گیا ہو"
+        ]
+      },
+      {
+        "lines": [
+          "شورش سے بھاگتا ہوں، دل ڈھونڈتا ہے میرا",
+          "ایسا سکُوت جس پر تقریر بھی فدا ہو"
+        ]
+      },
+      {
+        "lines": [
+          "مرتا ہوں خامشی پر، یہ آرزو ہے میری",
+          "دامن میں کوہ کے اک چھوٹا سا جھونپڑا ہو"
+        ]
+      },
+      {
+        "lines": [
+          "آزاد فکر سے ہوں، عُزلت میں دن گزاروں",
+          "دنیا کے غم کا دل سے کانٹا نکل گیا ہو"
+        ]
+      },
+      {
+        "lines": [
+          "لذّت سرود کی ہو چڑیوں کے چہچہوں میں",
+          "چشمے کی شورشوں میں باجا سا بج رہا ہو"
+        ]
+      },
+      {
+        "lines": [
+          "گُل کی کلی چٹک کر پیغام دے کسی کا",
+          "ساغر ذرا سا گویا مجھ کو جہاں نما ہو"
+        ]
+      },
+      {
+        "lines": [
+          "ہو ہاتھ کا سَرھانا، سبزے کا ہو بچھونا",
+          "شرمائے جس سے جلوت، خلوت میں وہ ادا ہو"
+        ]
+      },
+      {
+        "lines": [
+          "مانوس اس قدر ہو صورت سے میری بُلبل",
+          "ننھّے سے دل میں اُس کے کھٹکا نہ کچھ مرا ہو"
+        ]
+      },
+      {
+        "lines": [
+          "صف باندھے دونوں جانب بُوٹے ہرے ہرے ہوں",
+          "ندّی کا صاف پانی تصویر لے رہا ہو"
+        ]
+      },
+      {
+        "lines": [
+          "ہو دل فریب ایسا کُہسار کا نظارہ",
+          "پانی بھی موج بن کر، اُٹھ اُٹھ کے دیکھتا ہو"
+        ]
+      },
+      {
+        "lines": [
+          "آغوش میں زمیں کی سویا ہُوا ہو سبزہ",
+          "پھِر پھِر کے جھاڑیوں میں پانی چمک رہا ہو"
+        ]
+      },
+      {
+        "lines": [
+          "پانی کو چھُو رہی ہو جھُک جھُک کے گُل کی ٹہنی",
+          "جیسے حَسین کوئی آئینہ دیکھتا ہو"
+        ]
+      },
+      {
+        "lines": [
+          "مہندی لگائے سورج جب شام کی دُلھن کو",
+          "سُرخی لیے سنہری ہر پھُول کی قبا ہو"
+        ]
+      },
+      {
+        "lines": [
+          "راتوں کو چلنے والے رہ جائیں تھک کے جس دم",
+          "اُمّید اُن کی میرا ٹُوٹا ہوا دِیا ہو"
+        ]
+      },
+      {
+        "lines": [
+          "بجلی چمک کے اُن کو کُٹیا مری دکھا دے",
+          "جب آسماں پہ ہر سُو بادل گھِرا ہوا ہو"
+        ]
+      },
+      {
+        "lines": [
+          "پچھلے پہر کی کوئل، وہ صبح کی مؤذِّن",
+          "مَیں اُس کا ہم نوا ہوں، وہ میری ہم نوا ہو"
+        ]
+      },
+      {
+        "lines": [
+          "کانوں پہ ہو نہ میرے دَیر وحرم کا احساں",
+          "روزن ہی جھونپڑی کا مجھ کو سحر نما ہو"
+        ]
+      },
+      {
+        "lines": [
+          "پھُولوں کو آئے جس دم شبنم وضو کرانے",
+          "رونا مرا وضو ہو، نالہ مری دُعا ہو"
+        ]
+      },
+      {
+        "lines": [
+          "اس خامشی میں جائیں اتنے بلند نالے",
+          "تاروں کے قافلے کو میری صدا درا ہو"
+        ]
+      },
+      {
+        "lines": [
+          "ہر دردمند دل کو رونا مرا رُلا دے",
+          "بے ہوش جو پڑے ہیں، شاید انھیں جگا دے"
+        ]
+      }
+    ],
+    "verification": {
+      "source": "Iqbal Academy Pakistan Unicode HTML",
+      "checkedOn": "2026-12-30",
+      "note": "Promoted from the full-book Academy import for batch generation."
+    }
+  },
+  "annotations": {
+    "verseAnnotations": [
+      {
+        "verseIndex": 0,
+        "explanationUrdu": "شاعر دنیا کی بھیڑ بھاڑ اور محفلوں سے بیزار ہو کر خدا سے مخاطب ہے۔ اس کا کہنا ہے کہ جب دل میں خوشی نہ ہو تو محفل کا کوئی فائدہ نہیں۔",
+        "englishTranslation": "I am weary of the world's gatherings, O Lord! What joy is there in a company when the heart itself is extinguished?",
+        "difficultWords": [
+          {
+            "term": "محفلوں",
+            "meaningUrdu": "مجلسیں"
+          },
+          {
+            "term": "اُکتا",
+            "meaningUrdu": "تنگ آ جانا"
+          },
+          {
+            "term": "لُطف",
+            "meaningUrdu": "مزہ"
+          },
+          {
+            "term": "انجمن",
+            "meaningUrdu": "محفل"
+          }
+        ]
+      },
+      {
+        "verseIndex": 1,
+        "explanationUrdu": "شاعر شور و غل سے دور ایک ایسی خاموشی کی تلاش میں ہے جو اتنی پرکشش ہو کہ الفاظ بھی اس پر قربان ہو جائیں۔",
+        "englishTranslation": "I flee from noise, my heart seeks such a silence upon which even speech would be sacrificed.",
+        "difficultWords": [
+          {
+            "term": "شورش",
+            "meaningUrdu": "شور و غل"
+          },
+          {
+            "term": "سکُوت",
+            "meaningUrdu": "خاموشی"
+          },
+          {
+            "term": "تقریر",
+            "meaningUrdu": "گفتگو"
+          }
+        ]
+      },
+      {
+        "verseIndex": 2,
+        "explanationUrdu": "شاعر تنہائی پسند کرتا ہے اور پہاڑوں کے دامن میں ایک چھوٹی سی کٹیا میں رہنے کی خواہش رکھتا ہے۔",
+        "englishTranslation": "I die for silence, this is my desire: that there be a small hut in the lap of the mountains.",
+        "difficultWords": [
+          {
+            "term": "خامشی",
+            "meaningUrdu": "خاموشی"
+          },
+          {
+            "term": "کوہ",
+            "meaningUrdu": "پہاڑ"
+          }
+        ]
+      },
+      {
+        "verseIndex": 3,
+        "explanationUrdu": "شاعر فکر کی آزادی اور تنہائی میں زندگی گزارنا چاہتا ہے تاکہ دنیاوی غموں سے نجات مل سکے۔",
+        "englishTranslation": "I am free from thought, may I spend my days in seclusion; may the thorn of the world's grief be removed from my heart.",
+        "difficultWords": [
+          {
+            "term": "عُزلت",
+            "meaningUrdu": "تنہائی"
+          },
+          {
+            "term": "کانٹا",
+            "meaningUrdu": "تکلیف دہ چیز"
+          }
+        ]
+      },
+      {
+        "verseIndex": 4,
+        "explanationUrdu": "شاعر فطرت کی آوازوں میں موسیقی تلاش کرتا ہے، جیسے پرندوں کا چہچہانا اور چشمے کا بہنا۔",
+        "englishTranslation": "May there be the pleasure of melody in the chirping of birds, and in the noise of the spring, may a musical instrument be playing.",
+        "difficultWords": [
+          {
+            "term": "لذّت",
+            "meaningUrdu": "مزہ"
+          },
+          {
+            "term": "سرود",
+            "meaningUrdu": "گانا"
+          },
+          {
+            "term": "شورشوں",
+            "meaningUrdu": "شور"
+          }
+        ]
+      },
+      {
+        "verseIndex": 5,
+        "explanationUrdu": "شاعر پھولوں اور فطرت کے چھوٹے چھوٹے مظاہر میں کائنات کی وسعت اور پیغام دیکھنا چاہتا ہے۔",
+        "englishTranslation": "May the blooming bud of a flower give someone's message; may a small cup be, as it were, a world-showing mirror to me.",
+        "difficultWords": [
+          {
+            "term": "چٹک",
+            "meaningUrdu": "پھول کا کھلنا"
+          },
+          {
+            "term": "ساغر",
+            "meaningUrdu": "پیالہ"
+          },
+          {
+            "term": "جہاں نما",
+            "meaningUrdu": "دنیا دکھانے والا"
+          }
+        ]
+      },
+      {
+        "verseIndex": 6,
+        "explanationUrdu": "شاعر سادہ زندگی گزارنے کا خواہاں ہے جہاں فطرت کے ساتھ گہرا تعلق ہو۔",
+        "englishTranslation": "May my hand be the pillow, and the greenery the bed; may that style be in solitude which makes the public gathering shy.",
+        "difficultWords": [
+          {
+            "term": "سَرھانا",
+            "meaningUrdu": "تکیہ"
+          },
+          {
+            "term": "سبزے",
+            "meaningUrdu": "گھاس"
+          },
+          {
+            "term": "جلوت",
+            "meaningUrdu": "محفل"
+          },
+          {
+            "term": "خلوت",
+            "meaningUrdu": "تنہائی"
+          }
+        ]
+      },
+      {
+        "verseIndex": 7,
+        "explanationUrdu": "شاعر چاہتا ہے کہ پرندے اس سے مانوس ہو جائیں اور اسے اپنا دشمن نہ سمجھیں۔",
+        "englishTranslation": "May the nightingale be so familiar with my appearance that in its tiny heart there is no fear of me.",
+        "difficultWords": [
+          {
+            "term": "مانوس",
+            "meaningUrdu": "شناسا"
+          },
+          {
+            "term": "بُلبل",
+            "meaningUrdu": "ایک پرندہ"
+          },
+          {
+            "term": "کھٹکا",
+            "meaningUrdu": "ڈر"
+          }
+        ]
+      },
+      {
+        "verseIndex": 8,
+        "explanationUrdu": "شاعر اپنے خیالی گھر کے ارد گرد کے قدرتی مناظر کی تصویر کشی کر رہا ہے۔",
+        "englishTranslation": "May green bushes be lined up on both sides, and the clear water of the stream be capturing the reflection.",
+        "difficultWords": [
+          {
+            "term": "صف",
+            "meaningUrdu": "قطار"
+          },
+          {
+            "term": "بُوٹے",
+            "meaningUrdu": "چھوٹے پودے"
+          }
+        ]
+      },
+      {
+        "verseIndex": 9,
+        "explanationUrdu": "پہاڑی منظر کی خوبصورتی کا ذکر ہے جہاں پانی کی لہریں بھی اس منظر کو دیکھنے کے لیے بے تاب معلوم ہوتی ہیں۔",
+        "englishTranslation": "May the view of the mountain be so heart-alluring that the water, too, becoming a wave, rises to look at it.",
+        "difficultWords": [
+          {
+            "term": "دل فریب",
+            "meaningUrdu": "دل کو لبھانے والا"
+          },
+          {
+            "term": "کُہسار",
+            "meaningUrdu": "پہاڑی سلسلہ"
+          }
+        ]
+      },
+      {
+        "verseIndex": 10,
+        "explanationUrdu": "فطرت کے سکون اور پانی کی حرکت کا بیان ہے۔",
+        "englishTranslation": "May the greenery be asleep in the lap of the earth, and the water be shining again and again in the bushes.",
+        "difficultWords": [
+          {
+            "term": "آغوش",
+            "meaningUrdu": "گود"
+          },
+          {
+            "term": "سبزہ",
+            "meaningUrdu": "ہری گھاس"
+          }
+        ]
+      },
+      {
+        "verseIndex": 11,
+        "explanationUrdu": "پانی اور پھول کی ٹہنی کا تعلق ایک آئینے کی مانند دکھایا گیا ہے۔",
+        "englishTranslation": "May the branch of a flower be bending down to touch the water, as if some beautiful person is looking into a mirror.",
+        "difficultWords": [
+          {
+            "term": "ٹہنی",
+            "meaningUrdu": "شاخ"
+          },
+          {
+            "term": "حَسین",
+            "meaningUrdu": "خوبصورت"
+          }
+        ]
+      },
+      {
+        "verseIndex": 12,
+        "explanationUrdu": "شام کے وقت سورج کی سرخی کو دلہن کی مہندی سے تشبیہ دی گئی ہے۔",
+        "englishTranslation": "When the sun applies henna to the bride of evening, may the garment of every flower be golden with redness.",
+        "difficultWords": [
+          {
+            "term": "دُلھن",
+            "meaningUrdu": "نئی بیاہی عورت"
+          },
+          {
+            "term": "سُرخی",
+            "meaningUrdu": "لال رنگ"
+          },
+          {
+            "term": "قبا",
+            "meaningUrdu": "لباس"
+          }
+        ]
+      },
+      {
+        "verseIndex": 13,
+        "explanationUrdu": "شاعر اپنی کٹیا کے چراغ کو مسافروں کے لیے امید کی کرن بنانا چاہتا ہے۔",
+        "englishTranslation": "When those traveling at night are left exhausted, may their hope be my broken lamp.",
+        "difficultWords": [
+          {
+            "term": "رہ",
+            "meaningUrdu": "راستہ"
+          },
+          {
+            "term": "دِیا",
+            "meaningUrdu": "چراغ"
+          }
+        ]
+      },
+      {
+        "verseIndex": 14,
+        "explanationUrdu": "طوفانی رات میں بجلی کی چمک سے مسافروں کو پناہ گاہ ملنے کا منظر ہے۔",
+        "englishTranslation": "May lightning flash and show them my hut, when clouds are gathered all around in the sky.",
+        "difficultWords": [
+          {
+            "term": "بجلی",
+            "meaningUrdu": "آسمانی بجلی"
+          },
+          {
+            "term": "کُٹیا",
+            "meaningUrdu": "چھوٹی جھونپڑی"
+          }
+        ]
+      },
+      {
+        "verseIndex": 15,
+        "explanationUrdu": "شاعر صبح کے وقت کوئل کی آواز کو اذان سے تشبیہ دیتا ہے اور اس کے ساتھ ہم آہنگ ہونا چاہتا ہے۔",
+        "englishTranslation": "The cuckoo of the last part of the night, that muezzin of the morning; I am its companion in song, and it is mine.",
+        "difficultWords": [
+          {
+            "term": "پچھلے پہر",
+            "meaningUrdu": "رات کا آخری حصہ"
+          },
+          {
+            "term": "مؤذِّن",
+            "meaningUrdu": "اذان دینے والا"
+          },
+          {
+            "term": "ہم نوا",
+            "meaningUrdu": "ایک ساتھ گانے والا"
+          }
+        ]
+      },
+      {
+        "verseIndex": 16,
+        "explanationUrdu": "شاعر مذہبی مقامات کی قید سے آزاد ہو کر فطرت میں خدا کو تلاش کرنا چاہتا ہے۔",
+        "englishTranslation": "May there be no obligation of temple and mosque upon my ears; may the window of the hut itself be the revealer of dawn to me.",
+        "difficultWords": [
+          {
+            "term": "دَیر",
+            "meaningUrdu": "مندر"
+          },
+          {
+            "term": "حرم",
+            "meaningUrdu": "مسجد"
+          },
+          {
+            "term": "روزن",
+            "meaningUrdu": "کھڑکی"
+          },
+          {
+            "term": "سحر نما",
+            "meaningUrdu": "صبح دکھانے والا"
+          }
+        ]
+      },
+      {
+        "verseIndex": 17,
+        "explanationUrdu": "شاعر اپنے آنسوؤں اور فریاد کو عبادت کا درجہ دینا چاہتا ہے۔",
+        "englishTranslation": "When dew comes to perform ablution for the flowers, may my weeping be my ablution, and my lament my prayer.",
+        "difficultWords": [
+          {
+            "term": "شبنم",
+            "meaningUrdu": "اوس"
+          },
+          {
+            "term": "وضو",
+            "meaningUrdu": "عبادت سے پہلے کی طہارت"
+          },
+          {
+            "term": "نالہ",
+            "meaningUrdu": "فریاد"
+          }
+        ]
+      },
+      {
+        "verseIndex": 18,
+        "explanationUrdu": "شاعر کی خواہش ہے کہ اس کی خاموش فریاد اتنی بلند ہو کہ ستاروں تک پہنچ جائے۔",
+        "englishTranslation": "In this silence, may such high laments go forth that my voice becomes a caravan bell for the stars.",
+        "difficultWords": [
+          {
+            "term": "نالے",
+            "meaningUrdu": "فریادیں"
+          },
+          {
+            "term": "قافلے",
+            "meaningUrdu": "مسافروں کا گروہ"
+          },
+          {
+            "term": "درا",
+            "meaningUrdu": "گھنٹی"
+          }
+        ]
+      },
+      {
+        "verseIndex": 19,
+        "explanationUrdu": "شاعر اپنے درد کے ذریعے غافل لوگوں کو بیدار کرنے کی امید رکھتا ہے۔",
+        "englishTranslation": "May my weeping make every sorrowful heart weep; those who are lying unconscious, perhaps it may awaken them.",
+        "difficultWords": [
+          {
+            "term": "دردمند",
+            "meaningUrdu": "دکھی"
+          },
+          {
+            "term": "بے ہوش",
+            "meaningUrdu": "غافل"
+          }
+        ]
+      }
+    ],
+    "reflectionQuestion": "How does the poet use natural imagery to express his desire for spiritual and emotional liberation from societal constraints?",
+    "takeaway": "The poem reflects a deep yearning for simplicity, solitude, and a direct connection with nature as a means to escape the artificiality and burdens of worldly life.",
+    "themes": [
+      "Nature",
+      "Solitude",
+      "Spiritual longing",
+      "Escapism",
+      "Simplicity"
+    ],
+    "historicalContext": {
+      "period": "1905ء تک",
+      "place": "Unknown",
+      "summaryUrdu": "یہ نظم علامہ اقبال کے پہلے مجموعہ کلام 'بانگِ درا' (حصہ اول) میں شامل ہے۔ یہ مجموعہ ۱۹۰۵ء تک کی اقبال کی ابتدائی شاعری پر مشتمل ہے۔",
+      "summaryEnglish": "This poem is included in Allama Iqbal's first collection, 'Bang-e-Dara' (Part I). This collection contains Iqbal's early poetry written up to 1905.",
+      "confidence": "likely",
+      "sourceNote": "The collection context is verified from the provided metadata, but specific poem-level writing date and location are not explicitly stated."
+    },
+    "editorialWarnings": [
+      "The interpretation of the poem as a purely spiritual quest is one common reading, but the text also allows for a reading focused on romanticized pastoral escapism.",
+      "The term 'درا' (bell) is used metaphorically; its specific symbolic weight in Iqbal's later philosophy is not necessarily identical to its usage here."
+    ]
+  }
+}

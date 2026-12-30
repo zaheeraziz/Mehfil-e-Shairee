@@ -1,0 +1,215 @@
+{
+  "schemaVersion": 1,
+  "id": "bang-e-dra-part3-58",
+  "status": "draft",
+  "generatedAt": "2026-12-30T05:43:09.980Z",
+  "generator": {
+    "provider": "google-gemini-ai-studio",
+    "model": "gemini-3.1-flash-lite"
+  },
+  "usage": {
+    "source": "generateContent.usageMetadata",
+    "inputTokens": 894,
+    "cachedInputTokens": 0,
+    "outputTokens": 1374,
+    "thinkingTokens": 0,
+    "totalTokens": 2268
+  },
+  "cost": {
+    "currency": "USD",
+    "tier": "paid-standard",
+    "inputUsd": 0.0002235,
+    "uncachedInputUsd": 0.0002235,
+    "cachedInputUsd": 0,
+    "outputUsd": 0.002061,
+    "totalUsd": 0.0022845,
+    "rates": {
+      "inputPerMillionTokens": 0.25,
+      "cachedInputPerMillionTokens": 0.025,
+      "outputPerMillionTokens": 1.5,
+      "outputIncludesThinking": true
+    },
+    "pricingCheckedOn": "2026-06-25",
+    "pricingSourceUrl": "https://ai.google.dev/gemini-api/docs/pricing"
+  },
+  "source": {
+    "id": "bang-e-dra-part3-58",
+    "title": "مذہب",
+    "subtitle": "تضمین بر شعر میرزابیدل",
+    "sourceUrl": "https://www.allamaiqbal.com/poetry.php?bookbup=22&conType=ur&lang=4&lang_code=ur&orderno=151",
+    "legacySourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bang/text/part03/58.htm",
+    "sequence": 151,
+    "section": {
+      "key": "part3",
+      "kind": "poem",
+      "collection": "بانگِ درا · حصہ سوم (۱۹۰۸ء سے)"
+    },
+    "collection": "بانگِ درا · حصہ سوم (۱۹۰۸ء سے)",
+    "sourceChecked": true,
+    "importStatus": "reviewed_against_iqbal_academy_html",
+    "reviewNotes": [
+      "Promoted from full-book Academy import for batch generation.",
+      "Generated explanation, translation, context, and word meanings still require editorial review before public use."
+    ],
+    "lineCount": 12,
+    "comparedLineCount": 12,
+    "verses": [
+      {
+        "lines": [
+          "تعلیمِ پیرِ فلسفۂ مغربی ہے یہ",
+          "ناداں ہیں جن کو ہستیِ غائب کی ہے تلاش"
+        ]
+      },
+      {
+        "lines": [
+          "پیکر اگر نظر سے نہ ہو آشنا تو کیا",
+          "ہے شیخ بھی مثالِ بَرہمن صنَم تراش"
+        ]
+      },
+      {
+        "lines": [
+          "محسوس پر بِنا ہے علومِ جدید کی",
+          "اس دَور میں ہے شیشہ عقائد کا پاش پاش"
+        ]
+      },
+      {
+        "lines": [
+          "مذہب ہے جس کا نام، وہ ہے اک جنُونِ خام",
+          "ہے جس سے آدمی کے تخیّل کو انتعاش"
+        ]
+      },
+      {
+        "lines": [
+          "کہتا مگر ہے فلسفۂ زندگی کچھ اور",
+          "مجھ پر کِیا یہ مُرشدِ کامل نے راز فاش"
+        ]
+      },
+      {
+        "lines": [
+          "“باہر کمال اند کے آشفتگی خوش است",
+          "ہر چند عقلِ کُل شدہ ای بے جُنوں مباش”"
+        ]
+      }
+    ],
+    "verification": {
+      "source": "Iqbal Academy Pakistan Unicode HTML",
+      "checkedOn": "2026-12-30",
+      "note": "Promoted from the full-book Academy import for batch generation."
+    }
+  },
+  "annotations": {
+    "verseAnnotations": [
+      {
+        "verseIndex": 0,
+        "explanationUrdu": "اس شعر میں مغربی فلسفے کے ایک نقطہ نظر کی طرف اشارہ کیا گیا ہے جو غیب یا ماورائی حقیقتوں کے وجود کو تسلیم نہیں کرتا۔ شاعر اس سوچ کو تنقیدی نگاہ سے دیکھ رہے ہیں۔",
+        "englishTranslation": "This is the teaching of the master of Western philosophy; those who seek the existence of the unseen are ignorant.",
+        "difficultWords": [
+          {
+            "term": "پیرِ فلسفۂ",
+            "meaningUrdu": "فلسفے کا استاد"
+          },
+          {
+            "term": "ہستیِ غائب",
+            "meaningUrdu": "پوشیدہ وجود"
+          }
+        ]
+      },
+      {
+        "verseIndex": 1,
+        "explanationUrdu": "یہاں شیخ اور برہمن کا موازنہ کیا گیا ہے۔ شاعر یہ کہنا چاہتے ہیں کہ اگر حقیقت کو دیکھنے والی نظر نہ ہو تو مذہبی پیشوا بھی بت تراشنے والے کی طرح محض ظاہری شکلوں میں الجھ کر رہ جاتا ہے۔",
+        "englishTranslation": "If the form is not familiar to the sight, then what? Even the Sheikh is like a Brahmin idol-maker.",
+        "difficultWords": [
+          {
+            "term": "پیکر",
+            "meaningUrdu": "شکل یا صورت"
+          },
+          {
+            "term": "صنَم تراش",
+            "meaningUrdu": "بت بنانے والا"
+          }
+        ]
+      },
+      {
+        "verseIndex": 2,
+        "explanationUrdu": "جدید علوم کی بنیاد صرف محسوسات پر ہے، جس کی وجہ سے پرانے عقائد کی عمارت کمزور پڑ گئی ہے یا ٹوٹ پھوٹ کا شکار ہے۔",
+        "englishTranslation": "The foundation of modern sciences is on the perceptible; in this era, the glass of beliefs is shattered.",
+        "difficultWords": [
+          {
+            "term": "محسوس",
+            "meaningUrdu": "جو حواس سے معلوم ہو"
+          },
+          {
+            "term": "پاش پاش",
+            "meaningUrdu": "ٹکڑے ٹکڑے"
+          }
+        ]
+      },
+      {
+        "verseIndex": 3,
+        "explanationUrdu": "اس شعر میں مذہب کو ایک خام جنون قرار دیا گیا ہے جو انسانی تخیل کو ایک خاص قسم کی تحریک یا جوش تو دیتا ہے، مگر اس کی حقیقت پر سوال اٹھایا گیا ہے۔",
+        "englishTranslation": "That which is called religion is a raw obsession; it is that from which human imagination gets stimulation.",
+        "difficultWords": [
+          {
+            "term": "جنُونِ خام",
+            "meaningUrdu": "ناپختہ دیوانگی"
+          },
+          {
+            "term": "انتعاش",
+            "meaningUrdu": "ابھار یا تحریک"
+          }
+        ]
+      },
+      {
+        "verseIndex": 4,
+        "explanationUrdu": "شاعر کہتے ہیں کہ زندگی کا فلسفہ ان روایتی باتوں سے مختلف ہے، اور یہ راز انہیں اپنے مرشدِ کامل نے سمجھایا ہے۔",
+        "englishTranslation": "But the philosophy of life says something else; the perfect guide revealed this secret to me.",
+        "difficultWords": [
+          {
+            "term": "مُرشدِ کامل",
+            "meaningUrdu": "مکمل رہبر"
+          },
+          {
+            "term": "راز فاش",
+            "meaningUrdu": "بھید کھولنا"
+          }
+        ]
+      },
+      {
+        "verseIndex": 5,
+        "explanationUrdu": "یہ فارسی شعر مرزا بیدل کا ہے جس میں کہا گیا ہے کہ کمال کے باوجود تھوڑی سی دیوانگی اچھی ہے، اور اگر عقلِ کل بھی حاصل ہو جائے تو جنون سے خالی نہیں ہونا چاہیے۔",
+        "englishTranslation": "Though perfection is a little bit of madness, it is pleasant; even if you have become the intellect of the whole, do not be without madness.",
+        "difficultWords": [
+          {
+            "term": "آشفتگی",
+            "meaningUrdu": "دیوانگی"
+          },
+          {
+            "term": "عقلِ کُل",
+            "meaningUrdu": "مکمل عقل"
+          }
+        ]
+      }
+    ],
+    "reflectionQuestion": "How does the poet balance the critique of modern rationalism with the appreciation for 'madness' or spiritual intuition?",
+    "takeaway": "The poem explores the tension between modern empirical science and traditional spiritual beliefs, ultimately suggesting that pure intellect without a touch of passion or 'madness' is incomplete.",
+    "themes": [
+      "Philosophy",
+      "Religion",
+      "Modernity",
+      "Rationalism vs Intuition"
+    ],
+    "historicalContext": {
+      "period": "1908ء سے",
+      "place": "Unknown",
+      "summaryUrdu": "یہ نظم بانگِ درا کے تیسرے حصے میں شامل ہے جو ۱۹۰۸ء کے بعد کے کلام پر مشتمل ہے۔",
+      "summaryEnglish": "This poem is included in the third part of Bang-e-Dara, which contains works from 1908 onwards.",
+      "confidence": "likely",
+      "sourceNote": "Context derived from the collection title 'بانگِ درا · حصہ سوم (۱۹۰۸ء سے)'."
+    },
+    "editorialWarnings": [
+      "The interpretation of 'madness' (junoon) in the final verse is highly subjective and requires deep study of Bedil's philosophy.",
+      "The poem is a 'tazmeen' (incorporation) of Bedil's verse; the explanation should be read as a commentary on Iqbal's usage of that verse rather than a definitive critique of Bedil.",
+      "The historical context is based on the collection's general timeline and does not specify the exact date of composition."
+    ]
+  }
+}

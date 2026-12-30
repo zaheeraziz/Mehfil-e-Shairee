@@ -1,0 +1,362 @@
+{
+  "schemaVersion": 1,
+  "id": "bang-e-dra-part2-11",
+  "status": "draft",
+  "generatedAt": "2026-12-30T05:16:32.934Z",
+  "generator": {
+    "provider": "google-gemini-ai-studio",
+    "model": "gemini-3.1-flash-lite"
+  },
+  "usage": {
+    "source": "generateContent.usageMetadata",
+    "inputTokens": 1105,
+    "cachedInputTokens": 0,
+    "outputTokens": 2276,
+    "thinkingTokens": 0,
+    "totalTokens": 3381
+  },
+  "cost": {
+    "currency": "USD",
+    "tier": "paid-standard",
+    "inputUsd": 0.00027625,
+    "uncachedInputUsd": 0.00027625,
+    "cachedInputUsd": 0,
+    "outputUsd": 0.0034139999999999995,
+    "totalUsd": 0.0036902499999999995,
+    "rates": {
+      "inputPerMillionTokens": 0.25,
+      "cachedInputPerMillionTokens": 0.025,
+      "outputPerMillionTokens": 1.5,
+      "outputIncludesThinking": true
+    },
+    "pricingCheckedOn": "2026-06-25",
+    "pricingSourceUrl": "https://ai.google.dev/gemini-api/docs/pricing"
+  },
+  "source": {
+    "id": "bang-e-dra-part2-11",
+    "title": "وِصال",
+    "sourceUrl": "https://www.allamaiqbal.com/poetry.php?bookbup=22&conType=ur&lang=4&lang_code=ur&orderno=73",
+    "legacySourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bang/text/part02/11.htm",
+    "sequence": 73,
+    "section": {
+      "key": "part2",
+      "kind": "poem",
+      "collection": "بانگِ درا · حصہ دوم (۱۹۰۵ء سے ۱۹۰۸ء تک)"
+    },
+    "collection": "بانگِ درا · حصہ دوم (۱۹۰۵ء سے ۱۹۰۸ء تک)",
+    "sourceChecked": true,
+    "importStatus": "reviewed_against_iqbal_academy_html",
+    "reviewNotes": [
+      "Promoted from full-book Academy import for batch generation.",
+      "Generated explanation, translation, context, and word meanings still require editorial review before public use."
+    ],
+    "lineCount": 22,
+    "comparedLineCount": 22,
+    "verses": [
+      {
+        "lines": [
+          "جُستجو جس گُل کی تڑپاتی تھی اے بُلبل مجھے",
+          "خوبیِ قسمت سے آخر مِل گیا وہ گُل مجھے"
+        ],
+        "stanza": 1
+      },
+      {
+        "lines": [
+          "خود تڑپتا تھا، چمن والوں کو تڑپاتا تھا میں",
+          "تجھ کو جب رنگیں نوا پاتا تھا، شرماتا تھا میں"
+        ],
+        "stanza": 1
+      },
+      {
+        "lines": [
+          "میرے پہلو میں دلِ مضطر نہ تھا، سیماب تھا",
+          "ارتکابِ جُرمِ الفت کے لیے بے تاب تھا"
+        ],
+        "stanza": 1
+      },
+      {
+        "lines": [
+          "نامرادی محفلِ گُل میں مری مشہور تھی",
+          "صُبح میری آئنہ دارِ شبِ دیجور تھی"
+        ],
+        "stanza": 1
+      },
+      {
+        "lines": [
+          "از نفَس در سینۂ خوں گشتہ نشتر داشتم",
+          "زیرِ خاموشی نہاں غوغائے محشر داشتم"
+        ],
+        "stanza": 1
+      },
+      {
+        "lines": [
+          "اب تاثّر کے جہاں میں وہ پریشانی نہیں",
+          "اہلِ گُلشن پر گراں میری غزل خوانی نہیں"
+        ],
+        "stanza": 2
+      },
+      {
+        "lines": [
+          "عشق کی گرمی سے شُعلے بن گئے چھالے مرے",
+          "کھیلتے ہیں بجلیوں کے ساتھ اب نالے مرے"
+        ],
+        "stanza": 2
+      },
+      {
+        "lines": [
+          "غازۂ اُلفت سے یہ خاکِ سیہ آئینہ ہے",
+          "اور آئینے میں عکسِ ہمدمِ دیرینہ ہے"
+        ],
+        "stanza": 2
+      },
+      {
+        "lines": [
+          "قید میں آیا تو حاصل مجھ کو آزادی ہوئی",
+          "دل کے لُٹ جانے سے میرے گھر کی آبادی ہوئی"
+        ],
+        "stanza": 2
+      },
+      {
+        "lines": [
+          "ضَو سے اس خورشید کی اختر مرا تابندہ ہے",
+          "چاندنی جس کے غبارِ راہ سے شرمندہ ہے"
+        ],
+        "stanza": 2
+      },
+      {
+        "lines": [
+          "یک نظر کردی و آدابِ فنا آموختی",
+          "اے خُنک روزے کہ خاشاکِ مرا واسوختی"
+        ],
+        "stanza": 2
+      }
+    ],
+    "verification": {
+      "source": "Iqbal Academy Pakistan Unicode HTML",
+      "checkedOn": "2026-12-30",
+      "note": "Promoted from the full-book Academy import for batch generation."
+    }
+  },
+  "annotations": {
+    "verseAnnotations": [
+      {
+        "verseIndex": 0,
+        "explanationUrdu": "شاعر کہتا ہے کہ جس پھول کی تلاش میں وہ بے چین تھا، خوش قسمتی سے اب وہ اسے مل گیا ہے۔ یہاں پھول سے مراد محبوب یا کوئی بلند مقصد ہو سکتا ہے۔",
+        "englishTranslation": "O nightingale, the flower whose search used to make me restless, by good fortune, I have finally found that flower.",
+        "difficultWords": [
+          {
+            "term": "جُستجو",
+            "meaningUrdu": "تلاش"
+          },
+          {
+            "term": "گُل",
+            "meaningUrdu": "پھول"
+          }
+        ]
+      },
+      {
+        "verseIndex": 1,
+        "explanationUrdu": "شاعر اپنی سابقہ کیفیت بیان کر رہا ہے کہ وہ خود بھی بے چین تھا اور دوسروں کو بھی اپنی حالت سے متاثر کرتا تھا۔ جب وہ کسی کو خوش الحان دیکھتا تو اسے اپنی کمی کا احساس ہوتا۔",
+        "englishTranslation": "I used to writhe myself, and I used to make the garden-dwellers writhe; whenever I found you singing melodiously, I used to feel ashamed.",
+        "difficultWords": [
+          {
+            "term": "چمن",
+            "meaningUrdu": "باغ"
+          },
+          {
+            "term": "رنگیں نوا",
+            "meaningUrdu": "خوش الحان"
+          }
+        ]
+      },
+      {
+        "verseIndex": 2,
+        "explanationUrdu": "شاعر اپنے دل کی بے قراری کا ذکر کر رہا ہے کہ اس کا دل سکون سے نہیں تھا بلکہ پارے کی طرح متحرک تھا اور محبت کے جرم کا ارتکاب کرنے کے لیے بے تاب تھا۔",
+        "englishTranslation": "In my side, there was no restless heart, but quicksilver; it was impatient to commit the crime of love.",
+        "difficultWords": [
+          {
+            "term": "مضطر",
+            "meaningUrdu": "بے چین"
+          },
+          {
+            "term": "سیماب",
+            "meaningUrdu": "پارہ"
+          },
+          {
+            "term": "ارتکاب",
+            "meaningUrdu": "کرنا"
+          }
+        ]
+      },
+      {
+        "verseIndex": 3,
+        "explanationUrdu": "شاعر اپنی ناکامی کا ذکر کر رہا ہے کہ اس کی محرومی سب پر عیاں تھی۔ اس کی صبح بھی تاریک رات کی طرح غمگین تھی۔",
+        "englishTranslation": "My failure was famous in the gathering of flowers; my morning was a mirror of the darkest night.",
+        "difficultWords": [
+          {
+            "term": "نامرادی",
+            "meaningUrdu": "ناکامی"
+          },
+          {
+            "term": "آئنہ دار",
+            "meaningUrdu": "عکس دکھانے والا"
+          },
+          {
+            "term": "شبِ دیجور",
+            "meaningUrdu": "اندھیری رات"
+          }
+        ]
+      },
+      {
+        "verseIndex": 4,
+        "explanationUrdu": "یہ فارسی کا شعر ہے جس میں شاعر کہتا ہے کہ اس کے خون آلود سینے میں سانس ایک نشتر کی طرح تھی اور اس کی خاموشی کے نیچے قیامت خیز شور چھپا ہوا تھا۔",
+        "englishTranslation": "I had a lancet in my blood-stained chest from breathing; beneath my silence, I held the clamor of the Day of Judgment.",
+        "difficultWords": [
+          {
+            "term": "نفَس",
+            "meaningUrdu": "سانس"
+          },
+          {
+            "term": "خوں گشتہ",
+            "meaningUrdu": "خون آلود"
+          },
+          {
+            "term": "نشتر",
+            "meaningUrdu": "جراحی کا آلہ"
+          },
+          {
+            "term": "غوغائے محشر",
+            "meaningUrdu": "قیامت کا شور"
+          }
+        ]
+      },
+      {
+        "verseIndex": 5,
+        "explanationUrdu": "شاعر کہتا ہے کہ اب اس کے اندر وہ پرانی بے چینی نہیں رہی اور اس کی شاعری اب دوسروں کے لیے بوجھ نہیں ہے۔",
+        "englishTranslation": "Now, in the world of emotion, there is no such restlessness; my singing of ghazals is no longer a burden on the garden-dwellers.",
+        "difficultWords": [
+          {
+            "term": "تاثّر",
+            "meaningUrdu": "اثر"
+          },
+          {
+            "term": "گراں",
+            "meaningUrdu": "بھاری"
+          }
+        ]
+      },
+      {
+        "verseIndex": 6,
+        "explanationUrdu": "محبت کی شدت سے شاعر کے دکھ اب شعلے بن گئے ہیں اور اس کی فریادیں بجلیوں کے ساتھ کھیل رہی ہیں۔",
+        "englishTranslation": "Due to the heat of love, my blisters have become flames; now my laments play with lightning.",
+        "difficultWords": [
+          {
+            "term": "گرمی",
+            "meaningUrdu": "شدت"
+          },
+          {
+            "term": "شُعلے",
+            "meaningUrdu": "آگ کی لپٹیں"
+          },
+          {
+            "term": "نالے",
+            "meaningUrdu": "فریادیں"
+          }
+        ]
+      },
+      {
+        "verseIndex": 7,
+        "explanationUrdu": "محبت کے غازے سے یہ سیاہ مٹی اب ایک آئینہ بن گئی ہے جس میں پرانے ساتھی کا عکس نظر آتا ہے۔",
+        "englishTranslation": "With the cosmetic of love, this dark dust is a mirror; and in the mirror is the reflection of an old companion.",
+        "difficultWords": [
+          {
+            "term": "غازہ",
+            "meaningUrdu": "چہرے کا پاؤڈر"
+          },
+          {
+            "term": "خاکِ سیہ",
+            "meaningUrdu": "سیاہ مٹی"
+          },
+          {
+            "term": "ہمدمِ دیرینہ",
+            "meaningUrdu": "پرانا ساتھی"
+          }
+        ]
+      },
+      {
+        "verseIndex": 8,
+        "explanationUrdu": "شاعر کہتا ہے کہ قیدِ محبت میں اسے اصل آزادی ملی ہے اور دل کے لٹنے سے اس کا گھر آباد ہو گیا ہے۔",
+        "englishTranslation": "When I came into captivity, I attained freedom; by the looting of my heart, my house became populated.",
+        "difficultWords": [
+          {
+            "term": "قید",
+            "meaningUrdu": "بندھن"
+          },
+          {
+            "term": "آبادی",
+            "meaningUrdu": "بس جانا"
+          }
+        ]
+      },
+      {
+        "verseIndex": 9,
+        "explanationUrdu": "اس محبوب کے نور سے شاعر کا ستارہ چمک رہا ہے جس کی چمک کے سامنے چاندنی بھی شرمندہ ہے۔",
+        "englishTranslation": "By the light of that sun, my star is radiant; the moonlight is ashamed before the dust of whose path.",
+        "difficultWords": [
+          {
+            "term": "ضَو",
+            "meaningUrdu": "روشنی"
+          },
+          {
+            "term": "خورشید",
+            "meaningUrdu": "سورج"
+          },
+          {
+            "term": "غبارِ راہ",
+            "meaningUrdu": "راستے کی دھول"
+          }
+        ]
+      },
+      {
+        "verseIndex": 10,
+        "explanationUrdu": "یہ فارسی کا شعر ہے جس میں محبوب کی ایک نظر سے فنا کے آداب سیکھنے اور اس کے عشق میں جل جانے پر خوشی کا اظہار ہے۔",
+        "englishTranslation": "You cast one glance and taught the manners of annihilation; O blessed day that you burned my straw.",
+        "difficultWords": [
+          {
+            "term": "یک نظر",
+            "meaningUrdu": "ایک نگاہ"
+          },
+          {
+            "term": "فنا",
+            "meaningUrdu": "مٹ جانا"
+          },
+          {
+            "term": "خاشاک",
+            "meaningUrdu": "تنکے"
+          }
+        ]
+      }
+    ],
+    "reflectionQuestion": "How does the poet reconcile the concepts of 'captivity' and 'freedom' within the context of his spiritual or emotional journey?",
+    "takeaway": "The poem illustrates a transformation where suffering and loss in love lead to a higher state of spiritual realization and inner fulfillment.",
+    "themes": [
+      "Love",
+      "Spiritual Transformation",
+      "Longing",
+      "Self-Realization"
+    ],
+    "historicalContext": {
+      "period": "1905ء سے 1908ء تک",
+      "place": "Unknown",
+      "summaryUrdu": "یہ نظم بانگِ درا کے دوسرے حصے میں شامل ہے جو اقبال کے دورِ قیامِ یورپ اور اس کے فوراً بعد کے زمانے کی عکاس ہے۔",
+      "summaryEnglish": "This poem is included in the second part of Bang-e-Dara, which reflects Iqbal's period of stay in Europe and the time immediately following it.",
+      "confidence": "likely",
+      "sourceNote": "Context derived from the collection title provided in the metadata."
+    },
+    "editorialWarnings": [
+      "The interpretation of 'flower' and 'sun' as specific spiritual or romantic entities is speculative.",
+      "The Persian verses require careful linguistic analysis beyond simple lexical definitions.",
+      "The poem's exact date of composition is not provided in the source metadata."
+    ]
+  }
+}

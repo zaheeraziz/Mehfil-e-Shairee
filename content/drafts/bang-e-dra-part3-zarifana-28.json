@@ -1,0 +1,142 @@
+{
+  "schemaVersion": 1,
+  "id": "bang-e-dra-part3-zarifana-28",
+  "status": "draft",
+  "generatedAt": "2026-12-30T05:58:13.760Z",
+  "generator": {
+    "provider": "google-gemini-ai-studio",
+    "model": "gemini-3.1-flash-lite"
+  },
+  "usage": {
+    "source": "generateContent.usageMetadata",
+    "inputTokens": 806,
+    "cachedInputTokens": 0,
+    "outputTokens": 759,
+    "thinkingTokens": 0,
+    "totalTokens": 1565
+  },
+  "cost": {
+    "currency": "USD",
+    "tier": "paid-standard",
+    "inputUsd": 0.0002015,
+    "uncachedInputUsd": 0.0002015,
+    "cachedInputUsd": 0,
+    "outputUsd": 0.0011385,
+    "totalUsd": 0.00134,
+    "rates": {
+      "inputPerMillionTokens": 0.25,
+      "cachedInputPerMillionTokens": 0.025,
+      "outputPerMillionTokens": 1.5,
+      "outputIncludesThinking": true
+    },
+    "pricingCheckedOn": "2026-06-25",
+    "pricingSourceUrl": "https://ai.google.dev/gemini-api/docs/pricing"
+  },
+  "source": {
+    "id": "bang-e-dra-part3-zarifana-28",
+    "title": "سُنا ہے مَیں نے، کل یہ گفتگو تھی کارخانے میں",
+    "sourceUrl": "https://www.allamaiqbal.com/poetry.php?bookbup=22&conType=ur&lang=4&lang_code=ur&orderno=199",
+    "legacySourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bang/text/part03/Zarifana/28.htm",
+    "sequence": 199,
+    "section": {
+      "key": "part3-zarifana",
+      "kind": "zarifana",
+      "collection": "بانگِ درا · حصہ سوم (۱۹۰۸ء سے) · ظریفانہ"
+    },
+    "collection": "بانگِ درا · حصہ سوم (۱۹۰۸ء سے) · ظریفانہ",
+    "sourceChecked": true,
+    "importStatus": "reviewed_against_iqbal_academy_html",
+    "reviewNotes": [
+      "Promoted from full-book Academy import for batch generation.",
+      "Generated explanation, translation, context, and word meanings still require editorial review before public use."
+    ],
+    "lineCount": 4,
+    "comparedLineCount": 4,
+    "verses": [
+      {
+        "lines": [
+          "سُنا ہے مَیں نے، کل یہ گفتگو تھی کارخانے میں",
+          "پُرانے جھونپڑوں میں ہے ٹھکانا دست‌کاروں کا"
+        ]
+      },
+      {
+        "lines": [
+          "مگر سرکار نے کیا خوب کونسل ہال بنوایا",
+          "کوئی اس شہر میں تکیہ نہ تھا سرمایہ داروں کا"
+        ]
+      }
+    ],
+    "verification": {
+      "source": "Iqbal Academy Pakistan Unicode HTML",
+      "checkedOn": "2026-12-30",
+      "note": "Promoted from the full-book Academy import for batch generation."
+    }
+  },
+  "annotations": {
+    "verseAnnotations": [
+      {
+        "verseIndex": 0,
+        "explanationUrdu": "اس شعر میں شاعر نے ایک سماجی مشاہدے کا ذکر کیا ہے جس میں غریب دستکاروں کی رہائش کی خستہ حالی کی طرف اشارہ کیا گیا ہے۔ یہ ایک طنزیہ انداز ہے جس میں معاشرتی تضاد کو بیان کیا گیا ہے۔",
+        "englishTranslation": "I have heard that yesterday there was this conversation in the factory, that the dwelling of the craftsmen is in old huts.",
+        "difficultWords": [
+          {
+            "term": "گفتگو",
+            "meaningUrdu": "بات چیت"
+          },
+          {
+            "term": "کارخانے",
+            "meaningUrdu": "فیکٹری"
+          },
+          {
+            "term": "دست‌کاروں",
+            "meaningUrdu": "کاریگر"
+          }
+        ]
+      },
+      {
+        "verseIndex": 1,
+        "explanationUrdu": "یہاں شاعر نے حکومتی ترجیحات پر طنز کیا ہے کہ غریبوں کے گھروں کی حالت خراب ہے لیکن امیروں اور سرمایہ داروں کے لیے شاندار عمارتیں تعمیر کی جا رہی ہیں۔",
+        "englishTranslation": "But the government has built such a fine council hall; there was no place for the capitalists in this city.",
+        "difficultWords": [
+          {
+            "term": "سرکار",
+            "meaningUrdu": "حکومت"
+          },
+          {
+            "term": "کونسل ہال",
+            "meaningUrdu": "ایوانِ حکومت"
+          },
+          {
+            "term": "تکیہ",
+            "meaningUrdu": "ٹھکانہ"
+          },
+          {
+            "term": "سرمایہ داروں",
+            "meaningUrdu": "امیر لوگ"
+          }
+        ]
+      }
+    ],
+    "reflectionQuestion": "How does the poet use the contrast between the craftsmen's huts and the council hall to critique social inequality?",
+    "takeaway": "The poem highlights the disparity between the living conditions of the working class and the priorities of the ruling elite.",
+    "themes": [
+      "Social Inequality",
+      "Satire",
+      "Class Conflict",
+      "Government Priorities"
+    ],
+    "historicalContext": {
+      "period": "1908 onwards",
+      "place": "Unknown",
+      "summaryUrdu": "یہ نظم بانگِ درا کے تیسرے حصے 'ظریفانہ' میں شامل ہے جو ۱۹۰۸ء کے بعد کے کلام پر مشتمل ہے۔",
+      "summaryEnglish": "This poem is included in the third part of Bang-e-Dara titled 'Zarifana', which contains works from 1908 onwards.",
+      "confidence": "likely",
+      "sourceNote": "Context derived from the collection title and metadata provided by Iqbal Academy Pakistan."
+    },
+    "editorialWarnings": [
+      "The interpretation of 'Zarifana' (satirical) nature is based on the section title provided in the metadata.",
+      "The specific historical event or location of the 'council hall' mentioned is not explicitly identified in the text.",
+      "The tone of the poem is satirical, and the translation aims to capture this nuance without over-interpreting the poet's intent."
+    ]
+  }
+}

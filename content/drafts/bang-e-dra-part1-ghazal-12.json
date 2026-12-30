@@ -1,0 +1,214 @@
+{
+  "schemaVersion": 1,
+  "id": "bang-e-dra-part1-ghazal-12",
+  "status": "draft",
+  "generatedAt": "2026-12-30T05:15:19.629Z",
+  "generator": {
+    "provider": "google-gemini-ai-studio",
+    "model": "gemini-3.1-flash-lite"
+  },
+  "usage": {
+    "source": "generateContent.usageMetadata",
+    "inputTokens": 937,
+    "cachedInputTokens": 0,
+    "outputTokens": 1397,
+    "thinkingTokens": 0,
+    "totalTokens": 2334
+  },
+  "cost": {
+    "currency": "USD",
+    "tier": "paid-standard",
+    "inputUsd": 0.00023425,
+    "uncachedInputUsd": 0.00023425,
+    "cachedInputUsd": 0,
+    "outputUsd": 0.0020955,
+    "totalUsd": 0.0023297500000000002,
+    "rates": {
+      "inputPerMillionTokens": 0.25,
+      "cachedInputPerMillionTokens": 0.025,
+      "outputPerMillionTokens": 1.5,
+      "outputIncludesThinking": true
+    },
+    "pricingCheckedOn": "2026-06-25",
+    "pricingSourceUrl": "https://ai.google.dev/gemini-api/docs/pricing"
+  },
+  "source": {
+    "id": "bang-e-dra-part1-ghazal-12",
+    "title": "سختیاں کرتا ہوں دل پر، غیر سے غافل ہوں میں",
+    "sourceUrl": "https://www.allamaiqbal.com/poetry.php?bookbup=22&conType=ur&lang=4&lang_code=ur&orderno=61",
+    "legacySourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bang/text/part01/ghazals/12.htm",
+    "sequence": 61,
+    "section": {
+      "key": "part1-ghazal",
+      "kind": "ghazal",
+      "collection": "بانگِ درا · حصہ اول (۱۹۰۵ء تک) · غزلیات"
+    },
+    "collection": "بانگِ درا · حصہ اول (۱۹۰۵ء تک) · غزلیات",
+    "sourceChecked": true,
+    "importStatus": "reviewed_against_iqbal_academy_html",
+    "reviewNotes": [
+      "Promoted from full-book Academy import for batch generation.",
+      "Generated explanation, translation, context, and word meanings still require editorial review before public use."
+    ],
+    "lineCount": 12,
+    "comparedLineCount": 12,
+    "verses": [
+      {
+        "lines": [
+          "سختیاں کرتا ہوں دل پر، غیر سے غافل ہوں میں",
+          "ہائے کیا اچھّی کہی ظالم ہوں میں، جاہل ہوں میں"
+        ]
+      },
+      {
+        "lines": [
+          "میں جبھی تک تھا کہ تیری جلوہ پیرائی نہ تھی",
+          "جو نمودِ حق سے مٹ جاتا ہے وہ باطل ہوں میں"
+        ]
+      },
+      {
+        "lines": [
+          "علم کے دریا سے نِکلے غوطہ زن گوہر بدست",
+          "وائے محرومی! خزف چینِ لبِ ساحل ہوں میں"
+        ]
+      },
+      {
+        "lines": [
+          "ہے مری ذلّت ہی کچھ میری شرافت کی دلیل",
+          "جس کی غفلت کو مَلَک روتے ہیں وہ غافل ہوں میں"
+        ]
+      },
+      {
+        "lines": [
+          "بزمِ ہستی! اپنی آرائش پہ تُو نازاں نہ ہو",
+          "تُو تو اک تصویر ہے محفل کی اور محفل ہوں میں"
+        ]
+      },
+      {
+        "lines": [
+          "ڈھُونڈتا پھرتا ہوں اے اقبالؔ اپنے آپ کو",
+          "آپ ہی گویا مسافر، آپ ہی منزل ہوں میں"
+        ]
+      }
+    ],
+    "verification": {
+      "source": "Iqbal Academy Pakistan Unicode HTML",
+      "checkedOn": "2026-12-30",
+      "note": "Promoted from the full-book Academy import for batch generation."
+    }
+  },
+  "annotations": {
+    "verseAnnotations": [
+      {
+        "verseIndex": 0,
+        "explanationUrdu": "شاعر اپنے دل پر ضبط اور سختی کرنے کا ذکر کر رہا ہے اور غیروں سے لاتعلقی کا اظہار کرتا ہے۔ اس شعر میں خود احتسابی کا پہلو نمایاں ہے جہاں وہ اپنی ذات کو تنقید کا نشانہ بناتا ہے۔",
+        "englishTranslation": "I impose hardships upon my heart, I am indifferent to others; Alas, how well said, I am a tyrant, I am ignorant.",
+        "difficultWords": [
+          {
+            "term": "سختیاں",
+            "meaningUrdu": "مشکلات یا سختی کے کام"
+          },
+          {
+            "term": "غافل",
+            "meaningUrdu": "بے خبر"
+          }
+        ]
+      },
+      {
+        "verseIndex": 1,
+        "explanationUrdu": "یہاں شاعر وجود اور عدم کے فلسفے کو بیان کر رہا ہے۔ وہ کہتا ہے کہ میری ہستی تب تک قائم تھی جب تک حق کا ظہور نہیں ہوا تھا، اب میں اس باطل کی مانند ہوں جو حق کے سامنے مٹ جاتا ہے۔",
+        "englishTranslation": "I existed only as long as your manifestation was not there; I am the falsehood that vanishes with the appearance of Truth.",
+        "difficultWords": [
+          {
+            "term": "جلوہ پیرائی",
+            "meaningUrdu": "ظہور یا جلوہ گری"
+          },
+          {
+            "term": "نمودِ حق",
+            "meaningUrdu": "سچائی کا ظاہر ہونا"
+          }
+        ]
+      },
+      {
+        "verseIndex": 2,
+        "explanationUrdu": "شاعر علم کے حصول میں دوسروں کی کامیابی اور اپنی محرومی کا موازنہ کر رہا ہے۔ وہ خود کو ساحل پر پڑے ہوئے بے قیمت ٹکڑے چننے والا قرار دیتا ہے۔",
+        "englishTranslation": "Divers emerged from the ocean of knowledge with pearls in hand; Woe to my deprivation! I am a collector of shards on the shore.",
+        "difficultWords": [
+          {
+            "term": "غوطہ زن",
+            "meaningUrdu": "غوطہ لگانے والا"
+          },
+          {
+            "term": "خزف",
+            "meaningUrdu": "ٹھیکرا یا بے قیمت ٹکڑا"
+          }
+        ]
+      },
+      {
+        "verseIndex": 3,
+        "explanationUrdu": "یہاں شاعر اپنی ذلت اور غفلت کو اپنی شرافت کی دلیل مانتا ہے، جو ایک متضاد کیفیت ہے۔ یہ ممکنہ طور پر روحانی پستی کے احساس کی عکاسی ہے۔",
+        "englishTranslation": "My very humiliation is a proof of my nobility; I am the heedless one whose heedlessness makes the angels weep.",
+        "difficultWords": [
+          {
+            "term": "ذلّت",
+            "meaningUrdu": "رسوائی یا پستی"
+          },
+          {
+            "term": "مَلَک",
+            "meaningUrdu": "فرشتے"
+          }
+        ]
+      },
+      {
+        "verseIndex": 4,
+        "explanationUrdu": "شاعر دنیا کی ظاہری سجاوٹ کو ایک تصویر قرار دیتا ہے اور خود کو اس محفل کی اصل حقیقت سمجھتا ہے۔ یہ خودی کے عرفان کا اظہار ہو سکتا ہے۔",
+        "englishTranslation": "O assembly of existence! Do not be proud of your adornment; You are but a picture of the gathering, and I am the gathering itself.",
+        "difficultWords": [
+          {
+            "term": "بزمِ ہستی",
+            "meaningUrdu": "زندگی کی محفل"
+          },
+          {
+            "term": "نازاں",
+            "meaningUrdu": "فخر کرنے والا"
+          }
+        ]
+      },
+      {
+        "verseIndex": 5,
+        "explanationUrdu": "آخری شعر میں اقبال اپنی ذات کی تلاش کا ذکر کرتے ہیں۔ وہ خود کو مسافر اور منزل دونوں قرار دے کر وحدتِ وجود یا خودی کی تکمیل کی طرف اشارہ کر رہے ہیں۔",
+        "englishTranslation": "I wander in search of myself, O Iqbal; I am, as it were, the traveler myself, and I am the destination myself.",
+        "difficultWords": [
+          {
+            "term": "ڈھُونڈتا",
+            "meaningUrdu": "تلاش کرتا"
+          },
+          {
+            "term": "گویا",
+            "meaningUrdu": "جیسے کہ"
+          }
+        ]
+      }
+    ],
+    "reflectionQuestion": "How does the poet reconcile the contradiction of being both the 'traveler' and the 'destination' in the final verse?",
+    "takeaway": "The poem explores themes of self-critique, the search for truth, and the realization of the inner self as the ultimate destination of one's spiritual journey.",
+    "themes": [
+      "Self-awareness",
+      "Spiritual struggle",
+      "Humility",
+      "The nature of existence"
+    ],
+    "historicalContext": {
+      "period": "1905ء تک",
+      "place": "Unknown",
+      "summaryUrdu": "یہ غزل بانگِ درا کے پہلے حصے میں شامل ہے جو ۱۹۰۵ء تک کی شاعری پر مشتمل ہے۔",
+      "summaryEnglish": "This ghazal is included in the first part of Bang-e-Dara, which contains poetry written up to 1905.",
+      "confidence": "likely",
+      "sourceNote": "The collection context is verified, but specific poem-level composition details are not provided."
+    },
+    "editorialWarnings": [
+      "The interpretation of 'Truth' and 'Falsehood' in the second verse is philosophical and may vary based on the reader's theological perspective.",
+      "The claim that the poet's humiliation is a proof of nobility is a paradoxical statement that requires careful subjective analysis.",
+      "The identification of the poet as the 'gathering' in the fifth verse is a metaphorical claim about the self that should not be taken as a literal definition."
+    ]
+  }
+}

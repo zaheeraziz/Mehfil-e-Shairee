@@ -1,0 +1,217 @@
+{
+  "schemaVersion": 1,
+  "id": "bang-e-dra-part3-35",
+  "status": "draft",
+  "generatedAt": "2026-12-30T05:39:53.042Z",
+  "generator": {
+    "provider": "google-gemini-ai-studio",
+    "model": "gemini-3.1-flash-lite"
+  },
+  "usage": {
+    "source": "generateContent.usageMetadata",
+    "inputTokens": 903,
+    "cachedInputTokens": 0,
+    "outputTokens": 1381,
+    "thinkingTokens": 0,
+    "totalTokens": 2284
+  },
+  "cost": {
+    "currency": "USD",
+    "tier": "paid-standard",
+    "inputUsd": 0.00022575,
+    "uncachedInputUsd": 0.00022575,
+    "cachedInputUsd": 0,
+    "outputUsd": 0.0020715,
+    "totalUsd": 0.00229725,
+    "rates": {
+      "inputPerMillionTokens": 0.25,
+      "cachedInputPerMillionTokens": 0.025,
+      "outputPerMillionTokens": 1.5,
+      "outputIncludesThinking": true
+    },
+    "pricingCheckedOn": "2026-06-25",
+    "pricingSourceUrl": "https://ai.google.dev/gemini-api/docs/pricing"
+  },
+  "source": {
+    "id": "bang-e-dra-part3-35",
+    "title": "عید پر شعر لِکھنے کی فرمائش کے جواب میں",
+    "sourceUrl": "https://www.allamaiqbal.com/poetry.php?bookbup=22&conType=ur&lang=4&lang_code=ur&orderno=128",
+    "legacySourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bang/text/part03/35.htm",
+    "sequence": 128,
+    "section": {
+      "key": "part3",
+      "kind": "poem",
+      "collection": "بانگِ درا · حصہ سوم (۱۹۰۸ء سے)"
+    },
+    "collection": "بانگِ درا · حصہ سوم (۱۹۰۸ء سے)",
+    "sourceChecked": true,
+    "importStatus": "reviewed_against_iqbal_academy_html",
+    "reviewNotes": [
+      "Promoted from full-book Academy import for batch generation.",
+      "Generated explanation, translation, context, and word meanings still require editorial review before public use."
+    ],
+    "lineCount": 12,
+    "comparedLineCount": 12,
+    "verses": [
+      {
+        "lines": [
+          "یہ شالامار میں اک برگِ زرد کہتا تھا",
+          "گیا وہ موسمِ گُل جس کا رازدار ہوں میں"
+        ]
+      },
+      {
+        "lines": [
+          "نہ پائمال کریں مجھ کو زائرانِ چمن",
+          "انھی کی شاخِ نشیمن کی یادگار ہوں میں"
+        ]
+      },
+      {
+        "lines": [
+          "ذرا سے پتّے نے بیتاب کر دیا دل کو",
+          "چمن میں آ کے سراپا غمِ بہار ہوں میں"
+        ]
+      },
+      {
+        "lines": [
+          "خزاں میں مجھ کو رُلاتی ہے یادِ فصلِ بہار",
+          "خوشی ہو عید کی کیونکر کہ سوگوار ہوں میں"
+        ]
+      },
+      {
+        "lines": [
+          "اُجاڑ ہوگئے عہدِ کُہن کے میخانے",
+          "گزشتہ بادہ پرستوں کی یادگار ہوں میں"
+        ]
+      },
+      {
+        "lines": [
+          "پیامِ عیش و مسرّت ہمیں سُناتا ہے",
+          "ہلالِ عید ہماری ہنسی اُڑاتا ہے"
+        ]
+      }
+    ],
+    "verification": {
+      "source": "Iqbal Academy Pakistan Unicode HTML",
+      "checkedOn": "2026-12-30",
+      "note": "Promoted from the full-book Academy import for batch generation."
+    }
+  },
+  "annotations": {
+    "verseAnnotations": [
+      {
+        "verseIndex": 0,
+        "explanationUrdu": "شاعر شالامار باغ کے ایک زرد پتے کی زبانی یہ بیان کر رہا ہے کہ بہار کا وہ زمانہ گزر چکا ہے جس کے وہ رازدار تھے۔",
+        "englishTranslation": "A yellow leaf in Shalimar was saying: The season of flowers has passed, of which I am a confidant.",
+        "difficultWords": [
+          {
+            "term": "برگِ زرد",
+            "meaningUrdu": "پیلا پتہ"
+          },
+          {
+            "term": "موسمِ گُل",
+            "meaningUrdu": "بہار کا موسم"
+          }
+        ]
+      },
+      {
+        "verseIndex": 1,
+        "explanationUrdu": "پتہ زائرین سے درخواست کر رہا ہے کہ اسے پاؤں تلے نہ کچلا جائے کیونکہ وہ اسی شاخ کی نشانی ہے جہاں کبھی پرندوں کے گھونسلے ہوا کرتے تھے۔",
+        "englishTranslation": "Do not trample me, O visitors of the garden; I am a memorial of the very branch that was a nesting place.",
+        "difficultWords": [
+          {
+            "term": "پائمال",
+            "meaningUrdu": "پاؤں تلے کچلا ہوا"
+          },
+          {
+            "term": "زائرانِ چمن",
+            "meaningUrdu": "باغ میں آنے والے"
+          },
+          {
+            "term": "شاخِ نشیمن",
+            "meaningUrdu": "گھونسلے والی شاخ"
+          }
+        ]
+      },
+      {
+        "verseIndex": 2,
+        "explanationUrdu": "ایک چھوٹے سے پتے کی حالت دیکھ کر شاعر کا دل بے چین ہو گیا ہے اور وہ خود کو بہار کے غم کی تصویر محسوس کر رہا ہے۔",
+        "englishTranslation": "A tiny leaf has made my heart restless; coming into the garden, I am the embodiment of the sorrow of spring.",
+        "difficultWords": [
+          {
+            "term": "بیتاب",
+            "meaningUrdu": "بے چین"
+          },
+          {
+            "term": "سراپا",
+            "meaningUrdu": "مکمل طور پر"
+          }
+        ]
+      },
+      {
+        "verseIndex": 3,
+        "explanationUrdu": "خزاں کے موسم میں بہار کی یادیں شاعر کو اداس کر دیتی ہیں، اس لیے عید کی خوشی منانا ان کے لیے مشکل ہے۔",
+        "englishTranslation": "In autumn, the memory of the spring season makes me weep; how can there be the joy of Eid when I am in mourning?",
+        "difficultWords": [
+          {
+            "term": "فصلِ بہار",
+            "meaningUrdu": "بہار کا موسم"
+          },
+          {
+            "term": "سوگوار",
+            "meaningUrdu": "غمزدہ"
+          }
+        ]
+      },
+      {
+        "verseIndex": 4,
+        "explanationUrdu": "پرانے زمانے کے میخانے ویران ہو چکے ہیں اور شاعر خود کو ان گزرے ہوئے بادہ پرستوں کی ایک نشانی کے طور پر دیکھ رہا ہے۔",
+        "englishTranslation": "The taverns of the ancient era have become desolate; I am a memorial of the past wine-worshippers.",
+        "difficultWords": [
+          {
+            "term": "عہدِ کُہن",
+            "meaningUrdu": "پرانا زمانہ"
+          },
+          {
+            "term": "بادہ پرستوں",
+            "meaningUrdu": "شراب پینے والے"
+          }
+        ]
+      },
+      {
+        "verseIndex": 5,
+        "explanationUrdu": "عید کا چاند خوشی کا پیغام لاتا ہے لیکن شاعر کے لیے یہ صورتحال طنزیہ ہے کیونکہ وہ اسے اپنی اداسی پر ہنستا ہوا محسوس کرتے ہیں۔",
+        "englishTranslation": "The crescent of Eid brings us a message of joy and delight, but it mocks our laughter.",
+        "difficultWords": [
+          {
+            "term": "پیامِ عیش و مسرّت",
+            "meaningUrdu": "خوشی کا پیغام"
+          },
+          {
+            "term": "ہلالِ عید",
+            "meaningUrdu": "عید کا چاند"
+          }
+        ]
+      }
+    ],
+    "reflectionQuestion": "How does the poet use the imagery of a fallen leaf to express personal or collective grief during a time of celebration?",
+    "takeaway": "The poem contrasts the external joy of a festival (Eid) with the internal state of melancholy, using nature as a mirror for human loss and the passage of time.",
+    "themes": [
+      "Melancholy",
+      "Transience of time",
+      "Nature as a reflection of human emotion",
+      "Nostalgia"
+    ],
+    "historicalContext": {
+      "period": "1908 onwards",
+      "place": "Unknown",
+      "summaryUrdu": "یہ نظم بانگِ درا کے تیسرے حصے میں شامل ہے جو ۱۹۰۸ء کے بعد کی تخلیقات پر مشتمل ہے۔",
+      "summaryEnglish": "This poem is included in the third part of Bang-e-Dara, which consists of works written from 1908 onwards.",
+      "confidence": "likely",
+      "sourceNote": "Context derived from the collection title 'بانگِ درا · حصہ سوم (۱۹۰۸ء سے)'."
+    },
+    "editorialWarnings": [
+      "The interpretation of the 'taverns' (میخانے) as a symbol for spiritual or cultural decline is a common literary reading but remains an interpretation.",
+      "The poem's title suggests it was written in response to a request for an Eid poem; however, the content is deeply melancholic, which may be a stylistic choice of the poet rather than a literal reflection of the poet's state on that specific day."
+    ]
+  }
+}

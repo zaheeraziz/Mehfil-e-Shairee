@@ -1,0 +1,142 @@
+{
+  "schemaVersion": 1,
+  "id": "bang-e-dra-part3-zarifana-18",
+  "status": "draft",
+  "generatedAt": "2026-12-30T05:56:12.910Z",
+  "generator": {
+    "provider": "google-gemini-ai-studio",
+    "model": "gemini-3.1-flash-lite"
+  },
+  "usage": {
+    "source": "generateContent.usageMetadata",
+    "inputTokens": 798,
+    "cachedInputTokens": 0,
+    "outputTokens": 830,
+    "thinkingTokens": 0,
+    "totalTokens": 1628
+  },
+  "cost": {
+    "currency": "USD",
+    "tier": "paid-standard",
+    "inputUsd": 0.0001995,
+    "uncachedInputUsd": 0.0001995,
+    "cachedInputUsd": 0,
+    "outputUsd": 0.001245,
+    "totalUsd": 0.0014445,
+    "rates": {
+      "inputPerMillionTokens": 0.25,
+      "cachedInputPerMillionTokens": 0.025,
+      "outputPerMillionTokens": 1.5,
+      "outputIncludesThinking": true
+    },
+    "pricingCheckedOn": "2026-06-25",
+    "pricingSourceUrl": "https://ai.google.dev/gemini-api/docs/pricing"
+  },
+  "source": {
+    "id": "bang-e-dra-part3-zarifana-18",
+    "title": "دیکھئے چلتی ہے مشرق کی تجارت کب تک",
+    "sourceUrl": "https://www.allamaiqbal.com/poetry.php?bookbup=22&conType=ur&lang=4&lang_code=ur&orderno=189",
+    "legacySourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bang/text/part03/Zarifana/18.htm",
+    "sequence": 189,
+    "section": {
+      "key": "part3-zarifana",
+      "kind": "zarifana",
+      "collection": "بانگِ درا · حصہ سوم (۱۹۰۸ء سے) · ظریفانہ"
+    },
+    "collection": "بانگِ درا · حصہ سوم (۱۹۰۸ء سے) · ظریفانہ",
+    "sourceChecked": true,
+    "importStatus": "reviewed_against_iqbal_academy_html",
+    "reviewNotes": [
+      "Promoted from full-book Academy import for batch generation.",
+      "Generated explanation, translation, context, and word meanings still require editorial review before public use."
+    ],
+    "lineCount": 4,
+    "comparedLineCount": 4,
+    "verses": [
+      {
+        "lines": [
+          "دیکھئے چلتی ہے مشرق کی تجارت کب تک",
+          "شیشۂ دِیں کے عَوض جام و سبُو لیتا ہے"
+        ]
+      },
+      {
+        "lines": [
+          "ہے مداوائے جنُون نشترِ تعلیمِ جدید",
+          "میرا سرجن رگِ ملّت سے لہُو لیتا ہے"
+        ]
+      }
+    ],
+    "verification": {
+      "source": "Iqbal Academy Pakistan Unicode HTML",
+      "checkedOn": "2026-12-30",
+      "note": "Promoted from the full-book Academy import for batch generation."
+    }
+  },
+  "annotations": {
+    "verseAnnotations": [
+      {
+        "verseIndex": 0,
+        "explanationUrdu": "اس شعر میں شاعر مشرق کی معاشی اور ثقافتی حالت پر طنز کر رہے ہیں۔ ایسا لگتا ہے کہ وہ یہ سوال اٹھا رہے ہیں کہ کیا مشرق اپنی اقدار کو مغرب کی مادی اشیاء کے بدلے بیچ کر کب تک اپنا وجود برقرار رکھ سکے گا۔",
+        "englishTranslation": "Let us see how long the trade of the East continues; it takes cups and flagons in exchange for the glass of faith.",
+        "difficultWords": [
+          {
+            "term": "شیشۂ دِیں",
+            "meaningUrdu": "دین کا شیشہ"
+          },
+          {
+            "term": "عَوض",
+            "meaningUrdu": "بدلے میں"
+          },
+          {
+            "term": "جام و سبُو",
+            "meaningUrdu": "شراب کے پیالے اور صراحی"
+          }
+        ]
+      },
+      {
+        "verseIndex": 1,
+        "explanationUrdu": "یہاں شاعر جدید تعلیمی نظام پر تنقید کر رہے ہیں۔ ان کے نزدیک یہ تعلیم اصلاح کے بجائے قوم کی بنیادوں کو کمزور کر رہی ہے، جیسے کوئی سرجن علاج کے نام پر مریض کی رگ سے خون نکال رہا ہو۔",
+        "englishTranslation": "The remedy for madness is the lancet of modern education; my surgeon draws blood from the vein of the nation.",
+        "difficultWords": [
+          {
+            "term": "مداوائے",
+            "meaningUrdu": "علاج"
+          },
+          {
+            "term": "جنُون",
+            "meaningUrdu": "دیوانگی"
+          },
+          {
+            "term": "نشترِ",
+            "meaningUrdu": "جراحی کا آلہ"
+          },
+          {
+            "term": "رگِ ملّت",
+            "meaningUrdu": "قوم کی رگ"
+          }
+        ]
+      }
+    ],
+    "reflectionQuestion": "How does the poet's metaphor of a 'surgeon' challenge the perceived benefits of modern education in the context of the early 20th century?",
+    "takeaway": "The poem serves as a satirical critique of the loss of cultural and religious identity in the East, suggesting that modern influences may be causing more harm than good to the collective national spirit.",
+    "themes": [
+      "Cultural identity",
+      "Modernity vs. Tradition",
+      "Satire",
+      "National decline"
+    ],
+    "historicalContext": {
+      "period": "1908 onwards",
+      "place": "Unknown",
+      "summaryUrdu": "یہ نظم بانگِ درا کے تیسرے حصے 'ظریفانہ' میں شامل ہے، جو ۱۹۰۸ء کے بعد کی تخلیقات پر مشتمل ہے۔",
+      "summaryEnglish": "This poem is included in the third part of Bang-e-Dara, titled 'Zarifana', which contains works written from 1908 onwards.",
+      "confidence": "likely",
+      "sourceNote": "The collection context is verified via Iqbal Academy Pakistan, but the specific date and place of composition for this individual poem are not explicitly stated in the provided metadata."
+    },
+    "editorialWarnings": [
+      "The interpretation of 'surgeon' as a critique of colonial education is a common literary reading but remains an interpretation rather than a literal fact.",
+      "The term 'Zarifana' implies a satirical tone, which may mask deeper philosophical grievances that require careful nuance.",
+      "The specific historical event or target of this satire is not explicitly identified in the source text."
+    ]
+  }
+}

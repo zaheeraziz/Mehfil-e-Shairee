@@ -1,0 +1,138 @@
+{
+  "schemaVersion": 1,
+  "id": "bang-e-dra-part3-62",
+  "status": "draft",
+  "generatedAt": "2026-12-30T05:43:23.686Z",
+  "generator": {
+    "provider": "google-gemini-ai-studio",
+    "model": "gemini-3.1-flash-lite"
+  },
+  "usage": {
+    "source": "generateContent.usageMetadata",
+    "inputTokens": 762,
+    "cachedInputTokens": 0,
+    "outputTokens": 745,
+    "thinkingTokens": 0,
+    "totalTokens": 1507
+  },
+  "cost": {
+    "currency": "USD",
+    "tier": "paid-standard",
+    "inputUsd": 0.0001905,
+    "uncachedInputUsd": 0.0001905,
+    "cachedInputUsd": 0,
+    "outputUsd": 0.0011175,
+    "totalUsd": 0.001308,
+    "rates": {
+      "inputPerMillionTokens": 0.25,
+      "cachedInputPerMillionTokens": 0.025,
+      "outputPerMillionTokens": 1.5,
+      "outputIncludesThinking": true
+    },
+    "pricingCheckedOn": "2026-06-25",
+    "pricingSourceUrl": "https://ai.google.dev/gemini-api/docs/pricing"
+  },
+  "source": {
+    "id": "bang-e-dra-part3-62",
+    "title": "شبِ معراج",
+    "sourceUrl": "https://www.allamaiqbal.com/poetry.php?bookbup=22&conType=ur&lang=4&lang_code=ur&orderno=155",
+    "legacySourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bang/text/part03/62.htm",
+    "sequence": 155,
+    "section": {
+      "key": "part3",
+      "kind": "poem",
+      "collection": "بانگِ درا · حصہ سوم (۱۹۰۸ء سے)"
+    },
+    "collection": "بانگِ درا · حصہ سوم (۱۹۰۸ء سے)",
+    "sourceChecked": true,
+    "importStatus": "reviewed_against_iqbal_academy_html",
+    "reviewNotes": [
+      "Promoted from full-book Academy import for batch generation.",
+      "Generated explanation, translation, context, and word meanings still require editorial review before public use."
+    ],
+    "lineCount": 4,
+    "comparedLineCount": 4,
+    "verses": [
+      {
+        "lines": [
+          "اخترِ شام کی آتی ہے فلک سے آواز",
+          "سجدہ کرتی ہے سحَر جس کو، وہ ہے آج کی رات"
+        ]
+      },
+      {
+        "lines": [
+          "رہِ یک گام ہے ہمّت کے لیے عرشِ بریں",
+          "کہہ رہی ہے یہ مسلمان سے معراج کی رات"
+        ]
+      }
+    ],
+    "verification": {
+      "source": "Iqbal Academy Pakistan Unicode HTML",
+      "checkedOn": "2026-12-30",
+      "note": "Promoted from the full-book Academy import for batch generation."
+    }
+  },
+  "annotations": {
+    "verseAnnotations": [
+      {
+        "verseIndex": 0,
+        "explanationUrdu": "اس شعر میں شاعر شبِ معراج کی عظمت بیان کر رہے ہیں۔ شام کا ستارہ گویا اس رات کی فضیلت کا اعلان کر رہا ہے، اور یہ وہ رات ہے جس کی تقدیس کا اعتراف صبحِ صادق بھی کرتی ہے۔",
+        "englishTranslation": "The voice of the evening star comes from the sky; the night that the dawn itself bows to in prostration is tonight.",
+        "difficultWords": [
+          {
+            "term": "اخترِ شام",
+            "meaningUrdu": "شام کا ستارہ"
+          },
+          {
+            "term": "فلک",
+            "meaningUrdu": "آسمان"
+          },
+          {
+            "term": "سحَر",
+            "meaningUrdu": "صبح"
+          }
+        ]
+      },
+      {
+        "verseIndex": 1,
+        "explanationUrdu": "شاعر یہاں مسلمانوں کو ترغیب دے رہے ہیں کہ اگر انسان میں ہمت اور عزم ہو تو عرشِ بریں تک پہنچنا کوئی مشکل کام نہیں ہے۔ معراج کی رات مسلمانوں کو ان کی کھوئی ہوئی بلندیوں کی یاد دلاتی ہے۔",
+        "englishTranslation": "For the one with determination, the highest throne is but a single step away; this is what the night of Ascension is saying to the Muslim.",
+        "difficultWords": [
+          {
+            "term": "رہِ یک گام",
+            "meaningUrdu": "ایک قدم کا راستہ"
+          },
+          {
+            "term": "عرشِ بریں",
+            "meaningUrdu": "سب سے اونچا آسمان"
+          },
+          {
+            "term": "معراج",
+            "meaningUrdu": "بلندی پر چڑھنا"
+          }
+        ]
+      }
+    ],
+    "reflectionQuestion": "How does the poet connect the historical event of the Night of Ascension to the personal potential of a modern Muslim?",
+    "takeaway": "The poem suggests that spiritual and intellectual elevation is accessible to those who possess the courage and determination to strive for it.",
+    "themes": [
+      "Spiritual Elevation",
+      "Human Potential",
+      "Islamic History",
+      "Determination"
+    ],
+    "historicalContext": {
+      "period": "1908ء سے",
+      "place": "Unknown",
+      "summaryUrdu": "یہ نظم بانگِ درا کے تیسرے حصے میں شامل ہے جو ۱۹۰۸ء کے بعد کے کلام پر مشتمل ہے۔",
+      "summaryEnglish": "This poem is included in the third part of Bang-e-Dara, which contains works written from 1908 onwards.",
+      "confidence": "likely",
+      "sourceNote": "Context derived from the collection title 'بانگِ درا · حصہ سوم (۱۹۰۸ء سے)'."
+    },
+    "editorialWarnings": [
+      "The interpretation of 'اخترِ شام' as a literal voice is metaphorical and requires caution.",
+      "The connection between the historical Night of Ascension and the general 'Muslim' of the poet's time is an interpretive leap.",
+      "The exact date and place of composition for this specific poem are not provided in the source metadata."
+    ]
+  }
+}

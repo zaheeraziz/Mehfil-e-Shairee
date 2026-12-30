@@ -1,0 +1,175 @@
+{
+  "schemaVersion": 1,
+  "id": "bang-e-dra-part3-12",
+  "status": "draft",
+  "generatedAt": "2026-12-30T05:30:21.673Z",
+  "generator": {
+    "provider": "google-gemini-ai-studio",
+    "model": "gemini-3.1-flash-lite"
+  },
+  "usage": {
+    "source": "generateContent.usageMetadata",
+    "inputTokens": 858,
+    "cachedInputTokens": 0,
+    "outputTokens": 1032,
+    "thinkingTokens": 0,
+    "totalTokens": 1890
+  },
+  "cost": {
+    "currency": "USD",
+    "tier": "paid-standard",
+    "inputUsd": 0.0002145,
+    "uncachedInputUsd": 0.0002145,
+    "cachedInputUsd": 0,
+    "outputUsd": 0.001548,
+    "totalUsd": 0.0017625,
+    "rates": {
+      "inputPerMillionTokens": 0.25,
+      "cachedInputPerMillionTokens": 0.025,
+      "outputPerMillionTokens": 1.5,
+      "outputIncludesThinking": true
+    },
+    "pricingCheckedOn": "2026-06-25",
+    "pricingSourceUrl": "https://ai.google.dev/gemini-api/docs/pricing"
+  },
+  "source": {
+    "id": "bang-e-dra-part3-12",
+    "title": "قطعہ",
+    "sourceUrl": "https://www.allamaiqbal.com/poetry.php?bookbup=22&conType=ur&lang=4&lang_code=ur&orderno=105",
+    "legacySourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bang/text/part03/12.htm",
+    "sequence": 105,
+    "section": {
+      "key": "part3",
+      "kind": "poem",
+      "collection": "بانگِ درا · حصہ سوم (۱۹۰۸ء سے)"
+    },
+    "collection": "بانگِ درا · حصہ سوم (۱۹۰۸ء سے)",
+    "sourceChecked": true,
+    "importStatus": "reviewed_against_iqbal_academy_html",
+    "reviewNotes": [
+      "Promoted from full-book Academy import for batch generation.",
+      "Generated explanation, translation, context, and word meanings still require editorial review before public use."
+    ],
+    "lineCount": 8,
+    "comparedLineCount": 8,
+    "verses": [
+      {
+        "lines": [
+          "کل ایک شوریدہ خواب گاہِ نبیؐ پہ رو رو کے کہہ رہا تھا",
+          "کہ مصر و ہندوستاں کے مسلم بِنائے ملّت مِٹا رہے ہیں"
+        ]
+      },
+      {
+        "lines": [
+          "یہ زائرانِ حریمِ مغرب ہزار رہبر بنیں ہمارے",
+          "ہمیں بھلا ان سے واسطہ کیا جو تجھ سے ناآشنا رہے ہیں"
+        ]
+      },
+      {
+        "lines": [
+          "غضب ہیں یہ ’مُرشدانِ خود بیں، خُدا تری قوم کو بچائے!",
+          "بگاڑ کر تیرے مسلموں کو یہ اپنی عزّت بنا رہے ہیں"
+        ]
+      },
+      {
+        "lines": [
+          "سُنے گا اقبالؔ کون ان کو، یہ انجمن ہی بدل گئی ہے",
+          "نئے زمانے میں آپ ہم کو پُرانی باتیں سنا رہے ہیں!"
+        ]
+      }
+    ],
+    "verification": {
+      "source": "Iqbal Academy Pakistan Unicode HTML",
+      "checkedOn": "2026-12-30",
+      "note": "Promoted from the full-book Academy import for batch generation."
+    }
+  },
+  "annotations": {
+    "verseAnnotations": [
+      {
+        "verseIndex": 0,
+        "explanationUrdu": "اس شعر میں ایک شخص کا ذکر ہے جو نبی کریمؐ کی بارگاہ میں رو کر یہ شکایت کر رہا ہے کہ مصر اور ہندوستان کے مسلمان اپنی قوم کی بنیادوں کو خود کمزور کر رہے ہیں۔",
+        "englishTranslation": "Yesterday, someone distraught was saying, weeping at the Prophet's resting place, that the Muslims of Egypt and India are erasing the foundations of the nation.",
+        "difficultWords": [
+          {
+            "term": "شوریدہ",
+            "meaningUrdu": "پریشان حال"
+          },
+          {
+            "term": "خواب گاہِ نبیؐ",
+            "meaningUrdu": "نبی کریمؐ کا روضہ مبارک"
+          },
+          {
+            "term": "بِنائے ملّت",
+            "meaningUrdu": "قوم کی بنیاد"
+          }
+        ]
+      },
+      {
+        "verseIndex": 1,
+        "explanationUrdu": "شاعر کہتا ہے کہ جو لوگ مغرب کی تہذیب کے دلدادہ ہیں، وہ ہمارے رہنما نہیں بن سکتے کیونکہ وہ اس پیغام سے ناواقف ہیں جو نبی کریمؐ نے دیا تھا۔",
+        "englishTranslation": "Even if these pilgrims of the Western sanctuary become our guides by the thousands, what concern have we with those who remained strangers to You?",
+        "difficultWords": [
+          {
+            "term": "زائرانِ حریمِ مغرب",
+            "meaningUrdu": "مغربی تہذیب کے پیروکار"
+          },
+          {
+            "term": "رہبر",
+            "meaningUrdu": "رہنما"
+          },
+          {
+            "term": "ناآشنا",
+            "meaningUrdu": "ناواقف"
+          }
+        ]
+      },
+      {
+        "verseIndex": 2,
+        "explanationUrdu": "یہاں ان خود پسند رہنماؤں پر تنقید کی گئی ہے جو اپنی شہرت کے لیے مسلمانوں کے عقائد اور اخلاق کو بگاڑ رہے ہیں۔",
+        "englishTranslation": "These self-centered mentors are a calamity; may God save Your nation! By corrupting Your Muslims, they are building their own reputation.",
+        "difficultWords": [
+          {
+            "term": "غضب",
+            "meaningUrdu": "آفت یا مصیبت"
+          },
+          {
+            "term": "مُرشدانِ خود بیں",
+            "meaningUrdu": "اپنی ذات میں مگن رہنما"
+          }
+        ]
+      },
+      {
+        "verseIndex": 3,
+        "explanationUrdu": "شاعر مایوسی کا اظہار کرتے ہوئے کہتا ہے کہ اب پرانی اقدار اور باتوں کو سننے والا کوئی نہیں رہا کیونکہ معاشرہ مکمل طور پر تبدیل ہو چکا ہے۔",
+        "englishTranslation": "Who will listen to them, Iqbal? This society has changed entirely; in this new era, you are telling us old stories!",
+        "difficultWords": [
+          {
+            "term": "انجمن",
+            "meaningUrdu": "محفل یا معاشرہ"
+          }
+        ]
+      }
+    ],
+    "reflectionQuestion": "How does the poet contrast the 'pilgrims of the Western sanctuary' with the traditional values he advocates?",
+    "takeaway": "The poem highlights a perceived crisis of leadership and identity among Muslims, suggesting that those who adopt foreign ideologies often lose touch with their core spiritual foundations.",
+    "themes": [
+      "Identity",
+      "Leadership",
+      "Cultural Change",
+      "Spiritual Alienation"
+    ],
+    "historicalContext": {
+      "period": "1908ء سے",
+      "place": "Unknown",
+      "summaryUrdu": "یہ قطعہ بانگِ درا کے تیسرے حصے میں شامل ہے جو ۱۹۰۸ء کے بعد کی تخلیقات پر مشتمل ہے۔",
+      "summaryEnglish": "This poem is included in the third part of Bang-e-Dara, which contains works written from 1908 onwards.",
+      "confidence": "likely",
+      "sourceNote": "Context derived from the collection title 'بانگِ درا · حصہ سوم (۱۹۰۸ء سے)'."
+    },
+    "editorialWarnings": [
+      "The interpretation of 'Western sanctuary' as Western civilization is a common literary reading but remains an interpretation.",
+      "The identity of the 'distraught person' in the first verse is metaphorical and should not be treated as a historical report of a specific event."
+    ]
+  }
+}

@@ -1,0 +1,290 @@
+{
+  "schemaVersion": 1,
+  "id": "bang-e-dra-part3-32",
+  "status": "draft",
+  "generatedAt": "2026-12-30T05:39:39.023Z",
+  "generator": {
+    "provider": "google-gemini-ai-studio",
+    "model": "gemini-3.1-flash-lite"
+  },
+  "usage": {
+    "source": "generateContent.usageMetadata",
+    "inputTokens": 1018,
+    "cachedInputTokens": 0,
+    "outputTokens": 1957,
+    "thinkingTokens": 0,
+    "totalTokens": 2975
+  },
+  "cost": {
+    "currency": "USD",
+    "tier": "paid-standard",
+    "inputUsd": 0.0002545,
+    "uncachedInputUsd": 0.0002545,
+    "cachedInputUsd": 0,
+    "outputUsd": 0.0029354999999999997,
+    "totalUsd": 0.0031899999999999997,
+    "rates": {
+      "inputPerMillionTokens": 0.25,
+      "cachedInputPerMillionTokens": 0.025,
+      "outputPerMillionTokens": 1.5,
+      "outputIncludesThinking": true
+    },
+    "pricingCheckedOn": "2026-06-25",
+    "pricingSourceUrl": "https://ai.google.dev/gemini-api/docs/pricing"
+  },
+  "source": {
+    "id": "bang-e-dra-part3-32",
+    "title": "شاعر",
+    "sourceUrl": "https://www.allamaiqbal.com/poetry.php?bookbup=22&conType=ur&lang=4&lang_code=ur&orderno=125",
+    "legacySourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bang/text/part03/32.htm",
+    "sequence": 125,
+    "section": {
+      "key": "part3",
+      "kind": "poem",
+      "collection": "بانگِ درا · حصہ سوم (۱۹۰۸ء سے)"
+    },
+    "collection": "بانگِ درا · حصہ سوم (۱۹۰۸ء سے)",
+    "sourceChecked": true,
+    "importStatus": "reviewed_against_iqbal_academy_html",
+    "reviewNotes": [
+      "Promoted from full-book Academy import for batch generation.",
+      "Generated explanation, translation, context, and word meanings still require editorial review before public use.",
+      "Moved a stanza break that split a couplet on the Academy page."
+    ],
+    "lineCount": 16,
+    "comparedLineCount": 16,
+    "verses": [
+      {
+        "lines": [
+          "جُوئے سرود آفریں آتی ہے کوہسار سے",
+          "پی کے شرابِ لالہ گُوں مے کدۂ بہار سے"
+        ],
+        "stanza": 1
+      },
+      {
+        "lines": [
+          "مستِ مئے خرام کا سُن تو ذرا پیام تُو",
+          "زندہ وہی ہے کام کچھ جس کو نہیں قرار سے"
+        ],
+        "stanza": 1
+      },
+      {
+        "lines": [
+          "پھرتی ہے وادیوں میں کیا دُخترِ خوش خرامِ ابر",
+          "کرتی ہے عشق بازیاں سبزۂ مَرغزار سے"
+        ],
+        "stanza": 1
+      },
+      {
+        "lines": [
+          "جامِ شراب کوہ کے خُم کدے سے اُڑاتی ہے",
+          "پست و بلند کرکے طے کھیتوں کو جا پلاتی ہے"
+        ],
+        "stanza": 1
+      },
+      {
+        "lines": [
+          "شاعرِ دل نواز بھی بات اگر کہے کھری",
+          "ہوتی ہے اُس کے فیض سے مزرعِ زندگی ہری"
+        ],
+        "stanza": 2
+      },
+      {
+        "lines": [
+          "شانِ خلیل ہوتی ہے اُس کے کلام سے عیاں",
+          "کرتی ہے اُس کی قوم جب اپنا شِعار آزری"
+        ],
+        "stanza": 2
+      },
+      {
+        "lines": [
+          "اہلِ زمیں کو نُسخۂ زندگیِ دوام ہے",
+          "خونِ جگر سے تربیت پاتی ہے جو سخنوری"
+        ],
+        "stanza": 2
+      },
+      {
+        "lines": [
+          "گُلشنِ دہر میں اگر جُوئے مئے سخن نہ ہو",
+          "پھُول نہ ہو، کلی نہ ہو، سبزہ نہ ہو، چمن نہ ہو"
+        ],
+        "stanza": 2
+      }
+    ],
+    "verification": {
+      "source": "Iqbal Academy Pakistan Unicode HTML",
+      "checkedOn": "2026-12-30",
+      "note": "Promoted from the full-book Academy import for batch generation."
+    }
+  },
+  "annotations": {
+    "verseAnnotations": [
+      {
+        "verseIndex": 0,
+        "explanationUrdu": "اس شعر میں شاعر بہار کے موسم کی آمد اور اس کے اثرات کا ذکر کر رہا ہے۔ پہاڑوں سے بہتی ہوئی ندی کو ایک نغمہ پیدا کرنے والی قوت کے طور پر پیش کیا گیا ہے جو بہار کے مے کدے سے فیض یاب ہو رہی ہے۔",
+        "englishTranslation": "A stream that creates melodies comes from the mountains, having drunk the red wine from the tavern of spring.",
+        "difficultWords": [
+          {
+            "term": "جُوئے",
+            "meaningUrdu": "ندی"
+          },
+          {
+            "term": "سرود آفریں",
+            "meaningUrdu": "نغمہ پیدا کرنے والی"
+          },
+          {
+            "term": "کوہسار",
+            "meaningUrdu": "پہاڑی سلسلہ"
+          },
+          {
+            "term": "لالہ گُوں",
+            "meaningUrdu": "سرخ رنگ"
+          },
+          {
+            "term": "مے کدۂ",
+            "meaningUrdu": "شراب خانہ"
+          }
+        ]
+      },
+      {
+        "verseIndex": 1,
+        "explanationUrdu": "یہاں شاعر حرکت اور عمل کی اہمیت پر زور دے رہا ہے۔ جو شخص سکون اور آرام کی تلاش میں رہتا ہے وہ زندگی کے حقیقی مفہوم سے دور ہے، کیونکہ زندگی مسلسل جدوجہد کا نام ہے۔",
+        "englishTranslation": "Listen to the message of the one intoxicated by the wine of movement; only he is alive who finds no rest from his work.",
+        "difficultWords": [
+          {
+            "term": "مستِ مئے خرام",
+            "meaningUrdu": "چلنے کی مستی میں ڈوبا ہوا"
+          },
+          {
+            "term": "قرار",
+            "meaningUrdu": "سکون"
+          }
+        ]
+      },
+      {
+        "verseIndex": 2,
+        "explanationUrdu": "شاعر بادلوں کی حرکت کو ایک خوبصورت لڑکی کی چال سے تشبیہ دے رہا ہے جو وادیوں میں گھومتی ہے اور سبزہ زاروں کے ساتھ ایک طرح کا تعلق قائم کرتی ہے۔",
+        "englishTranslation": "What is that gracefully walking daughter of the clouds wandering in the valleys? She is playing at love with the greenery of the meadows.",
+        "difficultWords": [
+          {
+            "term": "دُخترِ خوش خرامِ ابر",
+            "meaningUrdu": "بادل کی خوبصورت چال والی بیٹی"
+          },
+          {
+            "term": "سبزۂ مَرغزار",
+            "meaningUrdu": "چراگاہ کی ہریالی"
+          }
+        ]
+      },
+      {
+        "verseIndex": 3,
+        "explanationUrdu": "یہاں قدرت کے عمل کو ایک ساقی کی طرح دکھایا گیا ہے جو پہاڑوں سے پانی لے کر کھیتوں کو سیراب کرتا ہے، جس سے زمین کی زندگی بحال ہوتی ہے۔",
+        "englishTranslation": "It takes the cup of wine from the mountain's tavern, and traversing high and low, goes to water the fields.",
+        "difficultWords": [
+          {
+            "term": "خُم کدے",
+            "meaningUrdu": "شراب کا گودام"
+          },
+          {
+            "term": "پست و بلند",
+            "meaningUrdu": "نشیب و فراز"
+          }
+        ]
+      },
+      {
+        "verseIndex": 4,
+        "explanationUrdu": "شاعر کا کہنا ہے کہ جب ایک سچا اور دل کو چھو لینے والا شاعر سچی بات کہتا ہے، تو اس کے کلام کا اثر انسانی زندگی کی کھیتی کو ہرا بھرا کر دیتا ہے۔",
+        "englishTranslation": "If a heart-pleasing poet also speaks a truthful word, then by his grace, the field of life becomes green.",
+        "difficultWords": [
+          {
+            "term": "دل نواز",
+            "meaningUrdu": "دل کو اچھا لگنے والا"
+          },
+          {
+            "term": "کھری",
+            "meaningUrdu": "سچی"
+          },
+          {
+            "term": "مزرعِ",
+            "meaningUrdu": "کھیت"
+          }
+        ]
+      },
+      {
+        "verseIndex": 5,
+        "explanationUrdu": "یہاں شاعر کے کلام کی تاثیر کو حضرت ابراہیم علیہ السلام کی شان سے جوڑا گیا ہے۔ جب قوم بت پرستی (آزری) چھوڑ کر توحید کی طرف آتی ہے تو شاعر کا کلام اس تبدیلی کا ذریعہ بنتا ہے۔",
+        "englishTranslation": "The majesty of Khalil (Abraham) becomes evident from his speech, when his nation abandons its habit of idol-worship.",
+        "difficultWords": [
+          {
+            "term": "شانِ خلیل",
+            "meaningUrdu": "حضرت ابراہیم علیہ السلام کا مقام"
+          },
+          {
+            "term": "شِعار",
+            "meaningUrdu": "طریقہ یا عادت"
+          },
+          {
+            "term": "آزری",
+            "meaningUrdu": "بت تراشی یا بت پرستی"
+          }
+        ]
+      },
+      {
+        "verseIndex": 6,
+        "explanationUrdu": "شاعر کہتا ہے کہ سچی شاعری وہ ہے جو خونِ جگر سے لکھی جائے، یعنی جس میں شاعر کے جذبات اور محنت شامل ہو۔ یہی شاعری انسانیت کے لیے دائمی زندگی کا نسخہ ہے۔",
+        "englishTranslation": "For the people of the earth, it is a prescription for eternal life; that poetry which is nurtured by the blood of the heart.",
+        "difficultWords": [
+          {
+            "term": "نُسخۂ زندگیِ دوام",
+            "meaningUrdu": "ہمیشہ کی زندگی کا نسخہ"
+          },
+          {
+            "term": "خونِ جگر",
+            "meaningUrdu": "انتہائی محنت اور جذباتی تکلیف"
+          },
+          {
+            "term": "سخنوری",
+            "meaningUrdu": "شاعری"
+          }
+        ]
+      },
+      {
+        "verseIndex": 7,
+        "explanationUrdu": "اس شعر میں شاعری کو دنیا کے باغ کے لیے پانی کی نہر سے تشبیہ دی گئی ہے۔ اگر شاعری نہ ہو تو زندگی کا باغ بے رونق اور بے جان ہو جائے گا۔",
+        "englishTranslation": "If there were no stream of poetic wine in the garden of the world, there would be no flower, no bud, no greenery, no garden.",
+        "difficultWords": [
+          {
+            "term": "گُلشنِ دہر",
+            "meaningUrdu": "دنیا کا باغ"
+          },
+          {
+            "term": "جُوئے مئے سخن",
+            "meaningUrdu": "شاعری کی شراب کی نہر"
+          }
+        ]
+      }
+    ],
+    "reflectionQuestion": "How does the poet connect the concept of 'movement' in nature to the 'truthful speech' of a poet?",
+    "takeaway": "The poem suggests that both nature and meaningful poetry serve as vital, life-giving forces that require dedication and sincerity to sustain the 'garden of the world'.",
+    "themes": [
+      "Nature",
+      "The role of the poet",
+      "Action vs. Rest",
+      "Spiritual awakening",
+      "Truth"
+    ],
+    "historicalContext": {
+      "period": "1908 onwards",
+      "place": "Unknown",
+      "summaryUrdu": "یہ نظم بانگِ درا کے تیسرے حصے میں شامل ہے جو ۱۹۰۸ء کے بعد کی تخلیقات پر مشتمل ہے۔",
+      "summaryEnglish": "This poem is included in the third part of Bang-e-Dara, which consists of works written from 1908 onwards.",
+      "confidence": "likely",
+      "sourceNote": "The collection context is provided by the metadata, but specific poem-level historical details are not available."
+    },
+    "editorialWarnings": [
+      "The interpretation of 'Khalil' and 'Azari' as references to Abrahamic tradition is a standard literary reading but remains an interpretation.",
+      "The connection between 'movement' and 'life' is a philosophical theme common in Iqbal's work, but the specific application here is open to reader interpretation.",
+      "The poem-specific writing date and location are not provided in the source metadata."
+    ]
+  }
+}

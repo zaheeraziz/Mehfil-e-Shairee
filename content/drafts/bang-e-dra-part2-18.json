@@ -1,0 +1,201 @@
+{
+  "schemaVersion": 1,
+  "id": "bang-e-dra-part2-18",
+  "status": "draft",
+  "generatedAt": "2026-12-30T05:17:07.989Z",
+  "generator": {
+    "provider": "google-gemini-ai-studio",
+    "model": "gemini-3.1-flash-lite"
+  },
+  "usage": {
+    "source": "generateContent.usageMetadata",
+    "inputTokens": 863,
+    "cachedInputTokens": 0,
+    "outputTokens": 1154,
+    "thinkingTokens": 0,
+    "totalTokens": 2017
+  },
+  "cost": {
+    "currency": "USD",
+    "tier": "paid-standard",
+    "inputUsd": 0.00021575,
+    "uncachedInputUsd": 0.00021575,
+    "cachedInputUsd": 0,
+    "outputUsd": 0.0017310000000000001,
+    "totalUsd": 0.0019467500000000001,
+    "rates": {
+      "inputPerMillionTokens": 0.25,
+      "cachedInputPerMillionTokens": 0.025,
+      "outputPerMillionTokens": 1.5,
+      "outputIncludesThinking": true
+    },
+    "pricingCheckedOn": "2026-06-25",
+    "pricingSourceUrl": "https://ai.google.dev/gemini-api/docs/pricing"
+  },
+  "source": {
+    "id": "bang-e-dra-part2-18",
+    "title": "جلوۂ حُسن",
+    "sourceUrl": "https://www.allamaiqbal.com/poetry.php?bookbup=22&conType=ur&lang=4&lang_code=ur&orderno=80",
+    "legacySourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bang/text/part02/18.htm",
+    "sequence": 80,
+    "section": {
+      "key": "part2",
+      "kind": "poem",
+      "collection": "بانگِ درا · حصہ دوم (۱۹۰۵ء سے ۱۹۰۸ء تک)"
+    },
+    "collection": "بانگِ درا · حصہ دوم (۱۹۰۵ء سے ۱۹۰۸ء تک)",
+    "sourceChecked": true,
+    "importStatus": "reviewed_against_iqbal_academy_html",
+    "reviewNotes": [
+      "Promoted from full-book Academy import for batch generation.",
+      "Generated explanation, translation, context, and word meanings still require editorial review before public use."
+    ],
+    "lineCount": 10,
+    "comparedLineCount": 10,
+    "verses": [
+      {
+        "lines": [
+          "جلوۂ حُسن کہ ہے جس سے تمنّا بے تاب",
+          "پالتا ہے جسے آغوشِ تخیّل میں شباب"
+        ]
+      },
+      {
+        "lines": [
+          "ابَدی بنتا ہے یہ عالمِ فانی جس سے",
+          "ایک افسانۂ رنگیں ہے جوانی جس سے"
+        ]
+      },
+      {
+        "lines": [
+          "جو سِکھاتا ہے ہمیں سر بہ گریباں ہونا",
+          "منظرِ عالمِ حاضر سے گُریزاں ہونا"
+        ]
+      },
+      {
+        "lines": [
+          "دُور ہو جاتی ہے ادراک کی خامی جس سے",
+          "عقل کرتی ہے تاثّر کی غلامی جس سے"
+        ]
+      },
+      {
+        "lines": [
+          "آہ! موجود بھی وہ حُسن کہیں ہے کہ نہیں",
+          "خاتَمِ دہر میں یا رب وہ نگیں ہے کہ نہیں"
+        ]
+      }
+    ],
+    "verification": {
+      "source": "Iqbal Academy Pakistan Unicode HTML",
+      "checkedOn": "2026-12-30",
+      "note": "Promoted from the full-book Academy import for batch generation."
+    }
+  },
+  "annotations": {
+    "verseAnnotations": [
+      {
+        "verseIndex": 0,
+        "explanationUrdu": "اس شعر میں شاعر حسن کے اس جلوے کا ذکر کر رہا ہے جو انسان کی خواہشات کو بے چین کر دیتا ہے اور جوانی کے تخیلات میں پرورش پاتا ہے۔",
+        "englishTranslation": "The manifestation of beauty that makes desire restless, which youth nurtures in the lap of imagination.",
+        "difficultWords": [
+          {
+            "term": "جلوۂ حُسن",
+            "meaningUrdu": "خوبصورتی کا نظارہ"
+          },
+          {
+            "term": "تمنّا",
+            "meaningUrdu": "خواہش"
+          },
+          {
+            "term": "آغوشِ تخیّل",
+            "meaningUrdu": "خیال کی گود"
+          }
+        ]
+      },
+      {
+        "verseIndex": 1,
+        "explanationUrdu": "یہاں حسن کی تاثیر بیان کی گئی ہے کہ یہ فانی دنیا کو ابدی بنا دیتا ہے اور جوانی کو ایک رنگین افسانے کی مانند بنا دیتا ہے۔",
+        "englishTranslation": "Through which this transient world becomes eternal, and through which youth is a colorful tale.",
+        "difficultWords": [
+          {
+            "term": "ابَدی",
+            "meaningUrdu": "ہمیشہ رہنے والا"
+          },
+          {
+            "term": "عالمِ فانی",
+            "meaningUrdu": "ختم ہونے والی دنیا"
+          },
+          {
+            "term": "افسانۂ رنگیں",
+            "meaningUrdu": "رنگین کہانی"
+          }
+        ]
+      },
+      {
+        "verseIndex": 2,
+        "explanationUrdu": "شاعر کہتا ہے کہ یہ حسن ہمیں اپنے اندر جھانکنا سکھاتا ہے اور موجودہ دنیا کے ہنگاموں سے دور لے جاتا ہے۔",
+        "englishTranslation": "Which teaches us to be head-bowed (introspective), and to turn away from the scene of the present world.",
+        "difficultWords": [
+          {
+            "term": "سر بہ گریباں",
+            "meaningUrdu": "اپنے گریبان میں سر ڈالنا"
+          },
+          {
+            "term": "گُریزاں",
+            "meaningUrdu": "دور بھاگنے والا"
+          }
+        ]
+      },
+      {
+        "verseIndex": 3,
+        "explanationUrdu": "اس شعر میں حسن کے اثر کو عقل پر فوقیت دی گئی ہے، جہاں عقل بھی جذبات کی پیروی کرنے لگتی ہے۔",
+        "englishTranslation": "Through which the imperfection of perception is removed, and through which intellect submits to the influence of emotion.",
+        "difficultWords": [
+          {
+            "term": "ادراک",
+            "meaningUrdu": "سمجھ بوجھ"
+          },
+          {
+            "term": "تاثّر",
+            "meaningUrdu": "اثر پذیری"
+          }
+        ]
+      },
+      {
+        "verseIndex": 4,
+        "explanationUrdu": "شاعر آخر میں ایک سوال اٹھاتا ہے کہ کیا وہ مثالی حسن حقیقت میں کہیں موجود ہے یا یہ صرف ایک تصور ہے۔",
+        "englishTranslation": "Alas! Does that beauty exist anywhere in the present, or is that jewel in the ring of the world, O Lord, or not?",
+        "difficultWords": [
+          {
+            "term": "خاتَمِ دہر",
+            "meaningUrdu": "زمانے کی انگوٹھی"
+          },
+          {
+            "term": "نگیں",
+            "meaningUrdu": "انگوٹھی کا نگینہ"
+          }
+        ]
+      }
+    ],
+    "reflectionQuestion": "How does the poet contrast the 'transient world' with the 'eternal' nature of beauty in the second verse?",
+    "takeaway": "The poem explores the tension between the ideal, imaginative nature of beauty and the reality of the physical world.",
+    "themes": [
+      "Beauty",
+      "Imagination",
+      "Introspection",
+      "Transience",
+      "Intellect vs Emotion"
+    ],
+    "historicalContext": {
+      "period": "1905ء سے 1908ء تک",
+      "place": "Unknown",
+      "summaryUrdu": "یہ نظم بانگِ درا کے دوسرے حصے میں شامل ہے جو ۱۹۰۵ء سے ۱۹۰۸ء کے دوران مرتب کی گئی تھی۔",
+      "summaryEnglish": "This poem is included in the second part of Bang-e-Dara, which was compiled between 1905 and 1908.",
+      "confidence": "likely",
+      "sourceNote": "Context derived from the collection title provided in the metadata."
+    },
+    "editorialWarnings": [
+      "The interpretation of 'beauty' as a philosophical concept is subjective and requires further scholarly verification.",
+      "The historical context is based on the collection publication period, not specific poem composition dates."
+    ]
+  }
+}

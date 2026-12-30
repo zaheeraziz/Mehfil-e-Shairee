@@ -1,0 +1,272 @@
+{
+  "schemaVersion": 1,
+  "id": "bang-e-dra-part1-39",
+  "status": "draft",
+  "generatedAt": "2026-12-30T05:04:43.890Z",
+  "generator": {
+    "provider": "google-gemini-ai-studio",
+    "model": "gemini-3.1-flash-lite"
+  },
+  "usage": {
+    "source": "generateContent.usageMetadata",
+    "inputTokens": 962,
+    "cachedInputTokens": 0,
+    "outputTokens": 1575,
+    "thinkingTokens": 0,
+    "totalTokens": 2537
+  },
+  "cost": {
+    "currency": "USD",
+    "tier": "paid-standard",
+    "inputUsd": 0.0002405,
+    "uncachedInputUsd": 0.0002405,
+    "cachedInputUsd": 0,
+    "outputUsd": 0.0023625,
+    "totalUsd": 0.002603,
+    "rates": {
+      "inputPerMillionTokens": 0.25,
+      "cachedInputPerMillionTokens": 0.025,
+      "outputPerMillionTokens": 1.5,
+      "outputIncludesThinking": true
+    },
+    "pricingCheckedOn": "2026-06-25",
+    "pricingSourceUrl": "https://ai.google.dev/gemini-api/docs/pricing"
+  },
+  "source": {
+    "id": "bang-e-dra-part1-39",
+    "title": "ترانۂ ہندی",
+    "sourceUrl": "https://www.allamaiqbal.com/poetry.php?bookbup=22&conType=ur&lang=4&lang_code=ur&orderno=39",
+    "legacySourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bang/text/part01/39.htm",
+    "sequence": 39,
+    "section": {
+      "key": "part1",
+      "kind": "poem",
+      "collection": "بانگِ درا · حصہ اول (۱۹۰۵ء تک)"
+    },
+    "collection": "بانگِ درا · حصہ اول (۱۹۰۵ء تک)",
+    "sourceChecked": true,
+    "importStatus": "reviewed_against_iqbal_academy_html",
+    "reviewNotes": [
+      "Promoted from full-book Academy import for batch generation.",
+      "Generated explanation, translation, context, and word meanings still require editorial review before public use."
+    ],
+    "lineCount": 18,
+    "comparedLineCount": 18,
+    "verses": [
+      {
+        "lines": [
+          "سارے جہاں سے اچھّا ہندوستاں ہمارا",
+          "ہم بُلبلیں ہیں اس کی، یہ گُلِستاں ہمارا"
+        ]
+      },
+      {
+        "lines": [
+          "غربت میں ہوں اگر ہم، رہتا ہے دل وطن میں",
+          "سمجھو وہیں ہمیں بھی، دل ہو جہاں ہمارا"
+        ]
+      },
+      {
+        "lines": [
+          "پربت وہ سب سے اونچا، ہمسایہ آسماں کا",
+          "وہ سنتری ہمارا، وہ پاسباں ہمارا"
+        ]
+      },
+      {
+        "lines": [
+          "گودی میں کھیلتی ہیں اس کی ہزاروں ندیاں",
+          "گلشن ہے جن کے دم سے رشکِ جناں ہمارا"
+        ]
+      },
+      {
+        "lines": [
+          "اے آبِ رود گنگا! وہ دن ہیں یاد تجھ کو؟",
+          "اُترا ترے کنارے جب کارواں ہمارا"
+        ]
+      },
+      {
+        "lines": [
+          "مذہب نہیں سِکھاتا آپس میں بَیر رکھنا",
+          "ہندی ہیں ہم، وطن ہے ہندوستاں ہمارا"
+        ]
+      },
+      {
+        "lines": [
+          "یونان و مصر و روما سب مٹ گئے جہاں سے",
+          "اب تک مگر ہے باقی نام و نشاں ہمارا"
+        ]
+      },
+      {
+        "lines": [
+          "کچھ بات ہے کہ ہستی مٹتی نہیں ہماری",
+          "صدیوں رہا ہے دشمن دورِ زماں ہمارا"
+        ]
+      },
+      {
+        "lines": [
+          "اقبالؔ! کوئی محرم اپنا نہیں جہاں میں",
+          "معلوم کیا کسی کو دردِ نہاں ہمارا"
+        ]
+      }
+    ],
+    "verification": {
+      "source": "Iqbal Academy Pakistan Unicode HTML",
+      "checkedOn": "2026-12-30",
+      "note": "Promoted from the full-book Academy import for batch generation."
+    }
+  },
+  "annotations": {
+    "verseAnnotations": [
+      {
+        "verseIndex": 0,
+        "explanationUrdu": "شاعر اپنے وطن ہندوستان کی تعریف کر رہے ہیں اور اسے دنیا کا بہترین خطہ قرار دیتے ہوئے خود کو اس گلستان کا بلبل کہہ رہے ہیں۔",
+        "englishTranslation": "Better than the entire world is our Hindustan, we are its nightingales, and it is our garden.",
+        "difficultWords": [
+          {
+            "term": "اچھّا",
+            "meaningUrdu": "بہترین"
+          },
+          {
+            "term": "گُلِستاں",
+            "meaningUrdu": "باغ"
+          }
+        ]
+      },
+      {
+        "verseIndex": 1,
+        "explanationUrdu": "اس شعر میں وطن سے دوری کے باوجود دل کے وطن میں ہونے کا ذکر ہے، یعنی جسم کہیں بھی ہو، روح وطن سے جڑی رہتی ہے۔",
+        "englishTranslation": "Even if we are in a foreign land, our heart remains in the homeland; consider us to be there, wherever our heart is.",
+        "difficultWords": [
+          {
+            "term": "غربت",
+            "meaningUrdu": "وطن سے دوری"
+          }
+        ]
+      },
+      {
+        "verseIndex": 2,
+        "explanationUrdu": "یہاں ہمالیہ پہاڑ کو ہندوستان کا محافظ اور آسمان کا ہمسایہ قرار دیا گیا ہے۔",
+        "englishTranslation": "That mountain which is the highest of all, the neighbor of the sky; it is our sentry, it is our guardian.",
+        "difficultWords": [
+          {
+            "term": "پربت",
+            "meaningUrdu": "پہاڑ"
+          },
+          {
+            "term": "سنتری",
+            "meaningUrdu": "پہرہ دار"
+          },
+          {
+            "term": "پاسباں",
+            "meaningUrdu": "محافظ"
+          }
+        ]
+      },
+      {
+        "verseIndex": 3,
+        "explanationUrdu": "شاعر ہندوستان کی زرخیزی اور اس کی ندیوں کا ذکر کر رہے ہیں جو اسے جنت کا نمونہ بناتی ہیں۔",
+        "englishTranslation": "Thousands of rivers play in its lap, because of which our garden is the envy of paradise.",
+        "difficultWords": [
+          {
+            "term": "گودی",
+            "meaningUrdu": "آغوش"
+          },
+          {
+            "term": "رشکِ جناں",
+            "meaningUrdu": "جنت سے موازنہ"
+          }
+        ]
+      },
+      {
+        "verseIndex": 4,
+        "explanationUrdu": "شاعر دریائے گنگا کو مخاطب کر کے اس تاریخی وقت کی یاد دلا رہے ہیں جب قافلہ یہاں پہنچا تھا۔",
+        "englishTranslation": "O water of the river Ganga! Do you remember those days? When our caravan descended upon your banks.",
+        "difficultWords": [
+          {
+            "term": "آبِ رود گنگا",
+            "meaningUrdu": "گنگا دریا کا پانی"
+          },
+          {
+            "term": "کارواں",
+            "meaningUrdu": "قافلہ"
+          }
+        ]
+      },
+      {
+        "verseIndex": 5,
+        "explanationUrdu": "یہاں اتحاد اور بھائی چارے کا پیغام دیا گیا ہے کہ مذہب دشمنی نہیں سکھاتا۔",
+        "englishTranslation": "Religion does not teach us to harbor enmity among ourselves; we are Indians, and Hindustan is our homeland.",
+        "difficultWords": [
+          {
+            "term": "بَیر",
+            "meaningUrdu": "دشمنی"
+          }
+        ]
+      },
+      {
+        "verseIndex": 6,
+        "explanationUrdu": "شاعر قدیم تہذیبوں کے مٹ جانے اور ہندوستان کی بقا کا موازنہ کر رہے ہیں۔",
+        "englishTranslation": "Greece, Egypt, and Rome have all vanished from the world; yet our name and identity remain to this day.",
+        "difficultWords": [
+          {
+            "term": "مٹ",
+            "meaningUrdu": "ختم ہو جانا"
+          },
+          {
+            "term": "نام و نشاں",
+            "meaningUrdu": "پہچان"
+          }
+        ]
+      },
+      {
+        "verseIndex": 7,
+        "explanationUrdu": "شاعر اس بات پر غور کر رہے ہیں کہ اتنی مخالفتوں کے باوجود ہندوستان کی تہذیبی ہستی کیوں قائم ہے۔",
+        "englishTranslation": "There is some reason that our existence does not vanish; for centuries, the cycle of time has been our enemy.",
+        "difficultWords": [
+          {
+            "term": "ہستی",
+            "meaningUrdu": "وجود"
+          },
+          {
+            "term": "دورِ زماں",
+            "meaningUrdu": "زمانہ"
+          }
+        ]
+      },
+      {
+        "verseIndex": 8,
+        "explanationUrdu": "آخر میں شاعر اپنی تنہائی اور اپنے اندر چھپے درد کا اظہار کر رہے ہیں۔",
+        "englishTranslation": "Iqbal! There is no confidant of ours in the world; who knows what our hidden pain is.",
+        "difficultWords": [
+          {
+            "term": "محرم",
+            "meaningUrdu": "رازدار"
+          },
+          {
+            "term": "دردِ نہاں",
+            "meaningUrdu": "چھپا ہوا درد"
+          }
+        ]
+      }
+    ],
+    "reflectionQuestion": "How does Iqbal use the imagery of nature to define the concept of national identity in this poem?",
+    "takeaway": "The poem emphasizes cultural resilience, the importance of unity across religious lines, and a deep emotional connection to the homeland.",
+    "themes": [
+      "Patriotism",
+      "Unity",
+      "Cultural Identity",
+      "Resilience"
+    ],
+    "historicalContext": {
+      "period": "1905ء تک",
+      "place": "Unknown",
+      "summaryUrdu": "یہ نظم بانگِ درا کے پہلے حصے میں شامل ہے جو ۱۹۰۵ء تک کی تخلیقات پر مشتمل ہے۔",
+      "summaryEnglish": "This poem is included in the first part of Bang-e-Dara, which contains works written up to 1905.",
+      "confidence": "likely",
+      "sourceNote": "Context derived from the collection title provided in the metadata."
+    },
+    "editorialWarnings": [
+      "The interpretation of 'hidden pain' in the final verse is subjective and may vary based on different literary perspectives.",
+      "The historical context is based on the collection publication date; specific composition date and location are not explicitly provided in the metadata."
+    ]
+  }
+}

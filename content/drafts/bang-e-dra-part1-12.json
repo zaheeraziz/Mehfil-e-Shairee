@@ -1,0 +1,332 @@
+{
+  "schemaVersion": 1,
+  "id": "bang-e-dra-part1-12",
+  "status": "draft",
+  "generatedAt": "2026-12-30T06:08:59.638Z",
+  "generator": {
+    "provider": "google-gemini-ai-studio",
+    "model": "gemini-3.1-flash-lite"
+  },
+  "usage": {
+    "source": "generateContent.usageMetadata",
+    "inputTokens": 1121,
+    "cachedInputTokens": 0,
+    "outputTokens": 1879,
+    "thinkingTokens": 0,
+    "totalTokens": 3000
+  },
+  "cost": {
+    "currency": "USD",
+    "tier": "paid-standard",
+    "inputUsd": 0.00028025,
+    "uncachedInputUsd": 0.00028025,
+    "cachedInputUsd": 0,
+    "outputUsd": 0.0028185,
+    "totalUsd": 0.00309875,
+    "rates": {
+      "inputPerMillionTokens": 0.25,
+      "cachedInputPerMillionTokens": 0.025,
+      "outputPerMillionTokens": 1.5,
+      "outputIncludesThinking": true
+    },
+    "pricingCheckedOn": "2026-06-25",
+    "pricingSourceUrl": "https://ai.google.dev/gemini-api/docs/pricing"
+  },
+  "source": {
+    "id": "bang-e-dra-part1-12",
+    "title": "پرندے کی فریاد",
+    "subtitle": "بچوں کے لیے",
+    "sourceUrl": "https://www.allamaiqbal.com/poetry.php?bookbup=22&conType=ur&lang=4&lang_code=ur&orderno=12",
+    "legacySourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bang/text/part01/12.htm",
+    "sequence": 12,
+    "section": {
+      "key": "part1",
+      "kind": "poem",
+      "collection": "بانگِ درا · حصہ اول (۱۹۰۵ء تک)"
+    },
+    "collection": "بانگِ درا · حصہ اول (۱۹۰۵ء تک)",
+    "sourceChecked": true,
+    "importStatus": "reviewed_against_iqbal_academy_html",
+    "reviewNotes": [
+      "Promoted from full-book Academy import for batch generation.",
+      "Generated explanation, translation, context, and word meanings still require editorial review before public use.",
+      "Importer repair: Replaced the Academy HTML encoding artifact قفسں with قفس."
+    ],
+    "lineCount": 22,
+    "comparedLineCount": 22,
+    "verses": [
+      {
+        "lines": [
+          "آتا ہے یاد مجھ کو گزرا ہوا زمانا",
+          "وہ باغ کی بہاریں، وہ سب کا چہچہانا"
+        ],
+        "stanza": 1
+      },
+      {
+        "lines": [
+          "آزادیاں کہاں وہ اب اپنے گھونسلے کی",
+          "اپنی خوشی سے آنا، اپنی خوشی سے جانا"
+        ],
+        "stanza": 1
+      },
+      {
+        "lines": [
+          "لگتی ہے چوٹ دل پر، آتا ہے یاد جس دم",
+          "شبنم کے آنسوؤں پر کلیوں کا مُسکرانا"
+        ],
+        "stanza": 1
+      },
+      {
+        "lines": [
+          "وہ پیاری پیاری صورت، وہ کامنی سی مورت",
+          "آباد جس کے دم سے تھا میرا آشیانا"
+        ],
+        "stanza": 1
+      },
+      {
+        "lines": [
+          "آتی نہیں صدائیں اُس کی مرے قفس میں",
+          "ہوتی مری رہائی اے کاش میرے بس میں!"
+        ],
+        "stanza": 1
+      },
+      {
+        "lines": [
+          "کیا بد نصیب ہوں مَیں گھر کو ترس رہا ہوں",
+          "ساتھی تو ہیں وطن میں، مَیں قید میں پڑا ہوں"
+        ],
+        "stanza": 2
+      },
+      {
+        "lines": [
+          "آئی بہار، کلیاں پھُولوں کی ہنس رہی ہیں",
+          "مَیں اس اندھیرے گھر میں قسمت کو رو رہا ہوں"
+        ],
+        "stanza": 2
+      },
+      {
+        "lines": [
+          "اس قید کا الٰہی! دُکھڑا کسے سُناؤں",
+          "ڈر ہے یہیں قفس میں مَیں غم سے مر نہ جاؤں"
+        ],
+        "stanza": 2
+      },
+      {
+        "lines": [
+          "جب سے چمن چھُٹا ہے، یہ حال ہو گیا ہے",
+          "دل غم کو کھا رہا ہے، غم دل کو کھا رہا ہے"
+        ],
+        "stanza": 3
+      },
+      {
+        "lines": [
+          "گانا اسے سمجھ کر خوش ہوں نہ سُننے والے",
+          "دُکھّے ہوئے دلوں کی فریاد یہ صدا ہے"
+        ],
+        "stanza": 3
+      },
+      {
+        "lines": [
+          "آزاد مجھ کو کر دے، او قید کرنے والے!",
+          "مَیں بے زباں ہوں قیدی، تو چھوڑ کر دُعا لے"
+        ],
+        "stanza": 3
+      }
+    ],
+    "verification": {
+      "source": "Iqbal Academy Pakistan Unicode HTML",
+      "checkedOn": "2026-12-30",
+      "note": "Promoted from the full-book Academy import for batch generation."
+    }
+  },
+  "annotations": {
+    "verseAnnotations": [
+      {
+        "verseIndex": 0,
+        "explanationUrdu": "پرندہ اپنے ماضی کے خوبصورت دنوں کو یاد کر رہا ہے جب وہ باغ میں آزادی سے گھومتا اور چہچہاتا تھا۔",
+        "englishTranslation": "I remember the time that has passed, those springs of the garden, that chirping of everyone.",
+        "difficultWords": [
+          {
+            "term": "زمانا",
+            "meaningUrdu": "وقت"
+          },
+          {
+            "term": "بہاریں",
+            "meaningUrdu": "خوشگوار موسم"
+          }
+        ]
+      },
+      {
+        "verseIndex": 1,
+        "explanationUrdu": "پرندہ اپنے گھونسلے کی آزادی کو یاد کر رہا ہے جہاں وہ اپنی مرضی سے آتا جاتا تھا۔",
+        "englishTranslation": "Where is that freedom of my nest now, to come by my own will, to go by my own will.",
+        "difficultWords": [
+          {
+            "term": "آزادیاں",
+            "meaningUrdu": "خود مختاریاں"
+          },
+          {
+            "term": "گھونسلے",
+            "meaningUrdu": "پرندوں کا گھر"
+          }
+        ]
+      },
+      {
+        "verseIndex": 2,
+        "explanationUrdu": "پرندے کو وہ مناظر یاد آ رہے ہیں جہاں شبنم کے قطروں کو دیکھ کر کلیاں مسکراتی تھیں۔",
+        "englishTranslation": "A wound strikes my heart whenever I remember, the smiling of buds upon the tears of dew.",
+        "difficultWords": [
+          {
+            "term": "شبنم",
+            "meaningUrdu": "اوس"
+          },
+          {
+            "term": "کلیوں",
+            "meaningUrdu": "پھولوں کے ابتدائی حصے"
+          }
+        ]
+      },
+      {
+        "verseIndex": 3,
+        "explanationUrdu": "پرندہ اپنے ساتھیوں اور اپنے گھر کی رونق کو یاد کر رہا ہے۔",
+        "englishTranslation": "That lovely face, that beautiful image, by whose presence my nest was inhabited.",
+        "difficultWords": [
+          {
+            "term": "صورت",
+            "meaningUrdu": "چہرہ"
+          },
+          {
+            "term": "آشیانا",
+            "meaningUrdu": "گھر"
+          }
+        ]
+      },
+      {
+        "verseIndex": 4,
+        "explanationUrdu": "پرندہ قید میں ہے اور اپنے پیاروں کی آوازیں نہیں سن پا رہا، وہ رہائی کی خواہش کر رہا ہے۔",
+        "englishTranslation": "Her voices do not come to me in my cage, I wish my release was in my own control!",
+        "difficultWords": [
+          {
+            "term": "صدائیں",
+            "meaningUrdu": "آوازیں"
+          },
+          {
+            "term": "قفس",
+            "meaningUrdu": "پنجرہ"
+          }
+        ]
+      },
+      {
+        "verseIndex": 5,
+        "explanationUrdu": "پرندہ اپنی بدقسمتی پر افسوس کر رہا ہے کہ وہ قید میں ہے جبکہ اس کے ساتھی وطن میں آزاد ہیں۔",
+        "englishTranslation": "How unfortunate I am that I am longing for home, my companions are in the homeland, and I am lying in captivity.",
+        "difficultWords": [
+          {
+            "term": "بد نصیب",
+            "meaningUrdu": "بدقسمت"
+          },
+          {
+            "term": "وطن",
+            "meaningUrdu": "دیس"
+          }
+        ]
+      },
+      {
+        "verseIndex": 6,
+        "explanationUrdu": "بہار کا موسم ہے اور باہر سب خوش ہیں، لیکن پرندہ قید میں اپنی قسمت پر رو رہا ہے۔",
+        "englishTranslation": "Spring has come, the buds of flowers are laughing, I am weeping over my fate in this dark house.",
+        "difficultWords": [
+          {
+            "term": "بہار",
+            "meaningUrdu": "موسمِ گل"
+          },
+          {
+            "term": "قسمت",
+            "meaningUrdu": "نصیب"
+          }
+        ]
+      },
+      {
+        "verseIndex": 7,
+        "explanationUrdu": "پرندہ خدا سے مخاطب ہے اور اپنی بے بسی اور غم کا اظہار کر رہا ہے۔",
+        "englishTranslation": "O God! To whom should I tell the tale of this imprisonment, I fear I might die of grief right here in this cage.",
+        "difficultWords": [
+          {
+            "term": "دُکھڑا",
+            "meaningUrdu": "غم کی کہانی"
+          },
+          {
+            "term": "غم",
+            "meaningUrdu": "دکھ"
+          }
+        ]
+      },
+      {
+        "verseIndex": 8,
+        "explanationUrdu": "چمن سے دوری نے پرندے کو غمگین کر دیا ہے اور یہ غم اسے اندر سے کھا رہا ہے۔",
+        "englishTranslation": "Since the garden has been left behind, this has become my state, the heart is consuming the grief, and the grief is consuming the heart.",
+        "difficultWords": [
+          {
+            "term": "چمن",
+            "meaningUrdu": "باغ"
+          },
+          {
+            "term": "حال",
+            "meaningUrdu": "کیفیت"
+          }
+        ]
+      },
+      {
+        "verseIndex": 9,
+        "explanationUrdu": "پرندہ سننے والوں سے کہہ رہا ہے کہ یہ اس کا گانا نہیں بلکہ اس کے دکھ کی فریاد ہے۔",
+        "englishTranslation": "Do not be happy thinking it is a song, O listener, this is the cry of pained hearts.",
+        "difficultWords": [
+          {
+            "term": "گانا",
+            "meaningUrdu": "نغمہ"
+          },
+          {
+            "term": "فریاد",
+            "meaningUrdu": "پکار"
+          }
+        ]
+      },
+      {
+        "verseIndex": 10,
+        "explanationUrdu": "پرندہ قید کرنے والے سے التجا کر رہا ہے کہ اسے آزاد کر دے تاکہ وہ اسے دعا دے سکے۔",
+        "englishTranslation": "Set me free, O you who have imprisoned me! I am a speechless prisoner, let me go and receive a prayer.",
+        "difficultWords": [
+          {
+            "term": "آزاد",
+            "meaningUrdu": "رہا"
+          },
+          {
+            "term": "بے زباں",
+            "meaningUrdu": "خاموش"
+          }
+        ]
+      }
+    ],
+    "reflectionQuestion": "How does the poet use the perspective of a bird to comment on the human experience of freedom and loss?",
+    "takeaway": "The poem serves as a poignant metaphor for the loss of liberty, highlighting that true freedom is essential for the expression of one's natural state and happiness.",
+    "themes": [
+      "Freedom",
+      "Captivity",
+      "Nature",
+      "Grief",
+      "Longing"
+    ],
+    "historicalContext": {
+      "period": "1905ء تک",
+      "place": "Unknown",
+      "summaryUrdu": "یہ نظم بانگِ درا کے پہلے حصے میں شامل ہے جو ۱۹۰۵ء سے پہلے کی تخلیقات پر مشتمل ہے۔",
+      "summaryEnglish": "This poem is included in the first part of Bang-e-Dara, which consists of works written before 1905.",
+      "confidence": "likely",
+      "sourceNote": "Context derived from the collection title and publication metadata provided."
+    },
+    "editorialWarnings": [
+      "The interpretation of the bird as a symbol for the human soul or political subjugation is a common literary reading but is not explicitly stated in the text.",
+      "The specific circumstances of the bird's capture are not provided; the poem focuses on the emotional state of the captive."
+    ]
+  }
+}

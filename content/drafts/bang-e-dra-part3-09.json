@@ -1,0 +1,319 @@
+{
+  "schemaVersion": 1,
+  "id": "bang-e-dra-part3-09",
+  "status": "draft",
+  "generatedAt": "2026-12-30T05:30:07.643Z",
+  "generator": {
+    "provider": "google-gemini-ai-studio",
+    "model": "gemini-3.1-flash-lite"
+  },
+  "usage": {
+    "source": "generateContent.usageMetadata",
+    "inputTokens": 1032,
+    "cachedInputTokens": 0,
+    "outputTokens": 2027,
+    "thinkingTokens": 0,
+    "totalTokens": 3059
+  },
+  "cost": {
+    "currency": "USD",
+    "tier": "paid-standard",
+    "inputUsd": 0.000258,
+    "uncachedInputUsd": 0.000258,
+    "cachedInputUsd": 0,
+    "outputUsd": 0.0030405000000000002,
+    "totalUsd": 0.0032985,
+    "rates": {
+      "inputPerMillionTokens": 0.25,
+      "cachedInputPerMillionTokens": 0.025,
+      "outputPerMillionTokens": 1.5,
+      "outputIncludesThinking": true
+    },
+    "pricingCheckedOn": "2026-06-25",
+    "pricingSourceUrl": "https://ai.google.dev/gemini-api/docs/pricing"
+  },
+  "source": {
+    "id": "bang-e-dra-part3-09",
+    "title": "ترانۂ ملّی",
+    "sourceUrl": "https://www.allamaiqbal.com/poetry.php?bookbup=22&conType=ur&lang=4&lang_code=ur&orderno=102",
+    "legacySourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bang/text/part03/09.htm",
+    "sequence": 102,
+    "section": {
+      "key": "part3",
+      "kind": "poem",
+      "collection": "بانگِ درا · حصہ سوم (۱۹۰۸ء سے)"
+    },
+    "collection": "بانگِ درا · حصہ سوم (۱۹۰۸ء سے)",
+    "sourceChecked": true,
+    "importStatus": "reviewed_against_iqbal_academy_html",
+    "reviewNotes": [
+      "Promoted from full-book Academy import for batch generation.",
+      "Generated explanation, translation, context, and word meanings still require editorial review before public use."
+    ],
+    "lineCount": 22,
+    "comparedLineCount": 22,
+    "verses": [
+      {
+        "lines": [
+          "چِین و عرب ہمارا، ہندوستاں ہمارا",
+          "مسلم ہیں ہم، وطن ہے سارا جہاں ہمارا"
+        ]
+      },
+      {
+        "lines": [
+          "توحید کی امانت سینوں میں ہے ہمارے",
+          "آساں نہیں مٹانا نام و نشاں ہمارا"
+        ]
+      },
+      {
+        "lines": [
+          "دنیا کے بُت‌کدوں میں پہلا وہ گھر خدا کا",
+          "ہم اُس کے پاسباں ہیں، وہ پاسباں ہمارا"
+        ]
+      },
+      {
+        "lines": [
+          "تیغوں کے سائے میں ہم پل کر جواں ہوئے ہیں",
+          "خنجر ہلال کا ہے قومی نشاں ہمارا"
+        ]
+      },
+      {
+        "lines": [
+          "مغرب کی وادیوں میں گونجی اذاں ہماری",
+          "تھمتا نہ تھا کسی سے سیلِ رواں ہمارا"
+        ]
+      },
+      {
+        "lines": [
+          "باطل سے دبنے والے اے آسماں نہیں ہم",
+          "سَو بار کر چکا ہے تُو امتحاں ہمارا"
+        ]
+      },
+      {
+        "lines": [
+          "اے گلِستانِ اندلس! وہ دن ہیں یاد تجھ کو",
+          "تھا تیری ڈالیوں پر جب آشیاں ہمارا"
+        ]
+      },
+      {
+        "lines": [
+          "اے موجِ دجلہ! تُو بھی پہچانتی ہے ہم کو",
+          "اب تک ہے تیرا دریا افسانہ خواں ہمارا"
+        ]
+      },
+      {
+        "lines": [
+          "اے ارضِ پاک! تیری حُرمت پہ کٹ مرے ہم",
+          "ہے خُوں تری رگوں میں اب تک رواں ہمارا"
+        ]
+      },
+      {
+        "lines": [
+          "سالارِ کارواں ہے میرِ حجازؐ اپنا",
+          "اس نام سے ہے باقی آرامِ جاں ہمارا"
+        ]
+      },
+      {
+        "lines": [
+          "اقبالؔ کا ترانہ بانگِ درا ہے گویا",
+          "ہوتا ہے جادہ پیما پھر کارواں ہمارا"
+        ]
+      }
+    ],
+    "verification": {
+      "source": "Iqbal Academy Pakistan Unicode HTML",
+      "checkedOn": "2026-12-30",
+      "note": "Promoted from the full-book Academy import for batch generation."
+    }
+  },
+  "annotations": {
+    "verseAnnotations": [
+      {
+        "verseIndex": 0,
+        "explanationUrdu": "اس شعر میں شاعر پوری دنیا کو مسلمانوں کا وطن قرار دے رہا ہے کیونکہ ان کا تعلق کسی ایک جغرافیائی حدود سے نہیں بلکہ نظریے سے ہے۔",
+        "englishTranslation": "China and Arabia are ours, Hindustan is ours; We are Muslims, the whole world is our homeland.",
+        "difficultWords": [
+          {
+            "term": "چِین",
+            "meaningUrdu": "ایک ملک کا نام"
+          },
+          {
+            "term": "عرب",
+            "meaningUrdu": "عرب کا خطہ"
+          }
+        ]
+      },
+      {
+        "verseIndex": 1,
+        "explanationUrdu": "یہاں توحید کو ایک امانت کہا گیا ہے جو مسلمانوں کے دلوں میں محفوظ ہے، جس کی وجہ سے ان کا وجود مٹانا ممکن نہیں۔",
+        "englishTranslation": "The trust of monotheism is in our hearts; It is not easy to erase our name and identity.",
+        "difficultWords": [
+          {
+            "term": "توحید",
+            "meaningUrdu": "اللہ کو ایک ماننا"
+          },
+          {
+            "term": "امانت",
+            "meaningUrdu": "وہ چیز جو حفاظت کے لیے دی جائے"
+          }
+        ]
+      },
+      {
+        "verseIndex": 2,
+        "explanationUrdu": "اس شعر میں خانہ کعبہ کی طرف اشارہ ہے اور مسلمانوں کو اس کا محافظ بتایا گیا ہے۔",
+        "englishTranslation": "In the idol-houses of the world, that was the first house of God; We are its guardians, and it is our guardian.",
+        "difficultWords": [
+          {
+            "term": "بُت‌کدوں",
+            "meaningUrdu": "بت خانے"
+          },
+          {
+            "term": "پاسباں",
+            "meaningUrdu": "محافظ"
+          }
+        ]
+      },
+      {
+        "verseIndex": 3,
+        "explanationUrdu": "مسلمانوں کی تاریخ کو جنگی اور بہادری کے پس منظر میں بیان کیا گیا ہے، جہاں ہلال (چاند) ان کی پہچان ہے۔",
+        "englishTranslation": "We have grown up in the shadows of swords; The crescent dagger is our national symbol.",
+        "difficultWords": [
+          {
+            "term": "تیغوں",
+            "meaningUrdu": "تلواریں"
+          },
+          {
+            "term": "ہلال",
+            "meaningUrdu": "نیا چاند"
+          }
+        ]
+      },
+      {
+        "verseIndex": 4,
+        "explanationUrdu": "مسلمانوں کی فتوحات اور ان کی تبلیغی پیش قدمی کا ذکر ہے جو مغرب تک پہنچی۔",
+        "englishTranslation": "Our call to prayer echoed in the valleys of the West; Our flowing torrent could not be stopped by anyone.",
+        "difficultWords": [
+          {
+            "term": "اذاں",
+            "meaningUrdu": "نماز کے لیے پکار"
+          },
+          {
+            "term": "سیلِ رواں",
+            "meaningUrdu": "بہتا ہوا سیلاب"
+          }
+        ]
+      },
+      {
+        "verseIndex": 5,
+        "explanationUrdu": "شاعر کہتا ہے کہ مسلمان حق پر قائم ہیں اور کسی باطل طاقت کے سامنے جھکنے والے نہیں، جس کا تجربہ زمانہ کر چکا ہے۔",
+        "englishTranslation": "We are not those who bow before falsehood, O sky; You have tested us a hundred times.",
+        "difficultWords": [
+          {
+            "term": "باطل",
+            "meaningUrdu": "جھوٹ یا غلط نظریہ"
+          },
+          {
+            "term": "امتحاں",
+            "meaningUrdu": "آزمائش"
+          }
+        ]
+      },
+      {
+        "verseIndex": 6,
+        "explanationUrdu": "اندلس (اسپین) میں مسلمانوں کے سنہری دور کی یاد دلائی گئی ہے جب وہاں ان کا عروج تھا۔",
+        "englishTranslation": "O garden of Andalusia! Do you remember those days; When our nest was on your branches?",
+        "difficultWords": [
+          {
+            "term": "گلِستانِ اندلس",
+            "meaningUrdu": "اسپین کا باغ"
+          },
+          {
+            "term": "آشیاں",
+            "meaningUrdu": "گھونسلا"
+          }
+        ]
+      },
+      {
+        "verseIndex": 7,
+        "explanationUrdu": "دجلہ کے کنارے آباد ہونے والی تہذیب اور مسلمانوں کی تاریخ کا حوالہ دیا گیا ہے۔",
+        "englishTranslation": "O wave of the Tigris! You also recognize us; Even now your river tells our story.",
+        "difficultWords": [
+          {
+            "term": "موجِ دجلہ",
+            "meaningUrdu": "دجلہ دریا کی لہر"
+          },
+          {
+            "term": "افسانہ خواں",
+            "meaningUrdu": "کہانی سنانے والا"
+          }
+        ]
+      },
+      {
+        "verseIndex": 8,
+        "explanationUrdu": "وطن کی محبت اور اس کے لیے قربانی دینے کے جذبے کا اظہار ہے۔",
+        "englishTranslation": "O pure land! We have sacrificed ourselves for your sanctity; Our blood is still flowing in your veins.",
+        "difficultWords": [
+          {
+            "term": "ارضِ پاک",
+            "meaningUrdu": "پاک سرزمین"
+          },
+          {
+            "term": "حُرمت",
+            "meaningUrdu": "عزت و تقدس"
+          }
+        ]
+      },
+      {
+        "verseIndex": 9,
+        "explanationUrdu": "مسلمانوں کے روحانی پیشوا حضرت محمد مصطفیٰ ﷺ کی ذات کو مرکزِ عقیدت قرار دیا گیا ہے۔",
+        "englishTranslation": "The leader of the caravan is our Master of Hijaz; Our peace of soul remains because of this name.",
+        "difficultWords": [
+          {
+            "term": "سالارِ کارواں",
+            "meaningUrdu": "قافلے کا سردار"
+          },
+          {
+            "term": "میرِ حجاز",
+            "meaningUrdu": "حجاز کے سردار (نبی کریم ﷺ)"
+          }
+        ]
+      },
+      {
+        "verseIndex": 10,
+        "explanationUrdu": "اقبال اپنی شاعری کو ایک بیدار کرنے والی آواز قرار دیتے ہیں جو مسلمانوں کو آگے بڑھنے کی ترغیب دیتی ہے۔",
+        "englishTranslation": "Iqbal's poem is like a call of the caravan bell; Our caravan is once again on the move.",
+        "difficultWords": [
+          {
+            "term": "بانگِ درا",
+            "meaningUrdu": "قافلے کے گھنٹی کی آواز"
+          },
+          {
+            "term": "جادہ پیما",
+            "meaningUrdu": "راستے پر چلنے والا"
+          }
+        ]
+      }
+    ],
+    "reflectionQuestion": "How does the poet reconcile the concept of a universal Muslim identity with the specific mention of historical lands like Andalusia and Hindustan?",
+    "takeaway": "The poem emphasizes that the Muslim identity is rooted in a shared spiritual belief (Tawhid) and historical legacy, which transcends geographical boundaries.",
+    "themes": [
+      "Unity of the Muslim Ummah",
+      "Historical consciousness",
+      "Spiritual identity",
+      "Resilience against oppression"
+    ],
+    "historicalContext": {
+      "period": "1908 onwards",
+      "place": "Unknown",
+      "summaryUrdu": "یہ نظم بانگِ درا کے تیسرے حصے میں شامل ہے جو ۱۹۰۸ء کے بعد کی تخلیقات پر مشتمل ہے۔",
+      "summaryEnglish": "This poem is part of the third section of Bang-e-Dara, which contains works written from 1908 onwards.",
+      "confidence": "likely",
+      "sourceNote": "Context derived from the collection title 'بانگِ درا · حصہ سوم (۱۹۰۸ء سے)'."
+    },
+    "editorialWarnings": [
+      "The interpretation of 'Hindustan' in the first verse is subject to debate regarding whether it refers to the geographical region or the broader Islamic civilization context.",
+      "The historical references to Andalusia and the Tigris are poetic evocations of past glory and should not be treated as literal historical accounts.",
+      "The term 'Mir-e-Hijaz' is a respectful title for the Prophet Muhammad (PBUH) and is central to the poem's spiritual theme."
+    ]
+  }
+}

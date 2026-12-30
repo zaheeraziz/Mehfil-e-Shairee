@@ -1,0 +1,155 @@
+{
+  "schemaVersion": 1,
+  "id": "bang-e-dra-part3-zarifana-21",
+  "status": "draft",
+  "generatedAt": "2026-12-30T05:56:28.930Z",
+  "generator": {
+    "provider": "google-gemini-ai-studio",
+    "model": "gemini-3.1-flash-lite"
+  },
+  "usage": {
+    "source": "generateContent.usageMetadata",
+    "inputTokens": 825,
+    "cachedInputTokens": 0,
+    "outputTokens": 880,
+    "thinkingTokens": 0,
+    "totalTokens": 1705
+  },
+  "cost": {
+    "currency": "USD",
+    "tier": "paid-standard",
+    "inputUsd": 0.00020625,
+    "uncachedInputUsd": 0.00020625,
+    "cachedInputUsd": 0,
+    "outputUsd": 0.00132,
+    "totalUsd": 0.00152625,
+    "rates": {
+      "inputPerMillionTokens": 0.25,
+      "cachedInputPerMillionTokens": 0.025,
+      "outputPerMillionTokens": 1.5,
+      "outputIncludesThinking": true
+    },
+    "pricingCheckedOn": "2026-06-25",
+    "pricingSourceUrl": "https://ai.google.dev/gemini-api/docs/pricing"
+  },
+  "source": {
+    "id": "bang-e-dra-part3-zarifana-21",
+    "title": "یہ آیۂ نو، جیل سے نازل ہوئی مجھ پر",
+    "sourceUrl": "https://www.allamaiqbal.com/poetry.php?bookbup=22&conType=ur&lang=4&lang_code=ur&orderno=192",
+    "legacySourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bang/text/part03/Zarifana/21.htm",
+    "sequence": 192,
+    "section": {
+      "key": "part3-zarifana",
+      "kind": "zarifana",
+      "collection": "بانگِ درا · حصہ سوم (۱۹۰۸ء سے) · ظریفانہ"
+    },
+    "collection": "بانگِ درا · حصہ سوم (۱۹۰۸ء سے) · ظریفانہ",
+    "sourceChecked": true,
+    "importStatus": "reviewed_against_iqbal_academy_html",
+    "reviewNotes": [
+      "Promoted from full-book Academy import for batch generation.",
+      "Generated explanation, translation, context, and word meanings still require editorial review before public use."
+    ],
+    "lineCount": 6,
+    "comparedLineCount": 6,
+    "verses": [
+      {
+        "lines": [
+          "یہ آیۂ نو، جیل سے نازل ہوئی مجھ پر",
+          "گِیتا میں ہے قرآن تو قرآن میں گیتا"
+        ]
+      },
+      {
+        "lines": [
+          "کیا خوب ہُوئی آشتیِ شیخ و بَرہمن",
+          "اس جنگ میں آخر نہ یہ ہارا نہ وہ جِیتا"
+        ]
+      },
+      {
+        "lines": [
+          "مندر سے تو بیزار تھا پہلے ہی سے ’بدری‘",
+          "مسجد سے نکلتا نہیں، ضدّی ہے ’مسیتا‘"
+        ]
+      }
+    ],
+    "verification": {
+      "source": "Iqbal Academy Pakistan Unicode HTML",
+      "checkedOn": "2026-12-30",
+      "note": "Promoted from the full-book Academy import for batch generation."
+    }
+  },
+  "annotations": {
+    "verseAnnotations": [
+      {
+        "verseIndex": 0,
+        "explanationUrdu": "شاعر یہاں طنزیہ انداز میں جیل کے تجربے کا ذکر کر رہے ہیں، جہاں انہیں مذہبی ہم آہنگی کا ایک نیا احساس ہوا جو ان کے لیے کسی الہامی پیغام کی طرح ہے۔",
+        "englishTranslation": "This new verse was revealed to me from the jail; the Gita is in the Quran, and the Quran is in the Gita.",
+        "difficultWords": [
+          {
+            "term": "آیۂ نو",
+            "meaningUrdu": "نئی آیت"
+          },
+          {
+            "term": "نازل",
+            "meaningUrdu": "اترنا"
+          }
+        ]
+      },
+      {
+        "verseIndex": 1,
+        "explanationUrdu": "اس شعر میں شیخ اور برہمن کے درمیان صلح کی کیفیت کو بیان کیا گیا ہے، جس میں کوئی بھی فریق دوسرے پر غالب نہیں آیا۔",
+        "englishTranslation": "How well the reconciliation of the Sheikh and the Brahmin has occurred; in this war, in the end, neither this one lost nor that one won.",
+        "difficultWords": [
+          {
+            "term": "آشتی",
+            "meaningUrdu": "صلح"
+          },
+          {
+            "term": "شیخ",
+            "meaningUrdu": "مسلمان عالم"
+          },
+          {
+            "term": "بَرہمن",
+            "meaningUrdu": "ہندو پنڈت"
+          }
+        ]
+      },
+      {
+        "verseIndex": 2,
+        "explanationUrdu": "یہاں ’بدری‘ اور ’مسیتا‘ کے کرداروں کے ذریعے مذہبی تعصب یا ضد کی طرف اشارہ کیا گیا ہے، جہاں ایک مندر سے بیزار ہے اور دوسرا مسجد سے نکلنے کو تیار نہیں۔",
+        "englishTranslation": "Badri was already weary of the temple; Masita does not leave the mosque, he is stubborn.",
+        "difficultWords": [
+          {
+            "term": "بیزار",
+            "meaningUrdu": "تنگ"
+          },
+          {
+            "term": "ضدّی",
+            "meaningUrdu": "ہٹ دھرم"
+          }
+        ]
+      }
+    ],
+    "reflectionQuestion": "How does the poet use humor and irony to address the serious topic of religious conflict and reconciliation?",
+    "takeaway": "The poem suggests that true understanding between different religious traditions requires moving beyond rigid, stubborn attachments to external structures.",
+    "themes": [
+      "Religious Harmony",
+      "Irony",
+      "Social Commentary",
+      "Tolerance"
+    ],
+    "historicalContext": {
+      "period": "1908 onwards",
+      "place": "Unknown",
+      "summaryUrdu": "یہ نظم بانگِ درا کے تیسرے حصے ’ظریفانہ‘ میں شامل ہے، جو ۱۹۰۸ء کے بعد کی تخلیقات پر مشتمل ہے۔",
+      "summaryEnglish": "This poem is included in the third part of Bang-e-Dara titled 'Zarifana', which contains works written from 1908 onwards.",
+      "confidence": "likely",
+      "sourceNote": "The collection-level context is provided by the Bang-e-Dara publication details, but the specific date and place of this poem's composition are not explicitly stated in the source."
+    },
+    "editorialWarnings": [
+      "The interpretation of 'Badri' and 'Masita' as specific archetypes requires further literary research to confirm if they refer to historical figures or generic characters.",
+      "The claim that this is a 'revelation' is clearly used in a satirical sense, which should not be confused with theological claims.",
+      "The exact circumstances of the 'jail' mentioned in the first verse are not detailed in the provided metadata."
+    ]
+  }
+}

@@ -1,0 +1,133 @@
+{
+  "schemaVersion": 1,
+  "id": "bang-e-dra-part3-zarifana-08",
+  "status": "draft",
+  "generatedAt": "2026-12-30T05:51:04.235Z",
+  "generator": {
+    "provider": "google-gemini-ai-studio",
+    "model": "gemini-3.1-flash-lite"
+  },
+  "usage": {
+    "source": "generateContent.usageMetadata",
+    "inputTokens": 797,
+    "cachedInputTokens": 0,
+    "outputTokens": 700,
+    "thinkingTokens": 0,
+    "totalTokens": 1497
+  },
+  "cost": {
+    "currency": "USD",
+    "tier": "paid-standard",
+    "inputUsd": 0.00019925,
+    "uncachedInputUsd": 0.00019925,
+    "cachedInputUsd": 0,
+    "outputUsd": 0.00105,
+    "totalUsd": 0.00124925,
+    "rates": {
+      "inputPerMillionTokens": 0.25,
+      "cachedInputPerMillionTokens": 0.025,
+      "outputPerMillionTokens": 1.5,
+      "outputIncludesThinking": true
+    },
+    "pricingCheckedOn": "2026-06-25",
+    "pricingSourceUrl": "https://ai.google.dev/gemini-api/docs/pricing"
+  },
+  "source": {
+    "id": "bang-e-dra-part3-zarifana-08",
+    "title": "انتہا بھی اس کی ہے؟ آخر خریدیں کب تلک",
+    "sourceUrl": "https://www.allamaiqbal.com/poetry.php?bookbup=22&conType=ur&lang=4&lang_code=ur&orderno=179",
+    "legacySourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bang/text/part03/Zarifana/08.htm",
+    "sequence": 179,
+    "section": {
+      "key": "part3-zarifana",
+      "kind": "zarifana",
+      "collection": "بانگِ درا · حصہ سوم (۱۹۰۸ء سے) · ظریفانہ"
+    },
+    "collection": "بانگِ درا · حصہ سوم (۱۹۰۸ء سے) · ظریفانہ",
+    "sourceChecked": true,
+    "importStatus": "reviewed_against_iqbal_academy_html",
+    "reviewNotes": [
+      "Promoted from full-book Academy import for batch generation.",
+      "Generated explanation, translation, context, and word meanings still require editorial review before public use."
+    ],
+    "lineCount": 4,
+    "comparedLineCount": 4,
+    "verses": [
+      {
+        "lines": [
+          "انتہا بھی اس کی ہے؟ آخر خریدیں کب تلک",
+          "چھتریاں، رُومال، مفلر، پیرہن جاپان سے"
+        ]
+      },
+      {
+        "lines": [
+          "اپنی غفلت کی یہی حالت اگر قائم رہی",
+          "آئیں گے غسّال کابل سے،کفن جاپان سے"
+        ]
+      }
+    ],
+    "verification": {
+      "source": "Iqbal Academy Pakistan Unicode HTML",
+      "checkedOn": "2026-12-30",
+      "note": "Promoted from the full-book Academy import for batch generation."
+    }
+  },
+  "annotations": {
+    "verseAnnotations": [
+      {
+        "verseIndex": 0,
+        "explanationUrdu": "اس شعر میں شاعر نے غیر ملکی اشیاء پر انحصار کرنے کی عادت پر طنز کیا ہے۔ شاعر پوچھتے ہیں کہ کیا اس بے جا خریداری کا کوئی انجام بھی ہے، کیونکہ ہم ہر چھوٹی بڑی چیز باہر سے منگوا رہے ہیں۔",
+        "englishTranslation": "Is there an end to this? Until when must we keep buying, umbrellas, handkerchiefs, mufflers, and garments from Japan?",
+        "difficultWords": [
+          {
+            "term": "انتہا",
+            "meaningUrdu": "آخری حد"
+          },
+          {
+            "term": "پیرہن",
+            "meaningUrdu": "لباس"
+          }
+        ]
+      },
+      {
+        "verseIndex": 1,
+        "explanationUrdu": "شاعر انتباہ کر رہے ہیں کہ اگر ہم نے اپنی سستی اور غفلت کو نہ چھوڑا تو یہ صورتحال اتنی سنگین ہو جائے گی کہ ہمیں اپنی آخری رسومات کے لیے بھی غیروں پر انحصار کرنا پڑے گا۔",
+        "englishTranslation": "If this state of our negligence remains, then the undertakers will come from Kabul, and the shroud from Japan.",
+        "difficultWords": [
+          {
+            "term": "غفلت",
+            "meaningUrdu": "لاپرواہی"
+          },
+          {
+            "term": "غسّال",
+            "meaningUrdu": "میت کو نہلانے والا"
+          },
+          {
+            "term": "کفن",
+            "meaningUrdu": "میت کا لباس"
+          }
+        ]
+      }
+    ],
+    "reflectionQuestion": "How does the poet use hyperbole to critique the economic dependency of his society?",
+    "takeaway": "The poem serves as a satirical commentary on the loss of self-reliance and the dangers of excessive consumerism.",
+    "themes": [
+      "Satire",
+      "Economic dependency",
+      "National negligence",
+      "Self-reliance"
+    ],
+    "historicalContext": {
+      "period": "1908 or later",
+      "place": "Unknown",
+      "summaryUrdu": "یہ نظم بانگِ درا کے تیسرے حصے 'ظریفانہ' میں شامل ہے، جو ۱۹۰۸ء کے بعد کی تخلیقات پر مشتمل ہے۔",
+      "summaryEnglish": "This poem is included in the third part of Bang-e-Dara titled 'Zarifana', which contains works written from 1908 onwards.",
+      "confidence": "likely",
+      "sourceNote": "The collection context is provided by the Iqbal Academy Pakistan, but the specific date and place of composition for this poem are not explicitly stated."
+    },
+    "editorialWarnings": [
+      "The interpretation of 'Kabul' and 'Japan' as specific symbols of dependency requires further historical analysis of trade relations during the early 20th century.",
+      "The satirical tone may be misinterpreted if read as a literal prediction rather than a rhetorical device."
+    ]
+  }
+}

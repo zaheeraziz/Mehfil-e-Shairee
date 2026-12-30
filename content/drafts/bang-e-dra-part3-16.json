@@ -1,0 +1,402 @@
+{
+  "schemaVersion": 1,
+  "id": "bang-e-dra-part3-16",
+  "status": "draft",
+  "generatedAt": "2026-12-30T05:31:13.714Z",
+  "generator": {
+    "provider": "google-gemini-ai-studio",
+    "model": "gemini-3.1-flash-lite"
+  },
+  "usage": {
+    "source": "generateContent.usageMetadata",
+    "inputTokens": 1221,
+    "cachedInputTokens": 0,
+    "outputTokens": 2568,
+    "thinkingTokens": 0,
+    "totalTokens": 3789
+  },
+  "cost": {
+    "currency": "USD",
+    "tier": "paid-standard",
+    "inputUsd": 0.00030525,
+    "uncachedInputUsd": 0.00030525,
+    "cachedInputUsd": 0,
+    "outputUsd": 0.003852,
+    "totalUsd": 0.00415725,
+    "rates": {
+      "inputPerMillionTokens": 0.25,
+      "cachedInputPerMillionTokens": 0.025,
+      "outputPerMillionTokens": 1.5,
+      "outputIncludesThinking": true
+    },
+    "pricingCheckedOn": "2026-06-25",
+    "pricingSourceUrl": "https://ai.google.dev/gemini-api/docs/pricing"
+  },
+  "source": {
+    "id": "bang-e-dra-part3-16",
+    "title": "بزمِ انجم",
+    "sourceUrl": "https://www.allamaiqbal.com/poetry.php?bookbup=22&conType=ur&lang=4&lang_code=ur&orderno=109",
+    "legacySourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bang/text/part03/16.htm",
+    "sequence": 109,
+    "section": {
+      "key": "part3",
+      "kind": "poem",
+      "collection": "بانگِ درا · حصہ سوم (۱۹۰۸ء سے)"
+    },
+    "collection": "بانگِ درا · حصہ سوم (۱۹۰۸ء سے)",
+    "sourceChecked": true,
+    "importStatus": "reviewed_against_iqbal_academy_html",
+    "reviewNotes": [
+      "Promoted from full-book Academy import for batch generation.",
+      "Generated explanation, translation, context, and word meanings still require editorial review before public use."
+    ],
+    "lineCount": 30,
+    "comparedLineCount": 30,
+    "verses": [
+      {
+        "lines": [
+          "سُورج نے جاتے جاتے شامِ سیہ قبا کو",
+          "طشتِ اُفُق سے لے کر لالے کے پھُول مارے"
+        ],
+        "stanza": 1
+      },
+      {
+        "lines": [
+          "پہنا دیا شفَق نے سونے کا سارا زیور",
+          "قُدرت نے اپنے گہنے چاندی کے سب اُتارے"
+        ],
+        "stanza": 1
+      },
+      {
+        "lines": [
+          "محمل میں خامشی کے لیلائے ظُلمت آئی",
+          "چمکے عروسِ شب کے موتی وہ پیارے پیارے"
+        ],
+        "stanza": 1
+      },
+      {
+        "lines": [
+          "وہ دُور رہنے والے ہنگامۂ جہاں سے",
+          "کہتا ہے جن کو انساں اپنی زباں میں ’تارے‘"
+        ],
+        "stanza": 1
+      },
+      {
+        "lines": [
+          "محوِ فلک فروزی تھی انجمن فلک کی",
+          "عرشِ بریں سے آئی آواز اک ملَک کی"
+        ],
+        "stanza": 1
+      },
+      {
+        "lines": [
+          "اے شب کے پاسانو، اے آسماں کے تارو!",
+          "تابندہ قوم ساری گردُوں نشیں تمھاری"
+        ],
+        "stanza": 2
+      },
+      {
+        "lines": [
+          "چھیڑو سرود ایسا، جاگ اٹھّیں سونے والے",
+          "رہبر ہے قافلوں کی تابِ جبیں تمھاری"
+        ],
+        "stanza": 2
+      },
+      {
+        "lines": [
+          "آئینے قسمتوں کے تم کو یہ جانتے ہیں",
+          "شاید سُنیں صدائیں اہلِ زمیں تمھاری"
+        ],
+        "stanza": 2
+      },
+      {
+        "lines": [
+          "رُخصت ہوئی خموشی تاروں بھری فضا سے",
+          "وسعت تھی آسماں کی معمور اس نوا سے"
+        ],
+        "stanza": 2
+      },
+      {
+        "lines": [
+          "“حُسنِ ازل ہے پیدا تاروں کی دلبری میں",
+          "جس طرح عکسِ گُل ہو شبنم کی آرسی میں"
+        ],
+        "stanza": 3
+      },
+      {
+        "lines": [
+          "آئینِ نو سے ڈرنا، طرزِ کُہن پہ اَڑنا",
+          "منزل یہی کٹھن ہے قوموں کی زندگی میں"
+        ],
+        "stanza": 3
+      },
+      {
+        "lines": [
+          "یہ کاروانِ ہستی ہے تیز گام ایسا",
+          "قومیں کُچل گئی ہیں جس کی رواروی میں"
+        ],
+        "stanza": 3
+      },
+      {
+        "lines": [
+          "آنکھوں سے ہیں ہماری غائب ہزاروں انجم",
+          "داخل ہیں وہ بھی لیکن اپنی برادری میں"
+        ],
+        "stanza": 3
+      },
+      {
+        "lines": [
+          "اک عمر میں نہ سمجھے اس کو زمین والے",
+          "جو بات پا گئے ہم تھوڑی سی زندگی میں"
+        ],
+        "stanza": 3
+      },
+      {
+        "lines": [
+          "ہیں جذبِ باہمی سے قائم نظام سارے",
+          "پوشیدہ ہے یہ نُکتہ تاروں کی زندگی میں”"
+        ],
+        "stanza": 3
+      }
+    ],
+    "verification": {
+      "source": "Iqbal Academy Pakistan Unicode HTML",
+      "checkedOn": "2026-12-30",
+      "note": "Promoted from the full-book Academy import for batch generation."
+    }
+  },
+  "annotations": {
+    "verseAnnotations": [
+      {
+        "verseIndex": 0,
+        "explanationUrdu": "اس شعر میں شاعر نے غروبِ آفتاب کے منظر کو بیان کیا ہے۔ سورج کے ڈوبتے وقت آسمان پر سرخی پھیل جاتی ہے، جسے شاعر نے لالے کے پھولوں سے تشبیہ دی ہے جو افق کے طشت سے پھینکے گئے ہیں۔",
+        "englishTranslation": "As the sun was departing, it took from the tray of the horizon and cast poppy flowers upon the black-robed evening.",
+        "difficultWords": [
+          {
+            "term": "شامِ سیہ قبا",
+            "meaningUrdu": "کالے لباس والی شام"
+          },
+          {
+            "term": "طشتِ اُفُق",
+            "meaningUrdu": "افق کی تھالی"
+          }
+        ]
+      },
+      {
+        "verseIndex": 1,
+        "explanationUrdu": "یہاں شام کے وقت آسمان کے رنگوں کی تبدیلی کا ذکر ہے۔ شفق کی سرخی سونے کے زیور جیسی لگتی ہے، جبکہ رات کی آمد کے ساتھ چاندی جیسی چمک ماند پڑ رہی ہے۔",
+        "englishTranslation": "The twilight adorned the evening with golden ornaments, while Nature removed all its silver jewelry.",
+        "difficultWords": [
+          {
+            "term": "شفَق",
+            "meaningUrdu": "غروب کے بعد کی سرخی"
+          },
+          {
+            "term": "گہنے",
+            "meaningUrdu": "زیورات"
+          }
+        ]
+      },
+      {
+        "verseIndex": 2,
+        "explanationUrdu": "رات کے اندھیرے کو ایک دلہن سے تشبیہ دی گئی ہے جو خاموشی کے محمل میں سوار ہو کر آئی ہے، اور ستارے اس کے زیور یا موتیوں کی طرح چمک رہے ہیں۔",
+        "englishTranslation": "The lady of darkness arrived in a litter of silence, and the lovely pearls of the bride of night began to shine.",
+        "difficultWords": [
+          {
+            "term": "محمل",
+            "meaningUrdu": "اونٹ پر رکھی جانے والی سواری"
+          },
+          {
+            "term": "عروسِ شب",
+            "meaningUrdu": "رات کی دلہن"
+          }
+        ]
+      },
+      {
+        "verseIndex": 3,
+        "explanationUrdu": "شاعر ستاروں کی دوری اور ان کی بلندی کی طرف اشارہ کر رہا ہے، جنہیں انسان اپنی زبان میں ستارے کہتا ہے۔",
+        "englishTranslation": "Those who dwell far from the tumult of the world, whom humans call 'stars' in their own language.",
+        "difficultWords": [
+          {
+            "term": "ہنگامۂ جہاں",
+            "meaningUrdu": "دنیا کا شور و غل"
+          }
+        ]
+      },
+      {
+        "verseIndex": 4,
+        "explanationUrdu": "ستارے آسمان کو روشن کرنے میں مصروف تھے کہ اچانک آسمانِ بریں سے کسی فرشتے کی آواز سنائی دی۔",
+        "englishTranslation": "The assembly of the sky was absorbed in illuminating the heavens, when a voice of an angel came from the highest throne.",
+        "difficultWords": [
+          {
+            "term": "فلک فروزی",
+            "meaningUrdu": "آسمان کو روشن کرنا"
+          },
+          {
+            "term": "عرشِ بریں",
+            "meaningUrdu": "سب سے اونچا آسمان"
+          }
+        ]
+      },
+      {
+        "verseIndex": 5,
+        "explanationUrdu": "فرشتہ ستاروں کو مخاطب کر کے کہتا ہے کہ تم آسمان کے محافظ ہو اور تمہاری چمک دمک ایک پوری قوم کی طرح ہے۔",
+        "englishTranslation": "O guardians of the night, O stars of the sky! Your entire radiant nation is seated in the heavens.",
+        "difficultWords": [
+          {
+            "term": "پاسانو",
+            "meaningUrdu": "محافظ"
+          },
+          {
+            "term": "گردُوں نشیں",
+            "meaningUrdu": "آسمان پر رہنے والے"
+          }
+        ]
+      },
+      {
+        "verseIndex": 6,
+        "explanationUrdu": "ستاروں کو ترغیب دی جا رہی ہے کہ وہ ایسا نغمہ چھیڑیں جس سے غفلت میں پڑے ہوئے لوگ بیدار ہو جائیں، کیونکہ ان کی چمک قافلوں کے لیے رہنمائی کا کام کرتی ہے۔",
+        "englishTranslation": "Play such a melody that the sleepers may awaken; your forehead's radiance is the guide for caravans.",
+        "difficultWords": [
+          {
+            "term": "سرود",
+            "meaningUrdu": "گیت یا نغمہ"
+          },
+          {
+            "term": "تابِ جبیں",
+            "meaningUrdu": "پیشانی کی چمک"
+          }
+        ]
+      },
+      {
+        "verseIndex": 7,
+        "explanationUrdu": "ستاروں کو قسمتوں کا آئینہ قرار دیا گیا ہے، اس امید پر کہ شاید زمین والے ان کی آواز سن لیں اور اپنی اصلاح کر لیں۔",
+        "englishTranslation": "They know you as the mirrors of destinies; perhaps the people of the earth may hear your voices.",
+        "difficultWords": [
+          {
+            "term": "آئینے قسمتوں",
+            "meaningUrdu": "تقدیروں کے عکاس"
+          }
+        ]
+      },
+      {
+        "verseIndex": 8,
+        "explanationUrdu": "فرشتے کی آواز کے بعد آسمانی فضا کی خاموشی ختم ہو گئی اور وہ آواز پورے آسمان میں گونج گئی۔",
+        "englishTranslation": "Silence departed from the star-filled space; the vastness of the sky was filled with this melody.",
+        "difficultWords": [
+          {
+            "term": "معمور",
+            "meaningUrdu": "بھرا ہوا"
+          },
+          {
+            "term": "نوا",
+            "meaningUrdu": "آواز"
+          }
+        ]
+      },
+      {
+        "verseIndex": 9,
+        "explanationUrdu": "یہاں ستاروں کی خوبصورتی میں خدا کے حسنِ ازل کی جھلک دکھائی گئی ہے، جیسے شبنم کے قطرے میں پھول کا عکس نظر آتا ہے۔",
+        "englishTranslation": "The eternal beauty is manifest in the charm of the stars, just as the reflection of a flower is in the mirror of dew.",
+        "difficultWords": [
+          {
+            "term": "حُسنِ ازل",
+            "meaningUrdu": "خدا کا قدیم حسن"
+          },
+          {
+            "term": "آرسی",
+            "meaningUrdu": "آئینہ"
+          }
+        ]
+      },
+      {
+        "verseIndex": 10,
+        "explanationUrdu": "قوموں کی ترقی کے لیے نئے خیالات کو اپنانا اور پرانی فرسودہ روایات پر اڑے نہ رہنا ضروری قرار دیا گیا ہے۔",
+        "englishTranslation": "Fearing new laws and clinging to old ways is the difficult stage in the life of nations.",
+        "difficultWords": [
+          {
+            "term": "آئینِ نو",
+            "meaningUrdu": "نیا قانون یا طریقہ"
+          },
+          {
+            "term": "طرزِ کُہن",
+            "meaningUrdu": "پرانا طریقہ"
+          }
+        ]
+      },
+      {
+        "verseIndex": 11,
+        "explanationUrdu": "زندگی کا سفر بہت تیز ہے اور جو قومیں وقت کے ساتھ نہیں چلتیں، وہ اس کی رفتار میں کچلی جاتی ہیں۔",
+        "englishTranslation": "This caravan of existence is so fast-paced; nations have been crushed in its swift movement.",
+        "difficultWords": [
+          {
+            "term": "کاروانِ ہستی",
+            "meaningUrdu": "زندگی کا قافلہ"
+          },
+          {
+            "term": "رواروی",
+            "meaningUrdu": "تیز رفتاری"
+          }
+        ]
+      },
+      {
+        "verseIndex": 12,
+        "explanationUrdu": "بہت سے ستارے ہماری نظروں سے اوجھل ہیں لیکن وہ بھی کائنات کے نظام اور ستاروں کی برادری کا حصہ ہیں۔",
+        "englishTranslation": "Thousands of stars are hidden from our eyes, yet they too are included in our brotherhood.",
+        "difficultWords": [
+          {
+            "term": "انجم",
+            "meaningUrdu": "ستارے"
+          }
+        ]
+      },
+      {
+        "verseIndex": 13,
+        "explanationUrdu": "ستارے اپنی مختصر زندگی میں وہ حقیقت پا لیتے ہیں جسے انسان پوری عمر میں بھی نہیں سمجھ پاتے۔",
+        "englishTranslation": "The people of the earth did not understand in a lifetime what we grasped in a short life.",
+        "difficultWords": [
+          {
+            "term": "زمین والے",
+            "meaningUrdu": "انسان"
+          }
+        ]
+      },
+      {
+        "verseIndex": 14,
+        "explanationUrdu": "ستاروں کی زندگی کا راز ان کے باہمی جذب اور اتحاد میں پوشیدہ ہے، جس سے پورا نظام قائم ہے۔",
+        "englishTranslation": "All systems are established by mutual attraction; this secret is hidden in the life of the stars.",
+        "difficultWords": [
+          {
+            "term": "جذبِ باہمی",
+            "meaningUrdu": "باہمی کشش"
+          },
+          {
+            "term": "نُکتہ",
+            "meaningUrdu": "راز"
+          }
+        ]
+      }
+    ],
+    "reflectionQuestion": "How does the poet use the metaphor of stars to comment on the progress and unity of human nations?",
+    "takeaway": "The poem suggests that just as stars maintain their order through mutual attraction and constant movement, nations must embrace change and unity to survive the fast-paced journey of existence.",
+    "themes": [
+      "Nature",
+      "Cosmic Order",
+      "Social Progress",
+      "Unity",
+      "Change"
+    ],
+    "historicalContext": {
+      "period": "1908 onwards",
+      "place": "Unknown",
+      "summaryUrdu": "یہ نظم بانگِ درا کے تیسرے حصے میں شامل ہے، جو ۱۹۰۸ء کے بعد کی تخلیقات پر مشتمل ہے۔",
+      "summaryEnglish": "This poem is included in the third part of Bang-e-Dara, which consists of works written from 1908 onwards.",
+      "confidence": "likely",
+      "sourceNote": "The collection context is provided by the Bang-e-Dara publication details."
+    },
+    "editorialWarnings": [
+      "The interpretation of 'stars' as a metaphor for human nations is a common literary reading but remains an interpretation.",
+      "The specific date and place of composition for this individual poem are not explicitly stated in the provided metadata."
+    ]
+  }
+}

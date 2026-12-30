@@ -1,0 +1,284 @@
+{
+  "schemaVersion": 1,
+  "id": "bang-e-dra-part3-11",
+  "status": "draft",
+  "generatedAt": "2026-12-30T05:30:18.497Z",
+  "generator": {
+    "provider": "google-gemini-ai-studio",
+    "model": "gemini-3.1-flash-lite"
+  },
+  "usage": {
+    "source": "generateContent.usageMetadata",
+    "inputTokens": 1013,
+    "cachedInputTokens": 0,
+    "outputTokens": 1864,
+    "thinkingTokens": 0,
+    "totalTokens": 2877
+  },
+  "cost": {
+    "currency": "USD",
+    "tier": "paid-standard",
+    "inputUsd": 0.00025325,
+    "uncachedInputUsd": 0.00025325,
+    "cachedInputUsd": 0,
+    "outputUsd": 0.002796,
+    "totalUsd": 0.00304925,
+    "rates": {
+      "inputPerMillionTokens": 0.25,
+      "cachedInputPerMillionTokens": 0.025,
+      "outputPerMillionTokens": 1.5,
+      "outputIncludesThinking": true
+    },
+    "pricingCheckedOn": "2026-06-25",
+    "pricingSourceUrl": "https://ai.google.dev/gemini-api/docs/pricing"
+  },
+  "source": {
+    "id": "bang-e-dra-part3-11",
+    "title": "ایک حاجی مدینے کے راستے میں",
+    "sourceUrl": "https://www.allamaiqbal.com/poetry.php?bookbup=22&conType=ur&lang=4&lang_code=ur&orderno=104",
+    "legacySourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bang/text/part03/11.htm",
+    "sequence": 104,
+    "section": {
+      "key": "part3",
+      "kind": "poem",
+      "collection": "بانگِ درا · حصہ سوم (۱۹۰۸ء سے)"
+    },
+    "collection": "بانگِ درا · حصہ سوم (۱۹۰۸ء سے)",
+    "sourceChecked": true,
+    "importStatus": "reviewed_against_iqbal_academy_html",
+    "reviewNotes": [
+      "Promoted from full-book Academy import for batch generation.",
+      "Generated explanation, translation, context, and word meanings still require editorial review before public use."
+    ],
+    "lineCount": 18,
+    "comparedLineCount": 18,
+    "verses": [
+      {
+        "lines": [
+          "قافلہ لُوٹا گیا صحرا میں اور منزل ہے دُور",
+          "اس بیاباں یعنی بحرِ خشک کا ساحل ہے دُور"
+        ]
+      },
+      {
+        "lines": [
+          "ہم سفر میرے شکارِ دشنۂ رہزن ہوئے",
+          "بچ گئے جو، ہو کے بے دل سُوئے بیت اللہ پھرے"
+        ]
+      },
+      {
+        "lines": [
+          "اُس بخاری نوجواں نے کس خوشی سے جان دی!",
+          "موت کے زہراب میں پائی ہے اُس نے زندگی"
+        ]
+      },
+      {
+        "lines": [
+          "خنجرِ رہزن اُسے گویا ہلالِ عید تھا",
+          "’ہائے یثرِب‘ دل میں، لب پر نعرۂ توحید تھا"
+        ]
+      },
+      {
+        "lines": [
+          "خوف کہتا ہے کہ یثرِب کی طرف تنہا نہ چل",
+          "شوق کہتا ہے کہ تُو مسلم ہے، بے باکانہ چل"
+        ]
+      },
+      {
+        "lines": [
+          "بے زیارت سُوئے بیت اللہ پھر جاؤں گا کیا",
+          "عاشقوں کو روزِ محشر منہ نہ دِکھلاؤں گا کیا"
+        ]
+      },
+      {
+        "lines": [
+          "خوفِ جاں رکھتا نہیں کچھ دشت پیمائے حجاز",
+          "ہجرتِ مدفونِ یثرِبؐ میں یہی مخفی ہے راز"
+        ]
+      },
+      {
+        "lines": [
+          "گو سلامت محملِ شامی کی ہمراہی میں ہے",
+          "عشق کی لذّت مگر خطروں کی جاں کاہی میں ہے"
+        ]
+      },
+      {
+        "lines": [
+          "آہ! یہ عقلِ زیاں اندیش کیا چالاک ہے",
+          "اور تاثّر آدمی کا کس قدر بے باک ہے"
+        ]
+      }
+    ],
+    "verification": {
+      "source": "Iqbal Academy Pakistan Unicode HTML",
+      "checkedOn": "2026-12-30",
+      "note": "Promoted from the full-book Academy import for batch generation."
+    }
+  },
+  "annotations": {
+    "verseAnnotations": [
+      {
+        "verseIndex": 0,
+        "explanationUrdu": "شاعر اس شعر میں ایک مشکل صورتحال کا ذکر کر رہے ہیں جہاں مسافروں کا قافلہ لٹ گیا ہے اور منزل ابھی بہت دور ہے۔ صحرا کو خشک سمندر سے تشبیہ دی گئی ہے جس کا کنارہ نظر نہیں آ رہا۔",
+        "englishTranslation": "The caravan was looted in the desert and the destination is far; the shore of this wilderness, that is, the dry sea, is far.",
+        "difficultWords": [
+          {
+            "term": "قافلہ",
+            "meaningUrdu": "مسافروں کا گروہ"
+          },
+          {
+            "term": "بیاباں",
+            "meaningUrdu": "صحرا"
+          },
+          {
+            "term": "بحرِ خشک",
+            "meaningUrdu": "خشک سمندر"
+          }
+        ]
+      },
+      {
+        "verseIndex": 1,
+        "explanationUrdu": "یہاں بتایا گیا ہے کہ شاعر کے ساتھی ڈاکوؤں کے حملے میں مارے گئے اور جو بچ گئے وہ ہمت ہار کر واپس بیت اللہ کی طرف مڑ گئے۔",
+        "englishTranslation": "My fellow travelers became victims of the highwayman's dagger; those who survived, became disheartened and turned back towards the House of God.",
+        "difficultWords": [
+          {
+            "term": "دشنۂ رہزن",
+            "meaningUrdu": "ڈاکو کا خنجر"
+          },
+          {
+            "term": "بے دل",
+            "meaningUrdu": "ہمت ہارنے والا"
+          }
+        ]
+      },
+      {
+        "verseIndex": 2,
+        "explanationUrdu": "ایک بخاری نوجوان کی شہادت کا ذکر ہے جس نے موت کو خوشی سے قبول کیا اور اس میں ابدی زندگی پائی۔",
+        "englishTranslation": "That young man from Bukhara gave his life with such joy! He has found life in the poison of death.",
+        "difficultWords": [
+          {
+            "term": "بخاری",
+            "meaningUrdu": "بخارا کا رہنے والا"
+          },
+          {
+            "term": "زہراب",
+            "meaningUrdu": "زہریلا پانی"
+          }
+        ]
+      },
+      {
+        "verseIndex": 3,
+        "explanationUrdu": "نوجوان کے لیے ڈاکو کا خنجر عید کے چاند کی طرح خوشی کا باعث بنا کیونکہ اس کے دل میں مدینہ کی محبت اور زبان پر توحید کا کلمہ تھا۔",
+        "englishTranslation": "The highwayman's dagger was as if the crescent of Eid for him; 'Alas for Yathrib' was in his heart, and the slogan of monotheism was on his lips.",
+        "difficultWords": [
+          {
+            "term": "خنجرِ رہزن",
+            "meaningUrdu": "ڈاکو کا خنجر"
+          },
+          {
+            "term": "ہلالِ عید",
+            "meaningUrdu": "عید کا چاند"
+          },
+          {
+            "term": "یثرِب",
+            "meaningUrdu": "مدینہ منورہ کا قدیم نام"
+          }
+        ]
+      },
+      {
+        "verseIndex": 4,
+        "explanationUrdu": "شاعر اپنے اندر کی کشمکش بیان کر رہے ہیں جہاں خوف تنہا سفر سے روکتا ہے مگر شوق اور ایمان اسے بے خوف ہو کر آگے بڑھنے کا حوصلہ دیتے ہیں۔",
+        "englishTranslation": "Fear says do not walk alone towards Yathrib; longing says you are a Muslim, walk fearlessly.",
+        "difficultWords": [
+          {
+            "term": "یثرِب",
+            "meaningUrdu": "مدینہ منورہ"
+          },
+          {
+            "term": "بے باکانہ",
+            "meaningUrdu": "بے خوف ہو کر"
+          }
+        ]
+      },
+      {
+        "verseIndex": 5,
+        "explanationUrdu": "شاعر سوچتے ہیں کہ اگر وہ مدینہ کی زیارت کیے بغیر واپس چلے گئے تو قیامت کے دن نبی کریم ﷺ کے سامنے کیا منہ دکھائیں گے۔",
+        "englishTranslation": "Shall I return to the House of God without visiting? Shall I not be able to show my face to the lovers on the Day of Judgment?",
+        "difficultWords": [
+          {
+            "term": "زیارت",
+            "meaningUrdu": "دیکھنا"
+          },
+          {
+            "term": "روزِ محشر",
+            "meaningUrdu": "قیامت کا دن"
+          }
+        ]
+      },
+      {
+        "verseIndex": 6,
+        "explanationUrdu": "حجاز کے راستے پر چلنے والے کو اپنی جان کا ڈر نہیں ہوتا کیونکہ مدینہ میں دفن ہستی کی محبت میں ہی اصل راز چھپا ہے۔",
+        "englishTranslation": "The traveler of the Hijaz desert does not keep any fear of life; this is the secret hidden in the migration to the one buried in Yathrib.",
+        "difficultWords": [
+          {
+            "term": "دشت پیمائے حجاز",
+            "meaningUrdu": "حجاز کے صحرا کا مسافر"
+          },
+          {
+            "term": "مدفونِ یثرِب",
+            "meaningUrdu": "مدینہ میں دفن ہستی"
+          }
+        ]
+      },
+      {
+        "verseIndex": 7,
+        "explanationUrdu": "اگرچہ شامی قافلے کے ساتھ سفر میں سلامتی ہے، لیکن عشق کی اصل لذت تو ان خطروں میں ہے جو جان کو گھلا دیتے ہیں۔",
+        "englishTranslation": "Although safety lies in the company of the Syrian caravan; but the pleasure of love is in the soul-consuming dangers.",
+        "difficultWords": [
+          {
+            "term": "محملِ شامی",
+            "meaningUrdu": "شام کا قافلہ"
+          },
+          {
+            "term": "جاں کاہی",
+            "meaningUrdu": "جان گھلانا"
+          }
+        ]
+      },
+      {
+        "verseIndex": 8,
+        "explanationUrdu": "شاعر عقل کی چالاکی اور انسان کے جذبات کی بے باکی کے درمیان تضاد پر حیران ہیں۔",
+        "englishTranslation": "Alas! How cunning is this loss-fearing intellect; and how fearless is the human emotion.",
+        "difficultWords": [
+          {
+            "term": "عقلِ زیاں اندیش",
+            "meaningUrdu": "نقصان کا سوچنے والی عقل"
+          },
+          {
+            "term": "تاثّر",
+            "meaningUrdu": "جذبات"
+          }
+        ]
+      }
+    ],
+    "reflectionQuestion": "How does the poet contrast the safety of conventional travel with the spiritual risks associated with the journey of love?",
+    "takeaway": "The poem illustrates the tension between worldly caution and the fearless commitment required by spiritual devotion.",
+    "themes": [
+      "Spiritual longing",
+      "Courage in the face of danger",
+      "The nature of love",
+      "Intellect versus emotion"
+    ],
+    "historicalContext": {
+      "period": "1908ء سے (بانگِ درا حصہ سوم)",
+      "place": "Unknown",
+      "summaryUrdu": "یہ نظم بانگِ درا کے تیسرے حصے میں شامل ہے جو ۱۹۰۸ء کے بعد کی تخلیقات پر مشتمل ہے۔",
+      "summaryEnglish": "This poem is included in the third part of Bang-e-Dara, which consists of works written from 1908 onwards.",
+      "confidence": "likely",
+      "sourceNote": "Context derived from the collection title provided in the metadata."
+    },
+    "editorialWarnings": [
+      "The interpretation of 'Yathrib' as a symbol for spiritual destination is a common literary reading but remains a subjective interpretation.",
+      "The historical accuracy of the 'Bukhari youth' incident is not verified by external historical records provided in the source."
+    ]
+  }
+}

@@ -1,0 +1,259 @@
+{
+  "schemaVersion": 1,
+  "id": "bang-e-dra-part3-63",
+  "status": "draft",
+  "generatedAt": "2026-12-30T05:43:28.647Z",
+  "generator": {
+    "provider": "google-gemini-ai-studio",
+    "model": "gemini-3.1-flash-lite"
+  },
+  "usage": {
+    "source": "generateContent.usageMetadata",
+    "inputTokens": 985,
+    "cachedInputTokens": 0,
+    "outputTokens": 1658,
+    "thinkingTokens": 0,
+    "totalTokens": 2643
+  },
+  "cost": {
+    "currency": "USD",
+    "tier": "paid-standard",
+    "inputUsd": 0.00024625,
+    "uncachedInputUsd": 0.00024625,
+    "cachedInputUsd": 0,
+    "outputUsd": 0.002487,
+    "totalUsd": 0.00273325,
+    "rates": {
+      "inputPerMillionTokens": 0.25,
+      "cachedInputPerMillionTokens": 0.025,
+      "outputPerMillionTokens": 1.5,
+      "outputIncludesThinking": true
+    },
+    "pricingCheckedOn": "2026-06-25",
+    "pricingSourceUrl": "https://ai.google.dev/gemini-api/docs/pricing"
+  },
+  "source": {
+    "id": "bang-e-dra-part3-63",
+    "title": "پھُول",
+    "sourceUrl": "https://www.allamaiqbal.com/poetry.php?bookbup=22&conType=ur&lang=4&lang_code=ur&orderno=156",
+    "legacySourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bang/text/part03/63.htm",
+    "sequence": 156,
+    "section": {
+      "key": "part3",
+      "kind": "poem",
+      "collection": "بانگِ درا · حصہ سوم (۱۹۰۸ء سے)"
+    },
+    "collection": "بانگِ درا · حصہ سوم (۱۹۰۸ء سے)",
+    "sourceChecked": true,
+    "importStatus": "reviewed_against_iqbal_academy_html",
+    "reviewNotes": [
+      "Promoted from full-book Academy import for batch generation.",
+      "Generated explanation, translation, context, and word meanings still require editorial review before public use."
+    ],
+    "lineCount": 16,
+    "comparedLineCount": 16,
+    "verses": [
+      {
+        "lines": [
+          "تجھے کیوں فکر ہے اے گُل دلِ صد چاکِ بُلبل کی",
+          "تُو اپنے پیرہن کے چاک تو پہلے رفو کر لے"
+        ]
+      },
+      {
+        "lines": [
+          "تمنّا آبرو کی ہو اگر گلزارِ ہستی میں",
+          "تو کانٹوں میں اُلجھ کر زندگی کرنے کی خو کر لے"
+        ]
+      },
+      {
+        "lines": [
+          "صنوبر باغ میں آزاد بھی ہے، پا بہ گِل بھی ہے",
+          "اِنھی پابندیوں میں حاصل آزادی کو تُو کر لے"
+        ]
+      },
+      {
+        "lines": [
+          "تنک بخشی کو اِستغنا سے پیغامِ خجالت دے",
+          "نہ رہ منّت کشِ شبنم، نِگُوں جام و سبو کر لے"
+        ]
+      },
+      {
+        "lines": [
+          "نہیں یہ شانِ خودداری، چمن سے توڑ کر تجھ کو",
+          "کوئی دستار میں رکھ لے، کوئی زیبِ گلو کر لے"
+        ]
+      },
+      {
+        "lines": [
+          "چمن میں غنچۂ گُل سے یہ کہہ کر اُڑ گئی شبنم",
+          "مذاقِ جَورِ گُلچیں ہو تو پیدا رنگ و بو کر لے"
+        ]
+      },
+      {
+        "lines": [
+          "اگر منظور ہو تجھ کو خزاں ناآشنا رہنا",
+          "جہانِ رنگ و بو سے، پہلے قطعِ آرزو کر لے"
+        ]
+      },
+      {
+        "lines": [
+          "اسی میں دیکھ، مُضمر ہے کمالِ زندگی تیرا",
+          "جو تجھ کو زینتِ دامن کوئی آئینہ رُو کر لے"
+        ]
+      }
+    ],
+    "verification": {
+      "source": "Iqbal Academy Pakistan Unicode HTML",
+      "checkedOn": "2026-12-30",
+      "note": "Promoted from the full-book Academy import for batch generation."
+    }
+  },
+  "annotations": {
+    "verseAnnotations": [
+      {
+        "verseIndex": 0,
+        "explanationUrdu": "شاعر پھول کو مخاطب کر کے کہتا ہے کہ دوسروں کے دکھوں کی فکر کرنے سے پہلے اپنی حالت پر غور کرنا چاہیے۔ یہ خود احتسابی کی طرف ایک اشارہ ہو سکتا ہے۔",
+        "englishTranslation": "Why are you worried, O flower, about the heart of the nightingale torn into a hundred pieces? You should first mend the tears in your own garment.",
+        "difficultWords": [
+          {
+            "term": "صد چاک",
+            "meaningUrdu": "سو ٹکڑے"
+          },
+          {
+            "term": "رفو",
+            "meaningUrdu": "مرمت"
+          }
+        ]
+      },
+      {
+        "verseIndex": 1,
+        "explanationUrdu": "اگر زندگی میں عزت اور وقار مطلوب ہے تو مشکلات اور مصائب سے گھبرانے کے بجائے ان کا سامنا کرنے کی عادت ڈالنی چاہیے۔",
+        "englishTranslation": "If you desire honor in the garden of existence, then cultivate the habit of living by getting entangled in thorns.",
+        "difficultWords": [
+          {
+            "term": "گلزارِ ہستی",
+            "meaningUrdu": "دنیا کا باغ"
+          },
+          {
+            "term": "خو",
+            "meaningUrdu": "عادت"
+          }
+        ]
+      },
+      {
+        "verseIndex": 2,
+        "explanationUrdu": "صنوبر کا درخت اپنی جگہ پر قائم رہ کر بھی آزاد ہے، یعنی حقیقی آزادی حدود کے اندر رہ کر اپنے مقصد کو پانے کا نام ہے۔",
+        "englishTranslation": "The cypress in the garden is both free and rooted in the soil; you too should attain freedom within these very constraints.",
+        "difficultWords": [
+          {
+            "term": "صنوبر",
+            "meaningUrdu": "ایک قسم کا درخت"
+          },
+          {
+            "term": "پا بہ گِل",
+            "meaningUrdu": "پاؤں مٹی میں دھنسے ہوئے"
+          }
+        ]
+      },
+      {
+        "verseIndex": 3,
+        "explanationUrdu": "یہاں خودداری کا درس دیا گیا ہے کہ دوسروں کی عطا کردہ چیزوں پر انحصار کرنے کے بجائے اپنی ذات میں خود کفیل ہونا چاہیے۔",
+        "englishTranslation": "Give a message of shame to fragility through self-sufficiency; do not remain indebted to the dew, turn your cup and flagon downward.",
+        "difficultWords": [
+          {
+            "term": "تنک بخشی",
+            "meaningUrdu": "کم ظرفی"
+          },
+          {
+            "term": "اِستغنا",
+            "meaningUrdu": "بے نیازی"
+          },
+          {
+            "term": "نِگُوں",
+            "meaningUrdu": "جھکا ہوا"
+          }
+        ]
+      },
+      {
+        "verseIndex": 4,
+        "explanationUrdu": "پھول کا چمن سے ٹوٹ کر کسی کی دستار یا گلے کی زینت بننا اس کی اپنی آزادی اور وقار کے منافی ہو سکتا ہے۔",
+        "englishTranslation": "This is not the dignity of self-respect, that someone should pluck you from the garden and place you in a turban or adorn their neck with you.",
+        "difficultWords": [
+          {
+            "term": "دستار",
+            "meaningUrdu": "پگڑی"
+          },
+          {
+            "term": "زیبِ گلو",
+            "meaningUrdu": "گلے کی زینت"
+          }
+        ]
+      },
+      {
+        "verseIndex": 5,
+        "explanationUrdu": "شبنم کا غنچے سے یہ کہنا کہ اگر تم گلچیں کے ظلم کو سہنے کا حوصلہ رکھتے ہو تو اپنے اندر رنگ و بو پیدا کرو، یعنی مشکلات کے باوجود اپنی خوبیوں کو برقرار رکھو۔",
+        "englishTranslation": "The dew flew away from the flower bud in the garden saying this: if you have the temperament for the cruelty of the flower-picker, then produce color and fragrance.",
+        "difficultWords": [
+          {
+            "term": "غنچۂ گُل",
+            "meaningUrdu": "پھول کی کلی"
+          },
+          {
+            "term": "مذاقِ جَورِ گُلچیں",
+            "meaningUrdu": "پھول توڑنے والے کے ظلم کو سہنے کا ذوق"
+          }
+        ]
+      },
+      {
+        "verseIndex": 6,
+        "explanationUrdu": "اگر تم چاہتے ہو کہ تم پر کبھی خزاں نہ آئے تو اس دنیا کی رنگینیوں اور خواہشات سے اپنا تعلق ختم کر لو۔",
+        "englishTranslation": "If it is your desire to remain unacquainted with autumn, then first cut off your desires from this world of color and scent.",
+        "difficultWords": [
+          {
+            "term": "خزاں ناآشنا",
+            "meaningUrdu": "خزاں سے ناواقف"
+          },
+          {
+            "term": "قطعِ آرزو",
+            "meaningUrdu": "خواہش کاٹ دینا"
+          }
+        ]
+      },
+      {
+        "verseIndex": 7,
+        "explanationUrdu": "زندگی کا کمال اسی میں ہے کہ انسان اپنی ذات کو دوسروں کے لیے باعثِ زینت بنائے، لیکن یہ ایک ایسا عمل ہے جو گہرائی کا متقاضی ہے۔",
+        "englishTranslation": "See, in this lies the perfection of your life, that some beautiful-faced person should make you the adornment of their garment.",
+        "difficultWords": [
+          {
+            "term": "مُضمر",
+            "meaningUrdu": "پوشیدہ"
+          },
+          {
+            "term": "آئینہ رُو",
+            "meaningUrdu": "خوبصورت چہرے والا"
+          }
+        ]
+      }
+    ],
+    "reflectionQuestion": "How does the poet reconcile the concept of freedom with the constraints of existence in the third verse?",
+    "takeaway": "The poem emphasizes self-respect, resilience in the face of adversity, and the importance of internal strength over external validation.",
+    "themes": [
+      "Self-respect",
+      "Resilience",
+      "Nature as a metaphor",
+      "Freedom vs Constraints"
+    ],
+    "historicalContext": {
+      "period": "1908 onwards",
+      "place": "Unknown",
+      "summaryUrdu": "یہ نظم بانگِ درا کے تیسرے حصے میں شامل ہے جو ۱۹۰۸ء کے بعد کی تخلیقات پر مشتمل ہے۔",
+      "summaryEnglish": "This poem is included in the third part of Bang-e-Dara, which contains works from 1908 onwards.",
+      "confidence": "likely",
+      "sourceNote": "Context derived from the collection title provided in the source metadata."
+    },
+    "editorialWarnings": [
+      "The interpretation of the flower as a symbol for the human soul is a common literary reading but is not explicitly stated in the text.",
+      "The historical context is based on the collection publication date; specific composition date and location are not provided in the source."
+    ]
+  }
+}

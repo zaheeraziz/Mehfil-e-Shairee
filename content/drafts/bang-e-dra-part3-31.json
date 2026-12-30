@@ -1,0 +1,346 @@
+{
+  "schemaVersion": 1,
+  "id": "bang-e-dra-part3-31",
+  "status": "draft",
+  "generatedAt": "2026-12-30T05:39:33.389Z",
+  "generator": {
+    "provider": "google-gemini-ai-studio",
+    "model": "gemini-3.1-flash-lite"
+  },
+  "usage": {
+    "source": "generateContent.usageMetadata",
+    "inputTokens": 1028,
+    "cachedInputTokens": 0,
+    "outputTokens": 2239,
+    "thinkingTokens": 0,
+    "totalTokens": 3267
+  },
+  "cost": {
+    "currency": "USD",
+    "tier": "paid-standard",
+    "inputUsd": 0.000257,
+    "uncachedInputUsd": 0.000257,
+    "cachedInputUsd": 0,
+    "outputUsd": 0.0033585000000000004,
+    "totalUsd": 0.0036155000000000002,
+    "rates": {
+      "inputPerMillionTokens": 0.25,
+      "cachedInputPerMillionTokens": 0.025,
+      "outputPerMillionTokens": 1.5,
+      "outputIncludesThinking": true
+    },
+    "pricingCheckedOn": "2026-06-25",
+    "pricingSourceUrl": "https://ai.google.dev/gemini-api/docs/pricing"
+  },
+  "source": {
+    "id": "bang-e-dra-part3-31",
+    "title": "قُربِ سُلطان",
+    "sourceUrl": "https://www.allamaiqbal.com/poetry.php?bookbup=22&conType=ur&lang=4&lang_code=ur&orderno=124",
+    "legacySourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bang/text/part03/31.htm",
+    "sequence": 124,
+    "section": {
+      "key": "part3",
+      "kind": "poem",
+      "collection": "بانگِ درا · حصہ سوم (۱۹۰۸ء سے)"
+    },
+    "collection": "بانگِ درا · حصہ سوم (۱۹۰۸ء سے)",
+    "sourceChecked": true,
+    "importStatus": "reviewed_against_iqbal_academy_html",
+    "reviewNotes": [
+      "Promoted from full-book Academy import for batch generation.",
+      "Generated explanation, translation, context, and word meanings still require editorial review before public use."
+    ],
+    "lineCount": 20,
+    "comparedLineCount": 20,
+    "verses": [
+      {
+        "lines": [
+          "تمیزِ حاکم و محکوم مِٹ نہیں سکتی",
+          "مجال کیا کہ گداگر ہو شاہ کا ہمدوش"
+        ]
+      },
+      {
+        "lines": [
+          "جہاں میں خواجہ پرستی ہے بندگی کا کمال",
+          "رضائے خواجہ طلب کُن قباے رنگیں پوش"
+        ]
+      },
+      {
+        "lines": [
+          "مگر غرض جو حصولِ رضائے حاکم ہو",
+          "خطاب مِلتا ہے منصب پرست و قوم فروش"
+        ]
+      },
+      {
+        "lines": [
+          "پُرانے طرزِ عمل میں ہزار مشکل ہے",
+          "نئے اصول سے خالی ہے فکر کی آغوش"
+        ]
+      },
+      {
+        "lines": [
+          "مزا تو یہ ہے کہ یوں زیرِ آسماں رہیے",
+          "“ہزار گُونہ سخن در دہان و لب خاموش”"
+        ]
+      },
+      {
+        "lines": [
+          "یہی اصول ہے سرمایۂ سکُونِ حیات",
+          "“گداے گوشہ نشینی تو حافظاؔ مخروش”"
+        ]
+      },
+      {
+        "lines": [
+          "مگر خروش پہ مائل ہے تُو تو بسم اللہ",
+          "“بگیر بادۂ صافی، ببانگِ چنگ بنوش”"
+        ]
+      },
+      {
+        "lines": [
+          "شریکِ بزمِ امیر و وزیر و سُلطاں ہو",
+          "لڑا کے توڑ دے سنگِ ہوَس سے شیشۂ ہوش"
+        ]
+      },
+      {
+        "lines": [
+          "پیامِ مُرشدِ شِیراز بھی مگر سُن لے",
+          "کہ ہے یہ سِرِّ نہاں خانۂ ضمیرِ سروش"
+        ]
+      },
+      {
+        "lines": [
+          "“محلِّ نورِ تجلّی ست راے انور شاہ",
+          "چو قُربِ او طلَبی درصفاے نیّت کوش”"
+        ]
+      }
+    ],
+    "verification": {
+      "source": "Iqbal Academy Pakistan Unicode HTML",
+      "checkedOn": "2026-12-30",
+      "note": "Promoted from the full-book Academy import for batch generation."
+    }
+  },
+  "annotations": {
+    "verseAnnotations": [
+      {
+        "verseIndex": 0,
+        "explanationUrdu": "اس شعر میں حاکم اور محکوم کے درمیان فرق کی سختی کی طرف اشارہ کیا گیا ہے۔ شاعر یہ سوال اٹھا رہا ہے کہ کیا ایک عام آدمی یا گداگر کبھی بادشاہ کے برابر کھڑا ہو سکتا ہے۔",
+        "englishTranslation": "The distinction between ruler and subject cannot be erased; what audacity for a beggar to be the equal of a king.",
+        "difficultWords": [
+          {
+            "term": "تمیز",
+            "meaningUrdu": "فرق"
+          },
+          {
+            "term": "محکوم",
+            "meaningUrdu": "جس پر حکومت کی جائے"
+          },
+          {
+            "term": "مجال",
+            "meaningUrdu": "طاقت یا ہمت"
+          },
+          {
+            "term": "گداگر",
+            "meaningUrdu": "مانگنے والا"
+          },
+          {
+            "term": "ہمدوش",
+            "meaningUrdu": "برابر"
+          }
+        ]
+      },
+      {
+        "verseIndex": 1,
+        "explanationUrdu": "یہاں دنیاوی غلامی اور خوشامد کے رویے پر تنقید کی گئی ہے۔ شاعر کہتا ہے کہ لوگ اپنے آقا کو خوش کرنے کے لیے رنگین لباس پہنتے ہیں اور اسی میں اپنی کامیابی سمجھتے ہیں۔",
+        "englishTranslation": "In this world, worshipping the master is the pinnacle of servitude; seek the pleasure of the master, you who wear colorful robes.",
+        "difficultWords": [
+          {
+            "term": "خواجہ پرستی",
+            "meaningUrdu": "آقا کی خوشامد"
+          },
+          {
+            "term": "رضائے خواجہ",
+            "meaningUrdu": "آقا کی خوشنودی"
+          },
+          {
+            "term": "قباے",
+            "meaningUrdu": "لباس"
+          }
+        ]
+      },
+      {
+        "verseIndex": 2,
+        "explanationUrdu": "اگر مقصد صرف حاکم کی خوشنودی حاصل کرنا ہو تو ایسے شخص کو منصب پرست اور قوم فروش جیسے القابات ملتے ہیں۔",
+        "englishTranslation": "But if the purpose is to obtain the ruler's pleasure, one receives the titles of power-hungry and traitor to the nation.",
+        "difficultWords": [
+          {
+            "term": "حصول",
+            "meaningUrdu": "حاصل کرنا"
+          },
+          {
+            "term": "منصب پرست",
+            "meaningUrdu": "عہدے کا لالچی"
+          },
+          {
+            "term": "قوم فروش",
+            "meaningUrdu": "قوم کا سودا کرنے والا"
+          }
+        ]
+      },
+      {
+        "verseIndex": 3,
+        "explanationUrdu": "شاعر کہتا ہے کہ پرانے طریقے اب مشکل ہو چکے ہیں اور نئی سوچ یا نئے اصول ابھی تک فکر میں پیدا نہیں ہوئے۔",
+        "englishTranslation": "There are a thousand difficulties in the old way of acting; the embrace of thought is empty of new principles.",
+        "difficultWords": [
+          {
+            "term": "طرزِ عمل",
+            "meaningUrdu": "کام کرنے کا طریقہ"
+          },
+          {
+            "term": "فکر",
+            "meaningUrdu": "سوچ"
+          },
+          {
+            "term": "آغوش",
+            "meaningUrdu": "گود"
+          }
+        ]
+      },
+      {
+        "verseIndex": 4,
+        "explanationUrdu": "یہاں خاموشی اور صبر کی اہمیت بتائی گئی ہے کہ بہت کچھ کہنے کی صلاحیت ہونے کے باوجود لب خاموش رہیں۔",
+        "englishTranslation": "The pleasure lies in living under the sky like this: 'A thousand kinds of speech in the mouth, yet the lips are silent.'",
+        "difficultWords": [
+          {
+            "term": "زیرِ آسماں",
+            "meaningUrdu": "آسمان کے نیچے"
+          },
+          {
+            "term": "ہزار گُونہ",
+            "meaningUrdu": "ہزار طرح کی"
+          },
+          {
+            "term": "سخن",
+            "meaningUrdu": "بات"
+          }
+        ]
+      },
+      {
+        "verseIndex": 5,
+        "explanationUrdu": "حافظ شیرازی کے حوالے سے گوشہ نشینی اور خاموشی کو سکون کا ذریعہ قرار دیا گیا ہے۔",
+        "englishTranslation": "This principle is the capital of life's tranquility: 'If you are a recluse, O Hafiz, do not make a clamor.'",
+        "difficultWords": [
+          {
+            "term": "سرمایۂ",
+            "meaningUrdu": "دولت"
+          },
+          {
+            "term": "گوشہ نشینی",
+            "meaningUrdu": "تنہائی اختیار کرنا"
+          },
+          {
+            "term": "مخروش",
+            "meaningUrdu": "شور نہ مچا"
+          }
+        ]
+      },
+      {
+        "verseIndex": 6,
+        "explanationUrdu": "اگر کوئی شور مچانے یا احتجاج کرنے کا ارادہ رکھتا ہے تو اسے آزادی ہے کہ وہ اپنی راہ چن لے۔",
+        "englishTranslation": "But if you are inclined towards clamor, then in the name of God: 'Take the pure wine, drink to the sound of the harp.'",
+        "difficultWords": [
+          {
+            "term": "خروش",
+            "meaningUrdu": "شور"
+          },
+          {
+            "term": "مائل",
+            "meaningUrdu": "آمادہ"
+          },
+          {
+            "term": "بادۂ صافی",
+            "meaningUrdu": "خالص شراب"
+          }
+        ]
+      },
+      {
+        "verseIndex": 7,
+        "explanationUrdu": "امیروں اور بادشاہوں کی محفل میں شامل ہونے والوں کو ہوش کے شیشے توڑنے کی تنبیہ کی گئی ہے۔",
+        "englishTranslation": "Be a participant in the assembly of the emir, the minister, and the sultan; break the glass of consciousness with the stone of desire.",
+        "difficultWords": [
+          {
+            "term": "بزم",
+            "meaningUrdu": "محفل"
+          },
+          {
+            "term": "ہوَس",
+            "meaningUrdu": "خواہش"
+          },
+          {
+            "term": "شیشۂ ہوش",
+            "meaningUrdu": "ہوش کا برتن"
+          }
+        ]
+      },
+      {
+        "verseIndex": 8,
+        "explanationUrdu": "شاعر مرشد شیراز (حافظ) کے پیغام کو ضمیر کی گہرائیوں سے سننے کی تلقین کر رہا ہے۔",
+        "englishTranslation": "But listen also to the message of the Murshid of Shiraz, for this is a secret hidden in the house of the angel's conscience.",
+        "difficultWords": [
+          {
+            "term": "پیامِ",
+            "meaningUrdu": "پیغام"
+          },
+          {
+            "term": "سِرِّ",
+            "meaningUrdu": "راز"
+          },
+          {
+            "term": "ضمیر",
+            "meaningUrdu": "اندرونی آواز"
+          }
+        ]
+      },
+      {
+        "verseIndex": 9,
+        "explanationUrdu": "آخر میں نیت کی صفائی اور سچائی کی اہمیت پر زور دیا گیا ہے کہ اگر قربت چاہیے تو نیت صاف رکھو۔",
+        "englishTranslation": "'The place of the light of manifestation is the radiant king's opinion; if you seek his proximity, strive for purity of intention.'",
+        "difficultWords": [
+          {
+            "term": "محلِّ",
+            "meaningUrdu": "جگہ"
+          },
+          {
+            "term": "تجلّی",
+            "meaningUrdu": "روشنی"
+          },
+          {
+            "term": "صفاے نیّت",
+            "meaningUrdu": "نیت کی پاکیزگی"
+          }
+        ]
+      }
+    ],
+    "reflectionQuestion": "How does the poet balance the concepts of political submission and personal integrity in this poem?",
+    "takeaway": "The poem explores the complex dynamics between power, servitude, and the internal struggle for moral clarity in the face of authority.",
+    "themes": [
+      "Power dynamics",
+      "Servitude",
+      "Moral integrity",
+      "Silence vs. Protest"
+    ],
+    "historicalContext": {
+      "period": "1908ء سے",
+      "place": "Unknown",
+      "summaryUrdu": "یہ نظم بانگِ درا کے تیسرے حصے میں شامل ہے جو ۱۹۰۸ء کے بعد کی تخلیقات پر مشتمل ہے۔",
+      "summaryEnglish": "This poem is included in the third part of Bang-e-Dara, which contains works from 1908 onwards.",
+      "confidence": "likely",
+      "sourceNote": "Context derived from the collection title 'بانگِ درا · حصہ سوم (۱۹۰۸ء سے)'."
+    },
+    "editorialWarnings": [
+      "The interpretation of 'Murshid-e-Shiraz' as Hafiz is a common literary convention but requires verification against the specific context of this poem.",
+      "The distinction between political commentary and spiritual advice in this poem is ambiguous and subject to multiple readings.",
+      "The translation of Persian verses within the poem is literal and may lose the nuance of the original classical context."
+    ]
+  }
+}

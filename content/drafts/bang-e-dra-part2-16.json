@@ -1,0 +1,238 @@
+{
+  "schemaVersion": 1,
+  "id": "bang-e-dra-part2-16",
+  "status": "draft",
+  "generatedAt": "2026-12-30T05:16:59.401Z",
+  "generator": {
+    "provider": "google-gemini-ai-studio",
+    "model": "gemini-3.1-flash-lite"
+  },
+  "usage": {
+    "source": "generateContent.usageMetadata",
+    "inputTokens": 922,
+    "cachedInputTokens": 0,
+    "outputTokens": 1432,
+    "thinkingTokens": 0,
+    "totalTokens": 2354
+  },
+  "cost": {
+    "currency": "USD",
+    "tier": "paid-standard",
+    "inputUsd": 0.0002305,
+    "uncachedInputUsd": 0.0002305,
+    "cachedInputUsd": 0,
+    "outputUsd": 0.0021479999999999997,
+    "totalUsd": 0.0023784999999999995,
+    "rates": {
+      "inputPerMillionTokens": 0.25,
+      "cachedInputPerMillionTokens": 0.025,
+      "outputPerMillionTokens": 1.5,
+      "outputIncludesThinking": true
+    },
+    "pricingCheckedOn": "2026-06-25",
+    "pricingSourceUrl": "https://ai.google.dev/gemini-api/docs/pricing"
+  },
+  "source": {
+    "id": "bang-e-dra-part2-16",
+    "title": "عشرتِ امروز",
+    "sourceUrl": "https://www.allamaiqbal.com/poetry.php?bookbup=22&conType=ur&lang=4&lang_code=ur&orderno=78",
+    "legacySourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bang/text/part02/16.htm",
+    "sequence": 78,
+    "section": {
+      "key": "part2",
+      "kind": "poem",
+      "collection": "بانگِ درا · حصہ دوم (۱۹۰۵ء سے ۱۹۰۸ء تک)"
+    },
+    "collection": "بانگِ درا · حصہ دوم (۱۹۰۵ء سے ۱۹۰۸ء تک)",
+    "sourceChecked": true,
+    "importStatus": "reviewed_against_iqbal_academy_html",
+    "reviewNotes": [
+      "Promoted from full-book Academy import for batch generation.",
+      "Generated explanation, translation, context, and word meanings still require editorial review before public use."
+    ],
+    "lineCount": 14,
+    "comparedLineCount": 14,
+    "verses": [
+      {
+        "lines": [
+          "نہ مجھ سے کہہ کہ اجل ہے پیامِ عیش و سرور",
+          "نہ کھینچ نقشۂ کیفیّتِ شرابِ طہور"
+        ]
+      },
+      {
+        "lines": [
+          "فراقِ حُور میں ہو غم سے ہمکنار نہ تو",
+          "پری کو شیشۂ الفاظ میں اُتار نہ تو"
+        ]
+      },
+      {
+        "lines": [
+          "مجھے فریفتۂ ساقیِ جمیل نہ کر",
+          "بیانِ حُور نہ کر، ذکرِ سلسبیل نہ کر"
+        ]
+      },
+      {
+        "lines": [
+          "مقامِ امن ہے جنّت، مجھے کلام نہیں",
+          "شباب کے لیے موزُوں ترا پیام نہیں"
+        ]
+      },
+      {
+        "lines": [
+          "شباب، آہ! کہاں تک اُمیدوار رہے",
+          "وہ عیش، عیش نہیں، جس کا انتظار رہے"
+        ]
+      },
+      {
+        "lines": [
+          "وہ حُسن کیا جو محتاجِ چشمِ بینا ہو",
+          "نموُد کے لیے منّت پذیرِ فردا ہو"
+        ]
+      },
+      {
+        "lines": [
+          "عجیب چیز ہے احساس زندگانی کا",
+          "عقیدہ ’عشرتِ امروز‘ ہے جوانی کا"
+        ]
+      }
+    ],
+    "verification": {
+      "source": "Iqbal Academy Pakistan Unicode HTML",
+      "checkedOn": "2026-12-30",
+      "note": "Promoted from the full-book Academy import for batch generation."
+    }
+  },
+  "annotations": {
+    "verseAnnotations": [
+      {
+        "verseIndex": 0,
+        "explanationUrdu": "شاعر یہاں کہتا ہے کہ مجھے موت کے بعد ملنے والی آسائشوں کے بارے میں نہ بتائیں، کیونکہ میرا تعلق آج کی زندگی سے ہے۔",
+        "englishTranslation": "Do not tell me that death is a message of joy and delight, do not draw a picture of the quality of the pure wine.",
+        "difficultWords": [
+          {
+            "term": "اجل",
+            "meaningUrdu": "موت"
+          },
+          {
+            "term": "شرابِ طہور",
+            "meaningUrdu": "جنت کی پاکیزہ شراب"
+          }
+        ]
+      },
+      {
+        "verseIndex": 1,
+        "explanationUrdu": "شاعر نصیحت کرتا ہے کہ جنت کی حوروں کی جدائی میں غمگین ہونے یا ان کے حسن کو الفاظ میں بیان کرنے کی ضرورت نہیں ہے۔",
+        "englishTranslation": "Do not be embraced by grief in the separation of the Houri, do not bring the fairy down into the glass of words.",
+        "difficultWords": [
+          {
+            "term": "فراقِ",
+            "meaningUrdu": "جدائی"
+          },
+          {
+            "term": "ہمکنار",
+            "meaningUrdu": "گلے ملنا یا ساتھ ہونا"
+          }
+        ]
+      },
+      {
+        "verseIndex": 2,
+        "explanationUrdu": "شاعر کہتا ہے کہ مجھے جنت کی ساقی یا وہاں کی نعمتوں کے قصے سنا کر مائل نہ کیا جائے۔",
+        "englishTranslation": "Do not make me enamored of the beautiful cupbearer, do not describe the Houri, do not mention the Salsabil.",
+        "difficultWords": [
+          {
+            "term": "فریفتۂ",
+            "meaningUrdu": "عاشق یا مائل"
+          },
+          {
+            "term": "سلسبیل",
+            "meaningUrdu": "جنت کا ایک چشمہ"
+          }
+        ]
+      },
+      {
+        "verseIndex": 3,
+        "explanationUrdu": "شاعر جنت کی فضیلت کا انکار نہیں کرتا، لیکن اس کا کہنا ہے کہ جوانی کے جذبات کے لیے یہ تصورات مناسب نہیں ہیں۔",
+        "englishTranslation": "Paradise is a place of peace, I have no argument, your message is not suitable for youth.",
+        "difficultWords": [
+          {
+            "term": "مقامِ امن",
+            "meaningUrdu": "سکون کی جگہ"
+          },
+          {
+            "term": "موزُوں",
+            "meaningUrdu": "مناسب"
+          }
+        ]
+      },
+      {
+        "verseIndex": 4,
+        "explanationUrdu": "شاعر کا خیال ہے کہ جوانی کا اصل لطف اسی وقت ہے جب وہ موجود ہو، نہ کہ اس کا انتظار کیا جائے۔",
+        "englishTranslation": "Youth, alas! How long should it remain expectant, that pleasure is not pleasure, which remains in waiting.",
+        "difficultWords": [
+          {
+            "term": "اُمیدوار",
+            "meaningUrdu": "امید رکھنے والا"
+          }
+        ]
+      },
+      {
+        "verseIndex": 5,
+        "explanationUrdu": "شاعر کے نزدیک حسن وہ ہے جو خود اپنی ذات میں مکمل ہو، نہ کہ اسے دیکھنے کے لیے کسی اور کی آنکھ یا مستقبل کی ضرورت ہو۔",
+        "englishTranslation": "What is that beauty which is dependent on a seeing eye, which for its manifestation is beholden to tomorrow.",
+        "difficultWords": [
+          {
+            "term": "محتاجِ",
+            "meaningUrdu": "ضرورت مند"
+          },
+          {
+            "term": "نموُد",
+            "meaningUrdu": "ظاہری شکل"
+          },
+          {
+            "term": "منّت پذیرِ",
+            "meaningUrdu": "احسان مند"
+          }
+        ]
+      },
+      {
+        "verseIndex": 6,
+        "explanationUrdu": "شاعر کہتا ہے کہ جوانی کا اصل فلسفہ آج کی زندگی سے لطف اندوز ہونا ہے، نہ کہ مستقبل کے وعدوں پر جینا۔",
+        "englishTranslation": "The feeling of life is a strange thing, the creed of youth is the enjoyment of today.",
+        "difficultWords": [
+          {
+            "term": "احساس",
+            "meaningUrdu": "محسوس کرنے کی کیفیت"
+          },
+          {
+            "term": "عقیدہ",
+            "meaningUrdu": "نظریہ یا ایمان"
+          },
+          {
+            "term": "عشرتِ امروز",
+            "meaningUrdu": "آج کی خوشی"
+          }
+        ]
+      }
+    ],
+    "reflectionQuestion": "How does the poet's emphasis on 'enjoyment of today' challenge traditional ascetic views of life?",
+    "takeaway": "The poem advocates for the vitality of the present moment, suggesting that true youth finds its meaning in immediate experience rather than deferred rewards.",
+    "themes": [
+      "Youth",
+      "Presentism",
+      "Critique of asceticism",
+      "Vitality"
+    ],
+    "historicalContext": {
+      "period": "1905-1908",
+      "place": "Unknown",
+      "summaryUrdu": "یہ نظم بانگِ درا کے دوسرے حصے میں شامل ہے جو اقبال کے دورِ قیامِ یورپ اور اس کے فوراً بعد کے زمانے کی عکاس ہے۔",
+      "summaryEnglish": "This poem is included in the second part of Bang-e-Dara, which reflects Iqbal's period of stay in Europe and the immediate years following it.",
+      "confidence": "likely",
+      "sourceNote": "Context derived from the collection metadata provided in the source."
+    },
+    "editorialWarnings": [
+      "The interpretation of 'Ishrat-e-Amroz' as a rejection of afterlife concepts is a subjective reading and should not be taken as the definitive theological stance of the poet.",
+      "The poem's tone may be interpreted as a rhetorical device rather than a literal rejection of religious beliefs."
+    ]
+  }
+}

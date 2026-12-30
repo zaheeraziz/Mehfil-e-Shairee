@@ -1,0 +1,258 @@
+{
+  "schemaVersion": 1,
+  "id": "bang-e-dra-part3-ghazal-05",
+  "status": "draft",
+  "generatedAt": "2026-12-30T05:50:05.440Z",
+  "generator": {
+    "provider": "google-gemini-ai-studio",
+    "model": "gemini-3.1-flash-lite"
+  },
+  "usage": {
+    "source": "generateContent.usageMetadata",
+    "inputTokens": 946,
+    "cachedInputTokens": 0,
+    "outputTokens": 1582,
+    "thinkingTokens": 0,
+    "totalTokens": 2528
+  },
+  "cost": {
+    "currency": "USD",
+    "tier": "paid-standard",
+    "inputUsd": 0.0002365,
+    "uncachedInputUsd": 0.0002365,
+    "cachedInputUsd": 0,
+    "outputUsd": 0.002373,
+    "totalUsd": 0.0026095000000000003,
+    "rates": {
+      "inputPerMillionTokens": 0.25,
+      "cachedInputPerMillionTokens": 0.025,
+      "outputPerMillionTokens": 1.5,
+      "outputIncludesThinking": true
+    },
+    "pricingCheckedOn": "2026-06-25",
+    "pricingSourceUrl": "https://ai.google.dev/gemini-api/docs/pricing"
+  },
+  "source": {
+    "id": "bang-e-dra-part3-ghazal-05",
+    "title": "پھر بادِ بہار آئی، اقبالؔ غزل خواں ہو",
+    "sourceUrl": "https://www.allamaiqbal.com/poetry.php?bookbup=22&conType=ur&lang=4&lang_code=ur&orderno=168",
+    "legacySourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bang/text/part03/Ghazals/05.htm",
+    "sequence": 168,
+    "section": {
+      "key": "part3-ghazal",
+      "kind": "ghazal",
+      "collection": "بانگِ درا · حصہ سوم (۱۹۰۸ء سے) · غزلیات"
+    },
+    "collection": "بانگِ درا · حصہ سوم (۱۹۰۸ء سے) · غزلیات",
+    "sourceChecked": true,
+    "importStatus": "reviewed_against_iqbal_academy_html",
+    "reviewNotes": [
+      "Promoted from full-book Academy import for batch generation.",
+      "Generated explanation, translation, context, and word meanings still require editorial review before public use."
+    ],
+    "lineCount": 12,
+    "comparedLineCount": 12,
+    "verses": [
+      {
+        "lines": [
+          "پھر بادِ بہار آئی، اقبالؔ غزل خواں ہو",
+          "غنچہ ہے اگر گُل ہو، گُل ہے تو گُلستاں ہو"
+        ]
+      },
+      {
+        "lines": [
+          "تُو خاک کی مُٹھّی ہے، اجزا کی حرارت سے",
+          "برہم ہو، پریشاں ہو، وسعت میں بیاباں ہو"
+        ]
+      },
+      {
+        "lines": [
+          "تُو جنسِ محبّت ہے، قیمت ہے گراں تیری",
+          "کم مایہ ہیں سوداگر، اس دیس میں ارزاں ہو"
+        ]
+      },
+      {
+        "lines": [
+          "کیوں ساز کے پردے میں مستور ہو لَے تیری",
+          "تُو نغمۂ رنگیں ہے، ہر گوش پہ عُریاں ہو"
+        ]
+      },
+      {
+        "lines": [
+          "اے رہروِ فرزانہ! رستے میں اگر تیرے",
+          "گُلشن ہے تو شبنم ہو، صحرا ہے تو طوفاں ہو"
+        ]
+      },
+      {
+        "lines": [
+          "ساماں کی محبّت میں مُضمَر ہے تن آسانی",
+          "مقصد ہے اگر منزل، غارت گرِ ساماں ہو"
+        ]
+      }
+    ],
+    "verification": {
+      "source": "Iqbal Academy Pakistan Unicode HTML",
+      "checkedOn": "2026-12-30",
+      "note": "Promoted from the full-book Academy import for batch generation."
+    }
+  },
+  "annotations": {
+    "verseAnnotations": [
+      {
+        "verseIndex": 0,
+        "explanationUrdu": "شاعر بہار کے موسم کی آمد پر خود کو اور قاری کو متحرک ہونے کی دعوت دے رہا ہے۔ یہاں نشوونما اور وسعت پانے کی خواہش کا اظہار ہے کہ انسان اپنی صلاحیتوں کو نکھارے۔",
+        "englishTranslation": "The spring breeze has returned, Iqbal, start singing ghazals; if you are a bud, become a flower, if you are a flower, become a garden.",
+        "difficultWords": [
+          {
+            "term": "بادِ بہار",
+            "meaningUrdu": "بہار کی ہوا"
+          },
+          {
+            "term": "غزل خواں",
+            "meaningUrdu": "غزل گانے والا"
+          },
+          {
+            "term": "غنچہ",
+            "meaningUrdu": "کلی"
+          },
+          {
+            "term": "گُلستاں",
+            "meaningUrdu": "باغ"
+          }
+        ]
+      },
+      {
+        "verseIndex": 1,
+        "explanationUrdu": "انسان کی حقیقت مٹی ہے لیکن اس کے اندر موجود توانائی اسے کائنات کی وسعتوں میں پھیلنے اور اپنی ذات سے باہر نکلنے کی ترغیب دیتی ہے۔",
+        "englishTranslation": "You are a handful of dust, yet through the heat of your elements; be restless, be scattered, and in your vastness, become a desert.",
+        "difficultWords": [
+          {
+            "term": "خاک کی مُٹھّی",
+            "meaningUrdu": "مٹی کا چھوٹا سا ڈھیر"
+          },
+          {
+            "term": "اجزا",
+            "meaningUrdu": "حصے"
+          },
+          {
+            "term": "برہم",
+            "meaningUrdu": "بے چین"
+          },
+          {
+            "term": "بیاباں",
+            "meaningUrdu": "صحرا"
+          }
+        ]
+      },
+      {
+        "verseIndex": 2,
+        "explanationUrdu": "محبت ایک قیمتی جوہر ہے، لیکن دنیا میں اس کی قدر کرنے والے کم ہیں۔ شاعر اس بات کی طرف اشارہ کر رہا ہے کہ انسان کی قدر اس کی اپنی پہچان پر منحصر ہے۔",
+        "englishTranslation": "You are the commodity of love, and your price is high; the merchants have little means, so make yourself affordable in this land.",
+        "difficultWords": [
+          {
+            "term": "جنسِ محبّت",
+            "meaningUrdu": "محبت کا سامان"
+          },
+          {
+            "term": "گراں",
+            "meaningUrdu": "مہنگی"
+          },
+          {
+            "term": "کم مایہ",
+            "meaningUrdu": "کم حیثیت"
+          },
+          {
+            "term": "ارزاں",
+            "meaningUrdu": "سستی"
+          }
+        ]
+      },
+      {
+        "verseIndex": 3,
+        "explanationUrdu": "شاعر کہتا ہے کہ اپنی صلاحیتوں اور نغموں کو چھپا کر نہ رکھو بلکہ انہیں پوری دنیا کے سامنے ظاہر کرو تاکہ سب اس سے فیض یاب ہو سکیں۔",
+        "englishTranslation": "Why should your melody be hidden behind the veils of the instrument; you are a colorful song, be manifest to every ear.",
+        "difficultWords": [
+          {
+            "term": "ساز",
+            "meaningUrdu": "بجا بجانے کا آلہ"
+          },
+          {
+            "term": "مستور",
+            "meaningUrdu": "چھپا ہوا"
+          },
+          {
+            "term": "عُریاں",
+            "meaningUrdu": "ظاہر"
+          }
+        ]
+      },
+      {
+        "verseIndex": 4,
+        "explanationUrdu": "یہ نصیحت ہے کہ انسان کو حالات کے مطابق ڈھلنے اور ہر مشکل کا مقابلہ کرنے کے لیے تیار رہنا چاہیے، چاہے راستہ کیسا ہی کیوں نہ ہو۔",
+        "englishTranslation": "O wise traveler! If on your path; there is a garden, be the dew, if there is a desert, be the storm.",
+        "difficultWords": [
+          {
+            "term": "رہروِ فرزانہ",
+            "meaningUrdu": "عقلمند مسافر"
+          },
+          {
+            "term": "شبنم",
+            "meaningUrdu": "اوس"
+          }
+        ]
+      },
+      {
+        "verseIndex": 5,
+        "explanationUrdu": "دنیاوی ساز و سامان کی محبت انسان کو سست بنا دیتی ہے۔ اگر منزل مقصود ہے تو ان رکاوٹوں کو دور کرنا ضروری ہے۔",
+        "englishTranslation": "Ease is hidden in the love of possessions; if the destination is the goal, then be the destroyer of possessions.",
+        "difficultWords": [
+          {
+            "term": "ساماں",
+            "meaningUrdu": "ساز و سامان"
+          },
+          {
+            "term": "مُضمَر",
+            "meaningUrdu": "پوشیدہ"
+          },
+          {
+            "term": "تن آسانی",
+            "meaningUrdu": "آرام طلبی"
+          },
+          {
+            "term": "غارت گرِ",
+            "meaningUrdu": "تباہ کرنے والا"
+          }
+        ]
+      }
+    ],
+    "reflectionQuestion": "How does the poet's call to be both 'the dew' and 'the storm' reflect the balance between gentleness and strength in one's character?",
+    "takeaway": "The poem encourages the reader to transcend their limitations, value their inner potential, and remain active and adaptable in the pursuit of their goals.",
+    "themes": [
+      "Self-actualization",
+      "Resilience",
+      "The value of love",
+      "Detachment from materialism"
+    ],
+    "historicalContext": {
+      "period": "1908 onwards",
+      "place": "Unknown",
+      "summaryUrdu": "یہ غزل بانگِ درا کے تیسرے حصے میں شامل ہے جو ۱۹۰۸ء کے بعد کے کلام پر مشتمل ہے۔",
+      "summaryEnglish": "This ghazal is part of the third section of Bang-e-Dra, which contains works written from 1908 onwards.",
+      "confidence": "likely",
+      "sourceNote": "The collection-level context is derived from the book title provided in the metadata."
+    },
+    "editorialWarnings": [
+      "The interpretation of 'Iqbal' in the first verse as a direct address to the self is a common literary convention but remains an interpretation.",
+      "The historical context is based on the collection's publication timeline and does not specify the exact date or location of this poem's composition."
+    ]
+  },
+  "editorialEdits": [
+    {
+      "verse": 3,
+      "field": "englishTranslation",
+      "before": "You are the commodity of love, your price is high; the merchants in this land are of little worth, so you are cheap here.",
+      "after": "You are the commodity of love, and your price is high; the merchants have little means, so make yourself affordable in this land.",
+      "by": "Claude review"
+    }
+  ]
+}

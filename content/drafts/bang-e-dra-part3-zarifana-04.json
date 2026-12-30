@@ -1,0 +1,137 @@
+{
+  "schemaVersion": 1,
+  "id": "bang-e-dra-part3-zarifana-04",
+  "status": "draft",
+  "generatedAt": "2026-12-30T05:50:53.778Z",
+  "generator": {
+    "provider": "google-gemini-ai-studio",
+    "model": "gemini-3.1-flash-lite"
+  },
+  "usage": {
+    "source": "generateContent.usageMetadata",
+    "inputTokens": 793,
+    "cachedInputTokens": 0,
+    "outputTokens": 802,
+    "thinkingTokens": 0,
+    "totalTokens": 1595
+  },
+  "cost": {
+    "currency": "USD",
+    "tier": "paid-standard",
+    "inputUsd": 0.00019825,
+    "uncachedInputUsd": 0.00019825,
+    "cachedInputUsd": 0,
+    "outputUsd": 0.001203,
+    "totalUsd": 0.0014012500000000002,
+    "rates": {
+      "inputPerMillionTokens": 0.25,
+      "cachedInputPerMillionTokens": 0.025,
+      "outputPerMillionTokens": 1.5,
+      "outputIncludesThinking": true
+    },
+    "pricingCheckedOn": "2026-06-25",
+    "pricingSourceUrl": "https://ai.google.dev/gemini-api/docs/pricing"
+  },
+  "source": {
+    "id": "bang-e-dra-part3-zarifana-04",
+    "title": "یہ کوئی دن کی بات ہے اے مردِ ہوش مند!",
+    "sourceUrl": "https://www.allamaiqbal.com/poetry.php?bookbup=22&conType=ur&lang=4&lang_code=ur&orderno=175",
+    "legacySourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bang/text/part03/Zarifana/04.htm",
+    "sequence": 175,
+    "section": {
+      "key": "part3-zarifana",
+      "kind": "zarifana",
+      "collection": "بانگِ درا · حصہ سوم (۱۹۰۸ء سے) · ظریفانہ"
+    },
+    "collection": "بانگِ درا · حصہ سوم (۱۹۰۸ء سے) · ظریفانہ",
+    "sourceChecked": true,
+    "importStatus": "reviewed_against_iqbal_academy_html",
+    "reviewNotes": [
+      "Promoted from full-book Academy import for batch generation.",
+      "Generated explanation, translation, context, and word meanings still require editorial review before public use."
+    ],
+    "lineCount": 4,
+    "comparedLineCount": 4,
+    "verses": [
+      {
+        "lines": [
+          "یہ کوئی دن کی بات ہے اے مردِ ہوش مند!",
+          "غیرت نہ تجھ میں ہو گی، نہ زن اوٹ چاہے گی"
+        ]
+      },
+      {
+        "lines": [
+          "آتا ہے اب وہ دَور کہ اولاد کے عوَض",
+          "کونسل کی ممبری کے لیے ووٹ چاہے گی"
+        ]
+      }
+    ],
+    "verification": {
+      "source": "Iqbal Academy Pakistan Unicode HTML",
+      "checkedOn": "2026-12-30",
+      "note": "Promoted from the full-book Academy import for batch generation."
+    }
+  },
+  "annotations": {
+    "verseAnnotations": [
+      {
+        "verseIndex": 0,
+        "explanationUrdu": "شاعر اس شعر میں ایک ایسے مستقبل کی طرف اشارہ کر رہے ہیں جہاں سماجی اقدار میں تبدیلی آئے گی۔ یہاں 'مردِ ہوش مند' سے مراد وہ شخص ہے جو حالات کا شعور رکھتا ہے۔ شاعر کا خیال ہے کہ وقت کے ساتھ ساتھ شرم و حیا کے معیارات بدل جائیں گے اور عورتوں کے پردے یا اوٹ میں رہنے کا تصور ختم ہو جائے گا۔",
+        "englishTranslation": "It is a matter of a few days, O wise man! Neither will you have a sense of honor, nor will women desire to remain behind a veil.",
+        "difficultWords": [
+          {
+            "term": "مردِ ہوش مند",
+            "meaningUrdu": "عقل مند آدمی"
+          },
+          {
+            "term": "غیرت",
+            "meaningUrdu": "شرم و حیا"
+          },
+          {
+            "term": "اوٹ",
+            "meaningUrdu": "پردہ یا آڑ"
+          }
+        ]
+      },
+      {
+        "verseIndex": 1,
+        "explanationUrdu": "یہاں شاعر طنزیہ انداز میں سیاسی دور کی تبدیلی کی پیش گوئی کر رہے ہیں۔ ان کا کہنا ہے کہ آنے والے وقت میں لوگ اپنی اولاد کی پرواہ کرنے کے بجائے سیاسی عہدوں اور کونسل کی رکنیت کے حصول کے لیے ووٹ کو زیادہ اہمیت دیں گے۔",
+        "englishTranslation": "Now that era is coming that instead of children, for the membership of the council, they will desire votes.",
+        "difficultWords": [
+          {
+            "term": "دَور",
+            "meaningUrdu": "زمانہ"
+          },
+          {
+            "term": "عوَض",
+            "meaningUrdu": "بدلے میں"
+          },
+          {
+            "term": "ممبری",
+            "meaningUrdu": "رکنیت"
+          }
+        ]
+      }
+    ],
+    "reflectionQuestion": "How does the poet use the concept of changing social and political values to critique the priorities of his contemporary society?",
+    "takeaway": "The poem serves as a satirical commentary on the shifting moral and political landscape, suggesting that societal values and personal priorities are subject to transformation over time.",
+    "themes": [
+      "Social Change",
+      "Satire",
+      "Political Awareness",
+      "Shifting Values"
+    ],
+    "historicalContext": {
+      "period": "1908 onwards",
+      "place": "Unknown",
+      "summaryUrdu": "یہ نظم بانگِ درا کے تیسرے حصے 'ظریفانہ' میں شامل ہے۔ یہ حصہ ۱۹۰۸ء کے بعد کی تخلیقات پر مشتمل ہے، جس میں شاعر نے طنزیہ انداز میں سماجی و سیاسی حالات کا جائزہ لیا ہے۔",
+      "summaryEnglish": "This poem is included in the third part of Bang-e-Dara titled 'Zarifana'. This section consists of works from 1908 onwards, in which the poet examines social and political conditions through a satirical lens.",
+      "confidence": "likely",
+      "sourceNote": "Context derived from the collection title and publication metadata provided by Iqbal Academy Pakistan."
+    },
+    "editorialWarnings": [
+      "The interpretation of 'Zarifana' (satirical) verses requires caution as they often employ hyperbole for social critique.",
+      "The specific historical event or political council referenced is not explicitly named in the text and remains a matter of historical inference."
+    ]
+  }
+}

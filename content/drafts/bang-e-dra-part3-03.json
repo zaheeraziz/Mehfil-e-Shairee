@@ -1,0 +1,235 @@
+{
+  "schemaVersion": 1,
+  "id": "bang-e-dra-part3-03",
+  "status": "draft",
+  "generatedAt": "2026-12-30T05:23:51.794Z",
+  "generator": {
+    "provider": "google-gemini-ai-studio",
+    "model": "gemini-3.1-flash-lite"
+  },
+  "usage": {
+    "source": "generateContent.usageMetadata",
+    "inputTokens": 849,
+    "cachedInputTokens": 0,
+    "outputTokens": 1258,
+    "thinkingTokens": 0,
+    "totalTokens": 2107
+  },
+  "cost": {
+    "currency": "USD",
+    "tier": "paid-standard",
+    "inputUsd": 0.00021225,
+    "uncachedInputUsd": 0.00021225,
+    "cachedInputUsd": 0,
+    "outputUsd": 0.001887,
+    "totalUsd": 0.00209925,
+    "rates": {
+      "inputPerMillionTokens": 0.25,
+      "cachedInputPerMillionTokens": 0.025,
+      "outputPerMillionTokens": 1.5,
+      "outputIncludesThinking": true
+    },
+    "pricingCheckedOn": "2026-06-25",
+    "pricingSourceUrl": "https://ai.google.dev/gemini-api/docs/pricing"
+  },
+  "source": {
+    "id": "bang-e-dra-part3-03",
+    "title": "دو ستارے",
+    "sourceUrl": "https://www.allamaiqbal.com/poetry.php?bookbup=22&conType=ur&lang=4&lang_code=ur&orderno=96",
+    "legacySourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bang/text/part03/03.htm",
+    "sequence": 96,
+    "section": {
+      "key": "part3",
+      "kind": "poem",
+      "collection": "بانگِ درا · حصہ سوم (۱۹۰۸ء سے)"
+    },
+    "collection": "بانگِ درا · حصہ سوم (۱۹۰۸ء سے)",
+    "sourceChecked": true,
+    "importStatus": "reviewed_against_iqbal_academy_html",
+    "reviewNotes": [
+      "Promoted from full-book Academy import for batch generation.",
+      "Generated explanation, translation, context, and word meanings still require editorial review before public use."
+    ],
+    "lineCount": 12,
+    "comparedLineCount": 12,
+    "verses": [
+      {
+        "lines": [
+          "آئے جو قِراں میں دو ستارے",
+          "کہنے لگا ایک، دوسرے سے"
+        ],
+        "stanza": 1
+      },
+      {
+        "lines": [
+          "یہ وصل مدام ہو تو کیا خوب",
+          "انجامِ خرام ہو تو کیا خوب"
+        ],
+        "stanza": 1
+      },
+      {
+        "lines": [
+          "تھوڑا سا جو مہرباں فلک ہو",
+          "ہم دونوں کی ایک ہی چمک ہو"
+        ],
+        "stanza": 1
+      },
+      {
+        "lines": [
+          "لیکن یہ وصال کی تمنّا",
+          "پیغامِ فراق تھی سراپا"
+        ],
+        "stanza": 2
+      },
+      {
+        "lines": [
+          "گردش تاروں کا ہے مقدّر",
+          "ہر ایک کی راہ ہے مقرّر"
+        ],
+        "stanza": 2
+      },
+      {
+        "lines": [
+          "ہے خواب ثباتِ آشنائی",
+          "آئین جہاں کا ہے جُدائی"
+        ],
+        "stanza": 2
+      }
+    ],
+    "verification": {
+      "source": "Iqbal Academy Pakistan Unicode HTML",
+      "checkedOn": "2026-12-30",
+      "note": "Promoted from the full-book Academy import for batch generation."
+    }
+  },
+  "annotations": {
+    "verseAnnotations": [
+      {
+        "verseIndex": 0,
+        "explanationUrdu": "اس شعر میں دو ستاروں کے ملاپ کا منظر پیش کیا گیا ہے جہاں وہ ایک دوسرے سے ہم کلام ہیں۔ یہ ایک تمثیلی انداز ہے جس میں ستاروں کی حرکت کو انسانی جذبات سے جوڑا گیا ہے۔",
+        "englishTranslation": "When two stars came into conjunction, one began to say to the other:",
+        "difficultWords": [
+          {
+            "term": "قِراں",
+            "meaningUrdu": "ملاپ"
+          }
+        ]
+      },
+      {
+        "verseIndex": 1,
+        "explanationUrdu": "ایک ستارہ دوسرے سے خواہش کا اظہار کر رہا ہے کہ کاش یہ ملاپ ہمیشہ قائم رہے اور ان کی حرکت کا انجام بھی ایک ساتھ ہو۔",
+        "englishTranslation": "How wonderful it would be if this union were eternal, how wonderful if this were the end of our journey.",
+        "difficultWords": [
+          {
+            "term": "وصل",
+            "meaningUrdu": "ملاپ"
+          },
+          {
+            "term": "مدام",
+            "meaningUrdu": "ہمیشہ"
+          },
+          {
+            "term": "انجامِ خرام",
+            "meaningUrdu": "چلنے کا اختتام"
+          }
+        ]
+      },
+      {
+        "verseIndex": 2,
+        "explanationUrdu": "ستارہ تمنا کرتا ہے کہ اگر آسمان ان پر مہربان ہو جائے تو وہ دونوں ہمیشہ ایک ساتھ چمکتے رہیں۔",
+        "englishTranslation": "If the sky were a little kind, we both would have but one radiance.",
+        "difficultWords": [
+          {
+            "term": "مہرباں",
+            "meaningUrdu": "رحم کرنے والا"
+          },
+          {
+            "term": "فلک",
+            "meaningUrdu": "آسمان"
+          }
+        ]
+      },
+      {
+        "verseIndex": 3,
+        "explanationUrdu": "یہاں شاعر بتاتا ہے کہ ستاروں کی یہ خواہش دراصل ان کی جدائی کا پیش خیمہ ثابت ہوئی۔",
+        "englishTranslation": "But this desire for union was entirely a message of separation.",
+        "difficultWords": [
+          {
+            "term": "وصال",
+            "meaningUrdu": "ملاپ"
+          },
+          {
+            "term": "تمنّا",
+            "meaningUrdu": "خواہش"
+          },
+          {
+            "term": "فراق",
+            "meaningUrdu": "جدائی"
+          },
+          {
+            "term": "سراپا",
+            "meaningUrdu": "مکمل طور پر"
+          }
+        ]
+      },
+      {
+        "verseIndex": 4,
+        "explanationUrdu": "کائنات کے اصول کے مطابق ستاروں کا گردش کرنا ان کی تقدیر ہے اور ہر ایک کا راستہ پہلے سے طے شدہ ہے۔",
+        "englishTranslation": "The movement of stars is their destiny, the path of each is fixed.",
+        "difficultWords": [
+          {
+            "term": "گردش",
+            "meaningUrdu": "گھومنا"
+          },
+          {
+            "term": "مقدّر",
+            "meaningUrdu": "قسمت"
+          },
+          {
+            "term": "مقرّر",
+            "meaningUrdu": "طے شدہ"
+          }
+        ]
+      },
+      {
+        "verseIndex": 5,
+        "explanationUrdu": "شاعر کہتا ہے کہ دو چیزوں کا ہمیشہ ساتھ رہنا صرف ایک خواب ہے، کیونکہ دنیا کا قانون جدائی پر مبنی ہے۔",
+        "englishTranslation": "The stability of companionship is a dream; the law of the world is separation.",
+        "difficultWords": [
+          {
+            "term": "ثبات",
+            "meaningUrdu": "پائیداری"
+          },
+          {
+            "term": "آئین",
+            "meaningUrdu": "قانون"
+          },
+          {
+            "term": "جُدائی",
+            "meaningUrdu": "الگ ہونا"
+          }
+        ]
+      }
+    ],
+    "reflectionQuestion": "How does the poet use the movement of celestial bodies to comment on the nature of human relationships?",
+    "takeaway": "The poem suggests that change and separation are fundamental laws of the universe, making the desire for permanent union an idealistic dream.",
+    "themes": [
+      "Destiny",
+      "Transience",
+      "Cosmic Order",
+      "Separation"
+    ],
+    "historicalContext": {
+      "period": "1908 onwards",
+      "place": "Unknown",
+      "summaryUrdu": "یہ نظم بانگِ درا کے تیسرے حصے میں شامل ہے جو ۱۹۰۸ء کے بعد کی تخلیقات پر مشتمل ہے۔",
+      "summaryEnglish": "This poem is included in the third part of Bang-e-Dara, which contains works written from 1908 onwards.",
+      "confidence": "likely",
+      "sourceNote": "Context derived from the collection title provided in the source metadata."
+    },
+    "editorialWarnings": [
+      "The interpretation of the stars as a metaphor for human relationships is a common literary reading but remains an interpretation.",
+      "The exact date and place of composition for this specific poem are not explicitly stated in the provided metadata."
+    ]
+  }
+}

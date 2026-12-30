@@ -1,0 +1,142 @@
+{
+  "schemaVersion": 1,
+  "id": "bang-e-dra-part3-zarifana-02",
+  "status": "draft",
+  "generatedAt": "2026-12-30T05:50:48.654Z",
+  "generator": {
+    "provider": "google-gemini-ai-studio",
+    "model": "gemini-3.1-flash-lite"
+  },
+  "usage": {
+    "source": "generateContent.usageMetadata",
+    "inputTokens": 802,
+    "cachedInputTokens": 0,
+    "outputTokens": 730,
+    "thinkingTokens": 0,
+    "totalTokens": 1532
+  },
+  "cost": {
+    "currency": "USD",
+    "tier": "paid-standard",
+    "inputUsd": 0.0002005,
+    "uncachedInputUsd": 0.0002005,
+    "cachedInputUsd": 0,
+    "outputUsd": 0.001095,
+    "totalUsd": 0.0012955,
+    "rates": {
+      "inputPerMillionTokens": 0.25,
+      "cachedInputPerMillionTokens": 0.025,
+      "outputPerMillionTokens": 1.5,
+      "outputIncludesThinking": true
+    },
+    "pricingCheckedOn": "2026-06-25",
+    "pricingSourceUrl": "https://ai.google.dev/gemini-api/docs/pricing"
+  },
+  "source": {
+    "id": "bang-e-dra-part3-zarifana-02",
+    "title": "لڑکیاں پڑھ رہی ہیں انگریزی",
+    "sourceUrl": "https://www.allamaiqbal.com/poetry.php?bookbup=22&conType=ur&lang=4&lang_code=ur&orderno=173",
+    "legacySourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bang/text/part03/Zarifana/02.htm",
+    "sequence": 173,
+    "section": {
+      "key": "part3-zarifana",
+      "kind": "zarifana",
+      "collection": "بانگِ درا · حصہ سوم (۱۹۰۸ء سے) · ظریفانہ"
+    },
+    "collection": "بانگِ درا · حصہ سوم (۱۹۰۸ء سے) · ظریفانہ",
+    "sourceChecked": true,
+    "importStatus": "reviewed_against_iqbal_academy_html",
+    "reviewNotes": [
+      "Promoted from full-book Academy import for batch generation.",
+      "Generated explanation, translation, context, and word meanings still require editorial review before public use."
+    ],
+    "lineCount": 6,
+    "comparedLineCount": 6,
+    "verses": [
+      {
+        "lines": [
+          "لڑکیاں پڑھ رہی ہیں انگریزی",
+          "ڈھُونڈ لی قوم نے فلاح کی راہ"
+        ]
+      },
+      {
+        "lines": [
+          "روشِ مغربی ہے مدِّنظر",
+          "وضعِ مشرق کو جانتے ہیں گُناہ"
+        ]
+      },
+      {
+        "lines": [
+          "یہ ڈراما دِکھائے گا کیا سِین",
+          "پردہ اُٹھنے کی منتظرِ ہے نگاہ"
+        ]
+      }
+    ],
+    "verification": {
+      "source": "Iqbal Academy Pakistan Unicode HTML",
+      "checkedOn": "2026-12-30",
+      "note": "Promoted from the full-book Academy import for batch generation."
+    }
+  },
+  "annotations": {
+    "verseAnnotations": [
+      {
+        "verseIndex": 0,
+        "explanationUrdu": "اس شعر میں شاعر طنزیہ انداز میں اس وقت کے معاشرتی رجحان کی طرف اشارہ کر رہے ہیں جہاں انگریزی تعلیم کو قوم کی کامیابی کا واحد ذریعہ سمجھا جانے لگا تھا۔",
+        "englishTranslation": "Girls are studying English; the nation has found the path to prosperity.",
+        "difficultWords": [
+          {
+            "term": "فلاح",
+            "meaningUrdu": "کامیابی، بھلائی"
+          }
+        ]
+      },
+      {
+        "verseIndex": 1,
+        "explanationUrdu": "یہاں مغربی طرزِ زندگی کی تقلید اور مشرقی روایات سے دوری پر تنقید کی گئی ہے، جہاں اپنی تہذیب کو غلط سمجھا جانے لگا تھا۔",
+        "englishTranslation": "The Western way is in view; they consider the Eastern style a sin.",
+        "difficultWords": [
+          {
+            "term": "روش",
+            "meaningUrdu": "طریقہ، انداز"
+          },
+          {
+            "term": "وضع",
+            "meaningUrdu": "طرز، ہیئت"
+          }
+        ]
+      },
+      {
+        "verseIndex": 2,
+        "explanationUrdu": "شاعر اس صورتحال کو ایک ڈرامے سے تشبیہ دے رہے ہیں اور یہ جاننے کے متجسس ہیں کہ اس طرزِ عمل کا حتمی نتیجہ کیا نکلے گا۔",
+        "englishTranslation": "What scene will this drama show; the eye is waiting for the curtain to rise.",
+        "difficultWords": [
+          {
+            "term": "منتظر",
+            "meaningUrdu": "انتظار کرنے والا"
+          }
+        ]
+      }
+    ],
+    "reflectionQuestion": "How does the poet use the metaphor of a 'drama' to express his concern about the changing social values of his time?",
+    "takeaway": "The poem reflects a critical perspective on the rapid adoption of Western education and culture at the expense of traditional Eastern values during the early 20th century.",
+    "themes": [
+      "Social change",
+      "Westernization",
+      "Cultural identity",
+      "Satire"
+    ],
+    "historicalContext": {
+      "period": "1908 onwards",
+      "place": "Unknown",
+      "summaryUrdu": "یہ نظم بانگِ درا کے تیسرے حصے 'ظریفانہ' میں شامل ہے جو ۱۹۰۸ء کے بعد کی تخلیقات پر مشتمل ہے۔",
+      "summaryEnglish": "This poem is included in the third part of Bang-e-Dara titled 'Zarifana', which consists of works written from 1908 onwards.",
+      "confidence": "likely",
+      "sourceNote": "Context derived from the collection title and publication metadata provided by Iqbal Academy Pakistan."
+    },
+    "editorialWarnings": [
+      "The interpretation of 'drama' as a critique of societal change is a literary reading and may not represent the poet's singular intent.",
+      "The historical context is based on the collection's general timeline and does not specify the exact date or location of this poem's composition."
+    ]
+  }
+}

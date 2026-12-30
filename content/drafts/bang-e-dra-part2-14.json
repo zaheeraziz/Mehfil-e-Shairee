@@ -1,0 +1,241 @@
+{
+  "schemaVersion": 1,
+  "id": "bang-e-dra-part2-14",
+  "status": "draft",
+  "generatedAt": "2026-12-30T05:16:50.584Z",
+  "generator": {
+    "provider": "google-gemini-ai-studio",
+    "model": "gemini-3.1-flash-lite"
+  },
+  "usage": {
+    "source": "generateContent.usageMetadata",
+    "inputTokens": 918,
+    "cachedInputTokens": 0,
+    "outputTokens": 1522,
+    "thinkingTokens": 0,
+    "totalTokens": 2440
+  },
+  "cost": {
+    "currency": "USD",
+    "tier": "paid-standard",
+    "inputUsd": 0.0002295,
+    "uncachedInputUsd": 0.0002295,
+    "cachedInputUsd": 0,
+    "outputUsd": 0.002283,
+    "totalUsd": 0.0025125,
+    "rates": {
+      "inputPerMillionTokens": 0.25,
+      "cachedInputPerMillionTokens": 0.025,
+      "outputPerMillionTokens": 1.5,
+      "outputIncludesThinking": true
+    },
+    "pricingCheckedOn": "2026-06-25",
+    "pricingSourceUrl": "https://ai.google.dev/gemini-api/docs/pricing"
+  },
+  "source": {
+    "id": "bang-e-dra-part2-14",
+    "title": "کوششِ ناتمام",
+    "sourceUrl": "https://www.allamaiqbal.com/poetry.php?bookbup=22&conType=ur&lang=4&lang_code=ur&orderno=76",
+    "legacySourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bang/text/part02/14.htm",
+    "sequence": 76,
+    "section": {
+      "key": "part2",
+      "kind": "poem",
+      "collection": "بانگِ درا · حصہ دوم (۱۹۰۵ء سے ۱۹۰۸ء تک)"
+    },
+    "collection": "بانگِ درا · حصہ دوم (۱۹۰۵ء سے ۱۹۰۸ء تک)",
+    "sourceChecked": true,
+    "importStatus": "reviewed_against_iqbal_academy_html",
+    "reviewNotes": [
+      "Promoted from full-book Academy import for batch generation.",
+      "Generated explanation, translation, context, and word meanings still require editorial review before public use."
+    ],
+    "lineCount": 12,
+    "comparedLineCount": 12,
+    "verses": [
+      {
+        "lines": [
+          "فُرقتِ آفتاب میں کھاتی ہے پیچ و تاب صُبح",
+          "چشمِ شفَق ہے خوں فشاں اخترِ شام کے لیے"
+        ]
+      },
+      {
+        "lines": [
+          "رہتی ہے قیسِ روز کو لیلیِ شام کی ہوس",
+          "اخترِ صبح مضطرب تابِ دوام کے لیے"
+        ]
+      },
+      {
+        "lines": [
+          "کہتا تھا قطبِ آسماں قافلۂ نجوم سے",
+          "ہمرہو، میں ترس گیا لُطفِ خرام کے لیے"
+        ]
+      },
+      {
+        "lines": [
+          "سوتوں کو ندّیوں کا شوق، بحر کا ندّیوں کو عشق",
+          "موجۂ بحر کو تپش ماہِ تمام کے لیے"
+        ]
+      },
+      {
+        "lines": [
+          "حُسنِ ازل کہ پردۂ لالہ و گُل میں ہے نہاں",
+          "کہتے ہیں بے قرار ہے جلوۂ عام کے لیے"
+        ]
+      },
+      {
+        "lines": [
+          "رازِ حیات پُوچھ لے خِضرِ خجستہ گام سے",
+          "زندہ ہر ایک چیز ہے کوششِ نا تمام سے"
+        ]
+      }
+    ],
+    "verification": {
+      "source": "Iqbal Academy Pakistan Unicode HTML",
+      "checkedOn": "2026-12-30",
+      "note": "Promoted from the full-book Academy import for batch generation."
+    }
+  },
+  "annotations": {
+    "verseAnnotations": [
+      {
+        "verseIndex": 0,
+        "explanationUrdu": "اس شعر میں صبح کی کیفیت کو سورج کی جدائی کے غم سے تعبیر کیا گیا ہے۔ شفق کی سرخی کو خون بہانے والی آنکھ سے تشبیہ دی گئی ہے جو شام کے ستارے کے انتظار میں ہے۔",
+        "englishTranslation": "In the separation of the sun, the morning writhes in agony; the eye of the twilight is shedding blood for the evening star.",
+        "difficultWords": [
+          {
+            "term": "فُرقتِ",
+            "meaningUrdu": "جدائی"
+          },
+          {
+            "term": "پیچ و تاب",
+            "meaningUrdu": "تڑپ"
+          },
+          {
+            "term": "خوں فشاں",
+            "meaningUrdu": "خون بہانے والی"
+          }
+        ]
+      },
+      {
+        "verseIndex": 1,
+        "explanationUrdu": "دن کو شام کی خواہش رہتی ہے اور صبح کا ستارہ ہمیشہ رہنے والی روشنی کے لیے بے چین ہے۔ یہاں فطری مظاہر کو انسانی جذبات کے ساتھ جوڑا گیا ہے۔",
+        "englishTranslation": "The day-Qais desires the Laila of the evening; the morning star is restless for eternal radiance.",
+        "difficultWords": [
+          {
+            "term": "قیسِ روز",
+            "meaningUrdu": "دن کا عاشق"
+          },
+          {
+            "term": "لیلیِ شام",
+            "meaningUrdu": "شام کی محبوبہ"
+          },
+          {
+            "term": "مضطرب",
+            "meaningUrdu": "بے چین"
+          },
+          {
+            "term": "تابِ دوام",
+            "meaningUrdu": "ہمیشہ رہنے والی روشنی"
+          }
+        ]
+      },
+      {
+        "verseIndex": 2,
+        "explanationUrdu": "قطب ستارہ ستاروں کے قافلے سے مخاطب ہو کر اپنی تنہائی اور چلنے پھرنے کی خواہش کا اظہار کر رہا ہے۔",
+        "englishTranslation": "The pole star was saying to the caravan of stars: 'Accompany me, I have longed for the pleasure of walking.'",
+        "difficultWords": [
+          {
+            "term": "قطبِ آسماں",
+            "meaningUrdu": "آسمان کا قطبی ستارہ"
+          },
+          {
+            "term": "قافلۂ نجوم",
+            "meaningUrdu": "ستاروں کا گروہ"
+          },
+          {
+            "term": "لُطفِ خرام",
+            "meaningUrdu": "چلنے کا مزہ"
+          }
+        ]
+      },
+      {
+        "verseIndex": 3,
+        "explanationUrdu": "کائنات کی ہر چیز کسی نہ کسی دوسری چیز کی متلاشی ہے۔ ندیاں سمندر کی طرف اور سمندر کی لہریں چاند کی طرف کھنچی چلی جاتی ہیں۔",
+        "englishTranslation": "The sleeping ones yearn for streams, the streams for the ocean, and the ocean's wave is restless for the full moon.",
+        "difficultWords": [
+          {
+            "term": "بحر",
+            "meaningUrdu": "سمندر"
+          },
+          {
+            "term": "موجۂ",
+            "meaningUrdu": "لہر"
+          },
+          {
+            "term": "ماہِ تمام",
+            "meaningUrdu": "پورا چاند"
+          }
+        ]
+      },
+      {
+        "verseIndex": 4,
+        "explanationUrdu": "ازلی حسن جو پھولوں اور کلیوں میں چھپا ہوا ہے، وہ خود کو عام جلوہ گری کے لیے بے قرار محسوس کرتا ہے۔",
+        "englishTranslation": "The eternal beauty that is hidden in the veil of tulips and flowers is said to be restless for a public manifestation.",
+        "difficultWords": [
+          {
+            "term": "حُسنِ ازل",
+            "meaningUrdu": "شروعاتی حسن"
+          },
+          {
+            "term": "نہاں",
+            "meaningUrdu": "چھپا ہوا"
+          },
+          {
+            "term": "جلوۂ عام",
+            "meaningUrdu": "سب کے سامنے ظاہر ہونا"
+          }
+        ]
+      },
+      {
+        "verseIndex": 5,
+        "explanationUrdu": "شاعر کہتا ہے کہ زندگی کا راز خضر جیسے رہبر سے پوچھو، جس کا نچوڑ یہ ہے کہ ہر چیز اپنی نامکمل کوششوں کے ذریعے ہی زندہ ہے۔",
+        "englishTranslation": "Ask the secret of life from the auspicious-footed Khizr; everything is alive because of an incomplete struggle.",
+        "difficultWords": [
+          {
+            "term": "رازِ حیات",
+            "meaningUrdu": "زندگی کا بھید"
+          },
+          {
+            "term": "خِضرِ خجستہ گام",
+            "meaningUrdu": "مبارک قدموں والا خضر"
+          },
+          {
+            "term": "کوششِ نا تمام",
+            "meaningUrdu": "نامکمل کوشش"
+          }
+        ]
+      }
+    ],
+    "reflectionQuestion": "How does the poem's portrayal of nature as a collection of restless, longing entities change your perspective on the concept of 'struggle' in life?",
+    "takeaway": "The poem suggests that life is defined by constant movement and longing; it is the incomplete nature of our efforts that keeps the spark of life alive.",
+    "themes": [
+      "Longing",
+      "Nature",
+      "Eternal struggle",
+      "Life's purpose"
+    ],
+    "historicalContext": {
+      "period": "1905-1908",
+      "place": "Unknown",
+      "summaryUrdu": "یہ نظم بانگِ درا کے دوسرے حصے میں شامل ہے جو ۱۹۰۵ء سے ۱۹۰۸ء کے دوران شائع ہوئی۔",
+      "summaryEnglish": "This poem is included in the second part of Bang-e-Dara, which covers the period from 1905 to 1908.",
+      "confidence": "likely",
+      "sourceNote": "Context derived from the collection title provided in the source metadata."
+    },
+    "editorialWarnings": [
+      "The interpretation of 'Koshish-e-Natamam' as a philosophical necessity for life is a common literary reading but remains an interpretation.",
+      "The identification of specific celestial bodies as metaphors for human emotions is based on poetic convention rather than explicit textual definition."
+    ]
+  }
+}

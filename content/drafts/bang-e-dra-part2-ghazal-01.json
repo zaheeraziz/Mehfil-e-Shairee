@@ -1,0 +1,175 @@
+{
+  "schemaVersion": 1,
+  "id": "bang-e-dra-part2-ghazal-01",
+  "status": "draft",
+  "generatedAt": "2026-12-30T05:23:00.881Z",
+  "generator": {
+    "provider": "google-gemini-ai-studio",
+    "model": "gemini-3.1-flash-lite"
+  },
+  "usage": {
+    "source": "generateContent.usageMetadata",
+    "inputTokens": 863,
+    "cachedInputTokens": 0,
+    "outputTokens": 1027,
+    "thinkingTokens": 0,
+    "totalTokens": 1890
+  },
+  "cost": {
+    "currency": "USD",
+    "tier": "paid-standard",
+    "inputUsd": 0.00021575,
+    "uncachedInputUsd": 0.00021575,
+    "cachedInputUsd": 0,
+    "outputUsd": 0.0015404999999999998,
+    "totalUsd": 0.0017562499999999998,
+    "rates": {
+      "inputPerMillionTokens": 0.25,
+      "cachedInputPerMillionTokens": 0.025,
+      "outputPerMillionTokens": 1.5,
+      "outputIncludesThinking": true
+    },
+    "pricingCheckedOn": "2026-06-25",
+    "pricingSourceUrl": "https://ai.google.dev/gemini-api/docs/pricing"
+  },
+  "source": {
+    "id": "bang-e-dra-part2-ghazal-01",
+    "title": "زندگی انساں کی اک دَم کے سوا کچھ بھی نہیں",
+    "sourceUrl": "https://www.allamaiqbal.com/poetry.php?bookbup=22&conType=ur&lang=4&lang_code=ur&orderno=87",
+    "legacySourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bang/text/part02/Ghazals/01.htm",
+    "sequence": 87,
+    "section": {
+      "key": "part2-ghazal",
+      "kind": "ghazal",
+      "collection": "بانگِ درا · حصہ دوم (۱۹۰۵ء سے ۱۹۰۸ء تک) · غزلیات"
+    },
+    "collection": "بانگِ درا · حصہ دوم (۱۹۰۵ء سے ۱۹۰۸ء تک) · غزلیات",
+    "sourceChecked": true,
+    "importStatus": "reviewed_against_iqbal_academy_html",
+    "reviewNotes": [
+      "Promoted from full-book Academy import for batch generation.",
+      "Generated explanation, translation, context, and word meanings still require editorial review before public use."
+    ],
+    "lineCount": 8,
+    "comparedLineCount": 8,
+    "verses": [
+      {
+        "lines": [
+          "زندگی انساں کی اک دَم کے سوا کچھ بھی نہیں",
+          "دَم ہوا کی موج ہے، رم کے سوا کچھ بھی نہیں"
+        ]
+      },
+      {
+        "lines": [
+          "گُل تبسّم کہہ رہا تھا زندگانی کو مگر",
+          "شمع بولی، گِریۂ غم کے سوا کچھ بھی نہیں"
+        ]
+      },
+      {
+        "lines": [
+          "رازِ ہستی راز ہے جب تک کوئی محرم نہ ہو",
+          "کھُل گیا جس دَم تو محرم کے سوا کچھ بھی نہیں"
+        ]
+      },
+      {
+        "lines": [
+          "زائرانِ کعبہ سے اقبالؔ یہ پُوچھے کوئی",
+          "کیا حرم کا تحفہ زمزم کے سوا کچھ بھی نہیں"
+        ]
+      }
+    ],
+    "verification": {
+      "source": "Iqbal Academy Pakistan Unicode HTML",
+      "checkedOn": "2026-12-30",
+      "note": "Promoted from the full-book Academy import for batch generation."
+    }
+  },
+  "annotations": {
+    "verseAnnotations": [
+      {
+        "verseIndex": 0,
+        "explanationUrdu": "اس شعر میں شاعر انسانی زندگی کی مختصر مدت اور اس کی بے ثباتی کی طرف اشارہ کر رہے ہیں۔ زندگی کو ایک سانس کی مانند قرار دیا گیا ہے جو ہوا کی لہر کی طرح گزر جاتی ہے۔",
+        "englishTranslation": "Human life is nothing more than a single breath; a breath is a wave of air, nothing more than a fleeting moment.",
+        "difficultWords": [
+          {
+            "term": "دَم",
+            "meaningUrdu": "سانس"
+          },
+          {
+            "term": "موج",
+            "meaningUrdu": "لہر"
+          },
+          {
+            "term": "رَم",
+            "meaningUrdu": "گزر جانا یا تیزی سے نکل جانا"
+          }
+        ]
+      },
+      {
+        "verseIndex": 1,
+        "explanationUrdu": "یہاں زندگی کے دو متضاد پہلوؤں کا ذکر ہے۔ پھول مسکراہٹ کے ذریعے زندگی کو خوشگوار قرار دیتا ہے، جبکہ شمع اسے غم کے آنسوؤں سے تعبیر کرتی ہے۔",
+        "englishTranslation": "The flower was calling life a smile, but the candle said it is nothing more than the weeping of grief.",
+        "difficultWords": [
+          {
+            "term": "تبسّم",
+            "meaningUrdu": "مسکراہٹ"
+          },
+          {
+            "term": "گِریۂ",
+            "meaningUrdu": "رونا یا آنسو"
+          }
+        ]
+      },
+      {
+        "verseIndex": 2,
+        "explanationUrdu": "شاعر کہتے ہیں کہ کائنات کا راز تب تک راز ہی رہتا ہے جب تک اسے سمجھنے والا کوئی نہ ہو۔ جب حقیقت کھل جائے تو پھر راز باقی نہیں رہتا۔",
+        "englishTranslation": "The secret of existence is a secret as long as there is no confidant; the moment it is revealed, it is nothing more than the confidant.",
+        "difficultWords": [
+          {
+            "term": "رازِ ہستی",
+            "meaningUrdu": "زندگی کا بھید"
+          },
+          {
+            "term": "محرم",
+            "meaningUrdu": "جاننے والا یا رازدار"
+          }
+        ]
+      },
+      {
+        "verseIndex": 3,
+        "explanationUrdu": "اقبال یہاں کعبہ کے زائرین سے سوال کرتے ہیں کہ کیا ان کی زیارت کا حاصل صرف زمزم کا پانی ہی ہے، یا اس سے بڑھ کر بھی کچھ ہے۔",
+        "englishTranslation": "Let someone ask the pilgrims of the Kaaba, Iqbal; is the gift of the sanctuary nothing more than Zamzam?",
+        "difficultWords": [
+          {
+            "term": "زائرانِ",
+            "meaningUrdu": "زیارت کرنے والے"
+          },
+          {
+            "term": "حرم",
+            "meaningUrdu": "مقدس مقام"
+          }
+        ]
+      }
+    ],
+    "reflectionQuestion": "How does the poet's comparison of life to a breath and a wave influence your perspective on the value of time?",
+    "takeaway": "The poem explores the fleeting nature of existence and the subjective ways in which life is perceived, ranging from joy to sorrow.",
+    "themes": [
+      "Transience of life",
+      "Subjectivity of experience",
+      "Spiritual inquiry",
+      "Philosophical reflection"
+    ],
+    "historicalContext": {
+      "period": "1905-1908",
+      "place": "Unknown",
+      "summaryUrdu": "یہ کلام بانگِ درا کے حصہ دوم میں شامل ہے جو ۱۹۰۵ء سے ۱۹۰۸ء کے دوران لکھی گئی غزلیات پر مشتمل ہے۔",
+      "summaryEnglish": "This poem is included in the second part of Bang-e-Dara, which consists of ghazals written between 1905 and 1908.",
+      "confidence": "likely",
+      "sourceNote": "Context derived from the collection title provided in the source metadata."
+    },
+    "editorialWarnings": [
+      "The interpretation of 'محرم' in the third verse as a 'confidant' is one of several possible readings and should be reviewed for theological nuance.",
+      "The historical context is based on the collection publication period and does not specify the exact date of composition for this specific ghazal."
+    ]
+  }
+}

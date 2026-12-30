@@ -1,0 +1,256 @@
+{
+  "schemaVersion": 1,
+  "id": "bang-e-dra-part2-ghazal-04",
+  "status": "draft",
+  "generatedAt": "2026-12-30T05:23:17.077Z",
+  "generator": {
+    "provider": "google-gemini-ai-studio",
+    "model": "gemini-3.1-flash-lite"
+  },
+  "usage": {
+    "source": "generateContent.usageMetadata",
+    "inputTokens": 1029,
+    "cachedInputTokens": 0,
+    "outputTokens": 1699,
+    "thinkingTokens": 0,
+    "totalTokens": 2728
+  },
+  "cost": {
+    "currency": "USD",
+    "tier": "paid-standard",
+    "inputUsd": 0.00025725,
+    "uncachedInputUsd": 0.00025725,
+    "cachedInputUsd": 0,
+    "outputUsd": 0.0025485,
+    "totalUsd": 0.00280575,
+    "rates": {
+      "inputPerMillionTokens": 0.25,
+      "cachedInputPerMillionTokens": 0.025,
+      "outputPerMillionTokens": 1.5,
+      "outputIncludesThinking": true
+    },
+    "pricingCheckedOn": "2026-06-25",
+    "pricingSourceUrl": "https://ai.google.dev/gemini-api/docs/pricing"
+  },
+  "source": {
+    "id": "bang-e-dra-part2-ghazal-04",
+    "title": "چمک تیری عیاں بجلی میں، آتش میں، شرارے میں",
+    "sourceUrl": "https://www.allamaiqbal.com/poetry.php?bookbup=22&conType=ur&lang=4&lang_code=ur&orderno=90",
+    "legacySourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bang/text/part02/Ghazals/04.htm",
+    "sequence": 90,
+    "section": {
+      "key": "part2-ghazal",
+      "kind": "ghazal",
+      "collection": "بانگِ درا · حصہ دوم (۱۹۰۵ء سے ۱۹۰۸ء تک) · غزلیات"
+    },
+    "collection": "بانگِ درا · حصہ دوم (۱۹۰۵ء سے ۱۹۰۸ء تک) · غزلیات",
+    "sourceChecked": true,
+    "importStatus": "reviewed_against_iqbal_academy_html",
+    "reviewNotes": [
+      "Promoted from full-book Academy import for batch generation.",
+      "Generated explanation, translation, context, and word meanings still require editorial review before public use."
+    ],
+    "lineCount": 16,
+    "comparedLineCount": 16,
+    "verses": [
+      {
+        "lines": [
+          "چمک تیری عیاں بجلی میں، آتش میں، شرارے میں",
+          "جھلک تیری ہویدا چاند میں، سُورج میں، تارے میں"
+        ]
+      },
+      {
+        "lines": [
+          "بلندی آسمانوں میں، زمینوں میں تری پستی",
+          "روانی بحر میں، اُفتادگی تیری کنارے میں"
+        ]
+      },
+      {
+        "lines": [
+          "شریعت کیوں گریباں گیر ہو ذوقِ تکلّم کی",
+          "چھُپا جاتا ہوں اپنے دل کا مطلب استعارے میں"
+        ]
+      },
+      {
+        "lines": [
+          "جو ہے بیدار انساں میں وہ گہری نیند سوتا ہے",
+          "شجر میں، پھول میں، حیواں میں، پتھّر میں، ستارے میں"
+        ]
+      },
+      {
+        "lines": [
+          "مجھے پھُونکا ہے سوزِ قطرۂ اشکِ محبّت نے",
+          "غضب کی آگ تھی پانی کے چھوٹے سے شرارے میں"
+        ]
+      },
+      {
+        "lines": [
+          "نہیں جنسِ ثوابِ آخرت کی آرزو مجھ کو",
+          "وہ سوداگر ہُوں، مَیں نے نفع دیکھا ہے خسارے میں"
+        ]
+      },
+      {
+        "lines": [
+          "سکوں ناآشنا رہنا اسے سامانِ ہستی ہے",
+          "تڑپ کس دل کی یا رب چھُپ کے آ بیٹھی ہے پارے میں"
+        ]
+      },
+      {
+        "lines": [
+          "صدائے لن ترانی سُن کے اے اقبالؔ میں چُپ ہوں",
+          "تقاضوں کی کہاں طاقت ہے مجھ فُرقت کے مارے میں"
+        ]
+      }
+    ],
+    "verification": {
+      "source": "Iqbal Academy Pakistan Unicode HTML",
+      "checkedOn": "2026-12-30",
+      "note": "Promoted from the full-book Academy import for batch generation."
+    }
+  },
+  "annotations": {
+    "verseAnnotations": [
+      {
+        "verseIndex": 0,
+        "explanationUrdu": "اس شعر میں شاعر کائنات کے مظاہر میں خالق کی صفات کے جلوے دیکھ رہا ہے۔ بجلی، آگ اور شرارے کی چمک میں خدا کی قدرت کی جھلک محسوس کی جا رہی ہے۔",
+        "englishTranslation": "Your radiance is manifest in the lightning, in the fire, in the spark; Your reflection is evident in the moon, in the sun, in the star.",
+        "difficultWords": [
+          {
+            "term": "عیاں",
+            "meaningUrdu": "ظاہر"
+          },
+          {
+            "term": "ہویدا",
+            "meaningUrdu": "نمایاں"
+          }
+        ]
+      },
+      {
+        "verseIndex": 1,
+        "explanationUrdu": "شاعر کائنات کے تضادات میں بھی خدا کی حکمت کو تلاش کر رہا ہے۔ آسمان کی بلندی اور زمین کی پستی، سمندر کی روانی اور کنارے کی ٹھہراؤ میں اسی کی کاریگری نظر آتی ہے۔",
+        "englishTranslation": "Your loftiness is in the heavens, Your lowliness in the earths; Your flow is in the ocean, Your humility is in the shore.",
+        "difficultWords": [
+          {
+            "term": "بحر",
+            "meaningUrdu": "سمندر"
+          },
+          {
+            "term": "اُفتادگی",
+            "meaningUrdu": "عاجزی یا نیچائی"
+          }
+        ]
+      },
+      {
+        "verseIndex": 2,
+        "explanationUrdu": "شاعر یہاں اپنے اظہارِ خیال کی آزادی کی بات کر رہا ہے۔ وہ کہتا ہے کہ اگر وہ اپنے دل کی بات استعاروں میں کہتا ہے تو اس پر شریعت کی پابندی کیوں عائد کی جائے۔",
+        "englishTranslation": "Why should the law seize the collar of the desire to speak? I am hiding the meaning of my heart in a metaphor.",
+        "difficultWords": [
+          {
+            "term": "گریباں گیر",
+            "meaningUrdu": "دامن گیر یا پکڑنے والا"
+          },
+          {
+            "term": "استعارے",
+            "meaningUrdu": "مجازی اظہار"
+          }
+        ]
+      },
+      {
+        "verseIndex": 3,
+        "explanationUrdu": "یہاں شاعر کائنات کی ہر چیز میں ایک پوشیدہ زندگی یا شعور کی طرف اشارہ کر رہا ہے جو انسان میں بیدار ہے مگر دیگر اشیاء میں خوابیدہ ہے۔",
+        "englishTranslation": "That which is awake in man sleeps a deep sleep; in the tree, in the flower, in the animal, in the stone, in the star.",
+        "difficultWords": [
+          {
+            "term": "بیدار",
+            "meaningUrdu": "جاگا ہوا"
+          },
+          {
+            "term": "حیواں",
+            "meaningUrdu": "جانور"
+          }
+        ]
+      },
+      {
+        "verseIndex": 4,
+        "explanationUrdu": "شاعر محبت کے آنسو کی تاثیر بیان کر رہا ہے۔ وہ کہتا ہے کہ محبت کے ایک چھوٹے سے قطرے میں ایسی آگ تھی جس نے اسے جلا کر راکھ کر دیا۔",
+        "englishTranslation": "I have been consumed by the burning of a drop of the tear of love; there was a fierce fire in that small spark of water.",
+        "difficultWords": [
+          {
+            "term": "سوزِ",
+            "meaningUrdu": "جلن"
+          },
+          {
+            "term": "شرارے",
+            "meaningUrdu": "چنگاری"
+          }
+        ]
+      },
+      {
+        "verseIndex": 5,
+        "explanationUrdu": "شاعر دنیاوی نفع و نقصان کے روایتی تصور کو الٹ رہا ہے۔ وہ کہتا ہے کہ اسے آخرت کے ثواب کی پرواہ نہیں، بلکہ وہ خسارے میں بھی نفع ڈھونڈ لیتا ہے۔",
+        "englishTranslation": "I have no desire for the reward of the hereafter; I am such a merchant that I have seen profit in loss.",
+        "difficultWords": [
+          {
+            "term": "جنسِ",
+            "meaningUrdu": "سامان"
+          },
+          {
+            "term": "خسارے",
+            "meaningUrdu": "نقصان"
+          }
+        ]
+      },
+      {
+        "verseIndex": 6,
+        "explanationUrdu": "شاعر پارے کی بے چینی کا ذکر کر کے اپنے دل کی کیفیت بیان کر رہا ہے۔ وہ پوچھتا ہے کہ یہ تڑپ کس دل کی ہے جو پارے میں آ کر چھپ گئی ہے۔",
+        "englishTranslation": "To remain restless is the essence of its existence; whose heart's yearning, O Lord, has come and hidden itself in the mercury?",
+        "difficultWords": [
+          {
+            "term": "سکوں ناآشنا",
+            "meaningUrdu": "بے چین"
+          },
+          {
+            "term": "پارے",
+            "meaningUrdu": "ایک دھات جو حرکت کرتی رہتی ہے"
+          }
+        ]
+      },
+      {
+        "verseIndex": 7,
+        "explanationUrdu": "یہاں اقبال حضرت موسیٰ کے واقعے کی طرف اشارہ کر رہے ہیں۔ وہ کہتے ہیں کہ جب خدا کی طرف سے 'لن ترانی' (تم مجھے نہیں دیکھ سکتے) کی صدا آئی تو میں خاموش ہو گیا کیونکہ مجھ جیسے فرقت کے مارے میں تقاضا کرنے کی طاقت نہیں۔",
+        "englishTranslation": "Hearing the sound of 'Lan Tarani' (thou shalt not see Me), O Iqbal, I am silent; where is the strength for demands in one struck by separation like me?",
+        "difficultWords": [
+          {
+            "term": "صدائے",
+            "meaningUrdu": "آواز"
+          },
+          {
+            "term": "فُرقت",
+            "meaningUrdu": "جدائی"
+          }
+        ]
+      }
+    ],
+    "reflectionQuestion": "How does the poet reconcile the concept of divine presence in inanimate objects with the human experience of longing and separation?",
+    "takeaway": "The poem explores the intersection of divine manifestation in nature and the subjective, often painful, human experience of spiritual longing.",
+    "themes": [
+      "Divine Manifestation",
+      "Spiritual Longing",
+      "Nature",
+      "Human Condition",
+      "Mysticism"
+    ],
+    "historicalContext": {
+      "period": "1905-1908",
+      "place": "Unknown",
+      "summaryUrdu": "یہ کلام بانگِ درا کے دوسرے حصے میں شامل ہے جو ۱۹۰۵ء سے ۱۹۰۸ء کے دوران لکھی گئی غزلیات پر مشتمل ہے۔",
+      "summaryEnglish": "This poem is part of the second section of Bang-e-Dara, which contains ghazals written between 1905 and 1908.",
+      "confidence": "likely",
+      "sourceNote": "Context derived from the collection title provided in the metadata."
+    },
+    "editorialWarnings": [
+      "The interpretation of 'Lan Tarani' as a personal spiritual state is a common literary reading but remains subjective.",
+      "The poem's specific composition date and location are not explicitly provided in the metadata beyond the collection's date range."
+    ]
+  }
+}

@@ -1,0 +1,600 @@
+{
+  "schemaVersion": 1,
+  "id": "bang-e-dra-part1-06",
+  "status": "draft",
+  "generatedAt": "2026-12-30T05:58:24.858Z",
+  "generator": {
+    "provider": "google-gemini-ai-studio",
+    "model": "gemini-3.1-flash-lite"
+  },
+  "usage": {
+    "source": "generateContent.usageMetadata",
+    "inputTokens": 1521,
+    "cachedInputTokens": 0,
+    "outputTokens": 3625,
+    "thinkingTokens": 0,
+    "totalTokens": 5146
+  },
+  "cost": {
+    "currency": "USD",
+    "tier": "paid-standard",
+    "inputUsd": 0.00038025,
+    "uncachedInputUsd": 0.00038025,
+    "cachedInputUsd": 0,
+    "outputUsd": 0.0054375000000000005,
+    "totalUsd": 0.005817750000000001,
+    "rates": {
+      "inputPerMillionTokens": 0.25,
+      "cachedInputPerMillionTokens": 0.025,
+      "outputPerMillionTokens": 1.5,
+      "outputIncludesThinking": true
+    },
+    "pricingCheckedOn": "2026-06-25",
+    "pricingSourceUrl": "https://ai.google.dev/gemini-api/docs/pricing"
+  },
+  "source": {
+    "id": "bang-e-dra-part1-06",
+    "title": "ایک مکڑا اور مکھّی",
+    "subtitle": "ماخوذ - بچوں کے لیے",
+    "sourceUrl": "https://www.allamaiqbal.com/poetry.php?bookbup=22&conType=ur&lang=4&lang_code=ur&orderno=6",
+    "legacySourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bang/text/part01/06.htm",
+    "sequence": 6,
+    "section": {
+      "key": "part1",
+      "kind": "poem",
+      "collection": "بانگِ درا · حصہ اول (۱۹۰۵ء تک)"
+    },
+    "collection": "بانگِ درا · حصہ اول (۱۹۰۵ء تک)",
+    "sourceChecked": true,
+    "importStatus": "reviewed_against_iqbal_academy_html",
+    "reviewNotes": [
+      "Promoted from full-book Academy import for batch generation.",
+      "Generated explanation, translation, context, and word meanings still require editorial review before public use."
+    ],
+    "lineCount": 48,
+    "comparedLineCount": 48,
+    "verses": [
+      {
+        "lines": [
+          "اک دن کسی مکھّی سے یہ کہنے لگا مکڑا",
+          "اس راہ سے ہوتا ہے گزر روز تمھارا"
+        ],
+        "stanza": 1
+      },
+      {
+        "lines": [
+          "لیکن مری کُٹیا کی نہ جاگی کبھی قسمت",
+          "بھُولے سے کبھی تم نے یہاں پاؤں نہ رکھّا"
+        ],
+        "stanza": 1
+      },
+      {
+        "lines": [
+          "غیروں سے نہ مِلیے تو کوئی بات نہیں ہے",
+          "اپنوں سے مگر چاہیے یوں کھنچ کے نہ رہنا"
+        ],
+        "stanza": 1
+      },
+      {
+        "lines": [
+          "آؤ جو مرے گھر میں تو عزّت ہے یہ میری",
+          "وہ سامنے سیڑھی ہے جو منظور ہو آنا"
+        ],
+        "stanza": 1
+      },
+      {
+        "lines": [
+          "مکھّی نے سُنی بات جو مکڑے کی تو بولی",
+          "حضرت! کسی نادان کو دیجے گا یہ دھوکا"
+        ],
+        "stanza": 1
+      },
+      {
+        "lines": [
+          "اس جال میں مکھّی کبھی آنے کی نہیں ہے",
+          "جو آپ کی سیڑھی پہ چڑھا، پھر نہیں اُترا"
+        ],
+        "stanza": 1
+      },
+      {
+        "lines": [
+          "مکڑے نے کہا واہ! فریبی مجھے سمجھے",
+          "تم سا کوئی نادان زمانے میں نہ ہو گا"
+        ],
+        "stanza": 2
+      },
+      {
+        "lines": [
+          "منظور تمھاری مجھے خاطر تھی وگرنہ",
+          "کچھ فائدہ اپنا تو مرا اس میں نہیں تھا"
+        ],
+        "stanza": 2
+      },
+      {
+        "lines": [
+          "اُڑتی ہوئی آئی ہو خدا جانے کہاں سے",
+          "ٹھہرو جو مرے گھر میں تو ہے اس میں بُرا کیا!"
+        ],
+        "stanza": 2
+      },
+      {
+        "lines": [
+          "اِس گھر میں کئی تم کو دکھانے کی ہیں چیزیں",
+          "باہر سے نظر آتا ہے چھوٹی سی یہ کُٹیا"
+        ],
+        "stanza": 2
+      },
+      {
+        "lines": [
+          "لٹکے ہوئے دروازوں پہ باریک ہیں پردے",
+          "دیواروں کو آئینوں سے ہے میں نے سجایا"
+        ],
+        "stanza": 2
+      },
+      {
+        "lines": [
+          "مہمانوں کے آرام کو حاضر ہیں بچھونے",
+          "ہر شخص کو ساماں یہ میّسر نہیں ہوتا"
+        ],
+        "stanza": 2
+      },
+      {
+        "lines": [
+          "مکھّی نے کہا خیر، یہ سب ٹھیک ہے لیکن",
+          "میں آپ کے گھر آؤں، یہ امّید نہ رکھنا"
+        ],
+        "stanza": 2
+      },
+      {
+        "lines": [
+          "ان نرم بچھونوں سے خدا مجھ کو بچائے",
+          "سو جائے کوئی ان پہ تو پھر اُٹھ نہیں سکتا"
+        ],
+        "stanza": 2
+      },
+      {
+        "lines": [
+          "مکڑے نے کہا دل میں، سُنی بات جو اُس کی",
+          "پھانسوں اسے کس طرح یہ کم بخت ہے دانا"
+        ],
+        "stanza": 3
+      },
+      {
+        "lines": [
+          "سَو کام خوشامد سے نکلتے ہیں جہاں میں",
+          "دیکھو جسے دنیا میں خوشامد کا ہے بندا"
+        ],
+        "stanza": 3
+      },
+      {
+        "lines": [
+          "یہ سوچ کے مکھّی سے کہا اُس نے بڑی بی!",
+          "اللہ نے بخشا ہے بڑا آپ کو رُتبا"
+        ],
+        "stanza": 3
+      },
+      {
+        "lines": [
+          "ہوتی ہے اُسے آپ کی صورت سے محبّت",
+          "ہو جس نے کبھی ایک نظر آپ کو دیکھا"
+        ],
+        "stanza": 3
+      },
+      {
+        "lines": [
+          "آنکھیں ہیں کہ ہیرے کی چمکتی ہوئی کَنیاں",
+          "سر آپ کا اللہ نے کلغی سے سجایا"
+        ],
+        "stanza": 3
+      },
+      {
+        "lines": [
+          "یہ حُسن، یہ پوشاک، یہ خوبی، یہ صفائی",
+          "پھر اس پہ قیامت ہے یہ اُڑتے ہوئے گانا"
+        ],
+        "stanza": 3
+      },
+      {
+        "lines": [
+          "مکھی نے سُنی جب یہ خوشامد تو پسیجی",
+          "بولی کہ نہیں آپ سے مجھ کو کوئی کھٹکا"
+        ],
+        "stanza": 3
+      },
+      {
+        "lines": [
+          "انکار کی عادت کو سمجھتی ہوں بُرا میں",
+          "سچ یہ ہے کہ دل توڑنا اچھّا نہیں ہوتا"
+        ],
+        "stanza": 3
+      },
+      {
+        "lines": [
+          "یہ بات کہی اور اُڑی اپنی جگہ سے",
+          "پاس آئی تو مکڑے نے اُچھل کر اُسے پکڑا"
+        ],
+        "stanza": 3
+      },
+      {
+        "lines": [
+          "بھوکا تھا کئی روز سے، اب ہاتھ جو آئی",
+          "آرام سے گھر بیٹھ کے مکھّی کو اُڑایا"
+        ],
+        "stanza": 3
+      }
+    ],
+    "verification": {
+      "source": "Iqbal Academy Pakistan Unicode HTML",
+      "checkedOn": "2026-12-30",
+      "note": "Promoted from the full-book Academy import for batch generation."
+    }
+  },
+  "annotations": {
+    "verseAnnotations": [
+      {
+        "verseIndex": 0,
+        "explanationUrdu": "مکڑا مکھّی سے مخاطب ہو کر کہتا ہے کہ تم روزانہ اس راستے سے گزرتی ہو مگر کبھی میرے گھر نہیں آئیں۔",
+        "englishTranslation": "One day a spider said to a fly, 'You pass by this way every day.'",
+        "difficultWords": [
+          {
+            "term": "مکڑا",
+            "meaningUrdu": "مکڑی"
+          },
+          {
+            "term": "گزر",
+            "meaningUrdu": "آمد و رفت"
+          }
+        ]
+      },
+      {
+        "verseIndex": 1,
+        "explanationUrdu": "مکڑا اپنی کُٹیا کی بدقسمتی کا ذکر کرتا ہے کہ مکھّی نے کبھی وہاں قدم نہیں رکھا۔",
+        "englishTranslation": "But my hut's fortune never awakened, you never set foot here even by mistake.",
+        "difficultWords": [
+          {
+            "term": "کُٹیا",
+            "meaningUrdu": "چھوٹی جھونپڑی"
+          },
+          {
+            "term": "قسمت",
+            "meaningUrdu": "نصیب"
+          }
+        ]
+      },
+      {
+        "verseIndex": 2,
+        "explanationUrdu": "مکڑا مکھّی کو ترغیب دیتا ہے کہ اپنوں کے درمیان دوری نہیں رکھنی چاہیے۔",
+        "englishTranslation": "If one does not meet strangers it is no matter, but one should not remain so distant from one's own.",
+        "difficultWords": [
+          {
+            "term": "غیروں",
+            "meaningUrdu": "اجنبی لوگ"
+          },
+          {
+            "term": "کھنچ کے",
+            "meaningUrdu": "الگ ہو کر"
+          }
+        ]
+      },
+      {
+        "verseIndex": 3,
+        "explanationUrdu": "مکڑا مکھّی کو اپنے گھر آنے کی دعوت دیتا ہے اور سیڑھی کی طرف اشارہ کرتا ہے۔",
+        "englishTranslation": "Come into my house, it is an honor for me; that is the ladder in front, if you wish, come.",
+        "difficultWords": [
+          {
+            "term": "عزّت",
+            "meaningUrdu": "اعزاز"
+          },
+          {
+            "term": "منظور",
+            "meaningUrdu": "پسند"
+          }
+        ]
+      },
+      {
+        "verseIndex": 4,
+        "explanationUrdu": "مکھّی مکڑے کی بات سن کر اسے ہوشیار کرتی ہے کہ وہ کسی نادان کو دھوکا دے۔",
+        "englishTranslation": "When the fly heard the spider's words, she said, 'Sir! Give this deception to some fool.'",
+        "difficultWords": [
+          {
+            "term": "نادان",
+            "meaningUrdu": "بے وقوف"
+          },
+          {
+            "term": "دھوکا",
+            "meaningUrdu": "فریب"
+          }
+        ]
+      },
+      {
+        "verseIndex": 5,
+        "explanationUrdu": "مکھّی مکڑے کے جال کی حقیقت بیان کرتی ہے کہ جو وہاں جاتا ہے وہ واپس نہیں آتا۔",
+        "englishTranslation": "The fly will never come into this web; whoever climbed your ladder never descended.",
+        "difficultWords": [
+          {
+            "term": "جال",
+            "meaningUrdu": "مکڑے کا بُنا ہوا جال"
+          },
+          {
+            "term": "سیڑھی",
+            "meaningUrdu": "زینہ"
+          }
+        ]
+      },
+      {
+        "verseIndex": 6,
+        "explanationUrdu": "مکڑا مکھّی کے الزام پر حیرانی کا اظہار کرتا ہے اور اسے نادان کہتا ہے۔",
+        "englishTranslation": "The spider said, 'Wow! You think me a deceiver; there would be no one as foolish as you in the world.'",
+        "difficultWords": [
+          {
+            "term": "فریبی",
+            "meaningUrdu": "دھوکے باز"
+          },
+          {
+            "term": "نادان",
+            "meaningUrdu": "بے وقوف"
+          }
+        ]
+      },
+      {
+        "verseIndex": 7,
+        "explanationUrdu": "مکڑا دعویٰ کرتا ہے کہ وہ صرف مکھّی کی خاطر تواضع کرنا چاہتا ہے، اس میں اس کا اپنا کوئی مفاد نہیں۔",
+        "englishTranslation": "I only intended to host you, otherwise, there was no benefit of mine in this.",
+        "difficultWords": [
+          {
+            "term": "خاطر",
+            "meaningUrdu": "تواضع"
+          },
+          {
+            "term": "وگرنہ",
+            "meaningUrdu": "ورنہ"
+          }
+        ]
+      },
+      {
+        "verseIndex": 8,
+        "explanationUrdu": "مکڑا مکھّی کو گھر میں ٹھہرنے کی دعوت دیتا ہے اور اس کے قیام کو برا نہیں سمجھتا۔",
+        "englishTranslation": "You have come flying from who knows where; if you stay in my house, what is wrong with that!",
+        "difficultWords": [
+          {
+            "term": "ٹھہرو",
+            "meaningUrdu": "قیام کرو"
+          },
+          {
+            "term": "بُرا",
+            "meaningUrdu": "خراب"
+          }
+        ]
+      },
+      {
+        "verseIndex": 9,
+        "explanationUrdu": "مکڑا اپنے گھر کی ظاہری سادگی کے برعکس اندرونی اشیاء کی تعریف کرتا ہے۔",
+        "englishTranslation": "In this house, there are many things for you to see; from the outside, this hut looks small.",
+        "difficultWords": [
+          {
+            "term": "کُٹیا",
+            "meaningUrdu": "چھوٹی جھونپڑی"
+          }
+        ]
+      },
+      {
+        "verseIndex": 10,
+        "explanationUrdu": "مکڑا اپنے گھر کی آرائش کا ذکر کرتا ہے کہ اس نے دیواروں کو آئینوں سے سجایا ہے۔",
+        "englishTranslation": "Delicate curtains hang on the doors; I have decorated the walls with mirrors.",
+        "difficultWords": [
+          {
+            "term": "باریک",
+            "meaningUrdu": "نازک"
+          },
+          {
+            "term": "آئینوں",
+            "meaningUrdu": "شیشوں"
+          }
+        ]
+      },
+      {
+        "verseIndex": 11,
+        "explanationUrdu": "مکڑا مہمانوں کے لیے بچھونوں کی موجودگی کا ذکر کرتا ہے۔",
+        "englishTranslation": "Beds are ready for the comfort of guests; this facility is not available to everyone.",
+        "difficultWords": [
+          {
+            "term": "بچھونے",
+            "meaningUrdu": "بستر"
+          },
+          {
+            "term": "میّسر",
+            "meaningUrdu": "دستیاب"
+          }
+        ]
+      },
+      {
+        "verseIndex": 12,
+        "explanationUrdu": "مکھّی مکڑے کی دعوت کو مسترد کرتی ہے اور گھر آنے سے انکار کرتی ہے۔",
+        "englishTranslation": "The fly said, 'Fine, all this is true, but do not expect me to come to your house.'",
+        "difficultWords": [
+          {
+            "term": "امّید",
+            "meaningUrdu": "توقع"
+          }
+        ]
+      },
+      {
+        "verseIndex": 13,
+        "explanationUrdu": "مکھّی مکڑے کے بچھونوں سے ڈر کا اظہار کرتی ہے کہ ان پر سو کر کوئی اٹھ نہیں سکتا۔",
+        "englishTranslation": "May God save me from these soft beds; if someone sleeps on them, they cannot rise again.",
+        "difficultWords": [
+          {
+            "term": "نرم",
+            "meaningUrdu": "ملائم"
+          },
+          {
+            "term": "بچھونوں",
+            "meaningUrdu": "بستروں"
+          }
+        ]
+      },
+      {
+        "verseIndex": 14,
+        "explanationUrdu": "مکڑا سوچتا ہے کہ مکھّی کو کس طرح جال میں پھنسایا جائے۔",
+        "englishTranslation": "The spider said to himself, having heard her words, 'How should I trap her, this wretch is wise.'",
+        "difficultWords": [
+          {
+            "term": "پھانسوں",
+            "meaningUrdu": "پھنسانا"
+          },
+          {
+            "term": "دانا",
+            "meaningUrdu": "عقلمند"
+          }
+        ]
+      },
+      {
+        "verseIndex": 15,
+        "explanationUrdu": "مکڑا خوشامد کی طاقت پر غور کرتا ہے کہ دنیا میں ہر کوئی اس سے متاثر ہوتا ہے۔",
+        "englishTranslation": "A hundred tasks are accomplished by flattery in the world; look, everyone in the world is a slave to flattery.",
+        "difficultWords": [
+          {
+            "term": "خوشامد",
+            "meaningUrdu": "چاپلوسی"
+          },
+          {
+            "term": "بندا",
+            "meaningUrdu": "غلام"
+          }
+        ]
+      },
+      {
+        "verseIndex": 16,
+        "explanationUrdu": "مکڑا مکھّی کی تعریف شروع کرتا ہے اور اسے بڑا رتبہ دیتا ہے۔",
+        "englishTranslation": "Thinking this, he said to the fly, 'Oh elder sister! God has bestowed a great rank upon you.'",
+        "difficultWords": [
+          {
+            "term": "رُتبا",
+            "meaningUrdu": "درجہ"
+          }
+        ]
+      },
+      {
+        "verseIndex": 17,
+        "explanationUrdu": "مکڑا کہتا ہے کہ جو بھی مکھّی کو دیکھتا ہے وہ اس کا دیوانہ ہو جاتا ہے۔",
+        "englishTranslation": "One falls in love with your appearance, whoever has seen you even once.",
+        "difficultWords": [
+          {
+            "term": "محبّت",
+            "meaningUrdu": "پیار"
+          },
+          {
+            "term": "صورت",
+            "meaningUrdu": "چہرہ"
+          }
+        ]
+      },
+      {
+        "verseIndex": 18,
+        "explanationUrdu": "مکڑا مکھّی کی آنکھوں اور سر کی کلغی کی تعریف کرتا ہے۔",
+        "englishTranslation": "Your eyes are like shining diamond particles, God has decorated your head with a crest.",
+        "difficultWords": [
+          {
+            "term": "کَنیاں",
+            "meaningUrdu": "ذرے"
+          },
+          {
+            "term": "کلغی",
+            "meaningUrdu": "سر کا تاج"
+          }
+        ]
+      },
+      {
+        "verseIndex": 19,
+        "explanationUrdu": "مکڑا مکھّی کے حسن، لباس اور گانے کی تعریف کرتا ہے۔",
+        "englishTranslation": "This beauty, this dress, this excellence, this cleanliness, and on top of that, this flying song is amazing.",
+        "difficultWords": [
+          {
+            "term": "پوشاک",
+            "meaningUrdu": "لباس"
+          },
+          {
+            "term": "قیامت",
+            "meaningUrdu": "حیرت انگیز"
+          }
+        ]
+      },
+      {
+        "verseIndex": 20,
+        "explanationUrdu": "خوشامد سن کر مکھّی کا دل پسیج جاتا ہے اور وہ مکڑے پر اعتماد کرنے لگتی ہے۔",
+        "englishTranslation": "When the fly heard this flattery, she softened; she said that I have no fear of you.",
+        "difficultWords": [
+          {
+            "term": "خوشامد",
+            "meaningUrdu": "چاپلوسی"
+          },
+          {
+            "term": "پسیجی",
+            "meaningUrdu": "نرم پڑ گئی"
+          },
+          {
+            "term": "کھٹکا",
+            "meaningUrdu": "ڈر"
+          }
+        ]
+      },
+      {
+        "verseIndex": 21,
+        "explanationUrdu": "مکھّی کہتی ہے کہ وہ انکار کرنا برا سمجھتی ہے اور دل توڑنا اچھا نہیں ہے۔",
+        "englishTranslation": "I consider the habit of refusal bad; the truth is that breaking hearts is not good.",
+        "difficultWords": [
+          {
+            "term": "انکار",
+            "meaningUrdu": "نہیں کرنا"
+          }
+        ]
+      },
+      {
+        "verseIndex": 22,
+        "explanationUrdu": "مکھّی جیسے ہی قریب آتی ہے، مکڑا اسے پکڑ لیتا ہے۔",
+        "englishTranslation": "She said this and flew from her place; when she came near, the spider jumped and caught her.",
+        "difficultWords": [
+          {
+            "term": "اُچھل",
+            "meaningUrdu": "کود کر"
+          }
+        ]
+      },
+      {
+        "verseIndex": 23,
+        "explanationUrdu": "مکڑا کئی دنوں کا بھوکا تھا، اس نے مکھّی کو شکار کر لیا۔",
+        "englishTranslation": "He had been hungry for many days, now that she was in his hand, he finished the fly sitting comfortably at home.",
+        "difficultWords": [
+          {
+            "term": "بھوکا",
+            "meaningUrdu": "جسے بھوک لگی ہو"
+          },
+          {
+            "term": "اُڑایا",
+            "meaningUrdu": "کھا گیا"
+          }
+        ]
+      }
+    ],
+    "reflectionQuestion": "How does the poem illustrate the dangers of flattery and the vulnerability of those who are easily swayed by praise?",
+    "takeaway": "The poem serves as a moral fable warning against the deceptive nature of flattery and the importance of maintaining caution when dealing with those who have ulterior motives.",
+    "themes": [
+      "Flattery",
+      "Deception",
+      "Caution",
+      "Moral Fable"
+    ],
+    "historicalContext": {
+      "period": "1905ء تک",
+      "place": "Unknown",
+      "summaryUrdu": "یہ نظم علامہ اقبال کی ابتدائی شاعری کے مجموعے 'بانگِ درا' (حصہ اول) میں شامل ہے۔",
+      "summaryEnglish": "This poem is included in Allama Iqbal's early poetry collection 'Bang-e-Dara' (Part 1).",
+      "confidence": "likely",
+      "sourceNote": "The poem is part of the first section of Bang-e-Dara, which contains poems written up to 1905."
+    },
+    "editorialWarnings": [
+      "The interpretation of the spider as a symbol of deceit and the fly as a symbol of vanity is a common literary reading but is not explicitly stated in the text.",
+      "The historical context is based on the collection publication date; the specific date of composition for this poem is not provided in the metadata."
+    ]
+  }
+}

@@ -1,0 +1,322 @@
+{
+  "schemaVersion": 1,
+  "id": "bang-e-dra-part1-30",
+  "status": "draft",
+  "generatedAt": "2026-12-30T05:02:44.861Z",
+  "generator": {
+    "provider": "google-gemini-ai-studio",
+    "model": "gemini-3.1-flash-lite"
+  },
+  "usage": {
+    "source": "generateContent.usageMetadata",
+    "inputTokens": 986,
+    "cachedInputTokens": 0,
+    "outputTokens": 2165,
+    "thinkingTokens": 0,
+    "totalTokens": 3151
+  },
+  "cost": {
+    "currency": "USD",
+    "tier": "paid-standard",
+    "inputUsd": 0.0002465,
+    "uncachedInputUsd": 0.0002465,
+    "cachedInputUsd": 0,
+    "outputUsd": 0.0032474999999999995,
+    "totalUsd": 0.0034939999999999997,
+    "rates": {
+      "inputPerMillionTokens": 0.25,
+      "cachedInputPerMillionTokens": 0.025,
+      "outputPerMillionTokens": 1.5,
+      "outputIncludesThinking": true
+    },
+    "pricingCheckedOn": "2026-06-25",
+    "pricingSourceUrl": "https://ai.google.dev/gemini-api/docs/pricing"
+  },
+  "source": {
+    "id": "bang-e-dra-part1-30",
+    "title": "دل",
+    "sourceUrl": "https://www.allamaiqbal.com/poetry.php?bookbup=22&conType=ur&lang=4&lang_code=ur&orderno=30",
+    "legacySourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bang/text/part01/30.htm",
+    "sequence": 30,
+    "section": {
+      "key": "part1",
+      "kind": "poem",
+      "collection": "بانگِ درا · حصہ اول (۱۹۰۵ء تک)"
+    },
+    "collection": "بانگِ درا · حصہ اول (۱۹۰۵ء تک)",
+    "sourceChecked": true,
+    "importStatus": "reviewed_against_iqbal_academy_html",
+    "reviewNotes": [
+      "Promoted from full-book Academy import for batch generation.",
+      "Generated explanation, translation, context, and word meanings still require editorial review before public use."
+    ],
+    "lineCount": 18,
+    "comparedLineCount": 18,
+    "verses": [
+      {
+        "lines": [
+          "قصّۂ دار و رسَن بازیِ طفلانۂ دل",
+          "التجائے ’اَرِنی‘ سُرخیِ افسانۂ دل"
+        ]
+      },
+      {
+        "lines": [
+          "یا رب اس ساغرِ لبریز کی مے کیا ہو گی",
+          "جادۂ مُلکِ بقا ہے خطِ پیمانۂ دل"
+        ]
+      },
+      {
+        "lines": [
+          "ابرِ رحمت تھا کہ تھی عشق کی بجلی یا رب!",
+          "جل گئی مزرعِ ہستی تو اُگا دانۂ دل"
+        ]
+      },
+      {
+        "lines": [
+          "حُسن کا گنجِ گراں مایہ تجھے مِل جاتا",
+          "تُو نے فرہاد! نہ کھودا کبھی ویرانۂ دل!"
+        ]
+      },
+      {
+        "lines": [
+          "عرش کا ہے کبھی کعبے کا ہے دھوکا اس پر",
+          "کس کی منزل ہے الٰہی! مرا کاشانۂ دل"
+        ]
+      },
+      {
+        "lines": [
+          "اس کو اپنا ہے جُنوں اور مجھے سودا اپنا",
+          "دل کسی اور کا دیوانہ، میں دیوانۂ دل"
+        ]
+      },
+      {
+        "lines": [
+          "تُو سمجھتا نہیں اے زاہدِ ناداں اس کو",
+          "رشکِ صد سجدہ ہے اک لغزشِ مستانۂ دل"
+        ]
+      },
+      {
+        "lines": [
+          "خاک کے ڈھیر کو اِکسیر بنا دیتی ہے",
+          "وہ اثر رکھتی ہے خاکسترِ پروانۂ دل"
+        ]
+      },
+      {
+        "lines": [
+          "عشق کے دام میں پھنس کر یہ رِہا ہوتا ہے",
+          "برق گرتی ہے تو یہ نخل ہرا ہوتا ہے"
+        ]
+      }
+    ],
+    "verification": {
+      "source": "Iqbal Academy Pakistan Unicode HTML",
+      "checkedOn": "2026-12-30",
+      "note": "Promoted from the full-book Academy import for batch generation."
+    }
+  },
+  "annotations": {
+    "verseAnnotations": [
+      {
+        "verseIndex": 0,
+        "explanationUrdu": "اس شعر میں دل کی کیفیات کو بیان کیا گیا ہے۔ شاعر دل کے معاملات کو کبھی بچوں کا کھیل قرار دیتا ہے اور کبھی اس کی تڑپ کو حضرت موسیٰ کی التجائے دیدار سے تشبیہ دیتا ہے۔",
+        "englishTranslation": "The story of the gallows and the rope is a child's play of the heart; the plea of 'Show me' (Arini) is the redness in the legend of the heart.",
+        "difficultWords": [
+          {
+            "term": "قصّۂ",
+            "meaningUrdu": "کہانی"
+          },
+          {
+            "term": "دار و رسَن",
+            "meaningUrdu": "پھانسی اور رسی"
+          },
+          {
+            "term": "بازیِ طفلانۂ",
+            "meaningUrdu": "بچوں کا کھیل"
+          },
+          {
+            "term": "التجائے",
+            "meaningUrdu": "درخواست"
+          },
+          {
+            "term": "اَرِنی",
+            "meaningUrdu": "مجھے دکھا (دیدار کی درخواست)"
+          }
+        ]
+      },
+      {
+        "verseIndex": 1,
+        "explanationUrdu": "شاعر دل کو ایک بھرے ہوئے پیالے سے تشبیہ دے رہا ہے اور اس کی حقیقت یا انجام کے بارے میں استفسار کر رہا ہے۔",
+        "englishTranslation": "O Lord, what will be the wine of this overflowing cup? The line of the heart's goblet is the path to the realm of eternity.",
+        "difficultWords": [
+          {
+            "term": "ساغرِ لبریز",
+            "meaningUrdu": "بھرا ہوا پیالہ"
+          },
+          {
+            "term": "جادۂ",
+            "meaningUrdu": "راستہ"
+          },
+          {
+            "term": "مُلکِ بقا",
+            "meaningUrdu": "ہمیشہ رہنے والی دنیا"
+          },
+          {
+            "term": "پیمانۂ",
+            "meaningUrdu": "پیالہ"
+          }
+        ]
+      },
+      {
+        "verseIndex": 2,
+        "explanationUrdu": "یہاں دل کی تباہی اور اس سے پیدا ہونے والی نئی زندگی کا تذکرہ ہے۔ عشق کی آگ سے ہستی تو جل گئی لیکن اسی سے دل کا بیج پھوٹا۔",
+        "englishTranslation": "Was it a cloud of mercy or the lightning of love, O Lord? The field of existence burned, yet the seed of the heart sprouted.",
+        "difficultWords": [
+          {
+            "term": "ابرِ رحمت",
+            "meaningUrdu": "رحمت کا بادل"
+          },
+          {
+            "term": "مزرعِ ہستی",
+            "meaningUrdu": "زندگی کا کھیت"
+          },
+          {
+            "term": "دانۂ دل",
+            "meaningUrdu": "دل کا بیج"
+          }
+        ]
+      },
+      {
+        "verseIndex": 3,
+        "explanationUrdu": "شاعر فرہاد کو مخاطب کر کے کہتا ہے کہ اگر تم نے اپنے دل کی ویرانی کو کھودا ہوتا تو تمہیں حسن کا قیمتی خزانہ مل جاتا۔",
+        "englishTranslation": "You would have found the precious treasure of beauty, O Farhad! Had you not left the wilderness of the heart un-dug.",
+        "difficultWords": [
+          {
+            "term": "گنجِ گراں مایہ",
+            "meaningUrdu": "قیمتی خزانہ"
+          },
+          {
+            "term": "ویرانۂ دل",
+            "meaningUrdu": "دل کا ویران حصہ"
+          }
+        ]
+      },
+      {
+        "verseIndex": 4,
+        "explanationUrdu": "دل کی کیفیت اتنی مبہم ہے کہ کبھی یہ عرش کا مسکن لگتا ہے اور کبھی کعبہ، اس لیے شاعر حیران ہے کہ یہ کس کی منزل ہے۔",
+        "englishTranslation": "Sometimes it is mistaken for the Throne, sometimes for the Kaaba; whose destination is it, O God, this dwelling of my heart?",
+        "difficultWords": [
+          {
+            "term": "عرش",
+            "meaningUrdu": "آسمان"
+          },
+          {
+            "term": "کاشانۂ",
+            "meaningUrdu": "گھر"
+          }
+        ]
+      },
+      {
+        "verseIndex": 5,
+        "explanationUrdu": "شاعر اپنے اور دل کے جنون کے فرق کو بیان کر رہا ہے کہ دل کسی اور کا دیوانہ ہے اور میں دل کا دیوانہ ہوں۔",
+        "englishTranslation": "It has its own madness and I have my own obsession; the heart is crazy for someone else, and I am crazy for the heart.",
+        "difficultWords": [
+          {
+            "term": "جُنوں",
+            "meaningUrdu": "دیوانگی"
+          },
+          {
+            "term": "سودا",
+            "meaningUrdu": "جنون"
+          },
+          {
+            "term": "دیوانہ",
+            "meaningUrdu": "پاگل"
+          }
+        ]
+      },
+      {
+        "verseIndex": 6,
+        "explanationUrdu": "زاہد کی محدود سوچ پر تنقید ہے کہ وہ دل کی مستی میں ہونے والی لغزش کو نہیں سمجھ سکتا جو بسا اوقات سو سجدوں سے بہتر ہے۔",
+        "englishTranslation": "You do not understand this, O ignorant ascetic; a stumble of the heart's intoxication is worth more than a hundred prostrations.",
+        "difficultWords": [
+          {
+            "term": "زاہدِ ناداں",
+            "meaningUrdu": "ناسمجھ پرہیزگار"
+          },
+          {
+            "term": "رشکِ",
+            "meaningUrdu": "حسد کے قابل"
+          },
+          {
+            "term": "لغزشِ مستانۂ",
+            "meaningUrdu": "مستی میں لڑکھڑانا"
+          }
+        ]
+      },
+      {
+        "verseIndex": 7,
+        "explanationUrdu": "دل کی راکھ میں بھی ایسی تاثیر ہے کہ وہ مٹی کے ڈھیر کو سونا بنا سکتی ہے۔",
+        "englishTranslation": "It turns a heap of dust into alchemy; such is the effect held by the ashes of the heart's moth.",
+        "difficultWords": [
+          {
+            "term": "اِکسیر",
+            "meaningUrdu": "کیمیا (جو مٹی کو سونا بنا دے)"
+          },
+          {
+            "term": "خاکسترِ",
+            "meaningUrdu": "راکھ"
+          },
+          {
+            "term": "پروانۂ دل",
+            "meaningUrdu": "دل کا پروانہ"
+          }
+        ]
+      },
+      {
+        "verseIndex": 8,
+        "explanationUrdu": "عشق کی قید میں رہ کر ہی دل کو اصل آزادی ملتی ہے اور مصیبتوں کی بجلی گرنے سے ہی یہ ہرا بھرا ہوتا ہے۔",
+        "englishTranslation": "Caught in the net of love, it becomes free; when lightning strikes, this sapling becomes green.",
+        "difficultWords": [
+          {
+            "term": "دام",
+            "meaningUrdu": "جال"
+          },
+          {
+            "term": "رِہا",
+            "meaningUrdu": "آزاد"
+          },
+          {
+            "term": "برق",
+            "meaningUrdu": "بجلی"
+          },
+          {
+            "term": "نخل",
+            "meaningUrdu": "پودا"
+          }
+        ]
+      }
+    ],
+    "reflectionQuestion": "How does the poet reconcile the contradictory nature of the heart, being both a source of destruction and a path to eternity?",
+    "takeaway": "The poem explores the heart as a complex, paradoxical entity that experiences both worldly madness and divine longing, suggesting that true spiritual growth often arises from the heart's internal struggles.",
+    "themes": [
+      "Heart",
+      "Love",
+      "Divine Longing",
+      "Paradox",
+      "Spiritual Growth"
+    ],
+    "historicalContext": {
+      "period": "1905ء تک",
+      "place": "Unknown",
+      "summaryUrdu": "یہ نظم بانگِ درا کے پہلے حصے میں شامل ہے جو ۱۹۰۵ء تک کی تخلیقات پر مشتمل ہے۔",
+      "summaryEnglish": "This poem is included in the first part of Bang-e-Dara, which consists of works written up to 1905.",
+      "confidence": "likely",
+      "sourceNote": "Context derived from the collection title 'بانگِ درا · حصہ اول (۱۹۰۵ء تک)'."
+    },
+    "editorialWarnings": [
+      "The interpretation of 'Arini' as a reference to the Quranic story of Moses is a common literary reading but remains an interpretation.",
+      "The identification of 'Farhad' is a literary allusion to Persian romance and should not be taken as a literal historical reference within the poem.",
+      "The poem's specific composition date and location are not explicitly provided in the source metadata."
+    ]
+  }
+}

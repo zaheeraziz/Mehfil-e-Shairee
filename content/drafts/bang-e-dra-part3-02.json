@@ -1,0 +1,295 @@
+{
+  "schemaVersion": 1,
+  "id": "bang-e-dra-part3-02",
+  "status": "draft",
+  "generatedAt": "2026-12-30T05:23:48.384Z",
+  "generator": {
+    "provider": "google-gemini-ai-studio",
+    "model": "gemini-3.1-flash-lite"
+  },
+  "usage": {
+    "source": "generateContent.usageMetadata",
+    "inputTokens": 983,
+    "cachedInputTokens": 0,
+    "outputTokens": 1780,
+    "thinkingTokens": 0,
+    "totalTokens": 2763
+  },
+  "cost": {
+    "currency": "USD",
+    "tier": "paid-standard",
+    "inputUsd": 0.00024575,
+    "uncachedInputUsd": 0.00024575,
+    "cachedInputUsd": 0,
+    "outputUsd": 0.0026699999999999996,
+    "totalUsd": 0.0029157499999999995,
+    "rates": {
+      "inputPerMillionTokens": 0.25,
+      "cachedInputPerMillionTokens": 0.025,
+      "outputPerMillionTokens": 1.5,
+      "outputIncludesThinking": true
+    },
+    "pricingCheckedOn": "2026-06-25",
+    "pricingSourceUrl": "https://ai.google.dev/gemini-api/docs/pricing"
+  },
+  "source": {
+    "id": "bang-e-dra-part3-02",
+    "title": "ستارہ",
+    "sourceUrl": "https://www.allamaiqbal.com/poetry.php?bookbup=22&conType=ur&lang=4&lang_code=ur&orderno=95",
+    "legacySourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bang/text/part03/02.htm",
+    "sequence": 95,
+    "section": {
+      "key": "part3",
+      "kind": "poem",
+      "collection": "بانگِ درا · حصہ سوم (۱۹۰۸ء سے)"
+    },
+    "collection": "بانگِ درا · حصہ سوم (۱۹۰۸ء سے)",
+    "sourceChecked": true,
+    "importStatus": "reviewed_against_iqbal_academy_html",
+    "reviewNotes": [
+      "Promoted from full-book Academy import for batch generation.",
+      "Generated explanation, translation, context, and word meanings still require editorial review before public use."
+    ],
+    "lineCount": 16,
+    "comparedLineCount": 16,
+    "verses": [
+      {
+        "lines": [
+          "قمر کا خوف کہ ہے خطرۂ سحَر تجھ کو",
+          "مآلِ حُسن کی کیا مِل گئی خبر تجھ کو؟"
+        ],
+        "stanza": 1
+      },
+      {
+        "lines": [
+          "متاعِ نُور کے لُٹ جانے کا ہے ڈر تجھ کو",
+          "ہے کیا ہراسِ فنا صورتِ شرر تجھ کو؟"
+        ],
+        "stanza": 1
+      },
+      {
+        "lines": [
+          "زمیں سے دُور دیا آسماں نے گھر تجھ کو",
+          "مثالِ ماہ اُڑھائی قبائے زر تجھ کو"
+        ],
+        "stanza": 1
+      },
+      {
+        "lines": [
+          "غضب ہے پھر تری ننھّی سی جان ڈرتی ہے!",
+          "تمام رات تری کانپتے گزرتی ہے"
+        ],
+        "stanza": 1
+      },
+      {
+        "lines": [
+          "چمکنے والے مسافر! عجب یہ بستی ہے",
+          "جو اوج ایک کا ہے، دوسرے کی پستی ہے"
+        ],
+        "stanza": 2
+      },
+      {
+        "lines": [
+          "اجل ہے لاکھوں ستاروں کی اک ولادتِ مہر",
+          "فنا کی نیند مئے زندگی کی مستی ہے"
+        ],
+        "stanza": 2
+      },
+      {
+        "lines": [
+          "وداعِ غنچہ میں ہے رازِ آفرینشِ گُل",
+          "عدم، عدم ہے کہ آئینہ دارِ ہستی ہے!"
+        ],
+        "stanza": 2
+      },
+      {
+        "lines": [
+          "سکُوں محال ہے قدرت کے کارخانے میں",
+          "ثبات ایک تغیّر کو ہے زمانے میں"
+        ],
+        "stanza": 2
+      }
+    ],
+    "verification": {
+      "source": "Iqbal Academy Pakistan Unicode HTML",
+      "checkedOn": "2026-12-30",
+      "note": "Promoted from the full-book Academy import for batch generation."
+    }
+  },
+  "annotations": {
+    "verseAnnotations": [
+      {
+        "verseIndex": 0,
+        "explanationUrdu": "اس شعر میں شاعر ستارے سے مخاطب ہو کر پوچھتا ہے کہ کیا تمہیں صبح ہونے کا ڈر ہے؟ ایسا لگتا ہے جیسے تمہیں معلوم ہو گیا ہے کہ حسن کا انجام کیا ہوتا ہے۔",
+        "englishTranslation": "Is it the fear of the moon that you dread the dawn? Have you received news of the ultimate fate of beauty?",
+        "difficultWords": [
+          {
+            "term": "قمر",
+            "meaningUrdu": "چاند"
+          },
+          {
+            "term": "خطرۂ سحَر",
+            "meaningUrdu": "صبح کا ڈر"
+          },
+          {
+            "term": "مآلِ حُسن",
+            "meaningUrdu": "خوبصورتی کا انجام"
+          }
+        ]
+      },
+      {
+        "verseIndex": 1,
+        "explanationUrdu": "شاعر ستارے سے پوچھتا ہے کہ کیا تمہیں اپنی روشنی کھو جانے کا خوف ہے؟ کیا تم ایک چنگاری کی طرح فنا ہونے سے ڈرتے ہو؟",
+        "englishTranslation": "Do you fear the plundering of your wealth of light? Are you afraid of extinction like a spark?",
+        "difficultWords": [
+          {
+            "term": "متاعِ نُور",
+            "meaningUrdu": "روشنی کا سرمایہ"
+          },
+          {
+            "term": "ہراسِ فنا",
+            "meaningUrdu": "مٹ جانے کا ڈر"
+          },
+          {
+            "term": "شرر",
+            "meaningUrdu": "چنگاری"
+          }
+        ]
+      },
+      {
+        "verseIndex": 2,
+        "explanationUrdu": "ستارے کو آسمان پر اونچا مقام ملا ہے اور اسے سنہری لباس پہنایا گیا ہے، پھر بھی وہ خوفزدہ ہے۔",
+        "englishTranslation": "The sky has given you a home far from the earth; like the moon, it has draped you in a golden robe.",
+        "difficultWords": [
+          {
+            "term": "مثالِ ماہ",
+            "meaningUrdu": "چاند کی طرح"
+          },
+          {
+            "term": "قبائے زر",
+            "meaningUrdu": "سنہری لباس"
+          }
+        ]
+      },
+      {
+        "verseIndex": 3,
+        "explanationUrdu": "شاعر حیرت کا اظہار کرتا ہے کہ اتنی بلندی پر ہونے کے باوجود ستارہ ڈرتا ہے اور پوری رات کانپتے ہوئے گزارتا ہے۔",
+        "englishTranslation": "It is strange that your tiny self is afraid! You spend the entire night trembling.",
+        "difficultWords": [
+          {
+            "term": "غضب",
+            "meaningUrdu": "حیرت کی بات"
+          },
+          {
+            "term": "ننھّی سی جان",
+            "meaningUrdu": "چھوٹی سی ہستی"
+          }
+        ]
+      },
+      {
+        "verseIndex": 4,
+        "explanationUrdu": "شاعر کہتا ہے کہ یہ دنیا ایک عجیب جگہ ہے جہاں ایک کی بلندی دوسرے کی پستی کا سبب بنتی ہے۔",
+        "englishTranslation": "O shining traveler! This is a strange world; the height of one is the depth of another.",
+        "difficultWords": [
+          {
+            "term": "مسافر",
+            "meaningUrdu": "سفر کرنے والا"
+          },
+          {
+            "term": "اوج",
+            "meaningUrdu": "بلندی"
+          },
+          {
+            "term": "پستی",
+            "meaningUrdu": "نیچائی"
+          }
+        ]
+      },
+      {
+        "verseIndex": 5,
+        "explanationUrdu": "یہاں کائنات کے تضادات کا ذکر ہے کہ سورج کا نکلنا بہت سے ستاروں کے غائب ہونے کا سبب بنتا ہے اور فنا و بقا کا چکر چلتا رہتا ہے۔",
+        "englishTranslation": "The birth of the sun is the death of millions of stars; the sleep of extinction is the intoxication of the wine of life.",
+        "difficultWords": [
+          {
+            "term": "اجل",
+            "meaningUrdu": "موت"
+          },
+          {
+            "term": "ولادتِ مہر",
+            "meaningUrdu": "سورج کا طلوع ہونا"
+          },
+          {
+            "term": "فنا",
+            "meaningUrdu": "مٹ جانا"
+          }
+        ]
+      },
+      {
+        "verseIndex": 6,
+        "explanationUrdu": "پھول کا کھلنا اور کلی کا مرجھانا زندگی کے راز کو ظاہر کرتا ہے۔ عدم اور ہستی ایک دوسرے کے عکس ہیں۔",
+        "englishTranslation": "In the farewell of the bud lies the secret of the flower's creation; is non-existence truly non-existence, or is it a mirror to existence?",
+        "difficultWords": [
+          {
+            "term": "وداعِ غنچہ",
+            "meaningUrdu": "کلی کا رخصت ہونا"
+          },
+          {
+            "term": "آفرینشِ گُل",
+            "meaningUrdu": "پھول کا بننا"
+          },
+          {
+            "term": "عدم",
+            "meaningUrdu": "معدومیت"
+          },
+          {
+            "term": "آئینہ دار",
+            "meaningUrdu": "عکس دکھانے والا"
+          }
+        ]
+      },
+      {
+        "verseIndex": 7,
+        "explanationUrdu": "اس کائنات میں کوئی چیز مستقل نہیں ہے، صرف تبدیلی ہی واحد مستقل حقیقت ہے۔",
+        "englishTranslation": "Rest is impossible in the factory of nature; only change is constant in time.",
+        "difficultWords": [
+          {
+            "term": "سکُوں",
+            "meaningUrdu": "ٹھہراؤ"
+          },
+          {
+            "term": "محال",
+            "meaningUrdu": "ناممکن"
+          },
+          {
+            "term": "ثبات",
+            "meaningUrdu": "پائیداری"
+          },
+          {
+            "term": "تغیّر",
+            "meaningUrdu": "بدلاؤ"
+          }
+        ]
+      }
+    ],
+    "reflectionQuestion": "How does the poet's observation of the star's fear reflect the human condition regarding mortality and change?",
+    "takeaway": "The poem suggests that change is the only constant in the universe, and that life and death are interconnected parts of a larger cosmic cycle.",
+    "themes": [
+      "Cosmic change",
+      "Mortality",
+      "Nature of existence",
+      "Transience"
+    ],
+    "historicalContext": {
+      "period": "1908ء سے",
+      "place": "Unknown",
+      "summaryUrdu": "یہ نظم بانگِ درا کے تیسرے حصے میں شامل ہے جو ۱۹۰۸ء کے بعد کے کلام پر مشتمل ہے۔",
+      "summaryEnglish": "This poem is included in the third part of Bang-e-Dara, which contains works from 1908 onwards.",
+      "confidence": "likely",
+      "sourceNote": "Context derived from the collection title 'بانگِ درا · حصہ سوم (۱۹۰۸ء سے)'."
+    },
+    "editorialWarnings": [
+      "The interpretation of the star as a metaphor for human anxiety is a common literary reading but remains subjective.",
+      "The historical context is based on the collection's publication timeline and does not specify the exact date of composition for this poem."
+    ]
+  }
+}

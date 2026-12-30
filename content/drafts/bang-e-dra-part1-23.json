@@ -1,0 +1,437 @@
+{
+  "schemaVersion": 1,
+  "id": "bang-e-dra-part1-23",
+  "status": "draft",
+  "generatedAt": "2026-12-30T05:01:58.637Z",
+  "generator": {
+    "provider": "google-gemini-ai-studio",
+    "model": "gemini-3.1-flash-lite"
+  },
+  "usage": {
+    "source": "generateContent.usageMetadata",
+    "inputTokens": 1207,
+    "cachedInputTokens": 0,
+    "outputTokens": 2818,
+    "thinkingTokens": 0,
+    "totalTokens": 4025
+  },
+  "cost": {
+    "currency": "USD",
+    "tier": "paid-standard",
+    "inputUsd": 0.00030175,
+    "uncachedInputUsd": 0.00030175,
+    "cachedInputUsd": 0,
+    "outputUsd": 0.004227,
+    "totalUsd": 0.00452875,
+    "rates": {
+      "inputPerMillionTokens": 0.25,
+      "cachedInputPerMillionTokens": 0.025,
+      "outputPerMillionTokens": 1.5,
+      "outputIncludesThinking": true
+    },
+    "pricingCheckedOn": "2026-06-25",
+    "pricingSourceUrl": "https://ai.google.dev/gemini-api/docs/pricing"
+  },
+  "source": {
+    "id": "bang-e-dra-part1-23",
+    "title": "سیّد کی لوحِ تُربت",
+    "sourceUrl": "https://www.allamaiqbal.com/poetry.php?bookbup=22&conType=ur&lang=4&lang_code=ur&orderno=23",
+    "legacySourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bang/text/part01/23.htm",
+    "sequence": 23,
+    "section": {
+      "key": "part1",
+      "kind": "poem",
+      "collection": "بانگِ درا · حصہ اول (۱۹۰۵ء تک)"
+    },
+    "collection": "بانگِ درا · حصہ اول (۱۹۰۵ء تک)",
+    "sourceChecked": true,
+    "importStatus": "reviewed_against_iqbal_academy_html",
+    "reviewNotes": [
+      "Promoted from full-book Academy import for batch generation.",
+      "Generated explanation, translation, context, and word meanings still require editorial review before public use."
+    ],
+    "lineCount": 28,
+    "comparedLineCount": 28,
+    "verses": [
+      {
+        "lines": [
+          "اے کہ تیرا مرغِ جاں تارِ نفَس میں ہے اسیر",
+          "اے کہ تیری رُوح کا طائر قفَس میں ہے اسیر"
+        ],
+        "stanza": 1
+      },
+      {
+        "lines": [
+          "اس چمن کے نغمہ پیراؤں کی آزادی تو دیکھ",
+          "شہر جو اُجڑا ہوا تھا اُس کی آبادی تو دیکھ"
+        ],
+        "stanza": 1
+      },
+      {
+        "lines": [
+          "فکر رہتی تھی مجھے جس کی وہ محفل ہے یہی",
+          "صبر و استقلال کی کھیتی کا حاصل ہے یہی"
+        ],
+        "stanza": 1
+      },
+      {
+        "lines": [
+          "سنگِ تربت ہے مرا گرویدۂ تقریر دیکھ",
+          "چشمِ باطن سے ذرا اس لوح کی تحریر دیکھ"
+        ],
+        "stanza": 1
+      },
+      {
+        "lines": [
+          "مدّعا تیرا اگر دنیا میں ہے تعلیمِ دیں",
+          "ترکِ دنیا قوم کو اپنی نہ سِکھلانا کہیں"
+        ],
+        "stanza": 2
+      },
+      {
+        "lines": [
+          "وا نہ کرنا فرقہ بندی کے لیے اپنی زباں",
+          "چھُپ کے ہے بیٹھا ہوا ہنگامۂ محشر یہاں"
+        ],
+        "stanza": 2
+      },
+      {
+        "lines": [
+          "وصل کے اسباب پیدا ہوں تری تحریر سے",
+          "دیکھ! کوئی دل نہ دُکھ جائے تری تقریر سے"
+        ],
+        "stanza": 2
+      },
+      {
+        "lines": [
+          "محفلِ نَو میں پرانی داستانوں کو نہ چھیڑ",
+          "رنگ پر جو اَب نہ آئیں اُن فسانوں کو نہ چھیڑ"
+        ],
+        "stanza": 2
+      },
+      {
+        "lines": [
+          "تُو اگر کوئی مدبّر ہے تو سُن میری صدا",
+          "ہے دلیری دستِ اربابِ سیاست کا عصا"
+        ],
+        "stanza": 3
+      },
+      {
+        "lines": [
+          "عرضِ مطلب سے جھجک جانا نہیں زیبا تجھے",
+          "نیک ہے نیّت اگر تیری تو کیا پروا تجھے"
+        ],
+        "stanza": 3
+      },
+      {
+        "lines": [
+          "بندۂ مومن کا دل بیم و ریا سے پاک ہے",
+          "قوّت فرماں روا کے سامنے بے باک ہے"
+        ],
+        "stanza": 3
+      },
+      {
+        "lines": [
+          "ہو اگر ہاتھوں میں تیرے خامۂ معجز رقم",
+          "شیشۂ دل ہو اگر تیرا مثالِ جامِ جم"
+        ],
+        "stanza": 4
+      },
+      {
+        "lines": [
+          "پاک رکھ اپنی زباں، تلمیذِ رحمانی ہے تُو",
+          "ہو نہ جائے دیکھنا تیری صدا بے آبرو!"
+        ],
+        "stanza": 4
+      },
+      {
+        "lines": [
+          "سونے والوں کو جگا دے شعر کے اعجاز سے",
+          "خرمنِ باطل جلا دے شُعلۂ آواز سے"
+        ],
+        "stanza": 4
+      }
+    ],
+    "verification": {
+      "source": "Iqbal Academy Pakistan Unicode HTML",
+      "checkedOn": "2026-12-30",
+      "note": "Promoted from the full-book Academy import for batch generation."
+    }
+  },
+  "annotations": {
+    "verseAnnotations": [
+      {
+        "verseIndex": 0,
+        "explanationUrdu": "شاعر مخاطب کو یاد دلا رہا ہے کہ اس کی روح اور جان دنیاوی قید میں جکڑے ہوئے ہیں۔ یہ ایک طرح کی تنبیہ ہے کہ انسان اپنی محدودیت کو سمجھے۔",
+        "englishTranslation": "O you, whose bird of soul is captive in the thread of breath, O you, whose bird of spirit is captive in a cage.",
+        "difficultWords": [
+          {
+            "term": "مرغِ جاں",
+            "meaningUrdu": "جان کا پرندہ"
+          },
+          {
+            "term": "تارِ نفَس",
+            "meaningUrdu": "سانس کا دھاگہ"
+          },
+          {
+            "term": "اسیر",
+            "meaningUrdu": "قیدی"
+          },
+          {
+            "term": "طائر",
+            "meaningUrdu": "پرندہ"
+          },
+          {
+            "term": "قفَس",
+            "meaningUrdu": "پنجرہ"
+          }
+        ]
+      },
+      {
+        "verseIndex": 1,
+        "explanationUrdu": "یہاں شاعر ماضی کی ویرانی اور حال کی تعمیر کی طرف اشارہ کر رہا ہے، شاید قوم کی بیداری اور ترقی کی طرف توجہ دلانا مقصود ہے۔",
+        "englishTranslation": "Behold the freedom of the singers of this garden, behold the prosperity of the city that once lay desolate.",
+        "difficultWords": [
+          {
+            "term": "نغمہ پیراؤں",
+            "meaningUrdu": "گانے والے"
+          },
+          {
+            "term": "آبادی",
+            "meaningUrdu": "بسنا"
+          }
+        ]
+      },
+      {
+        "verseIndex": 2,
+        "explanationUrdu": "شاعر اپنی فکر اور محنت کے ثمر کو دیکھ کر اطمینان کا اظہار کر رہا ہے، جو صبر اور استقلال کا نتیجہ ہے۔",
+        "englishTranslation": "This is the assembly I used to worry about, this is the harvest of the field of patience and steadfastness.",
+        "difficultWords": [
+          {
+            "term": "فکر",
+            "meaningUrdu": "سوچ"
+          },
+          {
+            "term": "استقلال",
+            "meaningUrdu": "ثابت قدمی"
+          },
+          {
+            "term": "حاصل",
+            "meaningUrdu": "نتیجہ"
+          }
+        ]
+      },
+      {
+        "verseIndex": 3,
+        "explanationUrdu": "قبر کا پتھر گویا بول رہا ہے، شاعر قاری کو دعوت دے رہا ہے کہ وہ ظاہری آنکھ کے بجائے بصیرت سے اس پیغام کو پڑھے۔",
+        "englishTranslation": "Behold, my tombstone is eager to speak, read the inscription on this tablet with the eye of inner sight.",
+        "difficultWords": [
+          {
+            "term": "سنگِ تربت",
+            "meaningUrdu": "قبر کا پتھر"
+          },
+          {
+            "term": "گرویدۂ تقریر",
+            "meaningUrdu": "بولنے کا خواہشمند"
+          },
+          {
+            "term": "چشمِ باطن",
+            "meaningUrdu": "دل کی آنکھ"
+          }
+        ]
+      },
+      {
+        "verseIndex": 4,
+        "explanationUrdu": "اگر مقصد دین کی تعلیم ہے تو دنیا سے لاتعلقی اختیار کرنا درست نہیں، کیونکہ قوم کو دنیا میں رہ کر کام کرنا ہے۔",
+        "englishTranslation": "If your objective in the world is the teaching of faith, do not teach your nation to renounce the world anywhere.",
+        "difficultWords": [
+          {
+            "term": "مدّعا",
+            "meaningUrdu": "مقصد"
+          },
+          {
+            "term": "تعلیمِ دیں",
+            "meaningUrdu": "مذہبی تعلیم"
+          },
+          {
+            "term": "ترکِ دنیا",
+            "meaningUrdu": "دنیا چھوڑنا"
+          }
+        ]
+      },
+      {
+        "verseIndex": 5,
+        "explanationUrdu": "فرقہ واریت سے گریز کرنے کی تلقین ہے، کیونکہ اس سے معاشرتی انتشار پیدا ہوتا ہے جو قیامت خیز ہو سکتا ہے۔",
+        "englishTranslation": "Do not open your tongue for sectarianism, the turmoil of the Day of Judgment is sitting hidden here.",
+        "difficultWords": [
+          {
+            "term": "فرقہ بندی",
+            "meaningUrdu": "گروہ بندی"
+          },
+          {
+            "term": "ہنگامۂ محشر",
+            "meaningUrdu": "قیامت کا ہنگامہ"
+          }
+        ]
+      },
+      {
+        "verseIndex": 6,
+        "explanationUrdu": "تحریر اور تقریر میں ایسی نرمی اور حکمت ہونی چاہیے جو لوگوں کو جوڑے، نہ کہ دل آزاری کا باعث بنے۔",
+        "englishTranslation": "May the means of union be created by your writing, look! May no heart be hurt by your speech.",
+        "difficultWords": [
+          {
+            "term": "وصل",
+            "meaningUrdu": "ملاپ"
+          },
+          {
+            "term": "اسباب",
+            "meaningUrdu": "وسائل"
+          }
+        ]
+      },
+      {
+        "verseIndex": 7,
+        "explanationUrdu": "پرانے فرسودہ قصوں کو دہرانے کے بجائے حال کی تعمیر پر توجہ دینے کا مشورہ دیا گیا ہے۔",
+        "englishTranslation": "Do not stir up old stories in the new assembly, do not stir up those tales that no longer hold any color.",
+        "difficultWords": [
+          {
+            "term": "محفلِ نَو",
+            "meaningUrdu": "نئی محفل"
+          },
+          {
+            "term": "فسانوں",
+            "meaningUrdu": "کہانیوں"
+          }
+        ]
+      },
+      {
+        "verseIndex": 8,
+        "explanationUrdu": "سیاست دانوں کو مشورہ ہے کہ وہ دلیری سے کام لیں، کیونکہ سیاست میں جرات ہی اصل طاقت ہے۔",
+        "englishTranslation": "If you are a statesman, then listen to my voice, courage is the staff of the hands of the masters of politics.",
+        "difficultWords": [
+          {
+            "term": "مدبّر",
+            "meaningUrdu": "سیاست دان"
+          },
+          {
+            "term": "عصا",
+            "meaningUrdu": "لاٹھی"
+          }
+        ]
+      },
+      {
+        "verseIndex": 9,
+        "explanationUrdu": "اگر نیت صاف ہے تو حق بات کہنے میں ہچکچاہٹ نہیں ہونی چاہیے۔",
+        "englishTranslation": "It does not befit you to hesitate in stating your purpose, if your intention is pure, then what do you have to fear?",
+        "difficultWords": [
+          {
+            "term": "عرضِ مطلب",
+            "meaningUrdu": "بات کہنا"
+          },
+          {
+            "term": "جھجک",
+            "meaningUrdu": "ہچکچاہٹ"
+          }
+        ]
+      },
+      {
+        "verseIndex": 10,
+        "explanationUrdu": "مومن کا دل خوف اور دکھاوے سے پاک ہوتا ہے، اسی لیے وہ حکمرانوں کے سامنے بھی سچ بولنے سے نہیں ڈرتا۔",
+        "englishTranslation": "The heart of the true believer is free from fear and hypocrisy, he is fearless before the power of the ruler.",
+        "difficultWords": [
+          {
+            "term": "بندۂ مومن",
+            "meaningUrdu": "ایمان والا بندہ"
+          },
+          {
+            "term": "بیم",
+            "meaningUrdu": "ڈر"
+          },
+          {
+            "term": "ریا",
+            "meaningUrdu": "دکھاوا"
+          },
+          {
+            "term": "بے باک",
+            "meaningUrdu": "نڈر"
+          }
+        ]
+      },
+      {
+        "verseIndex": 11,
+        "explanationUrdu": "اگر آپ کے پاس لکھنے کی صلاحیت ہے اور آپ کا دل شفاف ہے، تو آپ کو اپنی ذمہ داری کا احساس ہونا چاہیے۔",
+        "englishTranslation": "If you have a miracle-writing pen in your hands, if your heart is like the cup of Jamshid.",
+        "difficultWords": [
+          {
+            "term": "خامۂ معجز رقم",
+            "meaningUrdu": "معجزہ دکھانے والا قلم"
+          },
+          {
+            "term": "شیشۂ دل",
+            "meaningUrdu": "دل کا شیشہ"
+          },
+          {
+            "term": "جامِ جم",
+            "meaningUrdu": "جمشید کا پیالہ"
+          }
+        ]
+      },
+      {
+        "verseIndex": 12,
+        "explanationUrdu": "اپنی زبان کی پاکیزگی کا خیال رکھیں کیونکہ آپ الہامی فیض کے حامل ہیں، کہیں ایسا نہ ہو کہ آپ کی بات بے اثر ہو جائے۔",
+        "englishTranslation": "Keep your tongue pure, you are a disciple of the Divine, take care that your voice does not become disgraced!",
+        "difficultWords": [
+          {
+            "term": "تلمیذِ رحمانی",
+            "meaningUrdu": "خدا کا شاگرد"
+          },
+          {
+            "term": "بے آبرو",
+            "meaningUrdu": "بے عزت"
+          }
+        ]
+      },
+      {
+        "verseIndex": 13,
+        "explanationUrdu": "شاعری کے ذریعے غفلت میں پڑے لوگوں کو بیدار کریں اور باطل کے نظام کو اپنی آواز کی تپش سے ختم کریں۔",
+        "englishTranslation": "Awaken the sleepers with the miracle of poetry, burn the harvest of falsehood with the flame of your voice.",
+        "difficultWords": [
+          {
+            "term": "اعجاز",
+            "meaningUrdu": "معجزہ"
+          },
+          {
+            "term": "خرمنِ باطل",
+            "meaningUrdu": "باطل کی فصل"
+          },
+          {
+            "term": "شُعلۂ آواز",
+            "meaningUrdu": "آواز کا شعلہ"
+          }
+        ]
+      }
+    ],
+    "reflectionQuestion": "How does the poet balance the need for political courage with the requirement of maintaining a pure and non-sectarian heart?",
+    "takeaway": "The poem emphasizes that true influence, whether through writing or speech, requires moral integrity, fearlessness, and a commitment to unity rather than division.",
+    "themes": [
+      "Moral Responsibility",
+      "Courage",
+      "Unity",
+      "Spiritual Awakening",
+      "Social Reform"
+    ],
+    "historicalContext": {
+      "period": "1905ء تک",
+      "place": "Unknown",
+      "summaryUrdu": "یہ نظم بانگِ درا کے پہلے حصے میں شامل ہے جو ۱۹۰۵ء سے پہلے کی تخلیقات پر مشتمل ہے۔",
+      "summaryEnglish": "This poem is included in the first part of Bang-e-Dara, which contains works written up to 1905.",
+      "confidence": "likely",
+      "sourceNote": "The collection context is provided by the Iqbal Academy metadata, but specific poem-level writing date and location are not explicitly stated."
+    },
+    "editorialWarnings": [
+      "The interpretation of 'Syed' in the title is not explicitly defined in the provided text; it is traditionally associated with Sir Syed Ahmad Khan, but this is an external historical assumption.",
+      "The poem's specific addressee is not explicitly named in the lines provided.",
+      "The metaphorical meanings assigned to 'Jam-e-Jam' and 'Tilmiz-e-Rahmani' are standard literary interpretations and should be treated as such, not as literal facts."
+    ]
+  }
+}

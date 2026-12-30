@@ -1,0 +1,284 @@
+{
+  "schemaVersion": 1,
+  "id": "bang-e-dra-part2-21",
+  "status": "draft",
+  "generatedAt": "2026-12-30T05:22:40.298Z",
+  "generator": {
+    "provider": "google-gemini-ai-studio",
+    "model": "gemini-3.1-flash-lite"
+  },
+  "usage": {
+    "source": "generateContent.usageMetadata",
+    "inputTokens": 985,
+    "cachedInputTokens": 0,
+    "outputTokens": 2020,
+    "thinkingTokens": 0,
+    "totalTokens": 3005
+  },
+  "cost": {
+    "currency": "USD",
+    "tier": "paid-standard",
+    "inputUsd": 0.00024625,
+    "uncachedInputUsd": 0.00024625,
+    "cachedInputUsd": 0,
+    "outputUsd": 0.00303,
+    "totalUsd": 0.00327625,
+    "rates": {
+      "inputPerMillionTokens": 0.25,
+      "cachedInputPerMillionTokens": 0.025,
+      "outputPerMillionTokens": 1.5,
+      "outputIncludesThinking": true
+    },
+    "pricingCheckedOn": "2026-06-25",
+    "pricingSourceUrl": "https://ai.google.dev/gemini-api/docs/pricing"
+  },
+  "source": {
+    "id": "bang-e-dra-part2-21",
+    "title": "پیامِ عشق",
+    "sourceUrl": "https://www.allamaiqbal.com/poetry.php?bookbup=22&conType=ur&lang=4&lang_code=ur&orderno=83",
+    "legacySourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bang/text/part02/21.htm",
+    "sequence": 83,
+    "section": {
+      "key": "part2",
+      "kind": "poem",
+      "collection": "بانگِ درا · حصہ دوم (۱۹۰۵ء سے ۱۹۰۸ء تک)"
+    },
+    "collection": "بانگِ درا · حصہ دوم (۱۹۰۵ء سے ۱۹۰۸ء تک)",
+    "sourceChecked": true,
+    "importStatus": "reviewed_against_iqbal_academy_html",
+    "reviewNotes": [
+      "Promoted from full-book Academy import for batch generation.",
+      "Generated explanation, translation, context, and word meanings still require editorial review before public use."
+    ],
+    "lineCount": 14,
+    "comparedLineCount": 14,
+    "verses": [
+      {
+        "lines": [
+          "سُن اے طلب گارِ دردِ پہلو! میں ناز ہُوں، تُو نیاز ہو جا",
+          "میں غزنوی سومناتِ دل کا ہوں تُو سراپا ایاز ہو جا"
+        ]
+      },
+      {
+        "lines": [
+          "نہیں ہے وابستہ زیرِ گردُوں کمال شانِ سکندری سے",
+          "تمام ساماں ہے تیرے سینے میں، تُو بھی آئینہ ساز ہو جا"
+        ]
+      },
+      {
+        "lines": [
+          "غرض ہے پیکار زندگی سے کمال پائے ہلال تیرا",
+          "جہاں کا فرضِ قدیم ہے تُو، ادا مثالِ نماز ہو جا"
+        ]
+      },
+      {
+        "lines": [
+          "نہ ہو قناعت شعار گُلچیں! اسی سے قائم ہے شان تیری",
+          "وفورِ گُل ہے اگر چمن میں تو اور دامن دراز ہو جا"
+        ]
+      },
+      {
+        "lines": [
+          "گئے وہ ایّام، اب زمانہ نہیں ہے صحرانوَردیوں کا",
+          "جہاں میں مانندِ شمعِ سوزاں میانِ محفل گداز ہو جا"
+        ]
+      },
+      {
+        "lines": [
+          "وُجود افراد کا مجازی ہے، ہستیِ قوم ہے حقیقی",
+          "فِدا ہو مِلّت پہ یعنی آتش زنِ طلسمِ مجاز ہو جا"
+        ]
+      },
+      {
+        "lines": [
+          "یہ ہند کے فرقہ ساز اقبالؔ آزری کر رہے ہیں گویا",
+          "بچا کے دامن بُتوں سے اپنا غُبارِ راہِ حجاز ہو جا"
+        ]
+      }
+    ],
+    "verification": {
+      "source": "Iqbal Academy Pakistan Unicode HTML",
+      "checkedOn": "2026-12-30",
+      "note": "Promoted from the full-book Academy import for batch generation."
+    }
+  },
+  "annotations": {
+    "verseAnnotations": [
+      {
+        "verseIndex": 0,
+        "explanationUrdu": "اس شعر میں شاعر عشق کی حقیقت بیان کر رہا ہے۔ وہ کہتا ہے کہ اگر تم دردِ دل کے متلاشی ہو تو عاجزی اختیار کرو۔ جس طرح محمود غزنوی کے سامنے ایاز نے اپنی ہستی مٹا دی تھی، اسی طرح تم بھی اپنے محبوب کے سامنے خود کو فنا کر دو۔",
+        "englishTranslation": "Listen, O seeker of the pain in the side! I am the pride, you become the humility; I am the Ghaznavi of the Somnath of the heart, you become Ayaz in your entirety.",
+        "difficultWords": [
+          {
+            "term": "طلب گار",
+            "meaningUrdu": "خواہشمند"
+          },
+          {
+            "term": "دردِ پہلو",
+            "meaningUrdu": "دل کا درد"
+          },
+          {
+            "term": "نیاز",
+            "meaningUrdu": "عاجزی"
+          },
+          {
+            "term": "سراپا",
+            "meaningUrdu": "مکمل طور پر"
+          }
+        ]
+      },
+      {
+        "verseIndex": 1,
+        "explanationUrdu": "شاعر کہتا ہے کہ دنیا میں سکندر جیسی ظاہری شان و شوکت کوئی کمال نہیں رکھتی۔ اصل کمال انسان کے اپنے اندر چھپا ہے، بس ضرورت اس بات کی ہے کہ انسان اپنے اندر کی صلاحیتوں کو پہچانے۔",
+        "englishTranslation": "Perfection is not dependent under the sky upon the glory of Alexander; all the equipment is in your chest, you too become a mirror-maker.",
+        "difficultWords": [
+          {
+            "term": "وابستہ",
+            "meaningUrdu": "جڑا ہوا"
+          },
+          {
+            "term": "زیرِ گردُوں",
+            "meaningUrdu": "آسمان کے نیچے"
+          },
+          {
+            "term": "ساماں",
+            "meaningUrdu": "اسباب"
+          },
+          {
+            "term": "آئینہ ساز",
+            "meaningUrdu": "آئینہ بنانے والا"
+          }
+        ]
+      },
+      {
+        "verseIndex": 2,
+        "explanationUrdu": "یہاں زندگی کو ایک مسلسل جدوجہد قرار دیا گیا ہے۔ شاعر کہتا ہے کہ تمہاری زندگی کا مقصد مسلسل ترقی کرنا ہے، اور تمہیں دنیا میں اس طرح رہنا چاہیے جیسے کوئی فرض ادا کیا جاتا ہے۔",
+        "englishTranslation": "The purpose is struggle, for your crescent to attain perfection; you are the ancient duty of the world, become fulfilled like a prayer.",
+        "difficultWords": [
+          {
+            "term": "پیکار",
+            "meaningUrdu": "لڑائی"
+          },
+          {
+            "term": "ہلال",
+            "meaningUrdu": "نیا چاند"
+          },
+          {
+            "term": "فرضِ قدیم",
+            "meaningUrdu": "پرانا فرض"
+          }
+        ]
+      },
+      {
+        "verseIndex": 3,
+        "explanationUrdu": "شاعر نصیحت کرتا ہے کہ تھوڑی سی کامیابی پر قناعت نہ کرو۔ اگر علم یا فیض کے مواقع زیادہ ہوں تو اپنی کوششوں کو مزید وسیع کر لو۔",
+        "englishTranslation": "Do not be content-seeking, O flower-picker! Your glory is established by this; if there is an abundance of flowers in the garden, then extend your skirt further.",
+        "difficultWords": [
+          {
+            "term": "قناعت شعار",
+            "meaningUrdu": "تھوڑے پر راضی رہنے والا"
+          },
+          {
+            "term": "گُلچیں",
+            "meaningUrdu": "پھول چننے والا"
+          },
+          {
+            "term": "وفورِ گُل",
+            "meaningUrdu": "پھولوں کی کثرت"
+          },
+          {
+            "term": "دامن دراز",
+            "meaningUrdu": "دامن پھیلانا"
+          }
+        ]
+      },
+      {
+        "verseIndex": 4,
+        "explanationUrdu": "شاعر کہتا ہے کہ اب تنہائی میں رہنے کا وقت نہیں رہا۔ اب وقت کا تقاضا ہے کہ انسان محفل میں رہ کر دوسروں کے کام آئے اور خود کو شمع کی طرح پگھلا کر دوسروں کو روشنی دے۔",
+        "englishTranslation": "Those days have gone, now is not the time for wandering in the wilderness; in the world, like a burning candle, become molten in the midst of the gathering.",
+        "difficultWords": [
+          {
+            "term": "ایّام",
+            "meaningUrdu": "دن"
+          },
+          {
+            "term": "صحرانوَردیوں",
+            "meaningUrdu": "صحرا میں گھومنا"
+          },
+          {
+            "term": "شمعِ سوزاں",
+            "meaningUrdu": "جلتی ہوئی شمع"
+          },
+          {
+            "term": "گداز",
+            "meaningUrdu": "پگھلنا"
+          }
+        ]
+      },
+      {
+        "verseIndex": 5,
+        "explanationUrdu": "اس شعر میں قومیت کا تصور پیش کیا گیا ہے۔ شاعر کہتا ہے کہ فرد کی حیثیت عارضی ہے جبکہ قوم کی ہستی حقیقی ہے۔ اس لیے فرد کو چاہیے کہ وہ اپنی ذات کو قوم کے مفاد میں فنا کر دے۔",
+        "englishTranslation": "The existence of individuals is metaphorical, the existence of the nation is real; sacrifice yourself for the nation, that is, become the fire-igniter of the illusion of metaphor.",
+        "difficultWords": [
+          {
+            "term": "وُجود",
+            "meaningUrdu": "ہونا"
+          },
+          {
+            "term": "مجازی",
+            "meaningUrdu": "عارضی"
+          },
+          {
+            "term": "مِلّت",
+            "meaningUrdu": "قوم"
+          },
+          {
+            "term": "آتش زن",
+            "meaningUrdu": "آگ لگانے والا"
+          }
+        ]
+      },
+      {
+        "verseIndex": 6,
+        "explanationUrdu": "شاعر ہندوستان کے حالات پر تبصرہ کرتے ہوئے کہتا ہے کہ یہاں لوگ فرقہ واریت میں مبتلا ہیں۔ وہ نصیحت کرتا ہے کہ ان بتوں (فرقہ پرستی) سے دامن بچا کر حجاز کی راہ کی خاک بن جاؤ، یعنی اسلامی اقدار کو اپناؤ۔",
+        "englishTranslation": "These sect-makers of India, Iqbal, are as if performing Azari; save your skirt from the idols, become the dust of the path of Hijaz.",
+        "difficultWords": [
+          {
+            "term": "فرقہ ساز",
+            "meaningUrdu": "فرقے بنانے والے"
+          },
+          {
+            "term": "آزری",
+            "meaningUrdu": "بت تراشی"
+          },
+          {
+            "term": "غُبارِ راہِ حجاز",
+            "meaningUrdu": "حجاز کے راستے کی دھول"
+          }
+        ]
+      }
+    ],
+    "reflectionQuestion": "How does the poet reconcile the concept of individual struggle with the necessity of collective national identity?",
+    "takeaway": "The poem emphasizes self-transcendence, urging the individual to move beyond personal limitations and sectarian divisions to serve a higher national and spiritual purpose.",
+    "themes": [
+      "Self-realization",
+      "Nationalism",
+      "Spiritual devotion",
+      "Action vs. Passivity",
+      "Unity"
+    ],
+    "historicalContext": {
+      "period": "1905-1908",
+      "place": "Unknown",
+      "summaryUrdu": "یہ نظم بانگِ درا کے دوسرے حصے میں شامل ہے جو ۱۹۰۵ء سے ۱۹۰۸ء کے دوران لکھی گئی تھی۔",
+      "summaryEnglish": "This poem is included in the second part of Bang-e-Dara, which covers the period from 1905 to 1908.",
+      "confidence": "likely",
+      "sourceNote": "Context derived from the collection metadata provided in the source."
+    },
+    "editorialWarnings": [
+      "The interpretation of 'Somnath' and 'Ayaz' as metaphors for spiritual surrender is a common literary reading but remains an interpretation.",
+      "The historical context is based on the collection's publication period and does not specify the exact date of composition for this specific poem.",
+      "The term 'Azari' refers to the father of Abraham who was a sculptor of idols; its usage here is a metaphorical critique of sectarianism."
+    ]
+  }
+}

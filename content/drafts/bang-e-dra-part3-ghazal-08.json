@@ -1,0 +1,171 @@
+{
+  "schemaVersion": 1,
+  "id": "bang-e-dra-part3-ghazal-08",
+  "status": "draft",
+  "generatedAt": "2026-12-30T05:50:43.800Z",
+  "generator": {
+    "provider": "google-gemini-ai-studio",
+    "model": "gemini-3.1-flash-lite"
+  },
+  "usage": {
+    "source": "generateContent.usageMetadata",
+    "inputTokens": 834,
+    "cachedInputTokens": 0,
+    "outputTokens": 926,
+    "thinkingTokens": 0,
+    "totalTokens": 1760
+  },
+  "cost": {
+    "currency": "USD",
+    "tier": "paid-standard",
+    "inputUsd": 0.0002085,
+    "uncachedInputUsd": 0.0002085,
+    "cachedInputUsd": 0,
+    "outputUsd": 0.001389,
+    "totalUsd": 0.0015975,
+    "rates": {
+      "inputPerMillionTokens": 0.25,
+      "cachedInputPerMillionTokens": 0.025,
+      "outputPerMillionTokens": 1.5,
+      "outputIncludesThinking": true
+    },
+    "pricingCheckedOn": "2026-06-25",
+    "pricingSourceUrl": "https://ai.google.dev/gemini-api/docs/pricing"
+  },
+  "source": {
+    "id": "bang-e-dra-part3-ghazal-08",
+    "title": "گرچہ تُو زندانیِ اسباب ہے",
+    "sourceUrl": "https://www.allamaiqbal.com/poetry.php?bookbup=22&conType=ur&lang=4&lang_code=ur&orderno=171",
+    "legacySourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bang/text/part03/Ghazals/08.htm",
+    "sequence": 171,
+    "section": {
+      "key": "part3-ghazal",
+      "kind": "ghazal",
+      "collection": "بانگِ درا · حصہ سوم (۱۹۰۸ء سے) · غزلیات"
+    },
+    "collection": "بانگِ درا · حصہ سوم (۱۹۰۸ء سے) · غزلیات",
+    "sourceChecked": true,
+    "importStatus": "reviewed_against_iqbal_academy_html",
+    "reviewNotes": [
+      "Promoted from full-book Academy import for batch generation.",
+      "Generated explanation, translation, context, and word meanings still require editorial review before public use."
+    ],
+    "lineCount": 8,
+    "comparedLineCount": 8,
+    "verses": [
+      {
+        "lines": [
+          "گرچہ تُو زندانیِ اسباب ہے",
+          "قلب کو لیکن ذرا آزاد رکھ"
+        ]
+      },
+      {
+        "lines": [
+          "عقل کو تنقید سے فرصت نہیں",
+          "عشق پر اعمال کی بنیاد رکھ"
+        ]
+      },
+      {
+        "lines": [
+          "اے مسلماں! ہر گھڑی پیشِ نظر",
+          "آیۂ ’لاَ یُخلِفُ الْمِیْعَاد‘ رکھ"
+        ]
+      },
+      {
+        "lines": [
+          "یہ ’لِسان العصر‘ کا پیغام ہے",
+          "“اِنَّ وعْد اللہِ حقٌ یاد رکھ”"
+        ]
+      }
+    ],
+    "verification": {
+      "source": "Iqbal Academy Pakistan Unicode HTML",
+      "checkedOn": "2026-12-30",
+      "note": "Promoted from the full-book Academy import for batch generation."
+    }
+  },
+  "annotations": {
+    "verseAnnotations": [
+      {
+        "verseIndex": 0,
+        "explanationUrdu": "اس شعر میں شاعر انسان کو مخاطب کر کے کہتا ہے کہ اگرچہ تم دنیاوی اسباب اور مادی وسائل کے قید میں ہو، لیکن اپنے دل کو ان پابندیوں سے آزاد رکھنے کی کوشش کرو۔",
+        "englishTranslation": "Although you are a prisoner of material causes, keep your heart a little free.",
+        "difficultWords": [
+          {
+            "term": "زندانیِ",
+            "meaningUrdu": "قیدی"
+          },
+          {
+            "term": "اسباب",
+            "meaningUrdu": "وسائل، مادی چیزیں"
+          }
+        ]
+      },
+      {
+        "verseIndex": 1,
+        "explanationUrdu": "شاعر کا کہنا ہے کہ عقل ہمیشہ تنقید اور سوالات میں الجھی رہتی ہے، اس لیے اپنے اعمال کی بنیاد عقل کے بجائے عشق یعنی جذبے اور یقین پر رکھنی چاہیے۔",
+        "englishTranslation": "Intellect has no respite from criticism; base your actions upon love.",
+        "difficultWords": [
+          {
+            "term": "تنقید",
+            "meaningUrdu": "پرکھ، نکتہ چینی"
+          },
+          {
+            "term": "فرصت",
+            "meaningUrdu": "وقت، مہلت"
+          }
+        ]
+      },
+      {
+        "verseIndex": 2,
+        "explanationUrdu": "یہاں مسلمان کو نصیحت کی گئی ہے کہ وہ ہر وقت اللہ کے وعدے کی سچائی کو یاد رکھے، جس کا ذکر قرآن کی آیت میں آیا ہے۔",
+        "englishTranslation": "O Muslim! Keep the verse 'He does not break the promise' before your eyes every moment.",
+        "difficultWords": [
+          {
+            "term": "گھڑی",
+            "meaningUrdu": "لمحہ، وقت"
+          },
+          {
+            "term": "پیشِ نظر",
+            "meaningUrdu": "سامنے"
+          }
+        ]
+      },
+      {
+        "verseIndex": 3,
+        "explanationUrdu": "شاعر خود کو لسان العصر (عہد کی زبان) کہتے ہوئے یہ پیغام دیتا ہے کہ اللہ کا وعدہ سچا ہے، اسے ہمیشہ یاد رکھنا چاہیے۔",
+        "englishTranslation": "This is the message of the 'Voice of the Age': 'Remember that God's promise is true'.",
+        "difficultWords": [
+          {
+            "term": "لِسان العصر",
+            "meaningUrdu": "عہد کی زبان"
+          },
+          {
+            "term": "پیغام",
+            "meaningUrdu": "سندیسہ"
+          }
+        ]
+      }
+    ],
+    "reflectionQuestion": "How does the poet reconcile the necessity of living in a material world with the call to maintain spiritual freedom?",
+    "takeaway": "The poem emphasizes prioritizing faith and divine promises over purely rationalistic or material concerns.",
+    "themes": [
+      "Spiritual Freedom",
+      "Faith",
+      "Divine Promise",
+      "Intellect vs Love"
+    ],
+    "historicalContext": {
+      "period": "1908 onwards",
+      "place": "Unknown",
+      "summaryUrdu": "یہ کلام بانگِ درا کے تیسرے حصے سے ہے جو ۱۹۰۸ء کے بعد کی تخلیقات پر مشتمل ہے۔",
+      "summaryEnglish": "This poem is part of the third section of Bang-e-Dara, which contains works written from 1908 onwards.",
+      "confidence": "likely",
+      "sourceNote": "Context derived from the collection title provided in the metadata."
+    },
+    "editorialWarnings": [
+      "The term 'Lisan al-Asr' is a self-referential title used by the poet; its interpretation as a formal designation requires further biographical verification.",
+      "The explanation of 'Ishq' as 'love' or 'passion' is a common literary interpretation but remains subjective."
+    ]
+  }
+}

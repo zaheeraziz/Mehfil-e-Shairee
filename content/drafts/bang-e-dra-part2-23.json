@@ -1,0 +1,330 @@
+{
+  "schemaVersion": 1,
+  "id": "bang-e-dra-part2-23",
+  "status": "draft",
+  "generatedAt": "2026-12-30T05:22:49.973Z",
+  "generator": {
+    "provider": "google-gemini-ai-studio",
+    "model": "gemini-3.1-flash-lite"
+  },
+  "usage": {
+    "source": "generateContent.usageMetadata",
+    "inputTokens": 1084,
+    "cachedInputTokens": 0,
+    "outputTokens": 2233,
+    "thinkingTokens": 0,
+    "totalTokens": 3317
+  },
+  "cost": {
+    "currency": "USD",
+    "tier": "paid-standard",
+    "inputUsd": 0.000271,
+    "uncachedInputUsd": 0.000271,
+    "cachedInputUsd": 0,
+    "outputUsd": 0.0033495,
+    "totalUsd": 0.0036205,
+    "rates": {
+      "inputPerMillionTokens": 0.25,
+      "cachedInputPerMillionTokens": 0.025,
+      "outputPerMillionTokens": 1.5,
+      "outputIncludesThinking": true
+    },
+    "pricingCheckedOn": "2026-06-25",
+    "pricingSourceUrl": "https://ai.google.dev/gemini-api/docs/pricing"
+  },
+  "source": {
+    "id": "bang-e-dra-part2-23",
+    "title": "عبدالقادر کے نام",
+    "sourceUrl": "https://www.allamaiqbal.com/poetry.php?bookbup=22&conType=ur&lang=4&lang_code=ur&orderno=85",
+    "legacySourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bang/text/part02/23.htm",
+    "sequence": 85,
+    "section": {
+      "key": "part2",
+      "kind": "poem",
+      "collection": "بانگِ درا · حصہ دوم (۱۹۰۵ء سے ۱۹۰۸ء تک)"
+    },
+    "collection": "بانگِ درا · حصہ دوم (۱۹۰۵ء سے ۱۹۰۸ء تک)",
+    "sourceChecked": true,
+    "importStatus": "reviewed_against_iqbal_academy_html",
+    "reviewNotes": [
+      "Promoted from full-book Academy import for batch generation.",
+      "Generated explanation, translation, context, and word meanings still require editorial review before public use."
+    ],
+    "lineCount": 22,
+    "comparedLineCount": 22,
+    "verses": [
+      {
+        "lines": [
+          "اُٹھ کہ ظلمت ہوئی پیدا اُفقِ خاور پر",
+          "بزم میں شعلہ نوائی سے اُجالا کر دیں"
+        ]
+      },
+      {
+        "lines": [
+          "ایک فریاد ہے مانندِ سپند اپنی بساط",
+          "اسی ہنگامے سے محفل تہ و بالا کر دیں"
+        ]
+      },
+      {
+        "lines": [
+          "اہلِ محفل کو دِکھا دیں اثرِ صَیقلِ عشق",
+          "سنگِ امروز کو آئینۂ فردا کر دیں"
+        ]
+      },
+      {
+        "lines": [
+          "جلوۂ یوسفِ گُم گشتہ دِکھا کر ان کو",
+          "تپش آمادہ تر از خُونِ زلیخا کر دیں"
+        ]
+      },
+      {
+        "lines": [
+          "اس چمن کو سبق آئینِ نُمو کا دے کر",
+          "قطرۂ شبنمِ بے مایہ کو دریا کر دیں"
+        ]
+      },
+      {
+        "lines": [
+          "رختِ جاں بُت کدۂ چیں سے اُٹھا لیں اپنا",
+          "سب کو محوِ رُخِ سُعدیٰ و سُلیمیٰ کر دیں"
+        ]
+      },
+      {
+        "lines": [
+          "دیکھ! یثرِب میں ہُوا ناقۂ لیلیٰ بیکار",
+          "قیس کو آرزوئے نَو سے شناسا کر دیں"
+        ]
+      },
+      {
+        "lines": [
+          "بادہ دیرینہ ہو اور گرم ہو ایسا کہ گداز",
+          "جگرِ شیشہ و پیمانہ و مِینا کر دیں"
+        ]
+      },
+      {
+        "lines": [
+          "گرم رکھتا تھا ہمیں سردیِ مغرب میں جو داغ",
+          "چِیر کر سینہ اُسے وقفِ تماشا کر دیں"
+        ]
+      },
+      {
+        "lines": [
+          "شمع کی طرح جیِیں بزم گہِ عالم میں",
+          "خود جلیں، دیدۂ اغیار کو بینا کر دیں"
+        ]
+      },
+      {
+        "lines": [
+          "“ہر چہ در دل گُذرد وقفِ زباں دارد شمع",
+          "سوختن نیست خیالے کہ نہاں دارد شمع”"
+        ]
+      }
+    ],
+    "verification": {
+      "source": "Iqbal Academy Pakistan Unicode HTML",
+      "checkedOn": "2026-12-30",
+      "note": "Promoted from the full-book Academy import for batch generation."
+    }
+  },
+  "annotations": {
+    "verseAnnotations": [
+      {
+        "verseIndex": 0,
+        "explanationUrdu": "شاعر مشرق کے افق پر چھائی ہوئی تاریکی کی طرف اشارہ کر رہے ہیں اور اپنے مخاطب کو دعوت دے رہے ہیں کہ اپنی پرجوش شاعری اور فکر کے ذریعے اس اندھیرے کو دور کرنے کی کوشش کریں۔",
+        "englishTranslation": "Arise, for darkness has emerged on the eastern horizon; let us illuminate the gathering with the flame of our expression.",
+        "difficultWords": [
+          {
+            "term": "ظلمت",
+            "meaningUrdu": "اندھیرا"
+          },
+          {
+            "term": "اُفقِ خاور",
+            "meaningUrdu": "مشرق کا کنارہ"
+          },
+          {
+            "term": "شعلہ نوائی",
+            "meaningUrdu": "پرجوش اندازِ بیان"
+          }
+        ]
+      },
+      {
+        "verseIndex": 1,
+        "explanationUrdu": "یہاں شاعر اپنی فریاد کی بے چینی اور اس کے اثر کا ذکر کر رہے ہیں، جس سے وہ موجودہ محفل یا حالات میں بڑی تبدیلی لانے کے خواہاں ہیں۔",
+        "englishTranslation": "Our plea is like a mustard seed in its capacity; let us turn the gathering upside down with this very commotion.",
+        "difficultWords": [
+          {
+            "term": "سپند",
+            "meaningUrdu": "ہرمل کا دانہ"
+          },
+          {
+            "term": "بساط",
+            "meaningUrdu": "حیثیت یا گنجائش"
+          },
+          {
+            "term": "تہ و بالا",
+            "meaningUrdu": "الٹ پلٹ"
+          }
+        ]
+      },
+      {
+        "verseIndex": 2,
+        "explanationUrdu": "عشق کی تاثیر سے انسان کے اندرونی حالات بدلنے کی بات کی گئی ہے، تاکہ آج کے سخت پتھر جیسے حالات کو مستقبل کے روشن آئینے میں بدلا جا سکے۔",
+        "englishTranslation": "Let us show the people of the gathering the effect of the polish of love; let us turn the stone of today into the mirror of tomorrow.",
+        "difficultWords": [
+          {
+            "term": "صَیقلِ عشق",
+            "meaningUrdu": "عشق کی چمک"
+          },
+          {
+            "term": "سنگِ امروز",
+            "meaningUrdu": "آج کا پتھر"
+          },
+          {
+            "term": "آئینۂ فردا",
+            "meaningUrdu": "مستقبل کا آئینہ"
+          }
+        ]
+      },
+      {
+        "verseIndex": 3,
+        "explanationUrdu": "یہاں روحانی حسن اور عشق کی شدت کا ذکر ہے، جس سے انسان کے اندر جذبات کی ایسی کیفیت پیدا ہو جو زلیخا کے عشق سے بھی زیادہ گہری ہو۔",
+        "englishTranslation": "By showing them the vision of the lost Joseph, let us make them more prone to fervor than the blood of Zulaikha.",
+        "difficultWords": [
+          {
+            "term": "یوسفِ گُم گشتہ",
+            "meaningUrdu": "کھویا ہوا یوسف"
+          },
+          {
+            "term": "تپش آمادہ",
+            "meaningUrdu": "گرمی یا جذبے کے لیے تیار"
+          }
+        ]
+      },
+      {
+        "verseIndex": 4,
+        "explanationUrdu": "شاعر ترقی اور نشوونما کے اصولوں کو اپنانے پر زور دے رہے ہیں تاکہ معمولی سی کوشش بھی ایک عظیم مقصد کا روپ دھار لے۔",
+        "englishTranslation": "By teaching this garden the law of growth, let us turn a worthless drop of dew into a river.",
+        "difficultWords": [
+          {
+            "term": "آئینِ نُمو",
+            "meaningUrdu": "بڑھنے کا قانون"
+          },
+          {
+            "term": "بے مایہ",
+            "meaningUrdu": "کم قیمت"
+          }
+        ]
+      },
+      {
+        "verseIndex": 5,
+        "explanationUrdu": "مادی اور ظاہری دنیا کی کشش سے نکل کر اعلیٰ اخلاقی اور روحانی اقدار کی طرف مائل ہونے کی تلقین کی گئی ہے۔",
+        "englishTranslation": "Let us lift our baggage of life from the idol-house of China; let us make everyone absorbed in the face of Saadi and Sulaimi.",
+        "difficultWords": [
+          {
+            "term": "رختِ جاں",
+            "meaningUrdu": "زندگی کا سامان"
+          },
+          {
+            "term": "بُت کدۂ چیں",
+            "meaningUrdu": "چین کا بت خانہ"
+          }
+        ]
+      },
+      {
+        "verseIndex": 6,
+        "explanationUrdu": "یہاں پرانی روایات کے بے کار ہونے اور نئی آرزوؤں کے ساتھ زندگی کو نئے سرے سے دیکھنے کی ضرورت پر زور دیا گیا ہے۔",
+        "englishTranslation": "Look! In Yathrib, the camel of Laila has become useless; let us acquaint Qais with a new desire.",
+        "difficultWords": [
+          {
+            "term": "یثرِب",
+            "meaningUrdu": "مدینہ کا قدیم نام"
+          },
+          {
+            "term": "ناقۂ لیلیٰ",
+            "meaningUrdu": "لیلیٰ کی اونٹنی"
+          }
+        ]
+      },
+      {
+        "verseIndex": 7,
+        "explanationUrdu": "شاعر ایک ایسی پرانی اور پختہ کیفیت یا جذبے کی بات کر رہے ہیں جو انسان کے اندرونی وجود کو پگھلا کر رکھ دے۔",
+        "englishTranslation": "Let the wine be old and so hot that it melts; let us melt the liver of the glass, the goblet, and the decanter.",
+        "difficultWords": [
+          {
+            "term": "بادہ دیرینہ",
+            "meaningUrdu": "پرانی شراب"
+          },
+          {
+            "term": "گداز",
+            "meaningUrdu": "پگھلاؤ"
+          }
+        ]
+      },
+      {
+        "verseIndex": 8,
+        "explanationUrdu": "مغرب کی سرد مہری کے مقابلے میں اپنے اندر موجود جذبے اور درد کو ظاہر کرنے کی بات کی گئی ہے تاکہ دنیا اسے دیکھ سکے۔",
+        "englishTranslation": "The scar that kept us warm in the coldness of the West, let us tear open the chest and dedicate it to display.",
+        "difficultWords": [
+          {
+            "term": "سردیِ مغرب",
+            "meaningUrdu": "مغرب کی سرد مہری"
+          },
+          {
+            "term": "وقفِ تماشا",
+            "meaningUrdu": "دکھانے کے لیے وقف"
+          }
+        ]
+      },
+      {
+        "verseIndex": 9,
+        "explanationUrdu": "شمع کی مثال دے کر خود کو جلا کر دوسروں کو روشنی اور بصیرت فراہم کرنے کا درس دیا گیا ہے۔",
+        "englishTranslation": "Let us live like a candle in the gathering of the world; let us burn ourselves and make the eyes of others see.",
+        "difficultWords": [
+          {
+            "term": "بزم گہِ عالم",
+            "meaningUrdu": "دنیا کی محفل"
+          },
+          {
+            "term": "دیدۂ اغیار",
+            "meaningUrdu": "غیروں کی آنکھیں"
+          }
+        ]
+      },
+      {
+        "verseIndex": 10,
+        "explanationUrdu": "یہ فارسی شعر شمع کی خاموش زبان اور اس کے جلنے کے عمل کو ایک فلسفیانہ انداز میں بیان کرتا ہے کہ جو دل میں ہو اسے زبان پر لانا چاہیے۔",
+        "englishTranslation": "Whatever passes in the heart, the candle has it dedicated to the tongue; burning is not a thought that the candle keeps hidden.",
+        "difficultWords": [
+          {
+            "term": "گُذرد",
+            "meaningUrdu": "گزرتا ہے"
+          },
+          {
+            "term": "سوختن",
+            "meaningUrdu": "جلنا"
+          }
+        ]
+      }
+    ],
+    "reflectionQuestion": "How does the poet use the metaphor of a candle to describe the role of an individual in society?",
+    "takeaway": "The poem emphasizes the importance of self-sacrifice, inner passion, and the pursuit of higher ideals to bring light and change to a stagnant society.",
+    "themes": [
+      "Self-sacrifice",
+      "Spiritual awakening",
+      "Social transformation",
+      "The power of expression"
+    ],
+    "historicalContext": {
+      "period": "1905-1908",
+      "place": "Unknown",
+      "summaryUrdu": "یہ نظم بانگِ درا کے دوسرے حصے میں شامل ہے جو اقبال کے قیامِ یورپ اور اس کے فوراً بعد کے دور کی عکاسی کرتی ہے۔",
+      "summaryEnglish": "This poem is part of the second section of Bang-e-Dara, which reflects the period of Iqbal's stay in Europe and the years immediately following his return.",
+      "confidence": "likely",
+      "sourceNote": "Context derived from the collection title provided in the metadata."
+    },
+    "editorialWarnings": [
+      "The interpretation of 'Yathrib' and 'Laila' as specific cultural symbols requires further literary analysis to ensure the intended nuance is captured.",
+      "The translation of the final Persian couplet is literal and may not fully capture the poetic depth of the original Persian idiom."
+    ]
+  }
+}

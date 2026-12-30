@@ -134,8 +134,23 @@ console.log("Status: draft. Human review is required before website or email use
 
 async function generateAnnotations(source, fullPrompt) {
   if (source.verses.length <= 50) {
-    const result = await requestJson(fullPrompt, annotationSchema);
-    return { ...result, annotations: result.value, usage: usageFromResults([result]) };
+    const results = [];
+    let retryNote = "";
+    for (let attempt = 1; ; attempt += 1) {
+      const result = await requestJson(fullPrompt + retryNote, annotationSchema);
+      results.push(result);
+      try {
+        validateAnnotations(source, result.value);
+        return { ...result, annotations: result.value, usage: usageFromResults(results) };
+      } catch (error) {
+        if (attempt === 3) {
+          console.warn(`Switching ${source.id} to smaller chunks: ${error.message}`);
+          break;
+        }
+        retryNote = `\n\nA previous answer was rejected: ${error.message} Couplets in this message are counted from 1. Return the complete annotation again without that mistake.`;
+        console.warn(`Retrying ${source.id}: ${error.message}`);
+      }
+    }
   }
 
   const chunkSize = 10;
@@ -157,27 +172,37 @@ Rules:
 
 Verified source excerpt:
 ${JSON.stringify(chunk)}`;
-    const result = await requestJson(chunkPrompt, {
-      type: "OBJECT",
-      required: ["verseAnnotations"],
-      properties: { verseAnnotations: annotationSchema.properties.verseAnnotations }
-    });
-    const candidate = {
-      ...result.value,
-      reflectionQuestion: "chunk validation",
-      takeaway: "chunk validation",
-      themes: [],
-      historicalContext: {
-        period: "Unknown",
-        place: "Unknown",
-        summaryUrdu: "chunk validation",
-        summaryEnglish: "chunk validation",
-        confidence: "unknown",
-        sourceNote: "chunk validation"
-      },
-      editorialWarnings: []
-    };
-    validateAnnotations(chunk, candidate);
+    let result;
+    let candidate;
+    for (let attempt = 1; ; attempt += 1) {
+      result = await requestJson(chunkPrompt, {
+        type: "OBJECT",
+        required: ["verseAnnotations"],
+        properties: { verseAnnotations: annotationSchema.properties.verseAnnotations }
+      });
+      candidate = {
+        ...result.value,
+        reflectionQuestion: "chunk validation",
+        takeaway: "chunk validation",
+        themes: [],
+        historicalContext: {
+          period: "Unknown",
+          place: "Unknown",
+          summaryUrdu: "chunk validation",
+          summaryEnglish: "chunk validation",
+          confidence: "unknown",
+          sourceNote: "chunk validation"
+        },
+        editorialWarnings: []
+      };
+      try {
+        validateAnnotations(chunk, candidate);
+        break;
+      } catch (error) {
+        if (attempt === 4) throw error;
+        console.warn(`Retrying chunk ${offset + 1}: ${error.message}`);
+      }
+    }
     verseAnnotations.push(...candidate.verseAnnotations.map(item => ({ ...item, verseIndex: item.verseIndex + offset })));
     results.push(result);
     console.log(`Validated annotation chunk ${offset + 1}-${Math.min(offset + chunkSize, source.verses.length)} of ${source.verses.length}.`);
@@ -274,6 +299,7 @@ function validateAnnotations(source, result) {
     const couplet = normalizeUrdu(source.verses[index].lines.join(" "));
     const seenTerms = new Set();
     for (const word of annotation.difficultWords) {
+      if (word?.term) word.term = word.term.replace(/\u0647/g, "ہ");
       let term = normalizeUrdu(word?.term || "");
       if (!term || !word?.meaningUrdu?.trim()) throw new Error(`Annotation ${index} contains an incomplete word meaning.`);
       if (!termOccursInCouplet(couplet, term)) {
@@ -309,11 +335,11 @@ function normalizeUrdu(value) {
   return value
     .normalize("NFKC")
     .replace(/ئہ/g, "ہ")
-    .replace(/[ۂۀ]/g, "ہ")
+    .replace(/[ۂۀ\u0647]/g, "ہ")
     .replace(/[ةۃ]/g, "ہ")
     .replace(/ں/g, "ن")
     .replace(/ہ[ٔء]/g, "ہ")
-    .replace(/[\u064B-\u065F\u0670\u06D6-\u06ED]/g, "")
+    .replace(/[\u0610-\u061A\u064B-\u065F\u0670\u06D6-\u06ED]/g, "")
     .replace(/[،؛؟,.!:'"()\[\]{}\sـ-]/g, "")
     .replace(/[يىے]/g, "ی")
     .replace(/ك/g, "ک");

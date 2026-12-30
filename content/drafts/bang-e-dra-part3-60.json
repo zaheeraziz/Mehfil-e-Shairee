@@ -1,0 +1,158 @@
+{
+  "schemaVersion": 1,
+  "id": "bang-e-dra-part3-60",
+  "status": "draft",
+  "generatedAt": "2026-12-30T05:43:17.855Z",
+  "generator": {
+    "provider": "google-gemini-ai-studio",
+    "model": "gemini-3.1-flash-lite"
+  },
+  "usage": {
+    "source": "generateContent.usageMetadata",
+    "inputTokens": 810,
+    "cachedInputTokens": 0,
+    "outputTokens": 908,
+    "thinkingTokens": 0,
+    "totalTokens": 1718
+  },
+  "cost": {
+    "currency": "USD",
+    "tier": "paid-standard",
+    "inputUsd": 0.0002025,
+    "uncachedInputUsd": 0.0002025,
+    "cachedInputUsd": 0,
+    "outputUsd": 0.001362,
+    "totalUsd": 0.0015645,
+    "rates": {
+      "inputPerMillionTokens": 0.25,
+      "cachedInputPerMillionTokens": 0.025,
+      "outputPerMillionTokens": 1.5,
+      "outputIncludesThinking": true
+    },
+    "pricingCheckedOn": "2026-06-25",
+    "pricingSourceUrl": "https://ai.google.dev/gemini-api/docs/pricing"
+  },
+  "source": {
+    "id": "bang-e-dra-part3-60",
+    "title": "مذہب",
+    "sourceUrl": "https://www.allamaiqbal.com/poetry.php?bookbup=22&conType=ur&lang=4&lang_code=ur&orderno=153",
+    "legacySourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bang/text/part03/60.htm",
+    "sequence": 153,
+    "section": {
+      "key": "part3",
+      "kind": "poem",
+      "collection": "بانگِ درا · حصہ سوم (۱۹۰۸ء سے)"
+    },
+    "collection": "بانگِ درا · حصہ سوم (۱۹۰۸ء سے)",
+    "sourceChecked": true,
+    "importStatus": "reviewed_against_iqbal_academy_html",
+    "reviewNotes": [
+      "Promoted from full-book Academy import for batch generation.",
+      "Generated explanation, translation, context, and word meanings still require editorial review before public use."
+    ],
+    "lineCount": 6,
+    "comparedLineCount": 6,
+    "verses": [
+      {
+        "lines": [
+          "اپنی مِلّت پر قیاس اقوامِ مغرب سے نہ کر",
+          "خاص ہے ترکیب میں قومِ رُسولِ ہاشمی"
+        ]
+      },
+      {
+        "lines": [
+          "اُن کی جمعیّت کا ہے مُلک و نسَب پر انحصار",
+          "قوّتِ مذہب سے مستحکم ہے جمعیّت تری"
+        ]
+      },
+      {
+        "lines": [
+          "دامنِ دیں ہاتھ سے چھُوٹا تو جمعیّت کہاں",
+          "اور جمعیّت ہوئی رُخصت تو مِلّت بھی گئی"
+        ]
+      }
+    ],
+    "verification": {
+      "source": "Iqbal Academy Pakistan Unicode HTML",
+      "checkedOn": "2026-12-30",
+      "note": "Promoted from the full-book Academy import for batch generation."
+    }
+  },
+  "annotations": {
+    "verseAnnotations": [
+      {
+        "verseIndex": 0,
+        "explanationUrdu": "اقبال اس شعر میں مسلمانوں کو نصیحت کر رہے ہیں کہ وہ اپنی قوم کی بنیادوں کو مغربی اقوام کے پیمانوں سے نہ پرکھیں۔ ان کے نزدیک مسلمانوں کی قومیت کی بنیاد کسی جغرافیائی حدود یا نسلی تعلق پر نہیں بلکہ ایک خاص روحانی اور فکری نظام پر قائم ہے۔",
+        "englishTranslation": "Do not judge your nation by the standards of Western nations; the nation of the Hashimite Prophet is unique in its composition.",
+        "difficultWords": [
+          {
+            "term": "مِلّت",
+            "meaningUrdu": "قوم"
+          },
+          {
+            "term": "قیاس",
+            "meaningUrdu": "اندازہ یا موازنہ"
+          },
+          {
+            "term": "ترکیب",
+            "meaningUrdu": "بناوٹ"
+          }
+        ]
+      },
+      {
+        "verseIndex": 1,
+        "explanationUrdu": "یہاں شاعر مغربی اقوام اور مسلمانوں کے درمیان فرق واضح کرتے ہیں۔ مغربی قومیں زمین کے ٹکڑوں اور نسلوں کی بنیاد پر جڑی ہوئی ہیں، جبکہ مسلمانوں کی وحدت کا اصل مرکز ان کا مذہب ہے۔",
+        "englishTranslation": "Their unity depends on land and lineage; your unity is strengthened by the power of religion.",
+        "difficultWords": [
+          {
+            "term": "جمعیّت",
+            "meaningUrdu": "اتحاد یا تنظیم"
+          },
+          {
+            "term": "نسَب",
+            "meaningUrdu": "خاندان یا نسل"
+          },
+          {
+            "term": "مستحکم",
+            "meaningUrdu": "مضبوط"
+          }
+        ]
+      },
+      {
+        "verseIndex": 2,
+        "explanationUrdu": "اس شعر میں ایک انتباہ ہے کہ اگر مسلمانوں نے اپنے دینی اصولوں کو چھوڑ دیا تو ان کا اتحاد ختم ہو جائے گا، اور اتحاد کے بکھر جانے سے ان کی اجتماعی شناخت بھی مٹ جائے گی۔",
+        "englishTranslation": "If the mantle of religion slips from your hands, then where is unity? And if unity departs, then the nation is also gone.",
+        "difficultWords": [
+          {
+            "term": "دامنِ دیں",
+            "meaningUrdu": "مذہب کا دامن"
+          },
+          {
+            "term": "رُخصت",
+            "meaningUrdu": "چلا جانا یا ختم ہونا"
+          }
+        ]
+      }
+    ],
+    "reflectionQuestion": "How does Iqbal's definition of a nation based on religion differ from the modern concept of a nation-state based on territory?",
+    "takeaway": "The poem emphasizes that the survival and identity of the Muslim community are intrinsically linked to their adherence to religious values rather than material or geographical factors.",
+    "themes": [
+      "Nationhood",
+      "Religion",
+      "Unity",
+      "Identity"
+    ],
+    "historicalContext": {
+      "period": "1908 onwards",
+      "place": "Unknown",
+      "summaryUrdu": "یہ نظم بانگِ درا کے تیسرے حصے میں شامل ہے جو ۱۹۰۸ء کے بعد کی تخلیقات پر مشتمل ہے۔",
+      "summaryEnglish": "This poem is included in the third part of Bang-e-Dara, which consists of works written from 1908 onwards.",
+      "confidence": "likely",
+      "sourceNote": "Context derived from the collection title 'Bang-e-Dara · Part 3 (1908 onwards)' provided in the source metadata."
+    },
+    "editorialWarnings": [
+      "The interpretation of 'Hashimi' as a reference to the Prophet is a standard literary reading but remains an interpretation.",
+      "The historical context is based on the collection's publication timeline and does not provide a specific date or location for the composition of this specific poem."
+    ]
+  }
+}

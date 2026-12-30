@@ -1,0 +1,213 @@
+{
+  "schemaVersion": 1,
+  "id": "bang-e-dra-part3-zarifana-17",
+  "status": "draft",
+  "generatedAt": "2026-12-30T05:56:10.275Z",
+  "generator": {
+    "provider": "google-gemini-ai-studio",
+    "model": "gemini-3.1-flash-lite"
+  },
+  "usage": {
+    "source": "generateContent.usageMetadata",
+    "inputTokens": 905,
+    "cachedInputTokens": 0,
+    "outputTokens": 1233,
+    "thinkingTokens": 0,
+    "totalTokens": 2138
+  },
+  "cost": {
+    "currency": "USD",
+    "tier": "paid-standard",
+    "inputUsd": 0.00022625,
+    "uncachedInputUsd": 0.00022625,
+    "cachedInputUsd": 0,
+    "outputUsd": 0.0018495,
+    "totalUsd": 0.00207575,
+    "rates": {
+      "inputPerMillionTokens": 0.25,
+      "cachedInputPerMillionTokens": 0.025,
+      "outputPerMillionTokens": 1.5,
+      "outputIncludesThinking": true
+    },
+    "pricingCheckedOn": "2026-06-25",
+    "pricingSourceUrl": "https://ai.google.dev/gemini-api/docs/pricing"
+  },
+  "source": {
+    "id": "bang-e-dra-part3-zarifana-17",
+    "title": "فرما رہے تھے شیخ طریقِ عمل پہ وعظ",
+    "sourceUrl": "https://www.allamaiqbal.com/poetry.php?bookbup=22&conType=ur&lang=4&lang_code=ur&orderno=188",
+    "legacySourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bang/text/part03/Zarifana/17.htm",
+    "sequence": 188,
+    "section": {
+      "key": "part3-zarifana",
+      "kind": "zarifana",
+      "collection": "بانگِ درا · حصہ سوم (۱۹۰۸ء سے) · ظریفانہ"
+    },
+    "collection": "بانگِ درا · حصہ سوم (۱۹۰۸ء سے) · ظریفانہ",
+    "sourceChecked": true,
+    "importStatus": "reviewed_against_iqbal_academy_html",
+    "reviewNotes": [
+      "Promoted from full-book Academy import for batch generation.",
+      "Generated explanation, translation, context, and word meanings still require editorial review before public use."
+    ],
+    "lineCount": 12,
+    "comparedLineCount": 12,
+    "verses": [
+      {
+        "lines": [
+          "فرما رہے تھے شیخ طریقِ عمل پہ وعظ",
+          "کُفّار ہند کے ہیں تجارت میں سخت کوش"
+        ]
+      },
+      {
+        "lines": [
+          "مُشرک ہیں وہ جو رکھتے ہیں مُشرک سے لین دین",
+          "لیکن ہماری قوم ہے محرومِ عقل و ہوش"
+        ]
+      },
+      {
+        "lines": [
+          "ناپاک چیز ہوتی ہے کافر کے ہاتھ کی",
+          "سُن لے، اگر ہے گوش مُسلماں کا حق نیوش"
+        ]
+      },
+      {
+        "lines": [
+          "اک بادہ کش بھی وعظ کی محفل میں تھا شریک",
+          "جس کے لیے نصیحتِ واعظ تھی بارِ گوش"
+        ]
+      },
+      {
+        "lines": [
+          "کہنے لگا ستم ہے کہ ایسے قیود کی",
+          "پابند ہو تجارتِ سامانِ خورد و نوش"
+        ]
+      },
+      {
+        "lines": [
+          "میں نے کہا کہ آپ کو مشکل نہیں کوئی",
+          "ہندوستاں میں ہیں کِلمہ گو بھی مے فروش"
+        ]
+      }
+    ],
+    "verification": {
+      "source": "Iqbal Academy Pakistan Unicode HTML",
+      "checkedOn": "2026-12-30",
+      "note": "Promoted from the full-book Academy import for batch generation."
+    }
+  },
+  "annotations": {
+    "verseAnnotations": [
+      {
+        "verseIndex": 0,
+        "explanationUrdu": "اس شعر میں شاعر نے ایک شیخ کا ذکر کیا ہے جو عمل کے طریقے پر وعظ کر رہے ہیں اور ہندوستانی کفار کی تجارتی محنت کی تعریف کر رہے ہیں۔",
+        "englishTranslation": "The Sheikh was delivering a sermon on the method of action, saying that the infidels of India are hard-working in trade.",
+        "difficultWords": [
+          {
+            "term": "طریقِ عمل",
+            "meaningUrdu": "کام کرنے کا طریقہ"
+          },
+          {
+            "term": "سخت کوش",
+            "meaningUrdu": "محنتی"
+          }
+        ]
+      },
+      {
+        "verseIndex": 1,
+        "explanationUrdu": "شیخ کا کہنا ہے کہ مشرک سے لین دین کرنے والے خود بھی مشرک کے زمرے میں آتے ہیں، اور وہ اپنی قوم کو عقل و ہوش سے عاری قرار دیتے ہیں۔",
+        "englishTranslation": "Those who trade with polytheists are themselves polytheists, yet our nation is deprived of intellect and sense.",
+        "difficultWords": [
+          {
+            "term": "مُشرک",
+            "meaningUrdu": "شرک کرنے والا"
+          },
+          {
+            "term": "محرومِ عقل و ہوش",
+            "meaningUrdu": "عقل اور سمجھ سے خالی"
+          }
+        ]
+      },
+      {
+        "verseIndex": 2,
+        "explanationUrdu": "یہاں شیخ کافر کی ہاتھ کی چیز کو ناپاک قرار دے رہے ہیں اور مسلمانوں کو نصیحت کر رہے ہیں کہ وہ اس بات کو غور سے سنیں۔",
+        "englishTranslation": "A thing touched by an infidel is impure; listen, if the Muslim's ear is a listener of truth.",
+        "difficultWords": [
+          {
+            "term": "ناپاک",
+            "meaningUrdu": "پلید"
+          },
+          {
+            "term": "حق نیوش",
+            "meaningUrdu": "سچ سننے والا"
+          }
+        ]
+      },
+      {
+        "verseIndex": 3,
+        "explanationUrdu": "محفل میں ایک شرابی بھی موجود ہے جس کے لیے یہ وعظ بوجھ بن گیا ہے کیونکہ وہ خود ان باتوں پر عمل نہیں کرتا۔",
+        "englishTranslation": "A wine-drinker was also present in the sermon's gathering, for whom the preacher's advice was a burden to the ear.",
+        "difficultWords": [
+          {
+            "term": "بادہ کش",
+            "meaningUrdu": "شراب پینے والا"
+          },
+          {
+            "term": "بارِ گوش",
+            "meaningUrdu": "کانوں پر بوجھ"
+          }
+        ]
+      },
+      {
+        "verseIndex": 4,
+        "explanationUrdu": "شرابی نے اعتراض کیا کہ کھانے پینے کے سامان کی تجارت پر ایسی پابندیاں لگانا ظلم ہے۔",
+        "englishTranslation": "He began to say it is a cruelty that the trade of food and drink should be bound by such restrictions.",
+        "difficultWords": [
+          {
+            "term": "قیود",
+            "meaningUrdu": "پابندیاں"
+          },
+          {
+            "term": "خورد و نوش",
+            "meaningUrdu": "کھانا پینا"
+          }
+        ]
+      },
+      {
+        "verseIndex": 5,
+        "explanationUrdu": "شاعر نے جواب دیا کہ آپ کو کوئی مشکل نہیں ہونی چاہیے کیونکہ ہندوستان میں کلمہ پڑھنے والے بھی شراب بیچنے کا کام کرتے ہیں۔",
+        "englishTranslation": "I said that you have no difficulty, for in India there are even those who recite the Kalima who are wine-sellers.",
+        "difficultWords": [
+          {
+            "term": "کِلمہ گو",
+            "meaningUrdu": "مسلمان"
+          },
+          {
+            "term": "مے فروش",
+            "meaningUrdu": "شراب بیچنے والا"
+          }
+        ]
+      }
+    ],
+    "reflectionQuestion": "How does the poet use the character of the wine-drinker to challenge the hypocrisy of the preacher?",
+    "takeaway": "The poem uses satire to highlight the contradiction between religious rhetoric and the practical realities of trade and daily life.",
+    "themes": [
+      "Satire",
+      "Hypocrisy",
+      "Social commentary",
+      "Trade and religion"
+    ],
+    "historicalContext": {
+      "period": "1908ء سے",
+      "place": "Unknown",
+      "summaryUrdu": "یہ نظم بانگِ درا کے تیسرے حصے میں شامل ہے جو ۱۹۰۸ء کے بعد کی تخلیقات پر مشتمل ہے۔",
+      "summaryEnglish": "This poem is included in the third part of Bang-e-Dara, which contains works from 1908 onwards.",
+      "confidence": "likely",
+      "sourceNote": "Context derived from the collection title provided in the metadata."
+    },
+    "editorialWarnings": [
+      "The interpretation of the characters as symbolic of specific social classes requires further literary analysis.",
+      "The historical context is based on the collection's publication timeline rather than a specific date of composition for this poem."
+    ]
+  }
+}

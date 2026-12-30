@@ -1,0 +1,151 @@
+{
+  "schemaVersion": 1,
+  "id": "bang-e-dra-part3-zarifana-07",
+  "status": "draft",
+  "generatedAt": "2026-12-30T05:51:01.827Z",
+  "generator": {
+    "provider": "google-gemini-ai-studio",
+    "model": "gemini-3.1-flash-lite"
+  },
+  "usage": {
+    "source": "generateContent.usageMetadata",
+    "inputTokens": 822,
+    "cachedInputTokens": 0,
+    "outputTokens": 840,
+    "thinkingTokens": 0,
+    "totalTokens": 1662
+  },
+  "cost": {
+    "currency": "USD",
+    "tier": "paid-standard",
+    "inputUsd": 0.0002055,
+    "uncachedInputUsd": 0.0002055,
+    "cachedInputUsd": 0,
+    "outputUsd": 0.00126,
+    "totalUsd": 0.0014655,
+    "rates": {
+      "inputPerMillionTokens": 0.25,
+      "cachedInputPerMillionTokens": 0.025,
+      "outputPerMillionTokens": 1.5,
+      "outputIncludesThinking": true
+    },
+    "pricingCheckedOn": "2026-06-25",
+    "pricingSourceUrl": "https://ai.google.dev/gemini-api/docs/pricing"
+  },
+  "source": {
+    "id": "bang-e-dra-part3-zarifana-07",
+    "title": "تہذیب کے مریض کو گولی سے فائدہ!",
+    "sourceUrl": "https://www.allamaiqbal.com/poetry.php?bookbup=22&conType=ur&lang=4&lang_code=ur&orderno=178",
+    "legacySourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bang/text/part03/Zarifana/07.htm",
+    "sequence": 178,
+    "section": {
+      "key": "part3-zarifana",
+      "kind": "zarifana",
+      "collection": "بانگِ درا · حصہ سوم (۱۹۰۸ء سے) · ظریفانہ"
+    },
+    "collection": "بانگِ درا · حصہ سوم (۱۹۰۸ء سے) · ظریفانہ",
+    "sourceChecked": true,
+    "importStatus": "reviewed_against_iqbal_academy_html",
+    "reviewNotes": [
+      "Promoted from full-book Academy import for batch generation.",
+      "Generated explanation, translation, context, and word meanings still require editorial review before public use."
+    ],
+    "lineCount": 6,
+    "comparedLineCount": 6,
+    "verses": [
+      {
+        "lines": [
+          "تہذیب کے مریض کو گولی سے فائدہ!",
+          "دفعِ مَرض کے واسطے پِل پیش کیجیے"
+        ]
+      },
+      {
+        "lines": [
+          "تھے وہ بھی دن کہ خدمتِ استاد کے عوَض",
+          "دل چاہتا تھا ہدیۂ دِل پیش کیجیے"
+        ]
+      },
+      {
+        "lines": [
+          "بدلا زمانہ ایسا کہ لڑکا پس از سبَق",
+          "کہتا ہے ماسٹر سے کہ “بِل پیش کیجیے!”"
+        ]
+      }
+    ],
+    "verification": {
+      "source": "Iqbal Academy Pakistan Unicode HTML",
+      "checkedOn": "2026-12-30",
+      "note": "Promoted from the full-book Academy import for batch generation."
+    }
+  },
+  "annotations": {
+    "verseAnnotations": [
+      {
+        "verseIndex": 0,
+        "explanationUrdu": "اس شعر میں شاعر طنزیہ انداز میں جدید تہذیب کے بیمار ہونے کی طرف اشارہ کر رہا ہے اور تجویز دیتا ہے کہ اس مرض کا علاج گولی یا دوا سے ممکن ہے۔",
+        "englishTranslation": "A benefit from a pill for the patient of civilization! For the removal of the ailment, offer a pill.",
+        "difficultWords": [
+          {
+            "term": "تہذیب",
+            "meaningUrdu": "شائستگی یا کلچر"
+          },
+          {
+            "term": "دفعِ مَرض",
+            "meaningUrdu": "بیماری کا خاتمہ"
+          }
+        ]
+      },
+      {
+        "verseIndex": 1,
+        "explanationUrdu": "شاعر ماضی کے اس دور کو یاد کر رہا ہے جب شاگرد اپنے استاد کی خدمت کو اپنا فرض سمجھتے تھے اور دل سے ان کا احترام کرتے تھے۔",
+        "englishTranslation": "Those were also days when, in return for the teacher's service, the heart desired to offer a gift of the heart.",
+        "difficultWords": [
+          {
+            "term": "خدمتِ استاد",
+            "meaningUrdu": "استاد کی خدمت"
+          },
+          {
+            "term": "ہدیۂ دِل",
+            "meaningUrdu": "دل کا تحفہ"
+          }
+        ]
+      },
+      {
+        "verseIndex": 2,
+        "explanationUrdu": "یہاں موجودہ دور کے بدلتے ہوئے رویوں پر طنز ہے جہاں شاگرد استاد کا احترام کرنے کے بجائے ان سے اپنے کام کا معاوضہ یا بل مانگتا ہے۔",
+        "englishTranslation": "The times have changed so much that the boy, after the lesson, says to the master, 'Present the bill!'",
+        "difficultWords": [
+          {
+            "term": "پس از سبَق",
+            "meaningUrdu": "سبق کے بعد"
+          },
+          {
+            "term": "بِل",
+            "meaningUrdu": "حساب یا رسید"
+          }
+        ]
+      }
+    ],
+    "reflectionQuestion": "How does the poet use the contrast between the 'gift of the heart' and the 'bill' to critique the commercialization of education?",
+    "takeaway": "The poem highlights a shift in societal values, suggesting that the traditional bond of respect between teacher and student has been replaced by a transactional, materialistic relationship.",
+    "themes": [
+      "Social Satire",
+      "Changing Values",
+      "Education",
+      "Materialism"
+    ],
+    "historicalContext": {
+      "period": "1908 onwards",
+      "place": "Unknown",
+      "summaryUrdu": "یہ نظم بانگِ درا کے تیسرے حصے 'ظریفانہ' میں شامل ہے جو ۱۹۰۸ء کے بعد کی تخلیقات پر مشتمل ہے۔",
+      "summaryEnglish": "This poem is included in the third part of Bang-e-Dara, titled 'Zarifana', which contains works written from 1908 onwards.",
+      "confidence": "likely",
+      "sourceNote": "The collection-level context is derived from the Bang-e-Dara publication metadata."
+    },
+    "editorialWarnings": [
+      "The interpretation of 'pill' as a metaphor for modern medicine or a specific social remedy is speculative.",
+      "The poem's tone is satirical; literal readings of the verses may miss the intended critique of modern educational values.",
+      "The historical context is based on the collection's general timeframe and not a specific date of composition for this poem."
+    ]
+  }
+}

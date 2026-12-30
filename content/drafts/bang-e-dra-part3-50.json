@@ -1,0 +1,237 @@
+{
+  "schemaVersion": 1,
+  "id": "bang-e-dra-part3-50",
+  "status": "draft",
+  "generatedAt": "2026-12-30T06:11:46.365Z",
+  "generator": {
+    "provider": "google-gemini-ai-studio",
+    "model": "gemini-3.1-flash-lite"
+  },
+  "usage": {
+    "source": "generateContent.usageMetadata",
+    "inputTokens": 902,
+    "cachedInputTokens": 0,
+    "outputTokens": 1464,
+    "thinkingTokens": 0,
+    "totalTokens": 2366
+  },
+  "cost": {
+    "currency": "USD",
+    "tier": "paid-standard",
+    "inputUsd": 0.0002255,
+    "uncachedInputUsd": 0.0002255,
+    "cachedInputUsd": 0,
+    "outputUsd": 0.002196,
+    "totalUsd": 0.0024215,
+    "rates": {
+      "inputPerMillionTokens": 0.25,
+      "cachedInputPerMillionTokens": 0.025,
+      "outputPerMillionTokens": 1.5,
+      "outputIncludesThinking": true
+    },
+    "pricingCheckedOn": "2026-06-25",
+    "pricingSourceUrl": "https://ai.google.dev/gemini-api/docs/pricing"
+  },
+  "source": {
+    "id": "bang-e-dra-part3-50",
+    "title": "ایک خط کے جواب میں",
+    "sourceUrl": "https://www.allamaiqbal.com/poetry.php?bookbup=22&conType=ur&lang=4&lang_code=ur&orderno=143",
+    "legacySourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bang/text/part03/50.htm",
+    "sequence": 143,
+    "section": {
+      "key": "part3",
+      "kind": "poem",
+      "collection": "بانگِ درا · حصہ سوم (۱۹۰۸ء سے)"
+    },
+    "collection": "بانگِ درا · حصہ سوم (۱۹۰۸ء سے)",
+    "sourceChecked": true,
+    "importStatus": "reviewed_against_iqbal_academy_html",
+    "reviewNotes": [
+      "Promoted from full-book Academy import for batch generation.",
+      "Generated explanation, translation, context, and word meanings still require editorial review before public use."
+    ],
+    "lineCount": 12,
+    "comparedLineCount": 12,
+    "verses": [
+      {
+        "lines": [
+          "ہوَس بھی ہو تو نہیں مجھ میں ہمّتِ تگ و تاز",
+          "حصولِ جاہ ہے وابستۂ مذاقِ تلاش"
+        ]
+      },
+      {
+        "lines": [
+          "ہزار شُکر، طبیعت ہے ریزہ کار مری",
+          "ہزار شُکر، نہیں ہے دماغ فِتنہ تراش"
+        ]
+      },
+      {
+        "lines": [
+          "مرے سخن سے دلوں کی ہیں کھیتیاں سرسبز",
+          "جہاں میں ہوں مَیں مثالِ سحاب دریا پاش"
+        ]
+      },
+      {
+        "lines": [
+          "یہ عُقدہ ہائے سیاست تجھے مبارک ہوں",
+          "کہ فیضِ عشق سے ناخن مرا ہے سینہ خراش"
+        ]
+      },
+      {
+        "lines": [
+          "ہوائے بزمِ سلاطیں دلیلِ مُردہ دِلی",
+          "کِیا ہے حافظِؔ رنگیں نوا نے راز یہ فاش"
+        ]
+      },
+      {
+        "lines": [
+          "“گرت ہوا ست کہ با خِضر ہم نشیں باشی",
+          "نہاں ز چشمِ سکندر چو آبِ حیواں باش”"
+        ]
+      }
+    ],
+    "verification": {
+      "source": "Iqbal Academy Pakistan Unicode HTML",
+      "checkedOn": "2026-12-30",
+      "note": "Promoted from the full-book Academy import for batch generation."
+    }
+  },
+  "annotations": {
+    "verseAnnotations": [
+      {
+        "verseIndex": 0,
+        "explanationUrdu": "شاعر یہاں اپنی بے رغبتی کا اظہار کر رہے ہیں کہ ان میں دنیاوی خواہشات یا عہدے کے حصول کے لیے بھاگ دوڑ کرنے کی ہمت نہیں ہے۔",
+        "englishTranslation": "Even if there is desire, I lack the courage for the struggle; the attainment of status is tied to the taste for searching.",
+        "difficultWords": [
+          {
+            "term": "ہوَس",
+            "meaningUrdu": "خواہش"
+          },
+          {
+            "term": "تگ و تاز",
+            "meaningUrdu": "بھاگ دوڑ"
+          },
+          {
+            "term": "حصولِ جاہ",
+            "meaningUrdu": "عہدہ پانا"
+          },
+          {
+            "term": "وابستۂ",
+            "meaningUrdu": "جڑا ہوا"
+          }
+        ]
+      },
+      {
+        "verseIndex": 1,
+        "explanationUrdu": "شاعر اپنی طبیعت کی سادگی اور سکون پر شکر ادا کر رہے ہیں کہ وہ فتنہ پروری یا پیچیدہ سازشوں سے دور ہیں۔",
+        "englishTranslation": "A thousand thanks, my nature is inclined to small tasks; a thousand thanks, my mind is not a creator of mischief.",
+        "difficultWords": [
+          {
+            "term": "ریزہ کار",
+            "meaningUrdu": "چھوٹے کام کرنے والا"
+          },
+          {
+            "term": "فِتنہ تراش",
+            "meaningUrdu": "فساد پیدا کرنے والا"
+          }
+        ]
+      },
+      {
+        "verseIndex": 2,
+        "explanationUrdu": "شاعر اپنی شاعری کو فیض رساں قرار دیتے ہیں، جس طرح بادل بارش برسا کر کھیتوں کو ہرا بھرا کر دیتے ہیں۔",
+        "englishTranslation": "The fields of hearts are lush with my speech; in the world, I am like a cloud that scatters rain.",
+        "difficultWords": [
+          {
+            "term": "سخن",
+            "meaningUrdu": "بات یا شاعری"
+          },
+          {
+            "term": "سحاب",
+            "meaningUrdu": "بادل"
+          },
+          {
+            "term": "دریا پاش",
+            "meaningUrdu": "دریا کی طرح فیض لٹانے والا"
+          }
+        ]
+      },
+      {
+        "verseIndex": 3,
+        "explanationUrdu": "شاعر سیاست کے پیچیدہ معاملات سے لاتعلقی کا اظہار کرتے ہوئے عشق کی تاثیر کو اپنے لیے کافی سمجھتے ہیں۔",
+        "englishTranslation": "These knots of politics be blessed for you; for through the grace of love, my fingernail is a chest-scratcher.",
+        "difficultWords": [
+          {
+            "term": "عُقدہ ہائے",
+            "meaningUrdu": "گرہیں یا الجھنیں"
+          },
+          {
+            "term": "سیاست",
+            "meaningUrdu": "حکومتی امور"
+          },
+          {
+            "term": "سینہ خراش",
+            "meaningUrdu": "سینے کو چیرنے والا"
+          }
+        ]
+      },
+      {
+        "verseIndex": 4,
+        "explanationUrdu": "شاعر درباروں اور سلاطین کی محفلوں کو مردہ دلی کی علامت قرار دیتے ہیں اور حافظ شیرازی کے حوالے سے اس حقیقت کو بیان کرتے ہیں۔",
+        "englishTranslation": "The air of the assembly of kings is proof of a dead heart; the colorful-voiced Hafiz has revealed this secret.",
+        "difficultWords": [
+          {
+            "term": "بزمِ سلاطیں",
+            "meaningUrdu": "بادشاہوں کی محفل"
+          },
+          {
+            "term": "مُردہ دِلی",
+            "meaningUrdu": "بے حسی"
+          },
+          {
+            "term": "فاش",
+            "meaningUrdu": "ظاہر"
+          }
+        ]
+      },
+      {
+        "verseIndex": 5,
+        "explanationUrdu": "یہ فارسی شعر حافظ شیرازی کا ہے جس میں خضر کی صحبت اور سکندر کی نظروں سے پوشیدہ رہنے کا مشورہ دیا گیا ہے، جو دنیاوی جاہ و جلال سے دوری کی علامت ہے۔",
+        "englishTranslation": "If you desire to be a companion of Khizr, remain hidden from the eyes of Alexander like the water of life.",
+        "difficultWords": [
+          {
+            "term": "ہم نشیں",
+            "meaningUrdu": "ساتھی"
+          },
+          {
+            "term": "نہاں",
+            "meaningUrdu": "پوشیدہ"
+          },
+          {
+            "term": "آبِ حیواں",
+            "meaningUrdu": "آبِ حیات"
+          }
+        ]
+      }
+    ],
+    "reflectionQuestion": "How does the poet contrast the pursuit of political power with the pursuit of spiritual or poetic expression?",
+    "takeaway": "The poem emphasizes the poet's preference for a life of quiet reflection and creative contribution over the turbulent and often hollow nature of political ambition.",
+    "themes": [
+      "Detachment from worldly power",
+      "The value of creative expression",
+      "Spiritual contentment",
+      "Critique of political life"
+    ],
+    "historicalContext": {
+      "period": "1908ء سے",
+      "place": "Unknown",
+      "summaryUrdu": "یہ نظم بانگِ درا کے تیسرے حصے میں شامل ہے جو ۱۹۰۸ء کے بعد کے کلام پر مشتمل ہے۔",
+      "summaryEnglish": "This poem is included in the third part of Bang-e-Dara, which contains works written from 1908 onwards.",
+      "confidence": "likely",
+      "sourceNote": "Context derived from the collection title provided in the source metadata."
+    },
+    "editorialWarnings": [
+      "The interpretation of 'سینہ خراش' as a metaphor for deep emotional or spiritual introspection is a common literary reading but remains subjective.",
+      "The historical context is based on the collection's publication timeline and does not specify the exact date of composition for this specific poem."
+    ]
+  }
+}

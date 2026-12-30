@@ -1,0 +1,288 @@
+{
+  "schemaVersion": 1,
+  "id": "bang-e-dra-part3-52",
+  "status": "draft",
+  "generatedAt": "2026-12-30T05:41:50.230Z",
+  "generator": {
+    "provider": "google-gemini-ai-studio",
+    "model": "gemini-3.1-flash-lite"
+  },
+  "usage": {
+    "source": "generateContent.usageMetadata",
+    "inputTokens": 964,
+    "cachedInputTokens": 0,
+    "outputTokens": 1961,
+    "thinkingTokens": 0,
+    "totalTokens": 2925
+  },
+  "cost": {
+    "currency": "USD",
+    "tier": "paid-standard",
+    "inputUsd": 0.000241,
+    "uncachedInputUsd": 0.000241,
+    "cachedInputUsd": 0,
+    "outputUsd": 0.0029415,
+    "totalUsd": 0.0031825,
+    "rates": {
+      "inputPerMillionTokens": 0.25,
+      "cachedInputPerMillionTokens": 0.025,
+      "outputPerMillionTokens": 1.5,
+      "outputIncludesThinking": true
+    },
+    "pricingCheckedOn": "2026-06-25",
+    "pricingSourceUrl": "https://ai.google.dev/gemini-api/docs/pricing"
+  },
+  "source": {
+    "id": "bang-e-dra-part3-52",
+    "title": "کُفر و اسلام",
+    "subtitle": "تضمین بر شعر میررضی دانش",
+    "sourceUrl": "https://www.allamaiqbal.com/poetry.php?bookbup=22&conType=ur&lang=4&lang_code=ur&orderno=145",
+    "legacySourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bang/text/part03/52.htm",
+    "sequence": 145,
+    "section": {
+      "key": "part3",
+      "kind": "poem",
+      "collection": "بانگِ درا · حصہ سوم (۱۹۰۸ء سے)"
+    },
+    "collection": "بانگِ درا · حصہ سوم (۱۹۰۸ء سے)",
+    "sourceChecked": true,
+    "importStatus": "reviewed_against_iqbal_academy_html",
+    "reviewNotes": [
+      "Promoted from full-book Academy import for batch generation.",
+      "Generated explanation, translation, context, and word meanings still require editorial review before public use."
+    ],
+    "lineCount": 15,
+    "comparedLineCount": 15,
+    "verses": [
+      {
+        "lines": [
+          "ایک دن اقبالؔ نے پُوچھا کلیمِ طُور سے",
+          "اے کہ تیرے نقشِ پا سے وادیِ سِینا چمن"
+        ]
+      },
+      {
+        "lines": [
+          "آتشِ نمرود ہے اب تک جہاں میں شُعلہ ریز",
+          "ہوگیا آنکھوں سے پنہاں کیوں ترا سوزِ کُہن"
+        ]
+      },
+      {
+        "lines": [
+          "تھا جوابِ صاحبِ سینا کہ مسلم ہے اگر",
+          "چھوڑ کر غائب کو تُو حاضر کا شیدائی نہ بن"
+        ]
+      },
+      {
+        "lines": [
+          "ذوقِ حاضر ہے تو پھر لازم ہے ایمانِ خلیلؑ",
+          "ورنہ خاکستر ہے تیری زندگی کا پیرہن"
+        ]
+      },
+      {
+        "lines": [
+          "ہے اگر دیوانۂ غائب تو کچھ پروا نہ کر",
+          "منتظر رہ وادیِ فاراں میں ہو کر خیمہ زن"
+        ]
+      },
+      {
+        "lines": [
+          "عارضی ہے شانِ حاضر، سطوَتِ غائب مدام",
+          "اس صداقت کو محبّت سے ہے ربطِ جان و تن"
+        ]
+      },
+      {
+        "lines": [
+          "شُعلۂ نمرود ہے روشن زمانے میں تو کیا",
+          "“شمع خود را می گدازد درمیانِ انجمن",
+          "نُورِ ما چوں آتشِ سنگ از نظر پنہاں خوش است”"
+        ]
+      }
+    ],
+    "verification": {
+      "source": "Iqbal Academy Pakistan Unicode HTML",
+      "checkedOn": "2026-12-30",
+      "note": "Promoted from the full-book Academy import for batch generation."
+    }
+  },
+  "annotations": {
+    "verseAnnotations": [
+      {
+        "verseIndex": 0,
+        "explanationUrdu": "اقبال نے حضرت موسیٰ علیہ السلام سے مخاطب ہو کر سوال کیا ہے کہ جس وادیِ سینا کو آپ کے قدموں کے نشان نے گلزار بنا دیا تھا، وہاں کا وہ پرانا سوز اب کیوں نظر نہیں آتا۔",
+        "englishTranslation": "One day Iqbal asked the Interlocutor of Tur, 'O you whose footprints turned the valley of Sinai into a garden.'",
+        "difficultWords": [
+          {
+            "term": "کلیمِ طُور",
+            "meaningUrdu": "حضرت موسیٰ علیہ السلام"
+          },
+          {
+            "term": "نقشِ پا",
+            "meaningUrdu": "قدموں کے نشان"
+          },
+          {
+            "term": "وادیِ سِینا",
+            "meaningUrdu": "کوہِ طور کے قریب کی وادی"
+          }
+        ]
+      },
+      {
+        "verseIndex": 1,
+        "explanationUrdu": "شاعر پوچھتے ہیں کہ جب دنیا میں آج بھی نمرود کی آگ کے شعلے موجود ہیں، تو آپ کا وہ قدیم سوز اور حرارت کیوں چھپ گئی ہے۔",
+        "englishTranslation": "The fire of Nimrod is still blazing in the world, why has your ancient fervor become hidden from sight?",
+        "difficultWords": [
+          {
+            "term": "آتشِ نمرود",
+            "meaningUrdu": "نمرود کی آگ"
+          },
+          {
+            "term": "شُعلہ ریز",
+            "meaningUrdu": "شعلے برسانے والی"
+          },
+          {
+            "term": "پنہاں",
+            "meaningUrdu": "چھپا ہوا"
+          },
+          {
+            "term": "سوزِ کُہن",
+            "meaningUrdu": "پرانی تڑپ یا حرارت"
+          }
+        ]
+      },
+      {
+        "verseIndex": 2,
+        "explanationUrdu": "حضرت موسیٰ علیہ السلام کی طرف سے جواب دیا گیا کہ اگر تم سچے مسلمان ہو تو موجودہ دنیا کی ظاہری چیزوں کے پیچھے نہ بھاگو اور غائب (خدا اور آخرت) پر یقین رکھو۔",
+        "englishTranslation": "The reply from the Master of Sinai was that if you are a Muslim, then do not leave the unseen to become a devotee of the present.",
+        "difficultWords": [
+          {
+            "term": "صاحبِ سینا",
+            "meaningUrdu": "حضرت موسیٰ علیہ السلام"
+          },
+          {
+            "term": "غائب",
+            "meaningUrdu": "جو نظر نہ آئے (خدا/آخرت)"
+          },
+          {
+            "term": "حاضر",
+            "meaningUrdu": "موجودہ دنیا"
+          },
+          {
+            "term": "شیدائی",
+            "meaningUrdu": "دیوانہ یا عاشق"
+          }
+        ]
+      },
+      {
+        "verseIndex": 3,
+        "explanationUrdu": "اگر تم موجودہ دور میں رہنا چاہتے ہو تو تمہیں حضرت ابراہیم علیہ السلام جیسا ایمان لانا ہوگا، ورنہ تمہاری زندگی بے معنی ہو کر رہ جائے گی۔",
+        "englishTranslation": "If you have a taste for the present, then the faith of Abraham is necessary, otherwise the garment of your life is but ashes.",
+        "difficultWords": [
+          {
+            "term": "ذوقِ حاضر",
+            "meaningUrdu": "موجودہ دور کا شوق"
+          },
+          {
+            "term": "ایمانِ خلیل",
+            "meaningUrdu": "حضرت ابراہیم علیہ السلام کا ایمان"
+          },
+          {
+            "term": "خاکستر",
+            "meaningUrdu": "راکھ"
+          },
+          {
+            "term": "پیرہن",
+            "meaningUrdu": "لباس"
+          }
+        ]
+      },
+      {
+        "verseIndex": 4,
+        "explanationUrdu": "اگر تم غائب (خدا) کے دیوانے ہو تو دنیا کی پروا نہ کرو، بلکہ وادیِ فاراں (مکہ) میں انتظار کرو اور وہاں قیام کرو۔",
+        "englishTranslation": "If you are a devotee of the Unseen, then have no worry; remain expectant and pitch your tent in the valley of Faran.",
+        "difficultWords": [
+          {
+            "term": "دیوانۂ غائب",
+            "meaningUrdu": "غیب کا عاشق"
+          },
+          {
+            "term": "منتظر",
+            "meaningUrdu": "انتظار کرنے والا"
+          },
+          {
+            "term": "وادیِ فاراں",
+            "meaningUrdu": "مکہ کا علاقہ"
+          },
+          {
+            "term": "خیمہ زن",
+            "meaningUrdu": "قیام کرنے والا"
+          }
+        ]
+      },
+      {
+        "verseIndex": 5,
+        "explanationUrdu": "دنیا کی شان عارضی ہے جبکہ غائب (خدا) کی شان ہمیشہ رہنے والی ہے، اور اس سچائی کا انسان کی روح اور جسم سے گہرا تعلق ہے۔",
+        "englishTranslation": "The glory of the present is temporary, the majesty of the Unseen is eternal; this truth has a connection of soul and body with love.",
+        "difficultWords": [
+          {
+            "term": "عارضی",
+            "meaningUrdu": "فانی"
+          },
+          {
+            "term": "سطوَتِ",
+            "meaningUrdu": "دبدبہ یا شان"
+          },
+          {
+            "term": "مدام",
+            "meaningUrdu": "ہمیشہ"
+          },
+          {
+            "term": "ربطِ جان و تن",
+            "meaningUrdu": "روح اور جسم کا تعلق"
+          }
+        ]
+      },
+      {
+        "verseIndex": 6,
+        "explanationUrdu": "اگر دنیا میں نمرود کی آگ روشن ہے تو کیا ہوا، مومن کا نور تو پتھر کی آگ کی طرح چھپا ہوا ہی اچھا ہے جو اپنی ہی انجمن میں خود کو جلاتا ہے۔",
+        "englishTranslation": "If the fire of Nimrod is bright in the world, so what? 'The candle consumes itself in the midst of the gathering; our light, like the fire in a stone, is best hidden from view.'",
+        "difficultWords": [
+          {
+            "term": "شُعلۂ نمرود",
+            "meaningUrdu": "نمرود کی آگ"
+          },
+          {
+            "term": "شمع",
+            "meaningUrdu": "موم بتی"
+          },
+          {
+            "term": "گدازد",
+            "meaningUrdu": "پگھلانا یا جلانا"
+          },
+          {
+            "term": "پنہاں",
+            "meaningUrdu": "چھپا ہوا"
+          }
+        ]
+      }
+    ],
+    "reflectionQuestion": "How does the poet contrast the 'present' (material world) with the 'unseen' (spiritual realm), and what role does faith play in balancing these two?",
+    "takeaway": "The poem emphasizes that true spiritual strength lies in maintaining faith in the unseen, even while living in a world dominated by material challenges.",
+    "themes": [
+      "Faith",
+      "Materialism vs Spirituality",
+      "Historical Prophetic Figures",
+      "Eternity"
+    ],
+    "historicalContext": {
+      "period": "1908 onwards",
+      "place": "Unknown",
+      "summaryUrdu": "یہ نظم بانگِ درا کے تیسرے حصے میں شامل ہے جو ۱۹۰۸ء کے بعد کے کلام پر مشتمل ہے۔",
+      "summaryEnglish": "This poem is included in the third part of Bang-e-Dara, which contains works from 1908 onwards.",
+      "confidence": "likely",
+      "sourceNote": "Context derived from the collection title 'بانگِ درا · حصہ سوم (۱۹۰۸ء سے)'."
+    },
+    "editorialWarnings": [
+      "The interpretation of 'Wadi-e-Faran' as a specific reference to the Prophet Muhammad (PBUH) is a common literary reading but remains an interpretive choice.",
+      "The Persian lines at the end are a quotation; their translation is provided for context but may not capture the full nuance of the original Persian idiom."
+    ]
+  }
+}

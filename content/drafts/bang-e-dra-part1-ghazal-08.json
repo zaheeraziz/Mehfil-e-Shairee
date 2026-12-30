@@ -1,0 +1,277 @@
+{
+  "schemaVersion": 1,
+  "id": "bang-e-dra-part1-ghazal-08",
+  "status": "draft",
+  "generatedAt": "2026-12-30T05:14:57.728Z",
+  "generator": {
+    "provider": "google-gemini-ai-studio",
+    "model": "gemini-3.1-flash-lite"
+  },
+  "usage": {
+    "source": "generateContent.usageMetadata",
+    "inputTokens": 1050,
+    "cachedInputTokens": 0,
+    "outputTokens": 1851,
+    "thinkingTokens": 0,
+    "totalTokens": 2901
+  },
+  "cost": {
+    "currency": "USD",
+    "tier": "paid-standard",
+    "inputUsd": 0.0002625,
+    "uncachedInputUsd": 0.0002625,
+    "cachedInputUsd": 0,
+    "outputUsd": 0.0027765,
+    "totalUsd": 0.003039,
+    "rates": {
+      "inputPerMillionTokens": 0.25,
+      "cachedInputPerMillionTokens": 0.025,
+      "outputPerMillionTokens": 1.5,
+      "outputIncludesThinking": true
+    },
+    "pricingCheckedOn": "2026-06-25",
+    "pricingSourceUrl": "https://ai.google.dev/gemini-api/docs/pricing"
+  },
+  "source": {
+    "id": "bang-e-dra-part1-ghazal-08",
+    "title": "کہوں کیا آرزوئے بے دلی مُجھ کو کہاں تک ہے",
+    "sourceUrl": "https://www.allamaiqbal.com/poetry.php?bookbup=22&conType=ur&lang=4&lang_code=ur&orderno=57",
+    "legacySourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bang/text/part01/ghazals/08.htm",
+    "sequence": 57,
+    "section": {
+      "key": "part1-ghazal",
+      "kind": "ghazal",
+      "collection": "بانگِ درا · حصہ اول (۱۹۰۵ء تک) · غزلیات"
+    },
+    "collection": "بانگِ درا · حصہ اول (۱۹۰۵ء تک) · غزلیات",
+    "sourceChecked": true,
+    "importStatus": "reviewed_against_iqbal_academy_html",
+    "reviewNotes": [
+      "Promoted from full-book Academy import for batch generation.",
+      "Generated explanation, translation, context, and word meanings still require editorial review before public use."
+    ],
+    "lineCount": 18,
+    "comparedLineCount": 18,
+    "verses": [
+      {
+        "lines": [
+          "کہوں کیا آرزوئے بے دلی مُجھ کو کہاں تک ہے",
+          "مرے بازار کی رونق ہی سودائے زیاں تک ہے"
+        ]
+      },
+      {
+        "lines": [
+          "وہ مے کش ہوں فروغِ مے سے خود گُلزار بن جاؤں",
+          "ہوائے گُل فراقِ ساقیِ نا مہرباں تک ہے"
+        ]
+      },
+      {
+        "lines": [
+          "چمن افروز ہے صیّاد میری خوش‌نوائی تک",
+          "رہی بجلی کی بے تابی، سو میرے آشیاں تک ہے"
+        ]
+      },
+      {
+        "lines": [
+          "وہ مُشتِ خاک ہوں، فیضِ پریشانی سے صحرا ہوں",
+          "نہ پُوچھو میری وسعت کی، زمیں سے آ سماں تک ہے"
+        ]
+      },
+      {
+        "lines": [
+          "جرَس ہوں، نالہ خوابیدہ ہے میرے ہر رگ و پے میں",
+          "یہ خاموشی مری وقتِ رحیلِ کارواں تک ہے"
+        ]
+      },
+      {
+        "lines": [
+          "سکُونِ دل سے سامانِ کشودِ کار پیدا کر",
+          "کہ عقدہ خاطرِ گرداب کا آبِ رواں تک ہے"
+        ]
+      },
+      {
+        "lines": [
+          "چمن زارِ محبّت میں خموشی موت ہے بُلبل!",
+          "یہاں کی زندگی پابندیِ رسمِ فغاں تک ہے"
+        ]
+      },
+      {
+        "lines": [
+          "جوانی ہے تو ذوقِ دید بھی، لُطفِ تمنّا بھی",
+          "ہمارے گھر کی آبادی قیامِ میہماں تک ہے"
+        ]
+      },
+      {
+        "lines": [
+          "زمانے بھر میں رُسوا ہوں مگر اے وائے نادانی!",
+          "سمجھتا ہوں کہ میرا عشق میرے رازداں تک ہے"
+        ]
+      }
+    ],
+    "verification": {
+      "source": "Iqbal Academy Pakistan Unicode HTML",
+      "checkedOn": "2026-12-30",
+      "note": "Promoted from the full-book Academy import for batch generation."
+    }
+  },
+  "annotations": {
+    "verseAnnotations": [
+      {
+        "verseIndex": 0,
+        "explanationUrdu": "شاعر اپنی بے دلی اور مایوسی کی کیفیت بیان کر رہا ہے کہ اس کی خواہشات کا دائرہ کار صرف نقصان اٹھانے کے سودے تک محدود ہو کر رہ گیا ہے۔",
+        "englishTranslation": "How can I describe the extent of my listless desire; the vibrancy of my market is limited only to the pursuit of loss.",
+        "difficultWords": [
+          {
+            "term": "آرزوئے بے دلی",
+            "meaningUrdu": "بے دلی کی خواہش"
+          },
+          {
+            "term": "سودائے زیاں",
+            "meaningUrdu": "نقصان کا سودا"
+          }
+        ]
+      },
+      {
+        "verseIndex": 1,
+        "explanationUrdu": "شاعر خود کو ایسا مے کش قرار دیتا ہے جو شراب کی چمک سے خود گلزار بن سکتا ہے، لیکن اس کی خوشی کا دارومدار ساقی کی بے رخی پر ہے۔",
+        "englishTranslation": "I am such a wine-drinker that I become a garden myself through the glow of wine; the breeze of the rose is dependent on the separation from the unkind cup-bearer.",
+        "difficultWords": [
+          {
+            "term": "مے کش",
+            "meaningUrdu": "شراب پینے والا"
+          },
+          {
+            "term": "فروغِ مے",
+            "meaningUrdu": "شراب کی چمک"
+          }
+        ]
+      },
+      {
+        "verseIndex": 2,
+        "explanationUrdu": "یہاں شاعر اپنی خوش نوائی اور مصیبتوں کا ذکر کر رہا ہے کہ صیاد اس کی آواز سے متاثر ہے مگر بجلی کا رخ صرف اس کے آشیانے کی طرف ہے۔",
+        "englishTranslation": "The hunter is enchanted by my sweet singing; the restlessness of the lightning is limited only to my nest.",
+        "difficultWords": [
+          {
+            "term": "چمن افروز",
+            "meaningUrdu": "باغ کو روشن کرنے والا"
+          },
+          {
+            "term": "صیّاد",
+            "meaningUrdu": "شکاری"
+          }
+        ]
+      },
+      {
+        "verseIndex": 3,
+        "explanationUrdu": "شاعر اپنی ذات کی وسعت کو بیان کر رہا ہے کہ وہ مٹھی بھر خاک ہونے کے باوجود اپنی پریشانی کے فیض سے صحرا اور آسمان تک پھیلا ہوا ہے۔",
+        "englishTranslation": "I am a handful of dust, yet through the grace of restlessness, I am a desert; do not ask of my vastness, it extends from the earth to the sky.",
+        "difficultWords": [
+          {
+            "term": "مُشتِ خاک",
+            "meaningUrdu": "مٹھی بھر مٹی"
+          },
+          {
+            "term": "فیضِ پریشانی",
+            "meaningUrdu": "پریشانی کا فیض"
+          }
+        ]
+      },
+      {
+        "verseIndex": 4,
+        "explanationUrdu": "شاعر خود کو جرس (گھنٹی) سے تشبیہ دیتا ہے جس کے اندر نالہ پوشیدہ ہے اور یہ خاموشی کارواں کے چلنے کے وقت تک ہے۔",
+        "englishTranslation": "I am a bell, a sleeping lament resides in every vein of mine; this silence of mine lasts until the time of the caravan's departure.",
+        "difficultWords": [
+          {
+            "term": "جرَس",
+            "meaningUrdu": "گھنٹی"
+          },
+          {
+            "term": "نالہ خوابیدہ",
+            "meaningUrdu": "سویا ہوا نالہ"
+          }
+        ]
+      },
+      {
+        "verseIndex": 5,
+        "explanationUrdu": "شاعر سکونِ دل سے کاموں کی کشادگی کا مشورہ دے رہا ہے اور گرداب کی مشکل کا حل آبِ رواں میں تلاش کرنے کی بات کرتا ہے۔",
+        "englishTranslation": "Create the means for resolving difficulties from the peace of the heart; for the knot of the whirlpool's heart lies in the flowing water.",
+        "difficultWords": [
+          {
+            "term": "کشودِ کار",
+            "meaningUrdu": "کام کا کھلنا"
+          },
+          {
+            "term": "عقدہ",
+            "meaningUrdu": "گرہ"
+          }
+        ]
+      },
+      {
+        "verseIndex": 6,
+        "explanationUrdu": "بلبل کو مخاطب کر کے کہا گیا ہے کہ محبت کے چمن میں خاموشی موت کے مترادف ہے اور زندگی کا دارومدار فریاد کرنے پر ہے۔",
+        "englishTranslation": "In the garden of love, silence is death, O nightingale! Life here is limited to the observance of the custom of lamentation.",
+        "difficultWords": [
+          {
+            "term": "چمن زارِ محبّت",
+            "meaningUrdu": "محبت کا باغ"
+          },
+          {
+            "term": "پابندیِ رسمِ فغاں",
+            "meaningUrdu": "فریاد کی رسم کی پابندی"
+          }
+        ]
+      },
+      {
+        "verseIndex": 7,
+        "explanationUrdu": "جوانی کے دور میں ذوقِ دید اور تمنا کا ذکر ہے اور گھر کی آبادی کو مہمان کے قیام سے مشروط کیا گیا ہے۔",
+        "englishTranslation": "If there is youth, there is also the desire to see and the pleasure of longing; the prosperity of our home is limited to the stay of the guest.",
+        "difficultWords": [
+          {
+            "term": "ذوقِ دید",
+            "meaningUrdu": "دیکھنے کا شوق"
+          },
+          {
+            "term": "لُطفِ تمنّا",
+            "meaningUrdu": "خواہش کا مزہ"
+          }
+        ]
+      },
+      {
+        "verseIndex": 8,
+        "explanationUrdu": "شاعر اپنی نادانی پر افسوس کر رہا ہے کہ وہ دنیا میں رسوا ہونے کے باوجود سمجھتا ہے کہ اس کا عشق صرف رازداں تک محدود ہے۔",
+        "englishTranslation": "I am disgraced throughout the world, yet alas for my ignorance! I think that my love is limited only to my confidant.",
+        "difficultWords": [
+          {
+            "term": "رُسوا",
+            "meaningUrdu": "بدنام"
+          },
+          {
+            "term": "اے وائے نادانی",
+            "meaningUrdu": "افسوس میری نادانی پر"
+          }
+        ]
+      }
+    ],
+    "reflectionQuestion": "How does the poet use the metaphor of the 'bell' (jaras) to describe his internal state of silence and anticipation?",
+    "takeaway": "The poem explores the tension between internal emotional states and external limitations, suggesting that human experience is often defined by longing and the transient nature of connections.",
+    "themes": [
+      "Longing",
+      "Transience",
+      "Internal struggle",
+      "Love",
+      "Youth"
+    ],
+    "historicalContext": {
+      "period": "1905ء تک",
+      "place": "Unknown",
+      "summaryUrdu": "یہ غزل بانگِ درا کے پہلے حصے میں شامل ہے جو ۱۹۰۵ء تک کی تخلیقات پر مشتمل ہے۔",
+      "summaryEnglish": "This ghazal is included in the first part of Bang-e-Dara, which consists of works written up to 1905.",
+      "confidence": "likely",
+      "sourceNote": "Context derived from the collection title provided in the metadata."
+    },
+    "editorialWarnings": [
+      "The interpretation of 'jaras' as a symbol for the poet's soul is a common literary reading but remains an interpretation.",
+      "The specific emotional state of the poet during the composition of this ghazal is not documented in the provided metadata."
+    ]
+  }
+}

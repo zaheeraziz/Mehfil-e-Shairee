@@ -1,0 +1,276 @@
+{
+  "schemaVersion": 1,
+  "id": "bang-e-dra-part1-24",
+  "status": "draft",
+  "generatedAt": "2026-12-30T05:02:03.446Z",
+  "generator": {
+    "provider": "google-gemini-ai-studio",
+    "model": "gemini-3.1-flash-lite"
+  },
+  "usage": {
+    "source": "generateContent.usageMetadata",
+    "inputTokens": 974,
+    "cachedInputTokens": 0,
+    "outputTokens": 1746,
+    "thinkingTokens": 0,
+    "totalTokens": 2720
+  },
+  "cost": {
+    "currency": "USD",
+    "tier": "paid-standard",
+    "inputUsd": 0.0002435,
+    "uncachedInputUsd": 0.0002435,
+    "cachedInputUsd": 0,
+    "outputUsd": 0.002619,
+    "totalUsd": 0.0028624999999999996,
+    "rates": {
+      "inputPerMillionTokens": 0.25,
+      "cachedInputPerMillionTokens": 0.025,
+      "outputPerMillionTokens": 1.5,
+      "outputIncludesThinking": true
+    },
+    "pricingCheckedOn": "2026-06-25",
+    "pricingSourceUrl": "https://ai.google.dev/gemini-api/docs/pricing"
+  },
+  "source": {
+    "id": "bang-e-dra-part1-24",
+    "title": "ماہِ نَو",
+    "sourceUrl": "https://www.allamaiqbal.com/poetry.php?bookbup=22&conType=ur&lang=4&lang_code=ur&orderno=24",
+    "legacySourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bang/text/part01/24.htm",
+    "sequence": 24,
+    "section": {
+      "key": "part1",
+      "kind": "poem",
+      "collection": "بانگِ درا · حصہ اول (۱۹۰۵ء تک)"
+    },
+    "collection": "بانگِ درا · حصہ اول (۱۹۰۵ء تک)",
+    "sourceChecked": true,
+    "importStatus": "reviewed_against_iqbal_academy_html",
+    "reviewNotes": [
+      "Promoted from full-book Academy import for batch generation.",
+      "Generated explanation, translation, context, and word meanings still require editorial review before public use."
+    ],
+    "lineCount": 14,
+    "comparedLineCount": 14,
+    "verses": [
+      {
+        "lines": [
+          "ٹُوٹ کر خورشید کی کشتی ہوئی غرقابِ نیل",
+          "ایک ٹکڑا تیرتا پھرتا ہے رُوئے آبِ نیل"
+        ],
+        "stanza": 1
+      },
+      {
+        "lines": [
+          "طشتِ گردُوں میں ٹپکتا ہے شفَق کا خونِ ناب",
+          "نشترِ قُدرت نے کیا کھولی ہے فصدِ آفتاب"
+        ],
+        "stanza": 1
+      },
+      {
+        "lines": [
+          "چرخ نے بالی چُرا لی ہے عروسِ شام کی",
+          "نیل کے پانی میں یا مچھلی ہے سیمِ خام کی"
+        ],
+        "stanza": 1
+      },
+      {
+        "lines": [
+          "قافلہ تیرا رواں بے منّتِ بانگِ درا",
+          "گوشِ انساں سُن نہیں سکتا تری آوازِ پا"
+        ],
+        "stanza": 2
+      },
+      {
+        "lines": [
+          "گھٹنے بڑھنے کا سماں آنکھوں کو دِکھلاتا ہے تُو",
+          "ہے وطن تیرا کدھر، کس دیس کو جاتا ہے تُو"
+        ],
+        "stanza": 2
+      },
+      {
+        "lines": [
+          "ساتھ اے سیّارۂ ثابت نما لے چل مجھے",
+          "خارِ حسرت کی خلش رکھتی ہے اب بے کل مجھے"
+        ],
+        "stanza": 2
+      },
+      {
+        "lines": [
+          "نور کا طالب ہوں، گھبراتا ہوں اس بستی میں مَیں",
+          "طفلکِ سیماب پا ہوں مکتبِ ہستی میں مَیں"
+        ]
+      }
+    ],
+    "verification": {
+      "source": "Iqbal Academy Pakistan Unicode HTML",
+      "checkedOn": "2026-12-30",
+      "note": "Promoted from the full-book Academy import for batch generation."
+    }
+  },
+  "annotations": {
+    "verseAnnotations": [
+      {
+        "verseIndex": 0,
+        "explanationUrdu": "اس شعر میں شاعر غروبِ آفتاب کے منظر کو بیان کر رہا ہے، جہاں سورج کی روشنی نیل کے پانی میں ڈوبتی ہوئی محسوس ہوتی ہے اور چاند کا ایک ٹکڑا پانی کی سطح پر تیرتا دکھائی دیتا ہے۔",
+        "englishTranslation": "The sun's boat, having broken, has drowned in the Nile's blue; a fragment floats upon the face of the Nile's water.",
+        "difficultWords": [
+          {
+            "term": "خورشید",
+            "meaningUrdu": "سورج"
+          },
+          {
+            "term": "غرقابِ نیل",
+            "meaningUrdu": "نیل کے پانی میں ڈوبا ہوا"
+          },
+          {
+            "term": "رُوئے آبِ نیل",
+            "meaningUrdu": "نیل کے پانی کی سطح"
+          }
+        ]
+      },
+      {
+        "verseIndex": 1,
+        "explanationUrdu": "یہاں شاعر شام کی سرخی کو ایک استعارے کے طور پر پیش کر رہا ہے، جیسے آسمان کے طشت میں خون ٹپک رہا ہو اور قدرت نے سورج کی فصد کھولی ہو۔",
+        "englishTranslation": "In the tray of the sky drips the pure blood of twilight; what a lancet of nature has opened the vein of the sun.",
+        "difficultWords": [
+          {
+            "term": "طشتِ گردُوں",
+            "meaningUrdu": "آسمان کا تھال"
+          },
+          {
+            "term": "شفَق",
+            "meaningUrdu": "شام کی سرخی"
+          },
+          {
+            "term": "خونِ ناب",
+            "meaningUrdu": "خالص خون"
+          },
+          {
+            "term": "نشترِ قُدرت",
+            "meaningUrdu": "قدرت کا جراحی آلہ"
+          },
+          {
+            "term": "فصدِ آفتاب",
+            "meaningUrdu": "سورج کی رگ کھولنا"
+          }
+        ]
+      },
+      {
+        "verseIndex": 2,
+        "explanationUrdu": "شاعر چاند کی شکل کو دیکھ کر تخیلاتی انداز میں سوال اٹھاتا ہے کہ کیا یہ شام کی دلہن کی بالی ہے یا چاندی کی کوئی مچھلی جو پانی میں تیر رہی ہے۔",
+        "englishTranslation": "The sky has stolen the earring of the bride of evening; or is it a fish of raw silver in the water of the Nile?",
+        "difficultWords": [
+          {
+            "term": "چرخ",
+            "meaningUrdu": "آسمان"
+          },
+          {
+            "term": "عروسِ شام",
+            "meaningUrdu": "شام کی دلہن"
+          },
+          {
+            "term": "سیمِ خام",
+            "meaningUrdu": "کچی چاندی"
+          }
+        ]
+      },
+      {
+        "verseIndex": 3,
+        "explanationUrdu": "شاعر چاند کو مخاطب کر کے کہتا ہے کہ تیرا سفر خاموشی سے جاری ہے اور انسان اس کی آہٹ سننے سے قاصر ہے۔",
+        "englishTranslation": "Your caravan is moving without the favor of a bell's sound; the human ear cannot hear the sound of your footsteps.",
+        "difficultWords": [
+          {
+            "term": "رواں",
+            "meaningUrdu": "چلتا ہوا"
+          },
+          {
+            "term": "بانگِ درا",
+            "meaningUrdu": "قافلے کے گھنٹی کی آواز"
+          },
+          {
+            "term": "آوازِ پا",
+            "meaningUrdu": "قدموں کی چاپ"
+          }
+        ]
+      },
+      {
+        "verseIndex": 4,
+        "explanationUrdu": "شاعر چاند کے گھٹنے بڑھنے کے عمل پر غور کرتے ہوئے اس سے اس کے وطن اور منزل کے بارے میں استفسار کر رہا ہے۔",
+        "englishTranslation": "You show the eyes the spectacle of waxing and waning; where is your homeland, to which country are you going?",
+        "difficultWords": [
+          {
+            "term": "گھٹنے بڑھنے",
+            "meaningUrdu": "کم اور زیادہ ہونا"
+          },
+          {
+            "term": "سماں",
+            "meaningUrdu": "منظر"
+          }
+        ]
+      },
+      {
+        "verseIndex": 5,
+        "explanationUrdu": "شاعر چاند کو ایک مستقل مسافر کے طور پر دیکھ کر اس کے ساتھ چلنے کی خواہش کا اظہار کرتا ہے تاکہ دنیاوی حسرتوں سے نجات مل سکے۔",
+        "englishTranslation": "Take me along, O star-like planet; the prick of the thorn of longing keeps me restless now.",
+        "difficultWords": [
+          {
+            "term": "سیّارۂ ثابت نما",
+            "meaningUrdu": "ستارے جیسا سیارہ"
+          },
+          {
+            "term": "خارِ حسرت",
+            "meaningUrdu": "حسرت کا کانٹا"
+          },
+          {
+            "term": "خلش",
+            "meaningUrdu": "چبھن"
+          },
+          {
+            "term": "بے کل",
+            "meaningUrdu": "بے چین"
+          }
+        ]
+      },
+      {
+        "verseIndex": 6,
+        "explanationUrdu": "شاعر خود کو اس دنیا میں ایک بے چین طالبِ علم سمجھتا ہے جو روشنی کی تلاش میں ہے اور اس دنیاوی مکتب میں خود کو غیر محفوظ محسوس کرتا ہے۔",
+        "englishTranslation": "I am a seeker of light, I am afraid in this settlement; I am a restless-footed child in the school of existence.",
+        "difficultWords": [
+          {
+            "term": "طالب",
+            "meaningUrdu": "تلاش کرنے والا"
+          },
+          {
+            "term": "طفلکِ سیماب پا",
+            "meaningUrdu": "پارے کی طرح بے چین بچہ"
+          },
+          {
+            "term": "مکتبِ ہستی",
+            "meaningUrdu": "زندگی کا مدرسہ"
+          }
+        ]
+      }
+    ],
+    "reflectionQuestion": "How does the poet use the celestial movement of the moon to mirror his own internal state of restlessness and longing?",
+    "takeaway": "The poem illustrates the intersection of natural observation and existential inquiry, where the poet projects his own search for enlightenment onto the silent, constant journey of the moon.",
+    "themes": [
+      "Nature",
+      "Existentialism",
+      "Longing",
+      "Celestial beauty"
+    ],
+    "historicalContext": {
+      "period": "1905ء تک",
+      "place": "Unknown",
+      "summaryUrdu": "یہ نظم بانگِ درا کے پہلے حصے میں شامل ہے جو ۱۹۰۵ء سے پہلے کی تخلیقات پر مشتمل ہے۔",
+      "summaryEnglish": "This poem is included in the first part of Bang-e-Dara, which consists of works written before 1905.",
+      "confidence": "likely",
+      "sourceNote": "Context derived from the collection title and metadata provided."
+    },
+    "editorialWarnings": [
+      "The interpretation of the moon as a symbol for the poet's soul is a common literary reading but remains an interpretation.",
+      "The specific geographical location of the poem's composition is not explicitly stated in the provided metadata."
+    ]
+  }
+}

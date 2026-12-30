@@ -1,0 +1,255 @@
+{
+  "schemaVersion": 1,
+  "id": "bang-e-dra-part3-42",
+  "status": "draft",
+  "generatedAt": "2026-12-30T05:40:28.538Z",
+  "generator": {
+    "provider": "google-gemini-ai-studio",
+    "model": "gemini-3.1-flash-lite"
+  },
+  "usage": {
+    "source": "generateContent.usageMetadata",
+    "inputTokens": 948,
+    "cachedInputTokens": 0,
+    "outputTokens": 1653,
+    "thinkingTokens": 0,
+    "totalTokens": 2601
+  },
+  "cost": {
+    "currency": "USD",
+    "tier": "paid-standard",
+    "inputUsd": 0.000237,
+    "uncachedInputUsd": 0.000237,
+    "cachedInputUsd": 0,
+    "outputUsd": 0.0024795,
+    "totalUsd": 0.0027164999999999997,
+    "rates": {
+      "inputPerMillionTokens": 0.25,
+      "cachedInputPerMillionTokens": 0.025,
+      "outputPerMillionTokens": 1.5,
+      "outputIncludesThinking": true
+    },
+    "pricingCheckedOn": "2026-06-25",
+    "pricingSourceUrl": "https://ai.google.dev/gemini-api/docs/pricing"
+  },
+  "source": {
+    "id": "bang-e-dra-part3-42",
+    "title": "تضمین بر شعرِ ابوطالب کلیمؔ",
+    "sourceUrl": "https://www.allamaiqbal.com/poetry.php?bookbup=22&conType=ur&lang=4&lang_code=ur&orderno=135",
+    "legacySourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bang/text/part03/42.htm",
+    "sequence": 135,
+    "section": {
+      "key": "part3",
+      "kind": "poem",
+      "collection": "بانگِ درا · حصہ سوم (۱۹۰۸ء سے)"
+    },
+    "collection": "بانگِ درا · حصہ سوم (۱۹۰۸ء سے)",
+    "sourceChecked": true,
+    "importStatus": "reviewed_against_iqbal_academy_html",
+    "reviewNotes": [
+      "Promoted from full-book Academy import for batch generation.",
+      "Generated explanation, translation, context, and word meanings still require editorial review before public use."
+    ],
+    "lineCount": 14,
+    "comparedLineCount": 14,
+    "verses": [
+      {
+        "lines": [
+          "خوب ہے تجھ کو شعارِ صاحبِ یثرِبؐ کا پاس",
+          "کہہ رہی ہے زندگی تیری کہ تُو مسلم نہیں"
+        ]
+      },
+      {
+        "lines": [
+          "جس سے تیرے حلقۂ خاتم میں گردُوں تھا اسیر",
+          "اے سلیماں! تیری غفلت نے گنوایا وہ نگیں"
+        ]
+      },
+      {
+        "lines": [
+          "وہ نشانِ سجدہ جو روشن تھا کوکب کی طرح",
+          "ہوگئی ہے اُس سے اب ناآشنا تیری جبیں"
+        ]
+      },
+      {
+        "lines": [
+          "دیکھ تو اپنا عمل، تجھ کو نظر آتی ہے کیا",
+          "وہ صداقت جس کی بے‌باکی تھی حیرت آفریں"
+        ]
+      },
+      {
+        "lines": [
+          "تیرے آبا کی نِگہ بجلی تھی جس کے واسطے",
+          "ہے وہی باطل ترے کاشانۂ دل میں مکیں"
+        ]
+      },
+      {
+        "lines": [
+          "غافل! اپنے آشیاں کو آ کے پھر آباد کر",
+          "نغمہ زن ہے طُورِ معنی پر کلیمِ نکتہ بیں"
+        ]
+      },
+      {
+        "lines": [
+          "“سرکشی باہر کہ کردی رامِ او باید شدن",
+          "شعلہ ساں از ہر کجا برخاستی، آنجانشیں\""
+        ]
+      }
+    ],
+    "verification": {
+      "source": "Iqbal Academy Pakistan Unicode HTML",
+      "checkedOn": "2026-12-30",
+      "note": "Promoted from the full-book Academy import for batch generation."
+    }
+  },
+  "annotations": {
+    "verseAnnotations": [
+      {
+        "verseIndex": 0,
+        "explanationUrdu": "اس شعر میں شاعر مخاطب کو تنبیہ کر رہا ہے کہ اس کا طرزِ زندگی پیغمبرِ اسلام کے اسوہ حسنہ سے مطابقت نہیں رکھتا، جس کی وجہ سے اس کے مسلمان ہونے کا دعویٰ مشکوک ہے۔",
+        "englishTranslation": "It is good that you maintain the custom of the Master of Yathrib, your life is saying that you are not a Muslim.",
+        "difficultWords": [
+          {
+            "term": "شعار",
+            "meaningUrdu": "طریقہ، عادت"
+          },
+          {
+            "term": "صاحبِ یثرِب",
+            "meaningUrdu": "مدینہ کے مالک، پیغمبرِ اسلام"
+          }
+        ]
+      },
+      {
+        "verseIndex": 1,
+        "explanationUrdu": "یہاں حضرت سلیمانؑ کے واقعے کی طرف اشارہ ہے کہ غفلت کی وجہ سے ان کی انگوٹھی (نگیں) کھو گئی تھی، اسی طرح مسلمان اپنی میراث کھو چکے ہیں۔",
+        "englishTranslation": "O Solomon! Your negligence has lost that ring, by which the heavens were captive in your seal-ring.",
+        "difficultWords": [
+          {
+            "term": "حلقۂ خاتم",
+            "meaningUrdu": "انگوٹھی کا دائرہ"
+          },
+          {
+            "term": "گردُوں",
+            "meaningUrdu": "آسمان"
+          },
+          {
+            "term": "نگیں",
+            "meaningUrdu": "انگوٹھی کا نگینہ"
+          }
+        ]
+      },
+      {
+        "verseIndex": 2,
+        "explanationUrdu": "شاعر کہتا ہے کہ مسلمانوں کے ماتھے پر جو سجدوں کے نشان ستاروں کی طرح چمکتے تھے، اب وہ غائب ہو چکے ہیں کیونکہ وہ عبادت سے دور ہو گئے ہیں۔",
+        "englishTranslation": "That mark of prostration which was bright like a star, your forehead has now become unfamiliar with it.",
+        "difficultWords": [
+          {
+            "term": "کوکب",
+            "meaningUrdu": "ستارہ"
+          },
+          {
+            "term": "ناآشنا",
+            "meaningUrdu": "ناواقف"
+          },
+          {
+            "term": "جبیں",
+            "meaningUrdu": "پیشانی"
+          }
+        ]
+      },
+      {
+        "verseIndex": 3,
+        "explanationUrdu": "شاعر مخاطب کو اپنے اعمال کا جائزہ لینے کا کہتا ہے کہ کیا اس میں وہ سچائی اور بے باکی باقی ہے جو ماضی میں مسلمانوں کی پہچان تھی۔",
+        "englishTranslation": "Look at your own deeds, do you see in yourself that truthfulness whose boldness was wonder-inducing?",
+        "difficultWords": [
+          {
+            "term": "صداقت",
+            "meaningUrdu": "سچائی"
+          },
+          {
+            "term": "بے‌باکی",
+            "meaningUrdu": "نڈر پن"
+          },
+          {
+            "term": "حیرت آفریں",
+            "meaningUrdu": "حیرت پیدا کرنے والی"
+          }
+        ]
+      },
+      {
+        "verseIndex": 4,
+        "explanationUrdu": "اس شعر میں کہا گیا ہے کہ جن باطل عقائد کو تمہارے بزرگوں نے اپنی نظر سے ختم کر دیا تھا، آج وہی باطل تمہارے دل کے گھر میں بس گیا ہے۔",
+        "englishTranslation": "The same falsehood for which your ancestors' gaze was lightning, is now residing in the house of your heart.",
+        "difficultWords": [
+          {
+            "term": "آبا",
+            "meaningUrdu": "بزرگ"
+          },
+          {
+            "term": "باطل",
+            "meaningUrdu": "جھوٹ، غلط عقیدہ"
+          },
+          {
+            "term": "کاشانۂ دل",
+            "meaningUrdu": "دل کا گھر"
+          }
+        ]
+      },
+      {
+        "verseIndex": 5,
+        "explanationUrdu": "شاعر غافل انسان کو دعوت دیتا ہے کہ وہ اپنی روحانی دنیا کو دوبارہ آباد کرے، اور اس مقصد کے لیے کلیم (شاعر) نکتہ رسی کر رہا ہے۔",
+        "englishTranslation": "O heedless one! Come and populate your nest again, the subtle-seeing Kaleem is singing on the Mount of Meaning.",
+        "difficultWords": [
+          {
+            "term": "غافل",
+            "meaningUrdu": "بے خبر"
+          },
+          {
+            "term": "آشیاں",
+            "meaningUrdu": "گھونسلا، گھر"
+          },
+          {
+            "term": "نغمہ زن",
+            "meaningUrdu": "گانے والا"
+          }
+        ]
+      },
+      {
+        "verseIndex": 6,
+        "explanationUrdu": "یہ فارسی شعر ابوطالب کلیم کی تضمین ہے، جس میں کہا گیا ہے کہ سرکشی چھوڑ کر اللہ کی اطاعت اختیار کرنی چاہیے، جہاں سے بھی شعلہ اٹھے وہیں بیٹھ جانا چاہیے۔",
+        "englishTranslation": "Abandon rebellion, for one must become obedient to Him; wherever the flame rises, sit there.",
+        "difficultWords": [
+          {
+            "term": "سرکشی",
+            "meaningUrdu": "بغاوت"
+          },
+          {
+            "term": "شعلہ ساں",
+            "meaningUrdu": "شعلے کی طرح"
+          }
+        ]
+      }
+    ],
+    "reflectionQuestion": "How does the poet use the metaphor of the 'lost ring' to describe the current state of the Muslim community?",
+    "takeaway": "The poem serves as a critique of moral and spiritual decline, urging a return to the foundational values of faith and sincerity.",
+    "themes": [
+      "Self-reflection",
+      "Spiritual decline",
+      "Call to action",
+      "Historical legacy"
+    ],
+    "historicalContext": {
+      "period": "1908 onwards",
+      "place": "Unknown",
+      "summaryUrdu": "یہ نظم بانگِ درا کے تیسرے حصے میں شامل ہے جو ۱۹۰۸ء کے بعد کی تخلیقات پر مشتمل ہے۔",
+      "summaryEnglish": "This poem is included in the third part of Bang-e-Dara, which contains works from 1908 onwards.",
+      "confidence": "likely",
+      "sourceNote": "Context derived from the collection title 'بانگِ درا · حصہ سوم (۱۹۰۸ء سے)'."
+    },
+    "editorialWarnings": [
+      "The interpretation of 'Master of Yathrib' as a direct reference to the Prophet is standard but remains a theological reading.",
+      "The attribution of the final verse to Abutalib Kaleem is based on the poem's title; the translation of the Persian verse is a literal rendering and may lose nuances of the original context.",
+      "The poem's specific date and place of composition are not explicitly provided in the source metadata."
+    ]
+  }
+}

@@ -1,0 +1,218 @@
+{
+  "schemaVersion": 1,
+  "id": "bang-e-dra-part2-ghazal-02",
+  "status": "draft",
+  "generatedAt": "2026-12-30T05:23:05.306Z",
+  "generator": {
+    "provider": "google-gemini-ai-studio",
+    "model": "gemini-3.1-flash-lite"
+  },
+  "usage": {
+    "source": "generateContent.usageMetadata",
+    "inputTokens": 1001,
+    "cachedInputTokens": 0,
+    "outputTokens": 1435,
+    "thinkingTokens": 0,
+    "totalTokens": 2436
+  },
+  "cost": {
+    "currency": "USD",
+    "tier": "paid-standard",
+    "inputUsd": 0.00025025,
+    "uncachedInputUsd": 0.00025025,
+    "cachedInputUsd": 0,
+    "outputUsd": 0.0021525,
+    "totalUsd": 0.00240275,
+    "rates": {
+      "inputPerMillionTokens": 0.25,
+      "cachedInputPerMillionTokens": 0.025,
+      "outputPerMillionTokens": 1.5,
+      "outputIncludesThinking": true
+    },
+    "pricingCheckedOn": "2026-06-25",
+    "pricingSourceUrl": "https://ai.google.dev/gemini-api/docs/pricing"
+  },
+  "source": {
+    "id": "bang-e-dra-part2-ghazal-02",
+    "title": "الٰہی عقلِ خجستہ پے کو ذرا سی دیوانگی سِکھا دے",
+    "sourceUrl": "https://www.allamaiqbal.com/poetry.php?bookbup=22&conType=ur&lang=4&lang_code=ur&orderno=88",
+    "legacySourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bang/text/part02/Ghazals/02.htm",
+    "sequence": 88,
+    "section": {
+      "key": "part2-ghazal",
+      "kind": "ghazal",
+      "collection": "بانگِ درا · حصہ دوم (۱۹۰۵ء سے ۱۹۰۸ء تک) · غزلیات"
+    },
+    "collection": "بانگِ درا · حصہ دوم (۱۹۰۵ء سے ۱۹۰۸ء تک) · غزلیات",
+    "sourceChecked": true,
+    "importStatus": "reviewed_against_iqbal_academy_html",
+    "reviewNotes": [
+      "Promoted from full-book Academy import for batch generation.",
+      "Generated explanation, translation, context, and word meanings still require editorial review before public use."
+    ],
+    "lineCount": 12,
+    "comparedLineCount": 12,
+    "verses": [
+      {
+        "lines": [
+          "الٰہی عقلِ خجستہ پے کو ذرا سی دیوانگی سِکھا دے",
+          "اسے ہے سودائے بخیہ کاری، مجھے سرِ پیرہن نہیں ہے"
+        ]
+      },
+      {
+        "lines": [
+          "مِلا محبّت کا سوز مجھ کو تو بولے صبحِ ازل فرشتے",
+          "مثالِ شمعِ مزار ہے تُو، تری کوئی انجمن نہیں ہے"
+        ]
+      },
+      {
+        "lines": [
+          "یہاں کہاں ہم نفَس میسّر، یہ دیس ناآشنا ہے اے دل!",
+          "وہ چیز تُو مانگتا ہے مجھ سے کہ زیرِ چرخِ کُہن نہیں ہے"
+        ]
+      },
+      {
+        "lines": [
+          "نرالا سارے جہاں سے اس کو عرب کے معمارؐ نے بنایا",
+          "بِنا ہمارے حصارِ ملّت کی اتّحادِ وطن نہیں ہے"
+        ]
+      },
+      {
+        "lines": [
+          "کہاں کا آنا، کہاں کا جانا، فریب ہے امتیازِ عقبیٰ",
+          "نمُود ہر شے میں ہے ہماری، کہیں ہمارا وطن نہیں ہے"
+        ]
+      },
+      {
+        "lines": [
+          "مُدیرِ ’مخزن‘ سے کوئی اقبالؔ جا کے میرا پیام کہہ دے",
+          "جو کام کچھ کر رہی ہیں قومیں، اُنھیں مذاقِ سخن نہیں ہے"
+        ]
+      }
+    ],
+    "verification": {
+      "source": "Iqbal Academy Pakistan Unicode HTML",
+      "checkedOn": "2026-12-30",
+      "note": "Promoted from the full-book Academy import for batch generation."
+    }
+  },
+  "annotations": {
+    "verseAnnotations": [
+      {
+        "verseIndex": 0,
+        "explanationUrdu": "شاعر خدا سے دعا کر رہا ہے کہ عقل کو تھوڑی سی دیوانگی یا عشق کی کیفیت عطا کر دے۔ عقل صرف دنیاوی کاموں اور اصلاح میں لگی رہتی ہے، جبکہ دل کو اس کی پرواہ نہیں۔",
+        "englishTranslation": "O God, teach a little madness to this auspicious-footed intellect; it is obsessed with mending and stitching, while I do not even have a collar for my garment.",
+        "difficultWords": [
+          {
+            "term": "خجستہ پے",
+            "meaningUrdu": "مبارک قدم"
+          },
+          {
+            "term": "سودائے بخیہ کاری",
+            "meaningUrdu": "سلائی کا جنون"
+          }
+        ]
+      },
+      {
+        "verseIndex": 1,
+        "explanationUrdu": "شاعر کہتا ہے کہ جب مجھے محبت کا سوز ملا تو فرشتوں نے کہا کہ تم شمعِ مزار کی طرح تنہا ہو، تمہاری کوئی محفل یا ساتھی نہیں۔",
+        "englishTranslation": "When I received the passion of love, the angels said at the dawn of creation: You are like a grave-candle, you have no assembly.",
+        "difficultWords": [
+          {
+            "term": "سوز",
+            "meaningUrdu": "جلن"
+          },
+          {
+            "term": "صبحِ ازل",
+            "meaningUrdu": "تخلیق کی صبح"
+          },
+          {
+            "term": "شمعِ مزار",
+            "meaningUrdu": "قبر پر جلنے والی موم بتی"
+          }
+        ]
+      },
+      {
+        "verseIndex": 2,
+        "explanationUrdu": "یہاں کوئی ہم خیال ساتھی نہیں ملتا اور یہ دنیا اجنبی ہے۔ دل ایسی چیز مانگتا ہے جو اس پرانی دنیا میں ممکن نہیں۔",
+        "englishTranslation": "Where can one find a companion here, this land is unfamiliar, O heart! You ask of me that which does not exist under the ancient sky.",
+        "difficultWords": [
+          {
+            "term": "ہم نفَس",
+            "meaningUrdu": "دوست"
+          },
+          {
+            "term": "چرخِ کُہن",
+            "meaningUrdu": "پرانا آسمان"
+          }
+        ]
+      },
+      {
+        "verseIndex": 3,
+        "explanationUrdu": "شاعر ملتِ اسلامیہ کے اتحاد کی اہمیت بیان کر رہا ہے کہ اس کی بنیاد عرب کے معمار یعنی حضور اکرم ﷺ نے رکھی تھی، اس کے بغیر وطن کا اتحاد ممکن نہیں۔",
+        "englishTranslation": "The Architect of Arabia made it unique in the whole world; without us, the fortress of the nation has no unity of homeland.",
+        "difficultWords": [
+          {
+            "term": "معمار",
+            "meaningUrdu": "تعمیر کرنے والا"
+          },
+          {
+            "term": "حصارِ ملّت",
+            "meaningUrdu": "قوم کا قلعہ"
+          }
+        ]
+      },
+      {
+        "verseIndex": 4,
+        "explanationUrdu": "یہاں آنے جانے اور دنیا و آخرت کے فرق کو فریب قرار دیا گیا ہے۔ شاعر کہتا ہے کہ ہم ہر چیز میں موجود ہیں، ہمارا کوئی ایک مخصوص وطن نہیں ہے۔",
+        "englishTranslation": "What is coming and what is going, the distinction of the hereafter is a deception; our manifestation is in every thing, we have no homeland.",
+        "difficultWords": [
+          {
+            "term": "امتیازِ عقبیٰ",
+            "meaningUrdu": "آخرت کا فرق"
+          },
+          {
+            "term": "نمُود",
+            "meaningUrdu": "ظاہری شکل"
+          }
+        ]
+      },
+      {
+        "verseIndex": 5,
+        "explanationUrdu": "اقبال مدیرِ مخزن کو پیغام دے رہے ہیں کہ آج کی قومیں عملی کاموں میں مصروف ہیں، انہیں اب محض شاعری یا سخن گوئی کا شوق نہیں رہا۔",
+        "englishTranslation": "Go, Iqbal, and deliver my message to the editor of 'Makhzan'; the nations that are doing some work, they have no taste for poetry.",
+        "difficultWords": [
+          {
+            "term": "مُدیر",
+            "meaningUrdu": "ایڈیٹر"
+          },
+          {
+            "term": "مذاقِ سخن",
+            "meaningUrdu": "شاعری کا ذوق"
+          }
+        ]
+      }
+    ],
+    "reflectionQuestion": "How does the poet reconcile the tension between the intellect's obsession with worldly order and the heart's desire for spiritual passion?",
+    "takeaway": "The poem emphasizes that true progress for a nation requires moving beyond mere intellectual calculation and poetic indulgence toward active, unified purpose.",
+    "themes": [
+      "Intellect vs. Passion",
+      "Unity of the Muslim Ummah",
+      "Transience of the World",
+      "Critique of Passive Poetry"
+    ],
+    "historicalContext": {
+      "period": "1905-1908",
+      "place": "Unknown",
+      "summaryUrdu": "یہ کلام بانگِ درا کے دوسرے حصے میں شامل ہے جو ۱۹۰۵ء سے ۱۹۰۸ء کے دوران لکھا گیا تھا۔",
+      "summaryEnglish": "This poem is part of the second section of Bang-e-Dra, which covers the period from 1905 to 1908.",
+      "confidence": "likely",
+      "sourceNote": "The collection-level context is provided by the Bang-e-Dra publication metadata."
+    },
+    "editorialWarnings": [
+      "The interpretation of 'Arab ke Mimar' as a reference to the Prophet Muhammad is a common scholarly consensus but remains an interpretive reading.",
+      "The specific historical context of the poem's composition (place) is not explicitly stated in the source metadata.",
+      "The distinction between 'intellect' and 'madness' in the first verse is a recurring motif in Iqbal's work and should not be taken as a literal psychological state."
+    ]
+  }
+}

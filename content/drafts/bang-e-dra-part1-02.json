@@ -1,0 +1,372 @@
+{
+  "schemaVersion": 1,
+  "id": "bang-e-dra-part1-02",
+  "status": "draft",
+  "generatedAt": "2026-12-30T04:54:25.411Z",
+  "generator": {
+    "provider": "google-gemini-ai-studio",
+    "model": "gemini-3.1-flash-lite"
+  },
+  "usage": {
+    "source": "generateContent.usageMetadata",
+    "inputTokens": 1154,
+    "cachedInputTokens": 0,
+    "outputTokens": 2373,
+    "thinkingTokens": 0,
+    "totalTokens": 3527
+  },
+  "cost": {
+    "currency": "USD",
+    "tier": "paid-standard",
+    "inputUsd": 0.0002885,
+    "uncachedInputUsd": 0.0002885,
+    "cachedInputUsd": 0,
+    "outputUsd": 0.0035595,
+    "totalUsd": 0.0038480000000000003,
+    "rates": {
+      "inputPerMillionTokens": 0.25,
+      "cachedInputPerMillionTokens": 0.025,
+      "outputPerMillionTokens": 1.5,
+      "outputIncludesThinking": true
+    },
+    "pricingCheckedOn": "2026-06-25",
+    "pricingSourceUrl": "https://ai.google.dev/gemini-api/docs/pricing"
+  },
+  "source": {
+    "id": "bang-e-dra-part1-02",
+    "title": "گُلِ رنگیں",
+    "sourceUrl": "https://www.allamaiqbal.com/poetry.php?bookbup=22&conType=ur&lang=4&lang_code=ur&orderno=2",
+    "legacySourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bang/text/part01/02.htm",
+    "sequence": 2,
+    "section": {
+      "key": "part1",
+      "kind": "poem",
+      "collection": "بانگِ درا · حصہ اول (۱۹۰۵ء تک)"
+    },
+    "collection": "بانگِ درا · حصہ اول (۱۹۰۵ء تک)",
+    "sourceChecked": true,
+    "importStatus": "reviewed_against_iqbal_academy_html",
+    "reviewNotes": [
+      "Promoted from full-book Academy import for batch generation.",
+      "Generated explanation, translation, context, and word meanings still require editorial review before public use."
+    ],
+    "lineCount": 24,
+    "comparedLineCount": 24,
+    "verses": [
+      {
+        "lines": [
+          "تُو شناسائے خراشِ عُقدۂ مشکل نہیں",
+          "اے گُلِ رنگیں ترے پہلو میں شاید دل نہیں"
+        ],
+        "stanza": 1
+      },
+      {
+        "lines": [
+          "زیبِ محفل ہے، شریکِ شورشِ محفل نہیں",
+          "یہ فراغت بزمِ ہستی میں مجھے حاصل نہیں"
+        ],
+        "stanza": 1
+      },
+      {
+        "lines": [
+          "اس چمن میں مَیں سراپا سوز و سازِ آرزو",
+          "اور تیری زندگانی بے گدازِ آرزو"
+        ],
+        "stanza": 1
+      },
+      {
+        "lines": [
+          "توڑ لینا شاخ سے تجھ کو مرا آئِیں نہیں",
+          "یہ نظر غیر از نگاہِ چشمِ صورت بیں نہیں"
+        ],
+        "stanza": 2
+      },
+      {
+        "lines": [
+          "آہ! یہ دستِ جفا جُو اے گُلِ رنگیں نہیں",
+          "کس طرح تجھ کو یہ سمجھاؤں کہ مَیں گُلچیں نہیں"
+        ],
+        "stanza": 2
+      },
+      {
+        "lines": [
+          "کام مجھ کو دیدۂ حِکمت کے اُلجھیڑوں سے کیا",
+          "دیدۂ بُلبل سے مَیں کرتا ہوں نظّارہ ترا"
+        ],
+        "stanza": 2
+      },
+      {
+        "lines": [
+          "سَو زبانوں پر بھی خاموشی تجھے منظور ہے",
+          "راز وہ کیا ہے ترے سینے میں جو مستور ہے"
+        ],
+        "stanza": 3
+      },
+      {
+        "lines": [
+          "میری صورت تُو بھی اک برگِ ریاضِ طُور ہے",
+          "مَیں چمن سے دُور ہوں، تُو بھی چمن سے دُور ہے"
+        ],
+        "stanza": 3
+      },
+      {
+        "lines": [
+          "مُطمئن ہے تُو، پریشاں مثلِ بُو رہتا ہوں میں",
+          "زخمیِ شمشیرِ ذوقِ جُستجو رہتا ہوں میں"
+        ],
+        "stanza": 3
+      },
+      {
+        "lines": [
+          "یہ پریشانی مری سامانِ جمعیّت نہ ہو",
+          "یہ جگر سوزی چراغِ خانۂ حکمت نہ ہو"
+        ],
+        "stanza": 4
+      },
+      {
+        "lines": [
+          "ناتوانی ہی مری سرمایۂ قوّت نہ ہو",
+          "رشکِ جامِ جم مرا آئینۂ حیرت نہ ہو"
+        ],
+        "stanza": 4
+      },
+      {
+        "lines": [
+          "یہ تلاشِ متصّل شمعِ جہاں افروز ہے",
+          "تَوسنِ ادراکِ انساں کو خرام آموز ہے"
+        ],
+        "stanza": 4
+      }
+    ],
+    "verification": {
+      "source": "Iqbal Academy Pakistan Unicode HTML",
+      "checkedOn": "2026-12-30",
+      "note": "Promoted from the full-book Academy import for batch generation."
+    }
+  },
+  "annotations": {
+    "verseAnnotations": [
+      {
+        "verseIndex": 0,
+        "explanationUrdu": "شاعر پھول سے مخاطب ہو کر کہتا ہے کہ تم شاید کسی مشکل کو حل کرنے کی صلاحیت نہیں رکھتے، اسی لیے تمہارے اندر احساسِ ہمدردی یا دل کی کیفیت نہیں ہے۔",
+        "englishTranslation": "You are not acquainted with the scratching of a difficult knot; O colorful flower, perhaps there is no heart in your side.",
+        "difficultWords": [
+          {
+            "term": "شناسائے",
+            "meaningUrdu": "جاننے والا"
+          },
+          {
+            "term": "خراشِ",
+            "meaningUrdu": "کھرچنا"
+          },
+          {
+            "term": "عُقدۂ",
+            "meaningUrdu": "گرہ"
+          }
+        ]
+      },
+      {
+        "verseIndex": 1,
+        "explanationUrdu": "شاعر کہتا ہے کہ تم محفل کی زینت تو ہو مگر محفل کے ہنگاموں میں شریک نہیں ہوتے۔ مجھے دنیا کی بزم میں ایسی بے فکری اور سکون حاصل نہیں ہے۔",
+        "englishTranslation": "You are the adornment of the gathering, but not a participant in the gathering's tumult; this leisure is not attained by me in the assembly of existence.",
+        "difficultWords": [
+          {
+            "term": "زیبِ",
+            "meaningUrdu": "زینت"
+          },
+          {
+            "term": "شورشِ",
+            "meaningUrdu": "ہنگامہ"
+          },
+          {
+            "term": "فراغت",
+            "meaningUrdu": "سکون"
+          }
+        ]
+      },
+      {
+        "verseIndex": 2,
+        "explanationUrdu": "شاعر خود کو آرزو کی آگ میں جلتا ہوا محسوس کرتا ہے جبکہ پھول کی زندگی میں ایسی تڑپ یا خواہش کا گداز نظر نہیں آتا۔",
+        "englishTranslation": "In this garden, I am entirely the burning and melody of desire, and your life is without the melting of desire.",
+        "difficultWords": [
+          {
+            "term": "سراپا",
+            "meaningUrdu": "مکمل طور پر"
+          },
+          {
+            "term": "سوز و سازِ",
+            "meaningUrdu": "جلنا اور نغمہ"
+          },
+          {
+            "term": "گدازِ",
+            "meaningUrdu": "پگھلنا"
+          }
+        ]
+      },
+      {
+        "verseIndex": 3,
+        "explanationUrdu": "شاعر کہتا ہے کہ پھول کو شاخ سے توڑنا میرے اصولوں کے خلاف ہے، کیونکہ میری نظر صرف ظاہری خوبصورتی تک محدود نہیں ہے۔",
+        "englishTranslation": "To pluck you from the branch is not my custom; this sight is not other than the sight of an eye that sees the form.",
+        "difficultWords": [
+          {
+            "term": "آئِیں",
+            "meaningUrdu": "قانون"
+          },
+          {
+            "term": "صورت بیں",
+            "meaningUrdu": "ظاہری شکل دیکھنے والا"
+          }
+        ]
+      },
+      {
+        "verseIndex": 4,
+        "explanationUrdu": "شاعر پھول کو یقین دلاتا ہے کہ وہ اسے توڑنے والا نہیں ہے، حالانکہ وہ اسے سمجھانے سے قاصر ہے۔",
+        "englishTranslation": "Alas! This hand of cruelty is not, O colorful flower; how should I explain to you that I am not a flower-picker.",
+        "difficultWords": [
+          {
+            "term": "دستِ جفا جُو",
+            "meaningUrdu": "ظلم کرنے والا ہاتھ"
+          },
+          {
+            "term": "گُلچیں",
+            "meaningUrdu": "پھول توڑنے والا"
+          }
+        ]
+      },
+      {
+        "verseIndex": 5,
+        "explanationUrdu": "شاعر کہتا ہے کہ مجھے فلسفیانہ الجھنوں سے کوئی سروکار نہیں، میں تو بلبل کی نظر سے تمہارا نظارہ کرنا چاہتا ہوں۔",
+        "englishTranslation": "What have I to do with the complexities of the eye of wisdom; I view you with the eye of the nightingale.",
+        "difficultWords": [
+          {
+            "term": "دیدۂ حِکمت",
+            "meaningUrdu": "دانائی کی آنکھ"
+          },
+          {
+            "term": "اُلجھیڑوں",
+            "meaningUrdu": "پیچیدگیوں"
+          }
+        ]
+      },
+      {
+        "verseIndex": 6,
+        "explanationUrdu": "شاعر پھول کی خاموشی پر حیران ہے اور پوچھتا ہے کہ تمہارے سینے میں کون سا راز چھپا ہوا ہے۔",
+        "englishTranslation": "Even with a hundred tongues, silence is acceptable to you; what is that secret which is hidden in your chest?",
+        "difficultWords": [
+          {
+            "term": "مستور",
+            "meaningUrdu": "چھپا ہوا"
+          }
+        ]
+      },
+      {
+        "verseIndex": 7,
+        "explanationUrdu": "شاعر خود کو اور پھول کو ایک ہی باغ (طور) کا حصہ سمجھتا ہے، اور دونوں کی دوری کا ذکر کرتا ہے۔",
+        "englishTranslation": "Like me, you are also a leaf of the garden of Tur; I am far from the garden, you are also far from the garden.",
+        "difficultWords": [
+          {
+            "term": "برگِ",
+            "meaningUrdu": "پتہ"
+          },
+          {
+            "term": "ریاضِ",
+            "meaningUrdu": "باغ"
+          }
+        ]
+      },
+      {
+        "verseIndex": 8,
+        "explanationUrdu": "شاعر اپنی بے چینی اور جستجو کے جذبے کا موازنہ پھول کے اطمینان سے کرتا ہے۔",
+        "englishTranslation": "You are content, I remain restless like a scent; I remain wounded by the sword of the desire for searching.",
+        "difficultWords": [
+          {
+            "term": "پریشاں",
+            "meaningUrdu": "بے چین"
+          },
+          {
+            "term": "ذوقِ جُستجو",
+            "meaningUrdu": "تلاش کا شوق"
+          }
+        ]
+      },
+      {
+        "verseIndex": 9,
+        "explanationUrdu": "شاعر اپنی اس بے چینی کے بارے میں سوچتا ہے کہ کہیں یہ میری حکمت کا چراغ نہ بن جائے۔",
+        "englishTranslation": "May this restlessness of mine not be a means of gathering; may this burning of the heart not be the lamp of the house of wisdom.",
+        "difficultWords": [
+          {
+            "term": "سامانِ جمعیّت",
+            "meaningUrdu": "اکٹھا ہونے کا سامان"
+          },
+          {
+            "term": "جگر سوزی",
+            "meaningUrdu": "دل کا جلنا"
+          }
+        ]
+      },
+      {
+        "verseIndex": 10,
+        "explanationUrdu": "شاعر اپنی کمزوری اور حیرت کے بارے میں غور کرتا ہے کہ کیا یہ میری طاقت کا سرمایہ تو نہیں؟",
+        "englishTranslation": "May my weakness not be the capital of my strength; may my mirror of wonder not be the envy of the cup of Jam.",
+        "difficultWords": [
+          {
+            "term": "ناتوانی",
+            "meaningUrdu": "کمزوری"
+          },
+          {
+            "term": "سرمایۂ قوّت",
+            "meaningUrdu": "طاقت کا سرمایہ"
+          },
+          {
+            "term": "آئینۂ حیرت",
+            "meaningUrdu": "حیرت کا آئینہ"
+          }
+        ]
+      },
+      {
+        "verseIndex": 11,
+        "explanationUrdu": "شاعر کہتا ہے کہ یہ مسلسل تلاش ہی دنیا کو روشن کرنے والی شمع ہے جو انسان کی ادراک کی سواری کو چلنا سکھاتی ہے۔",
+        "englishTranslation": "This continuous search is a world-illuminating candle; it teaches the steed of human perception to walk.",
+        "difficultWords": [
+          {
+            "term": "تلاشِ متصّل",
+            "meaningUrdu": "مسلسل تلاش"
+          },
+          {
+            "term": "تَوسنِ",
+            "meaningUrdu": "گھوڑا"
+          },
+          {
+            "term": "ادراکِ",
+            "meaningUrdu": "سمجھ"
+          },
+          {
+            "term": "خرام آموز",
+            "meaningUrdu": "چلنا سکھانے والا"
+          }
+        ]
+      }
+    ],
+    "reflectionQuestion": "How does the poet contrast his own restless nature with the silent, static existence of the flower?",
+    "takeaway": "The poem explores the tension between the observer's internal search for meaning and the external, silent beauty of nature.",
+    "themes": [
+      "Nature",
+      "Restlessness",
+      "Search for Truth",
+      "Human Perception"
+    ],
+    "historicalContext": {
+      "period": "1905ء تک",
+      "place": "Unknown",
+      "summaryUrdu": "یہ نظم بانگِ درا کے پہلے حصے میں شامل ہے جو ۱۹۰۵ء تک کی تخلیقات پر مشتمل ہے۔",
+      "summaryEnglish": "This poem is included in the first part of Bang-e-Dara, which consists of works up to 1905.",
+      "confidence": "likely",
+      "sourceNote": "Context derived from the collection title 'بانگِ درا · حصہ اول (۱۹۰۵ء تک)'."
+    },
+    "editorialWarnings": [
+      "The interpretation of 'Tur' as a reference to Mount Sinai is a common literary assumption but not explicitly defined in the text.",
+      "The distinction between the poet's 'wisdom' and the 'eye of the nightingale' is metaphorical and open to multiple philosophical readings.",
+      "The poem's specific date of composition is not provided in the metadata."
+    ]
+  }
+}

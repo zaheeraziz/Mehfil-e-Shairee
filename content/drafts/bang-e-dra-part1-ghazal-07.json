@@ -1,0 +1,277 @@
+{
+  "schemaVersion": 1,
+  "id": "bang-e-dra-part1-ghazal-07",
+  "status": "draft",
+  "generatedAt": "2026-12-30T05:14:52.734Z",
+  "generator": {
+    "provider": "google-gemini-ai-studio",
+    "model": "gemini-3.1-flash-lite"
+  },
+  "usage": {
+    "source": "generateContent.usageMetadata",
+    "inputTokens": 997,
+    "cachedInputTokens": 0,
+    "outputTokens": 1747,
+    "thinkingTokens": 0,
+    "totalTokens": 2744
+  },
+  "cost": {
+    "currency": "USD",
+    "tier": "paid-standard",
+    "inputUsd": 0.00024925,
+    "uncachedInputUsd": 0.00024925,
+    "cachedInputUsd": 0,
+    "outputUsd": 0.0026205,
+    "totalUsd": 0.00286975,
+    "rates": {
+      "inputPerMillionTokens": 0.25,
+      "cachedInputPerMillionTokens": 0.025,
+      "outputPerMillionTokens": 1.5,
+      "outputIncludesThinking": true
+    },
+    "pricingCheckedOn": "2026-06-25",
+    "pricingSourceUrl": "https://ai.google.dev/gemini-api/docs/pricing"
+  },
+  "source": {
+    "id": "bang-e-dra-part1-ghazal-07",
+    "title": "ظاہر کی آنکھ سے نہ تماشا کرے کوئی",
+    "sourceUrl": "https://www.allamaiqbal.com/poetry.php?bookbup=22&conType=ur&lang=4&lang_code=ur&orderno=56",
+    "legacySourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bang/text/part01/ghazals/07.htm",
+    "sequence": 56,
+    "section": {
+      "key": "part1-ghazal",
+      "kind": "ghazal",
+      "collection": "بانگِ درا · حصہ اول (۱۹۰۵ء تک) · غزلیات"
+    },
+    "collection": "بانگِ درا · حصہ اول (۱۹۰۵ء تک) · غزلیات",
+    "sourceChecked": true,
+    "importStatus": "reviewed_against_iqbal_academy_html",
+    "reviewNotes": [
+      "Promoted from full-book Academy import for batch generation.",
+      "Generated explanation, translation, context, and word meanings still require editorial review before public use."
+    ],
+    "lineCount": 18,
+    "comparedLineCount": 18,
+    "verses": [
+      {
+        "lines": [
+          "ظاہر کی آنکھ سے نہ تماشا کرے کوئی",
+          "ہو دیکھنا تو دیدۂ دل وا کرے کوئی"
+        ]
+      },
+      {
+        "lines": [
+          "منصُور کو ہُوا لبِ گویا پیامِ موت",
+          "اب کیا کسی کے عشق کا دعویٰ کرے کوئی"
+        ]
+      },
+      {
+        "lines": [
+          "ہو دید کا جو شوق تو آنکھوں کو بند کر",
+          "ہے دیکھنا یہی کہ نہ دیکھا کرے کوئی"
+        ]
+      },
+      {
+        "lines": [
+          "میں انتہائے عشق ہوں، تُو انتہائے حُسن",
+          "دیکھے مجھے کہ تجھ کو تماشا کرے کوئی"
+        ]
+      },
+      {
+        "lines": [
+          "عذر آفرینِ جرمِ محبّت ہے حُسنِ دوست",
+          "محشر میں عذرِ تازہ نہ پیدا کرے کوئی"
+        ]
+      },
+      {
+        "lines": [
+          "چھُپتی نہیں ہے یہ نگہِ شوق ہم نشیں!",
+          "پھر اور کس طرح اُنھیں دیکھا کرے کوئی"
+        ]
+      },
+      {
+        "lines": [
+          "اَڑ بیٹھے کیا سمجھ کے بھلا طُور پر کلیم",
+          "طاقت ہو دید کی تو تقاضا کرے کوئی"
+        ]
+      },
+      {
+        "lines": [
+          "نظّارے کو یہ جُنبشِ مژگاں بھی بار ہے",
+          "نرگس کی آنکھ سے تجھے دیکھا کرے کوئی"
+        ]
+      },
+      {
+        "lines": [
+          "کھُل جائیں، کیا مزے ہیں تمنّائے شوق میں",
+          "دو چار دن جو میری تمنا کرے کوئی"
+        ]
+      }
+    ],
+    "verification": {
+      "source": "Iqbal Academy Pakistan Unicode HTML",
+      "checkedOn": "2026-12-30",
+      "note": "Promoted from the full-book Academy import for batch generation."
+    }
+  },
+  "annotations": {
+    "verseAnnotations": [
+      {
+        "verseIndex": 0,
+        "explanationUrdu": "اس شعر میں شاعر ظاہری آنکھوں کے بجائے دل کی بصیرت سے حقیقت کو دیکھنے کی تلقین کر رہا ہے۔",
+        "englishTranslation": "Let no one view the spectacle with the eye of the exterior; if one is to see, let them open the eye of the heart.",
+        "difficultWords": [
+          {
+            "term": "ظاہر",
+            "meaningUrdu": "باہری"
+          },
+          {
+            "term": "تماشا",
+            "meaningUrdu": "نظارہ"
+          },
+          {
+            "term": "دیدۂ دل",
+            "meaningUrdu": "دل کی آنکھ"
+          }
+        ]
+      },
+      {
+        "verseIndex": 1,
+        "explanationUrdu": "منصور حلاج کے واقعے کی طرف اشارہ ہے کہ سچائی کا اظہار جان لیوا ثابت ہو سکتا ہے، اس لیے عشق کا دعویٰ کرنا آسان نہیں۔",
+        "englishTranslation": "For Mansur, the speaking lip became a message of death; now, who would dare to claim the love of another?",
+        "difficultWords": [
+          {
+            "term": "منصُور",
+            "meaningUrdu": "ایک صوفی بزرگ"
+          },
+          {
+            "term": "لبِ گویا",
+            "meaningUrdu": "بولتا ہوا ہونٹ"
+          }
+        ]
+      },
+      {
+        "verseIndex": 2,
+        "explanationUrdu": "یہاں دید کے لیے آنکھیں بند کرنے کا مشورہ دیا گیا ہے، جس سے مراد دنیاوی بصارت سے گریز اور باطنی مشاہدہ ہو سکتا ہے۔",
+        "englishTranslation": "If there is a desire for vision, then close your eyes; to see is precisely this, that one should not look [with physical eyes].",
+        "difficultWords": [
+          {
+            "term": "دید",
+            "meaningUrdu": "دیکھنا"
+          }
+        ]
+      },
+      {
+        "verseIndex": 3,
+        "explanationUrdu": "شاعر خود کو عشق کی انتہا اور محبوب کو حسن کی انتہا قرار دے کر ایک باہمی تعلق کی کیفیت بیان کر رہا ہے۔",
+        "englishTranslation": "I am the extremity of love, you are the extremity of beauty; let someone see me, so that one may view you as a spectacle.",
+        "difficultWords": [
+          {
+            "term": "انتہائے",
+            "meaningUrdu": "آخری حد"
+          }
+        ]
+      },
+      {
+        "verseIndex": 4,
+        "explanationUrdu": "محبوب کا حسن جرمِ محبت کے لیے عذر بن جاتا ہے، یعنی محبت کی غلطیوں کو محبوب کا حسن معاف کروا دیتا ہے۔",
+        "englishTranslation": "The beauty of the friend is the creator of excuses for the crime of love; let no one create a new excuse on the Day of Judgment.",
+        "difficultWords": [
+          {
+            "term": "عذر آفرینِ",
+            "meaningUrdu": "بہانے پیدا کرنے والا"
+          },
+          {
+            "term": "محشر",
+            "meaningUrdu": "قیامت کا دن"
+          }
+        ]
+      },
+      {
+        "verseIndex": 5,
+        "explanationUrdu": "شوق کی نگاہ چھپائے نہیں چھپتی، اس لیے محبوب کو دیکھنے کے لیے کوئی اور طریقہ ڈھونڈنا مشکل ہے۔",
+        "englishTranslation": "This gaze of longing does not remain hidden, O companion! Then in what other way should one look at them?",
+        "difficultWords": [
+          {
+            "term": "نگہِ شوق",
+            "meaningUrdu": "شوق بھری نظر"
+          },
+          {
+            "term": "ہم نشیں",
+            "meaningUrdu": "دوست"
+          }
+        ]
+      },
+      {
+        "verseIndex": 6,
+        "explanationUrdu": "حضرت موسیٰ کے کوہِ طور پر دید کے تقاضے کی طرف اشارہ ہے کہ دید کے لیے ظرف اور طاقت کا ہونا ضروری ہے۔",
+        "englishTranslation": "What did Kalim think when he stood firm on Tur? If there is strength for vision, then let one make a demand.",
+        "difficultWords": [
+          {
+            "term": "طُور",
+            "meaningUrdu": "کوہِ طور"
+          },
+          {
+            "term": "کلیم",
+            "meaningUrdu": "حضرت موسیٰ کا لقب"
+          },
+          {
+            "term": "تقاضا",
+            "meaningUrdu": "مطالبہ"
+          }
+        ]
+      },
+      {
+        "verseIndex": 7,
+        "explanationUrdu": "محبوب کے حسن کے مشاہدے میں پلکوں کا ہلنا بھی رکاوٹ محسوس ہوتا ہے، اس لیے نرگس کی بے حس آنکھ سے دیکھنے کی خواہش ہے۔",
+        "englishTranslation": "For the spectacle, even this movement of the eyelashes is a burden; let one look at you with the eye of a narcissus.",
+        "difficultWords": [
+          {
+            "term": "نظّارے",
+            "meaningUrdu": "دیکھنے کا عمل"
+          },
+          {
+            "term": "جُنبشِ مژگاں",
+            "meaningUrdu": "پلکوں کا ہلنا"
+          },
+          {
+            "term": "نرگس",
+            "meaningUrdu": "ایک پھول"
+          }
+        ]
+      },
+      {
+        "verseIndex": 8,
+        "explanationUrdu": "تمنائے شوق میں مبتلا ہونے کے تجربے اور اس کے لطف کا ذکر کیا گیا ہے۔",
+        "englishTranslation": "If they were to open, what delights are there in the longing of desire; if only someone would desire me for a few days.",
+        "difficultWords": [
+          {
+            "term": "تمنّائے شوق",
+            "meaningUrdu": "شوق کی خواہش"
+          }
+        ]
+      }
+    ],
+    "reflectionQuestion": "How does the poet reconcile the physical act of seeing with the spiritual requirement of 'closing the eyes'?",
+    "takeaway": "The poem emphasizes that true perception of beauty and love transcends physical sight, requiring a deeper, internal state of being.",
+    "themes": [
+      "Mystical Love",
+      "Inner Vision",
+      "The Nature of Beauty",
+      "Longing"
+    ],
+    "historicalContext": {
+      "period": "1905ء تک",
+      "place": "Unknown",
+      "summaryUrdu": "یہ غزل بانگِ درا کے پہلے حصے میں شامل ہے جو ۱۹۰۵ء تک کی شاعری پر مشتمل ہے۔",
+      "summaryEnglish": "This ghazal is included in the first part of Bang-e-Dara, which contains poetry written up to 1905.",
+      "confidence": "likely",
+      "sourceNote": "Context derived from the collection title provided in the metadata."
+    },
+    "editorialWarnings": [
+      "The interpretation of 'Mansur' as a symbol for the dangers of expressing divine love is a common literary reading but remains an interpretation.",
+      "The reference to 'Tur' and 'Kalim' is a historical-religious allusion; its application to the poet's personal state is subjective.",
+      "The poem-specific writing place is not provided in the source metadata."
+    ]
+  }
+}

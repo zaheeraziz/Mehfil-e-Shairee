@@ -1,0 +1,218 @@
+{
+  "schemaVersion": 1,
+  "id": "bang-e-dra-part1-ghazal-02",
+  "status": "draft",
+  "generatedAt": "2026-12-30T05:11:58.763Z",
+  "generator": {
+    "provider": "google-gemini-ai-studio",
+    "model": "gemini-3.1-flash-lite"
+  },
+  "usage": {
+    "source": "generateContent.usageMetadata",
+    "inputTokens": 885,
+    "cachedInputTokens": 0,
+    "outputTokens": 1294,
+    "thinkingTokens": 0,
+    "totalTokens": 2179
+  },
+  "cost": {
+    "currency": "USD",
+    "tier": "paid-standard",
+    "inputUsd": 0.00022125,
+    "uncachedInputUsd": 0.00022125,
+    "cachedInputUsd": 0,
+    "outputUsd": 0.001941,
+    "totalUsd": 0.00216225,
+    "rates": {
+      "inputPerMillionTokens": 0.25,
+      "cachedInputPerMillionTokens": 0.025,
+      "outputPerMillionTokens": 1.5,
+      "outputIncludesThinking": true
+    },
+    "pricingCheckedOn": "2026-06-25",
+    "pricingSourceUrl": "https://ai.google.dev/gemini-api/docs/pricing"
+  },
+  "source": {
+    "id": "bang-e-dra-part1-ghazal-02",
+    "title": "نہ آتے، ہمیں اس میں تکرار کیا تھی",
+    "sourceUrl": "https://www.allamaiqbal.com/poetry.php?bookbup=22&conType=ur&lang=4&lang_code=ur&orderno=51",
+    "legacySourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bang/text/part01/ghazals/02.htm",
+    "sequence": 51,
+    "section": {
+      "key": "part1-ghazal",
+      "kind": "ghazal",
+      "collection": "بانگِ درا · حصہ اول (۱۹۰۵ء تک) · غزلیات"
+    },
+    "collection": "بانگِ درا · حصہ اول (۱۹۰۵ء تک) · غزلیات",
+    "sourceChecked": true,
+    "importStatus": "reviewed_against_iqbal_academy_html",
+    "reviewNotes": [
+      "Promoted from full-book Academy import for batch generation.",
+      "Generated explanation, translation, context, and word meanings still require editorial review before public use."
+    ],
+    "lineCount": 12,
+    "comparedLineCount": 12,
+    "verses": [
+      {
+        "lines": [
+          "نہ آتے، ہمیں اس میں تکرار کیا تھی",
+          "مگر وعدہ کرتے ہوئے عار کیا تھی"
+        ]
+      },
+      {
+        "lines": [
+          "تمھارے پیامی نے سب راز کھولا",
+          "خطا اس میں بندے کی سرکار کیا تھی"
+        ]
+      },
+      {
+        "lines": [
+          "بھری بزم میں اپنے عاشق کو تاڑا",
+          "تری آنکھ مستی میں ہشیار کیا تھی!"
+        ]
+      },
+      {
+        "lines": [
+          "تامّل تو تھا اُن کو آنے میں قاصد",
+          "مگر یہ بتا طرزِ انکار کیا تھی"
+        ]
+      },
+      {
+        "lines": [
+          "کھِنچے خود بخود جانبِ طُور موسیٰؑ",
+          "کشش تیری اے شوقِ دیدار کیا تھی!"
+        ]
+      },
+      {
+        "lines": [
+          "کہیں ذکر رہتا ہے اقبالؔ تیرا",
+          "فسوں تھا کوئی، تیری گُفتار کیا تھی"
+        ]
+      }
+    ],
+    "verification": {
+      "source": "Iqbal Academy Pakistan Unicode HTML",
+      "checkedOn": "2026-12-30",
+      "note": "Promoted from the full-book Academy import for batch generation."
+    }
+  },
+  "annotations": {
+    "verseAnnotations": [
+      {
+        "verseIndex": 0,
+        "explanationUrdu": "شاعر محبوب سے مخاطب ہے کہ اگر تم نہیں آ سکتے تھے تو اس میں کوئی جھگڑے کی بات نہ تھی، لیکن وعدہ کرنے میں تمہیں کیا شرم یا ہچکچاہٹ محسوس ہو رہی تھی۔",
+        "englishTranslation": "If you were not to come, what was there for us to argue about? But what was the shame in making a promise?",
+        "difficultWords": [
+          {
+            "term": "تکرار",
+            "meaningUrdu": "جھگڑا یا بحث"
+          },
+          {
+            "term": "عار",
+            "meaningUrdu": "شرم یا ہچکچاہٹ"
+          }
+        ]
+      },
+      {
+        "verseIndex": 1,
+        "explanationUrdu": "شاعر کہتا ہے کہ تمہارے قاصد نے تمہارے تمام راز ظاہر کر دیے ہیں، اس میں میری یا کسی اور کی کیا غلطی ہو سکتی ہے۔",
+        "englishTranslation": "Your messenger revealed all the secrets; what was the fault of the servant in this, my lord?",
+        "difficultWords": [
+          {
+            "term": "پیامی",
+            "meaningUrdu": "پیغام لانے والا"
+          },
+          {
+            "term": "سرکار",
+            "meaningUrdu": "آقا یا محبوب"
+          }
+        ]
+      },
+      {
+        "verseIndex": 2,
+        "explanationUrdu": "محبوب نے محفل میں اپنے عاشق کو پہچان لیا، شاعر حیران ہے کہ نشے میں ڈوبی ہوئی آنکھیں اتنی ہوشیار کیسے ہو سکتی ہیں۔",
+        "englishTranslation": "In the crowded gathering, you spotted your lover; how were your eyes so alert in their intoxication!",
+        "difficultWords": [
+          {
+            "term": "بزم",
+            "meaningUrdu": "محفل"
+          },
+          {
+            "term": "تاڑا",
+            "meaningUrdu": "پہچان لیا"
+          },
+          {
+            "term": "ہشیار",
+            "meaningUrdu": "خبردار یا بیدار"
+          }
+        ]
+      },
+      {
+        "verseIndex": 3,
+        "explanationUrdu": "شاعر قاصد سے پوچھتا ہے کہ محبوب کو آنے میں تامل تو تھا، لیکن یہ تو بتاؤ کہ ان کے انکار کرنے کا انداز کیسا تھا۔",
+        "englishTranslation": "He did hesitate to come, O messenger, but tell me, what was the style of his refusal?",
+        "difficultWords": [
+          {
+            "term": "تامّل",
+            "meaningUrdu": "ہچکچاہٹ"
+          },
+          {
+            "term": "طرزِ انکار",
+            "meaningUrdu": "انکار کا طریقہ"
+          }
+        ]
+      },
+      {
+        "verseIndex": 4,
+        "explanationUrdu": "حضرت موسیٰؑ کا کوہِ طور کی طرف کھنچے چلے جانا دیدار کے شوق کی کشش کا نتیجہ تھا، شاعر اسی کیفیت کو بیان کر رہا ہے۔",
+        "englishTranslation": "Moses was drawn automatically towards Mount Tur; what was the attraction of your desire for a glimpse!",
+        "difficultWords": [
+          {
+            "term": "جانبِ طُور",
+            "meaningUrdu": "کوہِ طور کی طرف"
+          },
+          {
+            "term": "کشش",
+            "meaningUrdu": "کھنچاؤ"
+          }
+        ]
+      },
+      {
+        "verseIndex": 5,
+        "explanationUrdu": "شاعر خود سے مخاطب ہے کہ ہر جگہ تمہارا ذکر ہوتا ہے، تمہاری گفتگو میں کوئی ایسا جادو ہے جس نے سب کو متاثر کر رکھا ہے۔",
+        "englishTranslation": "Your mention remains everywhere, Iqbal; what was some spell, what was your speech?",
+        "difficultWords": [
+          {
+            "term": "فسوں",
+            "meaningUrdu": "جادو"
+          },
+          {
+            "term": "گُفتار",
+            "meaningUrdu": "گفتگو"
+          }
+        ]
+      }
+    ],
+    "reflectionQuestion": "How does the poet balance the themes of human longing and divine attraction in this ghazal?",
+    "takeaway": "The poem explores the complexities of human relationships and spiritual yearning through the lens of traditional ghazal imagery.",
+    "themes": [
+      "Longing",
+      "Communication",
+      "Spiritual attraction",
+      "The power of speech"
+    ],
+    "historicalContext": {
+      "period": "1905ء تک",
+      "place": "Unknown",
+      "summaryUrdu": "یہ غزل بانگِ درا کے پہلے حصے میں شامل ہے جو ۱۹۰۵ء تک کی شاعری پر مشتمل ہے۔",
+      "summaryEnglish": "This ghazal is included in the first part of Bang-e-Dara, which contains poetry written up to 1905.",
+      "confidence": "likely",
+      "sourceNote": "The collection context is provided by the metadata, but specific poem-level historical data is not available."
+    },
+    "editorialWarnings": [
+      "The interpretation of 'Musa' in verse 4 as a purely spiritual metaphor is a common literary reading but remains an interpretation.",
+      "The identity of the 'messenger' (پیامی) is not explicitly defined in the text and remains ambiguous.",
+      "The tone of the poem shifts between personal address and philosophical reflection, which may lead to varying interpretations of the speaker's intent."
+    ]
+  }
+}

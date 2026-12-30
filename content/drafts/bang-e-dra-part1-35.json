@@ -1,0 +1,448 @@
+{
+  "schemaVersion": 1,
+  "id": "bang-e-dra-part1-35",
+  "status": "draft",
+  "generatedAt": "2026-12-30T05:03:44.020Z",
+  "generator": {
+    "provider": "google-gemini-ai-studio",
+    "model": "gemini-3.1-flash-lite"
+  },
+  "usage": {
+    "source": "generateContent.usageMetadata",
+    "inputTokens": 1261,
+    "cachedInputTokens": 0,
+    "outputTokens": 2941,
+    "thinkingTokens": 0,
+    "totalTokens": 4202
+  },
+  "cost": {
+    "currency": "USD",
+    "tier": "paid-standard",
+    "inputUsd": 0.00031525,
+    "uncachedInputUsd": 0.00031525,
+    "cachedInputUsd": 0,
+    "outputUsd": 0.0044115000000000005,
+    "totalUsd": 0.00472675,
+    "rates": {
+      "inputPerMillionTokens": 0.25,
+      "cachedInputPerMillionTokens": 0.025,
+      "outputPerMillionTokens": 1.5,
+      "outputIncludesThinking": true
+    },
+    "pricingCheckedOn": "2026-06-25",
+    "pricingSourceUrl": "https://ai.google.dev/gemini-api/docs/pricing"
+  },
+  "source": {
+    "id": "bang-e-dra-part1-35",
+    "title": "نالۂ فراق",
+    "subtitle": "آرنلڈ کی یاد میں",
+    "sourceUrl": "https://www.allamaiqbal.com/poetry.php?bookbup=22&conType=ur&lang=4&lang_code=ur&orderno=35",
+    "legacySourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bang/text/part01/35.htm",
+    "sequence": 35,
+    "section": {
+      "key": "part1",
+      "kind": "poem",
+      "collection": "بانگِ درا · حصہ اول (۱۹۰۵ء تک)"
+    },
+    "collection": "بانگِ درا · حصہ اول (۱۹۰۵ء تک)",
+    "sourceChecked": true,
+    "importStatus": "reviewed_against_iqbal_academy_html",
+    "reviewNotes": [
+      "Promoted from full-book Academy import for batch generation.",
+      "Generated explanation, translation, context, and word meanings still require editorial review before public use."
+    ],
+    "lineCount": 30,
+    "comparedLineCount": 30,
+    "verses": [
+      {
+        "lines": [
+          "جا بسا مغرب میں آخر اے مکاں تیرا مکیں",
+          "آہ! مشرق کی پسند آئی نہ اس کو سر زمیں"
+        ],
+        "stanza": 1
+      },
+      {
+        "lines": [
+          "آگیا آج اس صداقت کا مرے دل کو یقیں",
+          "ظُلمتِ شب سے ضیائے روزِ فرقت کم نہیں"
+        ],
+        "stanza": 1
+      },
+      {
+        "lines": [
+          "“تا ز آغوشِ وداعش داغِ حیرت چیدہ است",
+          "ہمچو شمعِ کُشتہ در چشمم نگہ خوابیدہ است”"
+        ],
+        "stanza": 1
+      },
+      {
+        "lines": [
+          "کُشتۂ عُزلت ہوں، آبادی میں گھبراتا ہوں میں",
+          "شہر سے سودا کی شدّت میں نکل جاتا ہوں میں"
+        ],
+        "stanza": 2
+      },
+      {
+        "lines": [
+          "یادِ ایّامِ سلَف سے دل کو تڑپاتا ہوں میں",
+          "بہرِ تسکیں تیری جانب دوڑتا آتا ہوں میں"
+        ],
+        "stanza": 2
+      },
+      {
+        "lines": [
+          "آنکھ گو مانوس ہے تیرے در و دیوار سے",
+          "اجنبیّت ہے مگر پیدا مری رفتار سے"
+        ],
+        "stanza": 2
+      },
+      {
+        "lines": [
+          "ذرّہ میرے دل کا خورشید آشنا ہونے کو تھا",
+          "آئنہ ٹُوٹا ہُوا عالم نما ہونے کو تھا"
+        ],
+        "stanza": 3
+      },
+      {
+        "lines": [
+          "نخل میری آرزوؤں کا ہرا ہونے کو تھا",
+          "آہ! کیا جانے کوئی میں کیا سے کیا ہونے کو تھا"
+        ],
+        "stanza": 3
+      },
+      {
+        "lines": [
+          "ابرِ رحمت دامن از گُلزارِ من برچید و رفت",
+          "اندکے بر غنچہ ہائے آرزُو بارید و رفت"
+        ],
+        "stanza": 3
+      },
+      {
+        "lines": [
+          "تُو کہاں ہے اے کلیمِ ذروۂ سینائے علم",
+          "تھی تری موجِ نفَس بادِ نشاط افزائے علم"
+        ],
+        "stanza": 4
+      },
+      {
+        "lines": [
+          "اب کہاں وہ شوقِ رہ پیمائیِ صحرائے علم",
+          "تیرے دم سے تھا ہمارے سر میں بھی سودائے علم"
+        ],
+        "stanza": 4
+      },
+      {
+        "lines": [
+          "“شورِ لیلیٰ کو کہ باز آرایشِ سودا کند",
+          "خاکِ مجنوں را غبارِ خاطرِ صحرا کند”"
+        ],
+        "stanza": 4
+      },
+      {
+        "lines": [
+          "کھول دے گا دشتِ وحشت عقدۂ تقدیر کو",
+          "توڑ کر پہنچوں گا مَیں پنجاب کی زنجیر کو"
+        ],
+        "stanza": 5
+      },
+      {
+        "lines": [
+          "دیکھتا ہے دیدۂ حیراں تری تصویر کو",
+          "کیا تسلّی ہو مگر گرویدۂ تقریر کو"
+        ],
+        "stanza": 5
+      },
+      {
+        "lines": [
+          "“تابِ گویائی نہیں رکھتا دہَن تصویر کا",
+          "خامشی کہتے ہیں جس کو، ہے سخن تصویر کا”"
+        ],
+        "stanza": 5
+      }
+    ],
+    "verification": {
+      "source": "Iqbal Academy Pakistan Unicode HTML",
+      "checkedOn": "2026-12-30",
+      "note": "Promoted from the full-book Academy import for batch generation."
+    }
+  },
+  "annotations": {
+    "verseAnnotations": [
+      {
+        "verseIndex": 0,
+        "explanationUrdu": "شاعر اپنے استاد آرنلڈ کے مغرب منتقل ہونے پر افسوس کا اظہار کر رہے ہیں۔ اس شعر میں مشرق اور مغرب کے موازنے کے ساتھ استاد کی دوری کا دکھ نمایاں ہے۔",
+        "englishTranslation": "At last, the dweller of your abode has settled in the West; alas! The land of the East did not please him.",
+        "difficultWords": [
+          {
+            "term": "مکیں",
+            "meaningUrdu": "رہنے والا"
+          },
+          {
+            "term": "سر زمیں",
+            "meaningUrdu": "زمین کا ٹکڑا"
+          }
+        ]
+      },
+      {
+        "verseIndex": 1,
+        "explanationUrdu": "شاعر کہتے ہیں کہ اب مجھے یقین ہو گیا ہے کہ جدائی کا دن رات کے اندھیرے سے کم تکلیف دہ نہیں ہوتا۔",
+        "englishTranslation": "Today my heart has become convinced of this truth; the light of the day of separation is no less than the darkness of the night.",
+        "difficultWords": [
+          {
+            "term": "صداقت",
+            "meaningUrdu": "سچائی"
+          },
+          {
+            "term": "ظُلمتِ شب",
+            "meaningUrdu": "رات کا اندھیرا"
+          },
+          {
+            "term": "ضیائے روزِ فرقت",
+            "meaningUrdu": "جدائی کے دن کی روشنی"
+          }
+        ]
+      },
+      {
+        "verseIndex": 2,
+        "explanationUrdu": "یہ فارسی اشعار استاد کی یاد میں شاعر کی حیرت اور بجھی ہوئی شمع کی کیفیت کو بیان کرتے ہیں۔",
+        "englishTranslation": "From the embrace of his farewell, a scar of astonishment has been gathered; like an extinguished candle, the gaze lies dormant in my eyes.",
+        "difficultWords": [
+          {
+            "term": "آغوشِ وداعش",
+            "meaningUrdu": "اس کی رخصتی کی گود"
+          },
+          {
+            "term": "داغِ حیرت",
+            "meaningUrdu": "حیرانی کا نشان"
+          },
+          {
+            "term": "شمعِ کُشتہ",
+            "meaningUrdu": "بجھی ہوئی شمع"
+          }
+        ]
+      },
+      {
+        "verseIndex": 3,
+        "explanationUrdu": "شاعر تنہائی پسند ہیں اور شہر کے ہجوم سے گھبرا کر نکل جاتے ہیں۔",
+        "englishTranslation": "I am a victim of seclusion, I feel uneasy in the populated area; I leave the city in the intensity of my madness.",
+        "difficultWords": [
+          {
+            "term": "کُشتۂ عُزلت",
+            "meaningUrdu": "تنہائی کا مارا ہوا"
+          },
+          {
+            "term": "سودا",
+            "meaningUrdu": "دیوانگی"
+          }
+        ]
+      },
+      {
+        "verseIndex": 4,
+        "explanationUrdu": "پرانے وقتوں کی یاد شاعر کو بے چین کرتی ہے اور وہ سکون کے لیے استاد کی طرف متوجہ ہوتے ہیں۔",
+        "englishTranslation": "I torment my heart with the memory of past days; for solace, I come running towards you.",
+        "difficultWords": [
+          {
+            "term": "ایّامِ سلَف",
+            "meaningUrdu": "گزرے ہوئے دن"
+          },
+          {
+            "term": "تسکیں",
+            "meaningUrdu": "اطمینان"
+          }
+        ]
+      },
+      {
+        "verseIndex": 5,
+        "explanationUrdu": "اگرچہ آنکھیں ان مقامات سے واقف ہیں، لیکن استاد کی موجودگی نہ ہونے سے ایک اجنبیت کا احساس ہوتا ہے۔",
+        "englishTranslation": "Although the eye is familiar with your doors and walls; yet a sense of strangeness is born from my gait.",
+        "difficultWords": [
+          {
+            "term": "مانوس",
+            "meaningUrdu": "شناسا"
+          },
+          {
+            "term": "اجنبیّت",
+            "meaningUrdu": "بیگانگی"
+          }
+        ]
+      },
+      {
+        "verseIndex": 6,
+        "explanationUrdu": "شاعر اپنی امیدوں اور صلاحیتوں کے نکھرنے کا ذکر کر رہے ہیں جو استاد کے بغیر ادھوری رہ گئیں۔",
+        "englishTranslation": "The particle of my heart was about to become acquainted with the sun; the mirror was about to become a world-reflecting one.",
+        "difficultWords": [
+          {
+            "term": "ذرّہ",
+            "meaningUrdu": "چھوٹا سا ٹکڑا"
+          },
+          {
+            "term": "خورشید آشنا",
+            "meaningUrdu": "سورج سے واقف"
+          },
+          {
+            "term": "عالم نما",
+            "meaningUrdu": "دنیا دکھانے والا"
+          }
+        ]
+      },
+      {
+        "verseIndex": 7,
+        "explanationUrdu": "شاعر اپنی آرزوؤں کے پھلنے پھولنے کی امید رکھتے تھے مگر حالات بدل گئے۔",
+        "englishTranslation": "The palm tree of my desires was about to become green; alas! Who knows what I was about to become.",
+        "difficultWords": [
+          {
+            "term": "نخل",
+            "meaningUrdu": "درخت"
+          },
+          {
+            "term": "آرزوؤں",
+            "meaningUrdu": "خواہشات"
+          }
+        ]
+      },
+      {
+        "verseIndex": 8,
+        "explanationUrdu": "یہ فارسی اشعار رحمت کے بادل کے گزر جانے اور آرزوؤں کے غنچوں پر تھوڑی دیر برسنے کی کیفیت بیان کرتے ہیں۔",
+        "englishTranslation": "The cloud of mercy gathered its skirt from my garden and left; it rained a little on the buds of desire and left.",
+        "difficultWords": [
+          {
+            "term": "ابرِ رحمت",
+            "meaningUrdu": "رحمت کا بادل"
+          },
+          {
+            "term": "گُلزارِ من",
+            "meaningUrdu": "میرا باغ"
+          },
+          {
+            "term": "غنچہ ہائے آرزُو",
+            "meaningUrdu": "خواہشات کی کلیاں"
+          }
+        ]
+      },
+      {
+        "verseIndex": 9,
+        "explanationUrdu": "شاعر اپنے استاد کو علم کے کوہِ سینا کا موسیٰ قرار دیتے ہیں جن کی سانسیں علم کی خوشی بڑھاتی تھیں۔",
+        "englishTranslation": "Where are you, O Moses of the Mount Sinai of knowledge; your breath was the wind that increased the joy of knowledge.",
+        "difficultWords": [
+          {
+            "term": "کلیم",
+            "meaningUrdu": "موسیٰ کا لقب"
+          },
+          {
+            "term": "ذروۂ سینائے علم",
+            "meaningUrdu": "علم کے کوہِ سینا کی چوٹی"
+          },
+          {
+            "term": "بادِ نشاط افزائے علم",
+            "meaningUrdu": "علم کی خوشی بڑھانے والی ہوا"
+          }
+        ]
+      },
+      {
+        "verseIndex": 10,
+        "explanationUrdu": "استاد کی موجودگی میں علم کی جستجو کا جو شوق تھا، اب اس کی کمی محسوس ہو رہی ہے۔",
+        "englishTranslation": "Now where is that passion for traveling the desert of knowledge; it was because of you that there was a madness for knowledge in our heads too.",
+        "difficultWords": [
+          {
+            "term": "رہ پیمائیِ",
+            "meaningUrdu": "سفر کرنا"
+          },
+          {
+            "term": "سودائے علم",
+            "meaningUrdu": "علم کا جنون"
+          }
+        ]
+      },
+      {
+        "verseIndex": 11,
+        "explanationUrdu": "یہ فارسی اشعار لیلیٰ کے شور اور مجنوں کی خاک کے صحرا میں غبار بن جانے کی کیفیت بیان کرتے ہیں۔",
+        "englishTranslation": "The noise of Laila is such that it again creates the decoration of madness; it turns the dust of Majnun into the dust of the desert's concern.",
+        "difficultWords": [
+          {
+            "term": "شورِ لیلیٰ",
+            "meaningUrdu": "لیلیٰ کا غلغلہ"
+          },
+          {
+            "term": "آرایشِ سودا",
+            "meaningUrdu": "دیوانگی کی سجاوٹ"
+          },
+          {
+            "term": "غبارِ خاطرِ صحرا",
+            "meaningUrdu": "صحرا کے دل کا غبار"
+          }
+        ]
+      },
+      {
+        "verseIndex": 12,
+        "explanationUrdu": "شاعر اپنی تقدیر کے بندھنوں کو توڑ کر پنجاب سے نکلنے کی بات کر رہے ہیں۔",
+        "englishTranslation": "The desert of madness will open the knot of destiny; I will break and reach beyond the chain of Punjab.",
+        "difficultWords": [
+          {
+            "term": "دشتِ وحشت",
+            "meaningUrdu": "دیوانگی کا صحرا"
+          },
+          {
+            "term": "عقدۂ تقدیر",
+            "meaningUrdu": "تقدیر کی گرہ"
+          }
+        ]
+      },
+      {
+        "verseIndex": 13,
+        "explanationUrdu": "استاد کی تصویر دیکھ کر حیران آنکھیں تسلی ڈھونڈتی ہیں مگر تصویر بول نہیں سکتی۔",
+        "englishTranslation": "The astonished eye looks at your picture; but what solace can it find, being a lover of speech.",
+        "difficultWords": [
+          {
+            "term": "دیدۂ حیراں",
+            "meaningUrdu": "حیران آنکھ"
+          },
+          {
+            "term": "گرویدۂ تقریر",
+            "meaningUrdu": "گفتگو کا شیدائی"
+          }
+        ]
+      },
+      {
+        "verseIndex": 14,
+        "explanationUrdu": "یہ فارسی اشعار تصویر کی خاموشی اور اس کے اندر چھپے ہوئے سخن کی طرف اشارہ کرتے ہیں۔",
+        "englishTranslation": "The mouth of the picture does not possess the power of speech; what they call silence is the speech of the picture.",
+        "difficultWords": [
+          {
+            "term": "تابِ گویائی",
+            "meaningUrdu": "بولنے کی طاقت"
+          },
+          {
+            "term": "خامشی",
+            "meaningUrdu": "خاموشی"
+          },
+          {
+            "term": "سخن",
+            "meaningUrdu": "بات"
+          }
+        ]
+      }
+    ],
+    "reflectionQuestion": "How does the poet use the physical absence of his mentor to explore the internal state of his own intellectual and emotional growth?",
+    "takeaway": "The poem illustrates the profound impact of a mentor on a student's intellectual journey, showing how separation can lead to both personal reflection and a sense of existential loss.",
+    "themes": [
+      "Separation",
+      "Mentorship",
+      "Intellectual longing",
+      "Melancholy",
+      "Nature of art and memory"
+    ],
+    "historicalContext": {
+      "period": "1905ء تک",
+      "place": "Unknown",
+      "summaryUrdu": "یہ نظم بانگِ درا کے پہلے حصے میں شامل ہے جو ۱۹۰۵ء تک کی شاعری پر مشتمل ہے۔ یہ آرنلڈ کی یاد میں لکھی گئی ہے۔",
+      "summaryEnglish": "This poem is included in the first part of Bang-e-Dara, which covers poetry up to 1905. It is written in memory of Arnold.",
+      "confidence": "likely",
+      "sourceNote": "Context derived from the collection title and subtitle provided in the source metadata."
+    },
+    "editorialWarnings": [
+      "The interpretation of 'Arnold' as the specific mentor is based on the subtitle 'آرنلڈ کی یاد میں' provided in the source metadata.",
+      "The distinction between Urdu and Persian verses is maintained as per the source text, but the translation of Persian verses is a literal rendering for educational purposes and may not capture the full depth of the original Persian literary tradition.",
+      "The poem-specific location is not explicitly stated in the metadata; therefore, the place is marked as 'Unknown'."
+    ]
+  }
+}

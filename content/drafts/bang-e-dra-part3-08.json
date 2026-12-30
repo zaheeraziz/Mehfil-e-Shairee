@@ -1,0 +1,242 @@
+{
+  "schemaVersion": 1,
+  "id": "bang-e-dra-part3-08",
+  "status": "draft",
+  "generatedAt": "2026-12-30T05:30:02.523Z",
+  "generator": {
+    "provider": "google-gemini-ai-studio",
+    "model": "gemini-3.1-flash-lite"
+  },
+  "usage": {
+    "source": "generateContent.usageMetadata",
+    "inputTokens": 954,
+    "cachedInputTokens": 0,
+    "outputTokens": 1453,
+    "thinkingTokens": 0,
+    "totalTokens": 2407
+  },
+  "cost": {
+    "currency": "USD",
+    "tier": "paid-standard",
+    "inputUsd": 0.0002385,
+    "uncachedInputUsd": 0.0002385,
+    "cachedInputUsd": 0,
+    "outputUsd": 0.0021795,
+    "totalUsd": 0.002418,
+    "rates": {
+      "inputPerMillionTokens": 0.25,
+      "cachedInputPerMillionTokens": 0.025,
+      "outputPerMillionTokens": 1.5,
+      "outputIncludesThinking": true
+    },
+    "pricingCheckedOn": "2026-06-25",
+    "pricingSourceUrl": "https://ai.google.dev/gemini-api/docs/pricing"
+  },
+  "source": {
+    "id": "bang-e-dra-part3-08",
+    "title": "پھُول کا تحفہ عطا ہونے پر",
+    "sourceUrl": "https://www.allamaiqbal.com/poetry.php?bookbup=22&conType=ur&lang=4&lang_code=ur&orderno=101",
+    "legacySourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bang/text/part03/08.htm",
+    "sequence": 101,
+    "section": {
+      "key": "part3",
+      "kind": "poem",
+      "collection": "بانگِ درا · حصہ سوم (۱۹۰۸ء سے)"
+    },
+    "collection": "بانگِ درا · حصہ سوم (۱۹۰۸ء سے)",
+    "sourceChecked": true,
+    "importStatus": "reviewed_against_iqbal_academy_html",
+    "reviewNotes": [
+      "Promoted from full-book Academy import for batch generation.",
+      "Generated explanation, translation, context, and word meanings still require editorial review before public use."
+    ],
+    "lineCount": 14,
+    "comparedLineCount": 14,
+    "verses": [
+      {
+        "lines": [
+          "وہ مستِ ناز جو گُلشن میں جا نکلتی ہے",
+          "کلی کلی کی زباں سے دُعا نکلتی ہے"
+        ],
+        "stanza": 1
+      },
+      {
+        "lines": [
+          "“الٰہی! پھُولوں میں وہ انتخاب مجھ کو کرے",
+          "کلی سے رشکِ گُلِ آفتاب مجھ کو کرے”"
+        ],
+        "stanza": 1
+      },
+      {
+        "lines": [
+          "تجھے وہ شاخ سے توڑیں! زہے نصیب ترے",
+          "تڑپتے رہ گئے گُلزار میں رقیب ترے"
+        ],
+        "stanza": 2
+      },
+      {
+        "lines": [
+          "اُٹھا کے صدمۂ فُرقت وصال تک پہنچا",
+          "تری حیات کا جوہر کمال تک پہنچا"
+        ],
+        "stanza": 2
+      },
+      {
+        "lines": [
+          "مرا کنول کہ تصدّق ہیں جس پہ اہلِ نظر",
+          "مرے شباب کے گُلشن کو ناز ہے جس پر"
+        ],
+        "stanza": 2
+      },
+      {
+        "lines": [
+          "کبھی یہ پھُول ہم آغوشِ مدّعا نہ ہوا",
+          "کسی کے دامنِ رنگیں سے آشنا نہ ہوا"
+        ],
+        "stanza": 2
+      },
+      {
+        "lines": [
+          "شگفتہ کر نہ سکے گی کبھی بہار اسے",
+          "فسُردہ رکھتا ہے گُلچیں کا انتظار اسے"
+        ],
+        "stanza": 2
+      }
+    ],
+    "verification": {
+      "source": "Iqbal Academy Pakistan Unicode HTML",
+      "checkedOn": "2026-12-30",
+      "note": "Promoted from the full-book Academy import for batch generation."
+    }
+  },
+  "annotations": {
+    "verseAnnotations": [
+      {
+        "verseIndex": 0,
+        "explanationUrdu": "اس شعر میں شاعر ایک نازک اور خوبصورت ہستی کا ذکر کر رہا ہے جس کے باغ میں جانے سے ہر کلی گویا دعا مانگنے لگتی ہے۔ یہ ایک استعارہ ہو سکتا ہے کہ حسن و جمال کی موجودگی فطرت کو بھی متاثر کرتی ہے۔",
+        "englishTranslation": "That intoxicated one of pride who goes out into the garden, from the tongue of every bud, a prayer emerges.",
+        "difficultWords": [
+          {
+            "term": "مستِ ناز",
+            "meaningUrdu": "ناز و ادا میں ڈوبا ہوا"
+          },
+          {
+            "term": "گُلشن",
+            "meaningUrdu": "باغ"
+          }
+        ]
+      },
+      {
+        "verseIndex": 1,
+        "explanationUrdu": "یہاں کلی کی خواہش بیان کی گئی ہے کہ وہ اس ہستی کے ہاتھوں چنی جائے اور سورج کے پھول سے بھی زیادہ تابناک بن جائے۔ یہ خوبصورتی اور انتخاب کی خواہش کا اظہار ہے۔",
+        "englishTranslation": "“O God! May He choose me among the flowers, may He make me the envy of the sun-flower from a bud.”",
+        "difficultWords": [
+          {
+            "term": "انتخاب",
+            "meaningUrdu": "چناؤ"
+          },
+          {
+            "term": "رشکِ گُلِ آفتاب",
+            "meaningUrdu": "سورج مکھی کے پھول سے زیادہ خوبصورت"
+          }
+        ]
+      },
+      {
+        "verseIndex": 2,
+        "explanationUrdu": "شاعر پھول کو مخاطب کر کے کہتا ہے کہ اس کا شاخ سے ٹوٹنا دراصل اس کی خوش قسمتی ہے، کیونکہ باقی پھول باغ میں ہی رہ گئے اور حسد کرتے رہ گئے۔",
+        "englishTranslation": "May He pluck you from the branch! How fortunate you are, your rivals remained yearning in the garden.",
+        "difficultWords": [
+          {
+            "term": "زہے نصیب",
+            "meaningUrdu": "خوش قسمتی"
+          },
+          {
+            "term": "رقیب",
+            "meaningUrdu": "حریف"
+          }
+        ]
+      },
+      {
+        "verseIndex": 3,
+        "explanationUrdu": "یہاں جدائی کے دکھ کو برداشت کرنے اور پھر وصال تک پہنچنے کی بات کی گئی ہے۔ یہ زندگی کے کمال اور مقصد کے حصول کی طرف اشارہ ہے۔",
+        "englishTranslation": "Having endured the shock of separation, you reached union; the essence of your life reached perfection.",
+        "difficultWords": [
+          {
+            "term": "صدمۂ فُرقت",
+            "meaningUrdu": "جدائی کا دکھ"
+          },
+          {
+            "term": "جوہر",
+            "meaningUrdu": "ذاتی خوبی"
+          }
+        ]
+      },
+      {
+        "verseIndex": 4,
+        "explanationUrdu": "شاعر اپنے محبوب پھول کی تعریف کر رہا ہے کہ دیکھنے والے اس پر قربان ہوتے ہیں اور یہ اس کی جوانی کے باغ کا فخر ہے۔",
+        "englishTranslation": "My lotus, upon which the observers are devoted, upon which the garden of my youth takes pride.",
+        "difficultWords": [
+          {
+            "term": "کنول",
+            "meaningUrdu": "ایک قسم کا پھول"
+          },
+          {
+            "term": "تصدّق",
+            "meaningUrdu": "قربان"
+          }
+        ]
+      },
+      {
+        "verseIndex": 5,
+        "explanationUrdu": "اس شعر میں ایک اداسی کا پہلو ہے کہ یہ پھول کبھی اپنی اصل مراد کو نہ پا سکا اور نہ ہی کسی کے دامن تک پہنچ سکا۔",
+        "englishTranslation": "This flower never became the embrace of desire, it never became acquainted with anyone's colorful hem.",
+        "difficultWords": [
+          {
+            "term": "ہم آغوشِ مدّعا",
+            "meaningUrdu": "مقصد کا حصول"
+          },
+          {
+            "term": "دامنِ رنگیں",
+            "meaningUrdu": "رنگین دامن"
+          }
+        ]
+      },
+      {
+        "verseIndex": 6,
+        "explanationUrdu": "یہاں پھول کے مرجھانے کا ذکر ہے کہ اسے بہار بھی نہیں کھلا سکے گی کیونکہ اسے توڑنے والے کا انتظار اسے پہلے ہی افسردہ کر چکا ہے۔",
+        "englishTranslation": "Spring will never be able to make it bloom, the wait for the flower-picker keeps it withered.",
+        "difficultWords": [
+          {
+            "term": "شگفتہ",
+            "meaningUrdu": "کھلا ہوا"
+          },
+          {
+            "term": "فسُردہ",
+            "meaningUrdu": "مرجھایا ہوا"
+          }
+        ]
+      }
+    ],
+    "reflectionQuestion": "How does the poet use the metaphor of a flower to explore themes of longing, selection, and the pain of separation?",
+    "takeaway": "The poem illustrates the paradox of beauty where the act of being chosen or plucked is both a privilege and a source of suffering, reflecting broader human experiences of desire and destiny.",
+    "themes": [
+      "Beauty",
+      "Longing",
+      "Separation",
+      "Destiny",
+      "Nature"
+    ],
+    "historicalContext": {
+      "period": "1908 onwards",
+      "place": "Unknown",
+      "summaryUrdu": "یہ نظم بانگِ درا کے تیسرے حصے میں شامل ہے جو ۱۹۰۸ء کے بعد کی تخلیقات پر مشتمل ہے۔",
+      "summaryEnglish": "This poem is included in the third part of Bang-e-Dara, which contains works written from 1908 onwards.",
+      "confidence": "likely",
+      "sourceNote": "Context derived from the collection title provided in the metadata."
+    },
+    "editorialWarnings": [
+      "The interpretation of the flower as a symbol for a specific person or spiritual state is speculative.",
+      "The poem's exact date of composition within the 1908-onwards period is not specified in the metadata."
+    ]
+  }
+}

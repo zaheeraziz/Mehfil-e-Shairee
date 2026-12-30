@@ -1,0 +1,189 @@
+{
+  "schemaVersion": 1,
+  "id": "bang-e-dra-part2-07",
+  "status": "draft",
+  "generatedAt": "2026-12-30T05:16:11.661Z",
+  "generator": {
+    "provider": "google-gemini-ai-studio",
+    "model": "gemini-3.1-flash-lite"
+  },
+  "usage": {
+    "source": "generateContent.usageMetadata",
+    "inputTokens": 1022,
+    "cachedInputTokens": 0,
+    "outputTokens": 1265,
+    "thinkingTokens": 0,
+    "totalTokens": 2287
+  },
+  "cost": {
+    "currency": "USD",
+    "tier": "paid-standard",
+    "inputUsd": 0.0002555,
+    "uncachedInputUsd": 0.0002555,
+    "cachedInputUsd": 0,
+    "outputUsd": 0.0018975,
+    "totalUsd": 0.002153,
+    "rates": {
+      "inputPerMillionTokens": 0.25,
+      "cachedInputPerMillionTokens": 0.025,
+      "outputPerMillionTokens": 1.5,
+      "outputIncludesThinking": true
+    },
+    "pricingCheckedOn": "2026-06-25",
+    "pricingSourceUrl": "https://ai.google.dev/gemini-api/docs/pricing"
+  },
+  "source": {
+    "id": "bang-e-dra-part2-07",
+    "title": "حُسن و عشق",
+    "sourceUrl": "https://www.allamaiqbal.com/poetry.php?bookbup=22&conType=ur&lang=4&lang_code=ur&orderno=69",
+    "legacySourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bang/text/part02/07.htm",
+    "sequence": 69,
+    "section": {
+      "key": "part2",
+      "kind": "poem",
+      "collection": "بانگِ درا · حصہ دوم (۱۹۰۵ء سے ۱۹۰۸ء تک)"
+    },
+    "collection": "بانگِ درا · حصہ دوم (۱۹۰۵ء سے ۱۹۰۸ء تک)",
+    "sourceChecked": true,
+    "importStatus": "reviewed_against_iqbal_academy_html",
+    "reviewNotes": [
+      "Promoted from full-book Academy import for batch generation.",
+      "Generated explanation, translation, context, and word meanings still require editorial review before public use."
+    ],
+    "lineCount": 21,
+    "comparedLineCount": 21,
+    "verses": [
+      {
+        "lines": [
+          "جس طرح ڈُوبتی ہے کشتیِ سیمینِ قمر",
+          "نورِ خورشید کے طوفان میں ہنگامِ سحَر",
+          "جیسے ہو جاتا ہے گُم نور کا لے کر آنچل",
+          "چاندنی رات میں مہتاب کا ہم رنگ کنول",
+          "جلوۂ طُور میں جیسے یدِ بیضائے کلیم",
+          "موجۂ نکہتِ گُلزار میں غنچے کی شمیم",
+          "ہے ترے سیلِ محبّت میں یونہی دل میرا"
+        ]
+      },
+      {
+        "lines": [
+          "تُو جو محفل ہے تو ہنگامۂ محفل ہوں میں",
+          "حُسن کی برق ہے تُو، عشق کا حاصل ہوں میں",
+          "تُو سحَر ہے تو مرے اشک ہیں شبنم تیری",
+          "شامِ غربت ہوں اگر مَیں تو شفَق تُو میری",
+          "مرے دل میں تری زُلفوں کی پریشانی ہے",
+          "تری تصویر سے پیدا مری حیرانی ہے",
+          "حُسن کامل ہے ترا، عشق ہے کامل میرا"
+        ]
+      },
+      {
+        "lines": [
+          "ہے مرے باغِ سخن کے لیے تُو بادِ بہار",
+          "میرے بیتاب تخیّل کو دیا تُو نے قرار",
+          "جب سے آباد ترا عشق ہوا سینے میں",
+          "نئے جوہر ہوئے پیدا مرے آئینے میں",
+          "حُسن سے عشق کی فطرت کو ہے تحریکِ کمال",
+          "تجھ سے سر سبز ہوئے میری اُمیدوں کے نہال",
+          "قافلہ ہو گیا آسُودۂ منزل میرا"
+        ]
+      }
+    ],
+    "verification": {
+      "source": "Iqbal Academy Pakistan Unicode HTML",
+      "checkedOn": "2026-12-30",
+      "note": "Promoted from the full-book Academy import for batch generation."
+    }
+  },
+  "annotations": {
+    "verseAnnotations": [
+      {
+        "verseIndex": 0,
+        "explanationUrdu": "اس بند میں شاعر نے اپنے دل کی کیفیت کو مختلف قدرتی مناظر سے تشبیہ دی ہے۔ جس طرح صبح کے وقت سورج کی روشنی میں چاند کی چمک ماند پڑ جاتی ہے یا پھول کی خوشبو میں کلی کی مہک مل جاتی ہے، اسی طرح محبوب کی محبت میں شاعر کا دل اپنی الگ شناخت کھو کر اسی میں ضم ہو جاتا ہے۔",
+        "englishTranslation": "Just as the silvery boat of the moon sinks in the storm of sunlight at dawn, just as the lotus, the color of the moon, disappears in the moonlight while wearing the veil of light, just as the white hand of Moses is in the radiance of Mount Sinai, or the scent of a bud is in the wave of the garden's fragrance, so is my heart in the flood of your love.",
+        "difficultWords": [
+          {
+            "term": "کشتیِ سیمینِ قمر",
+            "meaningUrdu": "چاند کی چاندی جیسی کشتی"
+          },
+          {
+            "term": "ہنگامِ سحَر",
+            "meaningUrdu": "صبح کا وقت"
+          },
+          {
+            "term": "یدِ بیضائے کلیم",
+            "meaningUrdu": "حضرت موسیٰ علیہ السلام کا چمکتا ہوا ہاتھ"
+          },
+          {
+            "term": "موجۂ نکہتِ گُلزار",
+            "meaningUrdu": "باغ کی خوشبو کی لہر"
+          }
+        ]
+      },
+      {
+        "verseIndex": 1,
+        "explanationUrdu": "یہاں شاعر حسن اور عشق کے باہمی تعلق کو بیان کر رہا ہے۔ محبوب کو محفل اور حسن کی بجلی قرار دیا گیا ہے، جبکہ خود کو اس محفل کا ہنگامہ اور عشق کا حاصل بتایا گیا ہے۔ یہ بند دونوں کے درمیان گہرے جذباتی اور وجودی ربط کو ظاہر کرتا ہے۔",
+        "englishTranslation": "If you are the gathering, then I am the clamor of the gathering; you are the lightning of beauty, and I am the attainment of love. If you are the dawn, then my tears are your dew; if I am the evening of exile, then you are my twilight. My heart holds the restlessness of your tresses, and your image creates my bewilderment; your beauty is perfect, and my love is perfect.",
+        "difficultWords": [
+          {
+            "term": "برق",
+            "meaningUrdu": "بجلی"
+          },
+          {
+            "term": "اشک",
+            "meaningUrdu": "آنسو"
+          },
+          {
+            "term": "شامِ غربت",
+            "meaningUrdu": "دیس نکالا یا پردیس کی شام"
+          },
+          {
+            "term": "شفَق",
+            "meaningUrdu": "سورج ڈوبنے کے بعد کی سرخی"
+          }
+        ]
+      },
+      {
+        "verseIndex": 2,
+        "explanationUrdu": "شاعر محبوب کو اپنے تخیل کے لیے بہار کی ہوا قرار دیتا ہے جس نے اسے سکون بخشا ہے۔ محبوب کی محبت سے شاعر کی تخلیقی صلاحیتوں میں نکھار آیا ہے اور اس کی امیدیں پھل پھول رہی ہیں۔ یہ بند عشق کو کمال تک پہنچانے کا ذریعہ بتاتا ہے۔",
+        "englishTranslation": "You are the spring breeze for my garden of speech; you have given peace to my restless imagination. Ever since your love has inhabited my heart, new qualities have emerged in my mirror. From beauty, the nature of love receives the impetus for perfection; because of you, the saplings of my hopes have become green, and my caravan has reached its destination.",
+        "difficultWords": [
+          {
+            "term": "باغِ سخن",
+            "meaningUrdu": "شاعری کا باغ"
+          },
+          {
+            "term": "بادِ بہار",
+            "meaningUrdu": "بہار کی ہوا"
+          },
+          {
+            "term": "جوہر",
+            "meaningUrdu": "صلاحیتیں یا خوبیاں"
+          },
+          {
+            "term": "نہال",
+            "meaningUrdu": "پودے"
+          }
+        ]
+      }
+    ],
+    "reflectionQuestion": "How does the poet use natural imagery to describe the internal state of a lover?",
+    "takeaway": "The poem illustrates the transformative power of love, where the lover finds perfection and creative inspiration through the influence of the beloved.",
+    "themes": [
+      "Love and Beauty",
+      "Nature",
+      "Spiritual Transformation",
+      "Creative Inspiration"
+    ],
+    "historicalContext": {
+      "period": "1905-1908",
+      "place": "Unknown",
+      "summaryUrdu": "یہ نظم بانگِ درا کے دوسرے حصے میں شامل ہے جو ۱۹۰۵ء سے ۱۹۰۸ء کے دوران لکھی گئی تھی۔",
+      "summaryEnglish": "This poem is part of the second section of Bang-e-Dara, which covers the period from 1905 to 1908.",
+      "confidence": "likely",
+      "sourceNote": "The period is derived from the collection-level metadata provided in the source."
+    },
+    "editorialWarnings": [
+      "The interpretation of 'Husn' and 'Ishq' as purely divine or human remains subjective and is not explicitly defined in the text.",
+      "The specific biographical inspiration for this poem is not provided in the source metadata."
+    ]
+  }
+}

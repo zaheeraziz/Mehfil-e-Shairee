@@ -1,0 +1,298 @@
+{
+  "schemaVersion": 1,
+  "id": "bang-e-dra-part1-17",
+  "status": "draft",
+  "generatedAt": "2026-12-30T04:55:45.333Z",
+  "generator": {
+    "provider": "google-gemini-ai-studio",
+    "model": "gemini-3.1-flash-lite"
+  },
+  "usage": {
+    "source": "generateContent.usageMetadata",
+    "inputTokens": 1002,
+    "cachedInputTokens": 0,
+    "outputTokens": 1728,
+    "thinkingTokens": 0,
+    "totalTokens": 2730
+  },
+  "cost": {
+    "currency": "USD",
+    "tier": "paid-standard",
+    "inputUsd": 0.0002505,
+    "uncachedInputUsd": 0.0002505,
+    "cachedInputUsd": 0,
+    "outputUsd": 0.0025919999999999997,
+    "totalUsd": 0.0028424999999999995,
+    "rates": {
+      "inputPerMillionTokens": 0.25,
+      "cachedInputPerMillionTokens": 0.025,
+      "outputPerMillionTokens": 1.5,
+      "outputIncludesThinking": true
+    },
+    "pricingCheckedOn": "2026-06-25",
+    "pricingSourceUrl": "https://ai.google.dev/gemini-api/docs/pricing"
+  },
+  "source": {
+    "id": "bang-e-dra-part1-17",
+    "title": "آفتاب",
+    "subtitle": "ترجمہ گایتری",
+    "sourceUrl": "https://www.allamaiqbal.com/poetry.php?bookbup=22&conType=ur&lang=4&lang_code=ur&orderno=17",
+    "legacySourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bang/text/part01/17.htm",
+    "sequence": 17,
+    "section": {
+      "key": "part1",
+      "kind": "poem",
+      "collection": "بانگِ درا · حصہ اول (۱۹۰۵ء تک)"
+    },
+    "collection": "بانگِ درا · حصہ اول (۱۹۰۵ء تک)",
+    "sourceChecked": true,
+    "importStatus": "reviewed_against_iqbal_academy_html",
+    "reviewNotes": [
+      "Promoted from full-book Academy import for batch generation.",
+      "Generated explanation, translation, context, and word meanings still require editorial review before public use."
+    ],
+    "lineCount": 20,
+    "comparedLineCount": 20,
+    "verses": [
+      {
+        "lines": [
+          "اے آفتاب! رُوح و روانِ جہاں ہے تُو",
+          "شیرازہ بندِ دفترِ کون و مکاں ہے تُو"
+        ]
+      },
+      {
+        "lines": [
+          "باعث ہے تُو وجود و عدم کی نمود کا",
+          "ہے سبز تیرے دم سے چمن ہست و بود کا"
+        ]
+      },
+      {
+        "lines": [
+          "قائم یہ عُنصروں کا تماشا تجھی سے ہے",
+          "ہر شے میں زندگی کا تقاضا تجھی سے ہے"
+        ]
+      },
+      {
+        "lines": [
+          "ہر شے کو تیری جلوہ گری سے ثبات ہے",
+          "تیرا یہ سوز و ساز سراپا حیات ہے"
+        ]
+      },
+      {
+        "lines": [
+          "وہ آفتاب جس سے زمانے میں نور ہے",
+          "دل ہے، خرد ہے، روحِ رواں ہے، شعور ہے"
+        ]
+      },
+      {
+        "lines": [
+          "اے آفتاب! ہم کو ضیائے شعور دے",
+          "چشمِ خرد کو اپنی تجلّی سے نور دے"
+        ]
+      },
+      {
+        "lines": [
+          "ہے محفلِ وجود کا ساماں طراز تُو",
+          "یزدانِ ساکنانِ نشیب و فراز تُو"
+        ]
+      },
+      {
+        "lines": [
+          "تیرا کمال ہستیِ ہر جاندار میں",
+          "تیری نمود سلسلۂ کوہسار میں"
+        ]
+      },
+      {
+        "lines": [
+          "ہر چیز کی حیات کا پروردگار تُو",
+          "زائیدگانِ نُور کا ہے تاجدار تُو"
+        ]
+      },
+      {
+        "lines": [
+          "نے ابتدا کوئی نہ کوئی انتہا تری",
+          "آزادِ قیدِ اوّل و آخر ضیا تری"
+        ]
+      }
+    ],
+    "verification": {
+      "source": "Iqbal Academy Pakistan Unicode HTML",
+      "checkedOn": "2026-12-30",
+      "note": "Promoted from the full-book Academy import for batch generation."
+    }
+  },
+  "annotations": {
+    "verseAnnotations": [
+      {
+        "verseIndex": 0,
+        "explanationUrdu": "اس شعر میں شاعر سورج کو کائنات کی روح اور تمام چیزوں کو جوڑنے والا مرکز قرار دے رہا ہے۔",
+        "englishTranslation": "O Sun! You are the soul and life of the world; you are the binder of the book of existence and space.",
+        "difficultWords": [
+          {
+            "term": "شیرازہ بند",
+            "meaningUrdu": "جوڑنے والا"
+          },
+          {
+            "term": "کون و مکاں",
+            "meaningUrdu": "کائنات اور جگہ"
+          }
+        ]
+      },
+      {
+        "verseIndex": 1,
+        "explanationUrdu": "یہاں سورج کو ہستی اور عدم کے ظہور کا سبب بتایا گیا ہے، جس سے دنیا کا باغ ہرا بھرا ہے۔",
+        "englishTranslation": "You are the cause of the appearance of existence and non-existence; the garden of being and becoming is green because of your breath.",
+        "difficultWords": [
+          {
+            "term": "وجود و عدم",
+            "meaningUrdu": "ہونا اور نہ ہونا"
+          },
+          {
+            "term": "ہست و بود",
+            "meaningUrdu": "ہونا اور رہنا"
+          }
+        ]
+      },
+      {
+        "verseIndex": 2,
+        "explanationUrdu": "شاعر کہتا ہے کہ عناصر کا یہ سارا نظام اور زندگی کی طلب سورج کی وجہ سے قائم ہے۔",
+        "englishTranslation": "This spectacle of elements is sustained by you; the demand for life in every thing is from you.",
+        "difficultWords": [
+          {
+            "term": "عُنصروں",
+            "meaningUrdu": "بنیادی اجزاء"
+          },
+          {
+            "term": "تقاضا",
+            "meaningUrdu": "طلب"
+          }
+        ]
+      },
+      {
+        "verseIndex": 3,
+        "explanationUrdu": "ہر چیز کا وجود سورج کی روشنی سے قائم ہے اور اس کی حرارت زندگی کا سرچشمہ ہے۔",
+        "englishTranslation": "Every thing has stability through your manifestation; this passion and creation of yours is entirely life.",
+        "difficultWords": [
+          {
+            "term": "جلوہ گری",
+            "meaningUrdu": "ظاہر ہونا"
+          },
+          {
+            "term": "ثبات",
+            "meaningUrdu": "پائیداری"
+          }
+        ]
+      },
+      {
+        "verseIndex": 4,
+        "explanationUrdu": "سورج کو روشنی کا ذریعہ اور شعور و خرد کی علامت کے طور پر پیش کیا گیا ہے۔",
+        "englishTranslation": "That sun from which there is light in the world; it is the heart, the intellect, the moving soul, and consciousness.",
+        "difficultWords": [
+          {
+            "term": "خرد",
+            "meaningUrdu": "عقل"
+          },
+          {
+            "term": "شعور",
+            "meaningUrdu": "سمجھ بوجھ"
+          }
+        ]
+      },
+      {
+        "verseIndex": 5,
+        "explanationUrdu": "شاعر سورج سے شعور کی روشنی اور عقل کی بصیرت مانگ رہا ہے۔",
+        "englishTranslation": "O Sun! Give us the light of consciousness; give light to the eye of intellect with your radiance.",
+        "difficultWords": [
+          {
+            "term": "ضیائے",
+            "meaningUrdu": "روشنی"
+          },
+          {
+            "term": "تجلّی",
+            "meaningUrdu": "چمک"
+          }
+        ]
+      },
+      {
+        "verseIndex": 6,
+        "explanationUrdu": "سورج کو کائنات کی محفل کو سجانے والا اور زمین و آسمان کے مکینوں کا رب کہا گیا ہے۔",
+        "englishTranslation": "You are the decorator of the gathering of existence; you are the lord of the dwellers of low and high places.",
+        "difficultWords": [
+          {
+            "term": "ساماں طراز",
+            "meaningUrdu": "سامان مہیا کرنے والا"
+          },
+          {
+            "term": "نشیب و فراز",
+            "meaningUrdu": "پستی اور بلندی"
+          }
+        ]
+      },
+      {
+        "verseIndex": 7,
+        "explanationUrdu": "سورج کی تاثیر ہر جاندار اور پہاڑوں کے سلسلے میں نمایاں ہے۔",
+        "englishTranslation": "Your perfection is in the life of every living being; your appearance is in the chain of mountains.",
+        "difficultWords": [
+          {
+            "term": "ہستیِ",
+            "meaningUrdu": "وجود"
+          },
+          {
+            "term": "سلسلۂ کوہسار",
+            "meaningUrdu": "پہاڑوں کی قطار"
+          }
+        ]
+      },
+      {
+        "verseIndex": 8,
+        "explanationUrdu": "سورج کو زندگی کا پالنے والا اور روشنی سے پیدا ہونے والوں کا سردار کہا گیا ہے۔",
+        "englishTranslation": "You are the sustainer of the life of every thing; you are the crown prince of those born of light.",
+        "difficultWords": [
+          {
+            "term": "پروردگار",
+            "meaningUrdu": "پالنے والا"
+          },
+          {
+            "term": "تاجدار",
+            "meaningUrdu": "سردار"
+          }
+        ]
+      },
+      {
+        "verseIndex": 9,
+        "explanationUrdu": "سورج کی روشنی کو ازلی اور ابدی قرار دیا گیا ہے جو کسی قید میں نہیں ہے۔",
+        "englishTranslation": "Neither you have any beginning nor any end; your light is free from the bondage of first and last.",
+        "difficultWords": [
+          {
+            "term": "ابتدا",
+            "meaningUrdu": "شروعات"
+          },
+          {
+            "term": "انتہا",
+            "meaningUrdu": "اختتام"
+          }
+        ]
+      }
+    ],
+    "reflectionQuestion": "How does the poet use the metaphor of the sun to bridge the gap between physical light and intellectual consciousness?",
+    "takeaway": "The poem uses the sun as a central symbol for both physical life-giving energy and the source of intellectual and spiritual enlightenment.",
+    "themes": [
+      "Nature",
+      "Light",
+      "Existence",
+      "Intellect"
+    ],
+    "historicalContext": {
+      "period": "1905ء تک",
+      "place": "Unknown",
+      "summaryUrdu": "یہ نظم بانگِ درا کے پہلے حصے میں شامل ہے جو ۱۹۰۵ء سے پہلے کی تخلیقات پر مشتمل ہے۔",
+      "summaryEnglish": "This poem is included in the first part of Bang-e-Dara, which contains works written before 1905.",
+      "confidence": "likely",
+      "sourceNote": "Context derived from the collection title and publication metadata provided."
+    },
+    "editorialWarnings": [
+      "The poem is explicitly labeled as a translation of the Gayatri Mantra; interpretations should consider this source material.",
+      "The term 'Yazdan' in verse 6 is used in a specific context that may require theological nuance beyond a simple lexical definition."
+    ]
+  }
+}

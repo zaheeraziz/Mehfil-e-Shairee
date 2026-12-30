@@ -1,0 +1,250 @@
+{
+  "schemaVersion": 1,
+  "id": "bang-e-dra-part3-64",
+  "status": "draft",
+  "generatedAt": "2026-12-30T05:43:32.841Z",
+  "generator": {
+    "provider": "google-gemini-ai-studio",
+    "model": "gemini-3.1-flash-lite"
+  },
+  "usage": {
+    "source": "generateContent.usageMetadata",
+    "inputTokens": 940,
+    "cachedInputTokens": 0,
+    "outputTokens": 1602,
+    "thinkingTokens": 0,
+    "totalTokens": 2542
+  },
+  "cost": {
+    "currency": "USD",
+    "tier": "paid-standard",
+    "inputUsd": 0.000235,
+    "uncachedInputUsd": 0.000235,
+    "cachedInputUsd": 0,
+    "outputUsd": 0.0024029999999999998,
+    "totalUsd": 0.0026379999999999997,
+    "rates": {
+      "inputPerMillionTokens": 0.25,
+      "cachedInputPerMillionTokens": 0.025,
+      "outputPerMillionTokens": 1.5,
+      "outputIncludesThinking": true
+    },
+    "pricingCheckedOn": "2026-06-25",
+    "pricingSourceUrl": "https://ai.google.dev/gemini-api/docs/pricing"
+  },
+  "source": {
+    "id": "bang-e-dra-part3-64",
+    "title": "شیکسپیئر",
+    "sourceUrl": "https://www.allamaiqbal.com/poetry.php?bookbup=22&conType=ur&lang=4&lang_code=ur&orderno=157",
+    "legacySourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bang/text/part03/64.htm",
+    "sequence": 157,
+    "section": {
+      "key": "part3",
+      "kind": "poem",
+      "collection": "بانگِ درا · حصہ سوم (۱۹۰۸ء سے)"
+    },
+    "collection": "بانگِ درا · حصہ سوم (۱۹۰۸ء سے)",
+    "sourceChecked": true,
+    "importStatus": "reviewed_against_iqbal_academy_html",
+    "reviewNotes": [
+      "Promoted from full-book Academy import for batch generation.",
+      "Generated explanation, translation, context, and word meanings still require editorial review before public use."
+    ],
+    "lineCount": 14,
+    "comparedLineCount": 14,
+    "verses": [
+      {
+        "lines": [
+          "شفَقِ صبح کو دریا کا خرام آئینہ",
+          "نغمۂ شام کو خاموشیِ شام آئینہ"
+        ],
+        "stanza": 1
+      },
+      {
+        "lines": [
+          "برگِ گُل آئنۂ عارضِ زیبائے بہار",
+          "شاہدِ مے کے لیے حجلۂ جام آئینہ"
+        ],
+        "stanza": 1
+      },
+      {
+        "lines": [
+          "حُسن آئینۂ حق اور دل آئینۂ حُسن",
+          "دلِ انساں کو ترا حُسنِ کلام آئینہ"
+        ],
+        "stanza": 1
+      },
+      {
+        "lines": [
+          "ہے ترے فکرِ فلک رس سے کمالِ ہستی",
+          "کیا تری فطرتِ روشن تھی مآلِ ہستی"
+        ],
+        "stanza": 1
+      },
+      {
+        "lines": [
+          "تجھ کو جب دیدۂ دیدار طلب نے ڈھُونڈا",
+          "تابِ خورشید میں خورشید کو پنہاں دیکھا"
+        ],
+        "stanza": 2
+      },
+      {
+        "lines": [
+          "چشمِ عالَم سے تو ہستی رہی مستور تری",
+          "اور عالَم کو تری آنکھ نے عُریاں دیکھا"
+        ],
+        "stanza": 2
+      },
+      {
+        "lines": [
+          "حِفظِ اسرار کا فطرت کو ہے سودا ایسا",
+          "رازداں پھر نہ کرے گی کوئی پیدا ایسا"
+        ],
+        "stanza": 2
+      }
+    ],
+    "verification": {
+      "source": "Iqbal Academy Pakistan Unicode HTML",
+      "checkedOn": "2026-12-30",
+      "note": "Promoted from the full-book Academy import for batch generation."
+    }
+  },
+  "annotations": {
+    "verseAnnotations": [
+      {
+        "verseIndex": 0,
+        "explanationUrdu": "اس شعر میں شاعر شیکسپیئر کی شاعری کی عکاسی کرتے ہوئے کہتا ہے کہ قدرت کے مناظر جیسے صبح کی سرخی اور شام کے نغمے، شیکسپیئر کے کلام میں ایک آئینے کی طرح صاف نظر آتے ہیں۔",
+        "englishTranslation": "The morning glow is a mirror to the river's flow, the evening's melody is a mirror to the silence of the evening.",
+        "difficultWords": [
+          {
+            "term": "شفَقِ",
+            "meaningUrdu": "صبح یا شام کی سرخی"
+          },
+          {
+            "term": "خرام",
+            "meaningUrdu": "چلنا یا رفتار"
+          },
+          {
+            "term": "آئینہ",
+            "meaningUrdu": "عکس دکھانے والی چیز"
+          }
+        ]
+      },
+      {
+        "verseIndex": 1,
+        "explanationUrdu": "شاعر کہتا ہے کہ پھول کی پتیاں بہار کے خوبصورت چہرے کا عکس ہیں، اور شراب پینے والے کے لیے جام ایک حجلہ یا پردہ ہے جس میں حقیقت جھلکتی ہے۔",
+        "englishTranslation": "The flower petal is a mirror to the beautiful cheek of spring, for the witness of wine, the goblet is a mirror-like chamber.",
+        "difficultWords": [
+          {
+            "term": "برگِ گُل",
+            "meaningUrdu": "پھول کی پتی"
+          },
+          {
+            "term": "عارضِ",
+            "meaningUrdu": "رخسار"
+          },
+          {
+            "term": "حجلۂ",
+            "meaningUrdu": "دلہن کا کمرہ یا پردہ"
+          }
+        ]
+      },
+      {
+        "verseIndex": 2,
+        "explanationUrdu": "یہاں حسن کو حق کا آئینہ اور دل کو حسن کا آئینہ قرار دیا گیا ہے۔ شیکسپیئر کا کلام انسانی دل کے لیے ایک آئینے کی حیثیت رکھتا ہے جس میں وہ خود کو دیکھ سکتا ہے۔",
+        "englishTranslation": "Beauty is a mirror of Truth and the heart is a mirror of beauty; to the human heart, your beautiful speech is a mirror.",
+        "difficultWords": [
+          {
+            "term": "حُسن",
+            "meaningUrdu": "خوبصورتی"
+          },
+          {
+            "term": "کلام",
+            "meaningUrdu": "بات چیت یا شاعری"
+          }
+        ]
+      },
+      {
+        "verseIndex": 3,
+        "explanationUrdu": "شاعر شیکسپیئر کی فکر کی بلندی کی تعریف کر رہا ہے کہ ان کی سوچ کائنات کی گہرائیوں تک پہنچتی ہے اور ہستی کے کمال کو سمجھتی ہے۔",
+        "englishTranslation": "Through your heaven-reaching thought, the perfection of existence is realized; how your enlightened nature was the culmination of existence.",
+        "difficultWords": [
+          {
+            "term": "فکرِ فلک رس",
+            "meaningUrdu": "آسمان تک پہنچنے والی سوچ"
+          },
+          {
+            "term": "مآلِ",
+            "meaningUrdu": "انجام یا نتیجہ"
+          }
+        ]
+      },
+      {
+        "verseIndex": 4,
+        "explanationUrdu": "شاعر کہتا ہے کہ جب دنیا نے شیکسپیئر کی حقیقت کو تلاش کرنا چاہا تو انہیں سورج کی روشنی میں چھپا ہوا سورج پایا، یعنی ان کی عظمت اتنی تھی کہ وہ عام آنکھ سے اوجھل تھی۔",
+        "englishTranslation": "When the eye seeking vision searched for you, it saw the sun hidden within the brilliance of the sun.",
+        "difficultWords": [
+          {
+            "term": "دیدۂ دیدار طلب",
+            "meaningUrdu": "دیکھنے کی خواہش رکھنے والی آنکھ"
+          },
+          {
+            "term": "پنہاں",
+            "meaningUrdu": "چھپا ہوا"
+          }
+        ]
+      },
+      {
+        "verseIndex": 5,
+        "explanationUrdu": "عام لوگوں کی نظروں سے شیکسپیئر کی حقیقت پوشیدہ رہی، لیکن شیکسپیئر کی اپنی بصیرت نے پوری دنیا کو بے نقاب اور عیاں دیکھا۔",
+        "englishTranslation": "Your existence remained hidden from the eyes of the world, yet your eye saw the world laid bare.",
+        "difficultWords": [
+          {
+            "term": "مستور",
+            "meaningUrdu": "چھپا ہوا"
+          },
+          {
+            "term": "عُریاں",
+            "meaningUrdu": "ننگا یا بے نقاب"
+          }
+        ]
+      },
+      {
+        "verseIndex": 6,
+        "explanationUrdu": "قدرت کو اپنے راز چھپانے کی ایسی عادت ہے کہ وہ شیکسپیئر جیسا رازداں دوبارہ پیدا نہیں کرے گی، کیونکہ وہ اپنی نوعیت میں منفرد تھے۔",
+        "englishTranslation": "Nature has such a desire to keep secrets, it will never again create a confidant like you.",
+        "difficultWords": [
+          {
+            "term": "حِفظِ اسرار",
+            "meaningUrdu": "رازوں کی حفاظت"
+          },
+          {
+            "term": "رازداں",
+            "meaningUrdu": "راز جاننے والا"
+          }
+        ]
+      }
+    ],
+    "reflectionQuestion": "How does Iqbal use the metaphor of a 'mirror' to describe the relationship between the poet, nature, and the human heart?",
+    "takeaway": "Iqbal views Shakespeare as a unique observer whose profound insight allowed him to perceive the hidden truths of existence that remain veiled to the common eye.",
+    "themes": [
+      "Nature of Art",
+      "Human Insight",
+      "Uniqueness of Genius",
+      "Reflection of Truth"
+    ],
+    "historicalContext": {
+      "period": "1908 onwards",
+      "place": "Unknown",
+      "summaryUrdu": "یہ نظم بانگِ درا کے تیسرے حصے میں شامل ہے جو ۱۹۰۸ء کے بعد کی تخلیقات پر مشتمل ہے۔",
+      "summaryEnglish": "This poem is part of the third section of Bang-e-Dara, which contains works written from 1908 onwards.",
+      "confidence": "likely",
+      "sourceNote": "Context derived from the collection title 'بانگِ درا · حصہ سوم (۱۹۰۸ء سے)'."
+    },
+    "editorialWarnings": [
+      "The interpretation of 'حجلۂ جام' as a chamber or veil is a metaphorical reading and may vary among scholars.",
+      "The poem's specific date and place of composition are not explicitly provided in the source metadata.",
+      "The term 'رازداں' is interpreted here as a confidant of nature's secrets, which is a subjective literary reading."
+    ]
+  }
+}

@@ -1,0 +1,232 @@
+{
+  "schemaVersion": 1,
+  "id": "bang-e-dra-part1-22",
+  "status": "draft",
+  "generatedAt": "2026-12-30T05:01:52.077Z",
+  "generator": {
+    "provider": "google-gemini-ai-studio",
+    "model": "gemini-3.1-flash-lite"
+  },
+  "usage": {
+    "source": "generateContent.usageMetadata",
+    "inputTokens": 934,
+    "cachedInputTokens": 0,
+    "outputTokens": 1404,
+    "thinkingTokens": 0,
+    "totalTokens": 2338
+  },
+  "cost": {
+    "currency": "USD",
+    "tier": "paid-standard",
+    "inputUsd": 0.0002335,
+    "uncachedInputUsd": 0.0002335,
+    "cachedInputUsd": 0,
+    "outputUsd": 0.0021060000000000002,
+    "totalUsd": 0.0023395000000000004,
+    "rates": {
+      "inputPerMillionTokens": 0.25,
+      "cachedInputPerMillionTokens": 0.025,
+      "outputPerMillionTokens": 1.5,
+      "outputIncludesThinking": true
+    },
+    "pricingCheckedOn": "2026-06-25",
+    "pricingSourceUrl": "https://ai.google.dev/gemini-api/docs/pricing"
+  },
+  "source": {
+    "id": "bang-e-dra-part1-22",
+    "title": "گُل پژمردہ",
+    "sourceUrl": "https://www.allamaiqbal.com/poetry.php?bookbup=22&conType=ur&lang=4&lang_code=ur&orderno=22",
+    "legacySourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bang/text/part01/22.htm",
+    "sequence": 22,
+    "section": {
+      "key": "part1",
+      "kind": "poem",
+      "collection": "بانگِ درا · حصہ اول (۱۹۰۵ء تک)"
+    },
+    "collection": "بانگِ درا · حصہ اول (۱۹۰۵ء تک)",
+    "sourceChecked": true,
+    "importStatus": "reviewed_against_iqbal_academy_html",
+    "reviewNotes": [
+      "Promoted from full-book Academy import for batch generation.",
+      "Generated explanation, translation, context, and word meanings still require editorial review before public use."
+    ],
+    "lineCount": 12,
+    "comparedLineCount": 12,
+    "verses": [
+      {
+        "lines": [
+          "کس زباں سے اے گُلِ پژمردہ تُجھ کو گُل کہوں",
+          "کس طرح تجھ کو تمنّائے دلِ بُلبل کہوں"
+        ],
+        "stanza": 1
+      },
+      {
+        "lines": [
+          "تھی کبھی موجِ صبا گہوارۂ جُنباں ترا",
+          "نام تھا صحنِ گُلستاں میں گُلِ خنداں ترا"
+        ],
+        "stanza": 1
+      },
+      {
+        "lines": [
+          "تیرے احساں کا نسیمِ صُبح کو اقرار تھا",
+          "باغ تیرے دم سے گویا طبلۂ عطّار تھا"
+        ],
+        "stanza": 1
+      },
+      {
+        "lines": [
+          "تجھ پہ برساتا ہے شبنم دیدۂ گریاں مرا",
+          "ہے نہاں تیری اُداسی میں دلِ ویراں مرا"
+        ],
+        "stanza": 2
+      },
+      {
+        "lines": [
+          "میری بربادی کی ہے چھوٹی سی اک تصویر تُو",
+          "خواب میری زندگی تھی جس کی ہے تعبیر تُو"
+        ],
+        "stanza": 2
+      },
+      {
+        "lines": [
+          "ہمچو نَے از نیستانِ خود حکایت می کنم",
+          "بشنو اے گُل! از جُدائی ہا شکایت می کنم"
+        ],
+        "stanza": 2
+      }
+    ],
+    "verification": {
+      "source": "Iqbal Academy Pakistan Unicode HTML",
+      "checkedOn": "2026-12-30",
+      "note": "Promoted from the full-book Academy import for batch generation."
+    }
+  },
+  "annotations": {
+    "verseAnnotations": [
+      {
+        "verseIndex": 0,
+        "explanationUrdu": "شاعر مرجھائے ہوئے پھول کو دیکھ کر افسردہ ہے اور کہتا ہے کہ اب اس میں وہ تازگی نہیں رہی کہ اسے پھول کہا جائے یا بلبل کی خواہش کا مرکز سمجھا جائے۔",
+        "englishTranslation": "With what tongue, O withered flower, shall I call you a flower? How can I call you the desire of the nightingale's heart?",
+        "difficultWords": [
+          {
+            "term": "گُلِ پژمردہ",
+            "meaningUrdu": "مرجھایا ہوا پھول"
+          },
+          {
+            "term": "تمنّائے",
+            "meaningUrdu": "خواہش"
+          }
+        ]
+      },
+      {
+        "verseIndex": 1,
+        "explanationUrdu": "شاعر ماضی کو یاد کر رہا ہے جب یہ پھول باغ میں ہنستا مسکراتا تھا اور ہوا کے جھونکوں پر جھولتا تھا۔",
+        "englishTranslation": "Once, the wave of the morning breeze was your moving cradle; your name in the garden courtyard was the laughing flower.",
+        "difficultWords": [
+          {
+            "term": "موجِ صبا",
+            "meaningUrdu": "صبح کی ہوا کی لہر"
+          },
+          {
+            "term": "گہوارۂ جُنباں",
+            "meaningUrdu": "ہلتا ہوا جھولا"
+          },
+          {
+            "term": "گُلِ خنداں",
+            "meaningUrdu": "ہنستا ہوا پھول"
+          }
+        ]
+      },
+      {
+        "verseIndex": 2,
+        "explanationUrdu": "پھول کی خوشبو کا ذکر ہے کہ صبح کی ہوا اس کی مہک کی گواہ تھی اور پورا باغ اس کی وجہ سے خوشبودار تھا۔",
+        "englishTranslation": "The morning breeze acknowledged your favor; the garden, because of your presence, was like a perfumer's box.",
+        "difficultWords": [
+          {
+            "term": "نسیمِ صُبح",
+            "meaningUrdu": "صبح کی ٹھنڈی ہوا"
+          },
+          {
+            "term": "طبلۂ عطّار",
+            "meaningUrdu": "عطر فروش کا ڈبہ"
+          }
+        ]
+      },
+      {
+        "verseIndex": 3,
+        "explanationUrdu": "شاعر کہتا ہے کہ میری آنکھوں کے آنسو اس پھول پر شبنم کی طرح گر رہے ہیں اور اس کی اداسی میں مجھے اپنے دل کی ویرانی نظر آتی ہے۔",
+        "englishTranslation": "My weeping eyes shower dew upon you; my desolate heart is hidden within your sadness.",
+        "difficultWords": [
+          {
+            "term": "شبنم",
+            "meaningUrdu": "اوس"
+          },
+          {
+            "term": "دیدۂ گریاں",
+            "meaningUrdu": "روتی ہوئی آنکھ"
+          },
+          {
+            "term": "دلِ ویراں",
+            "meaningUrdu": "اجڑا ہوا دل"
+          }
+        ]
+      },
+      {
+        "verseIndex": 4,
+        "explanationUrdu": "شاعر اس پھول کو اپنی بربادی کی ایک چھوٹی سی علامت قرار دیتا ہے اور اسے اپنی زندگی کے خواب کی تعبیر سمجھتا ہے۔",
+        "englishTranslation": "You are a small picture of my ruin; you are the interpretation of the dream that was my life.",
+        "difficultWords": [
+          {
+            "term": "بربادی",
+            "meaningUrdu": "تباہی"
+          },
+          {
+            "term": "تعبیر",
+            "meaningUrdu": "خواب کا مطلب"
+          }
+        ]
+      },
+      {
+        "verseIndex": 5,
+        "explanationUrdu": "یہ فارسی شعر ہے جس میں شاعر کہتا ہے کہ میں بانسری کی طرح اپنے اصل مقام سے دوری کا قصہ سنا رہا ہوں، اے پھول! میری جدائی کی شکایت سن۔",
+        "englishTranslation": "Like a reed, I tell the story from my own reed-bed; listen, O flower! I complain of separations.",
+        "difficultWords": [
+          {
+            "term": "ہمچو نَے",
+            "meaningUrdu": "بانسری کی طرح"
+          },
+          {
+            "term": "نیستان",
+            "meaningUrdu": "بانس کا جنگل"
+          },
+          {
+            "term": "حکایت",
+            "meaningUrdu": "کہانی"
+          }
+        ]
+      }
+    ],
+    "reflectionQuestion": "How does the poet use the image of a withered flower to reflect his own internal state of mind?",
+    "takeaway": "The poem uses the metaphor of a fading flower to bridge the gap between external nature and the poet's internal experience of loss and separation.",
+    "themes": [
+      "Nature",
+      "Melancholy",
+      "Loss",
+      "Self-reflection"
+    ],
+    "historicalContext": {
+      "period": "1905ء تک",
+      "place": "Unknown",
+      "summaryUrdu": "یہ نظم بانگِ درا کے پہلے حصے میں شامل ہے جو ۱۹۰۵ء سے پہلے کی تخلیقات پر مشتمل ہے۔",
+      "summaryEnglish": "This poem is included in the first part of Bang-e-Dara, which contains works written up to 1905.",
+      "confidence": "likely",
+      "sourceNote": "Context derived from the collection title 'بانگِ درا · حصہ اول (۱۹۰۵ء تک)'."
+    },
+    "editorialWarnings": [
+      "The poem contains a Persian couplet at the end which requires knowledge of Persian for full comprehension.",
+      "The interpretation of the flower as a symbol for the poet's life is a subjective reading and not explicitly stated as a universal truth.",
+      "Historical context is based on the collection publication date; specific composition date and location are not provided in the source."
+    ]
+  }
+}

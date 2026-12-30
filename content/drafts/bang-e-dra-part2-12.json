@@ -1,0 +1,212 @@
+{
+  "schemaVersion": 1,
+  "id": "bang-e-dra-part2-12",
+  "status": "draft",
+  "generatedAt": "2026-12-30T05:16:37.155Z",
+  "generator": {
+    "provider": "google-gemini-ai-studio",
+    "model": "gemini-3.1-flash-lite"
+  },
+  "usage": {
+    "source": "generateContent.usageMetadata",
+    "inputTokens": 873,
+    "cachedInputTokens": 0,
+    "outputTokens": 1231,
+    "thinkingTokens": 0,
+    "totalTokens": 2104
+  },
+  "cost": {
+    "currency": "USD",
+    "tier": "paid-standard",
+    "inputUsd": 0.00021825,
+    "uncachedInputUsd": 0.00021825,
+    "cachedInputUsd": 0,
+    "outputUsd": 0.0018465,
+    "totalUsd": 0.00206475,
+    "rates": {
+      "inputPerMillionTokens": 0.25,
+      "cachedInputPerMillionTokens": 0.025,
+      "outputPerMillionTokens": 1.5,
+      "outputIncludesThinking": true
+    },
+    "pricingCheckedOn": "2026-06-25",
+    "pricingSourceUrl": "https://ai.google.dev/gemini-api/docs/pricing"
+  },
+  "source": {
+    "id": "bang-e-dra-part2-12",
+    "title": "سُلَیمیٰ",
+    "sourceUrl": "https://www.allamaiqbal.com/poetry.php?bookbup=22&conType=ur&lang=4&lang_code=ur&orderno=74",
+    "legacySourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bang/text/part02/12.htm",
+    "sequence": 74,
+    "section": {
+      "key": "part2",
+      "kind": "poem",
+      "collection": "بانگِ درا · حصہ دوم (۱۹۰۵ء سے ۱۹۰۸ء تک)"
+    },
+    "collection": "بانگِ درا · حصہ دوم (۱۹۰۵ء سے ۱۹۰۸ء تک)",
+    "sourceChecked": true,
+    "importStatus": "reviewed_against_iqbal_academy_html",
+    "reviewNotes": [
+      "Promoted from full-book Academy import for batch generation.",
+      "Generated explanation, translation, context, and word meanings still require editorial review before public use."
+    ],
+    "lineCount": 10,
+    "comparedLineCount": 10,
+    "verses": [
+      {
+        "lines": [
+          "جس کی نمود دیکھی چشمِ ستارہ بیں نے",
+          "خورشید میں، قمر میں، تاروں کی انجمن میں"
+        ]
+      },
+      {
+        "lines": [
+          "صُوفی نے جس کو دل کے ظُلمت کدے میں پایا",
+          "شاعر نے جس کو دیکھا قُدرت کے بانکپن میں"
+        ]
+      },
+      {
+        "lines": [
+          "جس کی چمک ہے پیدا، جس کی مہک ہویدا",
+          "شبنم کے موتیوں میں، پھُولوں کے پیرہن میں"
+        ]
+      },
+      {
+        "lines": [
+          "صحرا کو ہے بسایا جس نے سکُوت بن کر",
+          "ہنگامہ جس کے دم سے کاشانۂ چمن میں"
+        ]
+      },
+      {
+        "lines": [
+          "ہر شے میں ہے نمایاں یوں تو جمال اس کا",
+          "آنکھوں میں ہے سُلَیمیٰ! تیری کمال اس کا"
+        ]
+      }
+    ],
+    "verification": {
+      "source": "Iqbal Academy Pakistan Unicode HTML",
+      "checkedOn": "2026-12-30",
+      "note": "Promoted from the full-book Academy import for batch generation."
+    }
+  },
+  "annotations": {
+    "verseAnnotations": [
+      {
+        "verseIndex": 0,
+        "explanationUrdu": "شاعر کہتا ہے کہ جس ذات یا حسن کی جھلک ستاروں کو دیکھنے والی آنکھ نے سورج، چاند اور ستاروں کے مجموعے میں دیکھی ہے۔",
+        "englishTranslation": "Whose manifestation the star-seeing eye has witnessed, in the sun, in the moon, and in the assembly of stars.",
+        "difficultWords": [
+          {
+            "term": "نمود",
+            "meaningUrdu": "ظہور، جلوہ"
+          },
+          {
+            "term": "چشمِ ستارہ بیں",
+            "meaningUrdu": "ستاروں کو دیکھنے والی آنکھ"
+          },
+          {
+            "term": "خورشید",
+            "meaningUrdu": "سورج"
+          },
+          {
+            "term": "قمر",
+            "meaningUrdu": "چاند"
+          },
+          {
+            "term": "انجمن",
+            "meaningUrdu": "محفل، مجموعہ"
+          }
+        ]
+      },
+      {
+        "verseIndex": 1,
+        "explanationUrdu": "صوفی نے اسے اپنے دل کی تاریکی میں تلاش کیا اور شاعر نے اسے قدرت کے حسن اور انوکھے پن میں محسوس کیا۔",
+        "englishTranslation": "Whom the Sufi found in the dark chamber of the heart, and whom the poet saw in the elegance of nature.",
+        "difficultWords": [
+          {
+            "term": "ظُلمت کدے",
+            "meaningUrdu": "تاریک جگہ"
+          },
+          {
+            "term": "بانکپن",
+            "meaningUrdu": "انوکھا پن، حسن"
+          }
+        ]
+      },
+      {
+        "verseIndex": 2,
+        "explanationUrdu": "اس کا حسن شبنم کے قطروں اور پھولوں کے لباس میں ہر جگہ چمکتا اور مہکتا ہوا نظر آتا ہے۔",
+        "englishTranslation": "Whose brightness is manifest, whose fragrance is evident, in the pearls of dew and in the garments of flowers.",
+        "difficultWords": [
+          {
+            "term": "ہویدا",
+            "meaningUrdu": "ظاہر، عیاں"
+          },
+          {
+            "term": "پیرہن",
+            "meaningUrdu": "لباس"
+          }
+        ]
+      },
+      {
+        "verseIndex": 3,
+        "explanationUrdu": "وہی ذات صحراؤں میں خاموشی بن کر بسی ہوئی ہے اور اسی کے دم سے باغوں میں زندگی کی رونقیں قائم ہیں۔",
+        "englishTranslation": "Who has inhabited the desert by becoming silence, and through whom there is commotion in the house of the garden.",
+        "difficultWords": [
+          {
+            "term": "سکُوت",
+            "meaningUrdu": "خاموشی"
+          },
+          {
+            "term": "ہنگامہ",
+            "meaningUrdu": "شور، رونق"
+          },
+          {
+            "term": "کاشانۂ چمن",
+            "meaningUrdu": "باغ کا گھر"
+          }
+        ]
+      },
+      {
+        "verseIndex": 4,
+        "explanationUrdu": "اگرچہ کائنات کی ہر چیز میں اس کا حسن موجود ہے، لیکن اے سلیمیٰ! تمہاری آنکھوں میں اس کا کمال سب سے زیادہ نمایاں ہے۔",
+        "englishTranslation": "Although His beauty is manifest in every thing, O Sulaima! His perfection is in your eyes.",
+        "difficultWords": [
+          {
+            "term": "نمایاں",
+            "meaningUrdu": "ظاہر"
+          },
+          {
+            "term": "جمال",
+            "meaningUrdu": "خوبصورتی"
+          },
+          {
+            "term": "کمال",
+            "meaningUrdu": "مکمل ہونا"
+          }
+        ]
+      }
+    ],
+    "reflectionQuestion": "How does the poet bridge the gap between the cosmic manifestations of beauty and the personal beauty found in the eyes of the beloved?",
+    "takeaway": "The poem suggests that the divine or absolute beauty is omnipresent, appearing both in the vastness of nature and in the intimate features of a human being.",
+    "themes": [
+      "Nature",
+      "Divine Beauty",
+      "Human Beauty",
+      "Spirituality"
+    ],
+    "historicalContext": {
+      "period": "1905-1908",
+      "place": "Unknown",
+      "summaryUrdu": "یہ نظم بانگِ درا کے دوسرے حصے میں شامل ہے جو ۱۹۰۵ء سے ۱۹۰۸ء کے دوران لکھی گئی تھی۔",
+      "summaryEnglish": "This poem is included in the second part of Bang-e-Dara, which covers the period between 1905 and 1908.",
+      "confidence": "likely",
+      "sourceNote": "Context is derived from the collection metadata provided in the source."
+    },
+    "editorialWarnings": [
+      "The identity of 'Sulaima' is not explicitly defined in the provided text and may be a literary persona or a specific individual.",
+      "The interpretation of the poem as purely spiritual or purely romantic remains open to reader analysis."
+    ]
+  }
+}

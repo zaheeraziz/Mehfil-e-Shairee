@@ -1,0 +1,250 @@
+{
+  "schemaVersion": 1,
+  "id": "bang-e-dra-part2-22",
+  "status": "draft",
+  "generatedAt": "2026-12-30T05:22:44.196Z",
+  "generator": {
+    "provider": "google-gemini-ai-studio",
+    "model": "gemini-3.1-flash-lite"
+  },
+  "usage": {
+    "source": "generateContent.usageMetadata",
+    "inputTokens": 949,
+    "cachedInputTokens": 0,
+    "outputTokens": 1493,
+    "thinkingTokens": 0,
+    "totalTokens": 2442
+  },
+  "cost": {
+    "currency": "USD",
+    "tier": "paid-standard",
+    "inputUsd": 0.00023725,
+    "uncachedInputUsd": 0.00023725,
+    "cachedInputUsd": 0,
+    "outputUsd": 0.0022395,
+    "totalUsd": 0.0024767500000000002,
+    "rates": {
+      "inputPerMillionTokens": 0.25,
+      "cachedInputPerMillionTokens": 0.025,
+      "outputPerMillionTokens": 1.5,
+      "outputIncludesThinking": true
+    },
+    "pricingCheckedOn": "2026-06-25",
+    "pricingSourceUrl": "https://ai.google.dev/gemini-api/docs/pricing"
+  },
+  "source": {
+    "id": "bang-e-dra-part2-22",
+    "title": "فراق",
+    "sourceUrl": "https://www.allamaiqbal.com/poetry.php?bookbup=22&conType=ur&lang=4&lang_code=ur&orderno=84",
+    "legacySourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bang/text/part02/22.htm",
+    "sequence": 84,
+    "section": {
+      "key": "part2",
+      "kind": "poem",
+      "collection": "بانگِ درا · حصہ دوم (۱۹۰۵ء سے ۱۹۰۸ء تک)"
+    },
+    "collection": "بانگِ درا · حصہ دوم (۱۹۰۵ء سے ۱۹۰۸ء تک)",
+    "sourceChecked": true,
+    "importStatus": "reviewed_against_iqbal_academy_html",
+    "reviewNotes": [
+      "Promoted from full-book Academy import for batch generation.",
+      "Generated explanation, translation, context, and word meanings still require editorial review before public use."
+    ],
+    "lineCount": 14,
+    "comparedLineCount": 14,
+    "verses": [
+      {
+        "lines": [
+          "تلاشِ گوشۂ عُزلت میں پھر رہا ہُوں مَیں",
+          "یہاں پہاڑ کے دامن میں آ چھُپا ہوں مَیں"
+        ],
+        "stanza": 1
+      },
+      {
+        "lines": [
+          "شکستہ گیت میں چشموں کے دلبری ہے کمال",
+          "دُعائے طفلکِ گفتار آزما کی مثال"
+        ],
+        "stanza": 1
+      },
+      {
+        "lines": [
+          "ہے تختِ لعلِ شفَق پر جلوسِ اخترِ شام",
+          "بہشتِ دیدۂ بینا ہے حُسنِ منظرِ شام"
+        ],
+        "stanza": 1
+      },
+      {
+        "lines": [
+          "سکُوتِ شامِ جُدائی ہُوا بہانہ مجھے",
+          "کسی کی یاد نے سِکھلا دیا ترانہ مجھے"
+        ],
+        "stanza": 1
+      },
+      {
+        "lines": [
+          "یہ کیفیت ہے مری جانِ ناشکیبا کی",
+          "مری مثال ہے طفلِ صغیرِ تنہا کی"
+        ],
+        "stanza": 2
+      },
+      {
+        "lines": [
+          "اندھیری رات میں کرتا ہے وہ سرود آغاز",
+          "صدا کو اپنی سمجھتا ہے غیر کی آواز"
+        ],
+        "stanza": 2
+      },
+      {
+        "lines": [
+          "یونہی میں دل کو پیامِ شکیب دیتا ہوں",
+          "شبِ فراق کو گویا فریب دیتا ہوں"
+        ],
+        "stanza": 2
+      }
+    ],
+    "verification": {
+      "source": "Iqbal Academy Pakistan Unicode HTML",
+      "checkedOn": "2026-12-30",
+      "note": "Promoted from the full-book Academy import for batch generation."
+    }
+  },
+  "annotations": {
+    "verseAnnotations": [
+      {
+        "verseIndex": 0,
+        "explanationUrdu": "شاعر تنہائی اور گوشہ نشینی کی تلاش میں پہاڑوں کے دامن میں پناہ لینے کا ذکر کر رہا ہے۔ یہ کیفیت دنیاوی ہنگاموں سے دوری کی خواہش کو ظاہر کرتی ہے۔",
+        "englishTranslation": "I am wandering in search of a corner of seclusion, I have come and hidden here in the lap of the mountain.",
+        "difficultWords": [
+          {
+            "term": "گوشۂ عُزلت",
+            "meaningUrdu": "تنہائی کا کونا"
+          },
+          {
+            "term": "دامن",
+            "meaningUrdu": "پہاڑ کا نچلا حصہ"
+          }
+        ]
+      },
+      {
+        "verseIndex": 1,
+        "explanationUrdu": "پہاڑی چشموں کی آواز میں ایک خاص کشش ہے، جسے شاعر ایک بچے کی ٹوٹی پھوٹی زبان میں کی گئی دعا سے تشبیہ دے رہا ہے۔",
+        "englishTranslation": "There is perfection in the charm of the broken songs of the springs, like the prayer of a child testing its speech.",
+        "difficultWords": [
+          {
+            "term": "شکستہ",
+            "meaningUrdu": "ٹوٹا ہوا"
+          },
+          {
+            "term": "دلبری",
+            "meaningUrdu": "دلربائی"
+          },
+          {
+            "term": "طفلکِ",
+            "meaningUrdu": "چھوٹا بچہ"
+          }
+        ]
+      },
+      {
+        "verseIndex": 2,
+        "explanationUrdu": "شام کے وقت آسمان کا منظر اور ستاروں کا طلوع ہونا شاعر کی نظر میں ایک خوبصورت اور جنت نما نظارہ ہے۔",
+        "englishTranslation": "On the throne of the ruby-colored twilight is the procession of the evening star, the beauty of the evening scene is a paradise for the discerning eye.",
+        "difficultWords": [
+          {
+            "term": "تختِ لعلِ شفَق",
+            "meaningUrdu": "شفق کی سرخی کا تخت"
+          },
+          {
+            "term": "جلوسِ اخترِ شام",
+            "meaningUrdu": "شام کے ستارے کا ظہور"
+          },
+          {
+            "term": "دیدۂ بینا",
+            "meaningUrdu": "دیکھنے والی آنکھ"
+          }
+        ]
+      },
+      {
+        "verseIndex": 3,
+        "explanationUrdu": "جدائی کی خاموش شام شاعر کے لیے یادوں کا ذریعہ بن گئی ہے، اور کسی کی یاد نے اسے شاعری کا ہنر سکھا دیا ہے۔",
+        "englishTranslation": "The silence of the evening of separation became an excuse for me, someone's memory taught me a song.",
+        "difficultWords": [
+          {
+            "term": "سکُوتِ",
+            "meaningUrdu": "خاموشی"
+          },
+          {
+            "term": "ترانہ",
+            "meaningUrdu": "گیت"
+          }
+        ]
+      },
+      {
+        "verseIndex": 4,
+        "explanationUrdu": "شاعر اپنی بے چین روح کا موازنہ ایک تنہا بچے سے کر رہا ہے جو اپنی ہی کیفیت میں کھویا ہوا ہے۔",
+        "englishTranslation": "This is the state of my restless soul, my example is that of a lonely little child.",
+        "difficultWords": [
+          {
+            "term": "جانِ ناشکیبا",
+            "meaningUrdu": "بے چین روح"
+          },
+          {
+            "term": "طفلِ صغیرِ تنہا",
+            "meaningUrdu": "اکیلا چھوٹا بچہ"
+          }
+        ]
+      },
+      {
+        "verseIndex": 5,
+        "explanationUrdu": "یہاں شاعر ایک بچے کی مثال دیتا ہے جو اندھیرے میں ڈر کر گنگناتا ہے اور اپنی ہی آواز کو کسی اور کی آواز سمجھ کر تسلی پاتا ہے۔",
+        "englishTranslation": "In the dark night he begins to sing, he thinks his own voice is the voice of another.",
+        "difficultWords": [
+          {
+            "term": "سرود",
+            "meaningUrdu": "گانا"
+          },
+          {
+            "term": "صدا",
+            "meaningUrdu": "آواز"
+          }
+        ]
+      },
+      {
+        "verseIndex": 6,
+        "explanationUrdu": "شاعر کہتا ہے کہ وہ اپنے دل کو صبر کا دلاسہ دیتا ہے، گویا وہ فراق کی رات کو دھوکا دے رہا ہو کہ سب ٹھیک ہے۔",
+        "englishTranslation": "In this way I give a message of patience to my heart, I am as if deceiving the night of separation.",
+        "difficultWords": [
+          {
+            "term": "پیامِ شکیب",
+            "meaningUrdu": "صبر کا پیغام"
+          },
+          {
+            "term": "شبِ فراق",
+            "meaningUrdu": "جدائی کی رات"
+          }
+        ]
+      }
+    ],
+    "reflectionQuestion": "How does the poet use the metaphor of a child to explain his own psychological state during the night of separation?",
+    "takeaway": "The poem illustrates how solitude and the beauty of nature can serve as a medium for emotional expression and self-soothing during times of grief.",
+    "themes": [
+      "Solitude",
+      "Nature",
+      "Separation",
+      "Childhood innocence",
+      "Self-reflection"
+    ],
+    "historicalContext": {
+      "period": "1905ء سے 1908ء تک",
+      "place": "Unknown",
+      "summaryUrdu": "یہ نظم بانگِ درا کے دوسرے حصے میں شامل ہے جو اقبال کے یورپ سے واپسی کے بعد کے دور کی عکاسی کرتی ہے۔",
+      "summaryEnglish": "This poem is included in the second part of Bang-e-Dara, which reflects the period following Iqbal's return from Europe.",
+      "confidence": "likely",
+      "sourceNote": "Context derived from the collection title provided in the source metadata."
+    },
+    "editorialWarnings": [
+      "The interpretation of the 'child' metaphor as a psychological defense mechanism is a subjective reading and not explicitly stated in the text.",
+      "The exact date and location of composition for this specific poem are not provided in the source metadata."
+    ]
+  }
+}

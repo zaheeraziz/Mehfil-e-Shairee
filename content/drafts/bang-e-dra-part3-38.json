@@ -1,0 +1,261 @@
+{
+  "schemaVersion": 1,
+  "id": "bang-e-dra-part3-38",
+  "status": "draft",
+  "generatedAt": "2026-12-30T05:40:09.890Z",
+  "generator": {
+    "provider": "google-gemini-ai-studio",
+    "model": "gemini-3.1-flash-lite"
+  },
+  "usage": {
+    "source": "generateContent.usageMetadata",
+    "inputTokens": 940,
+    "cachedInputTokens": 0,
+    "outputTokens": 1603,
+    "thinkingTokens": 0,
+    "totalTokens": 2543
+  },
+  "cost": {
+    "currency": "USD",
+    "tier": "paid-standard",
+    "inputUsd": 0.000235,
+    "uncachedInputUsd": 0.000235,
+    "cachedInputUsd": 0,
+    "outputUsd": 0.0024045,
+    "totalUsd": 0.0026395,
+    "rates": {
+      "inputPerMillionTokens": 0.25,
+      "cachedInputPerMillionTokens": 0.025,
+      "outputPerMillionTokens": 1.5,
+      "outputIncludesThinking": true
+    },
+    "pricingCheckedOn": "2026-06-25",
+    "pricingSourceUrl": "https://ai.google.dev/gemini-api/docs/pricing"
+  },
+  "source": {
+    "id": "bang-e-dra-part3-38",
+    "title": "مُحاصرۂ ادَرنہ",
+    "sourceUrl": "https://www.allamaiqbal.com/poetry.php?bookbup=22&conType=ur&lang=4&lang_code=ur&orderno=131",
+    "legacySourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bang/text/part03/38.htm",
+    "sequence": 131,
+    "section": {
+      "key": "part3",
+      "kind": "poem",
+      "collection": "بانگِ درا · حصہ سوم (۱۹۰۸ء سے)"
+    },
+    "collection": "بانگِ درا · حصہ سوم (۱۹۰۸ء سے)",
+    "sourceChecked": true,
+    "importStatus": "reviewed_against_iqbal_academy_html",
+    "reviewNotes": [
+      "Promoted from full-book Academy import for batch generation.",
+      "Generated explanation, translation, context, and word meanings still require editorial review before public use."
+    ],
+    "lineCount": 16,
+    "comparedLineCount": 16,
+    "verses": [
+      {
+        "lines": [
+          "یورپ میں جس گھڑی حق و باطل کی چھِڑ گئی",
+          "حق خنجر آزمائی پہ مجبور ہو گیا"
+        ]
+      },
+      {
+        "lines": [
+          "گَردِ صلیب، گِردِ قمر حلقہ زن ہوئی",
+          "شکری حصارِ دَرنہ میں محصور ہو گیا"
+        ]
+      },
+      {
+        "lines": [
+          "مُسلم سپاہیوں کے ذخیرے ہوئے تمام",
+          "رُوئے اُمید آنکھ سے مستور ہو گیا"
+        ]
+      },
+      {
+        "lines": [
+          "آخر امیرِ عسکرِ تُرکی کے حکم سے",
+          "آئینِ جنگ شہر کا دستور ہوگیا"
+        ]
+      },
+      {
+        "lines": [
+          "ہر شے ہوئی ذخیرۂ لشکر میں منتقل",
+          "شاہیں گدائے دانۂ عُصفور ہو گیا"
+        ]
+      },
+      {
+        "lines": [
+          "لیکن فقیہِ شہر نے جس دم سُنی یہ بات",
+          "گرما کے مثلِ صاعقۂ طُور ہو گیا"
+        ]
+      },
+      {
+        "lines": [
+          "’ذِمّی کا مال لشکرِ مسلم پہ ہے حرام‘",
+          "فتویٰ تمام شہر میں مشہور ہو گیا"
+        ]
+      },
+      {
+        "lines": [
+          "چھُوتی نہ تھی یہود و نصاریٰ کا مال فوج",
+          "مسلم، خدا کے حکم سے مجبور ہوگیا"
+        ]
+      }
+    ],
+    "verification": {
+      "source": "Iqbal Academy Pakistan Unicode HTML",
+      "checkedOn": "2026-12-30",
+      "note": "Promoted from the full-book Academy import for batch generation."
+    }
+  },
+  "annotations": {
+    "verseAnnotations": [
+      {
+        "verseIndex": 0,
+        "explanationUrdu": "اس شعر میں شاعر حق اور باطل کی کشمکش کا ذکر کر رہے ہیں، جہاں حالات ایسے پیدا ہوئے کہ حق کو اپنے دفاع کے لیے تلوار اٹھانا پڑی۔",
+        "englishTranslation": "At the moment when the struggle between truth and falsehood broke out in Europe, Truth was compelled to test its dagger.",
+        "difficultWords": [
+          {
+            "term": "حق و باطل",
+            "meaningUrdu": "سچ اور جھوٹ"
+          },
+          {
+            "term": "خنجر آزمائی",
+            "meaningUrdu": "تلوار چلانا یا لڑائی کرنا"
+          }
+        ]
+      },
+      {
+        "verseIndex": 1,
+        "explanationUrdu": "یہاں ادَرنہ کے محاصرے کی منظر کشی کی گئی ہے، جہاں صلیبی طاقتوں نے شہر کو گھیر لیا تھا۔",
+        "englishTranslation": "Around the cross, encircling the moon, the army became besieged within the fortress of Adrianople.",
+        "difficultWords": [
+          {
+            "term": "صلیب",
+            "meaningUrdu": "عیسائیوں کی علامت"
+          },
+          {
+            "term": "حلقہ زن",
+            "meaningUrdu": "گھیرا ڈالنے والا"
+          },
+          {
+            "term": "محصور",
+            "meaningUrdu": "گھرا ہوا"
+          }
+        ]
+      },
+      {
+        "verseIndex": 2,
+        "explanationUrdu": "شہر میں خوراک اور سامان ختم ہونے کی وجہ سے امیدیں ماند پڑنے لگیں۔",
+        "englishTranslation": "The supplies of the Muslim soldiers were exhausted, and the face of hope became hidden from the eye.",
+        "difficultWords": [
+          {
+            "term": "ذخیرے",
+            "meaningUrdu": "سامان یا خوراک"
+          },
+          {
+            "term": "مستور",
+            "meaningUrdu": "چھپا ہوا"
+          }
+        ]
+      },
+      {
+        "verseIndex": 3,
+        "explanationUrdu": "فوجی کمانڈر نے شہر کے وسائل کو جنگی ضروریات کے لیے استعمال کرنے کا حکم دیا۔",
+        "englishTranslation": "Finally, by the order of the commander of the Turkish army, the rules of war became the custom of the city.",
+        "difficultWords": [
+          {
+            "term": "امیرِ عسکرِ تُرکی",
+            "meaningUrdu": "ترک فوج کا کمانڈر"
+          },
+          {
+            "term": "آئینِ جنگ",
+            "meaningUrdu": "جنگ کے اصول"
+          }
+        ]
+      },
+      {
+        "verseIndex": 4,
+        "explanationUrdu": "یہاں ایک استعارہ استعمال ہوا ہے کہ طاقتور شاہین (فوج) کو چڑیا کے دانے (عام شہریوں کے وسائل) پر انحصار کرنا پڑا۔",
+        "englishTranslation": "Everything was transferred to the army's reserves; the falcon became a beggar for the sparrow's grain.",
+        "difficultWords": [
+          {
+            "term": "شاہیں",
+            "meaningUrdu": "باز"
+          },
+          {
+            "term": "گدائے",
+            "meaningUrdu": "مانگنے والا"
+          },
+          {
+            "term": "عُصفور",
+            "meaningUrdu": "چڑیا"
+          }
+        ]
+      },
+      {
+        "verseIndex": 5,
+        "explanationUrdu": "شہر کے عالم نے جب یہ سنا تو وہ شدید غصے اور جلال میں آ گئے۔",
+        "englishTranslation": "But when the jurist of the city heard this, he flared up like the lightning of Mount Sinai.",
+        "difficultWords": [
+          {
+            "term": "فقیہِ شہر",
+            "meaningUrdu": "شہر کا عالمِ دین"
+          },
+          {
+            "term": "صاعقۂ طُور",
+            "meaningUrdu": "کوہِ طور پر گرنے والی بجلی"
+          }
+        ]
+      },
+      {
+        "verseIndex": 6,
+        "explanationUrdu": "فقیہ نے فتویٰ دیا کہ غیر مسلم شہریوں (ذمیوں) کا مال زبردستی لینا جائز نہیں ہے۔",
+        "englishTranslation": "The property of the protected subject is forbidden to the Muslim army; this fatwa became famous throughout the city.",
+        "difficultWords": [
+          {
+            "term": "ذِمّی",
+            "meaningUrdu": "غیر مسلم شہری"
+          },
+          {
+            "term": "فتویٰ",
+            "meaningUrdu": "شرعی حکم"
+          }
+        ]
+      },
+      {
+        "verseIndex": 7,
+        "explanationUrdu": "فوج نے مذہبی حکم کی پاسداری کرتے ہوئے شہریوں کا مال لینے سے گریز کیا۔",
+        "englishTranslation": "The army would not touch the property of Jews and Christians; the Muslim was compelled by the command of God.",
+        "difficultWords": [
+          {
+            "term": "یہود و نصاریٰ",
+            "meaningUrdu": "یہودی اور عیسائی"
+          }
+        ]
+      }
+    ],
+    "reflectionQuestion": "How does the poet balance the military necessity of the army with the moral constraints imposed by the religious scholar?",
+    "takeaway": "The poem illustrates a historical moment where ethical and religious principles were prioritized over immediate military survival during the siege of Adrianople.",
+    "themes": [
+      "War",
+      "Ethics",
+      "Religious Law",
+      "Siege",
+      "Sacrifice"
+    ],
+    "historicalContext": {
+      "period": "1908ء سے (بانگِ درا حصہ سوم)",
+      "place": "Unknown",
+      "summaryUrdu": "یہ نظم بانگِ درا کے تیسرے حصے میں شامل ہے جو ۱۹۰۸ء کے بعد کی تخلیقات پر مشتمل ہے۔ یہ ادَرنہ کے محاصرے کے تاریخی واقعے پر مبنی ہے۔",
+      "summaryEnglish": "This poem is included in the third part of Bang-e-Dara, which contains works from 1908 onwards. It is based on the historical event of the siege of Adrianople.",
+      "confidence": "likely",
+      "sourceNote": "Context derived from the collection title and publication metadata provided by Iqbal Academy Pakistan."
+    },
+    "editorialWarnings": [
+      "The interpretation of 'Shahīn' as the army and 'Usfoor' as the citizens is a metaphorical reading and may vary.",
+      "The historical accuracy of the specific fatwa mentioned in the poem is not verified by external historical records in this document.",
+      "The poem's specific date of composition is not explicitly provided beyond the collection's general timeframe."
+    ]
+  }
+}

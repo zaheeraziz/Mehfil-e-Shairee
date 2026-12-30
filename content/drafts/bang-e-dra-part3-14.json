@@ -1,0 +1,268 @@
+{
+  "schemaVersion": 1,
+  "id": "bang-e-dra-part3-14",
+  "status": "draft",
+  "generatedAt": "2026-12-30T05:31:06.441Z",
+  "generator": {
+    "provider": "google-gemini-ai-studio",
+    "model": "gemini-3.1-flash-lite"
+  },
+  "usage": {
+    "source": "generateContent.usageMetadata",
+    "inputTokens": 1013,
+    "cachedInputTokens": 0,
+    "outputTokens": 1608,
+    "thinkingTokens": 0,
+    "totalTokens": 2621
+  },
+  "cost": {
+    "currency": "USD",
+    "tier": "paid-standard",
+    "inputUsd": 0.00025325,
+    "uncachedInputUsd": 0.00025325,
+    "cachedInputUsd": 0,
+    "outputUsd": 0.002412,
+    "totalUsd": 0.00266525,
+    "rates": {
+      "inputPerMillionTokens": 0.25,
+      "cachedInputPerMillionTokens": 0.025,
+      "outputPerMillionTokens": 1.5,
+      "outputIncludesThinking": true
+    },
+    "pricingCheckedOn": "2026-06-25",
+    "pricingSourceUrl": "https://ai.google.dev/gemini-api/docs/pricing"
+  },
+  "source": {
+    "id": "bang-e-dra-part3-14",
+    "title": "چاند",
+    "sourceUrl": "https://www.allamaiqbal.com/poetry.php?bookbup=22&conType=ur&lang=4&lang_code=ur&orderno=107",
+    "legacySourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bang/text/part03/14.htm",
+    "sequence": 107,
+    "section": {
+      "key": "part3",
+      "kind": "poem",
+      "collection": "بانگِ درا · حصہ سوم (۱۹۰۸ء سے)"
+    },
+    "collection": "بانگِ درا · حصہ سوم (۱۹۰۸ء سے)",
+    "sourceChecked": true,
+    "importStatus": "reviewed_against_iqbal_academy_html",
+    "reviewNotes": [
+      "Promoted from full-book Academy import for batch generation.",
+      "Generated explanation, translation, context, and word meanings still require editorial review before public use."
+    ],
+    "lineCount": 16,
+    "comparedLineCount": 16,
+    "verses": [
+      {
+        "lines": [
+          "اے چاند! حُسن تیرا فطرت کی آبرو ہے",
+          "طوفِ حریمِ خاکی تیری قدیم خو ہے"
+        ],
+        "stanza": 1
+      },
+      {
+        "lines": [
+          "یہ داغ سا جو تیرے سینے میں ہے نمایاں",
+          "عاشق ہے تُو کسی کا، یہ داغِ آرزو ہے؟"
+        ],
+        "stanza": 1
+      },
+      {
+        "lines": [
+          "میں مضطرب زمیں پر، بے تاب تُو فلَک پر",
+          "تُجھ کو بھی جُستجو ہے، مجھ کو بھی جُستجو ہے"
+        ],
+        "stanza": 1
+      },
+      {
+        "lines": [
+          "انساں ہے شمع جس کی، محفل وہی ہے تیری؟",
+          "میں جس طرف رواں ہوں، منزل وہی ہے تیری؟"
+        ],
+        "stanza": 1
+      },
+      {
+        "lines": [
+          "تُو ڈھُونڈتا ہے جس کو تاروں کی خامشی میں",
+          "پوشیدہ ہے وہ شاید غوغائے زندگی میں"
+        ],
+        "stanza": 2
+      },
+      {
+        "lines": [
+          "اِستادہ سرْو میں ہے، سبزے میں سو رہا ہے",
+          "بُلبل میں نغمہ زن ہے، خاموش ہے کلی میں"
+        ],
+        "stanza": 2
+      },
+      {
+        "lines": [
+          "آ! میں تجھے دِکھاؤں رُخسارِ روشن اس کا",
+          "نہروں کے آئنے میں، شبنم کی آرسی میں"
+        ],
+        "stanza": 2
+      },
+      {
+        "lines": [
+          "صحرا و دشت و در میں، کُہسار میں وہی ہے",
+          "انساں کے دل میں، تیرے رُخسار میں وہی ہے"
+        ],
+        "stanza": 2
+      }
+    ],
+    "verification": {
+      "source": "Iqbal Academy Pakistan Unicode HTML",
+      "checkedOn": "2026-12-30",
+      "note": "Promoted from the full-book Academy import for batch generation."
+    }
+  },
+  "annotations": {
+    "verseAnnotations": [
+      {
+        "verseIndex": 0,
+        "explanationUrdu": "شاعر چاند کو مخاطب کر کے کہتا ہے کہ تمہاری خوبصورتی قدرت کی شان ہے اور زمین کے گرد چکر لگانا تمہاری پرانی عادت ہے۔",
+        "englishTranslation": "O Moon! Your beauty is the honor of nature; to circle the earthly sanctuary is your ancient habit.",
+        "difficultWords": [
+          {
+            "term": "آبرو",
+            "meaningUrdu": "عزت، وقار"
+          },
+          {
+            "term": "طوفِ حریمِ خاکی",
+            "meaningUrdu": "زمین کے گرد چکر لگانا"
+          },
+          {
+            "term": "قدیم خو",
+            "meaningUrdu": "پرانی عادت"
+          }
+        ]
+      },
+      {
+        "verseIndex": 1,
+        "explanationUrdu": "شاعر چاند کے داغ کو دیکھ کر سوال کرتا ہے کہ کیا یہ کسی کی محبت کی نشانی یا خواہش کا نشان ہے۔",
+        "englishTranslation": "This mark that is visible on your chest; are you a lover of someone, is this a mark of longing?",
+        "difficultWords": [
+          {
+            "term": "نمایاں",
+            "meaningUrdu": "ظاہر"
+          },
+          {
+            "term": "داغِ آرزو",
+            "meaningUrdu": "خواہش کا نشان"
+          }
+        ]
+      },
+      {
+        "verseIndex": 2,
+        "explanationUrdu": "شاعر کہتا ہے کہ میں زمین پر بے چین ہوں اور تم آسمان پر، ہم دونوں ہی کسی چیز کی تلاش میں ہیں۔",
+        "englishTranslation": "I am restless on earth, you are impatient in the sky; you too are in search, and I too am in search.",
+        "difficultWords": [
+          {
+            "term": "مضطرب",
+            "meaningUrdu": "بے چین"
+          },
+          {
+            "term": "جُستجو",
+            "meaningUrdu": "تلاش"
+          }
+        ]
+      },
+      {
+        "verseIndex": 3,
+        "explanationUrdu": "شاعر پوچھتا ہے کہ کیا تمہاری منزل بھی وہی ہے جہاں انسان کی زندگی کا مرکز ہے؟",
+        "englishTranslation": "Is your gathering the same one whose candle is humanity? Is your destination the same one towards which I am moving?",
+        "difficultWords": [
+          {
+            "term": "محفل",
+            "meaningUrdu": "مجلس"
+          },
+          {
+            "term": "رواں",
+            "meaningUrdu": "چلنے والا"
+          }
+        ]
+      },
+      {
+        "verseIndex": 4,
+        "explanationUrdu": "شاعر کہتا ہے کہ جسے تم ستاروں کی خاموشی میں ڈھونڈ رہے ہو، وہ شاید زندگی کے ہنگاموں میں چھپا ہے۔",
+        "englishTranslation": "The one you are searching for in the silence of the stars, is perhaps hidden in the clamor of life.",
+        "difficultWords": [
+          {
+            "term": "پوشیدہ",
+            "meaningUrdu": "چھپا ہوا"
+          },
+          {
+            "term": "غوغائے زندگی",
+            "meaningUrdu": "زندگی کا شور"
+          }
+        ]
+      },
+      {
+        "verseIndex": 5,
+        "explanationUrdu": "شاعر بتاتا ہے کہ وہ ہستی ہر جگہ موجود ہے، چاہے وہ درخت ہو، گھاس ہو، بلبل کا گیت ہو یا کلی کی خاموشی۔",
+        "englishTranslation": "He is in the standing cypress, he is sleeping in the grass; he is singing in the nightingale, he is silent in the bud.",
+        "difficultWords": [
+          {
+            "term": "اِستادہ",
+            "meaningUrdu": "کھڑا ہوا"
+          },
+          {
+            "term": "نغمہ زن",
+            "meaningUrdu": "گانے والا"
+          }
+        ]
+      },
+      {
+        "verseIndex": 6,
+        "explanationUrdu": "شاعر چاند کو دعوت دیتا ہے کہ وہ اسے اس ہستی کا چہرہ دکھائے جو نہروں اور شبنم میں جھلکتی ہے۔",
+        "englishTranslation": "Come! Let me show you his bright face; in the mirror of the streams, in the reflection of the dew.",
+        "difficultWords": [
+          {
+            "term": "رُخسارِ روشن",
+            "meaningUrdu": "چمکتا ہوا چہرہ"
+          },
+          {
+            "term": "آرسی",
+            "meaningUrdu": "آئینہ"
+          }
+        ]
+      },
+      {
+        "verseIndex": 7,
+        "explanationUrdu": "شاعر کہتا ہے کہ وہ خالق ہر جگہ موجود ہے، چاہے وہ صحرا ہو، پہاڑ ہو، انسان کا دل ہو یا خود چاند کا چہرہ۔",
+        "englishTranslation": "He is in the desert, the wilderness, and the mountains; he is in the heart of man, and in your face.",
+        "difficultWords": [
+          {
+            "term": "صحرا و دشت و در",
+            "meaningUrdu": "ویرانے اور جنگل"
+          },
+          {
+            "term": "کُہسار",
+            "meaningUrdu": "پہاڑی سلسلہ"
+          }
+        ]
+      }
+    ],
+    "reflectionQuestion": "How does the poet bridge the gap between the celestial moon and the earthly human experience in this poem?",
+    "takeaway": "The poem suggests that the search for the Divine or the ultimate truth is a universal experience shared by both the heavens and humanity, and that this truth is manifested in all aspects of nature.",
+    "themes": [
+      "Nature",
+      "Longing",
+      "Pantheism",
+      "Search for Truth"
+    ],
+    "historicalContext": {
+      "period": "1908 onwards",
+      "place": "Unknown",
+      "summaryUrdu": "یہ نظم بانگِ درا کے تیسرے حصے میں شامل ہے جو ۱۹۰۸ء کے بعد کی تخلیقات پر مشتمل ہے۔",
+      "summaryEnglish": "This poem is included in the third part of Bang-e-Dara, which consists of works written from 1908 onwards.",
+      "confidence": "likely",
+      "sourceNote": "Context derived from the collection title provided in the metadata."
+    },
+    "editorialWarnings": [
+      "The interpretation of the 'mark' on the moon as a symbol of longing is a literary reading and not a literal fact.",
+      "The identification of the 'searched entity' as the Divine is a common thematic interpretation in Iqbal's poetry but remains an interpretive choice.",
+      "The poem's exact date of composition is not provided in the source metadata, only the collection's timeframe."
+    ]
+  }
+}

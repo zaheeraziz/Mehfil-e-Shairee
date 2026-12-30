@@ -1,0 +1,313 @@
+{
+  "schemaVersion": 1,
+  "id": "bang-e-dra-part1-43",
+  "status": "draft",
+  "generatedAt": "2026-12-30T05:04:59.169Z",
+  "generator": {
+    "provider": "google-gemini-ai-studio",
+    "model": "gemini-3.1-flash-lite"
+  },
+  "usage": {
+    "source": "generateContent.usageMetadata",
+    "inputTokens": 1050,
+    "cachedInputTokens": 0,
+    "outputTokens": 1887,
+    "thinkingTokens": 0,
+    "totalTokens": 2937
+  },
+  "cost": {
+    "currency": "USD",
+    "tier": "paid-standard",
+    "inputUsd": 0.0002625,
+    "uncachedInputUsd": 0.0002625,
+    "cachedInputUsd": 0,
+    "outputUsd": 0.0028305,
+    "totalUsd": 0.0030930000000000003,
+    "rates": {
+      "inputPerMillionTokens": 0.25,
+      "cachedInputPerMillionTokens": 0.025,
+      "outputPerMillionTokens": 1.5,
+      "outputIncludesThinking": true
+    },
+    "pricingCheckedOn": "2026-06-25",
+    "pricingSourceUrl": "https://ai.google.dev/gemini-api/docs/pricing"
+  },
+  "source": {
+    "id": "bang-e-dra-part1-43",
+    "title": "نیا شِوالا",
+    "sourceUrl": "https://www.allamaiqbal.com/poetry.php?bookbup=22&conType=ur&lang=4&lang_code=ur&orderno=43",
+    "legacySourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bang/text/part01/43.htm",
+    "sequence": 43,
+    "section": {
+      "key": "part1",
+      "kind": "poem",
+      "collection": "بانگِ درا · حصہ اول (۱۹۰۵ء تک)"
+    },
+    "collection": "بانگِ درا · حصہ اول (۱۹۰۵ء تک)",
+    "sourceChecked": true,
+    "importStatus": "reviewed_against_iqbal_academy_html",
+    "reviewNotes": [
+      "Promoted from full-book Academy import for batch generation.",
+      "Generated explanation, translation, context, and word meanings still require editorial review before public use."
+    ],
+    "lineCount": 18,
+    "comparedLineCount": 18,
+    "verses": [
+      {
+        "lines": [
+          "سچ کہہ دوں اے برہمن! گر تو بُرا نہ مانے",
+          "تیرے صنم کدوں کے بُت ہو گئے پُرانے"
+        ],
+        "stanza": 1
+      },
+      {
+        "lines": [
+          "اپنوں سے بَیر رکھنا تو نے بُتوں سے سیکھا",
+          "جنگ و جدَل سِکھایا واعظ کو بھی خدا نے"
+        ],
+        "stanza": 1
+      },
+      {
+        "lines": [
+          "تنگ آ کے میں نے آخر دَیر و حرم کو چھوڑا",
+          "واعظ کا وعظ چھوڑا، چھوڑے ترے فسانے"
+        ],
+        "stanza": 1
+      },
+      {
+        "lines": [
+          "پتھّر کی مُورتوں میں سمجھا ہے تُو خدا ہے",
+          "خاکِ وطن کا مجھ کو ہر ذرّہ دیوتا ہے"
+        ],
+        "stanza": 1
+      },
+      {
+        "lines": [
+          "آ، غیریت کے پردے اک بار پھر اُٹھا دیں",
+          "بِچھڑوں کو پھر مِلا دیں نقشِ دُوئی مٹا دیں"
+        ],
+        "stanza": 2
+      },
+      {
+        "lines": [
+          "سُونی پڑی ہوئی ہے مدّت سے دل کی بستی",
+          "آ، اک نیا شِوالا اس دیس میں بنا دیں"
+        ],
+        "stanza": 2
+      },
+      {
+        "lines": [
+          "دنیا کے تیرتھوں سے اونچا ہو اپنا تیرتھ",
+          "دامانِ آسماں سے اس کا کلَس مِلا دیں"
+        ],
+        "stanza": 2
+      },
+      {
+        "lines": [
+          "ہر صبح اُٹھ کے گائیں منتر وہ مٹیھے مٹیھے",
+          "سارے پُجاریوں کو مے پِیت کی پلا دیں"
+        ],
+        "stanza": 2
+      },
+      {
+        "lines": [
+          "شکتی بھی، شانتی بھی بھگتوں کے گیت میں ہے",
+          "دھرتی کے باسیوں کی مُکتی پریت میں ہے"
+        ],
+        "stanza": 2
+      }
+    ],
+    "verification": {
+      "source": "Iqbal Academy Pakistan Unicode HTML",
+      "checkedOn": "2026-12-30",
+      "note": "Promoted from the full-book Academy import for batch generation."
+    }
+  },
+  "annotations": {
+    "verseAnnotations": [
+      {
+        "verseIndex": 0,
+        "explanationUrdu": "شاعر برہمن سے مخاطب ہو کر کہتا ہے کہ اگر آپ برا نہ مانیں تو ایک سچائی بیان کروں کہ آپ کے مندروں میں موجود بت اب اپنی افادیت کھو چکے ہیں۔",
+        "englishTranslation": "If you do not mind, O Brahmin, I will tell you the truth: the idols in your temples have become old.",
+        "difficultWords": [
+          {
+            "term": "برہمن",
+            "meaningUrdu": "ہندو پنڈت"
+          },
+          {
+            "term": "صنم کدوں",
+            "meaningUrdu": "مندر"
+          },
+          {
+            "term": "بُت",
+            "meaningUrdu": "مورتیاں"
+          }
+        ]
+      },
+      {
+        "verseIndex": 1,
+        "explanationUrdu": "شاعر کا خیال ہے کہ مذہبی تعصب اور آپس کی لڑائیاں انسانوں نے اپنے مذہبی پیشواؤں اور بتوں سے سیکھی ہیں۔",
+        "englishTranslation": "You learned to bear enmity towards your own from idols; God has taught war and strife even to the preacher.",
+        "difficultWords": [
+          {
+            "term": "بَیر",
+            "meaningUrdu": "دشمنی"
+          },
+          {
+            "term": "جنگ و جدَل",
+            "meaningUrdu": "لڑائی جھگڑا"
+          },
+          {
+            "term": "واعظ",
+            "meaningUrdu": "وعظ کرنے والا"
+          }
+        ]
+      },
+      {
+        "verseIndex": 2,
+        "explanationUrdu": "شاعر کہتا ہے کہ میں نے تنگ آ کر مذہبی مقامات اور واعظوں کی باتوں سے کنارہ کشی اختیار کر لی ہے۔",
+        "englishTranslation": "Tired at last, I left the temple and the sanctuary; I left the preacher's sermon and left your tales.",
+        "difficultWords": [
+          {
+            "term": "دَیر",
+            "meaningUrdu": "مندر"
+          },
+          {
+            "term": "حرم",
+            "meaningUrdu": "مسجد"
+          },
+          {
+            "term": "فسانے",
+            "meaningUrdu": "کہانیاں"
+          }
+        ]
+      },
+      {
+        "verseIndex": 3,
+        "explanationUrdu": "شاعر بتوں کی پوجا کے بجائے اپنی وطن کی مٹی کے ہر ذرے کو مقدس ماننے کا نظریہ پیش کرتا ہے۔",
+        "englishTranslation": "You consider God to be in stone images; to me, every particle of the homeland's dust is a deity.",
+        "difficultWords": [
+          {
+            "term": "مُورتوں",
+            "meaningUrdu": "تصویریں یا بت"
+          },
+          {
+            "term": "خاکِ وطن",
+            "meaningUrdu": "وطن کی مٹی"
+          },
+          {
+            "term": "دیوتا",
+            "meaningUrdu": "خدا یا معبود"
+          }
+        ]
+      },
+      {
+        "verseIndex": 4,
+        "explanationUrdu": "شاعر لوگوں کو دعوت دیتا ہے کہ وہ مذہبی تفریق کے پردے ہٹا کر آپس میں اتحاد قائم کریں۔",
+        "englishTranslation": "Come, let us lift the veils of otherness once again; let us unite those who are separated and erase the marks of duality.",
+        "difficultWords": [
+          {
+            "term": "غیریت",
+            "meaningUrdu": "بیگانگی"
+          },
+          {
+            "term": "بِچھڑوں",
+            "meaningUrdu": "الگ ہونے والے"
+          },
+          {
+            "term": "نقشِ دُوئی",
+            "meaningUrdu": "دوئی کا نشان"
+          }
+        ]
+      },
+      {
+        "verseIndex": 5,
+        "explanationUrdu": "شاعر ایک نئے روحانی مرکز کی تعمیر کی بات کرتا ہے جہاں محبت اور اتحاد کا درس دیا جائے۔",
+        "englishTranslation": "The settlement of the heart has been desolate for a long time; come, let us build a new temple in this land.",
+        "difficultWords": [
+          {
+            "term": "سُونی",
+            "meaningUrdu": "ویران"
+          },
+          {
+            "term": "شِوالا",
+            "meaningUrdu": "شیو کا مندر"
+          }
+        ]
+      },
+      {
+        "verseIndex": 6,
+        "explanationUrdu": "شاعر ایک ایسے بلند مقام کی خواہش کرتا ہے جو آسمان کو چھو لے، یعنی جس کی روحانی بلندی بے مثال ہو۔",
+        "englishTranslation": "Let our place of worship be higher than the world's pilgrimage sites; let us make its pinnacle touch the hem of the sky.",
+        "difficultWords": [
+          {
+            "term": "تیرتھوں",
+            "meaningUrdu": "مقدس مقامات"
+          },
+          {
+            "term": "کلَس",
+            "meaningUrdu": "مندر کا گنبد یا چوٹی"
+          }
+        ]
+      },
+      {
+        "verseIndex": 7,
+        "explanationUrdu": "یہاں شاعر محبت کے جام پلانے کی بات کرتا ہے تاکہ نفرتیں ختم ہو سکیں۔",
+        "englishTranslation": "Every morning let us rise and sing those sweet mantras; let us give all the worshippers the wine of love to drink.",
+        "difficultWords": [
+          {
+            "term": "منتر",
+            "meaningUrdu": "مذہبی کلمات"
+          },
+          {
+            "term": "پُجاریوں",
+            "meaningUrdu": "عبادت کرنے والے"
+          },
+          {
+            "term": "مے پِیت",
+            "meaningUrdu": "محبت کی شراب"
+          }
+        ]
+      },
+      {
+        "verseIndex": 8,
+        "explanationUrdu": "شاعر کا ماننا ہے کہ طاقت اور سکون کا اصل سرچشمہ محبت اور انسانیت میں پوشیدہ ہے۔",
+        "englishTranslation": "Strength and peace are both in the songs of the devotees; the salvation of the earth's inhabitants lies in love.",
+        "difficultWords": [
+          {
+            "term": "شکتی",
+            "meaningUrdu": "طاقت"
+          },
+          {
+            "term": "شانتی",
+            "meaningUrdu": "سکون"
+          },
+          {
+            "term": "مُکتی",
+            "meaningUrdu": "نجات"
+          }
+        ]
+      }
+    ],
+    "reflectionQuestion": "How does the poet redefine the concept of a 'temple' or 'sacred place' in this poem compared to traditional religious structures?",
+    "takeaway": "The poem advocates for national unity and human love, suggesting that true spirituality is found in the service of one's homeland and fellow human beings rather than in sectarian divisions.",
+    "themes": [
+      "Nationalism",
+      "Religious Harmony",
+      "Humanism",
+      "Unity"
+    ],
+    "historicalContext": {
+      "period": "1905ء تک",
+      "place": "Unknown",
+      "summaryUrdu": "یہ نظم بانگِ درا کے پہلے حصے میں شامل ہے جو ۱۹۰۵ء تک کی شاعری پر مشتمل ہے۔",
+      "summaryEnglish": "This poem is included in the first part of Bang-e-Dara, which covers poetry written up to 1905.",
+      "confidence": "likely",
+      "sourceNote": "Context derived from the collection title 'بانگِ درا · حصہ اول (۱۹۰۵ء تک)'."
+    },
+    "editorialWarnings": [
+      "The interpretation of 'Shivala' as a metaphor for national unity is a common literary reading but remains an interpretation.",
+      "The historical context is based on the collection's publication timeline, not specific archival evidence for the poem's composition date."
+    ]
+  }
+}

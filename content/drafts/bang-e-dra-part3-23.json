@@ -1,0 +1,545 @@
+{
+  "schemaVersion": 1,
+  "id": "bang-e-dra-part3-23",
+  "status": "draft",
+  "generatedAt": "2026-12-30T05:31:59.017Z",
+  "generator": {
+    "provider": "google-gemini-ai-studio",
+    "model": "gemini-3.1-flash-lite"
+  },
+  "usage": {
+    "source": "generateContent.usageMetadata",
+    "inputTokens": 1386,
+    "cachedInputTokens": 0,
+    "outputTokens": 3524,
+    "thinkingTokens": 0,
+    "totalTokens": 4910
+  },
+  "cost": {
+    "currency": "USD",
+    "tier": "paid-standard",
+    "inputUsd": 0.0003465,
+    "uncachedInputUsd": 0.0003465,
+    "cachedInputUsd": 0,
+    "outputUsd": 0.005286,
+    "totalUsd": 0.0056325,
+    "rates": {
+      "inputPerMillionTokens": 0.25,
+      "cachedInputPerMillionTokens": 0.025,
+      "outputPerMillionTokens": 1.5,
+      "outputIncludesThinking": true
+    },
+    "pricingCheckedOn": "2026-06-25",
+    "pricingSourceUrl": "https://ai.google.dev/gemini-api/docs/pricing"
+  },
+  "source": {
+    "id": "bang-e-dra-part3-23",
+    "title": "غرّۂ شوّال یا ہلالِ عید",
+    "sourceUrl": "https://www.allamaiqbal.com/poetry.php?bookbup=22&conType=ur&lang=4&lang_code=ur&orderno=116",
+    "legacySourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bang/text/part03/23.htm",
+    "sequence": 116,
+    "section": {
+      "key": "part3",
+      "kind": "poem",
+      "collection": "بانگِ درا · حصہ سوم (۱۹۰۸ء سے)"
+    },
+    "collection": "بانگِ درا · حصہ سوم (۱۹۰۸ء سے)",
+    "sourceChecked": true,
+    "importStatus": "reviewed_against_iqbal_academy_html",
+    "reviewNotes": [
+      "Promoted from full-book Academy import for batch generation.",
+      "Generated explanation, translation, context, and word meanings still require editorial review before public use."
+    ],
+    "lineCount": 36,
+    "comparedLineCount": 36,
+    "verses": [
+      {
+        "lines": [
+          "غرّۂ شوّال! اے نُورِ نگاہِ روزہ‌دار",
+          "آ کہ تھے تیرے لیے مسلم سراپا انتظار"
+        ],
+        "stanza": 1
+      },
+      {
+        "lines": [
+          "تیری پیشانی پہ تحریرِ پیامِ عید ہے",
+          "شام تیری کیا ہے، صُبحِ عیش کی تمہید ہے"
+        ],
+        "stanza": 1
+      },
+      {
+        "lines": [
+          "سرگزشتِ ملّتِ بیضا کا تُو آئینہ ہے",
+          "اے مہِ نو! ہم کو تجھ سے اُلفتِ دیرینہ ہے"
+        ],
+        "stanza": 1
+      },
+      {
+        "lines": [
+          "جس علَم کے سائے میں تیغ آزما ہوتے تھے ہم",
+          "دُشمنوں کے خُون سے رنگیں قبا ہوتے تھے ہم"
+        ],
+        "stanza": 1
+      },
+      {
+        "lines": [
+          "تیری قسمت میں ہم آغوشی اُسی رایت کی ہے",
+          "حُسنِ روز افزوں سے تیرے آبرو ملّت کی ہے"
+        ],
+        "stanza": 1
+      },
+      {
+        "lines": [
+          "آشنا پرور ہے قوم اپنی، وفا آئِیں ترا",
+          "ہے محبّت خیز یہ پیراہنِ سیمیں ترا"
+        ],
+        "stanza": 1
+      },
+      {
+        "lines": [
+          "اَوجِ گردُوں سے ذرا دنیا کی بستی دیکھ لے",
+          "اپنی رفعت سے ہمارے گھر کی پستی دیکھ لے!"
+        ],
+        "stanza": 1
+      },
+      {
+        "lines": [
+          "قافلے دیکھ اور اُن کی برق رفتاری بھی دیکھ",
+          "رہروِ درماندہ کی منزل سے بیزاری بھی دیکھ"
+        ],
+        "stanza": 2
+      },
+      {
+        "lines": [
+          "دیکھ کر تجھ کو اُفُق پر ہم لُٹاتے تھے گُہر",
+          "اے تہی ساغر! ہماری آج ناداری بھی دیکھ"
+        ],
+        "stanza": 2
+      },
+      {
+        "lines": [
+          "فرقہ آرائی کی زنجیروں میں ہیں مسلم اسیر",
+          "اپنی آزادی بھی دیکھ، ان کی گرفتاری بھی دیکھ"
+        ],
+        "stanza": 2
+      },
+      {
+        "lines": [
+          "دیکھ مسجد میں شکستِ رشتۂ تسبیحِ شیخ",
+          "بُت کدے میں برہمن کی پختہ زُنّاری بھی دیکھ"
+        ],
+        "stanza": 2
+      },
+      {
+        "lines": [
+          "کافروں کی مسلم آئینی کا بھی نظّارہ کر",
+          "اور اپنے مسلموں کی مسلم آزاری بھی دیکھ"
+        ],
+        "stanza": 2
+      },
+      {
+        "lines": [
+          "بارشِ سنگِ حوادث کا تماشائی بھی ہو",
+          "اُمّتِ مرحوم کی آئینہ دیواری بھی دیکھ"
+        ],
+        "stanza": 2
+      },
+      {
+        "lines": [
+          "ہاں، تملُّق پیشگی دیکھ آبُرو والوں کی تُو",
+          "اور جو بے آبُرو تھے، اُن کی خود داری بھی دیکھ"
+        ],
+        "stanza": 2
+      },
+      {
+        "lines": [
+          "جس کو ہم نے آشنا لُطفِ تکلّم سے کِیا",
+          "اُس حریفِ بے زباں کی گرم گُفتاری بھی دیکھ"
+        ],
+        "stanza": 2
+      },
+      {
+        "lines": [
+          "سازِ عشرت کی صدا مغرب کے ایوانوں میں سُن",
+          "اور ایراں میں ذرا ماتم کی تیّاری بھی دیکھ"
+        ],
+        "stanza": 2
+      },
+      {
+        "lines": [
+          "چاک کر دی تُرکِ ناداں نے خلافت کی قبا",
+          "سادگی مسلم کی دیکھ، اَوروں کی عیّاری بھی دیکھ"
+        ],
+        "stanza": 2
+      },
+      {
+        "lines": [
+          "صُورتِ آئینہ سب کچھ دیکھ اور خاموش رہ",
+          "شورشِ امروز میں محوِ سرودِ دوش رہ"
+        ],
+        "stanza": 2
+      }
+    ],
+    "verification": {
+      "source": "Iqbal Academy Pakistan Unicode HTML",
+      "checkedOn": "2026-12-30",
+      "note": "Promoted from the full-book Academy import for batch generation."
+    }
+  },
+  "annotations": {
+    "verseAnnotations": [
+      {
+        "verseIndex": 0,
+        "explanationUrdu": "شاعر ہلالِ عید کو مخاطب کر کے کہتا ہے کہ تمہارا ظہور روزہ داروں کی آنکھوں کے لیے نور کا باعث ہے اور مسلمان تمہارے منتظر تھے۔",
+        "englishTranslation": "O first of Shawwal! O light of the fasting person's sight, come, for the Muslims were entirely in wait for you.",
+        "difficultWords": [
+          {
+            "term": "غرّۂ شوّال",
+            "meaningUrdu": "یکم شوّال کا چاند"
+          },
+          {
+            "term": "نُورِ نگاہِ",
+            "meaningUrdu": "آنکھوں کی روشنی"
+          },
+          {
+            "term": "سراپا",
+            "meaningUrdu": "مکمل طور پر"
+          }
+        ]
+      },
+      {
+        "verseIndex": 1,
+        "explanationUrdu": "تمہاری آمد عید کی خوشخبری لاتی ہے اور تمہاری شام عید کی صبح کی تیاری کی مانند ہے۔",
+        "englishTranslation": "On your forehead is the inscription of the message of Eid; what is your evening, it is the prelude to the morning of joy.",
+        "difficultWords": [
+          {
+            "term": "پیشانی",
+            "meaningUrdu": "ماتھا"
+          },
+          {
+            "term": "تحریرِ",
+            "meaningUrdu": "لکھا ہوا"
+          },
+          {
+            "term": "تمہید",
+            "meaningUrdu": "ابتدا یا تیاری"
+          }
+        ]
+      },
+      {
+        "verseIndex": 2,
+        "explanationUrdu": "تم مسلمانوں کی تاریخ کے گواہ ہو، اس لیے ہمیں تم سے پرانی محبت ہے۔",
+        "englishTranslation": "You are the mirror of the history of the enlightened nation; O new moon! We have an ancient affection for you.",
+        "difficultWords": [
+          {
+            "term": "سرگزشتِ",
+            "meaningUrdu": "تاریخ یا کہانی"
+          },
+          {
+            "term": "ملّتِ بیضا",
+            "meaningUrdu": "روشن ملت (مسلمان)"
+          },
+          {
+            "term": "اُلفتِ دیرینہ",
+            "meaningUrdu": "پرانی محبت"
+          }
+        ]
+      },
+      {
+        "verseIndex": 3,
+        "explanationUrdu": "تم ان زمانوں کے گواہ ہو جب مسلمان فاتح تھے اور دشمنوں کے خلاف لڑتے تھے۔",
+        "englishTranslation": "Under the shadow of the flag where we used to practice the sword, we used to be stained with the blood of enemies.",
+        "difficultWords": [
+          {
+            "term": "علَم",
+            "meaningUrdu": "جھنڈا"
+          },
+          {
+            "term": "تیغ آزما",
+            "meaningUrdu": "تلوار چلانے والے"
+          },
+          {
+            "term": "قبا",
+            "meaningUrdu": "لباس"
+          }
+        ]
+      },
+      {
+        "verseIndex": 4,
+        "explanationUrdu": "تمہاری بلندی مسلمانوں کی عزت کا باعث ہے کیونکہ تم اسی اسلامی پرچم کے ساتھ جڑے ہو۔",
+        "englishTranslation": "In your destiny is the embrace of that same banner; from your ever-increasing beauty is the honor of the nation.",
+        "difficultWords": [
+          {
+            "term": "ہم آغوشی",
+            "meaningUrdu": "گلے ملنا"
+          },
+          {
+            "term": "رایت",
+            "meaningUrdu": "جھنڈا"
+          },
+          {
+            "term": "روز افزوں",
+            "meaningUrdu": "روز بڑھنے والا"
+          }
+        ]
+      },
+      {
+        "verseIndex": 5,
+        "explanationUrdu": "تمہاری چمک اور وفا مسلمانوں کی فطرت سے مطابقت رکھتی ہے۔",
+        "englishTranslation": "Our nation is a lover of acquaintances, and your way is loyalty; this silver garment of yours is full of love.",
+        "difficultWords": [
+          {
+            "term": "آشنا پرور",
+            "meaningUrdu": "دوستوں کو نوازنے والا"
+          },
+          {
+            "term": "پیراہنِ سیمیں",
+            "meaningUrdu": "چاندی جیسا لباس"
+          }
+        ]
+      },
+      {
+        "verseIndex": 6,
+        "explanationUrdu": "شاعر چاند سے کہتا ہے کہ آسمان سے زمین پر مسلمانوں کی موجودہ پستی کا مشاہدہ کرے۔",
+        "englishTranslation": "From the height of the sky, look a little at the settlement of the world; from your loftiness, look at the lowliness of our home!",
+        "difficultWords": [
+          {
+            "term": "اَوجِ گردُوں",
+            "meaningUrdu": "آسمان کی بلندی"
+          },
+          {
+            "term": "رفعت",
+            "meaningUrdu": "اونچائی"
+          },
+          {
+            "term": "پستی",
+            "meaningUrdu": "نیچائی"
+          }
+        ]
+      },
+      {
+        "verseIndex": 7,
+        "explanationUrdu": "مسلمانوں کے قافلے کی تیز رفتاری اور تھکے ہوئے مسافروں کی مایوسی کا موازنہ کرو۔",
+        "englishTranslation": "See the caravans and also see their lightning speed; also see the weary traveler's aversion to the destination.",
+        "difficultWords": [
+          {
+            "term": "برق رفتاری",
+            "meaningUrdu": "بجلی جیسی تیزی"
+          },
+          {
+            "term": "رہروِ درماندہ",
+            "meaningUrdu": "تھکا ہوا مسافر"
+          },
+          {
+            "term": "بیزاری",
+            "meaningUrdu": "ناپسندیدگی"
+          }
+        ]
+      },
+      {
+        "verseIndex": 8,
+        "explanationUrdu": "ہم پہلے تم پر خوشی کے گہر نچھاور کرتے تھے، اب ہماری غربت دیکھو۔",
+        "englishTranslation": "Seeing you on the horizon, we used to scatter pearls; O empty cup! Look at our poverty today as well.",
+        "difficultWords": [
+          {
+            "term": "اُفُق",
+            "meaningUrdu": "افق"
+          },
+          {
+            "term": "گُہر",
+            "meaningUrdu": "موتی"
+          },
+          {
+            "term": "تہی ساغر",
+            "meaningUrdu": "خالی پیالہ"
+          }
+        ]
+      },
+      {
+        "verseIndex": 9,
+        "explanationUrdu": "مسلمان فرقہ واریت میں قید ہیں، تم اپنی آزادی اور ان کی گرفتاری کا فرق دیکھو۔",
+        "englishTranslation": "Muslims are prisoners in the chains of sectarianism; see your own freedom, and see their imprisonment.",
+        "difficultWords": [
+          {
+            "term": "فرقہ آرائی",
+            "meaningUrdu": "گروہ بندی"
+          },
+          {
+            "term": "اسیر",
+            "meaningUrdu": "قیدی"
+          },
+          {
+            "term": "گرفتاری",
+            "meaningUrdu": "قید"
+          }
+        ]
+      },
+      {
+        "verseIndex": 10,
+        "explanationUrdu": "مسجد میں تسبیح ٹوٹ رہی ہے اور بت کدے میں برہمن کا عقیدہ مضبوط ہے۔",
+        "englishTranslation": "See in the mosque the breaking of the string of the Sheikh's rosary; and in the temple, see the firm sacred thread of the Brahmin.",
+        "difficultWords": [
+          {
+            "term": "شکستِ رشتۂ تسبیح",
+            "meaningUrdu": "تسبیح کے دھاگے کا ٹوٹنا"
+          },
+          {
+            "term": "بُت کدے",
+            "meaningUrdu": "مندر"
+          },
+          {
+            "term": "پختہ زُنّاری",
+            "meaningUrdu": "مضبوط عقیدہ"
+          }
+        ]
+      },
+      {
+        "verseIndex": 11,
+        "explanationUrdu": "غیر مسلموں کا نظم و ضبط اور مسلمانوں کا آپس میں ایک دوسرے پر ظلم دیکھو۔",
+        "englishTranslation": "Also observe the orderliness of the infidels, and see the oppression of Muslims by our own Muslims.",
+        "difficultWords": [
+          {
+            "term": "مسلم آئینی",
+            "meaningUrdu": "قانون کی پابندی"
+          },
+          {
+            "term": "مسلم آزاری",
+            "meaningUrdu": "مسلمانوں کو ستانا"
+          }
+        ]
+      },
+      {
+        "verseIndex": 12,
+        "explanationUrdu": "مسلمانوں پر آنے والی مصیبتیں اور ان کی بے بسی کا تماشا دیکھو۔",
+        "englishTranslation": "Be a spectator of the rain of stones of accidents; also see the mirror-like wall (fragility) of the deceased nation.",
+        "difficultWords": [
+          {
+            "term": "بارشِ سنگِ حوادث",
+            "meaningUrdu": "مصیبتوں کی بارش"
+          },
+          {
+            "term": "تماشائی",
+            "meaningUrdu": "دیکھنے والا"
+          },
+          {
+            "term": "آئینہ دیواری",
+            "meaningUrdu": "شیشے جیسی کمزوری"
+          }
+        ]
+      },
+      {
+        "verseIndex": 13,
+        "explanationUrdu": "عزت داروں کی خوشامد اور بے عزت لوگوں کی خودداری کا موازنہ کرو۔",
+        "englishTranslation": "Yes, see the sycophancy of the honorable ones, and see the self-respect of those who were dishonored.",
+        "difficultWords": [
+          {
+            "term": "تملُّق پیشگی",
+            "meaningUrdu": "خوشامد کرنا"
+          },
+          {
+            "term": "آبُرو",
+            "meaningUrdu": "عزت"
+          },
+          {
+            "term": "خود داری",
+            "meaningUrdu": "غیرت"
+          }
+        ]
+      },
+      {
+        "verseIndex": 14,
+        "explanationUrdu": "جسے ہم نے بولنا سکھایا، اب وہ ہمارے خلاف بول رہا ہے۔",
+        "englishTranslation": "The one whom we made familiar with the pleasure of speech, see the heated speech of that silent rival.",
+        "difficultWords": [
+          {
+            "term": "آشنا",
+            "meaningUrdu": "واقف"
+          },
+          {
+            "term": "حریف",
+            "meaningUrdu": "دشمن"
+          },
+          {
+            "term": "گرم گُفتاری",
+            "meaningUrdu": "تیز بولنا"
+          }
+        ]
+      },
+      {
+        "verseIndex": 15,
+        "explanationUrdu": "مغرب کی خوشیاں اور ایران کے حالات کا موازنہ کرو۔",
+        "englishTranslation": "Hear the sound of the instrument of joy in the mansions of the West, and see a little preparation for mourning in Iran.",
+        "difficultWords": [
+          {
+            "term": "سازِ عشرت",
+            "meaningUrdu": "خوشی کا ساز"
+          },
+          {
+            "term": "ایوانوں",
+            "meaningUrdu": "محلات"
+          },
+          {
+            "term": "ماتم",
+            "meaningUrdu": "غم"
+          }
+        ]
+      },
+      {
+        "verseIndex": 16,
+        "explanationUrdu": "ترکوں کی نادانی اور دوسروں کی چالاکی کا مشاہدہ کرو۔",
+        "englishTranslation": "The ignorant Turk tore the garment of the Caliphate; see the simplicity of the Muslim, and see the cunning of others.",
+        "difficultWords": [
+          {
+            "term": "خلافت",
+            "meaningUrdu": "خلافت"
+          },
+          {
+            "term": "عیّاری",
+            "meaningUrdu": "چالاکی"
+          }
+        ]
+      },
+      {
+        "verseIndex": 17,
+        "explanationUrdu": "آئینے کی طرح سب کچھ دیکھ کر خاموش رہو اور ماضی کے گیتوں میں کھوئے رہو۔",
+        "englishTranslation": "Like a mirror, see everything and remain silent; remain absorbed in the songs of the past amidst the turmoil of today.",
+        "difficultWords": [
+          {
+            "term": "صُورتِ آئینہ",
+            "meaningUrdu": "آئینے کی طرح"
+          },
+          {
+            "term": "شورشِ امروز",
+            "meaningUrdu": "آج کا ہنگامہ"
+          },
+          {
+            "term": "سرودِ دوش",
+            "meaningUrdu": "ماضی کے گیت"
+          }
+        ]
+      }
+    ],
+    "reflectionQuestion": "How does the poet use the symbol of the new moon to contrast the past glory of the Muslim world with its contemporary state of decline?",
+    "takeaway": "The poem serves as a critical reflection on the socio-political fragmentation of the Muslim world, urging a return to self-awareness and historical consciousness.",
+    "themes": [
+      "Historical decline",
+      "Social fragmentation",
+      "Self-reflection",
+      "Loss of identity",
+      "Comparison of past and present"
+    ],
+    "historicalContext": {
+      "period": "1908",
+      "place": "Unknown",
+      "summaryUrdu": "یہ نظم بانگِ درا کے تیسرے حصے میں شامل ہے جو ۱۹۰۸ء کے بعد کے کلام پر مشتمل ہے۔",
+      "summaryEnglish": "This poem is included in the third part of Bang-e-Dara, which contains works from 1908 onwards.",
+      "confidence": "likely",
+      "sourceNote": "Context derived from the collection title and publication metadata provided."
+    },
+    "editorialWarnings": [
+      "The interpretation of 'Turk-e-Nadan' and 'Khilafat' refers to specific historical events regarding the Ottoman Empire which require external historical knowledge for full comprehension.",
+      "The poem uses highly metaphorical language; the meanings provided are lexical and do not exhaust the philosophical depth of Iqbal's critique.",
+      "The distinction between 'Muslim' and 'Kafir' in the text is used in a specific socio-political context of the early 20th century and should be read as a critique of internal decay rather than purely theological judgment."
+    ]
+  }
+}

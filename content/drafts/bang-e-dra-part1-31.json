@@ -1,0 +1,219 @@
+{
+  "schemaVersion": 1,
+  "id": "bang-e-dra-part1-31",
+  "status": "draft",
+  "generatedAt": "2026-12-30T05:02:49.348Z",
+  "generator": {
+    "provider": "google-gemini-ai-studio",
+    "model": "gemini-3.1-flash-lite"
+  },
+  "usage": {
+    "source": "generateContent.usageMetadata",
+    "inputTokens": 907,
+    "cachedInputTokens": 0,
+    "outputTokens": 1305,
+    "thinkingTokens": 0,
+    "totalTokens": 2212
+  },
+  "cost": {
+    "currency": "USD",
+    "tier": "paid-standard",
+    "inputUsd": 0.00022675,
+    "uncachedInputUsd": 0.00022675,
+    "cachedInputUsd": 0,
+    "outputUsd": 0.0019575,
+    "totalUsd": 0.00218425,
+    "rates": {
+      "inputPerMillionTokens": 0.25,
+      "cachedInputPerMillionTokens": 0.025,
+      "outputPerMillionTokens": 1.5,
+      "outputIncludesThinking": true
+    },
+    "pricingCheckedOn": "2026-06-25",
+    "pricingSourceUrl": "https://ai.google.dev/gemini-api/docs/pricing"
+  },
+  "source": {
+    "id": "bang-e-dra-part1-31",
+    "title": "موجِ دریا",
+    "sourceUrl": "https://www.allamaiqbal.com/poetry.php?bookbup=22&conType=ur&lang=4&lang_code=ur&orderno=31",
+    "legacySourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bang/text/part01/31.htm",
+    "sequence": 31,
+    "section": {
+      "key": "part1",
+      "kind": "poem",
+      "collection": "بانگِ درا · حصہ اول (۱۹۰۵ء تک)"
+    },
+    "collection": "بانگِ درا · حصہ اول (۱۹۰۵ء تک)",
+    "sourceChecked": true,
+    "importStatus": "reviewed_against_iqbal_academy_html",
+    "reviewNotes": [
+      "Promoted from full-book Academy import for batch generation.",
+      "Generated explanation, translation, context, and word meanings still require editorial review before public use."
+    ],
+    "lineCount": 12,
+    "comparedLineCount": 12,
+    "verses": [
+      {
+        "lines": [
+          "مضطرب رکھتا ہے میرا دلِ بے تاب مجھے",
+          "عینِ ہستی ہے تڑپ صورتِ سیماب مجھے"
+        ],
+        "stanza": 1
+      },
+      {
+        "lines": [
+          "موج ہے نام مرا، بحر ہے پایاب مجھے",
+          "ہو نہ زنجیر کبھی حلقۂ گِرداب مجھے"
+        ],
+        "stanza": 1
+      },
+      {
+        "lines": [
+          "آب میں مثلِ ہوا جاتا ہے توسَن میرا",
+          "خارِ ماہی سے نہ اٹکا کبھی دامن میرا"
+        ],
+        "stanza": 1
+      },
+      {
+        "lines": [
+          "میں اچھلتی ہوں کبھی جذبِ مہِ کامل سے",
+          "جوش میں سر کو پٹکتی ہوں کبھی ساحل سے"
+        ],
+        "stanza": 2
+      },
+      {
+        "lines": [
+          "ہوں وہ رہرو کہ محبت ہے مجھے منزل سے",
+          "کیوں تڑپتی ہوں، یہ پُوچھے کوئی میرے دل سے"
+        ],
+        "stanza": 2
+      },
+      {
+        "lines": [
+          "زحمتِ تنگیِ دریا سے گریزاں ہوں میں",
+          "وسعتِ بحر کی فُرقت میں پریشاں ہوں مَیں"
+        ],
+        "stanza": 2
+      }
+    ],
+    "verification": {
+      "source": "Iqbal Academy Pakistan Unicode HTML",
+      "checkedOn": "2026-12-30",
+      "note": "Promoted from the full-book Academy import for batch generation."
+    }
+  },
+  "annotations": {
+    "verseAnnotations": [
+      {
+        "verseIndex": 0,
+        "explanationUrdu": "شاعر یہاں موج کی زبان سے بیان کر رہا ہے کہ اس کا بے چین دل اسے سکون سے بیٹھنے نہیں دیتا۔ تڑپنا اس کی زندگی کا لازمی حصہ ہے، جیسے پارے کی فطرت میں حرکت ہے۔",
+        "englishTranslation": "My restless heart keeps me in a state of agitation; to quiver like quicksilver is the very essence of my existence.",
+        "difficultWords": [
+          {
+            "term": "مضطرب",
+            "meaningUrdu": "بے چین"
+          },
+          {
+            "term": "سیماب",
+            "meaningUrdu": "پارہ"
+          }
+        ]
+      },
+      {
+        "verseIndex": 1,
+        "explanationUrdu": "موج کہتی ہے کہ میرا نام ہی موج ہے اور سمندر میرے لیے اتھلا ہے، یعنی میں اس میں قید نہیں رہ سکتی۔ میں نہیں چاہتی کہ بھنور کا حلقہ مجھے زنجیر بنا کر روک لے۔",
+        "englishTranslation": "Wave is my name, the ocean is shallow for me; may the circle of the whirlpool never become a chain for me.",
+        "difficultWords": [
+          {
+            "term": "بحر",
+            "meaningUrdu": "سمندر"
+          },
+          {
+            "term": "پایاب",
+            "meaningUrdu": "کم گہرا"
+          },
+          {
+            "term": "گرداب",
+            "meaningUrdu": "بھنور"
+          }
+        ]
+      },
+      {
+        "verseIndex": 2,
+        "explanationUrdu": "موج اپنی رفتار کا موازنہ ہوا سے کر رہی ہے کہ وہ پانی میں ہوا کی طرح تیز چلتی ہے۔ وہ کہتی ہے کہ مچھلیوں کے کانٹوں یا رکاوٹوں سے میرا دامن کبھی نہیں الجھا۔",
+        "englishTranslation": "My steed moves in the water like the wind; my skirt has never been caught by the thorn of a fish.",
+        "difficultWords": [
+          {
+            "term": "توسن",
+            "meaningUrdu": "گھوڑا"
+          },
+          {
+            "term": "خارِ ماہی",
+            "meaningUrdu": "مچھلی کا کانٹا"
+          }
+        ]
+      },
+      {
+        "verseIndex": 3,
+        "explanationUrdu": "یہاں موج کی کیفیات کا ذکر ہے کہ کبھی وہ چاند کی کشش سے اچھلتی ہے اور کبھی جوش میں آ کر ساحل سے ٹکراتی ہے۔",
+        "englishTranslation": "Sometimes I leap due to the attraction of the full moon; sometimes in a fit of passion, I strike my head against the shore.",
+        "difficultWords": [
+          {
+            "term": "جذبِ مہِ کامل",
+            "meaningUrdu": "پورے چاند کی کشش"
+          },
+          {
+            "term": "ساحل",
+            "meaningUrdu": "کنارہ"
+          }
+        ]
+      },
+      {
+        "verseIndex": 4,
+        "explanationUrdu": "موج خود کو ایک ایسے مسافر سے تشبیہ دیتی ہے جسے منزل سے محبت ہے۔ وہ کہتی ہے کہ میری تڑپ کی وجہ صرف میرا دل ہی جانتا ہے۔",
+        "englishTranslation": "I am that traveler who loves the destination; why I quiver, someone should ask my heart.",
+        "difficultWords": [
+          {
+            "term": "رہرو",
+            "meaningUrdu": "مسافر"
+          }
+        ]
+      },
+      {
+        "verseIndex": 5,
+        "explanationUrdu": "موج دریا کی تنگی سے تنگ ہے اور سمندر کی وسعت سے دوری اسے پریشان کرتی ہے۔ یہ ایک طرح کی روحانی تڑپ کی عکاسی ہو سکتی ہے۔",
+        "englishTranslation": "I am averse to the hardship of the narrowness of the river; I am distressed by the separation from the vastness of the ocean.",
+        "difficultWords": [
+          {
+            "term": "گریزاں",
+            "meaningUrdu": "بھاگنے والا"
+          },
+          {
+            "term": "فُرقت",
+            "meaningUrdu": "جدائی"
+          }
+        ]
+      }
+    ],
+    "reflectionQuestion": "How does the poet use the metaphor of a wave to describe the human desire for growth and freedom?",
+    "takeaway": "The poem uses the imagery of a wave to illustrate the restless nature of the soul that seeks vastness and rejects confinement.",
+    "themes": [
+      "Restlessness",
+      "Desire for expansion",
+      "Nature as a mirror of the soul",
+      "Freedom"
+    ],
+    "historicalContext": {
+      "period": "1905ء تک",
+      "place": "Unknown",
+      "summaryUrdu": "یہ نظم بانگِ درا کے پہلے حصے میں شامل ہے جو ۱۹۰۵ء تک کی تخلیقات پر مشتمل ہے۔",
+      "summaryEnglish": "This poem is included in the first part of Bang-e-Dara, which consists of works written up to 1905.",
+      "confidence": "likely",
+      "sourceNote": "Context is derived from the collection title 'بانگِ درا · حصہ اول (۱۹۰۵ء تک)'."
+    },
+    "editorialWarnings": [
+      "The interpretation of the wave as a symbol for the human soul is a common literary reading but is not explicitly stated in the text.",
+      "The exact date and place of composition for this specific poem are not provided in the source metadata."
+    ]
+  }
+}

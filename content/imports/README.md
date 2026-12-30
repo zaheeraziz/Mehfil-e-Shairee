@@ -9,3 +9,11 @@ Run `npm run import:iqbal-academy` to rebuild the first seven *Bal-e-Jibril*
 imports. The script normalizes Unicode encoding variants only; it does not ask
 Gemini or OpenAI to rewrite or correct Iqbal's verse. Verified imports are
 accepted by the Gemini draft validator but are not automatically published.
+
+## Whole-book imports
+
+`npm run import:book -- bang-e-dra` rebuilds `bang-e-dra-academy-full.json` for
+review. `npm run check:import -- content/imports/bang-e-dra-academy-full.json`
+checks it offline for missing, repeated, extra or non-verse lines. Add
+`--report content/reviews/bang-e-dra-import-review.md` to refresh the review sheet.
+The file stays `reviewRequired: true`, so the draft generator ignores it.

@@ -1,0 +1,1799 @@
+{
+  "schemaVersion": 1,
+  "id": "bang-e-dra-part1-34",
+  "status": "draft",
+  "generatedAt": "2026-12-30T05:03:36.396Z",
+  "generator": {
+    "provider": "google-gemini-ai-studio",
+    "model": "gemini-3.1-flash-lite"
+  },
+  "usage": {
+    "source": "summed generateContent.usageMetadata",
+    "inputTokens": 8867,
+    "cachedInputTokens": 0,
+    "outputTokens": 13075,
+    "thinkingTokens": 0,
+    "totalTokens": 21942
+  },
+  "cost": {
+    "currency": "USD",
+    "tier": "paid-standard",
+    "inputUsd": 0.00221675,
+    "uncachedInputUsd": 0.00221675,
+    "cachedInputUsd": 0,
+    "outputUsd": 0.019612499999999998,
+    "totalUsd": 0.021829249999999998,
+    "rates": {
+      "inputPerMillionTokens": 0.25,
+      "cachedInputPerMillionTokens": 0.025,
+      "outputPerMillionTokens": 1.5,
+      "outputIncludesThinking": true
+    },
+    "pricingCheckedOn": "2026-06-25",
+    "pricingSourceUrl": "https://ai.google.dev/gemini-api/docs/pricing"
+  },
+  "source": {
+    "id": "bang-e-dra-part1-34",
+    "title": "تصویرِ درد",
+    "sourceUrl": "https://www.allamaiqbal.com/poetry.php?bookbup=22&conType=ur&lang=4&lang_code=ur&orderno=34",
+    "legacySourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bang/text/part01/34.htm",
+    "sequence": 34,
+    "section": {
+      "key": "part1",
+      "kind": "poem",
+      "collection": "بانگِ درا · حصہ اول (۱۹۰۵ء تک)"
+    },
+    "collection": "بانگِ درا · حصہ اول (۱۹۰۵ء تک)",
+    "sourceChecked": true,
+    "importStatus": "reviewed_against_iqbal_academy_html",
+    "reviewNotes": [
+      "Promoted from full-book Academy import for batch generation.",
+      "Generated explanation, translation, context, and word meanings still require editorial review before public use."
+    ],
+    "lineCount": 138,
+    "comparedLineCount": 138,
+    "verses": [
+      {
+        "lines": [
+          "نہیں منّت کشِ تابِ شنیدن داستاں میری",
+          "خموشی گفتگو ہے، بے زبانی ہے زباں میری"
+        ],
+        "stanza": 1
+      },
+      {
+        "lines": [
+          "یہ دستورِ زباں بندی ہے کیسا تیری محفل میں",
+          "یہاں تو بات کرنے کو ترستی ہے زباں میری"
+        ],
+        "stanza": 1
+      },
+      {
+        "lines": [
+          "اُٹھائے کچھ وَرق لالے نے، کچھ نرگس نے، کچھ گُل نے",
+          "چمن میں ہر طرف بِکھری ہُوئی ہے داستاں میری"
+        ],
+        "stanza": 1
+      },
+      {
+        "lines": [
+          "اُڑالی قُمریوں نے، طُوطیوں نے، عندلیبوں نے",
+          "چمن والوں نے مِل کر لُوٹ لی طرزِ فغاں میری"
+        ],
+        "stanza": 1
+      },
+      {
+        "lines": [
+          "ٹپک اے شمع آنسو بن کے پروانے کی آنکھوں سے",
+          "سراپا درد ہوں، حسرت بھری ہے داستاں میری"
+        ],
+        "stanza": 1
+      },
+      {
+        "lines": [
+          "الٰہی! پھر مزا کیا ہے یہاں دنیا میں رہنے کا",
+          "حیاتِ جاوداں میری، نہ مرگِ ناگہاں میری!"
+        ],
+        "stanza": 1
+      },
+      {
+        "lines": [
+          "مرا رونا نہیں، رونا ہے یہ سارے گُلستاں کا",
+          "وہ گُل ہوں مَیں، خزاں ہر گُل کی ہے گویا خزاں میری"
+        ],
+        "stanza": 1
+      },
+      {
+        "lines": [
+          "“دریں حسرت سرا عمریست افسونِ جرس دارم",
+          "ز فیضِ دل تپیدنہا خروشِ بے نفَس دارم”"
+        ],
+        "stanza": 1
+      },
+      {
+        "lines": [
+          "ریاضِ دہر میں ناآشنائے بزمِ عشرت ہوں",
+          "خوشی روتی ہے جس کو، مَیں وہ محرومِ مسرّت ہوں"
+        ],
+        "stanza": 2
+      },
+      {
+        "lines": [
+          "مری بگڑی ہوئی تقدیر کو روتی ہے گویائی",
+          "مَیں حرفِ زیرِ لب، شرمندۂ گوشِ سماعت ہوں"
+        ],
+        "stanza": 2
+      },
+      {
+        "lines": [
+          "پریشاں ہوں میں مُشتِ خاک، لیکن کچھ نہیں کھُلتا",
+          "سکندر ہوں کہ آئینہ ہوں یا گردِ کدُورت ہوں"
+        ],
+        "stanza": 2
+      },
+      {
+        "lines": [
+          "یہ سب کچھ ہے مگر ہستی مری مقصد ہے قُدرت کا",
+          "سراپا نور ہو جس کی حقیقت، مَیں وہ ظلمت ہوں"
+        ],
+        "stanza": 2
+      },
+      {
+        "lines": [
+          "خزینہ ہُوں، چھُپایا مجھ کو مُشتِ خاکِ صحرا نے",
+          "کسی کو کیا خبر ہے مَیں کہاں ہوں کس کی دولت ہوں!"
+        ],
+        "stanza": 2
+      },
+      {
+        "lines": [
+          "نظر میری نہیں ممنونِ سیرِ عرصۂ ہستی",
+          "مَیں وہ چھوٹی سی دنیا ہوں کہ آپ اپنی ولایت ہوں"
+        ],
+        "stanza": 2
+      },
+      {
+        "lines": [
+          "نہ صہباہوں نہ ساقی ہوں، نہ مستی ہوں نہ پیمانہ",
+          "مَیں اس میخانۂ ہستی میں ہر شے کی حقیقت ہوں"
+        ],
+        "stanza": 2
+      },
+      {
+        "lines": [
+          "مجھے رازِ دو عالم دل کا آئینہ دِکھاتا ہے",
+          "وہی کہتا ہوں جو کچھ سامنے آنکھوں کے آتا ہے"
+        ],
+        "stanza": 2
+      },
+      {
+        "lines": [
+          "عطا ایسا بیاں مجھ کو ہُوا رنگیں بیانوں میں",
+          "کہ بامِ عرش کے طائر ہیں میرے ہم زبانوں میں"
+        ],
+        "stanza": 3
+      },
+      {
+        "lines": [
+          "اثر یہ بھی ہے اک میرے جُنونِ فتنہ ساماں کا",
+          "مرا آ ئینۂ دل ہے قضا کے رازدانوں میں"
+        ],
+        "stanza": 3
+      },
+      {
+        "lines": [
+          "رُلاتا ہے ترا نظّارہ اے ہندوستاں! مجھ کو",
+          "کہ عبرت خیز ہے تیرا فسانہ سب فسانوں میں"
+        ],
+        "stanza": 3
+      },
+      {
+        "lines": [
+          "دیا رونا مجھے ایسا کہ سب کچھ دے دیا گویا",
+          "لِکھا کلکِ ازل نے مجھ کو تیرے نوحہ خوانوں میں"
+        ],
+        "stanza": 3
+      },
+      {
+        "lines": [
+          "نشانِ برگِ گُل تک بھی نہ چھوڑ اس باغ میں گُلچیں!",
+          "تری قسمت سے رزم آرائیاں ہیں باغبانوں میں"
+        ],
+        "stanza": 3
+      },
+      {
+        "lines": [
+          "چھُپاکر آستیں میں بجلیاں رکھی ہیں گردُوں نے",
+          "عنادِل باغ کے غافل نہ بیٹھیں آشیانوں میں"
+        ],
+        "stanza": 3
+      },
+      {
+        "lines": [
+          "سُن اے غافل صدا میری، یہ ایسی چیز ہے جس کو",
+          "وظیفہ جان کر پڑھتے ہیں طائر بوستانوں میں"
+        ],
+        "stanza": 3
+      },
+      {
+        "lines": [
+          "وطن کی فکر کر ناداں! مصیبت آنے والی ہے",
+          "تری بربادیوں کے مشورے ہیں آسمانوں میں"
+        ],
+        "stanza": 3
+      },
+      {
+        "lines": [
+          "ذرا دیکھ اس کو جو کچھ ہو رہا ہے، ہونے والا ہے",
+          "دھَرا کیا ہے بھلا عہدِ کُہن کی داستانوں میں"
+        ],
+        "stanza": 3
+      },
+      {
+        "lines": [
+          "یہ خاموشی کہاں تک؟ لذّتِ فریاد پیدا کر",
+          "زمیں پر تُو ہو اور تیری صدا ہو آسمانوں میں"
+        ],
+        "stanza": 3
+      },
+      {
+        "lines": [
+          "نہ سمجھو گے تو مِٹ جاؤ گے اے ہندوستاں والو!",
+          "تمھاری داستاں تک بھی نہ ہو گی داستانوں میں"
+        ],
+        "stanza": 3
+      },
+      {
+        "lines": [
+          "یہی آئینِ قدرت ہے، یہی اسلوبِ فطرت ہے",
+          "جو ہے راہِ عمل میں گام زن، محبوبِ فطرت ہے"
+        ],
+        "stanza": 3
+      },
+      {
+        "lines": [
+          "ہوَیدا آج اپنے زخمِ پنہاں کر کے چھوڑوں گا",
+          "لہُو رو رو کے محفل کو گُلستاں کر کے چھوڑوں گا"
+        ],
+        "stanza": 4
+      },
+      {
+        "lines": [
+          "جلانا ہے مجھے ہر شمعِ دل کو سوزِ پنہاں سے",
+          "تری تاریک راتوں میں چراغاں کر کے چھوڑوں گا"
+        ],
+        "stanza": 4
+      },
+      {
+        "lines": [
+          "مگر غنچوں کی صورت ہوں دلِ درد آشنا پیدا",
+          "چمن میں مُشتِ خاک اپنی پریشاں کر کے چھوڑوں گا"
+        ],
+        "stanza": 4
+      },
+      {
+        "lines": [
+          "پرونا ایک ہی تسبیح میں ان بکھرے دانوں کو",
+          "جو مشکل ہے، تو اس مشکل کو آساں کر کے چھوڑوں گا"
+        ],
+        "stanza": 4
+      },
+      {
+        "lines": [
+          "مجھے اے ہم نشیں رہنے دے شغلِ سینہ کاوی میں",
+          "کہ مَیں داغِ محبّت کو نمایاں کر کے چھوڑوں گا"
+        ],
+        "stanza": 4
+      },
+      {
+        "lines": [
+          "دِکھا دوں گا جہاں کو جو مری آنکھوں نے دیکھا ہے",
+          "تجھے بھی صورتِ آئینہ حیراں کر کے چھوڑوں گا"
+        ],
+        "stanza": 4
+      },
+      {
+        "lines": [
+          "جو ہے پردوں میں پنہاں، چشمِ بینا دیکھ لیتی ہے",
+          "زمانے کی طبیعت کا تقاضا دیکھ لیتی ہے"
+        ],
+        "stanza": 4
+      },
+      {
+        "lines": [
+          "کِیا رفعت کی لذّت سے نہ دل کو آشنا تو نے",
+          "گزاری عمر پستی میں مثالِ نقشِ پا تو نے"
+        ],
+        "stanza": 5
+      },
+      {
+        "lines": [
+          "رہا دل بستۂ محفل، مگر اپنی نگاہوں کو",
+          "کِیا بیرونِ محفل سے نہ حیرت آشنا تو نے"
+        ],
+        "stanza": 5
+      },
+      {
+        "lines": [
+          "فدا کرتا رہا دل کو حَسینوں کی اداؤں پر",
+          "مگر دیکھی نہ اس آئینے میں اپنی ادا تو نے"
+        ],
+        "stanza": 5
+      },
+      {
+        "lines": [
+          "تعصّب چھوڑ ناداں! دہر کے آئینہ خانے میں",
+          "یہ تصویریں ہیں تیری جن کو سمجھا ہے بُرا تو نے"
+        ],
+        "stanza": 5
+      },
+      {
+        "lines": [
+          "سراپا نالۂ بیدادِ سوزِ زندگی ہو جا",
+          "سپندآسا گرہ میں باندھ رکھّی ہے صدا تو نے"
+        ],
+        "stanza": 5
+      },
+      {
+        "lines": [
+          "صفائے دل کو کیا آرائشِ رنگِ تعلّق سے",
+          "کفِ آئینہ پر باندھی ہے او ناداں حنا تو نے"
+        ],
+        "stanza": 5
+      },
+      {
+        "lines": [
+          "زمیں کیا، آسماں بھی تیری کج بینی پہ روتا ہے",
+          "غضب ہے سطرِ قرآں کو چلیپا کر دیا تو نے!"
+        ],
+        "stanza": 5
+      },
+      {
+        "lines": [
+          "زباں سے گر کِیا توحید کا دعویٰ تو کیا حاصل!",
+          "بنایا ہے بُتِ پندار کو اپنا خدا تو نے"
+        ],
+        "stanza": 5
+      },
+      {
+        "lines": [
+          "کُنویں میں تُو نے یوسف کو جو دیکھا بھی تو کیا دیکھا",
+          "ارے غافل! جو مطلق تھا مقیّد کر دیا تو نے"
+        ],
+        "stanza": 5
+      },
+      {
+        "lines": [
+          "ہوس بالائے منبر ہے تجھے رنگیں بیانی کی",
+          "نصیحت بھی تری صورت ہے اک افسانہ خوانی کی"
+        ],
+        "stanza": 5
+      },
+      {
+        "lines": [
+          "دِکھا وہ حسنِ عالم سوز اپنی چشمِ پُرنم کو",
+          "جو تڑپاتا ہے پروانے کو، رُلواتا ہے شبنم کو"
+        ],
+        "stanza": 6
+      },
+      {
+        "lines": [
+          "نِرا نظّارہ ہی اے بوالہوس مقصد نہیں اس کا",
+          "بنایا ہے کسی نے کچھ سمجھ کر چشمِ آدم کو"
+        ],
+        "stanza": 6
+      },
+      {
+        "lines": [
+          "اگر دیکھا بھی اُس نے سارے عالم کو تو کیا دیکھا",
+          "نظر آئی نہ کچھ اپنی حقیقت جام سے جم کو"
+        ],
+        "stanza": 6
+      },
+      {
+        "lines": [
+          "شجر ہے فرقہ آرائی، تعصّب ہے ثمر اس کا",
+          "یہ وہ پھل ہے کہ جنّت سے نِکلواتا ہے آدم کو"
+        ],
+        "stanza": 6
+      },
+      {
+        "lines": [
+          "نہ اُٹھّا جذبۂ خورشید سے اک برگِ گُل تک بھی",
+          "یہ رفعت کی تمنّا ہے کہ لے اُڑتی ہے شبنم کو"
+        ],
+        "stanza": 6
+      },
+      {
+        "lines": [
+          "پھرا کرتے نہیں مجروحِ اُلفت فکرِ درماں میں",
+          "یہ زخمی آپ کر لیتے ہیں پیدا اپنے مرہم کو"
+        ],
+        "stanza": 6
+      },
+      {
+        "lines": [
+          "محبّت کے شرر سے دل سراپا نور ہوتا ہے",
+          "ذرا سے بیج سے پیدا ریاضِ طُور ہوتا ہے"
+        ],
+        "stanza": 6
+      },
+      {
+        "lines": [
+          "دوا ہر دُکھ کی ہے مجروحِ تیغِ آرزو رہنا",
+          "علاجِ زخم ہے آزادِ احسانِ رفو رہنا"
+        ],
+        "stanza": 7
+      },
+      {
+        "lines": [
+          "شرابِ بے خودی سے تا فلک پرواز ہے میری",
+          "شکستِ رنگ سے سیکھا ہے مَیں نے بن کے بُو رہنا"
+        ],
+        "stanza": 7
+      },
+      {
+        "lines": [
+          "تھمے کیا دیدۂ گریاں وطن کی نوحہ خوانی میں",
+          "عبادت چشمِ شاعر کی ہے ہر دم باوضو رہنا"
+        ],
+        "stanza": 7
+      },
+      {
+        "lines": [
+          "بنائیں کیا سمجھ کر شاخِ گُل پر آشیاں اپنا",
+          "چمن میں آہ! کیا رہنا جو ہو بے آبرو رہنا"
+        ],
+        "stanza": 7
+      },
+      {
+        "lines": [
+          "جو تُو سمجھے تو آزادی ہے پوشیدہ محبّت میں",
+          "غلامی ہے اسیرِ امتیازِ ماوتو رہنا"
+        ],
+        "stanza": 7
+      },
+      {
+        "lines": [
+          "یہ استغنا ہے، پانی میں نگوں رکھتا ہے ساغر کو",
+          "تجھے بھی چاہیے مثلِ حبابِ آبجو رہنا"
+        ],
+        "stanza": 7
+      },
+      {
+        "lines": [
+          "نہ رہ اپنوں سے بے پروا، اسی میں خیر ہے تیری",
+          "اگر منظور ہے دنیا میں او بیگانہ خو! رہنا"
+        ],
+        "stanza": 7
+      },
+      {
+        "lines": [
+          "شرابِ رُوح پرور ہے محبت نوعِ انساں کی",
+          "سِکھایا اس نے مجھ کو مست بے جام و سبو رہنا"
+        ],
+        "stanza": 7
+      },
+      {
+        "lines": [
+          "محبّت ہی سے پائی ہے شفا بیمار قوموں نے",
+          "کِیا ہے اپنے بختِ خُفتہ کو بیدار قوموں نے"
+        ],
+        "stanza": 7
+      },
+      {
+        "lines": [
+          "بیابانِ محبّت دشتِ غربت بھی، وطن بھی ہے",
+          "یہ ویرانہ قفس بھی، آشیانہ بھی، چمن بھی ہے"
+        ],
+        "stanza": 8
+      },
+      {
+        "lines": [
+          "محبّت ہی وہ منزل ہے کہ منزل بھی ہے، صحرا بھی",
+          "جرَس بھی، کارواں بھی، راہبر بھی، راہزن بھی ہے"
+        ],
+        "stanza": 8
+      },
+      {
+        "lines": [
+          "مرَض کہتے ہیں سب اس کو، یہ ہے لیکن مرَض ایسا",
+          "چھُپا جس میں علاجِ گردشِ چرخِ کُہن بھی ہے"
+        ],
+        "stanza": 8
+      },
+      {
+        "lines": [
+          "جَلانا دل کا ہے گویا سراپا نُور ہو جانا",
+          "یہ پروانہ جو سوزاں ہو تو شمعِ انجمن بھی ہے"
+        ],
+        "stanza": 8
+      },
+      {
+        "lines": [
+          "وہی اک حُسن ہے، لیکن نظر آتا ہے ہر شے میں",
+          "یہ شیریں بھی ہے گویا، بیستوُں بھی، کوہکن بھی ہے"
+        ],
+        "stanza": 8
+      },
+      {
+        "lines": [
+          "اُجاڑا ہے تمیزِ ملّت و آئِیں نے قوموں کو",
+          "مرے اہلِ وطن کے دل میں کچھ فکرِ وطن بھی ہے؟"
+        ],
+        "stanza": 8
+      },
+      {
+        "lines": [
+          "سکُوت آموز طولِ داستانِ درد ہے ورنہ",
+          "زباں بھی ہے ہمارے مُنہ میں اور تابِ سخن بھی ہے"
+        ],
+        "stanza": 8
+      },
+      {
+        "lines": [
+          "“نمیگردید کوتہ رشتۂ معنی رہا کردم",
+          "حکایت بود بے پایاں، بخاموشی ادا کردم”"
+        ],
+        "stanza": 8
+      }
+    ],
+    "verification": {
+      "source": "Iqbal Academy Pakistan Unicode HTML",
+      "checkedOn": "2026-12-30",
+      "note": "Promoted from the full-book Academy import for batch generation."
+    }
+  },
+  "annotations": {
+    "reflectionQuestion": "How does the poet reconcile his personal experience of sorrow with the collective decline of his nation, and what role does he assign to the 'poet' in awakening a dormant society?",
+    "takeaway": "The poem serves as a profound lament for the socio-political decay of the Indian subcontinent, arguing that true national revival requires the abandonment of sectarian prejudice and the cultivation of a unified, love-driven consciousness.",
+    "themes": [
+      "National decline and awakening",
+      "The role of the poet as a social critic",
+      "The destructive nature of sectarianism",
+      "The transformative power of love",
+      "The transience of worldly life versus the permanence of spiritual truth"
+    ],
+    "historicalContext": {
+      "period": "Early 20th century (pre-1905)",
+      "place": "British India",
+      "summaryUrdu": "یہ نظم اقبال کے ابتدائی دور کی ہے جب وہ ہندوستان کی زوال پذیر حالت اور فرقہ واریت سے شدید فکرمند تھے۔ اس میں شاعر نے اپنی ذاتی تکلیف کو قومی درد کے آئینے میں پیش کیا ہے۔",
+      "summaryEnglish": "This poem belongs to Iqbal's early period, reflecting his deep concern regarding the decline of the Indian subcontinent and the rise of sectarianism. The poet projects his personal anguish as a reflection of the collective national tragedy.",
+      "confidence": "verified",
+      "sourceNote": "Based on the collection 'Bang-e-Dara' (Part 1), which contains works written up to 1905."
+    },
+    "editorialWarnings": [
+      "This poem is a complex, multi-stanza lament; readers should be cautious of over-simplifying the poet's critique of 'sectarianism' as purely political, as it is deeply rooted in his philosophical and spiritual worldview.",
+      "The historical context provided is limited to the collection-level data (Bang-e-Dara, pre-1905); specific biographical events surrounding the composition of this individual poem should not be assumed without further scholarly evidence.",
+      "The translation of philosophical terms like 'Tasawwuf' or 'Ishq' within this poem requires careful academic nuance to avoid misinterpretation."
+    ],
+    "verseAnnotations": [
+      {
+        "verseIndex": 0,
+        "explanationUrdu": "شاعر کہتا ہے کہ میری کہانی اتنی دردناک ہے کہ اسے سننے کے لیے کسی کو تکلیف اٹھانے کی ضرورت نہیں، میری خاموشی ہی میری گفتگو ہے اور میری بے زبانی ہی میری زبان ہے۔",
+        "englishTranslation": "My story does not require the endurance of listening; silence is my conversation, and speechlessness is my language.",
+        "difficultWords": [
+          {
+            "term": "منّت کشِ",
+            "meaningUrdu": "احسان اٹھانے والا"
+          },
+          {
+            "term": "تابِ شنیدن",
+            "meaningUrdu": "سننے کی طاقت"
+          }
+        ]
+      },
+      {
+        "verseIndex": 1,
+        "explanationUrdu": "شاعر اپنی محفل کے ماحول پر سوال اٹھاتا ہے کہ یہاں کیسی پابندی ہے کہ میری زبان بات کرنے کے لیے ترس رہی ہے۔",
+        "englishTranslation": "What kind of rule of silence is this in your gathering? Here, my tongue yearns to speak.",
+        "difficultWords": [
+          {
+            "term": "دستورِ زباں بندی",
+            "meaningUrdu": "خاموش رہنے کا قانون"
+          }
+        ]
+      },
+      {
+        "verseIndex": 2,
+        "explanationUrdu": "شاعر کہتا ہے کہ قدرت کے مختلف پھولوں نے میری کہانی کے کچھ حصے لے لیے ہیں، اس لیے باغ میں ہر طرف میری کہانی بکھری ہوئی ہے۔",
+        "englishTranslation": "The tulip, the narcissus, and the rose have each taken some pages; my story is scattered everywhere in the garden.",
+        "difficultWords": [
+          {
+            "term": "وَرَق",
+            "meaningUrdu": "پتہ یا صفحہ"
+          },
+          {
+            "term": "چمن",
+            "meaningUrdu": "باغ"
+          }
+        ]
+      },
+      {
+        "verseIndex": 3,
+        "explanationUrdu": "شاعر کہتا ہے کہ باغ کے پرندوں نے میری فریاد کرنے کے انداز کو اپنا لیا ہے اور گویا میری طرزِ فغاں کو لوٹ لیا ہے۔",
+        "englishTranslation": "The turtledoves, the parrots, and the nightingales have flown away with it; the dwellers of the garden have together plundered my style of lamentation.",
+        "difficultWords": [
+          {
+            "term": "قُمریوں",
+            "meaningUrdu": "ایک قسم کے پرندے"
+          },
+          {
+            "term": "طُوطیوں",
+            "meaningUrdu": "طوطے"
+          },
+          {
+            "term": "عندلیبوں",
+            "meaningUrdu": "بلبلیں"
+          },
+          {
+            "term": "طرزِ فغاں",
+            "meaningUrdu": "فریاد کرنے کا انداز"
+          }
+        ]
+      },
+      {
+        "verseIndex": 4,
+        "explanationUrdu": "شاعر شمع سے مخاطب ہے کہ وہ پروانے کی آنکھوں سے آنسو بن کر ٹپکے کیونکہ شاعر خود سراپا درد ہے اور اس کی کہانی حسرتوں سے بھری ہے۔",
+        "englishTranslation": "O candle, drip as a tear from the moth's eye; I am all pain, and my story is full of longing.",
+        "difficultWords": [
+          {
+            "term": "سراپا",
+            "meaningUrdu": "سر سے پاؤں تک"
+          },
+          {
+            "term": "حسرت",
+            "meaningUrdu": "افسوس یا خواہش"
+          }
+        ]
+      },
+      {
+        "verseIndex": 5,
+        "explanationUrdu": "شاعر کہتا ہے کہ اگر نہ مجھے ہمیشہ کی زندگی ملے اور نہ ہی اچانک موت، تو اس دنیا میں رہنے کا کیا فائدہ ہے۔",
+        "englishTranslation": "O God! Then what is the pleasure of living in this world, with neither my eternal life nor my sudden death!",
+        "difficultWords": [
+          {
+            "term": "حیاتِ جاوداں",
+            "meaningUrdu": "ہمیشہ کی زندگی"
+          },
+          {
+            "term": "مرگِ ناگہاں",
+            "meaningUrdu": "اچانک موت"
+          }
+        ]
+      },
+      {
+        "verseIndex": 6,
+        "explanationUrdu": "شاعر کہتا ہے کہ میرا رونا صرف میرا ذاتی نہیں بلکہ پورے گلستاں کا ہے، میں وہ پھول ہوں جس کی خزاں پورے باغ کی خزاں ہے۔",
+        "englishTranslation": "My weeping is not mine alone; it is the weeping of this entire garden. I am such a flower that the autumn of every flower is, as it were, my autumn.",
+        "difficultWords": [
+          {
+            "term": "گُلستاں",
+            "meaningUrdu": "باغ"
+          },
+          {
+            "term": "خزاں",
+            "meaningUrdu": "پت جھڑ کا موسم"
+          }
+        ]
+      },
+      {
+        "verseIndex": 7,
+        "explanationUrdu": "یہ فارسی شعر ہے جس میں شاعر کہتا ہے کہ اس حسرت کدے میں مجھے عمر بھر گھنٹی کی گونج سنائی دیتی ہے اور دل کی تڑپ سے میرے پاس بے آواز فریاد ہے۔",
+        "englishTranslation": "In this abode of longing, I have had the echo of the bell for a lifetime; from the grace of the heart's palpitations, I possess a cry without breath.",
+        "difficultWords": [
+          {
+            "term": "حسرت سرا",
+            "meaningUrdu": "افسوس کی جگہ"
+          },
+          {
+            "term": "افسونِ جرس",
+            "meaningUrdu": "گھنٹی کا جادو یا آواز"
+          }
+        ]
+      },
+      {
+        "verseIndex": 8,
+        "explanationUrdu": "شاعر کہتا ہے کہ میں دنیا کے باغ میں خوشیوں کی محفل سے ناواقف ہوں، میں وہ محرومِ مسرت ہوں جس پر خوشی بھی روتی ہے۔",
+        "englishTranslation": "In the garden of the world, I am a stranger to the gathering of joy; I am that deprived of happiness over whom happiness itself weeps.",
+        "difficultWords": [
+          {
+            "term": "ریاضِ دہر",
+            "meaningUrdu": "دنیا کا باغ"
+          },
+          {
+            "term": "ناآشنائے",
+            "meaningUrdu": "ناواقف"
+          },
+          {
+            "term": "محرومِ مسرّت",
+            "meaningUrdu": "خوشی سے محروم"
+          }
+        ]
+      },
+      {
+        "verseIndex": 9,
+        "explanationUrdu": "شاعر کہتا ہے کہ میری بگڑی ہوئی تقدیر کو دیکھ کر میری گویائی بھی روتی ہے، میں وہ دبی ہوئی آواز ہوں جو سننے والے کے کان تک پہنچنے سے قاصر ہے۔",
+        "englishTranslation": "My eloquence weeps over my ruined destiny; I am a word under the lip, ashamed before the ear of hearing.",
+        "difficultWords": [
+          {
+            "term": "گویائی",
+            "meaningUrdu": "بولنے کی صلاحیت"
+          },
+          {
+            "term": "حرفِ زیرِ لب",
+            "meaningUrdu": "ہونٹوں کے نیچے دبا ہوا لفظ"
+          },
+          {
+            "term": "گوشِ سماعت",
+            "meaningUrdu": "سننے والا کان"
+          }
+        ]
+      },
+      {
+        "verseIndex": 10,
+        "explanationUrdu": "شاعر کہتا ہے کہ میں مٹی کا ایک چھوٹا سا ڈھیر ہوں اور اپنی حقیقت سے ناواقف ہوں۔ مجھے سمجھ نہیں آتا کہ میں سکندر کی طرح فاتح ہوں، آئینہ ہوں یا گناہوں کی گرد میں چھپا ہوا ہوں۔",
+        "englishTranslation": "I am a handful of dust, yet nothing is revealed to me; am I Alexander, or a mirror, or the dust of impurity?",
+        "difficultWords": [
+          {
+            "term": "پریشاں",
+            "meaningUrdu": "گھبرایا ہوا"
+          },
+          {
+            "term": "مُشتِ خاک",
+            "meaningUrdu": "مٹھی بھر مٹی"
+          },
+          {
+            "term": "کدُورت",
+            "meaningUrdu": "میل کچیل"
+          }
+        ]
+      },
+      {
+        "verseIndex": 11,
+        "explanationUrdu": "اگرچہ میں مٹی کا بنا ہوں، مگر میری ہستی قدرت کے کسی خاص مقصد کے لیے ہے۔ میں وہ تاریکی ہوں جس کی اصل حقیقت نور سے بنی ہے۔",
+        "englishTranslation": "All this is true, yet my existence is the purpose of nature; I am that darkness whose reality is entirely light.",
+        "difficultWords": [
+          {
+            "term": "ہستی",
+            "meaningUrdu": "وجود"
+          },
+          {
+            "term": "سراپا",
+            "meaningUrdu": "مکمل طور پر"
+          },
+          {
+            "term": "ظلمت",
+            "meaningUrdu": "اندھیرا"
+          }
+        ]
+      },
+      {
+        "verseIndex": 12,
+        "explanationUrdu": "میں ایک قیمتی خزانہ ہوں جسے صحرا کی مٹی نے چھپا رکھا ہے۔ کسی کو معلوم نہیں کہ میں کہاں ہوں اور کس کی ملکیت ہوں۔",
+        "englishTranslation": "I am a treasure, hidden by the handful of desert dust; who knows where I am and whose wealth I am!",
+        "difficultWords": [
+          {
+            "term": "خزینہ",
+            "meaningUrdu": "خزانہ"
+          },
+          {
+            "term": "مُشتِ خاکِ صحرا",
+            "meaningUrdu": "صحرا کی مٹھی بھر مٹی"
+          }
+        ]
+      },
+      {
+        "verseIndex": 13,
+        "explanationUrdu": "میری نظر کو دنیا کی سیر کرنے کی ضرورت نہیں ہے۔ میں خود ایک چھوٹی سی دنیا ہوں اور اپنی ذات میں ایک الگ سلطنت رکھتا ہوں۔",
+        "englishTranslation": "My sight is not beholden to the journey through the field of existence; I am that small world which is its own kingdom.",
+        "difficultWords": [
+          {
+            "term": "ممنون",
+            "meaningUrdu": "احسان مند"
+          },
+          {
+            "term": "عرصۂ ہستی",
+            "meaningUrdu": "دنیا کا میدان"
+          },
+          {
+            "term": "ولایت",
+            "meaningUrdu": "سلطنت"
+          }
+        ]
+      },
+      {
+        "verseIndex": 14,
+        "explanationUrdu": "میں نہ شراب ہوں، نہ ساقی، نہ مستی اور نہ ہی پیمانہ۔ میں اس دنیا کے میخانے میں موجود ہر چیز کی اصل حقیقت ہوں۔",
+        "englishTranslation": "I am neither wine nor the cupbearer, neither intoxication nor the goblet; I am the reality of every thing in this tavern of existence.",
+        "difficultWords": [
+          {
+            "term": "صہبا",
+            "meaningUrdu": "شراب"
+          },
+          {
+            "term": "میخانۂ ہستی",
+            "meaningUrdu": "دنیا کا میخانہ"
+          }
+        ]
+      },
+      {
+        "verseIndex": 15,
+        "explanationUrdu": "میرے دل کا آئینہ مجھے دونوں جہانوں کے راز دکھا دیتا ہے۔ میں وہی بیان کرتا ہوں جو میری آنکھوں کے سامنے آتا ہے۔",
+        "englishTranslation": "The mirror of my heart shows me the secrets of both worlds; I say only that which comes before my eyes.",
+        "difficultWords": [
+          {
+            "term": "رازِ دو عالم",
+            "meaningUrdu": "دونوں جہانوں کے بھید"
+          }
+        ]
+      },
+      {
+        "verseIndex": 16,
+        "explanationUrdu": "مجھے رنگین بیان کرنے والوں میں ایسی صلاحیت ملی ہے کہ آسمان کے فرشتے بھی میری زبان سمجھتے ہیں۔",
+        "englishTranslation": "Such an eloquent expression was granted to me among the colorful speakers, that the birds of the roof of the heavens are my companions in speech.",
+        "difficultWords": [
+          {
+            "term": "بیاں",
+            "meaningUrdu": "بیان"
+          },
+          {
+            "term": "رنگیں بیانوں",
+            "meaningUrdu": "خوبصورت گفتگو کرنے والے"
+          },
+          {
+            "term": "بامِ عرش",
+            "meaningUrdu": "آسمان کی بلندی"
+          },
+          {
+            "term": "طائر",
+            "meaningUrdu": "پرندے"
+          }
+        ]
+      },
+      {
+        "verseIndex": 17,
+        "explanationUrdu": "میرے فتنے پیدا کرنے والے جنون کا یہ اثر ہے کہ میرا دل کا آئینہ تقدیر کے راز جاننے والوں میں شامل ہے۔",
+        "englishTranslation": "This is also an effect of my mischief-stirring passion, that the mirror of my heart is among those who know the secrets of destiny.",
+        "difficultWords": [
+          {
+            "term": "جُنونِ فتنہ ساماں",
+            "meaningUrdu": "فتنہ برپا کرنے والا جنون"
+          },
+          {
+            "term": "قضا",
+            "meaningUrdu": "تقدیر"
+          },
+          {
+            "term": "رازدانوں",
+            "meaningUrdu": "راز جاننے والے"
+          }
+        ]
+      },
+      {
+        "verseIndex": 18,
+        "explanationUrdu": "اے ہندوستان! تیرا نظارہ مجھے رلا دیتا ہے کیونکہ تمام کہانیوں میں تیرا قصہ عبرت حاصل کرنے کے لیے سب سے اہم ہے۔",
+        "englishTranslation": "The sight of you, O India, makes me weep, for your story is the most lesson-giving among all stories.",
+        "difficultWords": [
+          {
+            "term": "نظّارہ",
+            "meaningUrdu": "دیکھنا"
+          },
+          {
+            "term": "عبرت خیز",
+            "meaningUrdu": "عبرت دلانے والا"
+          },
+          {
+            "term": "فسانہ",
+            "meaningUrdu": "کہانی"
+          }
+        ]
+      },
+      {
+        "verseIndex": 19,
+        "explanationUrdu": "خدا نے مجھے رونے کی ایسی صفت دی کہ گویا سب کچھ دے دیا، اور ازل کے لکھنے والے نے مجھے تیرے غم گساروں میں شامل کر دیا۔",
+        "englishTranslation": "He gave me such weeping that it was as if He gave everything; the Pen of Eternity wrote me among your mourners.",
+        "difficultWords": [
+          {
+            "term": "کلکِ ازل",
+            "meaningUrdu": "ازل کا قلم"
+          },
+          {
+            "term": "نوحہ خوانوں",
+            "meaningUrdu": "غم میں رونے والے"
+          }
+        ]
+      },
+      {
+        "verseIndex": 20,
+        "explanationUrdu": "شاعر باغبانوں کو مخاطب کر کے کہتا ہے کہ اے پھول توڑنے والے! اس باغ میں پھولوں کا کوئی نشان بھی باقی نہ چھوڑ، کیونکہ اب باغبانوں کے درمیان آپس میں لڑائی جھگڑے شروع ہو چکے ہیں۔",
+        "englishTranslation": "O flower-picker, leave not even a trace of a rose petal in this garden! Due to your fate, there are battles raging among the gardeners.",
+        "difficultWords": [
+          {
+            "term": "گُلچیں",
+            "meaningUrdu": "پھول توڑنے والا"
+          },
+          {
+            "term": "رزم آرائیاں",
+            "meaningUrdu": "لڑائی جھگڑے"
+          }
+        ]
+      },
+      {
+        "verseIndex": 21,
+        "explanationUrdu": "آسمان نے اپنی آستین میں بجلیاں چھپا رکھی ہیں، یعنی مصیبتیں تیار ہیں۔ باغ کے پرندوں کو چاہیے کہ وہ غفلت میں نہ رہیں اور ہوشیار ہو جائیں۔",
+        "englishTranslation": "The sky has kept lightnings hidden in its sleeve; let the nightingales of the garden not sit heedless in their nests.",
+        "difficultWords": [
+          {
+            "term": "گردُوں",
+            "meaningUrdu": "آسمان"
+          },
+          {
+            "term": "عنادِل",
+            "meaningUrdu": "بلبلیں"
+          }
+        ]
+      },
+      {
+        "verseIndex": 22,
+        "explanationUrdu": "اے غافل انسان! میری آواز سن۔ یہ میرا کلام ایسی چیز ہے جسے باغ کے پرندے اپنا معمول بنا کر پڑھتے ہیں۔",
+        "englishTranslation": "Listen, O heedless one, to my voice; this is such a thing that the birds of the gardens recite it as their daily task.",
+        "difficultWords": [
+          {
+            "term": "صدا",
+            "meaningUrdu": "آواز"
+          },
+          {
+            "term": "وظیفہ",
+            "meaningUrdu": "روزانہ کا معمول"
+          },
+          {
+            "term": "طائر",
+            "meaningUrdu": "پرندے"
+          }
+        ]
+      },
+      {
+        "verseIndex": 23,
+        "explanationUrdu": "اے نادان انسان! اپنے وطن کی فکر کر کیونکہ بڑی مصیبت آنے والی ہے۔ آسمانوں پر تیری بربادی کے فیصلے کیے جا رہے ہیں۔",
+        "englishTranslation": "Think of your homeland, O ignorant one! A calamity is about to arrive; consultations for your ruin are taking place in the heavens.",
+        "difficultWords": [
+          {
+            "term": "ناداں",
+            "meaningUrdu": "ناسمجھ"
+          },
+          {
+            "term": "بربادیوں",
+            "meaningUrdu": "تباہیوں"
+          }
+        ]
+      },
+      {
+        "verseIndex": 24,
+        "explanationUrdu": "جو کچھ ہو رہا ہے اور جو ہونے والا ہے اس پر غور کر۔ پرانی کہانیوں میں اب کچھ نہیں رکھا، ان سے کوئی فائدہ نہیں۔",
+        "englishTranslation": "Look closely at what is happening and what is about to happen; there is nothing left in the stories of the past era.",
+        "difficultWords": [
+          {
+            "term": "عہدِ کُہن",
+            "meaningUrdu": "پرانا زمانہ"
+          },
+          {
+            "term": "داستانوں",
+            "meaningUrdu": "کہانیوں"
+          }
+        ]
+      },
+      {
+        "verseIndex": 25,
+        "explanationUrdu": "یہ خاموشی کب تک رہے گی؟ اپنے اندر فریاد کرنے کا جذبہ پیدا کر تاکہ تیری آواز زمین سے اٹھ کر آسمانوں تک پہنچ جائے۔",
+        "englishTranslation": "How long will this silence last? Create a delight for lamentation; you be on earth, and let your voice reach the heavens.",
+        "difficultWords": [
+          {
+            "term": "لذّتِ فریاد",
+            "meaningUrdu": "فریاد کرنے کا مزہ"
+          },
+          {
+            "term": "صدا",
+            "meaningUrdu": "آواز"
+          }
+        ]
+      },
+      {
+        "verseIndex": 26,
+        "explanationUrdu": "اے ہندوستان والو! اگر تم نے حالات کو نہ سمجھا تو مٹ جاؤ گے اور تاریخ میں تمہارا نام و نشان تک باقی نہیں رہے گا۔",
+        "englishTranslation": "If you do not understand, you will be wiped out, O people of India! Even your story will not exist in the annals of history.",
+        "difficultWords": [
+          {
+            "term": "مِٹ",
+            "meaningUrdu": "ختم"
+          },
+          {
+            "term": "داستاں",
+            "meaningUrdu": "کہانی"
+          }
+        ]
+      },
+      {
+        "verseIndex": 27,
+        "explanationUrdu": "قدرت کا یہی قانون اور فطرت کا یہی طریقہ ہے کہ جو شخص عمل کے راستے پر چلتا ہے، وہی فطرت کا محبوب بن جاتا ہے۔",
+        "englishTranslation": "This is the law of power, this is the style of nature; whoever is walking on the path of action is the beloved of nature.",
+        "difficultWords": [
+          {
+            "term": "آئینِ قدرت",
+            "meaningUrdu": "قدرت کا قانون"
+          },
+          {
+            "term": "اسلوبِ فطرت",
+            "meaningUrdu": "فطرت کا طریقہ"
+          },
+          {
+            "term": "گام زن",
+            "meaningUrdu": "چلنے والا"
+          }
+        ]
+      },
+      {
+        "verseIndex": 28,
+        "explanationUrdu": "میں آج اپنے چھپے ہوئے زخموں کو ظاہر کر کے رہوں گا اور اپنے آنسوؤں سے اس محفل کو گلستان بنا دوں گا۔",
+        "englishTranslation": "I will reveal my hidden wounds today; I will turn this gathering into a garden by weeping tears of blood.",
+        "difficultWords": [
+          {
+            "term": "ہوَیدا",
+            "meaningUrdu": "ظاہر"
+          },
+          {
+            "term": "زخمِ پنہاں",
+            "meaningUrdu": "چھپے ہوئے زخم"
+          },
+          {
+            "term": "گُلستاں",
+            "meaningUrdu": "باغ"
+          }
+        ]
+      },
+      {
+        "verseIndex": 29,
+        "explanationUrdu": "مجھے اپنے دل کی ہر شمع کو چھپے ہوئے سوز سے روشن کرنا ہے تاکہ تمہاری تاریک راتوں میں روشنی پھیلا سکوں۔",
+        "englishTranslation": "I have to ignite every candle of the heart with hidden passion; I will illuminate your dark nights.",
+        "difficultWords": [
+          {
+            "term": "سوزِ پنہاں",
+            "meaningUrdu": "چھپا ہوا درد"
+          },
+          {
+            "term": "تاریک",
+            "meaningUrdu": "اندھیری"
+          },
+          {
+            "term": "چراغاں",
+            "meaningUrdu": "روشنی"
+          }
+        ]
+      },
+      {
+        "verseIndex": 30,
+        "explanationUrdu": "شاعر کہتا ہے کہ میں غنچوں کی طرح درد سے واقف دل پیدا کروں گا اور اپنی خاک کو چمن میں بکھیر دوں گا۔",
+        "englishTranslation": "But I shall create a heart acquainted with pain like the flower buds, and I shall leave my handful of dust scattered in the garden.",
+        "difficultWords": [
+          {
+            "term": "غنچوں",
+            "meaningUrdu": "پھول کی کلیاں"
+          },
+          {
+            "term": "درد آشنا",
+            "meaningUrdu": "درد سے واقف"
+          },
+          {
+            "term": "مُشتِ خاک",
+            "meaningUrdu": "مٹھی بھر مٹی"
+          }
+        ]
+      },
+      {
+        "verseIndex": 31,
+        "explanationUrdu": "بکھرے ہوئے دانوں کو ایک تسبیح میں پرونے کا مشکل کام میں آسان کر کے دکھاؤں گا۔",
+        "englishTranslation": "To thread these scattered beads into a single rosary, if it is difficult, then I shall make this difficulty easy.",
+        "difficultWords": [
+          {
+            "term": "پرونا",
+            "meaningUrdu": "تار میں ڈالنا"
+          },
+          {
+            "term": "تسبیح",
+            "meaningUrdu": "دانے پرونے کا دھاگہ"
+          },
+          {
+            "term": "آساں",
+            "meaningUrdu": "آسان"
+          }
+        ]
+      },
+      {
+        "verseIndex": 32,
+        "explanationUrdu": "اے دوست! مجھے میرے کام میں مصروف رہنے دے کیونکہ میں محبت کے داغ کو سب کے سامنے ظاہر کر کے رہوں گا۔",
+        "englishTranslation": "O companion, let me remain in the occupation of heart-piercing, for I shall leave the scar of love manifest.",
+        "difficultWords": [
+          {
+            "term": "ہم نشیں",
+            "meaningUrdu": "دوست"
+          },
+          {
+            "term": "شغل",
+            "meaningUrdu": "مشغلہ"
+          },
+          {
+            "term": "سینہ کاوی",
+            "meaningUrdu": "دل کو چیرنا"
+          },
+          {
+            "term": "نمایاں",
+            "meaningUrdu": "ظاہر"
+          }
+        ]
+      },
+      {
+        "verseIndex": 33,
+        "explanationUrdu": "میں دنیا کو وہ حقیقت دکھاؤں گا جو میں نے دیکھی ہے اور تمہیں بھی آئینے کی طرح حیران کر دوں گا۔",
+        "englishTranslation": "I shall show the world what my eyes have seen, and I shall leave even you astonished like a mirror.",
+        "difficultWords": [
+          {
+            "term": "صورتِ آئینہ",
+            "meaningUrdu": "آئینے کی طرح"
+          },
+          {
+            "term": "حیراں",
+            "meaningUrdu": "حیران"
+          }
+        ]
+      },
+      {
+        "verseIndex": 34,
+        "explanationUrdu": "بصیرت رکھنے والی آنکھ پردے کے پیچھے چھپی حقیقت کو دیکھ لیتی ہے اور زمانے کے مزاج کو سمجھ لیتی ہے۔",
+        "englishTranslation": "The insightful eye sees what is hidden behind the veils; it sees the demand of the nature of the times.",
+        "difficultWords": [
+          {
+            "term": "پنہاں",
+            "meaningUrdu": "چھپا ہوا"
+          },
+          {
+            "term": "چشمِ بینا",
+            "meaningUrdu": "دیکھنے والی آنکھ"
+          },
+          {
+            "term": "تقاضا",
+            "meaningUrdu": "طلب"
+          }
+        ]
+      },
+      {
+        "verseIndex": 35,
+        "explanationUrdu": "تم نے بلندی کی لذت کو نہیں پہچانا اور اپنی زندگی پستی میں نقشِ پا کی طرح گزار دی۔",
+        "englishTranslation": "You did not acquaint your heart with the pleasure of loftiness; you spent your life in lowliness like a footprint.",
+        "difficultWords": [
+          {
+            "term": "رفعت",
+            "meaningUrdu": "بلندی"
+          },
+          {
+            "term": "پستی",
+            "meaningUrdu": "نیچائی"
+          },
+          {
+            "term": "نقشِ پا",
+            "meaningUrdu": "قدم کا نشان"
+          }
+        ]
+      },
+      {
+        "verseIndex": 36,
+        "explanationUrdu": "تمہارا دل محفل میں تو رہا لیکن تم نے اپنی نظروں کو محفل سے باہر کی حقیقتوں سے واقف نہیں کیا۔",
+        "englishTranslation": "The heart remained bound to the gathering, yet you did not acquaint your eyes with wonder from outside the gathering.",
+        "difficultWords": [
+          {
+            "term": "دل بستۂ محفل",
+            "meaningUrdu": "محفل سے جڑا ہوا دل"
+          },
+          {
+            "term": "بیرونِ محفل",
+            "meaningUrdu": "محفل سے باہر"
+          },
+          {
+            "term": "حیرت آشنا",
+            "meaningUrdu": "حیرت سے واقف"
+          }
+        ]
+      },
+      {
+        "verseIndex": 37,
+        "explanationUrdu": "تم دوسروں کی اداؤں پر دل فدا کرتے رہے لیکن کبھی اپنے آئینے میں اپنی ادا کو نہیں دیکھا۔",
+        "englishTranslation": "You kept sacrificing your heart to the graces of the beautiful, yet you did not see your own grace in this mirror.",
+        "difficultWords": [
+          {
+            "term": "فدا",
+            "meaningUrdu": "قربان"
+          },
+          {
+            "term": "حَسینوں",
+            "meaningUrdu": "خوبصورت لوگ"
+          },
+          {
+            "term": "ادا",
+            "meaningUrdu": "انداز"
+          }
+        ]
+      },
+      {
+        "verseIndex": 38,
+        "explanationUrdu": "اے نادان! تعصب چھوڑ دو، یہ دنیا ایک آئینہ خانہ ہے اور جن تصویروں کو تم برا سمجھ رہے ہو وہ دراصل تمہاری اپنی ہیں۔",
+        "englishTranslation": "Leave prejudice, O ignorant one! In the mirror-house of the world, these are your own images that you have considered bad.",
+        "difficultWords": [
+          {
+            "term": "تعصّب",
+            "meaningUrdu": "جانبداری"
+          },
+          {
+            "term": "ناداں",
+            "meaningUrdu": "ناسمجھ"
+          },
+          {
+            "term": "دہر",
+            "meaningUrdu": "دنیا"
+          },
+          {
+            "term": "آئینہ خانے",
+            "meaningUrdu": "آئینوں کا گھر"
+          }
+        ]
+      },
+      {
+        "verseIndex": 39,
+        "explanationUrdu": "زندگی کے سوز کے درد کا نالہ بن جاؤ، تم نے اپنی آواز کو سپند کی طرح گرہ میں باندھ رکھا ہے۔",
+        "englishTranslation": "Become the lament of the cruelty of the burning of life; you have kept your voice tied in a knot like wild rue.",
+        "difficultWords": [
+          {
+            "term": "سراپا",
+            "meaningUrdu": "مکمل طور پر"
+          },
+          {
+            "term": "نالۂ بیداد",
+            "meaningUrdu": "ظلم کی فریاد"
+          },
+          {
+            "term": "سوزِ زندگی",
+            "meaningUrdu": "زندگی کی تپش"
+          },
+          {
+            "term": "سپندآسا",
+            "meaningUrdu": "سپند (ہرمل) کی طرح"
+          }
+        ]
+      },
+      {
+        "verseIndex": 40,
+        "explanationUrdu": "شاعر کہتا ہے کہ تو نے اپنے دل کی صفائی کو دنیاوی تعلقات کے رنگوں سے سجانے کی کوشش کی ہے، جو کہ ایک غلط عمل ہے۔ یہ ایسا ہی ہے جیسے آئینے کی پشت پر مہندی لگا دی جائے جس سے اس کی اصل صلاحیت یعنی عکس دکھانے کی ختم ہو جاتی ہے۔",
+        "englishTranslation": "Why have you adorned the purity of the heart with the colors of worldly attachment? O ignorant one, you have applied henna to the back of the mirror.",
+        "difficultWords": [
+          {
+            "term": "صفائے",
+            "meaningUrdu": "پاکیزگی"
+          },
+          {
+            "term": "آرائش",
+            "meaningUrdu": "سجاوٹ"
+          },
+          {
+            "term": "تعلّق",
+            "meaningUrdu": "رشتہ داری"
+          },
+          {
+            "term": "کفِ آئینہ",
+            "meaningUrdu": "آئینے کی پشت"
+          },
+          {
+            "term": "ناداں",
+            "meaningUrdu": "بے وقوف"
+          }
+        ]
+      },
+      {
+        "verseIndex": 41,
+        "explanationUrdu": "تیری غلط سوچ اور کوتاہ نظری پر زمین اور آسمان دونوں افسوس کرتے ہیں۔ تو نے قرآن کی آیات کو صلیب کی شکل دے کر بہت بڑا ظلم کیا ہے۔",
+        "englishTranslation": "Not just the earth, even the sky weeps at your crooked vision; it is a calamity that you have turned the lines of the Quran into a cross!",
+        "difficultWords": [
+          {
+            "term": "کج بینی",
+            "meaningUrdu": "ٹیڑھی نظر"
+          },
+          {
+            "term": "غضب",
+            "meaningUrdu": "ظلم"
+          },
+          {
+            "term": "سطرِ قرآں",
+            "meaningUrdu": "قرآن کی لائنیں"
+          },
+          {
+            "term": "چلیپا",
+            "meaningUrdu": "صلیب"
+          }
+        ]
+      },
+      {
+        "verseIndex": 42,
+        "explanationUrdu": "صرف زبان سے توحید کا دعویٰ کرنے کا کوئی فائدہ نہیں، کیونکہ تو نے اپنے غرور اور تکبر کے بت کو اپنا خدا بنا لیا ہے۔",
+        "englishTranslation": "What is the gain if you have claimed monotheism with your tongue! You have made the idol of vanity your god.",
+        "difficultWords": [
+          {
+            "term": "توحید",
+            "meaningUrdu": "خدا کو ایک ماننا"
+          },
+          {
+            "term": "حاصل",
+            "meaningUrdu": "فائدہ"
+          },
+          {
+            "term": "بُتِ پندار",
+            "meaningUrdu": "غرور کا بت"
+          }
+        ]
+      },
+      {
+        "verseIndex": 43,
+        "explanationUrdu": "تو نے حضرت یوسف علیہ السلام کو کنویں میں دیکھ کر بھی کچھ نہیں سمجھا۔ اے غافل انسان! تو نے اس ذات کو جو ہر قید سے آزاد اور مطلق تھی، اپنی محدود سوچ میں قید کر لیا ہے۔",
+        "englishTranslation": "Even if you saw Joseph in the well, what did you see? O heedless one! You have restricted that which was absolute.",
+        "difficultWords": [
+          {
+            "term": "کُنویں",
+            "meaningUrdu": "چاہ"
+          },
+          {
+            "term": "غافل",
+            "meaningUrdu": "بے خبر"
+          },
+          {
+            "term": "مطلق",
+            "meaningUrdu": "ہر قید سے آزاد"
+          },
+          {
+            "term": "مقیّد",
+            "meaningUrdu": "قید کیا ہوا"
+          }
+        ]
+      },
+      {
+        "verseIndex": 44,
+        "explanationUrdu": "منبر پر بیٹھ کر تجھے صرف اپنی خوش بیانی اور الفاظ کے جادو دکھانے کی ہوس ہے۔ تیری نصیحت بھی حقیقت سے خالی ایک کہانی کی طرح ہے۔",
+        "englishTranslation": "You have a desire for eloquent speech while on the pulpit; your advice is also like a tale-telling.",
+        "difficultWords": [
+          {
+            "term": "ہوس",
+            "meaningUrdu": "خواہش"
+          },
+          {
+            "term": "بالائے",
+            "meaningUrdu": "اوپر"
+          },
+          {
+            "term": "رنگیں بیانی",
+            "meaningUrdu": "خوش کلامی"
+          },
+          {
+            "term": "افسانہ خوانی",
+            "meaningUrdu": "کہانی سنانا"
+          }
+        ]
+      },
+      {
+        "verseIndex": 45,
+        "explanationUrdu": "اپنی آنکھ کے آنسوؤں سے وہ حسنِ الٰہی دیکھ جو پروانے کو تڑپاتا ہے اور شبنم کو رلاتا ہے۔",
+        "englishTranslation": "Show that world-burning beauty to your tearful eye, which makes the moth writhe and makes the dew weep.",
+        "difficultWords": [
+          {
+            "term": "حسنِ عالم سوز",
+            "meaningUrdu": "دنیا کو جلا دینے والا حسن"
+          },
+          {
+            "term": "چشمِ پُرنم",
+            "meaningUrdu": "آنسوؤں سے بھری آنکھ"
+          },
+          {
+            "term": "پروانے",
+            "meaningUrdu": "شمع پر جلنے والا کیڑا"
+          }
+        ]
+      },
+      {
+        "verseIndex": 46,
+        "explanationUrdu": "انسان کی آنکھ کا مقصد صرف دنیا کا نظارہ کرنا نہیں ہے، بلکہ اسے کسی خاص مقصد کے لیے بنایا گیا ہے۔",
+        "englishTranslation": "Mere viewing, O greedy one, is not its purpose; someone has created the human eye with some understanding.",
+        "difficultWords": [
+          {
+            "term": "نِرا",
+            "meaningUrdu": "صرف"
+          },
+          {
+            "term": "نظّارہ",
+            "meaningUrdu": "دیکھنا"
+          },
+          {
+            "term": "بوالہوس",
+            "meaningUrdu": "لالچی"
+          },
+          {
+            "term": "چشمِ آدم",
+            "meaningUrdu": "انسان کی آنکھ"
+          }
+        ]
+      },
+      {
+        "verseIndex": 47,
+        "explanationUrdu": "اگر جمشید جیسے بادشاہ نے بھی دنیا کو دیکھا تو کیا دیکھا؟ اسے اپنی حقیقت کا علم نہیں ہوا، وہ دنیا کی رنگینیوں میں کھو گیا۔",
+        "englishTranslation": "Even if he saw the whole world, what did he see? Jamshid did not see his own reality in his cup.",
+        "difficultWords": [
+          {
+            "term": "عالم",
+            "meaningUrdu": "دنیا"
+          },
+          {
+            "term": "حقیقت",
+            "meaningUrdu": "اصل حالت"
+          },
+          {
+            "term": "جام",
+            "meaningUrdu": "پیالہ"
+          },
+          {
+            "term": "جم",
+            "meaningUrdu": "جمشید بادشاہ"
+          }
+        ]
+      },
+      {
+        "verseIndex": 48,
+        "explanationUrdu": "فرقہ واریت ایک درخت کی طرح ہے اور تعصب اس کا پھل ہے۔ یہ وہ پھل ہے جو انسان کو جنت سے نکلوانے کا سبب بنتا ہے۔",
+        "englishTranslation": "Sectarianism is a tree, and prejudice is its fruit; this is the fruit that gets Adam expelled from Paradise.",
+        "difficultWords": [
+          {
+            "term": "شجر",
+            "meaningUrdu": "درخت"
+          },
+          {
+            "term": "فرقہ آرائی",
+            "meaningUrdu": "گروہ بندی"
+          },
+          {
+            "term": "تعصّب",
+            "meaningUrdu": "جانبداری"
+          },
+          {
+            "term": "ثمر",
+            "meaningUrdu": "پھل"
+          }
+        ]
+      },
+      {
+        "verseIndex": 49,
+        "explanationUrdu": "سورج کی روشنی سے تو ایک پھول کی پتی بھی نہیں اٹھ سکی، لیکن یہ بلندی کی خواہش ہے جو شبنم کو اڑا لے جاتی ہے۔",
+        "englishTranslation": "Not even a flower petal rose from the passion of the sun; it is the desire for loftiness that carries away the dew.",
+        "difficultWords": [
+          {
+            "term": "جذبۂ خورشید",
+            "meaningUrdu": "سورج کا جذبہ"
+          },
+          {
+            "term": "برگِ گُل",
+            "meaningUrdu": "پھول کی پتی"
+          },
+          {
+            "term": "رفعت",
+            "meaningUrdu": "بلندی"
+          },
+          {
+            "term": "تمنّا",
+            "meaningUrdu": "خواہش"
+          }
+        ]
+      },
+      {
+        "verseIndex": 50,
+        "explanationUrdu": "محبت کے مارے ہوئے لوگ اپنے زخموں کے علاج کی فکر نہیں کرتے بلکہ وہ خود ہی اپنے زخموں کا مداوا ڈھونڈ لیتے ہیں۔",
+        "englishTranslation": "Those wounded by love do not go about seeking a cure; these wounded ones create their own balm themselves.",
+        "difficultWords": [
+          {
+            "term": "مجروحِ اُلفت",
+            "meaningUrdu": "محبت کا زخمی"
+          },
+          {
+            "term": "فکرِ درماں",
+            "meaningUrdu": "علاج کی سوچ"
+          }
+        ]
+      },
+      {
+        "verseIndex": 51,
+        "explanationUrdu": "محبت کی چنگاری سے دل روشن ہو جاتا ہے، جیسے ایک چھوٹے سے بیج سے پورا باغ بن جاتا ہے۔",
+        "englishTranslation": "The heart becomes entirely light from the spark of love; from a tiny seed, a garden of Sinai is created.",
+        "difficultWords": [
+          {
+            "term": "شرر",
+            "meaningUrdu": "چنگاری"
+          },
+          {
+            "term": "سراپا",
+            "meaningUrdu": "مکمل طور پر"
+          },
+          {
+            "term": "ریاضِ طُور",
+            "meaningUrdu": "کوہِ طور کا باغ"
+          }
+        ]
+      },
+      {
+        "verseIndex": 52,
+        "explanationUrdu": "خواہش کی تلوار سے زخمی رہنا ہی ہر درد کا علاج ہے، اور کسی کی مدد کے بغیر زخم کو برداشت کرنا ہی اصل علاج ہے۔",
+        "englishTranslation": "The cure for every pain is to remain wounded by the sword of desire; the treatment for the wound is to remain free from the obligation of mending.",
+        "difficultWords": [
+          {
+            "term": "مجروحِ تیغِ آرزو",
+            "meaningUrdu": "خواہش کی تلوار کا زخمی"
+          },
+          {
+            "term": "احسانِ رفو",
+            "meaningUrdu": "ٹانکے لگانے کا احسان"
+          }
+        ]
+      },
+      {
+        "verseIndex": 53,
+        "explanationUrdu": "بے خودی کی کیفیت میں میری پرواز آسمانوں تک ہے، میں نے رنگ بکھر جانے سے خوشبو بن کر رہنا سیکھ لیا ہے۔",
+        "englishTranslation": "My flight reaches the heavens due to the wine of self-forgetfulness; I have learned from the breaking of color to remain as a fragrance.",
+        "difficultWords": [
+          {
+            "term": "شرابِ بے خودی",
+            "meaningUrdu": "خود کو بھول جانے کا نشہ"
+          },
+          {
+            "term": "شکستِ رنگ",
+            "meaningUrdu": "رنگ کا ٹوٹنا یا بکھرنا"
+          }
+        ]
+      },
+      {
+        "verseIndex": 54,
+        "explanationUrdu": "وطن کے غم میں رونے والی آنکھ کیسے تھم سکتی ہے، شاعر کی آنکھ کے لیے ہر وقت باوضو رہنا ہی عبادت ہے۔",
+        "englishTranslation": "How can the weeping eye cease in the mourning of the homeland? It is worship for the poet's eye to remain in a state of ablution at all times.",
+        "difficultWords": [
+          {
+            "term": "دیدۂ گریاں",
+            "meaningUrdu": "رونے والی آنکھ"
+          },
+          {
+            "term": "نوحہ خوانی",
+            "meaningUrdu": "غم کا اظہار"
+          }
+        ]
+      },
+      {
+        "verseIndex": 55,
+        "explanationUrdu": "اگر عزت نہ ہو تو چمن میں رہنے کا کیا فائدہ، ایسی زندگی میں شاخِ گل پر گھر بنانے کا کیا مقصد؟",
+        "englishTranslation": "What is the point of building our nest on a flower branch, thinking what? Alas! What is the point of living in the garden if one has to live without honor?",
+        "difficultWords": [
+          {
+            "term": "آشیاں",
+            "meaningUrdu": "گھونسلا"
+          },
+          {
+            "term": "بے آبرو",
+            "meaningUrdu": "بے عزت"
+          }
+        ]
+      },
+      {
+        "verseIndex": 56,
+        "explanationUrdu": "اگر تم سمجھو تو محبت میں ہی آزادی ہے، جبکہ میں اور تو کے فرق میں پڑے رہنا غلامی ہے۔",
+        "englishTranslation": "If you understand, then freedom is hidden in love; slavery is to remain a prisoner of the distinction between 'I' and 'you'.",
+        "difficultWords": [
+          {
+            "term": "اسیرِ امتیازِ ماوتو",
+            "meaningUrdu": "میں اور تو کے فرق کا قیدی"
+          }
+        ]
+      },
+      {
+        "verseIndex": 57,
+        "explanationUrdu": "یہ بے نیازی ہے کہ ساغر پانی میں جھکا رہتا ہے، تمہیں بھی ندی کے بلبلے کی طرح رہنا چاہیے۔",
+        "englishTranslation": "This is indifference, that it keeps the goblet bowed in the water; you too should live like the bubble of a stream.",
+        "difficultWords": [
+          {
+            "term": "استغنا",
+            "meaningUrdu": "بے نیازی"
+          },
+          {
+            "term": "نگوں",
+            "meaningUrdu": "جھکا ہوا"
+          },
+          {
+            "term": "حبابِ آبجو",
+            "meaningUrdu": "ندی کا بلبلہ"
+          }
+        ]
+      },
+      {
+        "verseIndex": 58,
+        "explanationUrdu": "اے بیگانہ مزاج شخص! اپنوں سے بے پروا مت رہو، اسی میں تمہاری بھلائی ہے۔",
+        "englishTranslation": "Do not remain indifferent to your own people, your welfare lies in this; if you intend to live in the world, O stranger-natured one!",
+        "difficultWords": [
+          {
+            "term": "بے پروا",
+            "meaningUrdu": "لاپروا"
+          },
+          {
+            "term": "بیگانہ خو",
+            "meaningUrdu": "اجنبی مزاج والا"
+          }
+        ]
+      },
+      {
+        "verseIndex": 59,
+        "explanationUrdu": "انسانیت کی محبت ایک روح کو پالنے والی شراب ہے، اس نے مجھے جام و سبو کے بغیر مست رہنا سکھایا ہے۔",
+        "englishTranslation": "The love of mankind is a soul-nurturing wine; it has taught me to remain intoxicated without a cup and flagon.",
+        "difficultWords": [
+          {
+            "term": "رُوح پرور",
+            "meaningUrdu": "روح کو سکون دینے والی"
+          },
+          {
+            "term": "جام و سبو",
+            "meaningUrdu": "پیالہ اور صراحی"
+          }
+        ]
+      },
+      {
+        "verseIndex": 60,
+        "explanationUrdu": "اقبال کہتے ہیں کہ جن قوموں نے محبت کا راستہ اپنایا، انہوں نے اپنی بیماریوں کا علاج پایا اور اپنے سوئے ہوئے نصیب کو جگا لیا۔",
+        "englishTranslation": "It is through love alone that ailing nations have found healing; nations have awakened their sleeping fortune.",
+        "difficultWords": [
+          {
+            "term": "شفا",
+            "meaningUrdu": "صحت یابی"
+          },
+          {
+            "term": "بختِ خُفتہ",
+            "meaningUrdu": "سوئی ہوئی قسمت"
+          }
+        ]
+      },
+      {
+        "verseIndex": 61,
+        "explanationUrdu": "محبت کا بیابان ایک عجیب مقام ہے جو بیک وقت وطن بھی ہے اور پردیس بھی، قید خانہ بھی ہے اور پرندوں کا گھر بھی۔",
+        "englishTranslation": "The wilderness of love is both a desert of exile and a homeland; this wasteland is a cage, a nest, and a garden too.",
+        "difficultWords": [
+          {
+            "term": "بیابان",
+            "meaningUrdu": "ویرانہ"
+          },
+          {
+            "term": "قفس",
+            "meaningUrdu": "پنجرہ"
+          }
+        ]
+      },
+      {
+        "verseIndex": 62,
+        "explanationUrdu": "محبت ایک ایسی منزل ہے جو خود بھی منزل ہے اور راستہ بھی، یہ قافلے کی گھنٹی بھی ہے اور قافلہ بھی، رہبر بھی ہے اور راستہ لوٹنے والا بھی۔",
+        "englishTranslation": "Love is that destination which is both the destination and the desert; it is the bell, the caravan, the guide, and the highwayman.",
+        "difficultWords": [
+          {
+            "term": "جرَس",
+            "meaningUrdu": "قافلے کی گھنٹی"
+          },
+          {
+            "term": "راہبر",
+            "meaningUrdu": "راستہ دکھانے والا"
+          },
+          {
+            "term": "راہزن",
+            "meaningUrdu": "راستہ لوٹنے والا"
+          }
+        ]
+      },
+      {
+        "verseIndex": 63,
+        "explanationUrdu": "لوگ محبت کو بیماری کہتے ہیں لیکن یہ ایسی بیماری ہے جس کے اندر پرانے زمانے کی گردشوں کا علاج بھی چھپا ہوا ہے۔",
+        "englishTranslation": "Everyone calls it a disease, but it is such a disease that within it lies the cure for the revolution of the ancient sky.",
+        "difficultWords": [
+          {
+            "term": "مرَض",
+            "meaningUrdu": "بیماری"
+          },
+          {
+            "term": "گردشِ چرخِ کُہن",
+            "meaningUrdu": "پرانے زمانے کی گردش"
+          }
+        ]
+      },
+      {
+        "verseIndex": 64,
+        "explanationUrdu": "دل کا جلنا دراصل سراپا نور بن جانا ہے، جب یہ پروانہ سوز و گداز سے بھر جاتا ہے تو خود محفل کی شمع بن جاتا ہے۔",
+        "englishTranslation": "Burning of the heart is as if one becomes all light; when this moth is burning, it is also the candle of the assembly.",
+        "difficultWords": [
+          {
+            "term": "سراپا",
+            "meaningUrdu": "مکمل طور پر"
+          },
+          {
+            "term": "سوزاں",
+            "meaningUrdu": "جلتا ہوا"
+          }
+        ]
+      },
+      {
+        "verseIndex": 65,
+        "explanationUrdu": "حقیقت میں حسن ایک ہی ہے لیکن ہر چیز میں نظر آتا ہے، جیسے شیریں، بیستون کا پہاڑ اور کوہکن سب اسی ایک حسن کے مظہر ہیں۔",
+        "englishTranslation": "There is only one beauty, but it appears in every thing; it is like Shirin, the mountain of Bistun, and the mountain-digger too.",
+        "difficultWords": [
+          {
+            "term": "شیریں",
+            "meaningUrdu": "ف رہاد کی محبوبہ"
+          },
+          {
+            "term": "بیستوُں",
+            "meaningUrdu": "ایک پہاڑ کا نام"
+          },
+          {
+            "term": "کوہکن",
+            "meaningUrdu": "پہاڑ کھودنے والا"
+          }
+        ]
+      },
+      {
+        "verseIndex": 66,
+        "explanationUrdu": "قوموں کو ملت اور آئین کی تفریق نے تباہ کر دیا ہے، کیا میرے ہم وطنوں کے دل میں اپنے وطن کی کوئی فکر باقی ہے؟",
+        "englishTranslation": "Distinction of nation and law has ruined nations; is there any concern for the homeland in the hearts of my countrymen?",
+        "difficultWords": [
+          {
+            "term": "تمیز",
+            "meaningUrdu": "فرق"
+          },
+          {
+            "term": "ملّت",
+            "meaningUrdu": "قوم"
+          }
+        ]
+      },
+      {
+        "verseIndex": 67,
+        "explanationUrdu": "خاموشی اس لیے ہے کہ درد کی داستان بہت لمبی ہے، ورنہ ہمارے پاس زبان بھی ہے اور بولنے کی طاقت بھی موجود ہے۔",
+        "englishTranslation": "Silence teaches the length of the tale of pain, otherwise we have a tongue in our mouth and the power of speech too.",
+        "difficultWords": [
+          {
+            "term": "سکُوت",
+            "meaningUrdu": "خاموشی"
+          },
+          {
+            "term": "تابِ سخن",
+            "meaningUrdu": "بولنے کی طاقت"
+          }
+        ]
+      },
+      {
+        "verseIndex": 68,
+        "explanationUrdu": "میں نے معنی کے دھاگے کو مختصر نہیں کیا، کہانی بہت طویل تھی جسے میں نے خاموشی میں ادا کر دیا۔",
+        "englishTranslation": "I did not shorten the thread of meaning, I left it; the tale was endless, I expressed it in silence.",
+        "difficultWords": [
+          {
+            "term": "کوتہ",
+            "meaningUrdu": "مختصر"
+          },
+          {
+            "term": "رشتۂ معنی",
+            "meaningUrdu": "معنی کا دھاگہ"
+          },
+          {
+            "term": "حکایت",
+            "meaningUrdu": "کہانی"
+          }
+        ]
+      }
+    ]
+  }
+}

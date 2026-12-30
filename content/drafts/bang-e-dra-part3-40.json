@@ -1,0 +1,254 @@
+{
+  "schemaVersion": 1,
+  "id": "bang-e-dra-part3-40",
+  "status": "draft",
+  "generatedAt": "2026-12-30T05:40:19.822Z",
+  "generator": {
+    "provider": "google-gemini-ai-studio",
+    "model": "gemini-3.1-flash-lite"
+  },
+  "usage": {
+    "source": "generateContent.usageMetadata",
+    "inputTokens": 933,
+    "cachedInputTokens": 0,
+    "outputTokens": 1648,
+    "thinkingTokens": 0,
+    "totalTokens": 2581
+  },
+  "cost": {
+    "currency": "USD",
+    "tier": "paid-standard",
+    "inputUsd": 0.00023325,
+    "uncachedInputUsd": 0.00023325,
+    "cachedInputUsd": 0,
+    "outputUsd": 0.002472,
+    "totalUsd": 0.0027052499999999998,
+    "rates": {
+      "inputPerMillionTokens": 0.25,
+      "cachedInputPerMillionTokens": 0.025,
+      "outputPerMillionTokens": 1.5,
+      "outputIncludesThinking": true
+    },
+    "pricingCheckedOn": "2026-06-25",
+    "pricingSourceUrl": "https://ai.google.dev/gemini-api/docs/pricing"
+  },
+  "source": {
+    "id": "bang-e-dra-part3-40",
+    "title": "ایک مکالمہ",
+    "sourceUrl": "https://www.allamaiqbal.com/poetry.php?bookbup=22&conType=ur&lang=4&lang_code=ur&orderno=133",
+    "legacySourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bang/text/part03/40.htm",
+    "sequence": 133,
+    "section": {
+      "key": "part3",
+      "kind": "poem",
+      "collection": "بانگِ درا · حصہ سوم (۱۹۰۸ء سے)"
+    },
+    "collection": "بانگِ درا · حصہ سوم (۱۹۰۸ء سے)",
+    "sourceChecked": true,
+    "importStatus": "reviewed_against_iqbal_academy_html",
+    "reviewNotes": [
+      "Promoted from full-book Academy import for batch generation.",
+      "Generated explanation, translation, context, and word meanings still require editorial review before public use."
+    ],
+    "lineCount": 14,
+    "comparedLineCount": 14,
+    "verses": [
+      {
+        "lines": [
+          "اک مُرغِ سرا نے یہ کہا مُرغِ ہوا سے",
+          "پَردار اگر تُو ہے تو کیا مَیں نہیں پَردار!"
+        ]
+      },
+      {
+        "lines": [
+          "گر تُو ہے ہوا گیر تو ہُوں مَیں بھی ہوا گیر",
+          "آزاد اگر تُو ہے، نہیں مَیں بھی گرفتار"
+        ]
+      },
+      {
+        "lines": [
+          "پرواز، خصوصیّتِ ہر صاحبِ پَر ہے",
+          "کیوں رہتے ہیں مُرغانِ ہوا مائلِ پندار؟"
+        ]
+      },
+      {
+        "lines": [
+          "مجروح حمیّت جو ہوئی مُرغِ ہوا کی",
+          "یوں کہنے لگا سُن کے یہ گُفتارِ دل آزار"
+        ]
+      },
+      {
+        "lines": [
+          "کچھ شک نہیں پرواز میں آزاد ہے تُو بھی",
+          "حد ہے تری پرواز کی لیکن سرِ دیوار"
+        ]
+      },
+      {
+        "lines": [
+          "واقف نہیں تُو ہمّتِ مُرغانِ ہوا سے",
+          "تُو خاک نشیمن، اُنھیں گردُوں سے سروکار"
+        ]
+      },
+      {
+        "lines": [
+          "تُو مُرغِ سرائی، خورش از خاک بُجوئی",
+          "ما در صدَدِ دانہ بہ انجم زدہ منقار"
+        ]
+      }
+    ],
+    "verification": {
+      "source": "Iqbal Academy Pakistan Unicode HTML",
+      "checkedOn": "2026-12-30",
+      "note": "Promoted from the full-book Academy import for batch generation."
+    }
+  },
+  "annotations": {
+    "verseAnnotations": [
+      {
+        "verseIndex": 0,
+        "explanationUrdu": "اس شعر میں ایک گھریلو مرغی (مرغِ سرا) جنگلی پرندے (مرغِ ہوا) سے مخاطب ہو کر اپنی برابری کا دعویٰ کر رہی ہے اور پوچھ رہی ہے کہ اگر تم پروں والے ہو تو کیا میں پروں والی نہیں ہوں۔",
+        "englishTranslation": "A domestic fowl said to the bird of the air, 'If you are winged, am I not also winged?'",
+        "difficultWords": [
+          {
+            "term": "مُرغِ سرا",
+            "meaningUrdu": "گھر میں رہنے والا پرندہ، مرغی"
+          },
+          {
+            "term": "مُرغِ ہوا",
+            "meaningUrdu": "ہوا میں اڑنے والا پرندہ"
+          },
+          {
+            "term": "پَردار",
+            "meaningUrdu": "پروں والا"
+          }
+        ]
+      },
+      {
+        "verseIndex": 1,
+        "explanationUrdu": "مرغی اپنی بات جاری رکھتے ہوئے کہتی ہے کہ اگر تم ہوا میں اڑنے کی صلاحیت رکھتے ہو تو میں بھی یہ صلاحیت رکھتی ہوں، اور اگر تم آزاد ہو تو میں بھی قید نہیں ہوں۔",
+        "englishTranslation": "If you are a capturer of the air, then I too am a capturer of the air; if you are free, I am not a captive either.",
+        "difficultWords": [
+          {
+            "term": "ہوا گیر",
+            "meaningUrdu": "ہوا کو پکڑنے والا، اڑنے والا"
+          },
+          {
+            "term": "گرفتار",
+            "meaningUrdu": "قیدی"
+          }
+        ]
+      },
+      {
+        "verseIndex": 2,
+        "explanationUrdu": "مرغی کا استدلال ہے کہ اڑنا تو ہر پرندے کی فطری خاصیت ہے، پھر یہ جنگلی پرندے کیوں غرور اور تکبر کا شکار رہتے ہیں۔",
+        "englishTranslation": "Flight is the specialty of every possessor of wings; why do the birds of the air remain inclined to pride?",
+        "difficultWords": [
+          {
+            "term": "پرواز",
+            "meaningUrdu": "اڑنا"
+          },
+          {
+            "term": "خصوصیّتِ",
+            "meaningUrdu": "خاص بات"
+          },
+          {
+            "term": "مائلِ پندار",
+            "meaningUrdu": "غرور کی طرف مائل"
+          }
+        ]
+      },
+      {
+        "verseIndex": 3,
+        "explanationUrdu": "جب مرغِ ہوا نے یہ تلخ باتیں سنیں تو اس کی غیرت کو ٹھیس پہنچی اور اس نے جواب دینے کا ارادہ کیا۔",
+        "englishTranslation": "When the self-respect of the bird of the air was wounded, hearing this heart-hurting speech, he began to say thus.",
+        "difficultWords": [
+          {
+            "term": "مجروح",
+            "meaningUrdu": "زخمی"
+          },
+          {
+            "term": "حمیّت",
+            "meaningUrdu": "غیرت"
+          },
+          {
+            "term": "گُفتارِ دل آزار",
+            "meaningUrdu": "دل دکھانے والی گفتگو"
+          }
+        ]
+      },
+      {
+        "verseIndex": 4,
+        "explanationUrdu": "مرغِ ہوا نے تسلیم کیا کہ مرغی بھی اڑ سکتی ہے لیکن اس کی پرواز کی حد صرف دیوار تک محدود ہے۔",
+        "englishTranslation": "There is no doubt that you too are free in flight, but the limit of your flight is only the top of the wall.",
+        "difficultWords": [
+          {
+            "term": "سرِ دیوار",
+            "meaningUrdu": "دیوار کا اوپری حصہ"
+          }
+        ]
+      },
+      {
+        "verseIndex": 5,
+        "explanationUrdu": "مرغِ ہوا کہتا ہے کہ تم میری ہمت اور پرواز سے واقف نہیں ہو، تمہارا ٹھکانہ زمین ہے جبکہ میرا تعلق آسمان سے ہے۔",
+        "englishTranslation": "You are not aware of the courage of the birds of the air; your nest is on the ground, they have a connection with the sky.",
+        "difficultWords": [
+          {
+            "term": "خاک نشیمن",
+            "meaningUrdu": "زمین پر رہنے والا"
+          },
+          {
+            "term": "گردُوں",
+            "meaningUrdu": "آسمان"
+          },
+          {
+            "term": "سروکار",
+            "meaningUrdu": "تعلق"
+          }
+        ]
+      },
+      {
+        "verseIndex": 6,
+        "explanationUrdu": "آخری شعر میں مرغِ ہوا کہتا ہے کہ تم زمین سے رزق تلاش کرتی ہو، جبکہ ہم ستاروں تک پہنچنے کی جستجو میں رہتے ہیں۔",
+        "englishTranslation": "You are a domestic fowl, seeking food from the dust; we, in the pursuit of grain, strike our beaks at the stars.",
+        "difficultWords": [
+          {
+            "term": "خورش",
+            "meaningUrdu": "کھانا"
+          },
+          {
+            "term": "صدَدِ",
+            "meaningUrdu": "ارادہ، جستجو"
+          },
+          {
+            "term": "انجم",
+            "meaningUrdu": "ستارے"
+          },
+          {
+            "term": "منقار",
+            "meaningUrdu": "چونچ"
+          }
+        ]
+      }
+    ],
+    "reflectionQuestion": "How does the contrast between the 'wall' and the 'stars' serve as a metaphor for different levels of ambition in life?",
+    "takeaway": "The poem illustrates that while two entities may share superficial similarities, their true nature is defined by the scope of their aspirations and the heights they aim to reach.",
+    "themes": [
+      "Ambition",
+      "Self-respect",
+      "Nature of potential",
+      "Comparison of perspectives"
+    ],
+    "historicalContext": {
+      "period": "1908 onwards",
+      "place": "Unknown",
+      "summaryUrdu": "یہ نظم بانگِ درا کے تیسرے حصے میں شامل ہے جو ۱۹۰۸ء کے بعد کی تخلیقات پر مشتمل ہے۔",
+      "summaryEnglish": "This poem is included in the third part of Bang-e-Dara, which consists of works from 1908 onwards.",
+      "confidence": "likely",
+      "sourceNote": "Context derived from the collection title 'بانگِ درا · حصہ سوم (۱۹۰۸ء سے)'."
+    },
+    "editorialWarnings": [
+      "The interpretation of the birds as metaphors for human social classes or spiritual aspirations is a common literary reading but is not explicitly stated in the text.",
+      "The specific date and place of composition for this individual poem are not provided in the source metadata."
+    ]
+  }
+}

@@ -1,0 +1,582 @@
+{
+  "schemaVersion": 1,
+  "id": "bang-e-dra-part3-01",
+  "status": "draft",
+  "generatedAt": "2026-12-30T05:23:44.121Z",
+  "generator": {
+    "provider": "google-gemini-ai-studio",
+    "model": "gemini-3.1-flash-lite"
+  },
+  "usage": {
+    "source": "generateContent.usageMetadata",
+    "inputTokens": 1554,
+    "cachedInputTokens": 0,
+    "outputTokens": 3924,
+    "thinkingTokens": 0,
+    "totalTokens": 5478
+  },
+  "cost": {
+    "currency": "USD",
+    "tier": "paid-standard",
+    "inputUsd": 0.0003885,
+    "uncachedInputUsd": 0.0003885,
+    "cachedInputUsd": 0,
+    "outputUsd": 0.005886000000000001,
+    "totalUsd": 0.0062745000000000006,
+    "rates": {
+      "inputPerMillionTokens": 0.25,
+      "cachedInputPerMillionTokens": 0.025,
+      "outputPerMillionTokens": 1.5,
+      "outputIncludesThinking": true
+    },
+    "pricingCheckedOn": "2026-06-25",
+    "pricingSourceUrl": "https://ai.google.dev/gemini-api/docs/pricing"
+  },
+  "source": {
+    "id": "bang-e-dra-part3-01",
+    "title": "بلاد اسلامیہ",
+    "sourceUrl": "https://www.allamaiqbal.com/poetry.php?bookbup=22&conType=ur&lang=4&lang_code=ur&orderno=94",
+    "legacySourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bang/text/part03/01.htm",
+    "sequence": 94,
+    "section": {
+      "key": "part3",
+      "kind": "poem",
+      "collection": "بانگِ درا · حصہ سوم (۱۹۰۸ء سے)"
+    },
+    "collection": "بانگِ درا · حصہ سوم (۱۹۰۸ء سے)",
+    "sourceChecked": true,
+    "importStatus": "reviewed_against_iqbal_academy_html",
+    "reviewNotes": [
+      "Promoted from full-book Academy import for batch generation.",
+      "Generated explanation, translation, context, and word meanings still require editorial review before public use.",
+      "Importer repair: Replaced the Academy HTML encoding artifact املاء ہے تُو with ماوا ہے تُو."
+    ],
+    "lineCount": 44,
+    "comparedLineCount": 44,
+    "verses": [
+      {
+        "lines": [
+          "سرزمیں دلّی کی مسجودِ دلِ غم دیدہ ہے",
+          "ذرّے ذرّے میں لہُو اسلاف کا خوابیدہ ہے"
+        ],
+        "stanza": 1
+      },
+      {
+        "lines": [
+          "پاک اس اُجڑے گُلستاں کی نہ ہو کیونکر زمیں",
+          "خانقاہِ عظمتِ اسلام ہے یہ سرزمیں"
+        ],
+        "stanza": 1
+      },
+      {
+        "lines": [
+          "سوتے ہیں اس خاک میں خیرالامم کے تاجدار",
+          "نظمِ عالم کا رہا جن کی حکومت پر مدار"
+        ],
+        "stanza": 1
+      },
+      {
+        "lines": [
+          "دل کو تڑپاتی ہے اب تک گرمیِ محفل کی یاد",
+          "جل چُکا حاصل مگر محفوظ ہے حاصل کی یاد"
+        ],
+        "stanza": 1
+      },
+      {
+        "lines": [
+          "ہے زیارت گاہِ مسلم گو جہان آباد بھی",
+          "اس کرامت کا مگر حق دار ہے بغداد بھی"
+        ],
+        "stanza": 2
+      },
+      {
+        "lines": [
+          "یہ چمن وہ ہے کہ تھا جس کے لیے سامانِ ناز",
+          "لالۂ صحرا جسے کہتے ہیں تہذیبِ حجاز"
+        ],
+        "stanza": 2
+      },
+      {
+        "lines": [
+          "خاک اس بستی کی ہو کیونکر نہ ہمدوشِ اِرم",
+          "جس نے دیکھے جانشینانِ پیمبرؐ کے قدم"
+        ],
+        "stanza": 2
+      },
+      {
+        "lines": [
+          "جس کے غُنچے تھے چمن ساماں، وہ گلشن ہے یہی",
+          "کانپتا تھا جن سے روما، اُن کا مدفن ہے یہی"
+        ],
+        "stanza": 2
+      },
+      {
+        "lines": [
+          "ہے زمینِ قُرطُبہ بھی دیدۂ مسلم کا نور",
+          "ظلمتِ مغرب میں جو روشن تھی مثلِ شمعِ طُور"
+        ],
+        "stanza": 3
+      },
+      {
+        "lines": [
+          "بُجھ کے بزمِ ملّتِ بیضا پریشاں کر گئی",
+          "اور دِیا تہذیبِ حاضر کا فروزاں کر گئی"
+        ],
+        "stanza": 3
+      },
+      {
+        "lines": [
+          "قبر اُس تہذیب کی یہ سر زمینِ پاک ہے",
+          "جس سے تاکِ گلشنِ یورپ کی رگ نم ناک ہے"
+        ],
+        "stanza": 3
+      },
+      {
+        "lines": [
+          "خطّۂ قُسطنطنیّہ یعنی قیصر کا دیار",
+          "مہدیِ اُمّت کی سَطوت کا نشانِ پائدار"
+        ],
+        "stanza": 4
+      },
+      {
+        "lines": [
+          "صورتِ خاکِ حرم یہ سر زمیں بھی پاک ہے",
+          "آستانِ مسند آرائے شہِ لولاکؐ ہے"
+        ],
+        "stanza": 4
+      },
+      {
+        "lines": [
+          "نکہتِ گُل کی طرح پاکیزہ ہے اس کی ہوا",
+          "تُربتِ ایّوب انصاریؓ سے آتی ہے صدا"
+        ],
+        "stanza": 4
+      },
+      {
+        "lines": [
+          "اے مسلماں! ملّتِ اسلام کا دل ہے یہ شہر",
+          "سینکڑوں صدیوں کی کُشت و خُوں کا حاصل ہے یہ شہر"
+        ],
+        "stanza": 4
+      },
+      {
+        "lines": [
+          "وہ زمیں ہے تُو مگر اے خواب گاہِ مُصطفیٰؐ",
+          "دید ہے کعبے کو تیری حجِّ اکبر سے سوا"
+        ],
+        "stanza": 5
+      },
+      {
+        "lines": [
+          "خاتمِ ہستی میں تُو تاباں ہے مانندِ نگیں",
+          "اپنی عظمت کی ولادت گاہ تھی تیری زمیں"
+        ],
+        "stanza": 5
+      },
+      {
+        "lines": [
+          "تُجھ میں راحت اُس شہنشاہِ معظّمؐ کو مِلی",
+          "جس کے دامن میں اماں اقوامِ عالم کو مِلی"
+        ],
+        "stanza": 5
+      },
+      {
+        "lines": [
+          "نام لیوا جس کے شاہنشاہ عالم کے ہوئے",
+          "جانشیں قیصر کے، وارث مسندِ جم کے ہوئے"
+        ],
+        "stanza": 5
+      },
+      {
+        "lines": [
+          "ہے اگر قومیّتِ اسلام پابندِ مقام",
+          "ہند ہی بنیاد ہے اس کی، نہ فارس ہے، نہ شام"
+        ],
+        "stanza": 5
+      },
+      {
+        "lines": [
+          "آہ یثرِب! دیس ہے مسلم کا تُو، ماوا ہے تُو",
+          "نُقطۂ جاذب تاثّر کی شعاعوں کا ہے تُو"
+        ],
+        "stanza": 5
+      },
+      {
+        "lines": [
+          "جب تلک باقی ہے تُو دنیا میں، باقی ہم بھی ہیں",
+          "صُبح ہے تو اِس چمن میں گوہرِ شبنم بھی ہیں"
+        ],
+        "stanza": 5
+      }
+    ],
+    "verification": {
+      "source": "Iqbal Academy Pakistan Unicode HTML",
+      "checkedOn": "2026-12-30",
+      "note": "Promoted from the full-book Academy import for batch generation."
+    }
+  },
+  "annotations": {
+    "verseAnnotations": [
+      {
+        "verseIndex": 0,
+        "explanationUrdu": "شاعر دہلی کی سرزمین کو غم زدہ دلوں کے لیے ایک مقدس مقام قرار دیتا ہے، جہاں کی مٹی میں ہمارے بزرگوں کی قربانیوں کی داستانیں پوشیدہ ہیں۔",
+        "englishTranslation": "The land of Delhi is a place of prostration for the sorrowful heart; in every particle, the blood of our ancestors lies dormant.",
+        "difficultWords": [
+          {
+            "term": "مسجود",
+            "meaningUrdu": "سجدہ کرنے کی جگہ"
+          },
+          {
+            "term": "اسلاف",
+            "meaningUrdu": "بزرگ"
+          },
+          {
+            "term": "خوابیدہ",
+            "meaningUrdu": "سویا ہوا"
+          }
+        ]
+      },
+      {
+        "verseIndex": 1,
+        "explanationUrdu": "اس ویران جگہ کو اسلام کی عظمت کا مرکز مانا گیا ہے، اس لیے اس کی تقدیس پر سوال نہیں اٹھایا جا سکتا۔",
+        "englishTranslation": "How could the earth of this ruined garden not be pure; this land is a monastery of the glory of Islam.",
+        "difficultWords": [
+          {
+            "term": "اُجڑے",
+            "meaningUrdu": "ویران"
+          },
+          {
+            "term": "خانقاہ",
+            "meaningUrdu": "عبادت گاہ"
+          }
+        ]
+      },
+      {
+        "verseIndex": 2,
+        "explanationUrdu": "یہاں وہ حکمران دفن ہیں جنہوں نے دنیا کے نظام کو چلانے میں اہم کردار ادا کیا اور امتِ مسلمہ کی قیادت کی۔",
+        "englishTranslation": "The monarchs of the best of nations sleep in this dust; those upon whose rule the order of the world depended.",
+        "difficultWords": [
+          {
+            "term": "خیرالامم",
+            "meaningUrdu": "بہترین امت"
+          },
+          {
+            "term": "تاجدار",
+            "meaningUrdu": "بادشاہ"
+          },
+          {
+            "term": "مدار",
+            "meaningUrdu": "انحصار"
+          }
+        ]
+      },
+      {
+        "verseIndex": 3,
+        "explanationUrdu": "ماضی کی محفلوں کی یادیں دل کو تڑپاتی ہیں، اگرچہ وہ دور گزر چکا ہے لیکن اس کی یادیں اب بھی محفوظ ہیں۔",
+        "englishTranslation": "The memory of the warmth of the gathering still makes the heart ache; the achievement has burned away, but the memory of the achievement remains preserved.",
+        "difficultWords": [
+          {
+            "term": "گرمیِ محفل",
+            "meaningUrdu": "محفل کی رونق"
+          },
+          {
+            "term": "حاصل",
+            "meaningUrdu": "نتیجہ"
+          }
+        ]
+      },
+      {
+        "verseIndex": 4,
+        "explanationUrdu": "جہان آباد (دہلی) کے ساتھ ساتھ بغداد بھی مسلمانوں کے لیے ایک قابلِ احترام مقام ہے کیونکہ وہاں بھی اسلامی تاریخ کے نقوش ہیں۔",
+        "englishTranslation": "Although Jahanabad is a place of pilgrimage for the Muslim, Baghdad is also entitled to this honor.",
+        "difficultWords": [
+          {
+            "term": "زیارت گاہ",
+            "meaningUrdu": "دیکھنے کے لائق جگہ"
+          },
+          {
+            "term": "کرامت",
+            "meaningUrdu": "بزرگی"
+          }
+        ]
+      },
+      {
+        "verseIndex": 5,
+        "explanationUrdu": "یہ وہ مقام ہے جہاں حجاز کی تہذیب نے جنم لیا اور جس کی شان و شوکت کی مثالیں دی جاتی تھیں۔",
+        "englishTranslation": "This is the garden for which there was the provision of pride; what is called the tulip of the desert is the civilization of Hijaz.",
+        "difficultWords": [
+          {
+            "term": "سامانِ ناز",
+            "meaningUrdu": "فخر کا سامان"
+          },
+          {
+            "term": "لالۂ صحرا",
+            "meaningUrdu": "صحرا کا پھول"
+          }
+        ]
+      },
+      {
+        "verseIndex": 6,
+        "explanationUrdu": "اس بستی کی مٹی جنت کے برابر ہے کیونکہ یہاں نبی کریم ﷺ کے جانشینوں کے قدم پڑے تھے۔",
+        "englishTranslation": "How could the dust of this settlement not be equal to paradise; which has seen the footsteps of the successors of the Prophet.",
+        "difficultWords": [
+          {
+            "term": "ہمدوشِ اِرم",
+            "meaningUrdu": "جنت کے برابر"
+          },
+          {
+            "term": "جانشینانِ پیمبر",
+            "meaningUrdu": "نبی کے جانشین"
+          }
+        ]
+      },
+      {
+        "verseIndex": 7,
+        "explanationUrdu": "یہاں وہ لوگ دفن ہیں جن کی ہیبت سے روم جیسی بڑی سلطنتیں کانپتی تھیں۔",
+        "englishTranslation": "This is the garden whose buds were garden-making; this is the burial place of those from whom Rome used to tremble.",
+        "difficultWords": [
+          {
+            "term": "چمن ساماں",
+            "meaningUrdu": "چمن بنانے والے"
+          },
+          {
+            "term": "مدفن",
+            "meaningUrdu": "قبر"
+          }
+        ]
+      },
+      {
+        "verseIndex": 8,
+        "explanationUrdu": "قرطبہ کی زمین مسلمانوں کے لیے روشنی کا مینار تھی، جس نے مغرب کے اندھیروں میں علم کی شمع جلائی۔",
+        "englishTranslation": "The land of Cordoba is also the light of the Muslim's eye; which was bright in the darkness of the West like the candle of Tur.",
+        "difficultWords": [
+          {
+            "term": "دیدۂ مسلم",
+            "meaningUrdu": "مسلمان کی آنکھ"
+          },
+          {
+            "term": "ظلمتِ مغرب",
+            "meaningUrdu": "مغرب کا اندھیرا"
+          }
+        ]
+      },
+      {
+        "verseIndex": 9,
+        "explanationUrdu": "مسلمانوں کی بزم کے بجھ جانے سے مایوسی پھیلی، لیکن اس کے برعکس مغربی تہذیب کا چراغ روشن ہو گیا۔",
+        "englishTranslation": "Extinguishing, it left the assembly of the enlightened nation in distress; and lit up the lamp of the present civilization.",
+        "difficultWords": [
+          {
+            "term": "بزمِ ملّتِ بیضا",
+            "meaningUrdu": "روشن ملت کی محفل"
+          },
+          {
+            "term": "فروزاں",
+            "meaningUrdu": "روشن"
+          }
+        ]
+      },
+      {
+        "verseIndex": 10,
+        "explanationUrdu": "یہ پاک سرزمین اس تہذیب کی قبر ہے جس نے یورپ کی ترقی کی بنیاد رکھی تھی۔",
+        "englishTranslation": "This pure land is the grave of that civilization; from which the vine of the garden of Europe is moist.",
+        "difficultWords": [
+          {
+            "term": "تاکِ گلشن",
+            "meaningUrdu": "باغ کی بیل"
+          },
+          {
+            "term": "رگ نم ناک",
+            "meaningUrdu": "گیلی رگ"
+          }
+        ]
+      },
+      {
+        "verseIndex": 11,
+        "explanationUrdu": "قسطنطنیہ (استنبول) قیصر کا شہر تھا، جو اب امتِ مسلمہ کی طاقت اور شان کا نشان ہے۔",
+        "englishTranslation": "The region of Constantinople, meaning the abode of Caesar; is a lasting sign of the power of the Mahdi of the Ummah.",
+        "difficultWords": [
+          {
+            "term": "خطّۂ",
+            "meaningUrdu": "علاقہ"
+          },
+          {
+            "term": "سَطوت",
+            "meaningUrdu": "رعب و دبدبہ"
+          }
+        ]
+      },
+      {
+        "verseIndex": 12,
+        "explanationUrdu": "یہ زمین حرم کی مٹی کی طرح پاک ہے کیونکہ یہ حضور ﷺ کے آستانے سے منسوب ہے۔",
+        "englishTranslation": "Like the dust of the Haram, this land is also pure; it is the threshold of the one who sits on the throne of the King of the Universe.",
+        "difficultWords": [
+          {
+            "term": "آستان",
+            "meaningUrdu": "دروازہ"
+          },
+          {
+            "term": "مسند آرائے",
+            "meaningUrdu": "تخت نشین"
+          }
+        ]
+      },
+      {
+        "verseIndex": 13,
+        "explanationUrdu": "اس شہر کی فضا پھولوں کی خوشبو کی طرح پاکیزہ ہے اور یہاں حضرت ایوب انصاریؓ کی قبر سے روحانی صدا آتی ہے۔",
+        "englishTranslation": "Its air is pure like the fragrance of a flower; a voice comes from the tomb of Ayyub Ansari.",
+        "difficultWords": [
+          {
+            "term": "نکہتِ گُل",
+            "meaningUrdu": "پھول کی خوشبو"
+          },
+          {
+            "term": "تُربت",
+            "meaningUrdu": "قبر"
+          }
+        ]
+      },
+      {
+        "verseIndex": 14,
+        "explanationUrdu": "یہ شہر امتِ مسلمہ کا دل ہے، جو صدیوں کی جدوجہد اور قربانیوں کا نچوڑ ہے۔",
+        "englishTranslation": "O Muslim! This city is the heart of the Islamic nation; this city is the result of hundreds of centuries of bloodshed.",
+        "difficultWords": [
+          {
+            "term": "کُشت و خُوں",
+            "meaningUrdu": "قتل و غارت"
+          },
+          {
+            "term": "حاصل",
+            "meaningUrdu": "نتیجہ"
+          }
+        ]
+      },
+      {
+        "verseIndex": 15,
+        "explanationUrdu": "مدینہ منورہ کی سرزمین کعبے سے بھی زیادہ اہمیت رکھتی ہے کیونکہ یہ حضور ﷺ کا آرام گاہ ہے۔",
+        "englishTranslation": "That is the land, but you, O sleeping place of the Chosen One; for the Kaaba, your sight is more than the greater pilgrimage.",
+        "difficultWords": [
+          {
+            "term": "خواب گاہِ مُصطفیٰؐ",
+            "meaningUrdu": "مصطفیٰ ﷺ کے سونے کی جگہ"
+          },
+          {
+            "term": "حجِّ اکبر",
+            "meaningUrdu": "بڑا حج"
+          }
+        ]
+      },
+      {
+        "verseIndex": 16,
+        "explanationUrdu": "مدینہ منورہ انسانیت کے لیے ایک نگینے کی طرح ہے، جہاں سے اسلام کی عظمت کا آغاز ہوا۔",
+        "englishTranslation": "In the ring of existence, you are shining like a jewel; your land was the birthplace of your own greatness.",
+        "difficultWords": [
+          {
+            "term": "خاتمِ ہستی",
+            "meaningUrdu": "وجود کی انگوٹھی"
+          },
+          {
+            "term": "نگیں",
+            "meaningUrdu": "انگوٹھی کا نگینہ"
+          }
+        ]
+      },
+      {
+        "verseIndex": 17,
+        "explanationUrdu": "اس شہر نے اس عظیم بادشاہ (نبی کریم ﷺ) کو پناہ دی جس نے پوری دنیا کو امن کا پیغام دیا۔",
+        "englishTranslation": "In you, comfort was found by that majestic king; in whose embrace the nations of the world found peace.",
+        "difficultWords": [
+          {
+            "term": "شہنشاہِ معظّمؐ",
+            "meaningUrdu": "عظیم بادشاہ"
+          },
+          {
+            "term": "اماں",
+            "meaningUrdu": "پناہ"
+          }
+        ]
+      },
+      {
+        "verseIndex": 18,
+        "explanationUrdu": "یہاں سے نکلنے والے لوگ دنیا کے حکمران بنے اور قیصر و کسریٰ کی سلطنتوں کے وارث ہوئے۔",
+        "englishTranslation": "Those who took the name became emperors of the world; they became successors of Caesar and heirs to the throne of Jam.",
+        "difficultWords": [
+          {
+            "term": "نام لیوا",
+            "meaningUrdu": "نام لینے والے"
+          },
+          {
+            "term": "جانشیں",
+            "meaningUrdu": "وارث"
+          }
+        ]
+      },
+      {
+        "verseIndex": 19,
+        "explanationUrdu": "اگر اسلام کی قومیت کسی خاص مقام سے جڑی ہے تو وہ ہندوستان ہے، نہ کہ فارس یا شام۔",
+        "englishTranslation": "If the nationality of Islam is bound to a place; then India is its foundation, not Persia, nor Syria.",
+        "difficultWords": [
+          {
+            "term": "قومیّتِ اسلام",
+            "meaningUrdu": "اسلامی قومیت"
+          },
+          {
+            "term": "پابندِ مقام",
+            "meaningUrdu": "کسی جگہ کا پابند"
+          }
+        ]
+      },
+      {
+        "verseIndex": 20,
+        "explanationUrdu": "مدینہ منورہ مسلمانوں کا اصل ٹھکانہ ہے، جہاں سے روحانیت کی شعاعیں پھیلتی ہیں۔",
+        "englishTranslation": "Ah Yathrib! You are the country of the Muslim, you are the refuge; you are the point of attraction for the rays of influence.",
+        "difficultWords": [
+          {
+            "term": "یثرِب",
+            "meaningUrdu": "مدینہ کا قدیم نام"
+          },
+          {
+            "term": "ماوا",
+            "meaningUrdu": "ٹھکانہ"
+          },
+          {
+            "term": "نُقطۂ جاذب",
+            "meaningUrdu": "کھینچنے والا نقطہ"
+          }
+        ]
+      },
+      {
+        "verseIndex": 21,
+        "explanationUrdu": "جب تک مدینہ منورہ کا وجود ہے، تب تک ہم بھی قائم ہیں اور اس چمن میں شبنم کی طرح ہیں۔",
+        "englishTranslation": "As long as you remain in the world, we also remain; if it is morning, then we are the dew drops in this garden.",
+        "difficultWords": [
+          {
+            "term": "گوہرِ شبنم",
+            "meaningUrdu": "شبنم کا موتی"
+          }
+        ]
+      }
+    ],
+    "reflectionQuestion": "How does Iqbal use the concept of 'place' to define the identity and spiritual center of the Muslim Ummah?",
+    "takeaway": "The poem emphasizes that while Islamic history is spread across various geographical locations like Delhi, Baghdad, Cordoba, and Constantinople, the spiritual heart of the Muslim identity remains rooted in the sanctity of Medina.",
+    "themes": [
+      "Islamic history",
+      "Spiritual geography",
+      "Nostalgia for past glory",
+      "Unity of the Ummah",
+      "Sacredness of Medina"
+    ],
+    "historicalContext": {
+      "period": "1908ء سے (بانگِ درا حصہ سوم)",
+      "place": "Unknown",
+      "summaryUrdu": "یہ نظم بانگِ درا کے تیسرے حصے میں شامل ہے، جو ۱۹۰۸ء کے بعد کی شاعری پر مشتمل ہے۔ یہ مجموعہ اقبال کے فکری ارتقاء کے اس دور کی نمائندگی کرتا ہے جب وہ اسلامی تاریخ اور جغرافیائی اہمیت پر غور کر رہے تھے۔",
+      "summaryEnglish": "This poem is included in the third part of Bang-e-Dara, covering poetry from 1908 onwards. This collection represents a period of Iqbal's intellectual evolution where he was reflecting on Islamic history and geographical significance.",
+      "confidence": "likely",
+      "sourceNote": "Context derived from the collection title 'بانگِ درا · حصہ سوم (۱۹۰۸ء سے)' provided in the metadata."
+    },
+    "editorialWarnings": [
+      "The interpretation of 'India' as the foundation of Islamic nationality in verse 19 is a specific poetic claim by Iqbal and should not be taken as a historical or theological absolute.",
+      "The identification of specific historical sites and their spiritual status reflects the poet's subjective perspective rather than universal consensus.",
+      "The term 'Yathrib' is used as a poetic synonym for Medina; historical context should be kept in mind."
+    ]
+  }
+}

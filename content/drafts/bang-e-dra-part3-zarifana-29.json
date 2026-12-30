@@ -1,0 +1,192 @@
+{
+  "schemaVersion": 1,
+  "id": "bang-e-dra-part3-zarifana-29",
+  "status": "draft",
+  "generatedAt": "2026-12-30T05:58:17.140Z",
+  "generator": {
+    "provider": "google-gemini-ai-studio",
+    "model": "gemini-3.1-flash-lite"
+  },
+  "usage": {
+    "source": "generateContent.usageMetadata",
+    "inputTokens": 893,
+    "cachedInputTokens": 0,
+    "outputTokens": 1188,
+    "thinkingTokens": 0,
+    "totalTokens": 2081
+  },
+  "cost": {
+    "currency": "USD",
+    "tier": "paid-standard",
+    "inputUsd": 0.00022325,
+    "uncachedInputUsd": 0.00022325,
+    "cachedInputUsd": 0,
+    "outputUsd": 0.0017820000000000002,
+    "totalUsd": 0.00200525,
+    "rates": {
+      "inputPerMillionTokens": 0.25,
+      "cachedInputPerMillionTokens": 0.025,
+      "outputPerMillionTokens": 1.5,
+      "outputIncludesThinking": true
+    },
+    "pricingCheckedOn": "2026-06-25",
+    "pricingSourceUrl": "https://ai.google.dev/gemini-api/docs/pricing"
+  },
+  "source": {
+    "id": "bang-e-dra-part3-zarifana-29",
+    "title": "مسجد تو بنا دی شب بھر میں ایماں کی حرارت والوں نے",
+    "sourceUrl": "https://www.allamaiqbal.com/poetry.php?bookbup=22&conType=ur&lang=4&lang_code=ur&orderno=200",
+    "legacySourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bang/text/part03/Zarifana/29.htm",
+    "sequence": 200,
+    "section": {
+      "key": "part3-zarifana",
+      "kind": "zarifana",
+      "collection": "بانگِ درا · حصہ سوم (۱۹۰۸ء سے) · ظریفانہ"
+    },
+    "collection": "بانگِ درا · حصہ سوم (۱۹۰۸ء سے) · ظریفانہ",
+    "sourceChecked": true,
+    "importStatus": "reviewed_against_iqbal_academy_html",
+    "reviewNotes": [
+      "Promoted from full-book Academy import for batch generation.",
+      "Generated explanation, translation, context, and word meanings still require editorial review before public use."
+    ],
+    "lineCount": 8,
+    "comparedLineCount": 8,
+    "verses": [
+      {
+        "lines": [
+          "مسجد تو بنا دی شب بھر میں ایماں کی حرارت والوں نے",
+          "من اپنا پُرانا پاپی ہے، برسوں میں نمازی بن نہ سکا"
+        ]
+      },
+      {
+        "lines": [
+          "کیا خوب امیرِ فیصل کو سَنّوسی نے پیغام دیا",
+          "تُو نام و نَسب کا حجازی ہے پر دل کا حجازی بن نہ سکا"
+        ]
+      },
+      {
+        "lines": [
+          "تر آنکھیں تو ہو جاتی ہیں، پر کیا لذّت اس رونے میں",
+          "جب خُونِ جگر کی آمیزش سے اشک پیازی بن نہ سکا"
+        ]
+      },
+      {
+        "lines": [
+          "اقبالؔ بڑا اُپدیشک ہے، من باتوں میں موہ لیتا ہے",
+          "گفتارکا یہ غازی تو بنا،کردار کا غازی بن نہ سکا"
+        ]
+      }
+    ],
+    "verification": {
+      "source": "Iqbal Academy Pakistan Unicode HTML",
+      "checkedOn": "2026-12-30",
+      "note": "Promoted from the full-book Academy import for batch generation."
+    }
+  },
+  "annotations": {
+    "verseAnnotations": [
+      {
+        "verseIndex": 0,
+        "explanationUrdu": "اس شعر میں شاعر ظاہری عبادت گاہوں کی تعمیر اور باطنی اصلاح کے فرق کو بیان کر رہے ہیں۔ یہ کہا جا رہا ہے کہ ایمان کے جوش میں مسجد تو تعمیر کر لی گئی، مگر انسان کا اپنا دل جو برسوں سے گناہوں کا عادی ہے، وہ عبادت کے لیے تیار نہ ہو سکا۔",
+        "englishTranslation": "The people with the warmth of faith built the mosque in a single night, but the heart itself is an old sinner, it could not become a worshipper in years.",
+        "difficultWords": [
+          {
+            "term": "ایماں",
+            "meaningUrdu": "عقیدہ"
+          },
+          {
+            "term": "حرارت",
+            "meaningUrdu": "گرمی"
+          },
+          {
+            "term": "پاپی",
+            "meaningUrdu": "گنہگار"
+          }
+        ]
+      },
+      {
+        "verseIndex": 1,
+        "explanationUrdu": "یہاں امیر فیصل اور سنوسی کے واقعے کا حوالہ دے کر یہ تنقید کی گئی ہے کہ محض خاندانی نسبت یا نام و نسب کافی نہیں، اصل اہمیت دل کی کیفیت اور کردار کی ہے۔",
+        "englishTranslation": "How well the Sanusi gave the message to Amir Faisal, you are a Hijazi by name and lineage, but you could not become a Hijazi of the heart.",
+        "difficultWords": [
+          {
+            "term": "امیرِ فیصل",
+            "meaningUrdu": "ایک تاریخی شخصیت"
+          },
+          {
+            "term": "سَنّوسی",
+            "meaningUrdu": "ایک مذہبی رہنما"
+          },
+          {
+            "term": "نام و نَسب",
+            "meaningUrdu": "خاندان اور پہچان"
+          }
+        ]
+      },
+      {
+        "verseIndex": 2,
+        "explanationUrdu": "شاعر کا کہنا ہے کہ محض آنکھوں سے آنسو بہانا کافی نہیں، جب تک کہ ان آنسوؤں میں خلوص اور دل کا درد شامل نہ ہو۔",
+        "englishTranslation": "The eyes do become wet, but what is the pleasure in this weeping, when it could not become a 'pyazi' tear with the mixture of heart's blood.",
+        "difficultWords": [
+          {
+            "term": "لذّت",
+            "meaningUrdu": "مزہ"
+          },
+          {
+            "term": "خُونِ جگر",
+            "meaningUrdu": "دل کا درد"
+          },
+          {
+            "term": "آمیزش",
+            "meaningUrdu": "ملاوٹ"
+          }
+        ]
+      },
+      {
+        "verseIndex": 3,
+        "explanationUrdu": "یہاں اقبال اپنے آپ کو مخاطب کر کے کہتے ہیں کہ صرف باتوں سے لوگوں کو متاثر کرنا آسان ہے، مگر عملی زندگی میں کردار کا غازی بننا مشکل ہے۔",
+        "englishTranslation": "Iqbal is a great preacher, he charms the heart with his words, he became a warrior of speech, but could not become a warrior of character.",
+        "difficultWords": [
+          {
+            "term": "اُپدیشک",
+            "meaningUrdu": "وعظ کرنے والا"
+          },
+          {
+            "term": "موہ",
+            "meaningUrdu": "مائل کرنا"
+          },
+          {
+            "term": "گفتار",
+            "meaningUrdu": "بات چیت"
+          },
+          {
+            "term": "کردار",
+            "meaningUrdu": "عمل"
+          }
+        ]
+      }
+    ],
+    "reflectionQuestion": "How does the poet distinguish between external religious displays and internal spiritual transformation?",
+    "takeaway": "The poem emphasizes that true faith and character are defined by internal sincerity and actions rather than external appearances or lineage.",
+    "themes": [
+      "Self-reflection",
+      "Hypocrisy",
+      "Sincerity",
+      "Action vs Speech"
+    ],
+    "historicalContext": {
+      "period": "1908 onwards",
+      "place": "Unknown",
+      "summaryUrdu": "یہ نظم بانگِ درا کے تیسرے حصے 'ظریفانہ' میں شامل ہے جو ۱۹۰۸ء کے بعد کی تخلیقات پر مشتمل ہے۔",
+      "summaryEnglish": "This poem is included in the third part of Bang-e-Dara titled 'Zarifana', which contains works written from 1908 onwards.",
+      "confidence": "likely",
+      "sourceNote": "Context derived from the collection title and publication metadata provided by Iqbal Academy Pakistan."
+    },
+    "editorialWarnings": [
+      "The term 'pyazi' in the third verse is a specific poetic usage that may require further linguistic research to confirm its exact intended nuance.",
+      "The historical accuracy of the interaction between Amir Faisal and the Sanusi is not verified within this document and should be treated as a literary reference.",
+      "The interpretation of the poem as self-critique in the final verse is a common literary reading but remains an interpretation."
+    ]
+  }
+}

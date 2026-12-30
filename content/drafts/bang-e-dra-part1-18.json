@@ -1,0 +1,730 @@
+{
+  "schemaVersion": 1,
+  "id": "bang-e-dra-part1-18",
+  "status": "draft",
+  "generatedAt": "2026-12-30T04:55:56.147Z",
+  "generator": {
+    "provider": "google-gemini-ai-studio",
+    "model": "gemini-3.1-flash-lite"
+  },
+  "usage": {
+    "source": "generateContent.usageMetadata",
+    "inputTokens": 1712,
+    "cachedInputTokens": 0,
+    "outputTokens": 4936,
+    "thinkingTokens": 0,
+    "totalTokens": 6648
+  },
+  "cost": {
+    "currency": "USD",
+    "tier": "paid-standard",
+    "inputUsd": 0.000428,
+    "uncachedInputUsd": 0.000428,
+    "cachedInputUsd": 0,
+    "outputUsd": 0.007404000000000001,
+    "totalUsd": 0.007832,
+    "rates": {
+      "inputPerMillionTokens": 0.25,
+      "cachedInputPerMillionTokens": 0.025,
+      "outputPerMillionTokens": 1.5,
+      "outputIncludesThinking": true
+    },
+    "pricingCheckedOn": "2026-06-25",
+    "pricingSourceUrl": "https://ai.google.dev/gemini-api/docs/pricing"
+  },
+  "source": {
+    "id": "bang-e-dra-part1-18",
+    "title": "شمع",
+    "sourceUrl": "https://www.allamaiqbal.com/poetry.php?bookbup=22&conType=ur&lang=4&lang_code=ur&orderno=18",
+    "legacySourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bang/text/part01/18.htm",
+    "sequence": 18,
+    "section": {
+      "key": "part1",
+      "kind": "poem",
+      "collection": "بانگِ درا · حصہ اول (۱۹۰۵ء تک)"
+    },
+    "collection": "بانگِ درا · حصہ اول (۱۹۰۵ء تک)",
+    "sourceChecked": true,
+    "importStatus": "reviewed_against_iqbal_academy_html",
+    "reviewNotes": [
+      "Promoted from full-book Academy import for batch generation.",
+      "Generated explanation, translation, context, and word meanings still require editorial review before public use."
+    ],
+    "lineCount": 58,
+    "comparedLineCount": 58,
+    "verses": [
+      {
+        "lines": [
+          "بزمِ جہاں میں مَیں بھی ہُوں اے شمع! دردمند",
+          "فریاد در گرہ صفَتِ دانۂ سپند"
+        ],
+        "stanza": 1
+      },
+      {
+        "lines": [
+          "دی عشق نے حرارتِ سوزِ درُوں تجھے",
+          "اور گُل فروشِ اشکِ شفَق گوں کِیا مجھے"
+        ],
+        "stanza": 1
+      },
+      {
+        "lines": [
+          "ہو شمعِ بزمِ عیش کہ شمع مزار تُو",
+          "ہر حال اشکِ غم سے رہی ہمکنار تُو"
+        ],
+        "stanza": 1
+      },
+      {
+        "lines": [
+          "یک بِیں تری نظر صفتِ عاشقانِ راز",
+          "میری نگاہ مایۂ آشوبِ امتیاز"
+        ],
+        "stanza": 2
+      },
+      {
+        "lines": [
+          "کعبے میں، بُت کدے میں ہے یکساں تری ضیا",
+          "مَیں امتیازِ دیر و حرم میں پھنسا ہُوا"
+        ],
+        "stanza": 2
+      },
+      {
+        "lines": [
+          "ہے شان آہ کی ترے دُودِ سیاہ میں",
+          "پوشیدہ کوئی دل ہے تری جلوہ گاہ میں؟"
+        ],
+        "stanza": 2
+      },
+      {
+        "lines": [
+          "جلتی ہے تُو کہ برقِ تجلّی سے دُور ہے",
+          "بے درد تیرے سوز کو سمجھے کہ نُور ہے"
+        ],
+        "stanza": 3
+      },
+      {
+        "lines": [
+          "تُو جل رہی ہے اور تجھے کچھ خبر نہیں",
+          "بِینا ہے اور سوز درُوں پر نظر نہیں"
+        ],
+        "stanza": 3
+      },
+      {
+        "lines": [
+          "مَیں جوشِ اضطراب سے سیماب وار بھی",
+          "آگاہِ اضطرابِ دلِ بے قرار بھی"
+        ],
+        "stanza": 3
+      },
+      {
+        "lines": [
+          "تھا یہ بھی کوئی ناز کسی بے نیاز کا",
+          "احساس دے دیا مجھے اپنے گداز کا"
+        ],
+        "stanza": 3
+      },
+      {
+        "lines": [
+          "یہ آگہی مری مجھے رکھتی ہے بے قرار",
+          "خوابیدہ اس شرر میں ہیں آتش کدے ہزار"
+        ],
+        "stanza": 4
+      },
+      {
+        "lines": [
+          "یہ امتیازِ رفعت و پستی اسی سے ہے",
+          "گُل میں مہک، شراب میں مستی اسی سے ہے"
+        ],
+        "stanza": 4
+      },
+      {
+        "lines": [
+          "بُستان و بُلبل و گُل و بُو ہے یہ آگہی",
+          "اصلِ کشاکشِ من و تُو ہے یہ آگہی"
+        ],
+        "stanza": 4
+      },
+      {
+        "lines": [
+          "صبحِ ازل جو حُسن ہُوا دِلستانِ عشق",
+          "آوازِ ’کُن‘ ہوئی تپش آموزِ جانِ عشق"
+        ],
+        "stanza": 5
+      },
+      {
+        "lines": [
+          "یہ حکم تھا کہ گُلشنِ ’کُن‘ کی بہار دیکھ",
+          "ایک آنکھ لے کے خوابِ پریشاں ہزار دیکھ"
+        ],
+        "stanza": 5
+      },
+      {
+        "lines": [
+          "مجھ سے خبر نہ پوچھ حجابِ وجود کی",
+          "شامِ فراق صبح تھی میری نمود کی"
+        ],
+        "stanza": 5
+      },
+      {
+        "lines": [
+          "وہ دن گئے کہ قید سے مَیں آشنا نہ تھا",
+          "زیبِ درختِ طُور مرا آشیانہ تھا"
+        ],
+        "stanza": 5
+      },
+      {
+        "lines": [
+          "قیدی ہوں اور قفَس کو چمن جانتا ہوں میں",
+          "غربت کے غم کدے کو وطن جانتا ہوں میں"
+        ],
+        "stanza": 5
+      },
+      {
+        "lines": [
+          "یادِ وطن فسُردگیِ بے سبب بنی",
+          "شوقِ نظر کبھی، کبھی ذوقِ طلب بنی"
+        ],
+        "stanza": 5
+      },
+      {
+        "lines": [
+          "اے شمع! انتہائے فریبِ خیال دیکھ",
+          "مسجودِ ساکنانِ فلک کا مآل دیکھ"
+        ],
+        "stanza": 6
+      },
+      {
+        "lines": [
+          "مضموں فراق کا ہوں، ثریّا نشاں ہوں میں",
+          "آہنگِ طبعِ ناظمِ کون و مکاں ہوں میں"
+        ],
+        "stanza": 6
+      },
+      {
+        "lines": [
+          "باندھا مجھے جو اُس نے تو چاہی مری نمود",
+          "تحریر کر دیا سرِ دیوانِ ہست و بود"
+        ],
+        "stanza": 6
+      },
+      {
+        "lines": [
+          "گوہر کو مشتِ خاک میں رہنا پسند ہے",
+          "بندش اگرچہ سُست ہے، مضموں بلند ہے"
+        ],
+        "stanza": 6
+      },
+      {
+        "lines": [
+          "چشمِ غلَط نِگر کا یہ سارا قصور ہے",
+          "عالم ظہورِ جلوۂ ذوقِ شعور ہے"
+        ],
+        "stanza": 6
+      },
+      {
+        "lines": [
+          "یہ سلسلہ زمان و مکاں کا، کمند ہے",
+          "طوقِ گلُوئے حُسنِ تماشا پسند ہے"
+        ],
+        "stanza": 6
+      },
+      {
+        "lines": [
+          "منزل کا اشتیاق ہے، گم کردہ راہ ہوں",
+          "اے شمع! مَیں اسیرِ فریبِ نگاہ ہوں"
+        ],
+        "stanza": 6
+      },
+      {
+        "lines": [
+          "صیّاد آپ، حلقۂ دامِ ستم بھی آپ",
+          "بامِ حرم بھی، طائرِ بامِ حرم بھی آپ!"
+        ],
+        "stanza": 6
+      },
+      {
+        "lines": [
+          "مَیں حُسن ہوں کہ عشقِ سراپا گداز ہوں",
+          "کھُلتا نہیں کہ ناز ہوں میں یا نیاز ہوں"
+        ],
+        "stanza": 6
+      },
+      {
+        "lines": [
+          "ہاں، آشنائے لب ہو نہ رازِ کُہن کہیں",
+          "پھر چھِڑ نہ جائے قصّۂ دار و رَسن کہیں"
+        ],
+        "stanza": 6
+      }
+    ],
+    "verification": {
+      "source": "Iqbal Academy Pakistan Unicode HTML",
+      "checkedOn": "2026-12-30",
+      "note": "Promoted from the full-book Academy import for batch generation."
+    }
+  },
+  "annotations": {
+    "verseAnnotations": [
+      {
+        "verseIndex": 0,
+        "explanationUrdu": "شاعر شمع سے مخاطب ہو کر کہتا ہے کہ اس دنیا کی محفل میں میں بھی تمہاری طرح دردمند ہوں۔ جس طرح دانۂ سپند آگ میں تڑپتا ہے، میری فریاد بھی اسی طرح میرے اندر چھپی ہوئی ہے۔",
+        "englishTranslation": "In the assembly of the world, O candle, I too am sorrowful; my lament is knotted within me like the seed of wild rue.",
+        "difficultWords": [
+          {
+            "term": "بزمِ جہاں",
+            "meaningUrdu": "دنیا کی محفل"
+          },
+          {
+            "term": "دردمند",
+            "meaningUrdu": "دکھ کا مارا"
+          },
+          {
+            "term": "دانۂ سپند",
+            "meaningUrdu": "اسپند کا بیج"
+          }
+        ]
+      },
+      {
+        "verseIndex": 1,
+        "explanationUrdu": "عشق نے تجھے اندرونی جلن کی حرارت دی ہے، جبکہ مجھے اشکوں کا گُل فروش بنا دیا ہے جو شفق کے رنگ جیسے ہیں۔",
+        "englishTranslation": "Love gave you the heat of inner burning, and made me a seller of rose-colored tears.",
+        "difficultWords": [
+          {
+            "term": "حرارتِ سوزِ درُوں",
+            "meaningUrdu": "اندرونی جلن کی گرمی"
+          },
+          {
+            "term": "گُل فروش",
+            "meaningUrdu": "پھول بیچنے والا"
+          },
+          {
+            "term": "شفَق گوں",
+            "meaningUrdu": "شفق کے رنگ کا"
+          }
+        ]
+      },
+      {
+        "verseIndex": 2,
+        "explanationUrdu": "چاہے تم عیش کی محفل کی شمع ہو یا قبر کی، تمہارا مقدر ہمیشہ آنسوؤں کے ساتھ جڑا رہا ہے۔",
+        "englishTranslation": "Whether you are the candle of a festive assembly or a grave, you have always remained accompanied by tears of grief.",
+        "difficultWords": [
+          {
+            "term": "بزمِ عیش",
+            "meaningUrdu": "خوشی کی محفل"
+          },
+          {
+            "term": "ہمکنار",
+            "meaningUrdu": "ساتھ ملا ہوا"
+          }
+        ]
+      },
+      {
+        "verseIndex": 3,
+        "explanationUrdu": "تمہاری نظر ایک ہی چیز پر مرکوز ہے جیسے راز کے متلاشی عاشقوں کی ہوتی ہے، جبکہ میری نظر امتیازات کے ہنگاموں میں الجھی ہوئی ہے۔",
+        "englishTranslation": "Your gaze is focused like that of the seekers of secrets; my sight is the capital of the turmoil of distinctions.",
+        "difficultWords": [
+          {
+            "term": "یک بِیں",
+            "meaningUrdu": "ایک طرف دیکھنے والا"
+          },
+          {
+            "term": "آشوبِ امتیاز",
+            "meaningUrdu": "فرق کرنے کا ہنگامہ"
+          }
+        ]
+      },
+      {
+        "verseIndex": 4,
+        "explanationUrdu": "تمہاری روشنی کعبہ اور بت خانہ دونوں جگہ یکساں ہے، جبکہ میں دیر و حرم کے فرق میں قید ہوں۔",
+        "englishTranslation": "In the Kaaba and the idol-temple, your light is the same; I am trapped in the distinction between temple and sanctuary.",
+        "difficultWords": [
+          {
+            "term": "بُت کدے",
+            "meaningUrdu": "مندر"
+          },
+          {
+            "term": "امتیازِ دیر و حرم",
+            "meaningUrdu": "مندر اور مسجد کا فرق"
+          }
+        ]
+      },
+      {
+        "verseIndex": 5,
+        "explanationUrdu": "تمہارے سیاہ دھوئیں میں آہ کی شان چھپی ہے، کیا تمہاری جلوہ گاہ میں کوئی دل پوشیدہ ہے؟",
+        "englishTranslation": "There is a dignity of sighing in your black smoke; is there some heart hidden in your place of manifestation?",
+        "difficultWords": [
+          {
+            "term": "دُودِ سیاہ",
+            "meaningUrdu": "کالا دھواں"
+          },
+          {
+            "term": "جلوہ گاہ",
+            "meaningUrdu": "ظاہر ہونے کی جگہ"
+          }
+        ]
+      },
+      {
+        "verseIndex": 6,
+        "explanationUrdu": "تم اس لیے جل رہی ہو کیونکہ تم برقِ تجلی سے دور ہو، اور نادان لوگ تمہارے سوز کو محض روشنی سمجھتے ہیں۔",
+        "englishTranslation": "You burn because you are far from the lightning of manifestation; the ignorant think your burning is light.",
+        "difficultWords": [
+          {
+            "term": "برقِ تجلّی",
+            "meaningUrdu": "خدا کے نور کی بجلی"
+          },
+          {
+            "term": "سوز",
+            "meaningUrdu": "جلن"
+          }
+        ]
+      },
+      {
+        "verseIndex": 7,
+        "explanationUrdu": "تم جل رہی ہو مگر تمہیں خبر نہیں، تم دیکھ تو سکتی ہو مگر اپنے اندر کے سوز پر نظر نہیں رکھتی۔",
+        "englishTranslation": "You are burning and you have no awareness; you are seeing, yet you have no sight of your inner burning.",
+        "difficultWords": [
+          {
+            "term": "بِینا",
+            "meaningUrdu": "دیکھنے والا"
+          },
+          {
+            "term": "سوز درُوں",
+            "meaningUrdu": "اندر کی جلن"
+          }
+        ]
+      },
+      {
+        "verseIndex": 8,
+        "explanationUrdu": "میں اضطراب کے جوش میں پارے کی طرح متحرک ہوں اور اپنے بے قرار دل کی بے چینی سے واقف ہوں۔",
+        "englishTranslation": "I, with the intensity of restlessness, am like quicksilver, and aware of the restlessness of a heart that knows no peace.",
+        "difficultWords": [
+          {
+            "term": "جوشِ اضطراب",
+            "meaningUrdu": "بے چینی کا جوش"
+          },
+          {
+            "term": "سیماب وار",
+            "meaningUrdu": "پارے کی طرح"
+          }
+        ]
+      },
+      {
+        "verseIndex": 9,
+        "explanationUrdu": "یہ بھی کسی بے نیاز ہستی کا ناز تھا کہ اس نے مجھے اپنے گداز کا احساس عطا کر دیا۔",
+        "englishTranslation": "This too was some coquetry of a Self-Sufficient One; He gave me the feeling of my own melting.",
+        "difficultWords": [
+          {
+            "term": "بے نیاز",
+            "meaningUrdu": "جسے کسی کی پروا نہ ہو"
+          },
+          {
+            "term": "گداز",
+            "meaningUrdu": "پگھلنا"
+          }
+        ]
+      },
+      {
+        "verseIndex": 10,
+        "explanationUrdu": "یہ آگہی مجھے بے قرار رکھتی ہے، اس چنگاری میں ہزاروں آتش کدے سوئے ہوئے ہیں۔",
+        "englishTranslation": "This awareness keeps me restless; thousands of fire-temples are asleep in this spark.",
+        "difficultWords": [
+          {
+            "term": "آگہی",
+            "meaningUrdu": "جانکاری"
+          },
+          {
+            "term": "شرر",
+            "meaningUrdu": "چنگاری"
+          }
+        ]
+      },
+      {
+        "verseIndex": 11,
+        "explanationUrdu": "اونچ نیچ کا سارا فرق اسی آگہی کی وجہ سے ہے، پھول کی مہک اور شراب کی مستی بھی اسی سے ہے۔",
+        "englishTranslation": "This distinction of high and low is because of this; the fragrance in the flower and the intoxication in wine is because of this.",
+        "difficultWords": [
+          {
+            "term": "امتیازِ رفعت و پستی",
+            "meaningUrdu": "اونچائی اور نیچائی کا فرق"
+          }
+        ]
+      },
+      {
+        "verseIndex": 12,
+        "explanationUrdu": "باغ، بلبل، پھول اور خوشبو سب اسی آگہی کا نتیجہ ہیں، اور میرے اور تمہارے درمیان کشمکش کی اصل بھی یہی ہے۔",
+        "englishTranslation": "Garden, nightingale, flower, and scent are this awareness; the origin of the struggle between 'me' and 'you' is this awareness.",
+        "difficultWords": [
+          {
+            "term": "بُستان",
+            "meaningUrdu": "باغ"
+          },
+          {
+            "term": "کشاکش",
+            "meaningUrdu": "کھینچا تانی"
+          }
+        ]
+      },
+      {
+        "verseIndex": 13,
+        "explanationUrdu": "جب ازل کی صبح حسن عشق کا دلستان بنا، تو 'کُن' کی آواز نے عشق کی جان کو تپش دی۔",
+        "englishTranslation": "When at the dawn of eternity beauty became the heart-stealer of love, the command 'Be' became the heat-giver to the soul of love.",
+        "difficultWords": [
+          {
+            "term": "صبحِ ازل",
+            "meaningUrdu": "شروعات کا وقت"
+          },
+          {
+            "term": "تپش آموز",
+            "meaningUrdu": "گرمی سکھانے والا"
+          }
+        ]
+      },
+      {
+        "verseIndex": 14,
+        "explanationUrdu": "حکم یہ تھا کہ کائنات کے گلشن کی بہار دیکھ، اور ایک آنکھ سے ہزاروں پریشان خواب دیکھ۔",
+        "englishTranslation": "The command was to see the spring of the garden of 'Be', and with one eye to see a thousand troubled dreams.",
+        "difficultWords": [
+          {
+            "term": "گُلشنِ ’کُن‘",
+            "meaningUrdu": "تخلیق کا باغ"
+          },
+          {
+            "term": "خوابِ پریشاں",
+            "meaningUrdu": "بکھرے ہوئے خواب"
+          }
+        ]
+      },
+      {
+        "verseIndex": 15,
+        "explanationUrdu": "مجھ سے وجود کے پردے کی خبر نہ پوچھ، میری نمود کی شامِ فراق ہی اصل میں صبح تھی۔",
+        "englishTranslation": "Do not ask me about the veil of existence; the evening of separation was the morning of my manifestation.",
+        "difficultWords": [
+          {
+            "term": "حجابِ وجود",
+            "meaningUrdu": "ہونے کا پردہ"
+          },
+          {
+            "term": "نمود",
+            "meaningUrdu": "ظاہر ہونا"
+          }
+        ]
+      },
+      {
+        "verseIndex": 16,
+        "explanationUrdu": "وہ دن گزر گئے جب میں قید سے واقف نہ تھا، میرا ٹھکانہ طور کے درخت کی زینت تھا۔",
+        "englishTranslation": "Those days are gone when I was not familiar with imprisonment; my abode was the beauty of the tree of Tur.",
+        "difficultWords": [
+          {
+            "term": "قید",
+            "meaningUrdu": "بندھن"
+          },
+          {
+            "term": "آشیانہ",
+            "meaningUrdu": "گھر"
+          }
+        ]
+      },
+      {
+        "verseIndex": 17,
+        "explanationUrdu": "میں قیدی ہوں مگر قفس کو چمن سمجھتا ہوں، اور اس اجنبیت کے غم کدے کو اپنا وطن مانتا ہوں۔",
+        "englishTranslation": "I am a prisoner and I consider the cage a garden; I consider this house of sorrow of exile my homeland.",
+        "difficultWords": [
+          {
+            "term": "قفَس",
+            "meaningUrdu": "پنجرہ"
+          },
+          {
+            "term": "غربت",
+            "meaningUrdu": "وطن سے دوری"
+          }
+        ]
+      },
+      {
+        "verseIndex": 18,
+        "explanationUrdu": "وطن کی یاد بلاوجہ اداسی بن گئی، کبھی دیکھنے کا شوق اور کبھی طلب کا ذوق بن گئی۔",
+        "englishTranslation": "The memory of the homeland became a causeless sadness; sometimes it became the desire to see, sometimes the taste for seeking.",
+        "difficultWords": [
+          {
+            "term": "فسُردگیِ",
+            "meaningUrdu": "اداسی"
+          },
+          {
+            "term": "ذوقِ طلب",
+            "meaningUrdu": "مانگنے کا شوق"
+          }
+        ]
+      },
+      {
+        "verseIndex": 19,
+        "explanationUrdu": "اے شمع! خیال کے فریب کی انتہا دیکھ، اور آسمان والوں کے سجدہ گاہ کا انجام دیکھ۔",
+        "englishTranslation": "O candle! Look at the extremity of the deception of imagination; look at the end of the one worshipped by the dwellers of the heavens.",
+        "difficultWords": [
+          {
+            "term": "انتہائے فریبِ خیال",
+            "meaningUrdu": "سوچ کے دھوکے کی حد"
+          },
+          {
+            "term": "مسجود",
+            "meaningUrdu": "جسے سجدہ کیا جائے"
+          }
+        ]
+      },
+      {
+        "verseIndex": 20,
+        "explanationUrdu": "میں جدائی کا مضمون ہوں، ثریا تک میری پہنچ ہے، اور میں کائنات کے نظام کی طبع کا آہنگ ہوں۔",
+        "englishTranslation": "I am the subject of separation, I am of the status of the Pleiades; I am the melody of the nature of the Organizer of the universe.",
+        "difficultWords": [
+          {
+            "term": "مضموں",
+            "meaningUrdu": "موضوع"
+          },
+          {
+            "term": "آہنگ",
+            "meaningUrdu": "آواز"
+          }
+        ]
+      },
+      {
+        "verseIndex": 21,
+        "explanationUrdu": "جب اس نے مجھے باندھا تو میری نمود چاہی، اور مجھے ہستی و بود کے دیوان کے سر پر لکھ دیا۔",
+        "englishTranslation": "When He bound me, He wanted my manifestation; He inscribed me at the beginning of the book of existence.",
+        "difficultWords": [
+          {
+            "term": "نمود",
+            "meaningUrdu": "ظاہر ہونا"
+          },
+          {
+            "term": "دیوانِ ہست و بود",
+            "meaningUrdu": "کائنات کی کتاب"
+          }
+        ]
+      },
+      {
+        "verseIndex": 22,
+        "explanationUrdu": "موتی کو مٹی کی مٹھی میں رہنا پسند ہے، اگرچہ بندش کمزور ہے مگر مضمون بلند ہے۔",
+        "englishTranslation": "The pearl likes to remain in a handful of dust; although the composition is weak, the subject is lofty.",
+        "difficultWords": [
+          {
+            "term": "گوہر",
+            "meaningUrdu": "موتی"
+          },
+          {
+            "term": "مشتِ خاک",
+            "meaningUrdu": "مٹی کی مٹھی"
+          }
+        ]
+      },
+      {
+        "verseIndex": 23,
+        "explanationUrdu": "غلط دیکھنے والی آنکھ کا سارا قصور ہے، یہ دنیا شعور کے ذوق کے جلوے کا ظہور ہے۔",
+        "englishTranslation": "It is all the fault of the wrongly-seeing eye; the world is the manifestation of the splendor of the taste of consciousness.",
+        "difficultWords": [
+          {
+            "term": "چشمِ غلَط نِگر",
+            "meaningUrdu": "غلط دیکھنے والی آنکھ"
+          },
+          {
+            "term": "ظہور",
+            "meaningUrdu": "ظاہر ہونا"
+          }
+        ]
+      },
+      {
+        "verseIndex": 24,
+        "explanationUrdu": "یہ وقت اور جگہ کا سلسلہ ایک پھندا ہے، جو حسن کے تماشا پسند گلے کا طوق ہے۔",
+        "englishTranslation": "This chain of time and space is a lasso; it is a collar for the throat of beauty that loves spectacle.",
+        "difficultWords": [
+          {
+            "term": "کمند",
+            "meaningUrdu": "پھندا"
+          },
+          {
+            "term": "طوق",
+            "meaningUrdu": "گلے کا ہار"
+          }
+        ]
+      },
+      {
+        "verseIndex": 25,
+        "explanationUrdu": "مجھے منزل کی خواہش ہے مگر میں راستہ بھٹک گیا ہوں، اے شمع! میں نگاہ کے فریب کا قیدی ہوں۔",
+        "englishTranslation": "I have a desire for the destination, but I am a lost traveler; O candle! I am a prisoner of the deception of sight.",
+        "difficultWords": [
+          {
+            "term": "اشتیاق",
+            "meaningUrdu": "خواہش"
+          },
+          {
+            "term": "اسیر",
+            "meaningUrdu": "قیدی"
+          }
+        ]
+      },
+      {
+        "verseIndex": 26,
+        "explanationUrdu": "شکاری بھی آپ ہیں، ظلم کے جال کا حلقہ بھی آپ ہیں، حرم کی چھت بھی آپ ہیں اور وہاں کا پرندہ بھی آپ ہیں۔",
+        "englishTranslation": "The hunter is You, the circle of the net of oppression is also You; the roof of the sanctuary is You, and the bird of the roof of the sanctuary is also You!",
+        "difficultWords": [
+          {
+            "term": "صیّاد",
+            "meaningUrdu": "شکاری"
+          },
+          {
+            "term": "حلقۂ دامِ ستم",
+            "meaningUrdu": "ظلم کے جال کا دائرہ"
+          }
+        ]
+      },
+      {
+        "verseIndex": 27,
+        "explanationUrdu": "میں حسن ہوں یا سراپا پگھلنے والا عشق، یہ سمجھ نہیں آتا کہ میں ناز ہوں یا نیاز۔",
+        "englishTranslation": "Am I beauty or love that melts entirely; it is not clear whether I am coquetry or supplication.",
+        "difficultWords": [
+          {
+            "term": "سراپا گداز",
+            "meaningUrdu": "مکمل پگھلا ہوا"
+          },
+          {
+            "term": "ناز",
+            "meaningUrdu": "انداز"
+          }
+        ]
+      },
+      {
+        "verseIndex": 28,
+        "explanationUrdu": "ہاں، پرانا راز کہیں زبان پر نہ آ جائے، کہیں پھر دار و رسن کا قصہ نہ چھڑ جائے۔",
+        "englishTranslation": "Yes, let the ancient secret not become familiar to the lips; lest the story of the gallows and the rope be stirred up again.",
+        "difficultWords": [
+          {
+            "term": "رازِ کُہن",
+            "meaningUrdu": "پرانا راز"
+          },
+          {
+            "term": "دار و رَسن",
+            "meaningUrdu": "پھانسی اور رسی"
+          }
+        ]
+      }
+    ],
+    "reflectionQuestion": "How does the poet use the metaphor of the candle to explore the relationship between the observer and the observed in the context of divine manifestation?",
+    "takeaway": "The poem reflects on the tension between human perception, the desire for truth, and the inherent limitations of existence, suggesting that the seeker and the sought are deeply intertwined.",
+    "themes": [
+      "Existential longing",
+      "Divine manifestation",
+      "The nature of perception",
+      "The unity of existence"
+    ],
+    "historicalContext": {
+      "period": "1905ء تک",
+      "place": "Unknown",
+      "summaryUrdu": "یہ نظم بانگِ درا کے پہلے حصے میں شامل ہے جو ۱۹۰۵ء سے پہلے کی تخلیقات کا مجموعہ ہے۔",
+      "summaryEnglish": "This poem is included in the first part of Bang-e-Dara, which is a collection of works written before 1905.",
+      "confidence": "likely",
+      "sourceNote": "Context derived from the collection title and publication metadata provided in the source."
+    },
+    "editorialWarnings": [
+      "The interpretation of 'KUN' (Be) and 'Dar-o-Rasan' (Gallows and Rope) involves complex theological and historical allusions that may vary significantly based on the reader's philosophical background.",
+      "The poem's metaphysical depth means that any explanation is merely a starting point for analysis rather than a definitive reading.",
+      "The historical context is based on the collection's general timeframe and does not specify the exact date or location of composition."
+    ]
+  }
+}

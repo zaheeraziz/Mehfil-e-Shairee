@@ -1,0 +1,137 @@
+{
+  "schemaVersion": 1,
+  "id": "bang-e-dra-part3-zarifana-11",
+  "status": "draft",
+  "generatedAt": "2026-12-30T05:51:15.703Z",
+  "generator": {
+    "provider": "google-gemini-ai-studio",
+    "model": "gemini-3.1-flash-lite"
+  },
+  "usage": {
+    "source": "generateContent.usageMetadata",
+    "inputTokens": 792,
+    "cachedInputTokens": 0,
+    "outputTokens": 732,
+    "thinkingTokens": 0,
+    "totalTokens": 1524
+  },
+  "cost": {
+    "currency": "USD",
+    "tier": "paid-standard",
+    "inputUsd": 0.000198,
+    "uncachedInputUsd": 0.000198,
+    "cachedInputUsd": 0,
+    "outputUsd": 0.001098,
+    "totalUsd": 0.001296,
+    "rates": {
+      "inputPerMillionTokens": 0.25,
+      "cachedInputPerMillionTokens": 0.025,
+      "outputPerMillionTokens": 1.5,
+      "outputIncludesThinking": true
+    },
+    "pricingCheckedOn": "2026-06-25",
+    "pricingSourceUrl": "https://ai.google.dev/gemini-api/docs/pricing"
+  },
+  "source": {
+    "id": "bang-e-dra-part3-zarifana-11",
+    "title": "ہاتھوں سے اپنے دامنِ دُنیا نکل گیا",
+    "sourceUrl": "https://www.allamaiqbal.com/poetry.php?bookbup=22&conType=ur&lang=4&lang_code=ur&orderno=182",
+    "legacySourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bang/text/part03/Zarifana/11.htm",
+    "sequence": 182,
+    "section": {
+      "key": "part3-zarifana",
+      "kind": "zarifana",
+      "collection": "بانگِ درا · حصہ سوم (۱۹۰۸ء سے) · ظریفانہ"
+    },
+    "collection": "بانگِ درا · حصہ سوم (۱۹۰۸ء سے) · ظریفانہ",
+    "sourceChecked": true,
+    "importStatus": "reviewed_against_iqbal_academy_html",
+    "reviewNotes": [
+      "Promoted from full-book Academy import for batch generation.",
+      "Generated explanation, translation, context, and word meanings still require editorial review before public use."
+    ],
+    "lineCount": 4,
+    "comparedLineCount": 4,
+    "verses": [
+      {
+        "lines": [
+          "ہاتھوں سے اپنے دامنِ دُنیا نکل گیا",
+          "رُخصت ہُوا دلوں سے خیالِ معاد بھی"
+        ]
+      },
+      {
+        "lines": [
+          "قانونِ وقف کے لیے لڑتے تھے شیخ جی",
+          "پُوچھو تو، وقف کے لیے ہے جائداد بھی!"
+        ]
+      }
+    ],
+    "verification": {
+      "source": "Iqbal Academy Pakistan Unicode HTML",
+      "checkedOn": "2026-12-30",
+      "note": "Promoted from the full-book Academy import for batch generation."
+    }
+  },
+  "annotations": {
+    "verseAnnotations": [
+      {
+        "verseIndex": 0,
+        "explanationUrdu": "اس شعر میں شاعر دنیاوی معاملات میں مشغولیت اور آخرت سے غفلت کی طرف اشارہ کر رہے ہیں۔ ایسا لگتا ہے کہ دنیا کی محبت میں انسان آخرت کے تصور سے بھی دور ہوتا جا رہا ہے۔",
+        "englishTranslation": "The skirt of the world has slipped from our hands, and the thought of the hereafter has also departed from our hearts.",
+        "difficultWords": [
+          {
+            "term": "دامنِ دُنیا",
+            "meaningUrdu": "دنیا کا دامن"
+          },
+          {
+            "term": "رُخصت",
+            "meaningUrdu": "چلا جانا"
+          },
+          {
+            "term": "خیالِ معاد",
+            "meaningUrdu": "آخرت کا تصور"
+          }
+        ]
+      },
+      {
+        "verseIndex": 1,
+        "explanationUrdu": "یہاں ایک طنزیہ انداز میں شیخ صاحب کے تضادِ عمل پر بات کی گئی ہے۔ وہ قانونِ وقف کے لیے تو بہت سرگرم تھے، مگر شاعر سوال اٹھاتے ہیں کہ کیا ان کے پاس وقف کرنے کے لیے کوئی جائیداد بھی موجود ہے؟",
+        "englishTranslation": "The Sheikh used to fight for the law of Waqf; if you ask, does he even have property for Waqf!",
+        "difficultWords": [
+          {
+            "term": "قانونِ وقف",
+            "meaningUrdu": "وقف کا ضابطہ"
+          },
+          {
+            "term": "شیخ جی",
+            "meaningUrdu": "شیخ صاحب"
+          },
+          {
+            "term": "جائداد",
+            "meaningUrdu": "ملکیت"
+          }
+        ]
+      }
+    ],
+    "reflectionQuestion": "How does the poet use irony to critique the disconnect between religious rhetoric and personal practice?",
+    "takeaway": "The poem highlights the irony of individuals who advocate for religious or social causes while lacking the personal commitment or resources to support them, alongside a broader concern regarding the loss of spiritual focus.",
+    "themes": [
+      "Social Satire",
+      "Hypocrisy",
+      "Materialism",
+      "Religious Negligence"
+    ],
+    "historicalContext": {
+      "period": "1908 onwards",
+      "place": "Unknown",
+      "summaryUrdu": "یہ نظم بانگِ درا کے تیسرے حصے 'ظریفانہ' میں شامل ہے، جو ۱۹۰۸ء کے بعد کی تخلیقات پر مشتمل ہے۔",
+      "summaryEnglish": "This poem is included in the third part of Bang-e-Dara titled 'Zarifana', which contains works written from 1908 onwards.",
+      "confidence": "likely",
+      "sourceNote": "Context derived from the collection title and publication metadata provided by Iqbal Academy Pakistan."
+    },
+    "editorialWarnings": [
+      "The interpretation of 'Sheikh' as a specific social critique is a common literary reading but remains subjective.",
+      "The historical context is based on the collection's general timeframe and does not specify the exact date of composition for this specific poem."
+    ]
+  }
+}

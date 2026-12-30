@@ -1,0 +1,301 @@
+{
+  "schemaVersion": 1,
+  "id": "bang-e-dra-part3-48",
+  "status": "draft",
+  "generatedAt": "2026-12-30T05:41:30.320Z",
+  "generator": {
+    "provider": "google-gemini-ai-studio",
+    "model": "gemini-3.1-flash-lite"
+  },
+  "usage": {
+    "source": "generateContent.usageMetadata",
+    "inputTokens": 1066,
+    "cachedInputTokens": 0,
+    "outputTokens": 1755,
+    "thinkingTokens": 0,
+    "totalTokens": 2821
+  },
+  "cost": {
+    "currency": "USD",
+    "tier": "paid-standard",
+    "inputUsd": 0.0002665,
+    "uncachedInputUsd": 0.0002665,
+    "cachedInputUsd": 0,
+    "outputUsd": 0.0026325000000000003,
+    "totalUsd": 0.0028990000000000005,
+    "rates": {
+      "inputPerMillionTokens": 0.25,
+      "cachedInputPerMillionTokens": 0.025,
+      "outputPerMillionTokens": 1.5,
+      "outputIncludesThinking": true
+    },
+    "pricingCheckedOn": "2026-06-25",
+    "pricingSourceUrl": "https://ai.google.dev/gemini-api/docs/pricing"
+  },
+  "source": {
+    "id": "bang-e-dra-part3-48",
+    "title": "شُعاعِ آفتاب",
+    "sourceUrl": "https://www.allamaiqbal.com/poetry.php?bookbup=22&conType=ur&lang=4&lang_code=ur&orderno=141",
+    "legacySourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bang/text/part03/48.htm",
+    "sequence": 141,
+    "section": {
+      "key": "part3",
+      "kind": "poem",
+      "collection": "بانگِ درا · حصہ سوم (۱۹۰۸ء سے)"
+    },
+    "collection": "بانگِ درا · حصہ سوم (۱۹۰۸ء سے)",
+    "sourceChecked": true,
+    "importStatus": "reviewed_against_iqbal_academy_html",
+    "reviewNotes": [
+      "Promoted from full-book Academy import for batch generation.",
+      "Generated explanation, translation, context, and word meanings still require editorial review before public use."
+    ],
+    "lineCount": 18,
+    "comparedLineCount": 18,
+    "verses": [
+      {
+        "lines": [
+          "صبح جب میری نگہ سودائیِ نظّارہ تھی",
+          "آسماں پر اک شُعاعِ آفتاب آوارہ تھی"
+        ],
+        "stanza": 1
+      },
+      {
+        "lines": [
+          "مَیں نے پُوچھا اُس کرن سے “اے سراپا اضطراب!",
+          "تیری جانِ ناشکیبا میں ہے کیسا اضطراب"
+        ],
+        "stanza": 1
+      },
+      {
+        "lines": [
+          "تُو کوئی چھوٹی سی بجلی ہے کہ جس کو آسماں",
+          "کر رہا ہے خرمنِ اقوام کی خاطر جواں"
+        ],
+        "stanza": 1
+      },
+      {
+        "lines": [
+          "یہ تڑپ ہے یا ازل سے تیری خُو ہے، کیا ہے یہ",
+          "رقص ہے، آوارگی ہے، جُستجو ہے، کیا ہے یہ؟”"
+        ],
+        "stanza": 1
+      },
+      {
+        "lines": [
+          "“خُفتہ ہنگامے ہیں میری ہستیِ خاموش میں",
+          "پرورش پائی ہے مَیں نے صُبح کی آغوش میں"
+        ],
+        "stanza": 2
+      },
+      {
+        "lines": [
+          "مُضطرب ہر دَم مری تقدیر رکھتی ہے مجھے",
+          "جُستجو میں لذّتِ تنویر رکھتی ہے مجھے"
+        ],
+        "stanza": 2
+      },
+      {
+        "lines": [
+          "برقِ آتش خُو نہیں، فطرت میں گو ناری ہوں مَیں",
+          "مہرِ عالم تاب کا پیغامِ بیداری ہوں مَیں"
+        ],
+        "stanza": 2
+      },
+      {
+        "lines": [
+          "سُرمہ بن کر چشمِ انساں میں سما جاؤں گی مَیں",
+          "رات نے جو کچھ چھُپا رکھّا تھا، دِکھلاؤں گی مَیں"
+        ],
+        "stanza": 2
+      },
+      {
+        "lines": [
+          "تیرے مستوں میں کوئی جویائے ہشیاری بھی ہے",
+          "سونے والوں میں کسی کو ذوقِ بیداری بھی ہے؟”"
+        ],
+        "stanza": 2
+      }
+    ],
+    "verification": {
+      "source": "Iqbal Academy Pakistan Unicode HTML",
+      "checkedOn": "2026-12-30",
+      "note": "Promoted from the full-book Academy import for batch generation."
+    }
+  },
+  "annotations": {
+    "verseAnnotations": [
+      {
+        "verseIndex": 0,
+        "explanationUrdu": "شاعر صبح کے وقت قدرت کے نظارے میں کھویا ہوا ہے اور آسمان پر سورج کی ایک کرن کو دیکھ کر اس کی حرکت پر غور کر رہا ہے۔",
+        "englishTranslation": "When my gaze was obsessed with the spectacle at dawn, a ray of sunlight was wandering in the sky.",
+        "difficultWords": [
+          {
+            "term": "سودائیِ",
+            "meaningUrdu": "دیوانہ، متوالا"
+          },
+          {
+            "term": "آوارہ",
+            "meaningUrdu": "گھومنے والی، بھٹکنے والی"
+          }
+        ]
+      },
+      {
+        "verseIndex": 1,
+        "explanationUrdu": "شاعر اس کرن سے اس کی بے چینی اور اضطراب کی وجہ دریافت کر رہا ہے۔",
+        "englishTranslation": "I asked that ray, 'O embodiment of restlessness! What kind of agitation is in your impatient soul?'",
+        "difficultWords": [
+          {
+            "term": "سراپا",
+            "meaningUrdu": "مکمل طور پر"
+          },
+          {
+            "term": "اضطراب",
+            "meaningUrdu": "بے چینی"
+          },
+          {
+            "term": "ناشکیبا",
+            "meaningUrdu": "بے صبر"
+          }
+        ]
+      },
+      {
+        "verseIndex": 2,
+        "explanationUrdu": "شاعر کرن سے پوچھتا ہے کہ کیا وہ کوئی ایسی بجلی ہے جو قوموں کے لیے تباہی یا تبدیلی کا پیغام لائی ہے۔",
+        "englishTranslation": "Are you some small lightning that the sky is nurturing for the sake of the harvest of nations?",
+        "difficultWords": [
+          {
+            "term": "خرمنِ",
+            "meaningUrdu": "فصل کا ڈھیر، کھیت"
+          },
+          {
+            "term": "اقوام",
+            "meaningUrdu": "قومیں"
+          }
+        ]
+      },
+      {
+        "verseIndex": 3,
+        "explanationUrdu": "شاعر کرن کی حرکت کو مختلف انداز سے دیکھ رہا ہے اور اس کی اصل نوعیت جاننا چاہتا ہے۔",
+        "englishTranslation": "Is this restlessness, or is it your nature from eternity, what is this? Is it a dance, wandering, or a search, what is this?'",
+        "difficultWords": [
+          {
+            "term": "ازل",
+            "meaningUrdu": "شروعات، ہمیشہ سے"
+          },
+          {
+            "term": "خُو",
+            "meaningUrdu": "عادت، فطرت"
+          },
+          {
+            "term": "جُستجو",
+            "meaningUrdu": "تلاش"
+          }
+        ]
+      },
+      {
+        "verseIndex": 4,
+        "explanationUrdu": "کرن جواب دیتی ہے کہ اس کی خاموشی میں بہت سے ہنگامے چھپے ہیں اور اس کی پرورش صبح کے وقت ہوئی ہے۔",
+        "englishTranslation": "'Dormant commotions are in my silent existence; I have been nurtured in the lap of the morning.'",
+        "difficultWords": [
+          {
+            "term": "خُفتہ",
+            "meaningUrdu": "سوئے ہوئے"
+          },
+          {
+            "term": "ہنگامے",
+            "meaningUrdu": "شور، ہلچل"
+          },
+          {
+            "term": "پرورش",
+            "meaningUrdu": "پالنا"
+          }
+        ]
+      },
+      {
+        "verseIndex": 5,
+        "explanationUrdu": "کرن بتاتی ہے کہ اس کی تقدیر اسے مسلسل حرکت میں رکھتی ہے اور اسے تلاش میں ہی روشنی کی لذت ملتی ہے۔",
+        "englishTranslation": "My destiny keeps me restless at every moment; it keeps me in the pleasure of illumination through search.",
+        "difficultWords": [
+          {
+            "term": "مُضطرب",
+            "meaningUrdu": "بے چین"
+          },
+          {
+            "term": "تنویر",
+            "meaningUrdu": "روشنی"
+          }
+        ]
+      },
+      {
+        "verseIndex": 6,
+        "explanationUrdu": "کرن اپنی حقیقت واضح کرتی ہے کہ وہ آگ کی طرح تباہ کن نہیں بلکہ بیداری کا پیغام ہے۔",
+        "englishTranslation": "I am not of a fiery nature, although I am of fire in essence; I am the message of awakening from the world-illuminating sun.",
+        "difficultWords": [
+          {
+            "term": "برقِ",
+            "meaningUrdu": "بجلی"
+          },
+          {
+            "term": "آتش خُو",
+            "meaningUrdu": "آگ کی عادت والی"
+          },
+          {
+            "term": "مہرِ عالم تاب",
+            "meaningUrdu": "دنیا کو روشن کرنے والا سورج"
+          }
+        ]
+      },
+      {
+        "verseIndex": 7,
+        "explanationUrdu": "کرن کہتی ہے کہ وہ انسانوں کی بصیرت بنے گی اور چھپی ہوئی حقیقتوں کو ظاہر کرے گی۔",
+        "englishTranslation": "I will become kohl and enter the human eye; I will reveal whatever the night had hidden.'",
+        "difficultWords": [
+          {
+            "term": "سُرمہ",
+            "meaningUrdu": "آنکھوں میں لگانے والی دوا"
+          },
+          {
+            "term": "چشمِ",
+            "meaningUrdu": "آنکھ"
+          }
+        ]
+      },
+      {
+        "verseIndex": 8,
+        "explanationUrdu": "کرن آخر میں انسانوں سے بیداری کا سوال کرتی ہے کہ کیا کوئی حقیقت کو دیکھنے کا خواہشمند ہے۔",
+        "englishTranslation": "Is there any seeker of awareness among your intoxicated ones? Is there anyone among the sleepers who has a desire for awakening?'",
+        "difficultWords": [
+          {
+            "term": "جویائے",
+            "meaningUrdu": "تلاش کرنے والا"
+          },
+          {
+            "term": "ذوقِ",
+            "meaningUrdu": "شوق"
+          }
+        ]
+      }
+    ],
+    "reflectionQuestion": "How does the poet use the metaphor of a sunbeam to represent the role of an intellectual or a reformer in society?",
+    "takeaway": "The poem suggests that true enlightenment is not destructive like fire, but a gentle, persistent force that reveals hidden truths and awakens the dormant potential within humanity.",
+    "themes": [
+      "Nature",
+      "Awakening",
+      "Search for Truth",
+      "Human Potential"
+    ],
+    "historicalContext": {
+      "period": "1908 onwards",
+      "place": "Unknown",
+      "summaryUrdu": "یہ نظم بانگِ درا کے تیسرے حصے میں شامل ہے جو ۱۹۰۸ء کے بعد کے کلام پر مشتمل ہے۔",
+      "summaryEnglish": "This poem is included in the third part of Bang-e-Dara, which consists of works from 1908 onwards.",
+      "confidence": "likely",
+      "sourceNote": "Context is derived from the collection title provided in the metadata."
+    },
+    "editorialWarnings": [
+      "The interpretation of the sunbeam as a reformer is a thematic suggestion and not explicitly stated in the text.",
+      "The exact date and place of composition for this specific poem are not provided in the source metadata."
+    ]
+  }
+}

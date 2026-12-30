@@ -1,0 +1,595 @@
+{
+  "schemaVersion": 1,
+  "id": "bang-e-dra-part1-44",
+  "status": "draft",
+  "generatedAt": "2026-12-30T05:05:08.916Z",
+  "generator": {
+    "provider": "google-gemini-ai-studio",
+    "model": "gemini-3.1-flash-lite"
+  },
+  "usage": {
+    "source": "generateContent.usageMetadata",
+    "inputTokens": 1559,
+    "cachedInputTokens": 0,
+    "outputTokens": 3941,
+    "thinkingTokens": 0,
+    "totalTokens": 5500
+  },
+  "cost": {
+    "currency": "USD",
+    "tier": "paid-standard",
+    "inputUsd": 0.00038975,
+    "uncachedInputUsd": 0.00038975,
+    "cachedInputUsd": 0,
+    "outputUsd": 0.0059115,
+    "totalUsd": 0.00630125,
+    "rates": {
+      "inputPerMillionTokens": 0.25,
+      "cachedInputPerMillionTokens": 0.025,
+      "outputPerMillionTokens": 1.5,
+      "outputIncludesThinking": true
+    },
+    "pricingCheckedOn": "2026-06-25",
+    "pricingSourceUrl": "https://ai.google.dev/gemini-api/docs/pricing"
+  },
+  "source": {
+    "id": "bang-e-dra-part1-44",
+    "title": "داغؔ",
+    "sourceUrl": "https://www.allamaiqbal.com/poetry.php?bookbup=22&conType=ur&lang=4&lang_code=ur&orderno=44",
+    "legacySourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bang/text/part01/44.htm",
+    "sequence": 44,
+    "section": {
+      "key": "part1",
+      "kind": "poem",
+      "collection": "بانگِ درا · حصہ اول (۱۹۰۵ء تک)"
+    },
+    "collection": "بانگِ درا · حصہ اول (۱۹۰۵ء تک)",
+    "sourceChecked": true,
+    "importStatus": "reviewed_against_iqbal_academy_html",
+    "reviewNotes": [
+      "Promoted from full-book Academy import for batch generation.",
+      "Generated explanation, translation, context, and word meanings still require editorial review before public use."
+    ],
+    "lineCount": 46,
+    "comparedLineCount": 46,
+    "verses": [
+      {
+        "lines": [
+          "عظمتِ غالبؔ ہے اک مدّت سے پیوندِ زمیں",
+          "مہدیِ مجروحؔ ہے شہرِ خموشاں کا مکیں"
+        ],
+        "stanza": 1
+      },
+      {
+        "lines": [
+          "توڑ ڈالی موت نے غربت میں مینائے امیرؔ",
+          "چشمِ محفل میں ہے اب تک کیفِ صہبائے امیرؔ"
+        ],
+        "stanza": 1
+      },
+      {
+        "lines": [
+          "آج لیکن ہمنوا! سارا چمن ماتم میں ہے",
+          "شمعِ روشن بُجھ گئی، بزمِ سخن ماتم میں ہے"
+        ],
+        "stanza": 1
+      },
+      {
+        "lines": [
+          "بُلبلِ دلّی نے باندھا اس چمن میں آشیاں",
+          "ہم نوا ہیں سب عنادل باغِ ہستی کے جہاں"
+        ],
+        "stanza": 1
+      },
+      {
+        "lines": [
+          "چل بسا داغؔ آہ! میّت اس کی زیبِ دوش ہے",
+          "آخری شاعر جہان آباد کا خاموش ہے"
+        ],
+        "stanza": 1
+      },
+      {
+        "lines": [
+          "اب کہاں وہ بانکپن، وہ شوخیِ طرزِ بیاں",
+          "آگ تھی کافورِ پیری میں جوانی کی نہاں"
+        ],
+        "stanza": 2
+      },
+      {
+        "lines": [
+          "تھی زبانِ داغؔ پر جو آرزو ہر دل میں ہے",
+          "لیلیِ معنی وہاں بے پردہ، یاں محمل میں ہے"
+        ],
+        "stanza": 2
+      },
+      {
+        "lines": [
+          "اب صبا سے کون پُوچھے گا سکُوتِ گُل کا راز",
+          "کون سمجھے گا چمن میں نالۂ بُلبل کا راز"
+        ],
+        "stanza": 2
+      },
+      {
+        "lines": [
+          "تھی حقیقت سے نہ غفلت فکر کی پرواز میں",
+          "آنکھ طائر کی نشیمن پر رہی پرواز میں"
+        ],
+        "stanza": 2
+      },
+      {
+        "lines": [
+          "اور دِکھلائیں گے مضموں کی ہمیں باریکیاں",
+          "اپنے فکرِ نکتہ آرا کی فلک پیمائیاں"
+        ],
+        "stanza": 3
+      },
+      {
+        "lines": [
+          "تلخیِ دوراں کے نقشے کھینچ کر رُلوائیں گے",
+          "یا تخیّل کی نئی دنیا ہمیں دِکھلائیں گے"
+        ],
+        "stanza": 3
+      },
+      {
+        "lines": [
+          "اس چمن میں ہوں گے پیدا بُلبلِ شیراز بھی",
+          "سینکڑوں ساحر بھی ہوں گے، صاحبِ اعجاز بھی"
+        ],
+        "stanza": 3
+      },
+      {
+        "lines": [
+          "اُٹھّیں گے آزر ہزاروں شعر کے بُت خانے سے",
+          "مے پِلائیں گے نئے ساقی نئے پیمانے سے"
+        ],
+        "stanza": 3
+      },
+      {
+        "lines": [
+          "لِکھّی جائیں گی کتابِ دل کی تفسیریں بہت",
+          "ہوں گی اے خوابِ جوانی! تیری تعبیریں بہت"
+        ],
+        "stanza": 3
+      },
+      {
+        "lines": [
+          "ہوبہو کھینچے گا لیکن عشق کی تصویر کون؟",
+          "اُٹھ گیا ناوک فگن، مارے گا دل پر تِیر کون؟"
+        ],
+        "stanza": 3
+      },
+      {
+        "lines": [
+          "اشک کے دانے زمینِ شعر میں بوتا ہوں میں",
+          "تُو بھی رو اے خاکِ دلّی! داغؔ کو روتا ہوں میں"
+        ],
+        "stanza": 4
+      },
+      {
+        "lines": [
+          "اے جہان آباد، اے سرمایۂ بزمِ سخن!",
+          "ہوگیا پھر آج پامالِ خزاں تیرا چمن"
+        ],
+        "stanza": 4
+      },
+      {
+        "lines": [
+          "وہ گُلِ رنگیں ترا رخصت مثالِ بُو ہوا",
+          "آہ! خالی داغؔ سے کاشانۂ اُردو ہوا"
+        ],
+        "stanza": 4
+      },
+      {
+        "lines": [
+          "تھی نہ شاید کچھ کشش ایسی وطن کی خاک میں",
+          "وہ مہِ کامل ہوا پنہاں دکن کی خاک میں"
+        ],
+        "stanza": 4
+      },
+      {
+        "lines": [
+          "اُٹھ گئے ساقی جو تھے، میخانہ خالی رہ گیا",
+          "یادگارِ بزمِ دہلی ایک حالیؔ رہ گیا"
+        ],
+        "stanza": 4
+      },
+      {
+        "lines": [
+          "آرزو کو خون رُلواتی ہے بیدادِ اجل",
+          "مارتا ہے تِیر تاریکی میں صیّادِ اجل"
+        ],
+        "stanza": 5
+      },
+      {
+        "lines": [
+          "کھُل نہیں سکتی شکایت کے لیے لیکن زباں",
+          "ہے خزاں کا رنگ بھی وجہِ قیامِ گُلِستاں"
+        ],
+        "stanza": 5
+      },
+      {
+        "lines": [
+          "ایک ہی قانونِ عالم گیر کے ہیں سب اثر",
+          "بُوئے گُل کا باغ سے، گُلچیں کا دنیا سے سفر"
+        ],
+        "stanza": 5
+      }
+    ],
+    "verification": {
+      "source": "Iqbal Academy Pakistan Unicode HTML",
+      "checkedOn": "2026-12-30",
+      "note": "Promoted from the full-book Academy import for batch generation."
+    }
+  },
+  "annotations": {
+    "verseAnnotations": [
+      {
+        "verseIndex": 0,
+        "explanationUrdu": "اقبال اس شعر میں غالب اور مہدی مجروح کی وفات کا ذکر کرتے ہوئے کہتے ہیں کہ ان عظیم شعراء کا دور ختم ہو چکا ہے اور وہ اب قبرستان کے مکین ہیں۔",
+        "englishTranslation": "The greatness of Ghalib has been joined to the earth for a long time; Mehdi Majrooh is now a resident of the city of the silent (the graveyard).",
+        "difficultWords": [
+          {
+            "term": "پیوندِ زمیں",
+            "meaningUrdu": "زمین میں مل جانا"
+          },
+          {
+            "term": "شہرِ خموشاں",
+            "meaningUrdu": "قبرستان"
+          }
+        ]
+      },
+      {
+        "verseIndex": 1,
+        "explanationUrdu": "یہاں امیر مینائی کی وفات کا ذکر ہے کہ موت نے ان کی زندگی کا جام توڑ دیا ہے، لیکن ان کی شاعری کا اثر اب بھی محفل میں باقی ہے۔",
+        "englishTranslation": "Death has shattered the wine-glass of Amir in poverty; yet in the eyes of the gathering, the intoxication of Amir's wine still remains.",
+        "difficultWords": [
+          {
+            "term": "مینائے",
+            "meaningUrdu": "شراب کا برتن"
+          },
+          {
+            "term": "کیفِ صہبائے",
+            "meaningUrdu": "شراب کا نشہ"
+          }
+        ]
+      },
+      {
+        "verseIndex": 2,
+        "explanationUrdu": "شاعر داغ دہلوی کی وفات پر پوری ادبی دنیا کے سوگوار ہونے کا اظہار کر رہے ہیں کہ سخن کی بزم ویران ہو گئی ہے۔",
+        "englishTranslation": "But today, O companion! The whole garden is in mourning; the bright candle has extinguished, the assembly of poetry is in mourning.",
+        "difficultWords": [
+          {
+            "term": "ہمنوا",
+            "meaningUrdu": "ساتھی"
+          },
+          {
+            "term": "بزمِ سخن",
+            "meaningUrdu": "شاعری کی محفل"
+          }
+        ]
+      },
+      {
+        "verseIndex": 3,
+        "explanationUrdu": "داغ دہلوی کو دہلی کا بلبل قرار دیا گیا ہے اور کہا گیا ہے کہ ان کے جانے سے تمام شعراء غمگین ہیں۔",
+        "englishTranslation": "The nightingale of Delhi had built its nest in this garden; all the nightingales of the garden of existence are companions in grief here.",
+        "difficultWords": [
+          {
+            "term": "آشیاں",
+            "meaningUrdu": "گھونسلا"
+          },
+          {
+            "term": "عنادل",
+            "meaningUrdu": "بلبلیں"
+          }
+        ]
+      },
+      {
+        "verseIndex": 4,
+        "explanationUrdu": "داغ دہلوی کی وفات کی خبر دی گئی ہے اور انہیں جہان آباد (دہلی) کا آخری بڑا شاعر کہا گیا ہے۔",
+        "englishTranslation": "Alas, Dagh has passed away! His funeral is being carried on shoulders; the last poet of Jahanabad is silent.",
+        "difficultWords": [
+          {
+            "term": "زیبِ دوش",
+            "meaningUrdu": "کندھوں کی زینت"
+          },
+          {
+            "term": "جہان آباد",
+            "meaningUrdu": "دہلی کا قدیم نام"
+          }
+        ]
+      },
+      {
+        "verseIndex": 5,
+        "explanationUrdu": "داغ کے اندازِ بیان کی انفرادیت اور ان کی شاعری میں جوانی کی تازگی کا ذکر ہے۔",
+        "englishTranslation": "Where is that elegance now, that playfulness of style; there was the fire of youth hidden in the camphor of old age.",
+        "difficultWords": [
+          {
+            "term": "بانکپن",
+            "meaningUrdu": "انداز"
+          },
+          {
+            "term": "کافورِ پیری",
+            "meaningUrdu": "بڑھاپے کی سفیدی"
+          }
+        ]
+      },
+      {
+        "verseIndex": 6,
+        "explanationUrdu": "داغ کی شاعری میں معنی کی گہرائی اور ان کے کلام کی تاثیر کا موازنہ کیا گیا ہے۔",
+        "englishTranslation": "The desire that was on Dagh's tongue is in every heart; the Laila of meaning is unveiled there, here it is in a litter.",
+        "difficultWords": [
+          {
+            "term": "لیلیِ معنی",
+            "meaningUrdu": "مفہوم کی خوبصورتی"
+          },
+          {
+            "term": "محمل",
+            "meaningUrdu": "اونٹ پر رکھی جانے والی سواری"
+          }
+        ]
+      },
+      {
+        "verseIndex": 7,
+        "explanationUrdu": "داغ کے جانے کے بعد اب کون ان کی شاعری کے رموز کو سمجھنے والا باقی رہا ہے۔",
+        "englishTranslation": "Now who will ask the morning breeze the secret of the flower's silence; who will understand the secret of the nightingale's lament in the garden?",
+        "difficultWords": [
+          {
+            "term": "سکُوتِ گُل",
+            "meaningUrdu": "پھول کی خاموشی"
+          },
+          {
+            "term": "نالۂ بُلبل",
+            "meaningUrdu": "بلبل کی فریاد"
+          }
+        ]
+      },
+      {
+        "verseIndex": 8,
+        "explanationUrdu": "داغ کی فکر کی بلندی اور ان کی شاعری میں حقیقت پسندی کا ذکر ہے۔",
+        "englishTranslation": "There was no negligence of reality in the flight of his thought; the bird's eye remained on the nest during the flight.",
+        "difficultWords": [
+          {
+            "term": "طائر",
+            "meaningUrdu": "پرندہ"
+          },
+          {
+            "term": "نشیمن",
+            "meaningUrdu": "گھونسلا"
+          }
+        ]
+      },
+      {
+        "verseIndex": 9,
+        "explanationUrdu": "مستقبل کے شعراء کی صلاحیتوں اور ان کی فکر کی وسعت کی امید ظاہر کی گئی ہے۔",
+        "englishTranslation": "And they will show us the subtleties of themes; the sky-reaching heights of their thought-provoking intellect.",
+        "difficultWords": [
+          {
+            "term": "مضموں",
+            "meaningUrdu": "موضوعات"
+          },
+          {
+            "term": "فلک پیمائیاں",
+            "meaningUrdu": "آسمان تک پہنچنے والی بلندی"
+          }
+        ]
+      },
+      {
+        "verseIndex": 10,
+        "explanationUrdu": "آنے والے شعراء کے کلام کے مختلف اثرات کا ذکر ہے کہ وہ غم اور تخیل کی نئی دنیا دکھائیں گے۔",
+        "englishTranslation": "They will make us weep by drawing pictures of the bitterness of the times; or they will show us a new world of imagination.",
+        "difficultWords": [
+          {
+            "term": "تلخیِ دوراں",
+            "meaningUrdu": "زمانے کی سختی"
+          },
+          {
+            "term": "تخیّل",
+            "meaningUrdu": "تصور"
+          }
+        ]
+      },
+      {
+        "verseIndex": 11,
+        "explanationUrdu": "ادب کی دنیا میں نئے باصلاحیت شعراء کے پیدا ہونے کی پیش گوئی ہے۔",
+        "englishTranslation": "In this garden will be born nightingales of Shiraz too; there will be hundreds of magicians, and masters of miracles.",
+        "difficultWords": [
+          {
+            "term": "بُلبلِ شیراز",
+            "meaningUrdu": "حافظ شیرازی کی طرف اشارہ"
+          },
+          {
+            "term": "صاحبِ اعجاز",
+            "meaningUrdu": "معجزہ دکھانے والا"
+          }
+        ]
+      },
+      {
+        "verseIndex": 12,
+        "explanationUrdu": "شاعری کی روایت کے تسلسل اور نئے شعراء کے آنے کا ذکر ہے۔",
+        "englishTranslation": "Thousands of Azars will rise from the idol-house of poetry; they will serve wine from new cups and new vessels.",
+        "difficultWords": [
+          {
+            "term": "آزر",
+            "meaningUrdu": "بت تراش"
+          },
+          {
+            "term": "بُت خانے",
+            "meaningUrdu": "شاعری کی دنیا"
+          }
+        ]
+      },
+      {
+        "verseIndex": 13,
+        "explanationUrdu": "شاعری کے ذریعے دل کے جذبات کی ترجمانی اور خوابوں کی تعبیر کا ذکر ہے۔",
+        "englishTranslation": "Many interpretations of the book of the heart will be written; O dream of youth! There will be many interpretations of you.",
+        "difficultWords": [
+          {
+            "term": "کتابِ دل",
+            "meaningUrdu": "دل کے جذبات"
+          },
+          {
+            "term": "تعبیریں",
+            "meaningUrdu": "خواب کا نتیجہ"
+          }
+        ]
+      },
+      {
+        "verseIndex": 14,
+        "explanationUrdu": "داغ کی کمی کو محسوس کرتے ہوئے کہا گیا ہے کہ ان جیسا تیر انداز (شاعر) اب کوئی نہیں رہا۔",
+        "englishTranslation": "But who will draw the picture of love exactly as it is? The archer has departed, who will now strike the arrow at the heart?",
+        "difficultWords": [
+          {
+            "term": "ہوبہو",
+            "meaningUrdu": "بعینہ"
+          },
+          {
+            "term": "ناوک فگن",
+            "meaningUrdu": "تیر چلانے والا"
+          }
+        ]
+      },
+      {
+        "verseIndex": 15,
+        "explanationUrdu": "شاعر داغ کی وفات پر دہلی کی مٹی سے مخاطب ہو کر غم کا اظہار کر رہے ہیں۔",
+        "englishTranslation": "I am sowing the seeds of tears in the soil of poetry; you also weep, O dust of Delhi! I am mourning for Dagh.",
+        "difficultWords": [
+          {
+            "term": "اشک",
+            "meaningUrdu": "آنسو"
+          },
+          {
+            "term": "خاکِ دلّی",
+            "meaningUrdu": "دہلی کی مٹی"
+          }
+        ]
+      },
+      {
+        "verseIndex": 16,
+        "explanationUrdu": "دہلی کی ادبی شان کے ختم ہونے اور خزاں کے آنے کا ذکر ہے۔",
+        "englishTranslation": "O Jahanabad, O capital of the assembly of speech! Your garden has once again been trampled by autumn.",
+        "difficultWords": [
+          {
+            "term": "سرمایۂ بزمِ سخن",
+            "meaningUrdu": "شاعری کی محفل کا اثاثہ"
+          },
+          {
+            "term": "پامالِ خزاں",
+            "meaningUrdu": "خزاں سے برباد"
+          }
+        ]
+      },
+      {
+        "verseIndex": 17,
+        "explanationUrdu": "داغ کے جانے سے اردو زبان کے گھر کے خالی ہونے کا دکھ ہے۔",
+        "englishTranslation": "That colorful flower of yours departed like fragrance; Alas! The house of Urdu has become empty of Dagh.",
+        "difficultWords": [
+          {
+            "term": "گُلِ رنگیں",
+            "meaningUrdu": "خوبصورت پھول"
+          },
+          {
+            "term": "کاشانۂ اُردو",
+            "meaningUrdu": "اردو کا گھر"
+          }
+        ]
+      },
+      {
+        "verseIndex": 18,
+        "explanationUrdu": "داغ کی وفات دکن میں ہوئی، اس کا ذکر ہے۔",
+        "englishTranslation": "Perhaps there was not such attraction in the soil of the homeland; that full moon became hidden in the soil of the Deccan.",
+        "difficultWords": [
+          {
+            "term": "کشش",
+            "meaningUrdu": "کھنچاؤ"
+          },
+          {
+            "term": "مہِ کامل",
+            "meaningUrdu": "پورا چاند"
+          }
+        ]
+      },
+      {
+        "verseIndex": 19,
+        "explanationUrdu": "دہلی کی بزمِ سخن کے آخری چراغ حالی کا ذکر ہے۔",
+        "englishTranslation": "The cup-bearers who were there have departed, the tavern remained empty; only Hali remained as a memorial of the Delhi assembly.",
+        "difficultWords": [
+          {
+            "term": "ساقی",
+            "meaningUrdu": "شراب پلانے والا"
+          },
+          {
+            "term": "میخانہ",
+            "meaningUrdu": "شراب خانہ"
+          }
+        ]
+      },
+      {
+        "verseIndex": 20,
+        "explanationUrdu": "موت کی بے رحمی اور اس کے اچانک وار کا ذکر ہے۔",
+        "englishTranslation": "The cruelty of death makes desire weep blood; the hunter of death shoots an arrow in the darkness.",
+        "difficultWords": [
+          {
+            "term": "بیدادِ اجل",
+            "meaningUrdu": "موت کا ظلم"
+          },
+          {
+            "term": "صیّادِ اجل",
+            "meaningUrdu": "موت کا شکاری"
+          }
+        ]
+      },
+      {
+        "verseIndex": 21,
+        "explanationUrdu": "خزاں کے موسم میں بھی گلستان کے قائم رہنے کی حکمت کا ذکر ہے۔",
+        "englishTranslation": "But the tongue cannot open for complaint; even the color of autumn is a reason for the existence of the garden.",
+        "difficultWords": [
+          {
+            "term": "سکُوت",
+            "meaningUrdu": "خاموشی"
+          },
+          {
+            "term": "قیامِ گُلِستاں",
+            "meaningUrdu": "باغ کا قائم رہنا"
+          }
+        ]
+      },
+      {
+        "verseIndex": 22,
+        "explanationUrdu": "زندگی اور موت کے اٹل قانون کا ذکر ہے کہ ہر چیز کا ایک وقت مقرر ہے۔",
+        "englishTranslation": "All are effects of one universal law; the journey of the flower's scent from the garden, and the flower-picker from the world.",
+        "difficultWords": [
+          {
+            "term": "قانونِ عالم گیر",
+            "meaningUrdu": "دنیا کا قانون"
+          },
+          {
+            "term": "گُلچیں",
+            "meaningUrdu": "پھول توڑنے والا"
+          }
+        ]
+      }
+    ],
+    "reflectionQuestion": "How does Iqbal use the metaphor of the garden and the seasons to reconcile the loss of great poets with the continuity of literary tradition?",
+    "takeaway": "The poem serves as both an elegy for the passing of a great literary era in Delhi and a hopeful reflection on the inevitable cycle of life, death, and renewal in the world of poetry.",
+    "themes": [
+      "Elegy (Marthiya)",
+      "Literary Legacy",
+      "Transience of Life",
+      "Cultural Nostalgia",
+      "Continuity of Tradition"
+    ],
+    "historicalContext": {
+      "period": "1905ء تک",
+      "place": "Unknown",
+      "summaryUrdu": "یہ نظم بانگِ درا کے پہلے حصے میں شامل ہے جو ۱۹۰۵ء سے پہلے کی تخلیقات پر مشتمل ہے۔ یہ داغ دہلوی کی وفات پر لکھی گئی ایک مرثیہ نما نظم ہے۔",
+      "summaryEnglish": "This poem is included in the first part of Bang-e-Dara, which contains works written before 1905. It is an elegiac poem written on the death of Dagh Dehlvi.",
+      "confidence": "likely",
+      "sourceNote": "The collection context is explicitly provided as 'بانگِ درا · حصہ اول (۱۹۰۵ء تک)'."
+    },
+    "editorialWarnings": [
+      "The identification of 'Jahanabad' as Delhi is a historical convention but requires context for non-specialist readers.",
+      "The interpretation of 'Laila-e-Ma'ni' as a metaphor for poetic meaning is a standard literary reading but remains an interpretation.",
+      "The reference to 'Hali' as the sole remaining memorial is a specific historical claim by the poet that reflects his personal perspective at the time of writing."
+    ]
+  }
+}

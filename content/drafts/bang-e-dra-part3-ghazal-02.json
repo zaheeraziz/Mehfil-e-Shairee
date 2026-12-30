@@ -1,0 +1,229 @@
+{
+  "schemaVersion": 1,
+  "id": "bang-e-dra-part3-ghazal-02",
+  "status": "draft",
+  "generatedAt": "2026-12-30T05:44:46.075Z",
+  "generator": {
+    "provider": "google-gemini-ai-studio",
+    "model": "gemini-3.1-flash-lite"
+  },
+  "usage": {
+    "source": "generateContent.usageMetadata",
+    "inputTokens": 934,
+    "cachedInputTokens": 0,
+    "outputTokens": 1401,
+    "thinkingTokens": 0,
+    "totalTokens": 2335
+  },
+  "cost": {
+    "currency": "USD",
+    "tier": "paid-standard",
+    "inputUsd": 0.0002335,
+    "uncachedInputUsd": 0.0002335,
+    "cachedInputUsd": 0,
+    "outputUsd": 0.0021015,
+    "totalUsd": 0.0023350000000000003,
+    "rates": {
+      "inputPerMillionTokens": 0.25,
+      "cachedInputPerMillionTokens": 0.025,
+      "outputPerMillionTokens": 1.5,
+      "outputIncludesThinking": true
+    },
+    "pricingCheckedOn": "2026-06-25",
+    "pricingSourceUrl": "https://ai.google.dev/gemini-api/docs/pricing"
+  },
+  "source": {
+    "id": "bang-e-dra-part3-ghazal-02",
+    "title": "یہ سرودِ قُمری و بُلبل فریبِ گوش ہے",
+    "sourceUrl": "https://www.allamaiqbal.com/poetry.php?bookbup=22&conType=ur&lang=4&lang_code=ur&orderno=165",
+    "legacySourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bang/text/part03/Ghazals/02.htm",
+    "sequence": 165,
+    "section": {
+      "key": "part3-ghazal",
+      "kind": "ghazal",
+      "collection": "بانگِ درا · حصہ سوم (۱۹۰۸ء سے) · غزلیات"
+    },
+    "collection": "بانگِ درا · حصہ سوم (۱۹۰۸ء سے) · غزلیات",
+    "sourceChecked": true,
+    "importStatus": "reviewed_against_iqbal_academy_html",
+    "reviewNotes": [
+      "Promoted from full-book Academy import for batch generation.",
+      "Generated explanation, translation, context, and word meanings still require editorial review before public use."
+    ],
+    "lineCount": 12,
+    "comparedLineCount": 12,
+    "verses": [
+      {
+        "lines": [
+          "یہ سرودِ قُمری و بُلبل فریبِ گوش ہے",
+          "باطنِ ہنگامہ آبادِ چمن خاموش ہے"
+        ]
+      },
+      {
+        "lines": [
+          "تیرے پیمانوں کا ہے یہ اے مئے مغرب اثر",
+          "خندہ زن ساقی ہے، ساری انجمن بے ہوش ہے"
+        ]
+      },
+      {
+        "lines": [
+          "دہر کے غم خانے میں تیرا پتا مِلتا نہیں",
+          "جُرم تھا کیا آفرینش بھی کہ تو رُوپوش ہے"
+        ]
+      },
+      {
+        "lines": [
+          "آہ! دنیا دل سمجھتی ہے جسے، وہ دل نہیں",
+          "پہلوئے انساں میں اک ہنگامۂ خاموش ہے"
+        ]
+      },
+      {
+        "lines": [
+          "زندگی کی رہ میں چل، لیکن ذرا بچ بچ کے چل",
+          "یہ سمجھ لے کوئی مِینا خانہ بارِ دوش ہے"
+        ]
+      },
+      {
+        "lines": [
+          "جس کے دم سے دلّی و لاہور ہم پہلو ہوئے",
+          "آہ، اے اقبالؔ! وہ بُلبل بھی اب خاموش ہے"
+        ]
+      }
+    ],
+    "verification": {
+      "source": "Iqbal Academy Pakistan Unicode HTML",
+      "checkedOn": "2026-12-30",
+      "note": "Promoted from the full-book Academy import for batch generation."
+    }
+  },
+  "annotations": {
+    "verseAnnotations": [
+      {
+        "verseIndex": 0,
+        "explanationUrdu": "شاعر کہتا ہے کہ پرندوں کی آوازیں صرف کانوں کو دھوکا دینے والی ہیں۔ حقیقت میں چمن کا اندرونی ماحول پرسکون اور خاموش ہے۔",
+        "englishTranslation": "This song of the dove and the nightingale is a deception of the ear; the inner reality of the bustling garden is silent.",
+        "difficultWords": [
+          {
+            "term": "سرود",
+            "meaningUrdu": "گانا، نغمہ"
+          },
+          {
+            "term": "فریبِ گوش",
+            "meaningUrdu": "کان کا دھوکا"
+          },
+          {
+            "term": "باطن",
+            "meaningUrdu": "اندرونی حصہ"
+          }
+        ]
+      },
+      {
+        "verseIndex": 1,
+        "explanationUrdu": "یہاں مغربی تہذیب پر تنقید کی گئی ہے۔ شاعر کہتا ہے کہ تمہارے جاموں میں مغربی شراب کا اثر ہے، ساقی ہنس رہا ہے اور پوری محفل بے ہوش ہے۔",
+        "englishTranslation": "This is the effect of your cups, O wine of the West; the cup-bearer is laughing, and the whole assembly is unconscious.",
+        "difficultWords": [
+          {
+            "term": "پیمانوں",
+            "meaningUrdu": "شراب کے برتن"
+          },
+          {
+            "term": "مئے مغرب",
+            "meaningUrdu": "مغرب کی شراب"
+          },
+          {
+            "term": "خندہ زن",
+            "meaningUrdu": "ہنسنے والا"
+          }
+        ]
+      },
+      {
+        "verseIndex": 2,
+        "explanationUrdu": "دنیا کے غم کدے میں خدا کا سراغ نہیں ملتا۔ شاعر سوال کرتا ہے کہ کیا پیدا ہونا ہی جرم تھا کہ تو چھپا ہوا ہے۔",
+        "englishTranslation": "In this house of sorrow of the world, your trace is not found; was creation itself a crime that you are hidden?",
+        "difficultWords": [
+          {
+            "term": "دہر",
+            "meaningUrdu": "زمانہ، دنیا"
+          },
+          {
+            "term": "آفرینش",
+            "meaningUrdu": "تخلیق، پیدا ہونا"
+          },
+          {
+            "term": "رُوپوش",
+            "meaningUrdu": "چھپا ہوا"
+          }
+        ]
+      },
+      {
+        "verseIndex": 3,
+        "explanationUrdu": "شاعر کہتا ہے کہ جسے دنیا دل سمجھتی ہے وہ حقیقت میں دل نہیں، بلکہ انسان کے سینے میں ایک خاموش ہنگامہ بپا ہے۔",
+        "englishTranslation": "Alas! What the world considers a heart is not a heart; within the human side lies a silent tumult.",
+        "difficultWords": [
+          {
+            "term": "پہلوئے انساں",
+            "meaningUrdu": "انسان کا پہلو، سینہ"
+          },
+          {
+            "term": "ہنگامۂ خاموش",
+            "meaningUrdu": "خاموش شور"
+          }
+        ]
+      },
+      {
+        "verseIndex": 4,
+        "explanationUrdu": "زندگی کے سفر میں احتیاط کی تلقین کی گئی ہے۔ شاعر کہتا ہے کہ دنیا ایک شیش محل کی طرح ہے جسے سنبھال کر چلنا پڑتا ہے۔",
+        "englishTranslation": "Walk on the path of life, but walk with caution; consider that a glass-house is a burden on your shoulders.",
+        "difficultWords": [
+          {
+            "term": "رہ",
+            "meaningUrdu": "راستہ"
+          },
+          {
+            "term": "مِینا خانہ",
+            "meaningUrdu": "شیش محل، شراب خانہ"
+          },
+          {
+            "term": "بارِ دوش",
+            "meaningUrdu": "کندھے کا بوجھ"
+          }
+        ]
+      },
+      {
+        "verseIndex": 5,
+        "explanationUrdu": "یہ شعر کسی شخصیت کی وفات پر کہے گئے تاثرات معلوم ہوتے ہیں جس نے دہلی اور لاہور کے ادبی تعلق کو جوڑا تھا۔",
+        "englishTranslation": "He, through whose presence Delhi and Lahore became neighbors; alas, O Iqbal, that nightingale is now silent too.",
+        "difficultWords": [
+          {
+            "term": "ہم پہلو",
+            "meaningUrdu": "پہلو بہ پہلو، قریب"
+          },
+          {
+            "term": "بُلبل",
+            "meaningUrdu": "ایک پرندہ (یہاں شاعر یا ادیب کے لیے استعارہ)"
+          }
+        ]
+      }
+    ],
+    "reflectionQuestion": "How does the poet contrast the external noise of the world with the internal silence of the human condition?",
+    "takeaway": "The poem emphasizes the deceptive nature of outward appearances and the necessity of caution and introspection in the journey of life.",
+    "themes": [
+      "Existentialism",
+      "Social Critique",
+      "Transience of Life",
+      "Grief and Loss"
+    ],
+    "historicalContext": {
+      "period": "1908ء سے",
+      "place": "Unknown",
+      "summaryUrdu": "یہ غزل بانگِ درا کے تیسرے حصے میں شامل ہے جو ۱۹۰۸ء کے بعد کے کلام پر مشتمل ہے۔",
+      "summaryEnglish": "This ghazal is part of the third section of Bang-e-Dara, which contains works written from 1908 onwards.",
+      "confidence": "likely",
+      "sourceNote": "Context derived from the collection title provided in the metadata."
+    },
+    "editorialWarnings": [
+      "The interpretation of the final verse as a specific elegy is a common literary assumption but requires external biographical verification.",
+      "The philosophical references to 'wine of the West' are metaphorical and should not be interpreted as a literal critique of alcohol."
+    ]
+  }
+}

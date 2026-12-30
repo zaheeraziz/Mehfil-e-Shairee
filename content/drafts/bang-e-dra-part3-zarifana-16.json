@@ -1,0 +1,205 @@
+{
+  "schemaVersion": 1,
+  "id": "bang-e-dra-part3-zarifana-16",
+  "status": "draft",
+  "generatedAt": "2026-12-30T05:56:06.866Z",
+  "generator": {
+    "provider": "google-gemini-ai-studio",
+    "model": "gemini-3.1-flash-lite"
+  },
+  "usage": {
+    "source": "generateContent.usageMetadata",
+    "inputTokens": 887,
+    "cachedInputTokens": 0,
+    "outputTokens": 1388,
+    "thinkingTokens": 0,
+    "totalTokens": 2275
+  },
+  "cost": {
+    "currency": "USD",
+    "tier": "paid-standard",
+    "inputUsd": 0.00022175,
+    "uncachedInputUsd": 0.00022175,
+    "cachedInputUsd": 0,
+    "outputUsd": 0.0020819999999999996,
+    "totalUsd": 0.00230375,
+    "rates": {
+      "inputPerMillionTokens": 0.25,
+      "cachedInputPerMillionTokens": 0.025,
+      "outputPerMillionTokens": 1.5,
+      "outputIncludesThinking": true
+    },
+    "pricingCheckedOn": "2026-06-25",
+    "pricingSourceUrl": "https://ai.google.dev/gemini-api/docs/pricing"
+  },
+  "source": {
+    "id": "bang-e-dra-part3-zarifana-16",
+    "title": "دلیلِ مہر و وفا اس سے بڑھ کے کیا ہوگی",
+    "sourceUrl": "https://www.allamaiqbal.com/poetry.php?bookbup=22&conType=ur&lang=4&lang_code=ur&orderno=187",
+    "legacySourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bang/text/part03/Zarifana/16.htm",
+    "sequence": 187,
+    "section": {
+      "key": "part3-zarifana",
+      "kind": "zarifana",
+      "collection": "بانگِ درا · حصہ سوم (۱۹۰۸ء سے) · ظریفانہ"
+    },
+    "collection": "بانگِ درا · حصہ سوم (۱۹۰۸ء سے) · ظریفانہ",
+    "sourceChecked": true,
+    "importStatus": "reviewed_against_iqbal_academy_html",
+    "reviewNotes": [
+      "Promoted from full-book Academy import for batch generation.",
+      "Generated explanation, translation, context, and word meanings still require editorial review before public use."
+    ],
+    "lineCount": 10,
+    "comparedLineCount": 10,
+    "verses": [
+      {
+        "lines": [
+          "دلیلِ مہر و وفا اس سے بڑھ کے کیا ہوگی",
+          "نہ ہو حضور سے اُلفت تو یہ ستم نہ سہیں"
+        ]
+      },
+      {
+        "lines": [
+          "مُصِر ہے حلقہ، کمیٹی میں کچھ کہیں ہم بھی",
+          "مگر رضائے کلکٹر کو بھانپ لیں تو کہیں"
+        ]
+      },
+      {
+        "lines": [
+          "سنَد تو لیجیے، لڑکوں کے کام آئے گی",
+          "وہ مہربان ہیں اب، پھر رہیں، رہیں نہ رہیں"
+        ]
+      },
+      {
+        "lines": [
+          "زمین پر تو نہیں ہندیوں کو جا ملتی",
+          "مگر جہاں میں ہیں خالی سمندروں کی تہیں"
+        ]
+      },
+      {
+        "lines": [
+          "مثالِ کشتیِ بے حس مطیعِ فرماں ہیں",
+          "کہو تو بستۂ ساحل رہیں، کہو تو بہیں"
+        ]
+      }
+    ],
+    "verification": {
+      "source": "Iqbal Academy Pakistan Unicode HTML",
+      "checkedOn": "2026-12-30",
+      "note": "Promoted from the full-book Academy import for batch generation."
+    }
+  },
+  "annotations": {
+    "verseAnnotations": [
+      {
+        "verseIndex": 0,
+        "explanationUrdu": "شاعر یہاں طنزیہ انداز میں محبت اور وفاداری کے دعووں پر بات کر رہا ہے۔ ایسا لگتا ہے کہ وہ کسی خاص تعلق یا اطاعت کے اظہار کو وفاداری کی دلیل قرار دے رہا ہے، جس میں کسی کے سامنے جھکنے یا تکلیف اٹھانے کا ذکر ہے۔",
+        "englishTranslation": "What greater proof of love and loyalty could there be than this; if there were no affection for the presence, we would not endure this oppression.",
+        "difficultWords": [
+          {
+            "term": "دلیل",
+            "meaningUrdu": "ثبوت"
+          },
+          {
+            "term": "مہر",
+            "meaningUrdu": "محبت"
+          },
+          {
+            "term": "ستم",
+            "meaningUrdu": "ظلم"
+          }
+        ]
+      },
+      {
+        "verseIndex": 1,
+        "explanationUrdu": "یہاں ایک ایسی صورتحال کی عکاسی ہے جہاں کوئی شخص کسی کمیٹی یا گروہ میں اپنی رائے دینا چاہتا ہے، لیکن اس کا انحصار حکامِ بالا (کلکٹر) کی مرضی پر ہے۔ یہ طنز ہے کہ آزادیِ رائے کس طرح مصلحتوں کے تابع ہے۔",
+        "englishTranslation": "The circle insists that we also say something in the committee, but if we perceive the pleasure of the Collector, then we shall speak.",
+        "difficultWords": [
+          {
+            "term": "مُصِر",
+            "meaningUrdu": "ضد کرنے والا"
+          },
+          {
+            "term": "حلقہ",
+            "meaningUrdu": "گروہ"
+          },
+          {
+            "term": "بھانپ",
+            "meaningUrdu": "اندازہ لگانا"
+          }
+        ]
+      },
+      {
+        "verseIndex": 2,
+        "explanationUrdu": "شاعر یہاں کسی سرکاری سند یا سرپرستی کے حصول پر طنز کر رہا ہے، جو بظاہر مستقبل کے لیے فائدہ مند معلوم ہوتی ہے، لیکن اس کی پائیداری مشکوک ہے۔",
+        "englishTranslation": "Do obtain the certificate, it will be useful for the boys; he is kind now, but whether he remains so later or not, who knows.",
+        "difficultWords": [
+          {
+            "term": "سنَد",
+            "meaningUrdu": "سرکاری دستاویز"
+          },
+          {
+            "term": "مہربان",
+            "meaningUrdu": "شفیق"
+          }
+        ]
+      },
+      {
+        "verseIndex": 3,
+        "explanationUrdu": "یہاں ہندیوں (ہندوستانیوں) کی بے بسی کی طرف اشارہ ہے کہ انہیں اپنی زمین پر کوئی ٹھکانہ نہیں مل رہا، جبکہ دنیا میں بے شمار خالی جگہیں موجود ہیں۔",
+        "englishTranslation": "Indians do not find a place on the land, but in the world, the depths of the oceans are empty.",
+        "difficultWords": [
+          {
+            "term": "ہندیوں",
+            "meaningUrdu": "ہندوستان کے باشندے"
+          },
+          {
+            "term": "تہیں",
+            "meaningUrdu": "گہرائیاں"
+          }
+        ]
+      },
+      {
+        "verseIndex": 4,
+        "explanationUrdu": "شاعر یہاں بے حس اور اطاعت گزار لوگوں کی مثال ایک ایسی کشتی سے دے رہا ہے جو خود کوئی ارادہ نہیں رکھتی، بلکہ صرف حکم کی پابند ہے۔",
+        "englishTranslation": "Like a senseless boat, they are obedient to commands; if you tell them to stay tied to the shore, they stay, if you tell them to flow, they flow.",
+        "difficultWords": [
+          {
+            "term": "مثالِ",
+            "meaningUrdu": "مانند"
+          },
+          {
+            "term": "مطیعِ فرماں",
+            "meaningUrdu": "حکم ماننے والا"
+          },
+          {
+            "term": "بستۂ ساحل",
+            "meaningUrdu": "کنارے سے بندھا ہوا"
+          }
+        ]
+      }
+    ],
+    "reflectionQuestion": "How does the poet use the metaphor of a 'senseless boat' to critique the political climate of his time?",
+    "takeaway": "The poem serves as a satirical commentary on the culture of sycophancy and the lack of agency among the colonized subjects under colonial administration.",
+    "themes": [
+      "Satire",
+      "Colonialism",
+      "Political subservience",
+      "Loss of identity"
+    ],
+    "historicalContext": {
+      "period": "1908 onwards",
+      "place": "Unknown",
+      "summaryUrdu": "یہ نظم بانگِ درا کے تیسرے حصے میں شامل ہے جو ۱۹۰۸ء کے بعد کی تخلیقات پر مشتمل ہے۔ یہ مجموعہ مجموعی طور پر اقبال کے فکری ارتقاء کے اس دور کی نمائندگی کرتا ہے جب وہ قومی اور سیاسی مسائل پر طنزیہ اور اصلاحی انداز اختیار کر چکے تھے۔",
+      "summaryEnglish": "This poem is part of the third section of Bang-e-Dara, which contains works from 1908 onwards. The collection represents a period in Iqbal's intellectual development where he adopted a satirical and reformist tone regarding national and political issues.",
+      "confidence": "likely",
+      "sourceNote": "Context derived from the collection title 'Bang-e-Dara Part 3 (1908 onwards)' as provided in the metadata."
+    },
+    "editorialWarnings": [
+      "The interpretation of 'Collector' as a colonial official is a common historical reading but should be treated as an inference based on the context of the era.",
+      "The poem's satirical tone makes it difficult to ascertain the specific target of the poet's critique without further historical documentation.",
+      "The translation of 'ہندیوں' as 'Indians' reflects the historical usage of the term in the early 20th century."
+    ]
+  }
+}

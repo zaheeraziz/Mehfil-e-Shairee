@@ -1,0 +1,305 @@
+{
+  "schemaVersion": 1,
+  "id": "bang-e-dra-part3-33",
+  "status": "draft",
+  "generatedAt": "2026-12-30T05:39:43.744Z",
+  "generator": {
+    "provider": "google-gemini-ai-studio",
+    "model": "gemini-3.1-flash-lite"
+  },
+  "usage": {
+    "source": "generateContent.usageMetadata",
+    "inputTokens": 1018,
+    "cachedInputTokens": 0,
+    "outputTokens": 1834,
+    "thinkingTokens": 0,
+    "totalTokens": 2852
+  },
+  "cost": {
+    "currency": "USD",
+    "tier": "paid-standard",
+    "inputUsd": 0.0002545,
+    "uncachedInputUsd": 0.0002545,
+    "cachedInputUsd": 0,
+    "outputUsd": 0.002751,
+    "totalUsd": 0.0030055,
+    "rates": {
+      "inputPerMillionTokens": 0.25,
+      "cachedInputPerMillionTokens": 0.025,
+      "outputPerMillionTokens": 1.5,
+      "outputIncludesThinking": true
+    },
+    "pricingCheckedOn": "2026-06-25",
+    "pricingSourceUrl": "https://ai.google.dev/gemini-api/docs/pricing"
+  },
+  "source": {
+    "id": "bang-e-dra-part3-33",
+    "title": "نویدِ صبح",
+    "sourceUrl": "https://www.allamaiqbal.com/poetry.php?bookbup=22&conType=ur&lang=4&lang_code=ur&orderno=126",
+    "legacySourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bang/text/part03/33.htm",
+    "sequence": 126,
+    "section": {
+      "key": "part3",
+      "kind": "poem",
+      "collection": "بانگِ درا · حصہ سوم (۱۹۰۸ء سے)"
+    },
+    "collection": "بانگِ درا · حصہ سوم (۱۹۰۸ء سے)",
+    "sourceChecked": true,
+    "importStatus": "reviewed_against_iqbal_academy_html",
+    "reviewNotes": [
+      "Promoted from full-book Academy import for batch generation.",
+      "Generated explanation, translation, context, and word meanings still require editorial review before public use."
+    ],
+    "lineCount": 16,
+    "comparedLineCount": 16,
+    "verses": [
+      {
+        "lines": [
+          "آتی ہے مشرق سے جب ہنگامہ در دامن سحَر",
+          "منزلِ ہستی سے کر جاتی ہے خاموشی سفر"
+        ],
+        "stanza": 1
+      },
+      {
+        "lines": [
+          "محفلِ قُدرت کا آخر ٹُوٹ جاتا ہے سکُوت",
+          "دیتی ہے ہر چیز اپنی زندگانی کا ثبوت"
+        ],
+        "stanza": 1
+      },
+      {
+        "lines": [
+          "چہچہاتے ہیں پرندے پا کے پیغامِ حیات",
+          "باندھتے ہیں پھُول بھی گُلشن میں احرامِ حیات"
+        ],
+        "stanza": 1
+      },
+      {
+        "lines": [
+          "مسلمِ خوابیدہ اُٹھ، ہنگامہ آرا تُو بھی ہو",
+          "وہ چمک اُٹھّا اُفُق، گرمِ تقاضا تُو بھی ہو"
+        ],
+        "stanza": 1
+      },
+      {
+        "lines": [
+          "وسعتِ عالم میں رہ پیما ہو مثلِ آفتاب",
+          "دامنِ گردُوں سے ناپیدا ہوں یہ داغِ سحاب"
+        ],
+        "stanza": 2
+      },
+      {
+        "lines": [
+          "کھینچ کر خنجر کرن کا، پھر ہو سرگرمِ ستیز",
+          "پھر سِکھا تاریکیِ باطل کو آدابِ گریز"
+        ],
+        "stanza": 2
+      },
+      {
+        "lines": [
+          "تُو سراپا نور ہے، خوشتر ہے عُریانی تُجھے",
+          "اور عُریاں ہو کے لازم ہے خود افشانی تجھے"
+        ],
+        "stanza": 2
+      },
+      {
+        "lines": [
+          "ہاں، نمایاں ہو کے برقِ دیدۂ خفّاش ہو",
+          "اے دلِ کون ومکاں کے رازِ مضمر! فاش ہو"
+        ],
+        "stanza": 2
+      }
+    ],
+    "verification": {
+      "source": "Iqbal Academy Pakistan Unicode HTML",
+      "checkedOn": "2026-12-30",
+      "note": "Promoted from the full-book Academy import for batch generation."
+    }
+  },
+  "annotations": {
+    "verseAnnotations": [
+      {
+        "verseIndex": 0,
+        "explanationUrdu": "اس شعر میں صبح کے وقت کی کیفیت بیان کی گئی ہے کہ جب مشرق سے صبح کا ہنگامہ نمودار ہوتا ہے تو کائنات کی خاموشی ختم ہو جاتی ہے۔",
+        "englishTranslation": "When the commotion of dawn comes from the East, silence departs from the destination of existence.",
+        "difficultWords": [
+          {
+            "term": "ہنگامہ",
+            "meaningUrdu": "شور و غل"
+          },
+          {
+            "term": "سحَر",
+            "meaningUrdu": "صبح"
+          },
+          {
+            "term": "منزلِ ہستی",
+            "meaningUrdu": "زندگی کا مقام"
+          }
+        ]
+      },
+      {
+        "verseIndex": 1,
+        "explanationUrdu": "صبح ہوتے ہی قدرت کی محفل کا سکون ختم ہو جاتا ہے اور ہر چیز اپنی موجودگی اور زندگی کا اظہار کرنے لگتی ہے۔",
+        "englishTranslation": "The silence of the assembly of nature finally breaks; every thing gives proof of its life.",
+        "difficultWords": [
+          {
+            "term": "محفلِ قُدرت",
+            "meaningUrdu": "فطرت کی بزم"
+          },
+          {
+            "term": "سکُوت",
+            "meaningUrdu": "خاموشی"
+          }
+        ]
+      },
+      {
+        "verseIndex": 2,
+        "explanationUrdu": "پرندوں کا چہچہانا اور پھولوں کا کھلنا زندگی کے پیغام اور اس کی تیاری کی علامت کے طور پر پیش کیا گیا ہے۔",
+        "englishTranslation": "Birds chirp upon receiving the message of life; even flowers in the garden put on the pilgrim's garb of life.",
+        "difficultWords": [
+          {
+            "term": "چہچہاتے",
+            "meaningUrdu": "پرندوں کی آواز"
+          },
+          {
+            "term": "گُلشن",
+            "meaningUrdu": "باغ"
+          },
+          {
+            "term": "احرامِ حیات",
+            "meaningUrdu": "زندگی کا لباسِ احرام"
+          }
+        ]
+      },
+      {
+        "verseIndex": 3,
+        "explanationUrdu": "شاعر سوئے ہوئے مسلمانوں کو بیدار ہونے اور زندگی کی جدوجہد میں شامل ہونے کی دعوت دے رہا ہے۔",
+        "englishTranslation": "O sleeping Muslim, arise, you too become a creator of commotion; that horizon has lit up, you too become eager in demand.",
+        "difficultWords": [
+          {
+            "term": "مسلمِ خوابیدہ",
+            "meaningUrdu": "سویا ہوا مسلمان"
+          },
+          {
+            "term": "ہنگامہ آرا",
+            "meaningUrdu": "شور برپا کرنے والا"
+          },
+          {
+            "term": "اُفُق",
+            "meaningUrdu": "افق"
+          }
+        ]
+      },
+      {
+        "verseIndex": 4,
+        "explanationUrdu": "یہاں سورج کی مثال دے کر کائنات میں متحرک رہنے اور رکاوٹوں کو دور کرنے کی تلقین کی گئی ہے۔",
+        "englishTranslation": "In the vastness of the world, travel like the sun; may these stains of clouds be invisible from the skirt of the sky.",
+        "difficultWords": [
+          {
+            "term": "وسعتِ عالم",
+            "meaningUrdu": "دنیا کی کشادگی"
+          },
+          {
+            "term": "رہ پیما",
+            "meaningUrdu": "سفر کرنے والا"
+          },
+          {
+            "term": "گردُوں",
+            "meaningUrdu": "آسمان"
+          },
+          {
+            "term": "سحاب",
+            "meaningUrdu": "بادل"
+          }
+        ]
+      },
+      {
+        "verseIndex": 5,
+        "explanationUrdu": "روشنی کی تلوار سے باطل کی تاریکی کا مقابلہ کرنے اور اسے شکست دینے کا استعارہ استعمال کیا گیا ہے۔",
+        "englishTranslation": "Drawing the dagger of a ray, be ready for conflict again; teach the darkness of falsehood the manners of retreat again.",
+        "difficultWords": [
+          {
+            "term": "خنجر",
+            "meaningUrdu": "چھری"
+          },
+          {
+            "term": "ستیز",
+            "meaningUrdu": "لڑائی"
+          },
+          {
+            "term": "باطل",
+            "meaningUrdu": "جھوٹ"
+          },
+          {
+            "term": "گریز",
+            "meaningUrdu": "فرار"
+          }
+        ]
+      },
+      {
+        "verseIndex": 6,
+        "explanationUrdu": "انسان کو اپنی اندرونی صلاحیتوں اور نور کو ظاہر کرنے کی ترغیب دی گئی ہے۔",
+        "englishTranslation": "You are light from head to toe, nakedness is better for you; and having become naked, it is necessary for you to manifest yourself.",
+        "difficultWords": [
+          {
+            "term": "سراپا",
+            "meaningUrdu": "سر سے پاؤں تک"
+          },
+          {
+            "term": "عُریانی",
+            "meaningUrdu": "ننگا پن"
+          },
+          {
+            "term": "خود افشانی",
+            "meaningUrdu": "خود کو ظاہر کرنا"
+          }
+        ]
+      },
+      {
+        "verseIndex": 7,
+        "explanationUrdu": "انسان کو کائنات کے چھپے ہوئے رازوں کو فاش کرنے اور اپنی روشنی سے تاریکی کو مٹانے کا کہا گیا ہے۔",
+        "englishTranslation": "Yes, by becoming manifest, be the lightning to the bat's eye; O secret of the heart of existence, be revealed!",
+        "difficultWords": [
+          {
+            "term": "برق",
+            "meaningUrdu": "بجلی"
+          },
+          {
+            "term": "خفّاش",
+            "meaningUrdu": "چمگادڑ"
+          },
+          {
+            "term": "کون ومکاں",
+            "meaningUrdu": "دنیا اور کائنات"
+          },
+          {
+            "term": "فاش",
+            "meaningUrdu": "ظاہر"
+          }
+        ]
+      }
+    ],
+    "reflectionQuestion": "How does the poet use the imagery of dawn to encourage social and spiritual awakening?",
+    "takeaway": "The poem serves as a call to action, urging the reader to shed passivity and manifest their inner potential to combat falsehood.",
+    "themes": [
+      "Awakening",
+      "Action",
+      "Nature",
+      "Light vs Darkness",
+      "Self-realization"
+    ],
+    "historicalContext": {
+      "period": "1908ء سے",
+      "place": "Unknown",
+      "summaryUrdu": "یہ نظم بانگِ درا کے تیسرے حصے میں شامل ہے جو ۱۹۰۸ء کے بعد کے کلام پر مشتمل ہے۔",
+      "summaryEnglish": "This poem is included in the third part of Bang-e-Dara, which contains works from 1908 onwards.",
+      "confidence": "likely",
+      "sourceNote": "Context derived from the collection title provided in the source metadata."
+    },
+    "editorialWarnings": [
+      "The interpretation of 'Muslim-e-Khwabida' as a direct call to the Muslim Ummah is a common literary reading but remains an interpretation.",
+      "The metaphorical use of 'nakedness' (uryani) requires careful reading as it refers to the manifestation of inner light rather than literal meaning.",
+      "Historical context is based on the collection publication period and not specific to the date of composition of this poem."
+    ]
+  }
+}

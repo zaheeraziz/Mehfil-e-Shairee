@@ -1,0 +1,176 @@
+{
+  "schemaVersion": 1,
+  "id": "bang-e-dra-part3-zarifana-24",
+  "status": "draft",
+  "generatedAt": "2026-12-30T05:58:02.375Z",
+  "generator": {
+    "provider": "google-gemini-ai-studio",
+    "model": "gemini-3.1-flash-lite"
+  },
+  "usage": {
+    "source": "generateContent.usageMetadata",
+    "inputTokens": 871,
+    "cachedInputTokens": 0,
+    "outputTokens": 1085,
+    "thinkingTokens": 0,
+    "totalTokens": 1956
+  },
+  "cost": {
+    "currency": "USD",
+    "tier": "paid-standard",
+    "inputUsd": 0.00021775,
+    "uncachedInputUsd": 0.00021775,
+    "cachedInputUsd": 0,
+    "outputUsd": 0.0016275,
+    "totalUsd": 0.00184525,
+    "rates": {
+      "inputPerMillionTokens": 0.25,
+      "cachedInputPerMillionTokens": 0.025,
+      "outputPerMillionTokens": 1.5,
+      "outputIncludesThinking": true
+    },
+    "pricingCheckedOn": "2026-06-25",
+    "pricingSourceUrl": "https://ai.google.dev/gemini-api/docs/pricing"
+  },
+  "source": {
+    "id": "bang-e-dra-part3-zarifana-24",
+    "title": "شام کی سرحد سے رُخصت ہے وہ رندِ لم یزل",
+    "sourceUrl": "https://www.allamaiqbal.com/poetry.php?bookbup=22&conType=ur&lang=4&lang_code=ur&orderno=195",
+    "legacySourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bang/text/part03/Zarifana/24.htm",
+    "sequence": 195,
+    "section": {
+      "key": "part3-zarifana",
+      "kind": "zarifana",
+      "collection": "بانگِ درا · حصہ سوم (۱۹۰۸ء سے) · ظریفانہ"
+    },
+    "collection": "بانگِ درا · حصہ سوم (۱۹۰۸ء سے) · ظریفانہ",
+    "sourceChecked": true,
+    "importStatus": "reviewed_against_iqbal_academy_html",
+    "reviewNotes": [
+      "Promoted from full-book Academy import for batch generation.",
+      "Generated explanation, translation, context, and word meanings still require editorial review before public use."
+    ],
+    "lineCount": 8,
+    "comparedLineCount": 8,
+    "verses": [
+      {
+        "lines": [
+          "شام کی سرحد سے رُخصت ہے وہ رندِ لم یزل",
+          "رکھ کے میخانے کے سارے قاعدے بالائے طاق"
+        ]
+      },
+      {
+        "lines": [
+          "یہ اگر سچ ہے تو ہے کس درجہ عبرت کا مقام",
+          "رنگ اک پَل میں بدل جاتا ہے یہ نیلی رِواق"
+        ]
+      },
+      {
+        "lines": [
+          "حضرتِ کرزن کو اب فکرِ مداوا ہے ضرور",
+          "حُکم برداری کے معدے میں ہے دردِ لایُطاق"
+        ]
+      },
+      {
+        "lines": [
+          "وفد ہندُستاں سے کرتے ہیں سرآغا خاں طلب",
+          "کیا یہ چُورن ہے پئے ہضمِ فلسطین و عراق؟"
+        ]
+      }
+    ],
+    "verification": {
+      "source": "Iqbal Academy Pakistan Unicode HTML",
+      "checkedOn": "2026-12-30",
+      "note": "Promoted from the full-book Academy import for batch generation."
+    }
+  },
+  "annotations": {
+    "verseAnnotations": [
+      {
+        "verseIndex": 0,
+        "explanationUrdu": "اس شعر میں ایک ایسے شخص کی رخصتی کا ذکر ہے جو شراب خانے کے تمام اصولوں کو پسِ پشت ڈال کر جا رہا ہے۔ یہ ایک طنزیہ انداز ہے جس میں کسی اہم شخصیت کے جانے کی طرف اشارہ کیا گیا ہے۔",
+        "englishTranslation": "That eternal drunkard is departing from the border of evening, having placed all the rules of the tavern on the shelf.",
+        "difficultWords": [
+          {
+            "term": "رندِ لم یزل",
+            "meaningUrdu": "ہمیشہ رہنے والا شرابی"
+          },
+          {
+            "term": "بالائے طاق",
+            "meaningUrdu": "نظر انداز کرنا یا پرے رکھ دینا"
+          }
+        ]
+      },
+      {
+        "verseIndex": 1,
+        "explanationUrdu": "شاعر کہتا ہے کہ اگر یہ بات درست ہے تو یہ عبرت کا مقام ہے کیونکہ اسمان کا رنگ ایک لمحے میں بدل جاتا ہے، یعنی حالات تیزی سے تبدیل ہوتے ہیں۔",
+        "englishTranslation": "If this is true, then it is a place of great admonition; the color of this blue vault changes in a single moment.",
+        "difficultWords": [
+          {
+            "term": "عبرت",
+            "meaningUrdu": "نصیحت حاصل کرنا"
+          },
+          {
+            "term": "نیلی رِواق",
+            "meaningUrdu": "نیلا آسمان"
+          }
+        ]
+      },
+      {
+        "verseIndex": 2,
+        "explanationUrdu": "یہاں لارڈ کرزن کا ذکر ہے جنہیں اب اپنے سیاسی فیصلوں یا حالات کے علاج کی فکر ہے۔ 'دردِ لایُطاق' سے مراد ناقابلِ برداشت تکلیف ہے۔",
+        "englishTranslation": "Lord Curzon is now surely in need of a remedy; there is an unbearable pain in the stomach of obedience.",
+        "difficultWords": [
+          {
+            "term": "حضرتِ کرزن",
+            "meaningUrdu": "لارڈ کرزن (سابق وائسرائے ہند)"
+          },
+          {
+            "term": "مداوا",
+            "meaningUrdu": "علاج"
+          },
+          {
+            "term": "لایُطاق",
+            "meaningUrdu": "ناقابلِ برداشت"
+          }
+        ]
+      },
+      {
+        "verseIndex": 3,
+        "explanationUrdu": "شاعر طنزیہ انداز میں پوچھتا ہے کہ کیا سر آغا خان کا وفد بلانا فلسطین اور عراق کے مسائل کو ہضم کرنے کے لیے کوئی چورن (دوا) ہے؟",
+        "englishTranslation": "Are they summoning a delegation from India, Sir Aga Khan? Is this a digestive powder for the sake of digesting Palestine and Iraq?",
+        "difficultWords": [
+          {
+            "term": "وفد",
+            "meaningUrdu": "نمائندوں کا گروہ"
+          },
+          {
+            "term": "چُورن",
+            "meaningUrdu": "ہاضمے کی دوا"
+          }
+        ]
+      }
+    ],
+    "reflectionQuestion": "How does Iqbal use humor and satire to critique the political maneuvers of colonial authorities regarding international territories?",
+    "takeaway": "The poem utilizes the 'Zarifana' (satirical) style to highlight the instability of political power and the absurdity of colonial administrative responses to global crises.",
+    "themes": [
+      "Political Satire",
+      "Colonial Administration",
+      "Instability of Power",
+      "International Affairs"
+    ],
+    "historicalContext": {
+      "period": "1908 onwards",
+      "place": "Unknown",
+      "summaryUrdu": "یہ نظم بانگِ درا کے تیسرے حصے 'ظریفانہ' میں شامل ہے جو ۱۹۰۸ء کے بعد کی تخلیقات پر مشتمل ہے۔",
+      "summaryEnglish": "This poem is included in the third part of Bang-e-Dara titled 'Zarifana', which contains works written from 1908 onwards.",
+      "confidence": "likely",
+      "sourceNote": "Context derived from the collection title and section metadata provided in the source."
+    },
+    "editorialWarnings": [
+      "The identification of 'حضرتِ کرزن' as Lord Curzon is a historical inference based on the political context of the era and requires verification against specific historical records of the poem's composition.",
+      "The interpretation of 'چُورن' as a metaphor for political maneuvering is a literary reading and may not capture the full nuance intended by the poet.",
+      "The poem's specific historical occasion is not explicitly documented in the provided metadata."
+    ]
+  }
+}

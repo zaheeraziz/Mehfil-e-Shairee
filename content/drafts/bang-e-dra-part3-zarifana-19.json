@@ -1,0 +1,369 @@
+{
+  "schemaVersion": 1,
+  "id": "bang-e-dra-part3-zarifana-19",
+  "status": "draft",
+  "generatedAt": "2026-12-30T05:56:18.709Z",
+  "generator": {
+    "provider": "google-gemini-ai-studio",
+    "model": "gemini-3.1-flash-lite"
+  },
+  "usage": {
+    "source": "generateContent.usageMetadata",
+    "inputTokens": 1147,
+    "cachedInputTokens": 0,
+    "outputTokens": 2272,
+    "thinkingTokens": 0,
+    "totalTokens": 3419
+  },
+  "cost": {
+    "currency": "USD",
+    "tier": "paid-standard",
+    "inputUsd": 0.00028675,
+    "uncachedInputUsd": 0.00028675,
+    "cachedInputUsd": 0,
+    "outputUsd": 0.0034080000000000004,
+    "totalUsd": 0.0036947500000000006,
+    "rates": {
+      "inputPerMillionTokens": 0.25,
+      "cachedInputPerMillionTokens": 0.025,
+      "outputPerMillionTokens": 1.5,
+      "outputIncludesThinking": true
+    },
+    "pricingCheckedOn": "2026-06-25",
+    "pricingSourceUrl": "https://ai.google.dev/gemini-api/docs/pricing"
+  },
+  "source": {
+    "id": "bang-e-dra-part3-zarifana-19",
+    "title": "گائے اک روز ہوئی اُونٹ سے یوں گرمِ سخن",
+    "sourceUrl": "https://www.allamaiqbal.com/poetry.php?bookbup=22&conType=ur&lang=4&lang_code=ur&orderno=190",
+    "legacySourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bang/text/part03/Zarifana/19.htm",
+    "sequence": 190,
+    "section": {
+      "key": "part3-zarifana",
+      "kind": "zarifana",
+      "collection": "بانگِ درا · حصہ سوم (۱۹۰۸ء سے) · ظریفانہ"
+    },
+    "collection": "بانگِ درا · حصہ سوم (۱۹۰۸ء سے) · ظریفانہ",
+    "sourceChecked": true,
+    "importStatus": "reviewed_against_iqbal_academy_html",
+    "reviewNotes": [
+      "Promoted from full-book Academy import for batch generation.",
+      "Generated explanation, translation, context, and word meanings still require editorial review before public use."
+    ],
+    "lineCount": 26,
+    "comparedLineCount": 26,
+    "verses": [
+      {
+        "lines": [
+          "گائے اک روز ہوئی اُونٹ سے یوں گرمِ سخن",
+          "نہیں اک حال پہ دنیا میں کسی شے کو قرار"
+        ]
+      },
+      {
+        "lines": [
+          "مَیں تو بدنام ہُوئی توڑ کے رسّی اپنی",
+          "سُنتی ہوں آپ نے بھی توڑ کے رکھ دی ہے مہار"
+        ]
+      },
+      {
+        "lines": [
+          "ہند میں آپ تو از رُوئے سیاست ہیں اہم",
+          "ریل چلنے سے مگر دشتِ عرب میں بیکار"
+        ]
+      },
+      {
+        "lines": [
+          "کل تلک آپ کو تھا گائے کی محفل سے حذَر",
+          "تھی لٹکتے ہُوئے ہونٹوں پہ صدائے زنہار"
+        ]
+      },
+      {
+        "lines": [
+          "آج یہ کیا ہے کہ ہم پر ہے عنایت اتنی",
+          "نہ رہا آئنۂ دل میں وہ دیرینہ غبار"
+        ]
+      },
+      {
+        "lines": [
+          "جب یہ تقریر سُنی اونٹ نے، شرما کے کہا",
+          "ہے ترے چاہنے والوں میں ہمارا بھی شمار"
+        ]
+      },
+      {
+        "lines": [
+          "رشکِ صد غمزۂ اُشترُ ہے تری ایک کُلیل",
+          "ہم تو ہیں ایسی کُلیلوں کے پُرانے بیمار"
+        ]
+      },
+      {
+        "lines": [
+          "ترے ہنگاموں کی تاثیر یہ پھیلی بَن میں",
+          "بے زبانوں میں بھی پیدا ہے مذاقِ گفتار"
+        ]
+      },
+      {
+        "lines": [
+          "ایک ہی بَن میں ہے مدّت سے بسیرا اپنا",
+          "گرچہ کچھ پاس نہیں، چارا بھی کھاتے ہیں اُدھار"
+        ]
+      },
+      {
+        "lines": [
+          "گوسفند و شُتَر و گاو و پلنگ و خِرلنگ",
+          "ایک ہی رنگ میں رنگیں ہوں تو ہے اپنا وقار"
+        ]
+      },
+      {
+        "lines": [
+          "باغباں ہو سبَق آموز جو یکرنگی کا",
+          "ہمزباں ہو کے رہیں کیوں نہ طیورِ گُلزار"
+        ]
+      },
+      {
+        "lines": [
+          "دے وہی جام ہمیں بھی کہ مناسب ہے یہی",
+          "تُو بھی سرشار ہو، تیرے رُفَقا بھی سرشار"
+        ]
+      },
+      {
+        "lines": [
+          "“دلقِ حافظؔ بچہ ارزد بہ میَش رنگیں کُن",
+          "وانگہش مست و خراب از رہِ بازار بیار”"
+        ]
+      }
+    ],
+    "verification": {
+      "source": "Iqbal Academy Pakistan Unicode HTML",
+      "checkedOn": "2026-12-30",
+      "note": "Promoted from the full-book Academy import for batch generation."
+    }
+  },
+  "annotations": {
+    "verseAnnotations": [
+      {
+        "verseIndex": 0,
+        "explanationUrdu": "گائے اونٹ سے مخاطب ہو کر کہتی ہے کہ دنیا میں کوئی بھی چیز مستقل نہیں ہے اور حالات بدلتے رہتے ہیں۔",
+        "englishTranslation": "One day a cow spoke warmly to a camel, saying that nothing in this world remains in one state.",
+        "difficultWords": [
+          {
+            "term": "گرمِ سخن",
+            "meaningUrdu": "گفتگو میں مصروف"
+          },
+          {
+            "term": "قرار",
+            "meaningUrdu": "ٹھہراؤ"
+          }
+        ]
+      },
+      {
+        "verseIndex": 1,
+        "explanationUrdu": "گائے اپنی رسی توڑنے کے واقعے کا ذکر کرتی ہے اور اونٹ سے پوچھتی ہے کہ کیا اس نے بھی اپنی مہار توڑ دی ہے۔",
+        "englishTranslation": "I became infamous for breaking my rope; I hear you have also broken your bridle.",
+        "difficultWords": [
+          {
+            "term": "بدنام",
+            "meaningUrdu": "رسوا"
+          },
+          {
+            "term": "مہار",
+            "meaningUrdu": "اونٹ کی نکیل"
+          }
+        ]
+      },
+      {
+        "verseIndex": 2,
+        "explanationUrdu": "گائے کہتی ہے کہ ہندوستان میں تو اونٹ کی سیاسی اہمیت ہے لیکن ریل کے آنے سے عرب کے صحراؤں میں اس کی افادیت ختم ہو گئی ہے۔",
+        "englishTranslation": "In India, you are important due to politics, but with the coming of the train, you are useless in the desert of Arabia.",
+        "difficultWords": [
+          {
+            "term": "از رُوئے سیاست",
+            "meaningUrdu": "سیاسی اعتبار سے"
+          },
+          {
+            "term": "دشتِ عرب",
+            "meaningUrdu": "عرب کا صحرا"
+          }
+        ]
+      },
+      {
+        "verseIndex": 3,
+        "explanationUrdu": "گائے یاد دلاتی ہے کہ کل تک اونٹ اس سے دور بھاگتا تھا اور ڈرتا تھا۔",
+        "englishTranslation": "Until yesterday, you were wary of the cow's company, and warnings were on your hanging lips.",
+        "difficultWords": [
+          {
+            "term": "حذَر",
+            "meaningUrdu": "پرہیز"
+          },
+          {
+            "term": "زنہار",
+            "meaningUrdu": "خبردار"
+          }
+        ]
+      },
+      {
+        "verseIndex": 4,
+        "explanationUrdu": "گائے حیران ہے کہ آج اونٹ اس پر اتنا مہربان کیوں ہے اور پرانی کدورتیں کیوں ختم ہو گئی ہیں۔",
+        "englishTranslation": "What is this today that there is so much kindness upon us, and that old dust in the mirror of the heart no longer remains?",
+        "difficultWords": [
+          {
+            "term": "عنایت",
+            "meaningUrdu": "مہربانی"
+          },
+          {
+            "term": "دیرینہ غبار",
+            "meaningUrdu": "پرانی کدورت"
+          }
+        ]
+      },
+      {
+        "verseIndex": 5,
+        "explanationUrdu": "اونٹ شرماتے ہوئے جواب دیتا ہے کہ وہ بھی گائے کے چاہنے والوں میں شامل ہے۔",
+        "englishTranslation": "When the camel heard this speech, he said shyly, 'I also count myself among your admirers.'",
+        "difficultWords": [
+          {
+            "term": "تقریر",
+            "meaningUrdu": "بات"
+          },
+          {
+            "term": "شمار",
+            "meaningUrdu": "گنتی"
+          }
+        ]
+      },
+      {
+        "verseIndex": 6,
+        "explanationUrdu": "اونٹ گائے کی اداؤں کی تعریف کرتا ہے اور کہتا ہے کہ وہ ایسی اداؤں کا پرانا دیوانہ ہے۔",
+        "englishTranslation": "Your one gesture is worth a hundred camel-like coquettish glances; we are old patients of such gestures.",
+        "difficultWords": [
+          {
+            "term": "رشکِ صد غمزۂ اُشترُ",
+            "meaningUrdu": "اونٹ کے سو ناز و انداز سے بہتر"
+          },
+          {
+            "term": "کُلیل",
+            "meaningUrdu": "ادا"
+          }
+        ]
+      },
+      {
+        "verseIndex": 7,
+        "explanationUrdu": "اونٹ کہتا ہے کہ گائے کے ہنگاموں کی وجہ سے اب بے زبان جانوروں میں بھی بولنے کا شوق پیدا ہو گیا ہے۔",
+        "englishTranslation": "The effect of your commotions has spread in the forest; even among the speechless, a taste for speech has emerged.",
+        "difficultWords": [
+          {
+            "term": "تاثیر",
+            "meaningUrdu": "اثر"
+          },
+          {
+            "term": "مذاقِ گفتار",
+            "meaningUrdu": "بولنے کا ذوق"
+          }
+        ]
+      },
+      {
+        "verseIndex": 8,
+        "explanationUrdu": "اونٹ کہتا ہے کہ ہم ایک ہی جنگل میں رہتے ہیں، اگرچہ ہمارے پاس کچھ نہیں اور ہم ادھار کھاتے ہیں۔",
+        "englishTranslation": "We have been dwelling in the same forest for a long time, although we have nothing, and we eat fodder on credit.",
+        "difficultWords": [
+          {
+            "term": "بسیرا",
+            "meaningUrdu": "رہائش"
+          },
+          {
+            "term": "چارا",
+            "meaningUrdu": "جانوروں کی خوراک"
+          }
+        ]
+      },
+      {
+        "verseIndex": 9,
+        "explanationUrdu": "اونٹ کہتا ہے کہ اگر تمام جانور ایک ہی رنگ میں رنگ جائیں تو یہی ان کا وقار ہے۔",
+        "englishTranslation": "Sheep, camel, cow, leopard, and lame donkey; if they are colored in one hue, that is our dignity.",
+        "difficultWords": [
+          {
+            "term": "گوسفند",
+            "meaningUrdu": "بھیڑ"
+          },
+          {
+            "term": "وقار",
+            "meaningUrdu": "عزت"
+          }
+        ]
+      },
+      {
+        "verseIndex": 10,
+        "explanationUrdu": "اونٹ کہتا ہے کہ اگر باغبان یکجہتی کا سبق دے تو پرندوں کو بھی ہم زبان ہو کر رہنا چاہیے۔",
+        "englishTranslation": "If the gardener teaches the lesson of unity, why should the birds of the garden not live in harmony?",
+        "difficultWords": [
+          {
+            "term": "سبَق آموز",
+            "meaningUrdu": "سبق دینے والا"
+          },
+          {
+            "term": "طیورِ گُلزار",
+            "meaningUrdu": "باغ کے پرندے"
+          }
+        ]
+      },
+      {
+        "verseIndex": 11,
+        "explanationUrdu": "اونٹ کہتا ہے کہ ہمیں بھی وہی جام ملنا چاہیے تاکہ ہم اور ہمارے ساتھی سب مست ہو جائیں۔",
+        "englishTranslation": "Give us the same cup that is appropriate; may you be intoxicated, and may your companions also be intoxicated.",
+        "difficultWords": [
+          {
+            "term": "جام",
+            "meaningUrdu": "پیالہ"
+          },
+          {
+            "term": "سرشار",
+            "meaningUrdu": "مست"
+          }
+        ]
+      },
+      {
+        "verseIndex": 12,
+        "explanationUrdu": "یہ فارسی شعر حافظ شیرازی کے کلام سے ماخوذ ہے جس میں شراب اور مستی کا ذکر ہے، جسے اونٹ اپنی بات کے اختتام پر بطور مثال پیش کرتا ہے۔",
+        "englishTranslation": "What is Hafiz’s robe worth? Color it with wine, and then bring him, drunk and undone, by way of the market.",
+        "difficultWords": [
+          {
+            "term": "دلقِ",
+            "meaningUrdu": "خرقہ یا لباس"
+          },
+          {
+            "term": "مست و خراب",
+            "meaningUrdu": "نشے میں چور"
+          }
+        ]
+      }
+    ],
+    "reflectionQuestion": "How does the poet use the dialogue between a cow and a camel to comment on social or political unity?",
+    "takeaway": "The poem uses animal allegory to suggest that unity and shared purpose among diverse groups can lead to collective dignity and harmony.",
+    "themes": [
+      "Unity",
+      "Social Change",
+      "Allegory",
+      "Political Commentary"
+    ],
+    "historicalContext": {
+      "period": "1908 onwards",
+      "place": "Unknown",
+      "summaryUrdu": "یہ نظم بانگِ درا کے تیسرے حصے 'ظریفانہ' میں شامل ہے جو ۱۹۰۸ء کے بعد کی تخلیقات پر مشتمل ہے۔",
+      "summaryEnglish": "This poem is included in the third part of Bang-e-Dara titled 'Zarifana', which contains works written from 1908 onwards.",
+      "confidence": "likely",
+      "sourceNote": "Context derived from the collection title and section metadata provided."
+    },
+    "editorialWarnings": [
+      "The interpretation of the final Persian verse as a metaphor for political or spiritual intoxication is a common literary reading but remains subjective.",
+      "The specific political allegory regarding the 'train' and 'Arab desert' is a historical reference to modernization and should not be taken as a literal commentary on animal husbandry."
+    ]
+  },
+  "editorialEdits": [
+    {
+      "verse": 13,
+      "field": "englishTranslation",
+      "before": " حافظ's robe is worth its color in wine; bring it then, drunk and ruined, from the path of the market.",
+      "after": "What is Hafiz’s robe worth? Color it with wine, and then bring him, drunk and undone, by way of the market.",
+      "by": "Claude review"
+    }
+  ]
+}

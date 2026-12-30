@@ -1,0 +1,371 @@
+{
+  "schemaVersion": 1,
+  "id": "bang-e-dra-part3-57",
+  "status": "draft",
+  "generatedAt": "2026-12-30T05:43:05.299Z",
+  "generator": {
+    "provider": "google-gemini-ai-studio",
+    "model": "gemini-3.1-flash-lite"
+  },
+  "usage": {
+    "source": "generateContent.usageMetadata",
+    "inputTokens": 1122,
+    "cachedInputTokens": 0,
+    "outputTokens": 2401,
+    "thinkingTokens": 0,
+    "totalTokens": 3523
+  },
+  "cost": {
+    "currency": "USD",
+    "tier": "paid-standard",
+    "inputUsd": 0.0002805,
+    "uncachedInputUsd": 0.0002805,
+    "cachedInputUsd": 0,
+    "outputUsd": 0.0036014999999999997,
+    "totalUsd": 0.0038819999999999996,
+    "rates": {
+      "inputPerMillionTokens": 0.25,
+      "cachedInputPerMillionTokens": 0.025,
+      "outputPerMillionTokens": 1.5,
+      "outputIncludesThinking": true
+    },
+    "pricingCheckedOn": "2026-06-25",
+    "pricingSourceUrl": "https://ai.google.dev/gemini-api/docs/pricing"
+  },
+  "source": {
+    "id": "bang-e-dra-part3-57",
+    "title": "فردوس میں ایک مکالمہ",
+    "attribution": "(سعدیؔ)",
+    "sourceUrl": "https://www.allamaiqbal.com/poetry.php?bookbup=22&conType=ur&lang=4&lang_code=ur&orderno=150",
+    "legacySourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bang/text/part03/57.htm",
+    "sequence": 150,
+    "section": {
+      "key": "part3",
+      "kind": "poem",
+      "collection": "بانگِ درا · حصہ سوم (۱۹۰۸ء سے)"
+    },
+    "collection": "بانگِ درا · حصہ سوم (۱۹۰۸ء سے)",
+    "sourceChecked": true,
+    "importStatus": "reviewed_against_iqbal_academy_html",
+    "reviewNotes": [
+      "Promoted from full-book Academy import for batch generation.",
+      "Generated explanation, translation, context, and word meanings still require editorial review before public use."
+    ],
+    "lineCount": 26,
+    "comparedLineCount": 26,
+    "verses": [
+      {
+        "lines": [
+          "ہاتِف نے کہا مجھ سے کہ فردوس میں اک روز",
+          "حالیؔ سے مخاطب ہوئے یوں سعدیِؔ شیراز"
+        ]
+      },
+      {
+        "lines": [
+          "اے آنکہ ز نورِ گُہرِ نظمِ فلک تاب",
+          "دامن بہ چراغِ مہ و اخترزدہ ای باز!"
+        ]
+      },
+      {
+        "lines": [
+          "کچھ کیفیتِ مسلمِ ہندی تو بیاں کر",
+          "واماندۂ منزل ہے کہ مصروفِ تگ و تاز"
+        ]
+      },
+      {
+        "lines": [
+          "مذہب کی حرارت بھی ہے کچھ اس کی رگوں میں؟",
+          "تھی جس کی فلک سوز کبھی گرمیِ آواز"
+        ]
+      },
+      {
+        "lines": [
+          "باتوں سے ہُوا شیخ کی حالیؔ متاَثّر",
+          "رو رو کے لگا کہنے کہ “اے صاحبِ اعجاز"
+        ]
+      },
+      {
+        "lines": [
+          "جب پیرِ فلک نے وَرق ایّام کا اُلٹا",
+          "آئی یہ صدا، پاؤگے تعلیم سے اعزاز"
+        ]
+      },
+      {
+        "lines": [
+          "آیا ہے مگر اس سے عقیدوں میں تزلزل",
+          "دنیا تو ملی، طائرِ دیں کر گیا پرواز"
+        ]
+      },
+      {
+        "lines": [
+          "دِیں ہو تو مقاصد میں بھی پیدا ہو بلندی",
+          "فطرت ہے جوانوں کی زمیں گیر زمیں تاز"
+        ]
+      },
+      {
+        "lines": [
+          "مذہب سے ہم آہنگیِ افراد ہے باقی",
+          "دِیں زخمہ ہے، جمعیّتِ مِلّت ہے اگر ساز"
+        ]
+      },
+      {
+        "lines": [
+          "بنیاد لرَز جائے جو دیوارِ چمن کی",
+          "ظاہر ہے کہ انجامِ گُلستاں کا ہے آغاز"
+        ]
+      },
+      {
+        "lines": [
+          "پانی نہ مِلا زمزمِ ملّت سے جو اس کو",
+          "پیدا ہیں نئی پَود میں الحاد کے انداز"
+        ]
+      },
+      {
+        "lines": [
+          "یہ ذکر حضورِ شہِ یثرِبؐ میں نہ کرنا",
+          "سمجھیں نہ کہیں ہند کے مسلم مجھے غمّاز"
+        ]
+      },
+      {
+        "lines": [
+          "“خُرما نتواں یافت ازاں خار کہ کشتیم",
+          "دیبا نتواں بافت ازاں پشم کہ رشتیم”"
+        ]
+      }
+    ],
+    "verification": {
+      "source": "Iqbal Academy Pakistan Unicode HTML",
+      "checkedOn": "2026-12-30",
+      "note": "Promoted from the full-book Academy import for batch generation."
+    }
+  },
+  "annotations": {
+    "verseAnnotations": [
+      {
+        "verseIndex": 0,
+        "explanationUrdu": "اس شعر میں شاعر نے ایک خیالی منظر پیش کیا ہے جس میں ایک غیبی آواز (ہاتف) نے بتایا کہ جنت میں سعدی شیرازی نے حالی سے گفتگو کی۔",
+        "englishTranslation": "A voice from the unseen told me that one day in Paradise, Saadi of Shiraz addressed Hali thus.",
+        "difficultWords": [
+          {
+            "term": "ہاتِف",
+            "meaningUrdu": "غیبی آواز"
+          },
+          {
+            "term": "فردوس",
+            "meaningUrdu": "جنت"
+          }
+        ]
+      },
+      {
+        "verseIndex": 1,
+        "explanationUrdu": "سعدی شیرازی حالی سے مخاطب ہو کر ان کی شاعری کی تعریف کر رہے ہیں کہ ان کے کلام کی روشنی ستاروں اور چاند کی طرح چمکتی ہے۔",
+        "englishTranslation": "O you who, with the light of the pearl of sky-bright poetry, have filled the hem of your garment with the lamps of the moon and stars!",
+        "difficultWords": [
+          {
+            "term": "نورِ",
+            "meaningUrdu": "روشنی"
+          },
+          {
+            "term": "گُہرِ",
+            "meaningUrdu": "موتی"
+          }
+        ]
+      },
+      {
+        "verseIndex": 2,
+        "explanationUrdu": "سعدی حالی سے ہندوستان کے مسلمانوں کی حالت کے بارے میں پوچھ رہے ہیں کہ کیا وہ اپنی منزل سے دور ہو چکے ہیں یا ابھی بھی جدوجہد میں مصروف ہیں۔",
+        "englishTranslation": "Describe the condition of the Indian Muslim; is he weary of the journey or busy in struggle?",
+        "difficultWords": [
+          {
+            "term": "کیفیتِ",
+            "meaningUrdu": "حالت"
+          },
+          {
+            "term": "واماندۂ",
+            "meaningUrdu": "تھکا ہوا"
+          },
+          {
+            "term": "تگ و تاز",
+            "meaningUrdu": "دوڑ دھوپ"
+          }
+        ]
+      },
+      {
+        "verseIndex": 3,
+        "explanationUrdu": "سعدی پوچھتے ہیں کہ کیا ان کے اندر اب بھی مذہب کا جوش باقی ہے، جس کی آواز کبھی آسمانوں تک گونجتی تھی۔",
+        "englishTranslation": "Is there still some heat of religion in his veins? He whose voice once possessed a sky-burning warmth.",
+        "difficultWords": [
+          {
+            "term": "حرارت",
+            "meaningUrdu": "گرمی"
+          },
+          {
+            "term": "فلک سوز",
+            "meaningUrdu": "آسمان کو جلانے والی"
+          }
+        ]
+      },
+      {
+        "verseIndex": 4,
+        "explanationUrdu": "حالی سعدی کی باتوں سے متاثر ہو کر رو پڑے اور انہیں کرامت والا بزرگ کہہ کر مخاطب کیا۔",
+        "englishTranslation": "Hali was affected by the Sheikh's words; weeping, he began to say, 'O master of miracles.'",
+        "difficultWords": [
+          {
+            "term": "متاَثّر",
+            "meaningUrdu": "اثر قبول کرنے والا"
+          },
+          {
+            "term": "صاحبِ اعجاز",
+            "meaningUrdu": "کرامت والا"
+          }
+        ]
+      },
+      {
+        "verseIndex": 5,
+        "explanationUrdu": "حالی جواب دیتے ہیں کہ جب وقت بدلا تو یہ پیغام ملا کہ تعلیم حاصل کرنے سے عزت ملے گی۔",
+        "englishTranslation": "When the elder of the sky turned the page of days, this voice came: you will find honor through education.",
+        "difficultWords": [
+          {
+            "term": "پیرِ فلک",
+            "meaningUrdu": "آسمان کا بزرگ"
+          },
+          {
+            "term": "ایّام",
+            "meaningUrdu": "دن"
+          }
+        ]
+      },
+      {
+        "verseIndex": 6,
+        "explanationUrdu": "حالی کہتے ہیں کہ تعلیم سے دنیاوی ترقی تو ملی لیکن اس کے ساتھ عقیدوں میں کمزوری آ گئی اور دین کا جذبہ ختم ہو گیا۔",
+        "englishTranslation": "But it has caused instability in beliefs; the world was gained, but the bird of faith flew away.",
+        "difficultWords": [
+          {
+            "term": "تزلزل",
+            "meaningUrdu": "لرزش"
+          },
+          {
+            "term": "طائرِ",
+            "meaningUrdu": "پرندہ"
+          }
+        ]
+      },
+      {
+        "verseIndex": 7,
+        "explanationUrdu": "حالی کا کہنا ہے کہ دین ہی مقاصد میں بلندی لاتا ہے، جبکہ موجودہ نسل کی فطرت دنیا کی طرف جھک گئی ہے۔",
+        "englishTranslation": "If there is faith, loftiness is born in purposes; the nature of the youth is earth-bound and earth-seeking.",
+        "difficultWords": [
+          {
+            "term": "مقاصد",
+            "meaningUrdu": "ارادے"
+          },
+          {
+            "term": "زمیں گیر",
+            "meaningUrdu": "زمین سے جڑا ہوا"
+          }
+        ]
+      },
+      {
+        "verseIndex": 8,
+        "explanationUrdu": "دین کو ایک ساز کے تاروں کو چھیڑنے والے آلے (زخمہ) سے تشبیہ دی گئی ہے جو ملت کے ساز کو درست رکھتا ہے۔",
+        "englishTranslation": "Harmony of individuals remains through religion; religion is the plectrum, if the nation's unity is the instrument.",
+        "difficultWords": [
+          {
+            "term": "ہم آہنگیِ",
+            "meaningUrdu": "میل ملاپ"
+          },
+          {
+            "term": "زخمہ",
+            "meaningUrdu": "مضراب"
+          }
+        ]
+      },
+      {
+        "verseIndex": 9,
+        "explanationUrdu": "اگر قوم کی بنیاد ہی کمزور ہو جائے تو پھر اس کے انجام کا برا ہونا یقینی ہے۔",
+        "englishTranslation": "If the foundation of the garden's wall trembles, it is evident that the end of the garden has begun.",
+        "difficultWords": [
+          {
+            "term": "بنیاد",
+            "meaningUrdu": "جڑ"
+          },
+          {
+            "term": "لرَز",
+            "meaningUrdu": "کانپنا"
+          }
+        ]
+      },
+      {
+        "verseIndex": 10,
+        "explanationUrdu": "حالی کہتے ہیں کہ نئی نسل کو دین کی روح سے فیض نہیں ملا، اس لیے ان میں بے دینی کے آثار نظر آتے ہیں۔",
+        "englishTranslation": "Since it did not receive water from the Zamzam of the nation, signs of atheism are appearing in the new growth.",
+        "difficultWords": [
+          {
+            "term": "زمزمِ",
+            "meaningUrdu": "مقدس چشمہ"
+          },
+          {
+            "term": "پَود",
+            "meaningUrdu": "نئی نسل"
+          },
+          {
+            "term": "الحاد",
+            "meaningUrdu": "بے دینی"
+          }
+        ]
+      },
+      {
+        "verseIndex": 11,
+        "explanationUrdu": "حالی کہتے ہیں کہ یہ باتیں حضور اکرم ﷺ کے سامنے نہ کرنا، کہیں ایسا نہ ہو کہ ہندوستان کے مسلمان مجھے بدخواہ سمجھیں۔",
+        "englishTranslation": "Do not mention this in the presence of the King of Yathrib, lest the Muslims of India consider me a slanderer.",
+        "difficultWords": [
+          {
+            "term": "حضورِ",
+            "meaningUrdu": "سامنے"
+          },
+          {
+            "term": "غمّاز",
+            "meaningUrdu": "چغل خور"
+          }
+        ]
+      },
+      {
+        "verseIndex": 12,
+        "explanationUrdu": "یہ فارسی اشعار ہیں جن کا مفہوم یہ ہے کہ جس کانٹے دار پودے کو ہم نے بویا ہے اس سے کھجور کی امید نہیں رکھی جا سکتی، اور جس اون کو ہم نے خود کاتا ہے اس سے ریشمی کپڑا نہیں بن سکتا۔",
+        "englishTranslation": "We cannot find dates from the thorn we planted; we cannot weave silk from the wool we spun.",
+        "difficultWords": [
+          {
+            "term": "خُرما",
+            "meaningUrdu": "کھجور"
+          },
+          {
+            "term": "دیبا",
+            "meaningUrdu": "ریشمی کپڑا"
+          }
+        ]
+      }
+    ],
+    "reflectionQuestion": "How does the poet use the metaphor of the 'garden' and 'instrument' to explain the role of religion in a community?",
+    "takeaway": "The poem emphasizes that education without a strong foundation in faith and moral values leads to societal instability and a loss of national identity.",
+    "themes": [
+      "Education",
+      "Faith",
+      "National Identity",
+      "Social Decline",
+      "Dialogue"
+    ],
+    "historicalContext": {
+      "period": "1908",
+      "place": "Unknown",
+      "summaryUrdu": "یہ نظم بانگِ درا کے تیسرے حصے میں شامل ہے جو ۱۹۰۸ء کے بعد کی تخلیقات پر مشتمل ہے۔",
+      "summaryEnglish": "This poem is included in the third part of Bang-e-Dara, which contains works from 1908 onwards.",
+      "confidence": "likely",
+      "sourceNote": "The collection context is explicitly provided in the metadata as 'بانگِ درا · حصہ سوم (۱۹۰۸ء سے)'."
+    },
+    "editorialWarnings": [
+      "The interpretation of 'Hatif' as a literal voice versus a poetic device is subjective.",
+      "The attribution to Saadi is a literary convention within the poem and should not be taken as a historical record of a conversation.",
+      "The Persian couplets at the end are translated for meaning; literal translation may vary."
+    ]
+  }
+}

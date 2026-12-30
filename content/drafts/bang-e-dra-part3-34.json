@@ -1,0 +1,299 @@
+{
+  "schemaVersion": 1,
+  "id": "bang-e-dra-part3-34",
+  "status": "draft",
+  "generatedAt": "2026-12-30T05:39:49.142Z",
+  "generator": {
+    "provider": "google-gemini-ai-studio",
+    "model": "gemini-3.1-flash-lite"
+  },
+  "usage": {
+    "source": "generateContent.usageMetadata",
+    "inputTokens": 1041,
+    "cachedInputTokens": 0,
+    "outputTokens": 1870,
+    "thinkingTokens": 0,
+    "totalTokens": 2911
+  },
+  "cost": {
+    "currency": "USD",
+    "tier": "paid-standard",
+    "inputUsd": 0.00026025,
+    "uncachedInputUsd": 0.00026025,
+    "cachedInputUsd": 0,
+    "outputUsd": 0.0028049999999999998,
+    "totalUsd": 0.00306525,
+    "rates": {
+      "inputPerMillionTokens": 0.25,
+      "cachedInputPerMillionTokens": 0.025,
+      "outputPerMillionTokens": 1.5,
+      "outputIncludesThinking": true
+    },
+    "pricingCheckedOn": "2026-06-25",
+    "pricingSourceUrl": "https://ai.google.dev/gemini-api/docs/pricing"
+  },
+  "source": {
+    "id": "bang-e-dra-part3-34",
+    "title": "دُعا",
+    "sourceUrl": "https://www.allamaiqbal.com/poetry.php?bookbup=22&conType=ur&lang=4&lang_code=ur&orderno=127",
+    "legacySourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bang/text/part03/34.htm",
+    "sequence": 127,
+    "section": {
+      "key": "part3",
+      "kind": "poem",
+      "collection": "بانگِ درا · حصہ سوم (۱۹۰۸ء سے)"
+    },
+    "collection": "بانگِ درا · حصہ سوم (۱۹۰۸ء سے)",
+    "sourceChecked": true,
+    "importStatus": "reviewed_against_iqbal_academy_html",
+    "reviewNotes": [
+      "Promoted from full-book Academy import for batch generation.",
+      "Generated explanation, translation, context, and word meanings still require editorial review before public use."
+    ],
+    "lineCount": 20,
+    "comparedLineCount": 20,
+    "verses": [
+      {
+        "lines": [
+          "یا رب! دلِ مسلم کو وہ زندہ تمنّا دے",
+          "جو قلب کو گرما دے، جو رُوح کو تڑپا دے"
+        ]
+      },
+      {
+        "lines": [
+          "پھر وادیِ فاراں کے ہر ذرّے کو چمکا دے",
+          "پھر شوقِ تماشا دے، پھر ذوقِ تقاضا دے"
+        ]
+      },
+      {
+        "lines": [
+          "محرومِ تماشا کو پھر دیدۂ بِینا دے",
+          "دیکھا ہے جو کچھ میں نے اَوروں کو بھی دِکھلا دے"
+        ]
+      },
+      {
+        "lines": [
+          "بھٹکے ہوئے آہُو کو پھر سُوئے حرم لے چل",
+          "اس شہر کے خُوگر کو پھر وسعتِ صحرا دے"
+        ]
+      },
+      {
+        "lines": [
+          "پیدا دلِ ویراں میں پھر شورشِ محشر کر",
+          "اس محملِ خالی کو پھر شاہدِ لیلا دے"
+        ]
+      },
+      {
+        "lines": [
+          "اس دور کی ظُلمت میں ہر قلبِ پریشاں کو",
+          "وہ داغِ محبّت دے جو چاند کو شرما دے"
+        ]
+      },
+      {
+        "lines": [
+          "رفعت میں مقاصد کو ہمدوشِ ثریّا کر",
+          "خودداریِ ساحل دے، آزادیِ دریا دے"
+        ]
+      },
+      {
+        "lines": [
+          "بے لَوث محبّت ہو، بے باک صداقت ہو",
+          "سینوں میں اُجالا کر، دل صورتِ مینا دے"
+        ]
+      },
+      {
+        "lines": [
+          "احساس عنایت کر آثارِ مصیبت کا",
+          "امروز کی شورش میں اندیشۂ فردا دے"
+        ]
+      },
+      {
+        "lines": [
+          "مَیں بُلبلِ نالاں ہوں اِک اُجڑے گُلستاں کا",
+          "تاثیر کا سائل ہوں، محتاج کو، داتا دے!"
+        ]
+      }
+    ],
+    "verification": {
+      "source": "Iqbal Academy Pakistan Unicode HTML",
+      "checkedOn": "2026-12-30",
+      "note": "Promoted from the full-book Academy import for batch generation."
+    }
+  },
+  "annotations": {
+    "verseAnnotations": [
+      {
+        "verseIndex": 0,
+        "explanationUrdu": "شاعر اللہ تعالیٰ سے دعا کر رہا ہے کہ مسلمانوں کے دلوں میں ایسی تڑپ اور جذبہ پیدا ہو جائے جو ان کی روح کو بیدار کر دے۔",
+        "englishTranslation": "O Lord! Grant the Muslim heart that living desire, which warms the heart and makes the soul restless.",
+        "difficultWords": [
+          {
+            "term": "تمنّا",
+            "meaningUrdu": "خواہش"
+          },
+          {
+            "term": "قلب",
+            "meaningUrdu": "دل"
+          }
+        ]
+      },
+      {
+        "verseIndex": 1,
+        "explanationUrdu": "یہاں وادیِ فاراں سے مراد وہ مقام ہے جہاں سے اسلام کی روشنی پھیلی۔ شاعر ماضی کی عظمت کی واپسی کی دعا کر رہا ہے۔",
+        "englishTranslation": "Then make every particle of the Valley of Faran shine again, grant the longing for vision, and the desire to demand again.",
+        "difficultWords": [
+          {
+            "term": "ذرّے",
+            "meaningUrdu": "چھوٹے ٹکڑے"
+          },
+          {
+            "term": "شوقِ تماشا",
+            "meaningUrdu": "دیکھنے کی خواہش"
+          }
+        ]
+      },
+      {
+        "verseIndex": 2,
+        "explanationUrdu": "شاعر بصیرت کی دعا کر رہا ہے تاکہ وہ حقائق کو دیکھ سکے اور دوسروں کو بھی اس سے آگاہ کر سکے۔",
+        "englishTranslation": "Grant the deprived of vision a discerning eye again, show others also what I have seen.",
+        "difficultWords": [
+          {
+            "term": "محرومِ تماشا",
+            "meaningUrdu": "دیکھنے سے محروم"
+          },
+          {
+            "term": "دیدۂ بِینا",
+            "meaningUrdu": "دیکھنے والی آنکھ"
+          }
+        ]
+      },
+      {
+        "verseIndex": 3,
+        "explanationUrdu": "بھٹکے ہوئے آہو سے مراد وہ انسان ہے جو اپنی اصل سے دور ہو چکا ہے۔ شاعر اسے واپس اپنی روحانی منزل کی طرف بلانے کی دعا کر رہا ہے۔",
+        "englishTranslation": "Lead the wandering deer back to the sanctuary, grant the one accustomed to this city the vastness of the desert.",
+        "difficultWords": [
+          {
+            "term": "آہُو",
+            "meaningUrdu": "ہرن"
+          },
+          {
+            "term": "خُوگر",
+            "meaningUrdu": "عادی"
+          }
+        ]
+      },
+      {
+        "verseIndex": 4,
+        "explanationUrdu": "دلِ ویراں میں شورشِ محشر سے مراد روحانی بیداری اور جوش و خروش پیدا کرنا ہے۔",
+        "englishTranslation": "Create the tumult of the Day of Judgment in the desolate heart again, grant this empty caravan a witness like Laila.",
+        "difficultWords": [
+          {
+            "term": "شورِشِ محشر",
+            "meaningUrdu": "قیامت کا ہنگامہ"
+          },
+          {
+            "term": "محمل",
+            "meaningUrdu": "اونٹ پر رکھی جانے والی سواری"
+          }
+        ]
+      },
+      {
+        "verseIndex": 5,
+        "explanationUrdu": "اس دور کی تاریکی میں شاعر محبت کے ایسے جذبے کی دعا کر رہا ہے جو اپنی چمک سے چاند کو بھی ماند کر دے۔",
+        "englishTranslation": "In the darkness of this age, to every troubled heart, grant that mark of love which puts the moon to shame.",
+        "difficultWords": [
+          {
+            "term": "ظُلمت",
+            "meaningUrdu": "اندھیرا"
+          },
+          {
+            "term": "قلبِ پریشاں",
+            "meaningUrdu": "بے چین دل"
+          }
+        ]
+      },
+      {
+        "verseIndex": 6,
+        "explanationUrdu": "شاعر بلند مقاصد اور خودداری و آزادی کے امتزاج کی دعا کر رہا ہے۔",
+        "englishTranslation": "Make the objectives equal to the Pleiades in height, grant the self-respect of the shore and the freedom of the river.",
+        "difficultWords": [
+          {
+            "term": "رفعت",
+            "meaningUrdu": "بلندی"
+          },
+          {
+            "term": "ہمدوشِ ثریّا",
+            "meaningUrdu": "ستاروں کے برابر"
+          }
+        ]
+      },
+      {
+        "verseIndex": 7,
+        "explanationUrdu": "یہاں شفافیت اور سچائی کی اہمیت پر زور دیا گیا ہے۔",
+        "englishTranslation": "Let there be selfless love, let there be fearless truth, illuminate the chests, make the heart like a glass vessel.",
+        "difficultWords": [
+          {
+            "term": "بے لَوث",
+            "meaningUrdu": "خالص"
+          },
+          {
+            "term": "مینا",
+            "meaningUrdu": "شیشے کا برتن"
+          }
+        ]
+      },
+      {
+        "verseIndex": 8,
+        "explanationUrdu": "شاعر موجودہ حالات کے ساتھ ساتھ مستقبل کی فکر کرنے کی صلاحیت مانگ رہا ہے۔",
+        "englishTranslation": "Grant the realization of the signs of calamity, in the turmoil of today, grant the foresight of tomorrow.",
+        "difficultWords": [
+          {
+            "term": "احساس",
+            "meaningUrdu": "شعور"
+          },
+          {
+            "term": "اندیشۂ فردا",
+            "meaningUrdu": "مستقبل کی فکر"
+          }
+        ]
+      },
+      {
+        "verseIndex": 9,
+        "explanationUrdu": "شاعر خود کو ایک اجڑے ہوئے گلستاں کی بلبل کہہ کر اپنی عاجزی کا اظہار کر رہا ہے اور اللہ سے تاثیر مانگ رہا ہے۔",
+        "englishTranslation": "I am the wailing nightingale of a ruined garden, I am a beggar for effectiveness, grant the needy, O Giver!",
+        "difficultWords": [
+          {
+            "term": "بُلبلِ نالاں",
+            "meaningUrdu": "روتی ہوئی بلبل"
+          },
+          {
+            "term": "تاثیر",
+            "meaningUrdu": "اثر"
+          }
+        ]
+      }
+    ],
+    "reflectionQuestion": "How does Iqbal use the metaphor of the 'wandering deer' to describe the spiritual state of the people of his time?",
+    "takeaway": "The poem serves as a prayer for spiritual awakening, moral clarity, and the restoration of lost cultural and religious vitality.",
+    "themes": [
+      "Spiritual awakening",
+      "Longing for the past",
+      "Moral integrity",
+      "Social reform",
+      "Divine guidance"
+    ],
+    "historicalContext": {
+      "period": "1908",
+      "place": "Unknown",
+      "summaryUrdu": "یہ نظم بانگِ درا کے تیسرے حصے میں شامل ہے جو ۱۹۰۸ء کے بعد کے کلام پر مشتمل ہے۔",
+      "summaryEnglish": "This poem is included in the third part of Bang-e-Dara, which contains works written from 1908 onwards.",
+      "confidence": "likely",
+      "sourceNote": "Context derived from the collection title 'بانگِ درا · حصہ سوم (۱۹۰۸ء سے)' provided in the source metadata."
+    },
+    "editorialWarnings": [
+      "The interpretation of 'Valley of Faran' as a specific historical reference is a common scholarly reading but remains an interpretation.",
+      "The term 'Laila' is used metaphorically; its specific symbolic weight in this context is subject to varying literary analyses.",
+      "The historical context is based on the collection's publication timeline and does not confirm the specific date of composition for this individual poem."
+    ]
+  }
+}

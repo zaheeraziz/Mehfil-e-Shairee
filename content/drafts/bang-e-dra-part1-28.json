@@ -1,0 +1,663 @@
+{
+  "schemaVersion": 1,
+  "id": "bang-e-dra-part1-28",
+  "status": "draft",
+  "generatedAt": "2026-12-30T05:02:35.906Z",
+  "generator": {
+    "provider": "google-gemini-ai-studio",
+    "model": "gemini-3.1-flash-lite"
+  },
+  "usage": {
+    "source": "generateContent.usageMetadata",
+    "inputTokens": 1498,
+    "cachedInputTokens": 0,
+    "outputTokens": 4418,
+    "thinkingTokens": 0,
+    "totalTokens": 5916
+  },
+  "cost": {
+    "currency": "USD",
+    "tier": "paid-standard",
+    "inputUsd": 0.0003745,
+    "uncachedInputUsd": 0.0003745,
+    "cachedInputUsd": 0,
+    "outputUsd": 0.006627,
+    "totalUsd": 0.0070015,
+    "rates": {
+      "inputPerMillionTokens": 0.25,
+      "cachedInputPerMillionTokens": 0.025,
+      "outputPerMillionTokens": 1.5,
+      "outputIncludesThinking": true
+    },
+    "pricingCheckedOn": "2026-06-25",
+    "pricingSourceUrl": "https://ai.google.dev/gemini-api/docs/pricing"
+  },
+  "source": {
+    "id": "bang-e-dra-part1-28",
+    "title": "زُہد اور رندی",
+    "sourceUrl": "https://www.allamaiqbal.com/poetry.php?bookbup=22&conType=ur&lang=4&lang_code=ur&orderno=28",
+    "legacySourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bang/text/part01/28.htm",
+    "sequence": 28,
+    "section": {
+      "key": "part1",
+      "kind": "poem",
+      "collection": "بانگِ درا · حصہ اول (۱۹۰۵ء تک)"
+    },
+    "collection": "بانگِ درا · حصہ اول (۱۹۰۵ء تک)",
+    "sourceChecked": true,
+    "importStatus": "reviewed_against_iqbal_academy_html",
+    "reviewNotes": [
+      "Promoted from full-book Academy import for batch generation.",
+      "Generated explanation, translation, context, and word meanings still require editorial review before public use."
+    ],
+    "lineCount": 54,
+    "comparedLineCount": 54,
+    "verses": [
+      {
+        "lines": [
+          "اک مولوی صاحب کی سُناتا ہوں کہانی",
+          "تیزی نہیں منظور طبیعت کی دِکھانی"
+        ]
+      },
+      {
+        "lines": [
+          "شُہرہ تھا بہت آپ کی صُوفی منَشی کا",
+          "کرتے تھے ادب اُن کا اعالی و ادانی"
+        ]
+      },
+      {
+        "lines": [
+          "کہتے تھے کہ پنہاں ہے تصوّف میں شریعت",
+          "جس طرح کہ الفاظ میں مضمَر ہوں معانی"
+        ]
+      },
+      {
+        "lines": [
+          "لبریز مئے زُہد سے تھی دل کی صراحی",
+          "تھی تہ میں کہیں دُردِ خیالِ ہمہ دانی"
+        ]
+      },
+      {
+        "lines": [
+          "کرتے تھے بیاں آپ کرامات کا اپنی",
+          "منظور تھی تعداد مُریدوں کی بڑھانی"
+        ]
+      },
+      {
+        "lines": [
+          "مُدّت سے رہا کرتے تھے ہمسائے میں میرے",
+          "تھی رند سے زاہد کی ملاقات پُرانی"
+        ]
+      },
+      {
+        "lines": [
+          "حضرت نے مرے ایک شناسا سے یہ پُوچھا",
+          "اقبالؔ، کہ ہے قُمریِ شمشادِ معانی"
+        ]
+      },
+      {
+        "lines": [
+          "پابندیِ احکامِ شریعت میں ہے کیسا؟",
+          "گو شعر میں ہے رشکِ کلیمِؔ ہمَدانی"
+        ]
+      },
+      {
+        "lines": [
+          "سُنتا ہوں کہ کافر نہیں ہندو کو سمجھتا",
+          "ہے ایسا عقیدہ اثَرِ فلسفہ دانی"
+        ]
+      },
+      {
+        "lines": [
+          "ہے اس کی طبیعت میں تشُّیع بھی ذرا سا",
+          "تفضیلِ علیؓ ہم نے سُنی اس کی زبانی"
+        ]
+      },
+      {
+        "lines": [
+          "سمجھا ہے کہ ہے راگ عبادات میں داخل",
+          "مقصود ہے مذہب کی مگر خاک اُڑانی"
+        ]
+      },
+      {
+        "lines": [
+          "کچھ عار اسے حُسن فروشوں سے نہیں ہے",
+          "عادت یہ ہمارے شُعَرا کی ہے پُرانی"
+        ]
+      },
+      {
+        "lines": [
+          "گانا جو ہے شب کو تو سحَر کو ہے تلاوت",
+          "اس رمز کے اب تک نہ کھُلے ہم پہ معانی"
+        ]
+      },
+      {
+        "lines": [
+          "لیکن یہ سُنا اپنے مُریدوں سے ہے مَیں نے",
+          "بے داغ ہے مانندِ سحرَ اس کی جوانی"
+        ]
+      },
+      {
+        "lines": [
+          "مجموعۂ اضداد ہے، اقبالؔ نہیں ہے",
+          "دل دفترِ حکمت ہے، طبیعت خفَقانی"
+        ]
+      },
+      {
+        "lines": [
+          "رِندی سے بھی آگاہ، شریعت سے بھی واقف",
+          "پُوچھو جو تصوّف کی تو منصور کا ثانی"
+        ]
+      },
+      {
+        "lines": [
+          "اس شخص کی ہم پر تو حقیقت نہیں کھُلتی",
+          "ہو گا یہ کسی اور ہی اسلام کا بانی"
+        ]
+      },
+      {
+        "lines": [
+          "القصّہ بہت طول دیا وعظ کو اپنے",
+          "تا دیر رہی آپ کی یہ نَغْز بیانی"
+        ]
+      },
+      {
+        "lines": [
+          "اس شہر میں جو بات ہو، اُڑ جاتی ہے سب میں",
+          "مَیں نے بھی سُنی اپنے اَحِبّا کی زبانی"
+        ]
+      },
+      {
+        "lines": [
+          "اک دن جو سرِ راہ مِلے حضرتِ زاہد",
+          "پھر چھِڑ گئی باتوں میں وہی بات پُرانی"
+        ]
+      },
+      {
+        "lines": [
+          "فرمایا، شکایت وہ محبّت کے سبب تھی",
+          "تھا فرض مرا راہ شریعت کی دِکھانی"
+        ]
+      },
+      {
+        "lines": [
+          "مَیں نے یہ کہا کوئی گِلہ مجھ کو نہیں ہے",
+          "یہ آپ کا حق تھا ز رہِ قُربِ مکانی"
+        ]
+      },
+      {
+        "lines": [
+          "خم ہے سرِ تسلیم مرا آپ کے آگے",
+          "پِیری ہے تواضع کے سبب میری جوانی"
+        ]
+      },
+      {
+        "lines": [
+          "گر آپ کو معلوم نہیں میری حقیقت",
+          "پیدا نہیں کچھ اس سے قصورِ ہمہ دانی"
+        ]
+      },
+      {
+        "lines": [
+          "مَیں خود بھی نہیں اپنی حقیقت کا شناسا",
+          "گہرا ہے مرے بحرِ خیالات کا پانی"
+        ]
+      },
+      {
+        "lines": [
+          "مجھ کو بھی تمنّا ہے کہ ’اقبال‘ کو دیکھوں",
+          "کی اس کی جُدائی میں بہت اشک فشانی"
+        ]
+      },
+      {
+        "lines": [
+          "اقبالؔ بھی ’اقبال‘ سے آگاہ نہیں ہے",
+          "کچھ اس میں تمسخر نہیں، واللہ نہیں ہے"
+        ]
+      }
+    ],
+    "verification": {
+      "source": "Iqbal Academy Pakistan Unicode HTML",
+      "checkedOn": "2026-12-30",
+      "note": "Promoted from the full-book Academy import for batch generation."
+    }
+  },
+  "annotations": {
+    "verseAnnotations": [
+      {
+        "verseIndex": 0,
+        "explanationUrdu": "شاعر ایک مولوی صاحب کا قصہ بیان کرنے کا ارادہ ظاہر کر رہے ہیں اور وضاحت کرتے ہیں کہ اس کا مقصد ان کی طبیعت پر طنز کرنا نہیں ہے۔",
+        "englishTranslation": "I am about to tell the story of a certain Maulvi, though I do not intend to show any sharpness of temperament.",
+        "difficultWords": [
+          {
+            "term": "مولوی",
+            "meaningUrdu": "مذہبی عالم"
+          },
+          {
+            "term": "طبیعت",
+            "meaningUrdu": "مزاج"
+          }
+        ]
+      },
+      {
+        "verseIndex": 1,
+        "explanationUrdu": "مولوی صاحب کے صوفیانہ انداز کا بہت چرچا تھا اور اونچے درجے کے لوگ اور عام لوگ سب ان کا احترام کرتے تھے۔",
+        "englishTranslation": "The fame of your Sufi-like disposition was great; both the high and the low used to respect you.",
+        "difficultWords": [
+          {
+            "term": "شُہرہ",
+            "meaningUrdu": "چرچا"
+          },
+          {
+            "term": "اعالی",
+            "meaningUrdu": "بڑے لوگ"
+          },
+          {
+            "term": "ادانی",
+            "meaningUrdu": "چھوٹے لوگ"
+          }
+        ]
+      },
+      {
+        "verseIndex": 2,
+        "explanationUrdu": "مولوی صاحب کا ماننا تھا کہ تصوف اور شریعت کا تعلق ویسا ہی ہے جیسے الفاظ اور ان کے معانی کا ہوتا ہے۔",
+        "englishTranslation": "He used to say that Sharia is hidden within Sufism, just as meanings are hidden within words.",
+        "difficultWords": [
+          {
+            "term": "پنہاں",
+            "meaningUrdu": "چھپا ہوا"
+          },
+          {
+            "term": "مضمَر",
+            "meaningUrdu": "پوشیدہ"
+          }
+        ]
+      },
+      {
+        "verseIndex": 3,
+        "explanationUrdu": "شاعر یہاں طنزیہ انداز میں کہہ رہے ہیں کہ ان کا دل زہد کی شراب سے بھرا تھا مگر اس کی تہہ میں خود پسندی کا میل موجود تھا۔",
+        "englishTranslation": "The decanter of his heart was brimming with the wine of piety, yet at the bottom lay the dregs of the conceit of omniscience.",
+        "difficultWords": [
+          {
+            "term": "لبریز",
+            "meaningUrdu": "بھرا ہوا"
+          },
+          {
+            "term": "صراحی",
+            "meaningUrdu": "شراب کا برتن"
+          },
+          {
+            "term": "دُرد",
+            "meaningUrdu": "تلچھٹ"
+          }
+        ]
+      },
+      {
+        "verseIndex": 4,
+        "explanationUrdu": "مولوی صاحب اپنی کرامتوں کا ذکر اس لیے کرتے تھے تاکہ ان کے مریدوں کی تعداد میں اضافہ ہو سکے۔",
+        "englishTranslation": "You used to describe your own miracles; the intention was to increase the number of disciples.",
+        "difficultWords": [
+          {
+            "term": "کرامات",
+            "meaningUrdu": "بزرگوں کے غیر معمولی کام"
+          },
+          {
+            "term": "مُریدوں",
+            "meaningUrdu": "پیروکار"
+          }
+        ]
+      },
+      {
+        "verseIndex": 5,
+        "explanationUrdu": "شاعر بتاتے ہیں کہ وہ مولوی صاحب کے پڑوس میں رہتے تھے اور ان کی ایک رند (شرابی/آزاد خیال) سے پرانی واقفیت تھی۔",
+        "englishTranslation": "For a long time, he lived in my neighborhood; the ascetic had an old acquaintance with the libertine.",
+        "difficultWords": [
+          {
+            "term": "ہمسائے",
+            "meaningUrdu": "پڑوسی"
+          },
+          {
+            "term": "رند",
+            "meaningUrdu": "شرابی یا آزاد خیال شخص"
+          },
+          {
+            "term": "زاہد",
+            "meaningUrdu": "پرہیزگار"
+          }
+        ]
+      },
+      {
+        "verseIndex": 6,
+        "explanationUrdu": "مولوی صاحب نے شاعر کے ایک واقف کار سے اقبال کے بارے میں پوچھا کہ وہ شریعت کے معاملے میں کیسا ہے۔",
+        "englishTranslation": "The venerable one asked one of my acquaintances, Iqbal, how is this nightingale of the cypress of meanings?",
+        "difficultWords": [
+          {
+            "term": "شناسا",
+            "meaningUrdu": "واقف کار"
+          },
+          {
+            "term": "قُمری",
+            "meaningUrdu": "ایک پرندہ"
+          }
+        ]
+      },
+      {
+        "verseIndex": 7,
+        "explanationUrdu": "مولوی صاحب پوچھتے ہیں کہ کیا وہ شریعت کے احکام کا پابند ہے، حالانکہ اس کی شاعری کمال کی ہے۔",
+        "englishTranslation": "How is he in observing the laws of Sharia? Although in poetry, he is the envy of Kalim Hamadani.",
+        "difficultWords": [
+          {
+            "term": "پابندیِ",
+            "meaningUrdu": "عمل کرنا"
+          },
+          {
+            "term": "رشک",
+            "meaningUrdu": "حسد یا مقابلہ"
+          }
+        ]
+      },
+      {
+        "verseIndex": 8,
+        "explanationUrdu": "مولوی صاحب کو اعتراض ہے کہ اقبال ہندوؤں کو کافر نہیں سمجھتا اور اسے فلسفے کا اثر قرار دیتے ہیں۔",
+        "englishTranslation": "I hear he does not consider the Hindu a disbeliever; such a belief is the effect of philosophical knowledge.",
+        "difficultWords": [
+          {
+            "term": "کافر",
+            "meaningUrdu": "منکر"
+          },
+          {
+            "term": "عقیدہ",
+            "meaningUrdu": "نظریہ"
+          }
+        ]
+      },
+      {
+        "verseIndex": 9,
+        "explanationUrdu": "مولوی صاحب کو اقبال کے شیعہ رجحانات اور حضرت علیؓ کی فضیلت بیان کرنے پر بھی اعتراض ہے۔",
+        "englishTranslation": "There is also a bit of Shi'ism in his nature; we have heard the preference of Ali from his own tongue.",
+        "difficultWords": [
+          {
+            "term": "تشُّیع",
+            "meaningUrdu": "شیعہ مسلک کا رجحان"
+          },
+          {
+            "term": "تفضیلِ",
+            "meaningUrdu": "برتری دینا"
+          }
+        ]
+      },
+      {
+        "verseIndex": 10,
+        "explanationUrdu": "مولوی صاحب کا خیال ہے کہ اقبال موسیقی کو عبادت میں شامل سمجھتا ہے جس سے مذہب کی توہین ہوتی ہے۔",
+        "englishTranslation": "He considers music to be part of worship, but the intention is to ruin religion.",
+        "difficultWords": [
+          {
+            "term": "راگ",
+            "meaningUrdu": "موسیقی"
+          },
+          {
+            "term": "مقصود",
+            "meaningUrdu": "ارادہ"
+          }
+        ]
+      },
+      {
+        "verseIndex": 11,
+        "explanationUrdu": "مولوی صاحب کو یہ بھی برا لگتا ہے کہ اقبال کو حسن فروشوں (طوائفوں/فنکاروں) سے ملنے میں کوئی شرم نہیں آتی۔",
+        "englishTranslation": "He feels no shame before the sellers of beauty; this is an old habit of our poets.",
+        "difficultWords": [
+          {
+            "term": "عار",
+            "meaningUrdu": "شرم"
+          },
+          {
+            "term": "حُسن فروشوں",
+            "meaningUrdu": "خوبصورتی بیچنے والے"
+          }
+        ]
+      },
+      {
+        "verseIndex": 12,
+        "explanationUrdu": "مولوی صاحب حیران ہیں کہ اقبال رات کو گانے سنتا ہے اور صبح تلاوت کرتا ہے، یہ تضاد ان کی سمجھ سے باہر ہے۔",
+        "englishTranslation": "Singing at night and reciting the Quran at dawn; the meaning of this mystery has not yet been revealed to us.",
+        "difficultWords": [
+          {
+            "term": "سحَر",
+            "meaningUrdu": "صبح"
+          },
+          {
+            "term": "رمز",
+            "meaningUrdu": "راز"
+          }
+        ]
+      },
+      {
+        "verseIndex": 13,
+        "explanationUrdu": "مولوی صاحب نے اپنے مریدوں سے سنا ہے کہ اقبال کی جوانی بے داغ اور پاکیزہ ہے۔",
+        "englishTranslation": "But I have heard this from his disciples: his youth is spotless like the dawn.",
+        "difficultWords": [
+          {
+            "term": "مُریدوں",
+            "meaningUrdu": "پیروکار"
+          },
+          {
+            "term": "بے داغ",
+            "meaningUrdu": "صاف"
+          }
+        ]
+      },
+      {
+        "verseIndex": 14,
+        "explanationUrdu": "مولوی صاحب اقبال کو تضادات کا مجموعہ سمجھتے ہیں کہ اس کا دل حکمت سے بھرا ہے مگر طبیعت میں ہیجان ہے۔",
+        "englishTranslation": "He is a collection of contradictions, he is not Iqbal; the heart is a book of wisdom, the temperament is hysterical.",
+        "difficultWords": [
+          {
+            "term": "مجموعۂ",
+            "meaningUrdu": "اکٹھا ہونا"
+          },
+          {
+            "term": "اضداد",
+            "meaningUrdu": "الٹ چیزیں"
+          },
+          {
+            "term": "خفَقانی",
+            "meaningUrdu": "ہیجان زدہ"
+          }
+        ]
+      },
+      {
+        "verseIndex": 15,
+        "explanationUrdu": "مولوی صاحب کے مطابق اقبال رندی اور شریعت دونوں سے واقف ہے اور تصوف میں منصور حلاج جیسا ہے۔",
+        "englishTranslation": "Aware of libertinism, and also familiar with Sharia; if you ask about Sufism, he is a second Mansur.",
+        "difficultWords": [
+          {
+            "term": "رِندی",
+            "meaningUrdu": "آزاد خیالی"
+          },
+          {
+            "term": "واقف",
+            "meaningUrdu": "جاننے والا"
+          }
+        ]
+      },
+      {
+        "verseIndex": 16,
+        "explanationUrdu": "مولوی صاحب کو لگتا ہے کہ اقبال کی حقیقت سمجھ سے باہر ہے اور شاید وہ کسی نئے اسلام کا بانی ہے۔",
+        "englishTranslation": "The reality of this person is not revealed to us; he must be the founder of some other Islam.",
+        "difficultWords": [
+          {
+            "term": "حقیقت",
+            "meaningUrdu": "اصل حالت"
+          },
+          {
+            "term": "بانی",
+            "meaningUrdu": "بنیاد رکھنے والا"
+          }
+        ]
+      },
+      {
+        "verseIndex": 17,
+        "explanationUrdu": "مولوی صاحب نے اپنی تقریر کو بہت طویل کیا اور دیر تک اپنی خوش بیانی کا مظاہرہ کرتے رہے۔",
+        "englishTranslation": "In short, he prolonged his sermon a lot; your eloquent speech lasted for a long time.",
+        "difficultWords": [
+          {
+            "term": "القصّہ",
+            "meaningUrdu": "مختصر یہ کہ"
+          },
+          {
+            "term": "نَغْز بیانی",
+            "meaningUrdu": "خوش کلامی"
+          }
+        ]
+      },
+      {
+        "verseIndex": 18,
+        "explanationUrdu": "شہر کی بات ہے، جلد پھیل گئی اور شاعر نے بھی اپنے دوستوں سے یہ سب سن لیا۔",
+        "englishTranslation": "Whatever is said in this city, it spreads among everyone; I also heard it from my friends.",
+        "difficultWords": [
+          {
+            "term": "اَحِبّا",
+            "meaningUrdu": "دوست"
+          }
+        ]
+      },
+      {
+        "verseIndex": 19,
+        "explanationUrdu": "ایک دن راستے میں زاہد صاحب ملے تو وہی پرانی باتیں دوبارہ شروع ہو گئیں۔",
+        "englishTranslation": "One day when I met the ascetic on the road, that same old topic started again in our conversation.",
+        "difficultWords": [
+          {
+            "term": "سرِ راہ",
+            "meaningUrdu": "راستے میں"
+          }
+        ]
+      },
+      {
+        "verseIndex": 20,
+        "explanationUrdu": "مولوی صاحب نے صفائی دی کہ ان کی شکایت دراصل محبت کی وجہ سے تھی اور وہ شریعت کا راستہ دکھانا اپنا فرض سمجھتے تھے۔",
+        "englishTranslation": "He said, that complaint was due to love; it was my duty to show the path of Sharia.",
+        "difficultWords": [
+          {
+            "term": "شکایت",
+            "meaningUrdu": "گلہ"
+          },
+          {
+            "term": "فرض",
+            "meaningUrdu": "ذمہ داری"
+          }
+        ]
+      },
+      {
+        "verseIndex": 21,
+        "explanationUrdu": "شاعر نے جواب دیا کہ انہیں کوئی گلہ نہیں ہے اور پڑوسی ہونے کے ناطے مولوی صاحب کو یہ حق حاصل تھا۔",
+        "englishTranslation": "I said I have no grievance; this was your right due to the closeness of location.",
+        "difficultWords": [
+          {
+            "term": "گِلہ",
+            "meaningUrdu": "شکوہ"
+          },
+          {
+            "term": "قُربِ مکانی",
+            "meaningUrdu": "پڑوس کی نزدیکی"
+          }
+        ]
+      },
+      {
+        "verseIndex": 22,
+        "explanationUrdu": "شاعر عاجزی کا اظہار کرتے ہوئے کہتے ہیں کہ وہ ان کے سامنے سر تسلیم خم کرتے ہیں اور ان کی بزرگی کا احترام کرتے ہیں۔",
+        "englishTranslation": "My head of submission is bowed before you; my youth is due to humility.",
+        "difficultWords": [
+          {
+            "term": "سرِ تسلیم",
+            "meaningUrdu": "اطاعت کا سر"
+          },
+          {
+            "term": "تواضع",
+            "meaningUrdu": "عاجزی"
+          }
+        ]
+      },
+      {
+        "verseIndex": 23,
+        "explanationUrdu": "شاعر کہتے ہیں کہ اگر آپ کو میری حقیقت معلوم نہیں تو اس میں آپ کی کوئی غلطی نہیں ہے۔",
+        "englishTranslation": "If you do not know my reality, there is no fault of omniscience in that.",
+        "difficultWords": [
+          {
+            "term": "حقیقت",
+            "meaningUrdu": "اصل حالت"
+          },
+          {
+            "term": "قصور",
+            "meaningUrdu": "غلطی"
+          }
+        ]
+      },
+      {
+        "verseIndex": 24,
+        "explanationUrdu": "شاعر اعتراف کرتے ہیں کہ وہ خود بھی اپنی حقیقت سے پوری طرح واقف نہیں ہیں کیونکہ ان کے خیالات کا سمندر بہت گہرا ہے۔",
+        "englishTranslation": "I myself am not aware of my own reality; the water of my ocean of thoughts is deep.",
+        "difficultWords": [
+          {
+            "term": "شناسا",
+            "meaningUrdu": "واقف"
+          },
+          {
+            "term": "بحرِ",
+            "meaningUrdu": "سمندر"
+          }
+        ]
+      },
+      {
+        "verseIndex": 25,
+        "explanationUrdu": "شاعر کہتے ہیں کہ انہیں خود بھی خواہش ہے کہ وہ اپنے آپ کو سمجھیں اور اس جدائی میں انہوں نے بہت آنسو بہائے ہیں۔",
+        "englishTranslation": "I also have a desire to see 'Iqbal'; I have shed many tears in his separation.",
+        "difficultWords": [
+          {
+            "term": "تمنّا",
+            "meaningUrdu": "خواہش"
+          },
+          {
+            "term": "اشک فشانی",
+            "meaningUrdu": "آنسو بہانا"
+          }
+        ]
+      },
+      {
+        "verseIndex": 26,
+        "explanationUrdu": "شاعر آخر میں کہتے ہیں کہ اقبال خود بھی اقبال سے واقف نہیں ہے اور یہ کوئی مذاق نہیں بلکہ سچ ہے۔",
+        "englishTranslation": "Iqbal is also not aware of 'Iqbal'; there is no mockery in this, by God, there is not.",
+        "difficultWords": [
+          {
+            "term": "تمسخر",
+            "meaningUrdu": "مذاق"
+          },
+          {
+            "term": "واللہ",
+            "meaningUrdu": "خدا کی قسم"
+          }
+        ]
+      }
+    ],
+    "reflectionQuestion": "How does the poet use the dialogue between the 'Zahid' (ascetic) and himself to explore the complexity of self-identity and the limitations of external judgment?",
+    "takeaway": "The poem suggests that human identity is multifaceted and often elusive, making it difficult for others—and even the individual themselves—to fully comprehend or define it through rigid labels.",
+    "themes": [
+      "Self-discovery",
+      "Critique of rigid piety",
+      "Complexity of human nature",
+      "The limitations of external judgment"
+    ],
+    "historicalContext": {
+      "period": "1905ء تک",
+      "place": "Unknown",
+      "summaryUrdu": "یہ نظم بانگِ درا کے پہلے حصے میں شامل ہے جو ۱۹۰۵ء تک کی شاعری پر مشتمل ہے۔",
+      "summaryEnglish": "This poem is included in the first part of Bang-e-Dara, which contains poetry written up to 1905.",
+      "confidence": "likely",
+      "sourceNote": "Context derived from the collection title and publication metadata provided in the source."
+    },
+    "editorialWarnings": [
+      "The interpretation of 'Iqbal' as a separate entity in the final verses is a poetic device and should not be taken as a literal biographical claim.",
+      "The dialogue between the poet and the Zahid is a literary construct; there is no historical evidence of such a specific encounter.",
+      "The term 'Mansur' refers to Mansur al-Hallaj, a historical Sufi figure, and is used here as a metaphor for spiritual depth and controversy."
+    ]
+  }
+}

@@ -1,0 +1,814 @@
+{
+  "schemaVersion": 1,
+  "id": "bang-e-dra-part3-07",
+  "status": "draft",
+  "generatedAt": "2026-12-30T05:29:53.510Z",
+  "generator": {
+    "provider": "google-gemini-ai-studio",
+    "model": "gemini-3.1-flash-lite"
+  },
+  "usage": {
+    "source": "generateContent.usageMetadata",
+    "inputTokens": 1848,
+    "cachedInputTokens": 0,
+    "outputTokens": 5352,
+    "thinkingTokens": 0,
+    "totalTokens": 7200
+  },
+  "cost": {
+    "currency": "USD",
+    "tier": "paid-standard",
+    "inputUsd": 0.000462,
+    "uncachedInputUsd": 0.000462,
+    "cachedInputUsd": 0,
+    "outputUsd": 0.008028,
+    "totalUsd": 0.008490000000000001,
+    "rates": {
+      "inputPerMillionTokens": 0.25,
+      "cachedInputPerMillionTokens": 0.025,
+      "outputPerMillionTokens": 1.5,
+      "outputIncludesThinking": true
+    },
+    "pricingCheckedOn": "2026-06-25",
+    "pricingSourceUrl": "https://ai.google.dev/gemini-api/docs/pricing"
+  },
+  "source": {
+    "id": "bang-e-dra-part3-07",
+    "title": "فلسفۂ غم",
+    "subtitle": "میاں فضل حسین صاحب بیرسٹرایٹ لاء لاہور کے نام",
+    "sourceUrl": "https://www.allamaiqbal.com/poetry.php?bookbup=22&conType=ur&lang=4&lang_code=ur&orderno=100",
+    "legacySourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bang/text/part03/07.htm",
+    "sequence": 100,
+    "section": {
+      "key": "part3",
+      "kind": "poem",
+      "collection": "بانگِ درا · حصہ سوم (۱۹۰۸ء سے)"
+    },
+    "collection": "بانگِ درا · حصہ سوم (۱۹۰۸ء سے)",
+    "sourceChecked": true,
+    "importStatus": "reviewed_against_iqbal_academy_html",
+    "reviewNotes": [
+      "Promoted from full-book Academy import for batch generation.",
+      "Generated explanation, translation, context, and word meanings still require editorial review before public use."
+    ],
+    "lineCount": 64,
+    "comparedLineCount": 64,
+    "verses": [
+      {
+        "lines": [
+          "گو سراپا کیفِ عشرت ہے شرابِ زندگی",
+          "اشک بھی رکھتا ہے دامن میں سحابِ زندگی"
+        ],
+        "stanza": 1
+      },
+      {
+        "lines": [
+          "موجِ غم پر رقص کرتا ہے حبابِ زندگی",
+          "ہے ’الم‘ کا سُورہ بھی جُزوِ کتابِ زندگی"
+        ],
+        "stanza": 1
+      },
+      {
+        "lines": [
+          "ایک بھی پتّی اگر کم ہو تو وہ گُل ہی نہیں",
+          "جو خزاں نادیدہ ہو بُلبل، وہ بُلبل ہی نہیں"
+        ],
+        "stanza": 1
+      },
+      {
+        "lines": [
+          "آرزو کے خُون سے رنگیں ہے دل کی داستاں",
+          "نغمۂ انسانیت کامل نہیں غیر از فغاں"
+        ],
+        "stanza": 2
+      },
+      {
+        "lines": [
+          "دیدۂ بینا میں داغِ غم چراغِ سینہ ہے",
+          "روح کو سامانِ زینت آہ کا آئینہ ہے"
+        ],
+        "stanza": 2
+      },
+      {
+        "lines": [
+          "حادثاتِ غم سے ہے انساں کی فطرت کو کمال",
+          "غازہ ہے آئینۂ دل کے لیے گردِ ملال"
+        ],
+        "stanza": 2
+      },
+      {
+        "lines": [
+          "غم جوانی کو جگا دیتا ہے لُطفِ خواب سے",
+          "ساز یہ بیدار ہوتا ہے اسی مضراب سے"
+        ],
+        "stanza": 2
+      },
+      {
+        "lines": [
+          "طائرِ دل کے لیے غم شہپرِ پرواز ہے",
+          "راز ہے انساں کا دل، غم انکشافِ راز ہے"
+        ],
+        "stanza": 2
+      },
+      {
+        "lines": [
+          "غم نہیں غم، رُوح کا اک نغمۂ خاموش ہے",
+          "جو سرودِ بربطِ ہستی سے ہم آغوش ہے"
+        ],
+        "stanza": 2
+      },
+      {
+        "lines": [
+          "شام جس کی آشنائے نالۂ ’یا رب‘ نہیں",
+          "جلوہ پیرا جس کی شب میں اشک کے کوکب نہیں"
+        ],
+        "stanza": 3
+      },
+      {
+        "lines": [
+          "جس کا جامِ دل شکستِ غم سے ہے ناآشنا",
+          "جو سدا مستِ شرابِ عیش و عشرت ہی رہا"
+        ],
+        "stanza": 3
+      },
+      {
+        "lines": [
+          "ہاتھ جس گُلچیں کا ہے محفوظ نوکِ خار سے",
+          "عشق جس کا بے خبر ہے ہجر کے آزار سے"
+        ],
+        "stanza": 3
+      },
+      {
+        "lines": [
+          "کُلفتِ غم گرچہ اُس کے روز و شب سے دُور ہے",
+          "زندگی کا راز اُس کی آنکھ سے مستُور ہے"
+        ],
+        "stanza": 3
+      },
+      {
+        "lines": [
+          "اے کہ نظمِ دہر کا ادراک ہے حاصل تجھے",
+          "کیوں نہ آساں ہو غم و اندوہ کی منزل تجھے"
+        ],
+        "stanza": 3
+      },
+      {
+        "lines": [
+          "ہے ابد کے نسخۂ دیرینہ کی تمہید عشق",
+          "عقلِ انسانی ہے فانی، زندۂ جاوید عشق"
+        ],
+        "stanza": 4
+      },
+      {
+        "lines": [
+          "عشق کے خورشید سے شامِ اجل شرمندہ ہے",
+          "عشق سوزِ زندگی ہے، تا ابد پائندہ ہے"
+        ],
+        "stanza": 4
+      },
+      {
+        "lines": [
+          "رخصتِ محبوب کا مقصد فنا ہوتا اگر",
+          "جوشِ اُلفت بھی دلِ عاشق سے کر جاتا سفر"
+        ],
+        "stanza": 4
+      },
+      {
+        "lines": [
+          "عشق کچھ محبوب کے مرنے سے مر جاتا نہیں",
+          "روح میں غم بن کے رہتا ہے، مگر جاتا نہیں"
+        ],
+        "stanza": 4
+      },
+      {
+        "lines": [
+          "ہے بقائے عشق سے پیدا بقا محبوب کی",
+          "زندگانی ہے عدم ناآشنا محبوب کی"
+        ],
+        "stanza": 4
+      },
+      {
+        "lines": [
+          "آتی ہے ندّی جبینِ کوہ سے گاتی ہوئی",
+          "آسماں کے طائروں کو نغمہ سِکھلاتی ہوئی"
+        ],
+        "stanza": 5
+      },
+      {
+        "lines": [
+          "آئنہ روشن ہے اُس کا صورتِ رخسار حُور",
+          "گِر کے وادی کی چٹانوں پر یہ ہو جاتا ہے چُور"
+        ],
+        "stanza": 5
+      },
+      {
+        "lines": [
+          "نہر جو تھی، اُس کے گوہر پیارے پیارے بن گئے",
+          "یعنی اس اُفتاد سے پانی کے تارے بن گئے"
+        ],
+        "stanza": 5
+      },
+      {
+        "lines": [
+          "جُوئے سیمابِ رواں پھٹ کر پریشاں ہو گئی",
+          "مضطرب بوندوں کی اک دنیا نمایاں ہو گئی"
+        ],
+        "stanza": 5
+      },
+      {
+        "lines": [
+          "ہجر، ان قطروں کو لیکن وصل کی تعلیم ہے",
+          "دو قدم پر پھر وہی جُو مثلِ تارِ سیم ہے"
+        ],
+        "stanza": 5
+      },
+      {
+        "lines": [
+          "ایک اصلیّت میں ہے نہرِ روانِ زندگی",
+          "گِر کے رفعت سے ہجومِ نوعِ انساں بن گئی"
+        ],
+        "stanza": 5
+      },
+      {
+        "lines": [
+          "پستیِ عالم میں ملنے کو جُدا ہوتے ہیں ہم",
+          "عارضی فُرقت کو دائم جان کر روتے ہیں ہم"
+        ],
+        "stanza": 5
+      },
+      {
+        "lines": [
+          "مرنے والے مرتے ہیں لیکن فنا ہوتے نہیں",
+          "یہ حقیقت میں کبھی ہم سے جُدا ہوتے نہیں"
+        ],
+        "stanza": 6
+      },
+      {
+        "lines": [
+          "عقل جس دم دہر کی آفات میں محصور ہو",
+          "یا جوانی کی اندھیری رات میں مستور ہو"
+        ],
+        "stanza": 6
+      },
+      {
+        "lines": [
+          "دامنِ دل بن گیا ہو رزم گاہِ خیر و شر",
+          "راہ کی ظلمت سے ہو مشکل سوئے منزل سفر"
+        ],
+        "stanza": 6
+      },
+      {
+        "lines": [
+          "خضرِ ہمّت ہو گیا ہو آرزو سے گوشہ گیر",
+          "فکر جب عاجز ہو اور خاموش آوازِ ضمیر"
+        ],
+        "stanza": 6
+      },
+      {
+        "lines": [
+          "وادیِ ہستی میں کوئی ہم سفر تک بھی نہ ہو",
+          "جادہ دکھلانے کو جُگنو کا شرر تک بھی نہ ہو"
+        ],
+        "stanza": 6
+      },
+      {
+        "lines": [
+          "مرنے والوں کی جبیں روشن ہے اس ظلمات میں",
+          "جس طرح تارے چمکتے ہیں اندھیری رات میں"
+        ],
+        "stanza": 6
+      }
+    ],
+    "verification": {
+      "source": "Iqbal Academy Pakistan Unicode HTML",
+      "checkedOn": "2026-12-30",
+      "note": "Promoted from the full-book Academy import for batch generation."
+    }
+  },
+  "annotations": {
+    "verseAnnotations": [
+      {
+        "verseIndex": 0,
+        "explanationUrdu": "یہاں زندگی کو ایک ایسی شراب سے تشبیہ دی گئی ہے جو خوشی کا سامان تو ہے، مگر اس کے ساتھ غم کے آنسو بھی جڑے ہیں۔",
+        "englishTranslation": "Although the wine of life is entirely a source of delight, the cloud of life also holds tears in its skirt.",
+        "difficultWords": [
+          {
+            "term": "سراپا",
+            "meaningUrdu": "مکمل طور پر"
+          },
+          {
+            "term": "کیفِ عشرت",
+            "meaningUrdu": "خوشی کا نشہ"
+          },
+          {
+            "term": "سحابِ زندگی",
+            "meaningUrdu": "زندگی کا بادل"
+          }
+        ]
+      },
+      {
+        "verseIndex": 1,
+        "explanationUrdu": "زندگی کے بلبلے کو غم کی لہروں پر رقصاں دکھایا گیا ہے، گویا دکھ اور تکلیف زندگی کی کتاب کا ایک لازمی حصہ ہیں۔",
+        "englishTranslation": "The bubble of life dances on the wave of sorrow; the chapter of 'pain' is also a part of the book of life.",
+        "difficultWords": [
+          {
+            "term": "موجِ غم",
+            "meaningUrdu": "غم کی لہر"
+          },
+          {
+            "term": "حبابِ زندگی",
+            "meaningUrdu": "زندگی کا بلبلہ"
+          },
+          {
+            "term": "جُزوِ کتابِ زندگی",
+            "meaningUrdu": "زندگی کی کتاب کا حصہ"
+          }
+        ]
+      },
+      {
+        "verseIndex": 2,
+        "explanationUrdu": "شاعر کہتا ہے کہ پھول اور بلبل کی حقیقت تبھی مکمل ہوتی ہے جب وہ خزاں اور جدائی کے تجربے سے گزریں۔",
+        "englishTranslation": "If even one petal is missing, it is not a flower; the nightingale that has not seen autumn is not a nightingale.",
+        "difficultWords": [
+          {
+            "term": "خزاں نادیدہ",
+            "meaningUrdu": "جس نے خزاں نہ دیکھی ہو"
+          }
+        ]
+      },
+      {
+        "verseIndex": 3,
+        "explanationUrdu": "دل کی کہانی خواہشات کے قربانی سے رنگین ہوتی ہے اور انسانیت کا نغمہ فریاد کے بغیر ادھورا ہے۔",
+        "englishTranslation": "The story of the heart is colored with the blood of desire; the song of humanity is not complete without lamentation.",
+        "difficultWords": [
+          {
+            "term": "آرزو",
+            "meaningUrdu": "خواہش"
+          },
+          {
+            "term": "فغاں",
+            "meaningUrdu": "فریاد"
+          }
+        ]
+      },
+      {
+        "verseIndex": 4,
+        "explanationUrdu": "غم کی چوٹ انسان کے دل کو روشن کرتی ہے اور آہ کا آئینہ روح کو سنوارنے کا کام کرتا ہے۔",
+        "englishTranslation": "In the discerning eye, the scar of sorrow is the lamp of the breast; the mirror of sighs is the ornament for the soul.",
+        "difficultWords": [
+          {
+            "term": "دیدۂ بینا",
+            "meaningUrdu": "دیکھنے والی آنکھ"
+          },
+          {
+            "term": "چراغِ سینہ",
+            "meaningUrdu": "دل کا چراغ"
+          }
+        ]
+      },
+      {
+        "verseIndex": 5,
+        "explanationUrdu": "غم کے حادثات انسان کی فطرت کو نکھارتے ہیں اور ملال کی گرد دل کے آئینے کو صاف کرتی ہے۔",
+        "englishTranslation": "Human nature attains perfection through the accidents of sorrow; the dust of grief is a cosmetic for the mirror of the heart.",
+        "difficultWords": [
+          {
+            "term": "حادثاتِ غم",
+            "meaningUrdu": "غم کے واقعات"
+          },
+          {
+            "term": "غازہ",
+            "meaningUrdu": "چہرے کا پاؤڈر"
+          }
+        ]
+      },
+      {
+        "verseIndex": 6,
+        "explanationUrdu": "غم جوانی کو غفلت کی نیند سے بیدار کرتا ہے، جیسے ساز کو مضراب سے چھیڑ کر جگایا جاتا ہے۔",
+        "englishTranslation": "Sorrow awakens youth from the pleasure of sleep; this instrument is awakened by this plectrum.",
+        "difficultWords": [
+          {
+            "term": "مضراب",
+            "meaningUrdu": "ساز بجانے کا آلہ"
+          }
+        ]
+      },
+      {
+        "verseIndex": 7,
+        "explanationUrdu": "غم دل کے پرندے کے لیے پرواز کا ذریعہ ہے اور انسان کے دل کے راز کو کھولنے کی کنجی ہے۔",
+        "englishTranslation": "For the bird of the heart, sorrow is the wing of flight; the human heart is a mystery, and sorrow is the revelation of that mystery.",
+        "difficultWords": [
+          {
+            "term": "طائرِ دل",
+            "meaningUrdu": "دل کا پرندہ"
+          },
+          {
+            "term": "شہپرِ پرواز",
+            "meaningUrdu": "اڑنے کا بڑا پر"
+          },
+          {
+            "term": "انکشافِ راز",
+            "meaningUrdu": "راز کا کھلنا"
+          }
+        ]
+      },
+      {
+        "verseIndex": 8,
+        "explanationUrdu": "غم دراصل روح کا ایک خاموش نغمہ ہے جو کائنات کے ساز کے ساتھ ہم آہنگ ہے۔",
+        "englishTranslation": "Sorrow is not sorrow, it is a silent song of the soul; which is in harmony with the melody of the harp of existence.",
+        "difficultWords": [
+          {
+            "term": "نغمۂ خاموش",
+            "meaningUrdu": "خاموش گیت"
+          },
+          {
+            "term": "بربطِ ہستی",
+            "meaningUrdu": "وجود کا ساز"
+          }
+        ]
+      },
+      {
+        "verseIndex": 9,
+        "explanationUrdu": "جس کی زندگی میں خدا کے حضور آہ و زاری نہیں، اس کی زندگی بے رونق ہے۔",
+        "englishTranslation": "He whose evening is not familiar with the cry of 'O Lord', and in whose night the stars of tears do not shine.",
+        "difficultWords": [
+          {
+            "term": "آشنائے نالۂ",
+            "meaningUrdu": "فریاد سے واقف"
+          },
+          {
+            "term": "جلوہ پیرا",
+            "meaningUrdu": "ظاہر ہونے والا"
+          },
+          {
+            "term": "کوکب",
+            "meaningUrdu": "ستارہ"
+          }
+        ]
+      },
+      {
+        "verseIndex": 10,
+        "explanationUrdu": "جو شخص غم سے ناواقف ہے اور صرف عیش و عشرت میں مست ہے، وہ زندگی کی حقیقت سے دور ہے۔",
+        "englishTranslation": "He whose cup of the heart is unfamiliar with the breaking of sorrow, and who has always remained intoxicated with the wine of pleasure.",
+        "difficultWords": [
+          {
+            "term": "شکستِ غم",
+            "meaningUrdu": "غم سے ٹوٹنا"
+          },
+          {
+            "term": "ناآشنا",
+            "meaningUrdu": "ناواقف"
+          }
+        ]
+      },
+      {
+        "verseIndex": 11,
+        "explanationUrdu": "جو شخص کانٹوں کے ڈر سے پھول نہیں چنتا، وہ عشق کے درد سے بھی بے خبر رہتا ہے۔",
+        "englishTranslation": "The hand of the flower-picker that is safe from the thorn's tip, and whose love is unaware of the pain of separation.",
+        "difficultWords": [
+          {
+            "term": "گُلچیں",
+            "meaningUrdu": "پھول چننے والا"
+          },
+          {
+            "term": "نوکِ خار",
+            "meaningUrdu": "کانٹے کی نوک"
+          },
+          {
+            "term": "آزار",
+            "meaningUrdu": "تکلیف"
+          }
+        ]
+      },
+      {
+        "verseIndex": 12,
+        "explanationUrdu": "غم سے دوری بظاہر آرام دہ لگتی ہے، مگر اس سے زندگی کا اصل راز چھپا رہتا ہے۔",
+        "englishTranslation": "Although the burden of sorrow is far from his days and nights, the secret of life is hidden from his eyes.",
+        "difficultWords": [
+          {
+            "term": "کُلفتِ غم",
+            "meaningUrdu": "غم کی تکلیف"
+          },
+          {
+            "term": "مستُور",
+            "meaningUrdu": "چھپا ہوا"
+          }
+        ]
+      },
+      {
+        "verseIndex": 13,
+        "explanationUrdu": "اے انسان، اگر تو کائنات کے نظام کو سمجھتا ہے تو پھر تجھے غم کی منزل سے گھبرانا نہیں چاہیے۔",
+        "englishTranslation": "O you who have attained the perception of the order of the universe, why should the path of sorrow and grief not be easy for you?",
+        "difficultWords": [
+          {
+            "term": "نظمِ دہر",
+            "meaningUrdu": "دنیا کا نظام"
+          },
+          {
+            "term": "ادراک",
+            "meaningUrdu": "سمجھ"
+          }
+        ]
+      },
+      {
+        "verseIndex": 14,
+        "explanationUrdu": "عشق ابدیت کی تمہید ہے، جبکہ عقل فانی ہے اور عشق ہمیشہ زندہ رہنے والا ہے۔",
+        "englishTranslation": "Love is the prelude to the ancient manuscript of eternity; human intellect is mortal, love is everlasting.",
+        "difficultWords": [
+          {
+            "term": "ابد",
+            "meaningUrdu": "ہمیشہ"
+          },
+          {
+            "term": "نسخۂ دیرینہ",
+            "meaningUrdu": "پرانی کتاب"
+          },
+          {
+            "term": "زندۂ جاوید",
+            "meaningUrdu": "ہمیشہ زندہ"
+          }
+        ]
+      },
+      {
+        "verseIndex": 15,
+        "explanationUrdu": "عشق کا سورج موت کی شام کو شرمندہ کر دیتا ہے کیونکہ عشق خود زندگی کی تپش ہے جو ہمیشہ قائم رہتی ہے۔",
+        "englishTranslation": "The evening of death is ashamed before the sun of love; love is the burning of life, it is enduring forever.",
+        "difficultWords": [
+          {
+            "term": "خورشید",
+            "meaningUrdu": "سورج"
+          },
+          {
+            "term": "شامِ اجل",
+            "meaningUrdu": "موت کی شام"
+          },
+          {
+            "term": "پائندہ",
+            "meaningUrdu": "قائم رہنے والا"
+          }
+        ]
+      },
+      {
+        "verseIndex": 16,
+        "explanationUrdu": "اگر محبوب کی رخصت کا مطلب فنا ہوتا تو عاشق کے دل سے محبت کا جوش بھی ختم ہو جاتا۔",
+        "englishTranslation": "If the purpose of the beloved's departure were annihilation, then the fervor of love would also have departed from the lover's heart.",
+        "difficultWords": [
+          {
+            "term": "رخصتِ محبوب",
+            "meaningUrdu": "محبوب کا جانا"
+          },
+          {
+            "term": "فنا",
+            "meaningUrdu": "مٹ جانا"
+          }
+        ]
+      },
+      {
+        "verseIndex": 17,
+        "explanationUrdu": "عشق محبوب کے مرنے سے ختم نہیں ہوتا، بلکہ وہ روح میں غم بن کر ہمیشہ زندہ رہتا ہے۔",
+        "englishTranslation": "Love does not die with the death of the beloved; it remains in the soul as sorrow, but it does not go away.",
+        "difficultWords": [
+          {
+            "term": "روح",
+            "meaningUrdu": "جان"
+          }
+        ]
+      },
+      {
+        "verseIndex": 18,
+        "explanationUrdu": "محبوب کی بقا عشق کی بقا میں ہے، اور عشق کی بدولت محبوب عدم سے ناواقف رہتا ہے۔",
+        "englishTranslation": "The survival of the beloved is born from the survival of love; the beloved's life is unaware of non-existence.",
+        "difficultWords": [
+          {
+            "term": "بقائے عشق",
+            "meaningUrdu": "عشق کی بقا"
+          },
+          {
+            "term": "عدم",
+            "meaningUrdu": "موت"
+          }
+        ]
+      },
+      {
+        "verseIndex": 19,
+        "explanationUrdu": "ندی پہاڑ سے گاتی ہوئی اترتی ہے اور آسمان کے پرندوں کو نغمہ سکھاتی ہے۔",
+        "englishTranslation": "The stream comes singing from the forehead of the mountain, teaching songs to the birds of the sky.",
+        "difficultWords": [
+          {
+            "term": "ندّی",
+            "meaningUrdu": "چھوٹی نہر"
+          },
+          {
+            "term": "جبینِ کوہ",
+            "meaningUrdu": "پہاڑ کی پیشانی"
+          }
+        ]
+      },
+      {
+        "verseIndex": 20,
+        "explanationUrdu": "ندی کا آئینہ حور کے رخسار کی طرح روشن ہے، مگر چٹانوں پر گر کر یہ ٹکڑے ٹکڑے ہو جاتا ہے۔",
+        "englishTranslation": "Its mirror is bright like the cheek of a houri; falling on the rocks of the valley, it becomes shattered.",
+        "difficultWords": [
+          {
+            "term": "آئنہ",
+            "meaningUrdu": "شیشہ"
+          },
+          {
+            "term": "رخسار",
+            "meaningUrdu": "گال"
+          }
+        ]
+      },
+      {
+        "verseIndex": 21,
+        "explanationUrdu": "ندی کے ٹوٹنے سے جو بوندیں بنیں، وہ موتیوں کی طرح چمکنے لگیں۔",
+        "englishTranslation": "The stream that was, its lovely pearls were formed; meaning from this fall, stars of water were made.",
+        "difficultWords": [
+          {
+            "term": "گوہر",
+            "meaningUrdu": "موتی"
+          },
+          {
+            "term": "اُفتاد",
+            "meaningUrdu": "گرنا"
+          }
+        ]
+      },
+      {
+        "verseIndex": 22,
+        "explanationUrdu": "بہتا ہوا پارہ (ندی) بکھر کر پریشان ہو گیا اور بوندوں کی ایک نئی دنیا سامنے آ گئی۔",
+        "englishTranslation": "The flowing stream of mercury became scattered and distressed; a world of restless drops became visible.",
+        "difficultWords": [
+          {
+            "term": "جُوئے سیماب",
+            "meaningUrdu": "پارے جیسی ندی"
+          },
+          {
+            "term": "مضطرب",
+            "meaningUrdu": "بے چین"
+          }
+        ]
+      },
+      {
+        "verseIndex": 23,
+        "explanationUrdu": "جدائی ان قطروں کے لیے وصل کی تعلیم ہے، کیونکہ وہ پھر مل کر ایک دھارے کی شکل اختیار کر لیتے ہیں۔",
+        "englishTranslation": "Separation, however, is a lesson of union for these drops; two steps away, it is again that same stream like a silver thread.",
+        "difficultWords": [
+          {
+            "term": "ہجر",
+            "meaningUrdu": "جدائی"
+          },
+          {
+            "term": "وصل",
+            "meaningUrdu": "ملاپ"
+          },
+          {
+            "term": "تارِ سیم",
+            "meaningUrdu": "چاندی کا تار"
+          }
+        ]
+      },
+      {
+        "verseIndex": 24,
+        "explanationUrdu": "زندگی کی اصل حقیقت ایک ندی کی طرح ہے جو بلندی سے گر کر انسانیت کے ہجوم میں بدل جاتی ہے۔",
+        "englishTranslation": "In one reality is the flowing stream of life; falling from height, it became a crowd of the human species.",
+        "difficultWords": [
+          {
+            "term": "اصلیّت",
+            "meaningUrdu": "حقیقت"
+          },
+          {
+            "term": "رفعت",
+            "meaningUrdu": "بلندی"
+          }
+        ]
+      },
+      {
+        "verseIndex": 25,
+        "explanationUrdu": "ہم دنیا کی پستی میں ملنے کے لیے جدا ہوتے ہیں، مگر عارضی جدائی کو دائمی سمجھ کر روتے ہیں۔",
+        "englishTranslation": "We separate to meet in the lowliness of the world; we weep, considering temporary separation as eternal.",
+        "difficultWords": [
+          {
+            "term": "پستیِ عالم",
+            "meaningUrdu": "دنیا کی نیچائی"
+          },
+          {
+            "term": "فُرقت",
+            "meaningUrdu": "جدائی"
+          }
+        ]
+      },
+      {
+        "verseIndex": 26,
+        "explanationUrdu": "مرنے والے مرتے ضرور ہیں مگر فنا نہیں ہوتے، وہ حقیقت میں ہم سے جدا نہیں ہوتے۔",
+        "englishTranslation": "Those who die, die but do not become annihilated; in reality, they are never separated from us.",
+        "difficultWords": [
+          {
+            "term": "فنا",
+            "meaningUrdu": "مٹ جانا"
+          }
+        ]
+      },
+      {
+        "verseIndex": 27,
+        "explanationUrdu": "جب عقل دنیا کی مصیبتوں میں گھری ہو یا جوانی کی تاریکی میں گم ہو، تب غم کا سہارا کام آتا ہے۔",
+        "englishTranslation": "When the intellect is besieged by the calamities of the world, or is hidden in the dark night of youth.",
+        "difficultWords": [
+          {
+            "term": "محصور",
+            "meaningUrdu": "گھرا ہوا"
+          },
+          {
+            "term": "مستور",
+            "meaningUrdu": "چھپا ہوا"
+          }
+        ]
+      },
+      {
+        "verseIndex": 28,
+        "explanationUrdu": "جب دل خیر و شر کی جنگ کا میدان بن جائے اور منزل کا راستہ مشکل ہو جائے، تب غم روشنی دیتا ہے۔",
+        "englishTranslation": "The skirt of the heart has become a battlefield of good and evil; the journey to the destination is difficult due to the darkness of the path.",
+        "difficultWords": [
+          {
+            "term": "رزم گاہ",
+            "meaningUrdu": "جنگ کا میدان"
+          },
+          {
+            "term": "ظلمت",
+            "meaningUrdu": "اندھیرا"
+          }
+        ]
+      },
+      {
+        "verseIndex": 29,
+        "explanationUrdu": "جب ہمت ساتھ چھوڑ دے اور ضمیر کی آواز خاموش ہو جائے، تب غم ہی رہنمائی کرتا ہے۔",
+        "englishTranslation": "When the Khizr of courage has become secluded from desire; when thought is helpless and the voice of conscience is silent.",
+        "difficultWords": [
+          {
+            "term": "خضرِ ہمّت",
+            "meaningUrdu": "ہمت کا رہنما"
+          },
+          {
+            "term": "گوشہ گیر",
+            "meaningUrdu": "تنہائی اختیار کرنے والا"
+          }
+        ]
+      },
+      {
+        "verseIndex": 30,
+        "explanationUrdu": "جب زندگی کی وادی میں کوئی ساتھی نہ ہو اور راستہ دکھانے کے لیے جگنو کی چمک بھی نہ ہو، تب غم کام آتا ہے۔",
+        "englishTranslation": "When there is not even a companion in the valley of existence; when there is not even the spark of a firefly to show the path.",
+        "difficultWords": [
+          {
+            "term": "وادیِ ہستی",
+            "meaningUrdu": "زندگی کی وادی"
+          },
+          {
+            "term": "جادہ",
+            "meaningUrdu": "راستہ"
+          },
+          {
+            "term": "شرر",
+            "meaningUrdu": "چنگاری"
+          }
+        ]
+      },
+      {
+        "verseIndex": 31,
+        "explanationUrdu": "مرنے والوں کی پیشانی اس اندھیری دنیا میں ایسے روشن ہے جیسے تاریک رات میں ستارے چمکتے ہیں۔",
+        "englishTranslation": "The foreheads of those who have died are bright in this darkness; just as stars shine in a dark night.",
+        "difficultWords": [
+          {
+            "term": "جبیں",
+            "meaningUrdu": "پیشانی"
+          },
+          {
+            "term": "ظلمات",
+            "meaningUrdu": "اندھیرا"
+          }
+        ]
+      }
+    ],
+    "reflectionQuestion": "How does the poet redefine the concept of 'sorrow' from a negative experience to a necessary element of human growth and spiritual enlightenment?",
+    "takeaway": "Sorrow is presented not as an end, but as a transformative force that awakens the soul, reveals hidden truths, and connects the individual to a higher reality.",
+    "themes": [
+      "Philosophy of Sorrow",
+      "Nature of Love",
+      "Immortality of the Soul",
+      "Human Resilience",
+      "Spiritual Awakening"
+    ],
+    "historicalContext": {
+      "period": "1908 onwards",
+      "place": "Unknown",
+      "summaryUrdu": "یہ نظم بانگِ درا کے تیسرے حصے میں شامل ہے، جو ۱۹۰۸ء کے بعد کی تخلیقات پر مشتمل ہے۔",
+      "summaryEnglish": "This poem is included in the third part of Bang-e-Dara, which contains works written from 1908 onwards.",
+      "confidence": "likely",
+      "sourceNote": "Context derived from the collection title 'بانگِ درا · حصہ سوم (۱۹۰۸ء سے)'."
+    },
+    "editorialWarnings": [
+      "The interpretation of 'sorrow' as a positive spiritual catalyst is a thematic reading and should not be taken as the only valid perspective.",
+      "The poem's specific date and place of composition are not explicitly provided in the source metadata beyond the collection's general timeframe.",
+      "The translation of metaphors like 'Khizr of courage' requires cultural background knowledge and may be interpreted differently by various scholars."
+    ]
+  }
+}

@@ -1,0 +1,717 @@
+{
+  "schemaVersion": 1,
+  "id": "bang-e-dra-part1-13",
+  "status": "draft",
+  "generatedAt": "2026-12-30T04:55:26.590Z",
+  "generator": {
+    "provider": "google-gemini-ai-studio",
+    "model": "gemini-3.1-flash-lite"
+  },
+  "usage": {
+    "source": "generateContent.usageMetadata",
+    "inputTokens": 1723,
+    "cachedInputTokens": 0,
+    "outputTokens": 4934,
+    "thinkingTokens": 0,
+    "totalTokens": 6657
+  },
+  "cost": {
+    "currency": "USD",
+    "tier": "paid-standard",
+    "inputUsd": 0.00043075,
+    "uncachedInputUsd": 0.00043075,
+    "cachedInputUsd": 0,
+    "outputUsd": 0.007401,
+    "totalUsd": 0.00783175,
+    "rates": {
+      "inputPerMillionTokens": 0.25,
+      "cachedInputPerMillionTokens": 0.025,
+      "outputPerMillionTokens": 1.5,
+      "outputIncludesThinking": true
+    },
+    "pricingCheckedOn": "2026-06-25",
+    "pricingSourceUrl": "https://ai.google.dev/gemini-api/docs/pricing"
+  },
+  "source": {
+    "id": "bang-e-dra-part1-13",
+    "title": "خُفتگانِ خاک سے استفسار",
+    "sourceUrl": "https://www.allamaiqbal.com/poetry.php?bookbup=22&conType=ur&lang=4&lang_code=ur&orderno=13",
+    "legacySourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bang/text/part01/13.htm",
+    "sequence": 13,
+    "section": {
+      "key": "part1",
+      "kind": "poem",
+      "collection": "بانگِ درا · حصہ اول (۱۹۰۵ء تک)"
+    },
+    "collection": "بانگِ درا · حصہ اول (۱۹۰۵ء تک)",
+    "sourceChecked": true,
+    "importStatus": "reviewed_against_iqbal_academy_html",
+    "reviewNotes": [
+      "Promoted from full-book Academy import for batch generation.",
+      "Generated explanation, translation, context, and word meanings still require editorial review before public use."
+    ],
+    "lineCount": 52,
+    "comparedLineCount": 52,
+    "verses": [
+      {
+        "lines": [
+          "مہرِ روشن چھُپ گیا، اُٹھّی نقابِ رُوئے شام",
+          "شانۂ ہستی پہ ہے بکھرا ہُوا گیسُوئے شام"
+        ],
+        "stanza": 1
+      },
+      {
+        "lines": [
+          "یہ سیَہ پوشی کی تیّاری کسی کے غم میں ہے",
+          "محفلِ قُدرت مگر خورشید کے ماتم میں ہے"
+        ],
+        "stanza": 1
+      },
+      {
+        "lines": [
+          "کر رہا ہے آسماں جادُو لبِ گُفتار پر",
+          "ساحرِ شب کی نظر ہے دیدۂ بیدار پر"
+        ],
+        "stanza": 1
+      },
+      {
+        "lines": [
+          "غوطہ زن دریائے خاموشی میں ہے موجِ ہوا",
+          "ہاں، مگر اک دُور سے آتی ہے آوازِ درا"
+        ],
+        "stanza": 1
+      },
+      {
+        "lines": [
+          "دل کہ ہے بے تابیِ اُلفت میں دنیا سے نفُور",
+          "کھینچ لایا ہے مجھے ہنگامۂ عالم سے دُور"
+        ],
+        "stanza": 1
+      },
+      {
+        "lines": [
+          "منظرِ حرماں نصیبی کا تماشائی ہوں میں",
+          "ہم نشینِ خُفتگان کُنجِ تنہائی ہوں میں"
+        ],
+        "stanza": 1
+      },
+      {
+        "lines": [
+          "تھم ذرا بے تابیِ دل! بیٹھ جانے دے مجھے",
+          "اور اس بستی پہ چار آنسو گرانے دے مجھے"
+        ],
+        "stanza": 2
+      },
+      {
+        "lines": [
+          "اے مئے غفلت کے سر مستو! کہاں رہتے ہو تم؟",
+          "کُچھ کہو اُس دیس کی آخر، جہاں رہتے ہو تم"
+        ],
+        "stanza": 2
+      },
+      {
+        "lines": [
+          "وہ بھی حیرت خانۂ امروز و فردا ہے کوئی؟",
+          "اور پیکارِ عناصِر کا تماشا ہے کوئی؟"
+        ],
+        "stanza": 2
+      },
+      {
+        "lines": [
+          "آدمی واں بھی حصارِ غم میں ہے محصُور کیا؟",
+          "اُس ولایت میں بھی ہے انساں کا دل مجبُور کیا؟"
+        ],
+        "stanza": 2
+      },
+      {
+        "lines": [
+          "واں بھی جل مرتا ہے سوزِ شمع پر پروانہ کیا؟",
+          "اُس چمن میں بھی گُل و بُلبل کا ہے افسانہ کیا؟"
+        ],
+        "stanza": 2
+      },
+      {
+        "lines": [
+          "یاں تو اک مصرع میں پہلو سے نکل جاتا ہے دل",
+          "شعر کی گرمی سے کیا واں بھی پگھل جاتاہے دل؟"
+        ],
+        "stanza": 2
+      },
+      {
+        "lines": [
+          "رشتہ و پیوند یاں کے جان کا آزار ہیں",
+          "اُس گُلستاں میں بھی کیا ایسے نُکیلے خار ہیں؟"
+        ],
+        "stanza": 2
+      },
+      {
+        "lines": [
+          "اس جہاں میں اک معیشت اور سَو اُفتاد ہے",
+          "رُوح کیا اُس دیس میں اس فکر سے آزاد ہے؟"
+        ],
+        "stanza": 2
+      },
+      {
+        "lines": [
+          "کیا وہاں بجلی بھی ہے، دہقاں بھی ہے، خرمن بھی ہے؟",
+          "قافلے والے بھی ہیں، اندیشۂ رہزن بھی ہے؟"
+        ],
+        "stanza": 2
+      },
+      {
+        "lines": [
+          "تِنکے چُنتے ہیں وہاں بھی آشیاں کے واسطے؟",
+          "خِشت و گِل کی فکر ہوتی ہے مکاں کے واسطے؟"
+        ],
+        "stanza": 2
+      },
+      {
+        "lines": [
+          "واں بھی انساں اپنی اصلیّت سے بیگانے ہیں کیا؟",
+          "امتیازِ ملّت و آئِیں کے دیوانے ہیں کیا؟"
+        ],
+        "stanza": 2
+      },
+      {
+        "lines": [
+          "واں بھی کیا فریادِ بُلبل پر چمن روتا نہیں؟",
+          "اِس جہاں کی طرح واں بھی دردِ دل ہوتا نہیں؟"
+        ],
+        "stanza": 2
+      },
+      {
+        "lines": [
+          "باغ ہے فردوس یا اک منزلِ آرام ہے؟",
+          "یا رُخِ بے پردۂ حُسنِ ازل کا نام ہے؟"
+        ],
+        "stanza": 3
+      },
+      {
+        "lines": [
+          "کیا جہنّم معصیت سوزی کی اک ترکیب ہے؟",
+          "آگ کے شعلوں میں پنہاں مقصدِ تادیب ہے؟"
+        ],
+        "stanza": 3
+      },
+      {
+        "lines": [
+          "کیا عوض رفتار کے اُس دیس میں پرواز ہے؟",
+          "موت کہتے ہیں جسے اہلِ زمیں، کیا راز ہے؟"
+        ],
+        "stanza": 3
+      },
+      {
+        "lines": [
+          "اضطرابِ دل کا ساماں یاں کی ہست و بود ہے",
+          "علمِ انساں اُس ولایت میں بھی کیا محدود ہے؟"
+        ],
+        "stanza": 3
+      },
+      {
+        "lines": [
+          "دید سے تسکین پاتا ہے دلِ مہجُور بھی؟",
+          "’لن ترانی‘ کہہ رہے ہیں یا وہاں کے طُور بھی؟"
+        ],
+        "stanza": 3
+      },
+      {
+        "lines": [
+          "جستجو میں ہے وہاں بھی رُوح کو آرام کیا؟",
+          "واں بھی انساں ہے قتیلِ ذوقِ استفہام کیا؟"
+        ],
+        "stanza": 3
+      },
+      {
+        "lines": [
+          "آہ! وہ کِشور بھی تاریکی سے کیا معمُور ہے؟",
+          "یا محبّت کی تجلّی سے سراپا نُور ہے؟"
+        ],
+        "stanza": 3
+      },
+      {
+        "lines": [
+          "تم بتا دو راز جو اس گنبدِ گرداں میں ہے",
+          "موت اک چُبھتا ہُوا کانٹا دلِ انساں میں ہے"
+        ],
+        "stanza": 3
+      }
+    ],
+    "verification": {
+      "source": "Iqbal Academy Pakistan Unicode HTML",
+      "checkedOn": "2026-12-30",
+      "note": "Promoted from the full-book Academy import for batch generation."
+    }
+  },
+  "annotations": {
+    "verseAnnotations": [
+      {
+        "verseIndex": 0,
+        "explanationUrdu": "شاعر شام کے وقت کے منظر کی تصویر کشی کر رہا ہے، جہاں سورج غروب ہو چکا ہے اور اندھیرا پھیل رہا ہے۔ یہ منظر کسی اداسی یا خاموشی کی کیفیت کو ظاہر کرتا ہے۔",
+        "englishTranslation": "The bright sun has hidden, the veil of evening's face has risen; on the shoulder of existence, the tresses of evening are scattered.",
+        "difficultWords": [
+          {
+            "term": "مہرِ روشن",
+            "meaningUrdu": "چمکتا ہوا سورج"
+          },
+          {
+            "term": "نقابِ رُوئے شام",
+            "meaningUrdu": "شام کے چہرے کا پردہ"
+          },
+          {
+            "term": "شانۂ ہستی",
+            "meaningUrdu": "وجود کا کندھا"
+          },
+          {
+            "term": "گیسُوئے شام",
+            "meaningUrdu": "شام کے بال"
+          }
+        ]
+      },
+      {
+        "verseIndex": 1,
+        "explanationUrdu": "شاعر شام کے اندھیرے کو کسی کے غم میں سوگوار لباس پہننے سے تشبیہ دے رہا ہے، گویا پوری کائنات سورج کے غروب ہونے پر ماتم کر رہی ہے۔",
+        "englishTranslation": "This preparation of wearing black is in someone's grief; yet the assembly of nature is in mourning for the sun.",
+        "difficultWords": [
+          {
+            "term": "سیَہ پوشی",
+            "meaningUrdu": "کالے کپڑے پہننا"
+          },
+          {
+            "term": "محفلِ قُدرت",
+            "meaningUrdu": "فطرت کی بزم"
+          },
+          {
+            "term": "خورشید",
+            "meaningUrdu": "سورج"
+          }
+        ]
+      },
+      {
+        "verseIndex": 2,
+        "explanationUrdu": "رات کے جادوئی اثر کا ذکر ہے جو انسان کی بیدار آنکھوں اور سوچنے سمجھنے کی صلاحیت پر اثر انداز ہو رہا ہے۔",
+        "englishTranslation": "The sky is casting a spell on the lip of speech; the magician of night has its gaze on the wakeful eye.",
+        "difficultWords": [
+          {
+            "term": "جادُو",
+            "meaningUrdu": "سحر"
+          },
+          {
+            "term": "ساحرِ شب",
+            "meaningUrdu": "رات کا جادوگر"
+          },
+          {
+            "term": "دیدۂ بیدار",
+            "meaningUrdu": "جاگتی آنکھ"
+          }
+        ]
+      },
+      {
+        "verseIndex": 3,
+        "explanationUrdu": "خاموشی کے گہرے سمندر میں ہوا کی لہریں محسوس ہو رہی ہیں، اور دور سے کسی گھنٹی کی آواز سنائی دے رہی ہے جو تنہائی کو توڑ رہی ہے۔",
+        "englishTranslation": "The wave of air is diving into the ocean of silence; yes, but a sound of a bell comes from afar.",
+        "difficultWords": [
+          {
+            "term": "غوطہ زن",
+            "meaningUrdu": "ڈبکی لگانے والا"
+          },
+          {
+            "term": "دریائے خاموشی",
+            "meaningUrdu": "خاموشی کا دریا"
+          },
+          {
+            "term": "آوازِ درا",
+            "meaningUrdu": "گھنٹی کی آواز"
+          }
+        ]
+      },
+      {
+        "verseIndex": 4,
+        "explanationUrdu": "شاعر کہتا ہے کہ محبت کی بے تابی نے اسے دنیا کے ہنگاموں سے دور کر دیا ہے اور وہ اب دنیاوی معاملات سے بیزار ہے۔",
+        "englishTranslation": "The heart, which is averse to the world in the restlessness of love, has drawn me far away from the tumult of the world.",
+        "difficultWords": [
+          {
+            "term": "بے تابیِ اُلفت",
+            "meaningUrdu": "محبت کی بے چینی"
+          },
+          {
+            "term": "نفُور",
+            "meaningUrdu": "بیزار"
+          },
+          {
+            "term": "ہنگامۂ عالم",
+            "meaningUrdu": "دنیا کا شور و غل"
+          }
+        ]
+      },
+      {
+        "verseIndex": 5,
+        "explanationUrdu": "شاعر خود کو قبرستان میں موجود سمجھتا ہے اور ان لوگوں کے ساتھ تنہائی میں وقت گزار رہا ہے جو اب اس دنیا میں نہیں رہے۔",
+        "englishTranslation": "I am a spectator of the scene of deprivation; I am a companion of those asleep in the corner of solitude.",
+        "difficultWords": [
+          {
+            "term": "حرماں نصیبی",
+            "meaningUrdu": "بدقسمتی"
+          },
+          {
+            "term": "خُفتگان",
+            "meaningUrdu": "سوئے ہوئے لوگ"
+          },
+          {
+            "term": "کُنجِ تنہائی",
+            "meaningUrdu": "تنہائی کا گوشہ"
+          }
+        ]
+      },
+      {
+        "verseIndex": 6,
+        "explanationUrdu": "شاعر اپنے دل کو مخاطب کر کے کہتا ہے کہ وہ تھوڑی دیر ٹھہر جائے تاکہ وہ اس قبرستان میں اپنے آنسو بہا سکے۔",
+        "englishTranslation": "Pause a little, restlessness of the heart! Let me sit; and let me shed four tears on this settlement.",
+        "difficultWords": [
+          {
+            "term": "تھم",
+            "meaningUrdu": "رک جا"
+          },
+          {
+            "term": "بستی",
+            "meaningUrdu": "آبادی (یہاں قبرستان مراد ہے)"
+          }
+        ]
+      },
+      {
+        "verseIndex": 7,
+        "explanationUrdu": "شاعر قبر میں رہنے والوں سے مخاطب ہو کر ان سے اس دنیا کے بارے میں پوچھتا ہے جہاں وہ اب مقیم ہیں۔",
+        "englishTranslation": "O you intoxicated with the wine of negligence! Where do you live? Say something at last about that country where you live.",
+        "difficultWords": [
+          {
+            "term": "مئے غفلت",
+            "meaningUrdu": "غفلت کی شراب"
+          },
+          {
+            "term": "سر مستو",
+            "meaningUrdu": "نشے میں چور لوگ"
+          }
+        ]
+      },
+      {
+        "verseIndex": 8,
+        "explanationUrdu": "شاعر پوچھتا ہے کہ کیا وہاں بھی آج اور کل کی فکر ہے، یا وہاں بھی عناصر کی کشمکش جاری ہے۔",
+        "englishTranslation": "Is that also a house of wonder of today and tomorrow? And is it a spectacle of the struggle of elements?",
+        "difficultWords": [
+          {
+            "term": "حیرت خانۂ",
+            "meaningUrdu": "حیرت کا گھر"
+          },
+          {
+            "term": "امروز و فردا",
+            "meaningUrdu": "آج اور کل"
+          },
+          {
+            "term": "پیکارِ عناصِر",
+            "meaningUrdu": "عناصر کی لڑائی"
+          }
+        ]
+      },
+      {
+        "verseIndex": 9,
+        "explanationUrdu": "شاعر سوال کرتا ہے کہ کیا وہاں بھی انسان غموں میں گھرا ہوا ہے اور کیا وہاں بھی دل مجبور ہے۔",
+        "englishTranslation": "Is man confined in the enclosure of grief there too? Is the heart of man helpless in that land too?",
+        "difficultWords": [
+          {
+            "term": "حصارِ غم",
+            "meaningUrdu": "غم کا گھیرا"
+          },
+          {
+            "term": "محصُور",
+            "meaningUrdu": "گھرا ہوا"
+          },
+          {
+            "term": "ولایت",
+            "meaningUrdu": "ملک/علاقہ"
+          }
+        ]
+      },
+      {
+        "verseIndex": 10,
+        "explanationUrdu": "شاعر پوچھتا ہے کہ کیا وہاں بھی پروانہ شمع پر جلتا ہے اور کیا وہاں بھی گل و بلبل کی داستانیں موجود ہیں۔",
+        "englishTranslation": "Does the moth burn to death on the flame of the candle there too? Is there the tale of flower and nightingale in that garden too?",
+        "difficultWords": [
+          {
+            "term": "سوزِ شمع",
+            "meaningUrdu": "شمع کی جلن"
+          },
+          {
+            "term": "پروانہ",
+            "meaningUrdu": "ایک کیڑا جو روشنی پر گرتا ہے"
+          },
+          {
+            "term": "چمن",
+            "meaningUrdu": "باغ"
+          }
+        ]
+      },
+      {
+        "verseIndex": 11,
+        "explanationUrdu": "شاعر پوچھتا ہے کہ کیا وہاں بھی دل شاعری کی گرمی سے پگھل جاتا ہے جیسے اس دنیا میں ہوتا ہے۔",
+        "englishTranslation": "Here the heart slips out from the side in a verse; does the heart melt there too with the heat of poetry?",
+        "difficultWords": [
+          {
+            "term": "مصرع",
+            "meaningUrdu": "شعر کا ایک حصہ"
+          },
+          {
+            "term": "پگھل",
+            "meaningUrdu": "پگھلنا"
+          }
+        ]
+      },
+      {
+        "verseIndex": 12,
+        "explanationUrdu": "شاعر پوچھتا ہے کہ کیا وہاں بھی دنیاوی رشتے اور تعلقات تکلیف کا باعث بنتے ہیں جیسے یہاں کانٹے چبھتے ہیں۔",
+        "englishTranslation": "Are the ties and connections of here a torment of the soul? Are there such sharp thorns in that garden too?",
+        "difficultWords": [
+          {
+            "term": "رشتہ و پیوند",
+            "meaningUrdu": "تعلقات"
+          },
+          {
+            "term": "جان کا آزار",
+            "meaningUrdu": "جان کی تکلیف"
+          },
+          {
+            "term": "نُکیلے خار",
+            "meaningUrdu": "نوکیلے کانٹے"
+          }
+        ]
+      },
+      {
+        "verseIndex": 13,
+        "explanationUrdu": "شاعر پوچھتا ہے کہ کیا وہاں بھی انسان معاشی فکروں اور مصیبتوں سے آزاد ہے یا نہیں۔",
+        "englishTranslation": "In this world there is one livelihood and a hundred misfortunes; is the soul free from this worry in that country?",
+        "difficultWords": [
+          {
+            "term": "معیشت",
+            "meaningUrdu": "روزگار"
+          },
+          {
+            "term": "اُفتاد",
+            "meaningUrdu": "مصیبت"
+          }
+        ]
+      },
+      {
+        "verseIndex": 14,
+        "explanationUrdu": "شاعر دنیاوی زندگی کی چیزوں کا ذکر کر کے پوچھتا ہے کہ کیا وہاں بھی یہ سب چیزیں موجود ہیں۔",
+        "englishTranslation": "Is there lightning there too, is there a farmer, and is there a harvest? Are there travelers, and is there the fear of a robber?",
+        "difficultWords": [
+          {
+            "term": "دہقاں",
+            "meaningUrdu": "کسان"
+          },
+          {
+            "term": "خرمن",
+            "meaningUrdu": "فصل کا ڈھیر"
+          },
+          {
+            "term": "اندیشۂ رہزن",
+            "meaningUrdu": "لٹیرے کا ڈر"
+          }
+        ]
+      },
+      {
+        "verseIndex": 15,
+        "explanationUrdu": "شاعر پوچھتا ہے کہ کیا وہاں بھی گھر بنانے کے لیے تنکے چننے اور مٹی گارے کی فکر ہوتی ہے۔",
+        "englishTranslation": "Do they pick straws there too for the sake of a nest? Is there a worry of brick and mud for the sake of a house?",
+        "difficultWords": [
+          {
+            "term": "آشیاں",
+            "meaningUrdu": "گھونسلا"
+          },
+          {
+            "term": "خِشت و گِل",
+            "meaningUrdu": "اینٹ اور مٹی"
+          }
+        ]
+      },
+      {
+        "verseIndex": 16,
+        "explanationUrdu": "شاعر پوچھتا ہے کہ کیا وہاں بھی انسان اپنی حقیقت سے ناواقف ہیں اور کیا وہاں بھی قومیت اور قانون کے جھگڑے ہیں۔",
+        "englishTranslation": "Are humans unaware of their reality there too? Are they crazy about the distinction of nation and law?",
+        "difficultWords": [
+          {
+            "term": "اصلیّت",
+            "meaningUrdu": "حقیقت"
+          },
+          {
+            "term": "امتیازِ ملّت",
+            "meaningUrdu": "قوم کا فرق"
+          }
+        ]
+      },
+      {
+        "verseIndex": 17,
+        "explanationUrdu": "شاعر پوچھتا ہے کہ کیا وہاں بھی بلبل کی فریاد پر باغ روتا ہے اور کیا وہاں بھی دل کا درد موجود ہے۔",
+        "englishTranslation": "Does the garden not weep at the lament of the nightingale there too? Is there pain of heart there too like this world?",
+        "difficultWords": [
+          {
+            "term": "فریادِ بُلبل",
+            "meaningUrdu": "بلبل کی پکار"
+          },
+          {
+            "term": "دردِ دل",
+            "meaningUrdu": "دل کی تکلیف"
+          }
+        ]
+      },
+      {
+        "verseIndex": 18,
+        "explanationUrdu": "شاعر پوچھتا ہے کہ کیا وہ دوسری دنیا جنت ہے یا صرف آرام کی جگہ، یا پھر یہ حسنِ ازل کا بے پردہ نظارہ ہے۔",
+        "englishTranslation": "Is the garden paradise or a place of rest? Or is it the name of the unveiled face of eternal beauty?",
+        "difficultWords": [
+          {
+            "term": "فردوس",
+            "meaningUrdu": "جنت"
+          },
+          {
+            "term": "حُسنِ ازل",
+            "meaningUrdu": "ابدی خوبصورتی"
+          }
+        ]
+      },
+      {
+        "verseIndex": 19,
+        "explanationUrdu": "شاعر جہنم کے بارے میں سوال کرتا ہے کہ کیا یہ گناہوں کو جلانے کا ایک طریقہ ہے یا اس کے پیچھے کوئی اصلاحی مقصد چھپا ہے۔",
+        "englishTranslation": "Is hell a method of burning sins? Is the purpose of correction hidden in the flames of fire?",
+        "difficultWords": [
+          {
+            "term": "معصیت سوزی",
+            "meaningUrdu": "گناہوں کو جلانا"
+          },
+          {
+            "term": "تادیب",
+            "meaningUrdu": "سزا/اصلاح"
+          }
+        ]
+      },
+      {
+        "verseIndex": 20,
+        "explanationUrdu": "شاعر موت کے راز کے بارے میں پوچھتا ہے کہ کیا موت کے بعد کی زندگی پرواز کی طرح ہے یا کچھ اور۔",
+        "englishTranslation": "Is there flight in that country in exchange for movement? What is the secret of what the people of the earth call death?",
+        "difficultWords": [
+          {
+            "term": "رفتار",
+            "meaningUrdu": "چلنا"
+          },
+          {
+            "term": "پرواز",
+            "meaningUrdu": "اڑان"
+          }
+        ]
+      },
+      {
+        "verseIndex": 21,
+        "explanationUrdu": "شاعر پوچھتا ہے کہ کیا وہاں بھی انسان کا علم محدود ہے جیسے اس دنیا میں ہے، اور کیا وہاں بھی دل بے چین ہے۔",
+        "englishTranslation": "Is the existence of here the cause of the heart's restlessness? Is human knowledge limited in that land too?",
+        "difficultWords": [
+          {
+            "term": "اضطرابِ دل",
+            "meaningUrdu": "دل کی بے چینی"
+          },
+          {
+            "term": "ہست و بود",
+            "meaningUrdu": "ہونا اور رہنا"
+          }
+        ]
+      },
+      {
+        "verseIndex": 22,
+        "explanationUrdu": "شاعر دیدارِ الہیٰ کے بارے میں پوچھتا ہے کہ کیا وہاں بھی انسان دیدار کے لیے تڑپتا ہے یا وہاں بھی 'لن ترانی' کا جواب ملتا ہے۔",
+        "englishTranslation": "Does the lonely heart find satisfaction from sight too? Are the Mounts of Sinai there saying 'you will not see' too?",
+        "difficultWords": [
+          {
+            "term": "دید",
+            "meaningUrdu": "دیکھنا"
+          },
+          {
+            "term": "مہجُور",
+            "meaningUrdu": "تنہا/دور"
+          },
+          {
+            "term": "طُور",
+            "meaningUrdu": "وہ پہاڑ جہاں حضرت موسیٰ نے تجلی دیکھی"
+          }
+        ]
+      },
+      {
+        "verseIndex": 23,
+        "explanationUrdu": "شاعر پوچھتا ہے کہ کیا وہاں بھی روح کو سکون ملتا ہے یا انسان وہاں بھی سوال کرنے کے شوق میں مارا جاتا ہے۔",
+        "englishTranslation": "Is there rest for the soul in search there too? Is man a victim of the desire for inquiry there too?",
+        "difficultWords": [
+          {
+            "term": "جستجو",
+            "meaningUrdu": "تلاش"
+          },
+          {
+            "term": "قتیل",
+            "meaningUrdu": "مارا ہوا"
+          },
+          {
+            "term": "استفہام",
+            "meaningUrdu": "سوال کرنا"
+          }
+        ]
+      },
+      {
+        "verseIndex": 24,
+        "explanationUrdu": "شاعر پوچھتا ہے کہ کیا وہ دوسری دنیا بھی تاریکی سے بھری ہے یا محبت کی روشنی سے منور ہے۔",
+        "englishTranslation": "Ah! Is that country also filled with darkness? Or is it all light from the manifestation of love?",
+        "difficultWords": [
+          {
+            "term": "کِشور",
+            "meaningUrdu": "ملک"
+          },
+          {
+            "term": "تجلّی",
+            "meaningUrdu": "روشنی"
+          }
+        ]
+      },
+      {
+        "verseIndex": 25,
+        "explanationUrdu": "شاعر آخر میں کہتا ہے کہ موت انسان کے دل میں ایک کانٹے کی طرح چبھتی ہے، اور وہ قبر والوں سے اس راز کو کھولنے کی درخواست کرتا ہے۔",
+        "englishTranslation": "You tell the secret that is in this revolving dome; death is a pricking thorn in the heart of man.",
+        "difficultWords": [
+          {
+            "term": "گنبدِ گرداں",
+            "meaningUrdu": "گھومتا ہوا آسمان"
+          },
+          {
+            "term": "چُبھتا ہُوا کانٹا",
+            "meaningUrdu": "چبھنے والا کانٹا"
+          }
+        ]
+      }
+    ],
+    "reflectionQuestion": "How does the poet's use of the graveyard setting as a 'country' change the way we perceive the questions he asks about life and death?",
+    "takeaway": "The poem uses the metaphor of a dialogue with the dead to project the existential anxieties and philosophical inquiries of the living onto the afterlife, highlighting the universal human struggle for meaning.",
+    "themes": [
+      "Existentialism",
+      "Death and the Afterlife",
+      "Human Suffering",
+      "The Mystery of Existence",
+      "Spiritual Inquiry"
+    ],
+    "historicalContext": {
+      "period": "1905ء تک",
+      "place": "Unknown",
+      "summaryUrdu": "یہ نظم بانگِ درا کے پہلے حصے میں شامل ہے جو ۱۹۰۵ء تک کی شاعری پر مشتمل ہے۔",
+      "summaryEnglish": "This poem is included in the first part of Bang-e-Dara, which contains poetry written up to 1905.",
+      "confidence": "likely",
+      "sourceNote": "The collection context is verified from the provided metadata, but the specific writing date and place of this poem are not explicitly stated."
+    },
+    "editorialWarnings": [
+      "The interpretation of 'graveyard' as the setting is a common literary reading but is not explicitly stated in the text; the poem uses the term 'خُفتگانِ خاک' (those asleep in the dust).",
+      "The questions posed by the poet are rhetorical and philosophical; they should not be taken as literal inquiries about the physical state of the afterlife.",
+      "The translation of 'لن ترانی' refers to a specific Quranic event (Surah Al-A'raf, 7:143) and requires cultural knowledge to fully grasp the nuance of the poet's doubt."
+    ]
+  }
+}

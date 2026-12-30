@@ -1,0 +1,171 @@
+{
+  "schemaVersion": 1,
+  "id": "bang-e-dra-part1-ghazal-01",
+  "status": "draft",
+  "generatedAt": "2026-12-30T05:11:55.147Z",
+  "generator": {
+    "provider": "google-gemini-ai-studio",
+    "model": "gemini-3.1-flash-lite"
+  },
+  "usage": {
+    "source": "generateContent.usageMetadata",
+    "inputTokens": 838,
+    "cachedInputTokens": 0,
+    "outputTokens": 965,
+    "thinkingTokens": 0,
+    "totalTokens": 1803
+  },
+  "cost": {
+    "currency": "USD",
+    "tier": "paid-standard",
+    "inputUsd": 0.0002095,
+    "uncachedInputUsd": 0.0002095,
+    "cachedInputUsd": 0,
+    "outputUsd": 0.0014475,
+    "totalUsd": 0.001657,
+    "rates": {
+      "inputPerMillionTokens": 0.25,
+      "cachedInputPerMillionTokens": 0.025,
+      "outputPerMillionTokens": 1.5,
+      "outputIncludesThinking": true
+    },
+    "pricingCheckedOn": "2026-06-25",
+    "pricingSourceUrl": "https://ai.google.dev/gemini-api/docs/pricing"
+  },
+  "source": {
+    "id": "bang-e-dra-part1-ghazal-01",
+    "title": "گُلزارِ ہست و بود نہ بیگانہ وار دیکھ",
+    "sourceUrl": "https://www.allamaiqbal.com/poetry.php?bookbup=22&conType=ur&lang=4&lang_code=ur&orderno=50",
+    "legacySourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bang/text/part01/ghazals/01.htm",
+    "sequence": 50,
+    "section": {
+      "key": "part1-ghazal",
+      "kind": "ghazal",
+      "collection": "بانگِ درا · حصہ اول (۱۹۰۵ء تک) · غزلیات"
+    },
+    "collection": "بانگِ درا · حصہ اول (۱۹۰۵ء تک) · غزلیات",
+    "sourceChecked": true,
+    "importStatus": "reviewed_against_iqbal_academy_html",
+    "reviewNotes": [
+      "Promoted from full-book Academy import for batch generation.",
+      "Generated explanation, translation, context, and word meanings still require editorial review before public use."
+    ],
+    "lineCount": 8,
+    "comparedLineCount": 8,
+    "verses": [
+      {
+        "lines": [
+          "گُلزارِ ہست و بود نہ بیگانہ وار دیکھ",
+          "ہے دیکھنے کی چیز اسے بار بار دیکھ"
+        ]
+      },
+      {
+        "lines": [
+          "آیا ہے تُو جہاں میں مثالِ شرار دیکھ",
+          "دَم دے نہ جائے ہستیِ نا پائدار دیکھ"
+        ]
+      },
+      {
+        "lines": [
+          "مانا کہ تیری دید کے قابل نہیں ہوں میں",
+          "تُو میرا شوق دیکھ، مرا انتظار دیکھ"
+        ]
+      },
+      {
+        "lines": [
+          "کھولی ہیں ذوقِ دید نے آنکھیں تری اگر",
+          "ہر رہ گزر میں نقشِ کفِ پائے یار دیکھ"
+        ]
+      }
+    ],
+    "verification": {
+      "source": "Iqbal Academy Pakistan Unicode HTML",
+      "checkedOn": "2026-12-30",
+      "note": "Promoted from the full-book Academy import for batch generation."
+    }
+  },
+  "annotations": {
+    "verseAnnotations": [
+      {
+        "verseIndex": 0,
+        "explanationUrdu": "اس شعر میں شاعر دنیا کو ایک باغ سے تشبیہ دے رہا ہے اور نصیحت کر رہا ہے کہ اسے اجنبی بن کر نہیں بلکہ غور و فکر کے ساتھ دیکھنا چاہیے۔",
+        "englishTranslation": "Do not look at the garden of existence as a stranger; it is a thing worth seeing, so look at it again and again.",
+        "difficultWords": [
+          {
+            "term": "گُلزارِ ہست و بود",
+            "meaningUrdu": "دنیا کا باغ"
+          },
+          {
+            "term": "بیگانہ وار",
+            "meaningUrdu": "اجنبی کی طرح"
+          }
+        ]
+      },
+      {
+        "verseIndex": 1,
+        "explanationUrdu": "شاعر انسان کو اس کی زندگی کی مختصر مدت کی یاد دہانی کروا رہا ہے، جیسے چنگاری تھوڑی دیر کے لیے چمکتی ہے، انسان کی زندگی بھی ایسی ہی عارضی ہے۔",
+        "englishTranslation": "You have come into the world like a spark; look at the fleeting nature of life before it fades away.",
+        "difficultWords": [
+          {
+            "term": "مثالِ شرار",
+            "meaningUrdu": "چنگاری کی طرح"
+          },
+          {
+            "term": "ہستیِ نا پائدار",
+            "meaningUrdu": "عارضی زندگی"
+          }
+        ]
+      },
+      {
+        "verseIndex": 2,
+        "explanationUrdu": "یہاں شاعر محبوب کے سامنے اپنی عاجزی کا اظہار کر رہا ہے، کہ اگرچہ وہ خود قابلِ دید نہیں، لیکن اس کا شوق اور انتظار دیکھنے کے لائق ہے۔",
+        "englishTranslation": "Admittedly, I am not worthy of your sight, but look at my longing and look at my waiting.",
+        "difficultWords": [
+          {
+            "term": "دید",
+            "meaningUrdu": "دیکھنا"
+          },
+          {
+            "term": "شوق",
+            "meaningUrdu": "تڑپ یا خواہش"
+          }
+        ]
+      },
+      {
+        "verseIndex": 3,
+        "explanationUrdu": "شاعر کہتا ہے کہ اگر انسان کے اندر دیکھنے کا ذوق پیدا ہو جائے تو اسے ہر راستے پر محبوب کے قدموں کے نشان نظر آ سکتے ہیں۔",
+        "englishTranslation": "If the desire for sight has opened your eyes, then look for the footprints of the Beloved in every pathway.",
+        "difficultWords": [
+          {
+            "term": "ذوقِ دید",
+            "meaningUrdu": "دیکھنے کا شوق"
+          },
+          {
+            "term": "نقشِ کفِ پائے یار",
+            "meaningUrdu": "محبوب کے قدموں کے نشان"
+          }
+        ]
+      }
+    ],
+    "reflectionQuestion": "How does the poet's comparison of human life to a 'spark' change your perspective on the value of time?",
+    "takeaway": "The poem encourages a deep, appreciative engagement with the world, acknowledging both its beauty and its transient nature.",
+    "themes": [
+      "Existence",
+      "Transience",
+      "Longing",
+      "Spiritual Insight"
+    ],
+    "historicalContext": {
+      "period": "1905ء تک",
+      "place": "Unknown",
+      "summaryUrdu": "یہ کلام بانگِ درا کے پہلے حصے میں شامل ہے جو ۱۹۰۵ء تک کی شاعری پر مشتمل ہے۔",
+      "summaryEnglish": "This poem is included in the first part of Bang-e-Dra, which contains poetry written up to 1905.",
+      "confidence": "likely",
+      "sourceNote": "Context derived from the collection title provided in the metadata."
+    },
+    "editorialWarnings": [
+      "The interpretation of 'Beloved' (Yar) as a divine or human figure remains ambiguous and depends on the reader's perspective.",
+      "The historical context is based on the collection's publication range and does not specify the exact date of composition for this specific ghazal."
+    ]
+  }
+}

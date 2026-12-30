@@ -1,0 +1,512 @@
+{
+  "schemaVersion": 1,
+  "id": "bang-e-dra-part1-25",
+  "status": "draft",
+  "generatedAt": "2026-12-30T05:02:12.355Z",
+  "generator": {
+    "provider": "google-gemini-ai-studio",
+    "model": "gemini-3.1-flash-lite"
+  },
+  "usage": {
+    "source": "generateContent.usageMetadata",
+    "inputTokens": 1424,
+    "cachedInputTokens": 0,
+    "outputTokens": 3218,
+    "thinkingTokens": 0,
+    "totalTokens": 4642
+  },
+  "cost": {
+    "currency": "USD",
+    "tier": "paid-standard",
+    "inputUsd": 0.000356,
+    "uncachedInputUsd": 0.000356,
+    "cachedInputUsd": 0,
+    "outputUsd": 0.004827,
+    "totalUsd": 0.005183,
+    "rates": {
+      "inputPerMillionTokens": 0.25,
+      "cachedInputPerMillionTokens": 0.025,
+      "outputPerMillionTokens": 1.5,
+      "outputIncludesThinking": true
+    },
+    "pricingCheckedOn": "2026-06-25",
+    "pricingSourceUrl": "https://ai.google.dev/gemini-api/docs/pricing"
+  },
+  "source": {
+    "id": "bang-e-dra-part1-25",
+    "title": "اِنسان اور بزمِ قُدرت",
+    "sourceUrl": "https://www.allamaiqbal.com/poetry.php?bookbup=22&conType=ur&lang=4&lang_code=ur&orderno=25",
+    "legacySourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bang/text/part01/25.htm",
+    "sequence": 25,
+    "section": {
+      "key": "part1",
+      "kind": "poem",
+      "collection": "بانگِ درا · حصہ اول (۱۹۰۵ء تک)"
+    },
+    "collection": "بانگِ درا · حصہ اول (۱۹۰۵ء تک)",
+    "sourceChecked": true,
+    "importStatus": "reviewed_against_iqbal_academy_html",
+    "reviewNotes": [
+      "Promoted from full-book Academy import for batch generation.",
+      "Generated explanation, translation, context, and word meanings still require editorial review before public use."
+    ],
+    "lineCount": 40,
+    "comparedLineCount": 40,
+    "verses": [
+      {
+        "lines": [
+          "صبح خورشیدِ دُرَخشاں کو جو دیکھا میں نے",
+          "بزمِ معمورۂ ہستی سے یہ پُوچھا میں نے"
+        ],
+        "stanza": 1
+      },
+      {
+        "lines": [
+          "پرتوِ مہر کے دم سے ہے اُجالا تیرا",
+          "سیمِ سیّال ہے پانی ترے دریاؤں کا"
+        ],
+        "stanza": 1
+      },
+      {
+        "lines": [
+          "مہر نے نور کا زیور تجھے پہنایا ہے",
+          "تیری محفل کو اسی شمع نے چمکایا ہے"
+        ],
+        "stanza": 1
+      },
+      {
+        "lines": [
+          "گُل و گُلزار ترے خُلد کی تصویریں ہیں",
+          "یہ سبھی سُورۂ ’وَالشمَّس‘ کی تفسیریں ہیں"
+        ],
+        "stanza": 1
+      },
+      {
+        "lines": [
+          "سُرخ پوشاک ہے پھُولوں کی، درختوں کی ہری",
+          "تیری محفل میں کوئی سبز، کوئی لال پری"
+        ],
+        "stanza": 1
+      },
+      {
+        "lines": [
+          "ہے ترے خیمۂ گردُوں کی طِلائی جھالر",
+          "بدلیاں لال سی آتی ہیں اُفق پر جو نظر"
+        ],
+        "stanza": 1
+      },
+      {
+        "lines": [
+          "کیا بھلی لگتی ہے آنکھوں کو شفق کی لالی",
+          "مئے گُلرنگ خُمِ شام میں تُو نے ڈالی"
+        ],
+        "stanza": 1
+      },
+      {
+        "lines": [
+          "رُتبہ تیرا ہے بڑا، شان بڑی ہے تیری",
+          "پردۂ نور میں مستور ہے ہر شے تیری"
+        ],
+        "stanza": 1
+      },
+      {
+        "lines": [
+          "صبح اک گیت سراپا ہے تری سطوت کا",
+          "زیرِ خورشید نشاں تک بھی نہیں ظلمت کا"
+        ],
+        "stanza": 1
+      },
+      {
+        "lines": [
+          "مَیں بھی آباد ہوں اس نور کی بستی میں مگر",
+          "جل گیا پھر مری تقدیر کا اختر کیونکر؟"
+        ],
+        "stanza": 1
+      },
+      {
+        "lines": [
+          "نور سے دُور ہوں ظلمت میں گرفتار ہوں میں",
+          "کیوں سیَہ روز، سیَہ بخت، سیَہ کار ہوں میں؟"
+        ],
+        "stanza": 1
+      },
+      {
+        "lines": [
+          "مَیں یہ کہتا تھا کہ آواز کہیں سے آئی",
+          "بامِ گردُوں سے و یا صحنِ زمیں سے آئی"
+        ],
+        "stanza": 2
+      },
+      {
+        "lines": [
+          "ہے ترے نور سے وابستہ مری بود و نبود",
+          "باغباں ہے تری ہستی پئے گُلزارِ وجود"
+        ],
+        "stanza": 2
+      },
+      {
+        "lines": [
+          "انجمن حُسن کی ہے تُو، تری تصویر ہوں میں",
+          "عشق کا تُو ہے صحیفہ، تری تفسیر ہوں میں"
+        ],
+        "stanza": 2
+      },
+      {
+        "lines": [
+          "میرے بگڑے ہوئے کاموں کو بنایا تُو نے",
+          "بار جو مجھ سے نہ اٹھّا وہ اُٹھایا تُو نے"
+        ],
+        "stanza": 2
+      },
+      {
+        "lines": [
+          "نورِ خورشید کی محتاج ہے ہستی میری",
+          "اور بے منّتِ خورشید چمک ہے تری"
+        ],
+        "stanza": 2
+      },
+      {
+        "lines": [
+          "ہو نہ خورشید تو ویراں ہو گُلستاں میرا",
+          "منزلِ عیش کی جا نام ہو زنداں میرا"
+        ],
+        "stanza": 2
+      },
+      {
+        "lines": [
+          "آہ، اے رازِ عیاں کے نہ سمجھے والے!",
+          "حلقۂ دامِ تمنّا میں اُلجھنے والے"
+        ],
+        "stanza": 2
+      },
+      {
+        "lines": [
+          "ہائے غفلت کہ تری آنکھ ہے پابندِ مجاز",
+          "ناز زیبا تھا تجھے، تُو ہے مگر گرمِ نیاز"
+        ],
+        "stanza": 2
+      },
+      {
+        "lines": [
+          "تُو اگر اپنی حقیقت سے خبردار رہے",
+          "نہ سیَہ روز رہے پھر نہ سیَہ کار رہے"
+        ],
+        "stanza": 2
+      }
+    ],
+    "verification": {
+      "source": "Iqbal Academy Pakistan Unicode HTML",
+      "checkedOn": "2026-12-30",
+      "note": "Promoted from the full-book Academy import for batch generation."
+    }
+  },
+  "annotations": {
+    "verseAnnotations": [
+      {
+        "verseIndex": 0,
+        "explanationUrdu": "شاعر نے جب صبح کے وقت چمکتے ہوئے سورج کو دیکھا تو کائنات کی محفل سے ایک سوال کیا۔",
+        "englishTranslation": "When I saw the radiant sun in the morning, I asked the populated assembly of existence this.",
+        "difficultWords": [
+          {
+            "term": "خورشیدِ دُرَخشاں",
+            "meaningUrdu": "چمکتا ہوا سورج"
+          },
+          {
+            "term": "بزمِ معمورۂ ہستی",
+            "meaningUrdu": "کائنات کی آباد محفل"
+          }
+        ]
+      },
+      {
+        "verseIndex": 1,
+        "explanationUrdu": "یہاں سورج کی روشنی کی اہمیت بیان کی گئی ہے کہ کائنات کا حسن اسی سے ہے اور دریاؤں کا پانی چاندی کی طرح بہتا ہے۔",
+        "englishTranslation": "Your brightness is due to the reflection of the sun; the water of your rivers is like flowing silver.",
+        "difficultWords": [
+          {
+            "term": "پرتوِ مہر",
+            "meaningUrdu": "سورج کی روشنی"
+          },
+          {
+            "term": "سیمِ سیّال",
+            "meaningUrdu": "بہتی ہوئی چاندی"
+          }
+        ]
+      },
+      {
+        "verseIndex": 2,
+        "explanationUrdu": "سورج کو ایک شمع سے تشبیہ دی گئی ہے جس نے کائنات کی محفل کو روشن اور خوبصورت بنایا ہے۔",
+        "englishTranslation": "The sun has adorned you with the ornament of light; this very candle has made your assembly shine.",
+        "difficultWords": [
+          {
+            "term": "مہر",
+            "meaningUrdu": "سورج"
+          },
+          {
+            "term": "زیور",
+            "meaningUrdu": "گہنا"
+          }
+        ]
+      },
+      {
+        "verseIndex": 3,
+        "explanationUrdu": "دنیا کے باغات کو جنت کی تصویر اور سورج کی روشنی کو قرآن کی سورۃ الشمس کی تفسیر قرار دیا گیا ہے۔",
+        "englishTranslation": "Your flowers and gardens are images of paradise; all these are interpretations of the Surah 'Al-Shams'.",
+        "difficultWords": [
+          {
+            "term": "خُلد",
+            "meaningUrdu": "جنت"
+          },
+          {
+            "term": "تفسیریں",
+            "meaningUrdu": "تشریحیں"
+          }
+        ]
+      },
+      {
+        "verseIndex": 4,
+        "explanationUrdu": "فطرت کے رنگوں کو ایک محفل کے لباس سے تشبیہ دی گئی ہے جہاں ہر طرف رنگ برنگے پھول اور پتے ہیں۔",
+        "englishTranslation": "The flowers wear red garments, the trees are green; in your assembly, there is some green, some red fairy.",
+        "difficultWords": [
+          {
+            "term": "سُرخ پوشاک",
+            "meaningUrdu": "لال لباس"
+          },
+          {
+            "term": "لال پری",
+            "meaningUrdu": "سرخ رنگ کی پری"
+          }
+        ]
+      },
+      {
+        "verseIndex": 5,
+        "explanationUrdu": "آسمان کو ایک خیمہ اور افق پر نظر آنے والی سرخی کو اس کی سنہری جھالر سے تشبیہ دی گئی ہے۔",
+        "englishTranslation": "There is a golden fringe on your tent of the sky; red clouds appear on the horizon.",
+        "difficultWords": [
+          {
+            "term": "خیمۂ گردُوں",
+            "meaningUrdu": "آسمان کا خیمہ"
+          },
+          {
+            "term": "طِلائی جھالر",
+            "meaningUrdu": "سنہری جھالر"
+          }
+        ]
+      },
+      {
+        "verseIndex": 6,
+        "explanationUrdu": "شام کے وقت آسمان پر پھیلنے والی سرخی کو ایک پیالے میں بھری ہوئی شراب سے تشبیہ دی گئی ہے۔",
+        "englishTranslation": "How pleasant the redness of the twilight looks to the eyes; you have poured rose-colored wine into the vessel of evening.",
+        "difficultWords": [
+          {
+            "term": "شفق",
+            "meaningUrdu": "شام کی سرخی"
+          },
+          {
+            "term": "مئے گُلرنگ",
+            "meaningUrdu": "گلابی رنگ کی شراب"
+          }
+        ]
+      },
+      {
+        "verseIndex": 7,
+        "explanationUrdu": "کائنات کی ہر چیز خدا کے نور کے پردے میں چھپی ہوئی ہے، جس سے اس کی عظمت ظاہر ہوتی ہے۔",
+        "englishTranslation": "Your rank is high, your glory is great; everything of yours is hidden in a veil of light.",
+        "difficultWords": [
+          {
+            "term": "مستور",
+            "meaningUrdu": "چھپا ہوا"
+          }
+        ]
+      },
+      {
+        "verseIndex": 8,
+        "explanationUrdu": "صبح کا وقت خدا کی قدرت اور عظمت کا گیت گاتا ہے جہاں سورج کی موجودگی میں اندھیرا نہیں رہتا۔",
+        "englishTranslation": "Morning is a song of your majesty; under the sun, there is not even a sign of darkness.",
+        "difficultWords": [
+          {
+            "term": "سطوت",
+            "meaningUrdu": "دبدبہ"
+          },
+          {
+            "term": "ظلمت",
+            "meaningUrdu": "اندھیرا"
+          }
+        ]
+      },
+      {
+        "verseIndex": 9,
+        "explanationUrdu": "شاعر خود کو اس نورانی بستی کا حصہ سمجھتا ہے لیکن اپنی بدقسمتی پر حیران ہے۔",
+        "englishTranslation": "I too am settled in this city of light, but how did the star of my destiny burn?",
+        "difficultWords": [
+          {
+            "term": "تقدیر کا اختر",
+            "meaningUrdu": "قسمت کا ستارہ"
+          }
+        ]
+      },
+      {
+        "verseIndex": 10,
+        "explanationUrdu": "شاعر اپنی تاریک زندگی اور گناہوں پر افسوس کا اظہار کر رہا ہے۔",
+        "englishTranslation": "I am far from light, I am trapped in darkness; why am I dark-day, dark-fated, dark-deeded?",
+        "difficultWords": [
+          {
+            "term": "سیَہ روز",
+            "meaningUrdu": "بدقسمت"
+          },
+          {
+            "term": "سیَہ کار",
+            "meaningUrdu": "گنہگار"
+          }
+        ]
+      },
+      {
+        "verseIndex": 11,
+        "explanationUrdu": "شاعر جب یہ سوال کر رہا تھا تو اسے کہیں سے جواب کی آواز آئی۔",
+        "englishTranslation": "I was saying this when a voice came from somewhere; whether from the roof of the sky or the courtyard of the earth.",
+        "difficultWords": [
+          {
+            "term": "بامِ گردُوں",
+            "meaningUrdu": "آسمان کی چھت"
+          }
+        ]
+      },
+      {
+        "verseIndex": 12,
+        "explanationUrdu": "آواز دینے والا کہتا ہے کہ تیرا وجود خدا کے نور سے وابستہ ہے اور وہی اس کائنات کا باغبان ہے۔",
+        "englishTranslation": "My existence and non-existence are dependent on your light; you are the gardener for the garden of existence.",
+        "difficultWords": [
+          {
+            "term": "بود و نبود",
+            "meaningUrdu": "ہونا اور نہ ہونا"
+          },
+          {
+            "term": "باغباں",
+            "meaningUrdu": "مالی"
+          }
+        ]
+      },
+      {
+        "verseIndex": 13,
+        "explanationUrdu": "یہاں انسان اور خدا کے تعلق کو حسن اور اس کی تصویر کے طور پر بیان کیا گیا ہے۔",
+        "englishTranslation": "You are the assembly of beauty, I am your image; you are the scripture of love, I am your interpretation.",
+        "difficultWords": [
+          {
+            "term": "انجمن",
+            "meaningUrdu": "محفل"
+          },
+          {
+            "term": "صحیفہ",
+            "meaningUrdu": "کتاب"
+          }
+        ]
+      },
+      {
+        "verseIndex": 14,
+        "explanationUrdu": "خدا کی مدد کا ذکر ہے کہ اس نے انسان کے مشکل کاموں کو آسان بنایا۔",
+        "englishTranslation": "You have mended my ruined works; you have lifted the burden that I could not lift.",
+        "difficultWords": [
+          {
+            "term": "بگڑے ہوئے کام",
+            "meaningUrdu": "خراب کام"
+          }
+        ]
+      },
+      {
+        "verseIndex": 15,
+        "explanationUrdu": "انسان کی ہستی سورج کی محتاج ہے لیکن خدا کی چمک کسی کی محتاج نہیں۔",
+        "englishTranslation": "My existence is dependent on the light of the sun; and your radiance is without the favor of the sun.",
+        "difficultWords": [
+          {
+            "term": "محتاج",
+            "meaningUrdu": "ضرورت مند"
+          },
+          {
+            "term": "بے منّتِ خورشید",
+            "meaningUrdu": "سورج کے احسان کے بغیر"
+          }
+        ]
+      },
+      {
+        "verseIndex": 16,
+        "explanationUrdu": "اگر سورج نہ ہو تو دنیا ویران ہو جائے گی اور زندگی قید خانے جیسی ہو جائے گی۔",
+        "englishTranslation": "If there were no sun, my garden would be desolate; the place of happiness would be named a prison for me.",
+        "difficultWords": [
+          {
+            "term": "ویراں",
+            "meaningUrdu": "اجڑا ہوا"
+          },
+          {
+            "term": "زنداں",
+            "meaningUrdu": "قید خانہ"
+          }
+        ]
+      },
+      {
+        "verseIndex": 17,
+        "explanationUrdu": "انسان کو مخاطب کر کے کہا گیا ہے کہ وہ حقیقت کو نہیں سمجھتا اور خواہشات کے جال میں پھنسا ہوا ہے۔",
+        "englishTranslation": "Ah, O you who do not understand the manifest secret! O you who get entangled in the circle of the net of desire.",
+        "difficultWords": [
+          {
+            "term": "رازِ عیاں",
+            "meaningUrdu": "ظاہر راز"
+          },
+          {
+            "term": "دامِ تمنّا",
+            "meaningUrdu": "خواہش کا جال"
+          }
+        ]
+      },
+      {
+        "verseIndex": 18,
+        "explanationUrdu": "انسان کی غفلت پر افسوس کیا گیا ہے کہ وہ ظاہری چیزوں میں الجھا ہوا ہے اور اپنی اصلیت سے دور ہے۔",
+        "englishTranslation": "Alas for the negligence that your eye is bound to the metaphorical; pride was becoming for you, but you are warm in supplication.",
+        "difficultWords": [
+          {
+            "term": "پابندِ مجاز",
+            "meaningUrdu": "ظاہری چیزوں کا قیدی"
+          },
+          {
+            "term": "گرمِ نیاز",
+            "meaningUrdu": "التجا میں مصروف"
+          }
+        ]
+      },
+      {
+        "verseIndex": 19,
+        "explanationUrdu": "اگر انسان اپنی حقیقت کو پہچان لے تو اس کی زندگی سے تاریکی ختم ہو سکتی ہے۔",
+        "englishTranslation": "If you remain aware of your reality; then you would neither remain dark-day nor dark-deeded.",
+        "difficultWords": [
+          {
+            "term": "حقیقت",
+            "meaningUrdu": "اصل"
+          },
+          {
+            "term": "خبردار",
+            "meaningUrdu": "واقف"
+          }
+        ]
+      }
+    ],
+    "reflectionQuestion": "How does the poet contrast the physical light of the sun with the spiritual light of the Creator in this poem?",
+    "takeaway": "The poem suggests that human suffering and darkness arise from a lack of self-awareness and an over-attachment to the material world, whereas true existence is derived from a connection with the Divine.",
+    "themes": [
+      "Nature as a reflection of Divine power",
+      "The contrast between light and darkness",
+      "Human ignorance and spiritual awakening",
+      "The relationship between the Creator and the created"
+    ],
+    "historicalContext": {
+      "period": "1905ء تک",
+      "place": "Unknown",
+      "summaryUrdu": "یہ نظم بانگِ درا کے پہلے حصے میں شامل ہے، جو اقبال کی ابتدائی شاعری کا مجموعہ ہے۔",
+      "summaryEnglish": "This poem is included in the first part of Bang-e-Dara, which is a collection of Iqbal's early poetry.",
+      "confidence": "likely",
+      "sourceNote": "Context derived from the collection title provided in the metadata."
+    },
+    "editorialWarnings": [
+      "The interpretation of the 'voice' as the Creator is a common literary reading but remains an interpretation.",
+      "The distinction between 'majazi' (metaphorical) and 'haqiqi' (real) is a philosophical framework applied to the text and not explicitly defined by the poet within these lines.",
+      "The poem's exact date of composition is not provided in the source metadata."
+    ]
+  }
+}

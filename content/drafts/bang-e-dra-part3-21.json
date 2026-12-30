@@ -1,0 +1,208 @@
+{
+  "schemaVersion": 1,
+  "id": "bang-e-dra-part3-21",
+  "status": "draft",
+  "generatedAt": "2026-12-30T05:31:44.600Z",
+  "generator": {
+    "provider": "google-gemini-ai-studio",
+    "model": "gemini-3.1-flash-lite"
+  },
+  "usage": {
+    "source": "generateContent.usageMetadata",
+    "inputTokens": 863,
+    "cachedInputTokens": 0,
+    "outputTokens": 1200,
+    "thinkingTokens": 0,
+    "totalTokens": 2063
+  },
+  "cost": {
+    "currency": "USD",
+    "tier": "paid-standard",
+    "inputUsd": 0.00021575,
+    "uncachedInputUsd": 0.00021575,
+    "cachedInputUsd": 0,
+    "outputUsd": 0.0018,
+    "totalUsd": 0.00201575,
+    "rates": {
+      "inputPerMillionTokens": 0.25,
+      "cachedInputPerMillionTokens": 0.025,
+      "outputPerMillionTokens": 1.5,
+      "outputIncludesThinking": true
+    },
+    "pricingCheckedOn": "2026-06-25",
+    "pricingSourceUrl": "https://ai.google.dev/gemini-api/docs/pricing"
+  },
+  "source": {
+    "id": "bang-e-dra-part3-21",
+    "title": "انسان",
+    "sourceUrl": "https://www.allamaiqbal.com/poetry.php?bookbup=22&conType=ur&lang=4&lang_code=ur&orderno=114",
+    "legacySourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bang/text/part03/21.htm",
+    "sequence": 114,
+    "section": {
+      "key": "part3",
+      "kind": "poem",
+      "collection": "بانگِ درا · حصہ سوم (۱۹۰۸ء سے)"
+    },
+    "collection": "بانگِ درا · حصہ سوم (۱۹۰۸ء سے)",
+    "sourceChecked": true,
+    "importStatus": "reviewed_against_iqbal_academy_html",
+    "reviewNotes": [
+      "Promoted from full-book Academy import for batch generation.",
+      "Generated explanation, translation, context, and word meanings still require editorial review before public use."
+    ],
+    "lineCount": 10,
+    "comparedLineCount": 10,
+    "verses": [
+      {
+        "lines": [
+          "منظر چَمنِستاں کے زیبا ہوں کہ نازیبا",
+          "محرومِ عمل نرگس مجبورِ تماشا ہے"
+        ]
+      },
+      {
+        "lines": [
+          "رفتار کی لذّت کا احساس نہیں اس کو",
+          "فطرت ہی صنوبر کی محرومِ تمنّا ہے"
+        ]
+      },
+      {
+        "lines": [
+          "تسلیم کی خُوگر ہے جو چیز ہے دُنیا میں",
+          "انسان کی ہر قوّت سرگرمِ تقاضا ہے"
+        ]
+      },
+      {
+        "lines": [
+          "اس ذرّے کو رہتی ہے وسعت کی ہوس ہر دم",
+          "یہ ذرّہ نہیں، شاید سِمٹا ہُوا صحرا ہے"
+        ]
+      },
+      {
+        "lines": [
+          "چاہے تو بدل ڈالے ہیئت چَمنِستاں کی",
+          "یہ ہستیِ دانا ہے، بِینا ہے، توانا ہے"
+        ]
+      }
+    ],
+    "verification": {
+      "source": "Iqbal Academy Pakistan Unicode HTML",
+      "checkedOn": "2026-12-30",
+      "note": "Promoted from the full-book Academy import for batch generation."
+    }
+  },
+  "annotations": {
+    "verseAnnotations": [
+      {
+        "verseIndex": 0,
+        "explanationUrdu": "اس شعر میں شاعر نرگس کے پھول کی مثال دے کر یہ بتاتا ہے کہ کائنات کی دوسری چیزیں عمل کرنے سے قاصر ہیں اور صرف دیکھنے تک محدود ہیں۔",
+        "englishTranslation": "Whether the scenes of the garden are beautiful or ugly, the narcissus is deprived of action and compelled to merely watch.",
+        "difficultWords": [
+          {
+            "term": "چَمنِستاں",
+            "meaningUrdu": "باغ"
+          },
+          {
+            "term": "زیبا",
+            "meaningUrdu": "خوبصورت"
+          },
+          {
+            "term": "محرومِ عمل",
+            "meaningUrdu": "عمل سے خالی"
+          }
+        ]
+      },
+      {
+        "verseIndex": 1,
+        "explanationUrdu": "صنوبر کے درخت کی مثال سے یہ واضح کیا گیا ہے کہ کچھ چیزیں اپنی فطرت کے اعتبار سے خواہش اور حرکت سے عاری ہیں۔",
+        "englishTranslation": "It has no sense of the pleasure of movement; the very nature of the cypress is devoid of desire.",
+        "difficultWords": [
+          {
+            "term": "صنوبر",
+            "meaningUrdu": "ایک قسم کا درخت"
+          },
+          {
+            "term": "محرومِ تمنّا",
+            "meaningUrdu": "خواہش سے خالی"
+          }
+        ]
+      },
+      {
+        "verseIndex": 2,
+        "explanationUrdu": "یہاں انسان اور کائنات کے باقی اجزاء کے درمیان فرق بیان کیا گیا ہے کہ دنیا کی ہر چیز ساکن ہے جبکہ انسان مسلسل جستجو میں رہتا ہے۔",
+        "englishTranslation": "Everything in the world is accustomed to submission, while every power of man is busy with demands.",
+        "difficultWords": [
+          {
+            "term": "تسلیم",
+            "meaningUrdu": "مان لینا"
+          },
+          {
+            "term": "خُوگر",
+            "meaningUrdu": "عادی"
+          },
+          {
+            "term": "سرگرمِ تقاضا",
+            "meaningUrdu": "مطالبہ کرنے میں مصروف"
+          }
+        ]
+      },
+      {
+        "verseIndex": 3,
+        "explanationUrdu": "انسان کی فطرت میں وسعت کی خواہش کو ایک ذرے اور صحرا کی تشبیہ سے سمجھایا گیا ہے کہ انسان بظاہر چھوٹا ہے مگر اس کی صلاحیتیں لامحدود ہیں۔",
+        "englishTranslation": "This particle constantly longs for vastness; it is not a particle, perhaps it is a folded desert.",
+        "difficultWords": [
+          {
+            "term": "ذرّے",
+            "meaningUrdu": "چھوٹا سا ٹکڑا"
+          },
+          {
+            "term": "وسعت",
+            "meaningUrdu": "پھیلاؤ"
+          }
+        ]
+      },
+      {
+        "verseIndex": 4,
+        "explanationUrdu": "آخری شعر میں انسان کی قوتِ ارادی اور اس کی صلاحیتوں کا ذکر ہے کہ وہ اپنی عقل اور طاقت سے دنیا کو بدلنے کی قدرت رکھتا ہے۔",
+        "englishTranslation": "If he wishes, he can change the form of the garden; this being is wise, perceptive, and powerful.",
+        "difficultWords": [
+          {
+            "term": "ہیئت",
+            "meaningUrdu": "شکل و صورت"
+          },
+          {
+            "term": "دانا",
+            "meaningUrdu": "عقلمند"
+          },
+          {
+            "term": "بِینا",
+            "meaningUrdu": "دیکھنے والا"
+          },
+          {
+            "term": "توانا",
+            "meaningUrdu": "طاقتور"
+          }
+        ]
+      }
+    ],
+    "reflectionQuestion": "How does the poet contrast the static nature of the natural world with the dynamic potential of human beings?",
+    "takeaway": "The poem highlights the unique human capacity for desire, action, and transformation, distinguishing humanity from the rest of the passive natural world.",
+    "themes": [
+      "Human potential",
+      "Nature vs Humanity",
+      "Ambition",
+      "Action"
+    ],
+    "historicalContext": {
+      "period": "1908ء سے",
+      "place": "Unknown",
+      "summaryUrdu": "یہ نظم بانگِ درا کے تیسرے حصے میں شامل ہے جو 1908ء کے بعد کے کلام پر مشتمل ہے۔",
+      "summaryEnglish": "This poem is included in the third part of Bang-e-Dara, which consists of works from 1908 onwards.",
+      "confidence": "likely",
+      "sourceNote": "Context derived from the collection title provided in the source metadata."
+    },
+    "editorialWarnings": [
+      "The interpretation of 'humanity' as a superior force is a common reading but remains a subjective literary analysis.",
+      "The specific date and place of composition for this individual poem are not explicitly stated in the metadata beyond the collection's general timeframe."
+    ]
+  }
+}

@@ -1,0 +1,162 @@
+{
+  "schemaVersion": 1,
+  "id": "bang-e-dra-part3-zarifana-20",
+  "status": "draft",
+  "generatedAt": "2026-12-30T05:56:21.559Z",
+  "generator": {
+    "provider": "google-gemini-ai-studio",
+    "model": "gemini-3.1-flash-lite"
+  },
+  "usage": {
+    "source": "generateContent.usageMetadata",
+    "inputTokens": 800,
+    "cachedInputTokens": 0,
+    "outputTokens": 902,
+    "thinkingTokens": 0,
+    "totalTokens": 1702
+  },
+  "cost": {
+    "currency": "USD",
+    "tier": "paid-standard",
+    "inputUsd": 0.0002,
+    "uncachedInputUsd": 0.0002,
+    "cachedInputUsd": 0,
+    "outputUsd": 0.001353,
+    "totalUsd": 0.0015530000000000001,
+    "rates": {
+      "inputPerMillionTokens": 0.25,
+      "cachedInputPerMillionTokens": 0.025,
+      "outputPerMillionTokens": 1.5,
+      "outputIncludesThinking": true
+    },
+    "pricingCheckedOn": "2026-06-25",
+    "pricingSourceUrl": "https://ai.google.dev/gemini-api/docs/pricing"
+  },
+  "source": {
+    "id": "bang-e-dra-part3-zarifana-20",
+    "title": "رات مچھّر نے کہہ دیا مجھ سے",
+    "sourceUrl": "https://www.allamaiqbal.com/poetry.php?bookbup=22&conType=ur&lang=4&lang_code=ur&orderno=191",
+    "legacySourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bang/text/part03/Zarifana/20.htm",
+    "sequence": 191,
+    "section": {
+      "key": "part3-zarifana",
+      "kind": "zarifana",
+      "collection": "بانگِ درا · حصہ سوم (۱۹۰۸ء سے) · ظریفانہ"
+    },
+    "collection": "بانگِ درا · حصہ سوم (۱۹۰۸ء سے) · ظریفانہ",
+    "sourceChecked": true,
+    "importStatus": "reviewed_against_iqbal_academy_html",
+    "reviewNotes": [
+      "Promoted from full-book Academy import for batch generation.",
+      "Generated explanation, translation, context, and word meanings still require editorial review before public use."
+    ],
+    "lineCount": 6,
+    "comparedLineCount": 6,
+    "verses": [
+      {
+        "lines": [
+          "رات مچھّر نے کہہ دیا مجھ سے",
+          "ماجرا اپنی ناتمامی کا"
+        ]
+      },
+      {
+        "lines": [
+          "مجھ کو دیتے ہیں ایک بُوند لہُو",
+          "صِلہ شب بھر کی تشنہ کامی کا"
+        ]
+      },
+      {
+        "lines": [
+          "اور یہ بِسوہ دار، بے زحمت",
+          "پی گیا سب لہُو اسامی کا"
+        ]
+      }
+    ],
+    "verification": {
+      "source": "Iqbal Academy Pakistan Unicode HTML",
+      "checkedOn": "2026-12-30",
+      "note": "Promoted from the full-book Academy import for batch generation."
+    }
+  },
+  "annotations": {
+    "verseAnnotations": [
+      {
+        "verseIndex": 0,
+        "explanationUrdu": "اس شعر میں شاعر ایک مچھر کی زبانی اس کی زندگی کی ادھوری کہانی بیان کر رہا ہے۔ یہ ایک طنزیہ انداز ہے جس میں مچھر اپنی تکلیف کا اظہار کر رہا ہے۔",
+        "englishTranslation": "At night, the mosquito said to me, the story of its incompleteness.",
+        "difficultWords": [
+          {
+            "term": "مچھّر",
+            "meaningUrdu": "ایک چھوٹا اڑنے والا کیڑا"
+          },
+          {
+            "term": "ماجرا",
+            "meaningUrdu": "واقعہ یا کہانی"
+          },
+          {
+            "term": "ناتمامی",
+            "meaningUrdu": "ادھورا پن"
+          }
+        ]
+      },
+      {
+        "verseIndex": 1,
+        "explanationUrdu": "مچھر شکایت کر رہا ہے کہ اسے رات بھر کی پیاس بجھانے کے بدلے میں صرف ایک قطرہ خون ملتا ہے، جو اس کی محنت کا بہت کم صلہ ہے۔",
+        "englishTranslation": "They give me one drop of blood, as a reward for a whole night of thirst.",
+        "difficultWords": [
+          {
+            "term": "بُوند",
+            "meaningUrdu": "قطرہ"
+          },
+          {
+            "term": "صِلہ",
+            "meaningUrdu": "بدلہ یا انعام"
+          },
+          {
+            "term": "تشنہ کامی",
+            "meaningUrdu": "پیاسا رہنا"
+          }
+        ]
+      },
+      {
+        "verseIndex": 2,
+        "explanationUrdu": "یہاں مچھر کو ایک ایسے شخص سے تشبیہ دی گئی ہے جو بغیر کسی محنت کے دوسروں کی کمائی یا خون چوس لیتا ہے۔ یہ معاشرتی استحصال پر ایک طنزیہ تبصرہ ہو سکتا ہے۔",
+        "englishTranslation": "And this parasite, without effort, drank all the blood of the subject.",
+        "difficultWords": [
+          {
+            "term": "بِسوہ دار",
+            "meaningUrdu": "پرجیوی یا دوسروں پر پلنے والا"
+          },
+          {
+            "term": "بے زحمت",
+            "meaningUrdu": "بغیر محنت کے"
+          },
+          {
+            "term": "اسامی",
+            "meaningUrdu": "شخص یا جس کا خون چوسا گیا"
+          }
+        ]
+      }
+    ],
+    "reflectionQuestion": "How does the poet use the perspective of a mosquito to comment on human social structures and exploitation?",
+    "takeaway": "The poem uses humor and the persona of a mosquito to highlight the irony of parasitic relationships and the imbalance of effort versus reward.",
+    "themes": [
+      "Satire",
+      "Social critique",
+      "Exploitation",
+      "Nature"
+    ],
+    "historicalContext": {
+      "period": "1908 onwards",
+      "place": "Unknown",
+      "summaryUrdu": "یہ نظم بانگِ درا کے تیسرے حصے 'ظریفانہ' میں شامل ہے جو ۱۹۰۸ء کے بعد کے کلام پر مشتمل ہے۔",
+      "summaryEnglish": "This poem is included in the third part of Bang-e-Dara titled 'Zarifana', which contains works written from 1908 onwards.",
+      "confidence": "likely",
+      "sourceNote": "Context derived from the collection title and publication metadata provided."
+    },
+    "editorialWarnings": [
+      "The interpretation of 'اسامی' as a victim of exploitation is a common literary reading but remains an interpretation.",
+      "The poem is categorized under 'Zarifana' (humorous/satirical), so the literal biological accuracy of the mosquito's behavior is secondary to the poetic intent."
+    ]
+  }
+}

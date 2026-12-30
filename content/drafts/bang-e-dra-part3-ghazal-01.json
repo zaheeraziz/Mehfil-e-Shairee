@@ -1,0 +1,202 @@
+{
+  "schemaVersion": 1,
+  "id": "bang-e-dra-part3-ghazal-01",
+  "status": "draft",
+  "generatedAt": "2026-12-30T05:44:42.256Z",
+  "generator": {
+    "provider": "google-gemini-ai-studio",
+    "model": "gemini-3.1-flash-lite"
+  },
+  "usage": {
+    "source": "generateContent.usageMetadata",
+    "inputTokens": 943,
+    "cachedInputTokens": 0,
+    "outputTokens": 1418,
+    "thinkingTokens": 0,
+    "totalTokens": 2361
+  },
+  "cost": {
+    "currency": "USD",
+    "tier": "paid-standard",
+    "inputUsd": 0.00023575,
+    "uncachedInputUsd": 0.00023575,
+    "cachedInputUsd": 0,
+    "outputUsd": 0.002127,
+    "totalUsd": 0.00236275,
+    "rates": {
+      "inputPerMillionTokens": 0.25,
+      "cachedInputPerMillionTokens": 0.025,
+      "outputPerMillionTokens": 1.5,
+      "outputIncludesThinking": true
+    },
+    "pricingCheckedOn": "2026-06-25",
+    "pricingSourceUrl": "https://ai.google.dev/gemini-api/docs/pricing"
+  },
+  "source": {
+    "id": "bang-e-dra-part3-ghazal-01",
+    "title": "اے بادِ صبا! کملی والےؐ سے جا کہیو پیغام مرا",
+    "sourceUrl": "https://www.allamaiqbal.com/poetry.php?bookbup=22&conType=ur&lang=4&lang_code=ur&orderno=164",
+    "legacySourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bang/text/part03/Ghazals/01.htm",
+    "sequence": 164,
+    "section": {
+      "key": "part3-ghazal",
+      "kind": "ghazal",
+      "collection": "بانگِ درا · حصہ سوم (۱۹۰۸ء سے) · غزلیات"
+    },
+    "collection": "بانگِ درا · حصہ سوم (۱۹۰۸ء سے) · غزلیات",
+    "sourceChecked": true,
+    "importStatus": "reviewed_against_iqbal_academy_html",
+    "reviewNotes": [
+      "Promoted from full-book Academy import for batch generation.",
+      "Generated explanation, translation, context, and word meanings still require editorial review before public use."
+    ],
+    "lineCount": 10,
+    "comparedLineCount": 10,
+    "verses": [
+      {
+        "lines": [
+          "اے بادِ صبا! کملی والےؐ سے جا کہیو پیغام مرا",
+          "قبضے سے اُمّت بیچاری کے دِیں بھی گیا، دنیا بھی گئی"
+        ]
+      },
+      {
+        "lines": [
+          "یہ موجِ پریشاں خاطر کو پیغام لبِ ساحل نے دیا",
+          "ہے دُور وصالِ بحر ابھی، تُو دریا میں گھبرا بھی گئی!"
+        ]
+      },
+      {
+        "lines": [
+          "عزّت ہے محبّت کی قائم اے قیس! حجابِ محمل سے",
+          "محمل جو گیا عزّت بھی گئی، غیرت بھی گئی، لَیلا بھی گئی"
+        ]
+      },
+      {
+        "lines": [
+          "کی ترک تگ‌ودو قطرے نے تو آبروئے گوہر بھی مِلی",
+          "آوارگیِ فطرت بھی گئی اور کشمکشِ دریا بھی گئی"
+        ]
+      },
+      {
+        "lines": [
+          "نکلی تو لبِ اقبالؔ سے ہے، کیا جانیے کس کی ہے یہ صدا",
+          "پیغامِ سکوں پہنچا بھی گئی، دل محفل کا تڑپا بھی گئی"
+        ]
+      }
+    ],
+    "verification": {
+      "source": "Iqbal Academy Pakistan Unicode HTML",
+      "checkedOn": "2026-12-30",
+      "note": "Promoted from the full-book Academy import for batch generation."
+    }
+  },
+  "annotations": {
+    "verseAnnotations": [
+      {
+        "verseIndex": 0,
+        "explanationUrdu": "اس شعر میں شاعر بادِ صبا کو مخاطب کر کے حضورِ اکرمؐ کی بارگاہ میں اپنی امت کی زبوں حالی کا ذکر کرنے کی التجا کر رہا ہے۔ یہاں دین اور دنیا کے کھو جانے سے مراد مسلمانوں کی اخلاقی اور مادی پستی کی طرف اشارہ ہو سکتا ہے۔",
+        "englishTranslation": "O morning breeze! Go and deliver my message to the one wrapped in a cloak (the Prophet Muhammad PBUH); the helpless Ummah has lost both its faith and its worldly standing.",
+        "difficultWords": [
+          {
+            "term": "بادِ صبا",
+            "meaningUrdu": "صبح کی ٹھنڈی ہوا"
+          },
+          {
+            "term": "کملی والے",
+            "meaningUrdu": "حضورِ اکرمؐ کا لقب"
+          },
+          {
+            "term": "دِیں",
+            "meaningUrdu": "مذہب"
+          }
+        ]
+      },
+      {
+        "verseIndex": 1,
+        "explanationUrdu": "شاعر یہاں ایک تمثیل پیش کر رہا ہے کہ ساحل نے موج کو پیغام دیا کہ ابھی سمندر سے ملاپ دور ہے، اس لیے راستے کی گھبراہٹ بے معنی ہے۔ یہ زندگی کی جدوجہد میں صبر اور استقامت کی تلقین معلوم ہوتی ہے۔",
+        "englishTranslation": "The shore gave this message to the troubled wave: the union with the ocean is still far away, why are you getting anxious in the river?",
+        "difficultWords": [
+          {
+            "term": "موجِ پریشاں",
+            "meaningUrdu": "بے چین لہر"
+          },
+          {
+            "term": "وصالِ بحر",
+            "meaningUrdu": "سمندر سے ملاپ"
+          }
+        ]
+      },
+      {
+        "verseIndex": 2,
+        "explanationUrdu": "اس شعر میں قیس (مجنوں) کے حوالے سے محبت اور عزت کے تعلق کو بیان کیا گیا ہے۔ محمل کا پردہ ہٹ جانے سے لیلیٰ کی عزت اور غیرت کے جانے کا استعارہ استعمال کیا گیا ہے، جس سے مراد اقدار کا زوال ہو سکتا ہے۔",
+        "englishTranslation": "O Qais! The honor of love is maintained by the veil of the litter; when the litter was gone, honor was gone, self-respect was gone, and Laila was gone too.",
+        "difficultWords": [
+          {
+            "term": "حجابِ محمل",
+            "meaningUrdu": "اونٹ پر رکھی سواری کا پردہ"
+          },
+          {
+            "term": "غیرت",
+            "meaningUrdu": "خودداری"
+          }
+        ]
+      },
+      {
+        "verseIndex": 3,
+        "explanationUrdu": "قطرے کی مثال دے کر شاعر سمجھا رہا ہے کہ جب انسان اپنی بے چینی اور بھٹکنے کی فطرت کو ترک کر کے ایک مقام پر جم جاتا ہے تو اسے گوہر (موتی) جیسی عزت نصیب ہوتی ہے۔",
+        "englishTranslation": "When the drop abandoned its restless struggle, it gained the honor of becoming a pearl; its natural aimlessness vanished, and the conflict of the river ended too.",
+        "difficultWords": [
+          {
+            "term": "تگ‌ودو",
+            "meaningUrdu": "دوڑ دھوپ"
+          },
+          {
+            "term": "آبروئے گوہر",
+            "meaningUrdu": "موتی کی عزت"
+          },
+          {
+            "term": "کشمکشِ دریا",
+            "meaningUrdu": "دریا کی کشمکش"
+          }
+        ]
+      },
+      {
+        "verseIndex": 4,
+        "explanationUrdu": "شاعر اپنے کلام کے بارے میں عاجزی کا اظہار کر رہا ہے کہ یہ آواز اقبال کے لبوں سے تو نکلی ہے مگر اس کا اصل ماخذ اور اثر کسی اور کی طرف منسوب ہو سکتا ہے۔ یہ کلام سکون بھی دیتا ہے اور دلوں کو تڑپا بھی دیتا ہے۔",
+        "englishTranslation": "It has emerged from the lips of Iqbal, but who knows whose voice this is; it has brought a message of peace, and it has also stirred the heart of the gathering.",
+        "difficultWords": [
+          {
+            "term": "لبِ اقبالؔ",
+            "meaningUrdu": "اقبال کے ہونٹ"
+          },
+          {
+            "term": "صدا",
+            "meaningUrdu": "آواز"
+          }
+        ]
+      }
+    ],
+    "reflectionQuestion": "How does the poet use the metaphor of the 'drop' and the 'wave' to comment on the spiritual and social condition of his contemporary society?",
+    "takeaway": "The poem emphasizes that loss of faith and identity leads to the loss of worldly honor, and that true peace and status are found through steadfastness rather than aimless struggle.",
+    "themes": [
+      "Ummah's decline",
+      "Spiritual longing",
+      "The nature of love and honor",
+      "The value of steadfastness",
+      "Self-reflection"
+    ],
+    "historicalContext": {
+      "period": "1908 onwards",
+      "place": "Unknown",
+      "summaryUrdu": "یہ کلام بانگِ درا کے تیسرے حصے میں شامل ہے جو ۱۹۰۸ء کے بعد کے دور سے تعلق رکھتا ہے۔",
+      "summaryEnglish": "This poem is included in the third part of Bang-e-Dara, which covers the period from 1908 onwards.",
+      "confidence": "likely",
+      "sourceNote": "Context derived from the collection title provided in the source metadata."
+    },
+    "editorialWarnings": [
+      "The interpretation of 'Dīn' and 'Dunya' as specific socio-political conditions is a common scholarly reading but remains an interpretation.",
+      "The attribution of the 'voice' in the final verse as a mystical or divine inspiration is a subjective reading of the poet's humility.",
+      "The specific historical circumstances of the poem's composition are not explicitly detailed in the provided metadata."
+    ]
+  }
+}

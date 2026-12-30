@@ -1,0 +1,451 @@
+{
+  "schemaVersion": 1,
+  "id": "bang-e-dra-part1-04",
+  "status": "draft",
+  "generatedAt": "2026-12-30T04:54:35.831Z",
+  "generator": {
+    "provider": "google-gemini-ai-studio",
+    "model": "gemini-3.1-flash-lite"
+  },
+  "usage": {
+    "source": "generateContent.usageMetadata",
+    "inputTokens": 1284,
+    "cachedInputTokens": 0,
+    "outputTokens": 2951,
+    "thinkingTokens": 0,
+    "totalTokens": 4235
+  },
+  "cost": {
+    "currency": "USD",
+    "tier": "paid-standard",
+    "inputUsd": 0.000321,
+    "uncachedInputUsd": 0.000321,
+    "cachedInputUsd": 0,
+    "outputUsd": 0.0044265,
+    "totalUsd": 0.0047475,
+    "rates": {
+      "inputPerMillionTokens": 0.25,
+      "cachedInputPerMillionTokens": 0.025,
+      "outputPerMillionTokens": 1.5,
+      "outputIncludesThinking": true
+    },
+    "pricingCheckedOn": "2026-06-25",
+    "pricingSourceUrl": "https://ai.google.dev/gemini-api/docs/pricing"
+  },
+  "source": {
+    "id": "bang-e-dra-part1-04",
+    "title": "مرزا غالِبؔ",
+    "sourceUrl": "https://www.allamaiqbal.com/poetry.php?bookbup=22&conType=ur&lang=4&lang_code=ur&orderno=4",
+    "legacySourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bang/text/part01/04.htm",
+    "sequence": 4,
+    "section": {
+      "key": "part1",
+      "kind": "poem",
+      "collection": "بانگِ درا · حصہ اول (۱۹۰۵ء تک)"
+    },
+    "collection": "بانگِ درا · حصہ اول (۱۹۰۵ء تک)",
+    "sourceChecked": true,
+    "importStatus": "reviewed_against_iqbal_academy_html",
+    "reviewNotes": [
+      "Promoted from full-book Academy import for batch generation.",
+      "Generated explanation, translation, context, and word meanings still require editorial review before public use.",
+      "Removed a footnote asterisk; the Academy page does not include the footnote."
+    ],
+    "lineCount": 30,
+    "comparedLineCount": 30,
+    "verses": [
+      {
+        "lines": [
+          "فکرِ انساں پر تری ہستی سے یہ روشن ہُوا",
+          "ہے پرِ مرغِ تخیّل کی رسائی تا کجا"
+        ],
+        "stanza": 1
+      },
+      {
+        "lines": [
+          "تھا سراپا روح تُو، بزمِ سخن پیکر ترا",
+          "زیبِ محفل بھی رہا، محفل سے پنہاں بھی رہا"
+        ],
+        "stanza": 1
+      },
+      {
+        "lines": [
+          "دید تیری آنکھ کو اُس حُسن کی منظور ہے",
+          "بن کے سوزِ زندگی ہر شے میں جو مستور ہے"
+        ],
+        "stanza": 1
+      },
+      {
+        "lines": [
+          "محفلِ ہستی تری بربط سے ہے سرمایہ دار",
+          "جس طرح ندّی کے نغموں سے سکُوتِ کوہسار"
+        ],
+        "stanza": 2
+      },
+      {
+        "lines": [
+          "تیرے فردوسِ تخیّل سے ہے قدرت کی بہار",
+          "تیری کشتِ فکر سے اُگتے ہیں عالم سبزہ وار"
+        ],
+        "stanza": 2
+      },
+      {
+        "lines": [
+          "زندگی مُضمرَ ہے تیری شوخیِ تحریر میں",
+          "تابِ گویائی سے جُنبش ہے لبِ تصویر میں"
+        ],
+        "stanza": 2
+      },
+      {
+        "lines": [
+          "نُطق کو سَو ناز ہیں تیرے لبِ اعجاز پر",
+          "محوِ حیرت ہے ثریّا رفعتِ پرواز پر"
+        ],
+        "stanza": 3
+      },
+      {
+        "lines": [
+          "شاہدِ مضموں تصّدق ہے ترے انداز پر",
+          "خندہ زن ہے غنچۂ دلّی گُلِ شیراز پر"
+        ],
+        "stanza": 3
+      },
+      {
+        "lines": [
+          "آہ! تُو اُجڑی ہوئی دِلّی میں آرامیدہ ہے",
+          "گُلشنِ ویمر میں تیرا ہم نوا خوابیدہ ہے"
+        ],
+        "stanza": 3
+      },
+      {
+        "lines": [
+          "لُطفِ گویائی میں تیری ہمسری ممکن نہیں",
+          "ہو تخیّل کا نہ جب تک فکرِ کامل ہم نشیں"
+        ],
+        "stanza": 4
+      },
+      {
+        "lines": [
+          "ہائے! اب کیا ہو گئی ہندوستاں کی سر زمیں",
+          "آہ! اے نظّارہ آموزِ نگاہِ نکتہ بیں"
+        ],
+        "stanza": 4
+      },
+      {
+        "lines": [
+          "گیسوئے اُردو ابھی منّت پذیر شانہ ہے",
+          "شمع یہ سودائیِ دل‌سوزیِ پروانہ ہے"
+        ],
+        "stanza": 4
+      },
+      {
+        "lines": [
+          "اے جہان آباد! اے گہوارۂ عِلم و ہُنر",
+          "ہیں سراپا نالۂ خاموش تیرے بام و در"
+        ],
+        "stanza": 5
+      },
+      {
+        "lines": [
+          "ذرّے ذرّے میں ترے خوابیدہ ہیں شمس و قمر",
+          "یوں تو پوشیدہ ہیں تیری خاک میں لاکھوں گہر"
+        ],
+        "stanza": 5
+      },
+      {
+        "lines": [
+          "دفن تجھ میں کوئی فخرِ روزگار ایسا بھی ہے؟",
+          "تجھ میں پنہاں کوئی موتی آبدار ایسا بھی ہے؟"
+        ],
+        "stanza": 5
+      }
+    ],
+    "verification": {
+      "source": "Iqbal Academy Pakistan Unicode HTML",
+      "checkedOn": "2026-12-30",
+      "note": "Promoted from the full-book Academy import for batch generation."
+    }
+  },
+  "annotations": {
+    "verseAnnotations": [
+      {
+        "verseIndex": 0,
+        "explanationUrdu": "اقبال کہتے ہیں کہ مرزا غالب کی شخصیت نے انسانی سوچ کو یہ سمجھنے میں مدد دی ہے کہ تخیل کی پرواز کی حدیں کہاں تک ہیں۔",
+        "englishTranslation": "Through your existence, it has become clear to human thought, how far the wing of the bird of imagination can reach.",
+        "difficultWords": [
+          {
+            "term": "فکرِ انساں",
+            "meaningUrdu": "انسانی سوچ"
+          },
+          {
+            "term": "پرِ مرغِ تخیّل",
+            "meaningUrdu": "تخیل کے پرندے کے پر"
+          },
+          {
+            "term": "رسائی",
+            "meaningUrdu": "پہنچ"
+          }
+        ]
+      },
+      {
+        "verseIndex": 1,
+        "explanationUrdu": "غالب کی شاعری میں روح کی گہرائی تھی، وہ محفل میں موجود بھی تھے اور اپنی فکر کی بلندیوں میں کھوئے ہوئے بھی۔",
+        "englishTranslation": "You were spirit incarnate, your body was the assembly of speech; you remained the adornment of the gathering, yet hidden from the gathering.",
+        "difficultWords": [
+          {
+            "term": "سراپا",
+            "meaningUrdu": "مکمل طور پر"
+          },
+          {
+            "term": "بزمِ سخن",
+            "meaningUrdu": "شاعری کی محفل"
+          },
+          {
+            "term": "پنہاں",
+            "meaningUrdu": "چھپا ہوا"
+          }
+        ]
+      },
+      {
+        "verseIndex": 2,
+        "explanationUrdu": "شاعر کہتا ہے کہ غالب کی نظر اس حسن کو دیکھتی ہے جو کائنات کی ہر چیز میں چھپا ہوا زندگی کا سوز بن کر موجود ہے۔",
+        "englishTranslation": "Your eye seeks that beauty, which is hidden in every thing as the warmth of life.",
+        "difficultWords": [
+          {
+            "term": "مستور",
+            "meaningUrdu": "چھپا ہوا"
+          },
+          {
+            "term": "سوزِ زندگی",
+            "meaningUrdu": "زندگی کی تپش"
+          }
+        ]
+      },
+      {
+        "verseIndex": 3,
+        "explanationUrdu": "جس طرح ندی کے نغمے پہاڑوں کی خاموشی کو ایک خاص کیفیت دیتے ہیں، اسی طرح غالب کی شاعری نے دنیا کو ایک نیا سرمایہ بخشا ہے۔",
+        "englishTranslation": "The assembly of existence is enriched by your harp, just as the silence of the mountains is by the songs of the stream.",
+        "difficultWords": [
+          {
+            "term": "بربط",
+            "meaningUrdu": "ایک ساز"
+          },
+          {
+            "term": "سرمایہ دار",
+            "meaningUrdu": "دولت مند"
+          },
+          {
+            "term": "سکُوتِ کوہسار",
+            "meaningUrdu": "پہاڑوں کی خاموشی"
+          }
+        ]
+      },
+      {
+        "verseIndex": 4,
+        "explanationUrdu": "قدرت کی بہار اور فکر کے کھیتوں سے جو خیالات اگتے ہیں، ان سب میں غالب کے تخیل کا فیض شامل ہے۔",
+        "englishTranslation": "Nature's spring is from your paradise of imagination; from the field of your thought, worlds grow like greenery.",
+        "difficultWords": [
+          {
+            "term": "فردوسِ تخیّل",
+            "meaningUrdu": "تخیل کا جنت"
+          },
+          {
+            "term": "کشتِ فکر",
+            "meaningUrdu": "سوچ کی کھیتی"
+          }
+        ]
+      },
+      {
+        "verseIndex": 5,
+        "explanationUrdu": "غالب کی تحریر میں زندگی کی لہریں موجود ہیں، ان کے الفاظ میں ایسی طاقت ہے کہ وہ بے جان تصویر میں بھی حرکت پیدا کر دیتے ہیں۔",
+        "englishTranslation": "Life is hidden in the playfulness of your writing; through the power of speech, there is movement in the lips of the image.",
+        "difficultWords": [
+          {
+            "term": "مُضمرَ",
+            "meaningUrdu": "چھپا ہوا"
+          },
+          {
+            "term": "تابِ گویائی",
+            "meaningUrdu": "بولنے کی طاقت"
+          },
+          {
+            "term": "جُنبش",
+            "meaningUrdu": "حرکت"
+          }
+        ]
+      },
+      {
+        "verseIndex": 6,
+        "explanationUrdu": "غالب کے کلام کی بلندی ایسی ہے کہ زبان بھی ان کے اعجاز پر ناز کرتی ہے اور ستارے بھی ان کی پرواز دیکھ کر حیران ہیں۔",
+        "englishTranslation": "Speech takes pride in your miraculous lips; the Pleiades are lost in wonder at the height of your flight.",
+        "difficultWords": [
+          {
+            "term": "نُطق",
+            "meaningUrdu": "بولنا"
+          },
+          {
+            "term": "لبِ اعجاز",
+            "meaningUrdu": "معجزہ دکھانے والے ہونٹ"
+          },
+          {
+            "term": "ثریّا",
+            "meaningUrdu": "ستاروں کا ایک جھرمٹ"
+          }
+        ]
+      },
+      {
+        "verseIndex": 7,
+        "explanationUrdu": "غالب کے اندازِ بیان پر مضامین قربان ہوتے ہیں، اور ان کی شاعری کے سامنے شیراز کے پھول بھی ماند پڑ جاتے ہیں۔",
+        "englishTranslation": "The witness of the theme is sacrificed to your style; the bud of Delhi is laughing at the flower of Shiraz.",
+        "difficultWords": [
+          {
+            "term": "شاہدِ مضموں",
+            "meaningUrdu": "مضمون کا گواہ"
+          },
+          {
+            "term": "تصّدق",
+            "meaningUrdu": "قربان"
+          },
+          {
+            "term": "خندہ زن",
+            "meaningUrdu": "ہنسنے والا"
+          }
+        ]
+      },
+      {
+        "verseIndex": 8,
+        "explanationUrdu": "اقبال افسوس کرتے ہیں کہ غالب دہلی میں دفن ہیں جبکہ جرمنی کے شہر ویمر میں گوئٹے جیسا ہم خیال شاعر سو رہا ہے۔",
+        "englishTranslation": "Alas! You are resting in ruined Delhi; in the garden of Weimar, your companion in thought is asleep.",
+        "difficultWords": [
+          {
+            "term": "آرامیدہ",
+            "meaningUrdu": "آرام کرنے والا"
+          },
+          {
+            "term": "ہم نوا",
+            "meaningUrdu": "ہم خیال"
+          },
+          {
+            "term": "خوابیدہ",
+            "meaningUrdu": "سویا ہوا"
+          }
+        ]
+      },
+      {
+        "verseIndex": 9,
+        "explanationUrdu": "غالب کی شاعری کی برابری تب تک ممکن نہیں جب تک فکرِ کامل اور تخیل کا حسین امتزاج نہ ہو۔",
+        "englishTranslation": "It is not possible to equal your eloquence, unless complete thought accompanies imagination.",
+        "difficultWords": [
+          {
+            "term": "ہمسری",
+            "meaningUrdu": "برابری"
+          },
+          {
+            "term": "فکرِ کامل",
+            "meaningUrdu": "مکمل سوچ"
+          }
+        ]
+      },
+      {
+        "verseIndex": 10,
+        "explanationUrdu": "اقبال ہندوستان کی موجودہ حالت پر افسوس کرتے ہیں اور غالب کو مخاطب کر کے ان کی بصیرت کو یاد کرتے ہیں۔",
+        "englishTranslation": "Alas! What has become of the land of India; oh, you who taught the eye of the critical observer how to see.",
+        "difficultWords": [
+          {
+            "term": "نظّارہ آموز",
+            "meaningUrdu": "دیکھنا سکھانے والا"
+          },
+          {
+            "term": "نکتہ بیں",
+            "meaningUrdu": "باریک بین"
+          }
+        ]
+      },
+      {
+        "verseIndex": 11,
+        "explanationUrdu": "اردو زبان ابھی بھی سنورنے کی محتاج ہے اور یہ شمع ابھی بھی پروانے کی تڑپ کی منتظر ہے۔",
+        "englishTranslation": "The tresses of Urdu are still waiting for a comb; this candle is the seeker of the moth's burning passion.",
+        "difficultWords": [
+          {
+            "term": "گیسوئے اُردو",
+            "meaningUrdu": "اردو کے بال"
+          },
+          {
+            "term": "منّت پذیر شانہ",
+            "meaningUrdu": "کنگھی کا محتاج"
+          },
+          {
+            "term": "سودائی",
+            "meaningUrdu": "دیوانہ"
+          }
+        ]
+      },
+      {
+        "verseIndex": 12,
+        "explanationUrdu": "دہلی جو کبھی علم و ہنر کا گہوارہ تھی، اب اس کے در و دیوار خاموش نوحہ کناں ہیں۔",
+        "englishTranslation": "O Jahanabad! O cradle of knowledge and art; your doors and walls are entirely a silent lament.",
+        "difficultWords": [
+          {
+            "term": "گہوارۂ",
+            "meaningUrdu": "پنگھوڑا"
+          },
+          {
+            "term": "نالۂ خاموش",
+            "meaningUrdu": "خاموش فریاد"
+          }
+        ]
+      },
+      {
+        "verseIndex": 13,
+        "explanationUrdu": "دہلی کی مٹی میں بڑے بڑے لوگ دفن ہیں، جیسے زمین میں موتی چھپے ہوں۔",
+        "englishTranslation": "In every particle of yours, the sun and moon are asleep; thus, millions of gems are hidden in your dust.",
+        "difficultWords": [
+          {
+            "term": "خوابیدہ",
+            "meaningUrdu": "سوئے ہوئے"
+          },
+          {
+            "term": "گہر",
+            "meaningUrdu": "موتی"
+          }
+        ]
+      },
+      {
+        "verseIndex": 14,
+        "explanationUrdu": "کیا دہلی میں کوئی ایسا عظیم انسان دفن ہے جو زمانے کا فخر ہو اور کوئی ایسا موتی ہے جو آبدار ہو؟",
+        "englishTranslation": "Is there any such pride of the age buried in you? Is there any such lustrous pearl hidden in you?",
+        "difficultWords": [
+          {
+            "term": "فخرِ روزگار",
+            "meaningUrdu": "زمانے کا فخر"
+          },
+          {
+            "term": "آبدار",
+            "meaningUrdu": "چمکدار"
+          }
+        ]
+      }
+    ],
+    "reflectionQuestion": "How does Iqbal use the imagery of 'ruined Delhi' to contrast the greatness of Mirza Ghalib with the decline of his surroundings?",
+    "takeaway": "The poem serves as a tribute to Ghalib's intellectual and poetic stature, positioning him as a bridge between human imagination and the divine mysteries of life.",
+    "themes": [
+      "Tribute to Ghalib",
+      "The power of imagination",
+      "The decline of Delhi",
+      "The immortality of art"
+    ],
+    "historicalContext": {
+      "period": "1905",
+      "place": "Unknown",
+      "summaryUrdu": "یہ نظم بانگِ درا کے پہلے حصے میں شامل ہے جو ۱۹۰۵ء تک کی اقبال کی شاعری پر مشتمل ہے۔",
+      "summaryEnglish": "This poem is included in the first part of Bang-e-Dara, which contains Iqbal's poetry up to 1905.",
+      "confidence": "likely",
+      "sourceNote": "Context derived from the collection title 'بانگِ درا · حصہ اول (۱۹۰۵ء تک)'."
+    },
+    "editorialWarnings": [
+      "The interpretation of 'Gulshen-e-Weimar' as a reference to Goethe is a common scholarly consensus but is not explicitly stated in the text of the poem.",
+      "The identification of 'Jahanabad' as Delhi is based on historical and literary context, not explicitly defined in the verse.",
+      "The poem's tone is elegiac; ensure the educational explanation does not over-simplify the complex relationship between the poet and his cultural heritage."
+    ]
+  }
+}

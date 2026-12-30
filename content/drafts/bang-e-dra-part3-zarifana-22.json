@@ -1,0 +1,134 @@
+{
+  "schemaVersion": 1,
+  "id": "bang-e-dra-part3-zarifana-22",
+  "status": "draft",
+  "generatedAt": "2026-12-30T05:56:31.632Z",
+  "generator": {
+    "provider": "google-gemini-ai-studio",
+    "model": "gemini-3.1-flash-lite"
+  },
+  "usage": {
+    "source": "generateContent.usageMetadata",
+    "inputTokens": 778,
+    "cachedInputTokens": 0,
+    "outputTokens": 756,
+    "thinkingTokens": 0,
+    "totalTokens": 1534
+  },
+  "cost": {
+    "currency": "USD",
+    "tier": "paid-standard",
+    "inputUsd": 0.0001945,
+    "uncachedInputUsd": 0.0001945,
+    "cachedInputUsd": 0,
+    "outputUsd": 0.001134,
+    "totalUsd": 0.0013285,
+    "rates": {
+      "inputPerMillionTokens": 0.25,
+      "cachedInputPerMillionTokens": 0.025,
+      "outputPerMillionTokens": 1.5,
+      "outputIncludesThinking": true
+    },
+    "pricingCheckedOn": "2026-06-25",
+    "pricingSourceUrl": "https://ai.google.dev/gemini-api/docs/pricing"
+  },
+  "source": {
+    "id": "bang-e-dra-part3-zarifana-22",
+    "title": "جان جائے ہاتھ سے جائے نہ ست",
+    "sourceUrl": "https://www.allamaiqbal.com/poetry.php?bookbup=22&conType=ur&lang=4&lang_code=ur&orderno=193",
+    "legacySourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bang/text/part03/Zarifana/22.htm",
+    "sequence": 193,
+    "section": {
+      "key": "part3-zarifana",
+      "kind": "zarifana",
+      "collection": "بانگِ درا · حصہ سوم (۱۹۰۸ء سے) · ظریفانہ"
+    },
+    "collection": "بانگِ درا · حصہ سوم (۱۹۰۸ء سے) · ظریفانہ",
+    "sourceChecked": true,
+    "importStatus": "reviewed_against_iqbal_academy_html",
+    "reviewNotes": [
+      "Promoted from full-book Academy import for batch generation.",
+      "Generated explanation, translation, context, and word meanings still require editorial review before public use."
+    ],
+    "lineCount": 4,
+    "comparedLineCount": 4,
+    "verses": [
+      {
+        "lines": [
+          "جان جائے ہاتھ سے جائے نہ ست",
+          "ہے یہی اک بات ہر مذہب کا تَت"
+        ]
+      },
+      {
+        "lines": [
+          "چَٹّے بَٹّے ایک ہی تھیلی کے ہیں",
+          "ساہُو کاری، بِسوہ داری، سلطنت"
+        ]
+      }
+    ],
+    "verification": {
+      "source": "Iqbal Academy Pakistan Unicode HTML",
+      "checkedOn": "2026-12-30",
+      "note": "Promoted from the full-book Academy import for batch generation."
+    }
+  },
+  "annotations": {
+    "verseAnnotations": [
+      {
+        "verseIndex": 0,
+        "explanationUrdu": "اس شعر میں شاعر کسی چیز کی اہمیت پر زور دے رہا ہے اور اسے ہر مذہب کا نچوڑ قرار دیتا ہے۔ یہ ممکن ہے کہ یہاں 'ست' سے مراد سچائی یا اصل جوہر ہو، جس کی حفاظت جان سے زیادہ ضروری ہے۔",
+        "englishTranslation": "Even if life is lost, let not the essence be lost; this is the very essence of every religion.",
+        "difficultWords": [
+          {
+            "term": "ست",
+            "meaningUrdu": "جوہر، نچوڑ، حقیقت"
+          },
+          {
+            "term": "تَت",
+            "meaningUrdu": "نچوڑ، خلاصہ، اصل"
+          }
+        ]
+      },
+      {
+        "verseIndex": 1,
+        "explanationUrdu": "شاعر یہاں طنزیہ انداز میں ساہوکاری، بسوہ داری اور سلطنت کے نظاموں کو ایک ہی زمرے میں رکھ رہا ہے، یہ بتاتے ہوئے کہ ان سب کی حقیقت ایک جیسی ہے۔",
+        "englishTranslation": "They are all chips of the same block; money-lending, land-owning, and governance.",
+        "difficultWords": [
+          {
+            "term": "چَٹّے بَٹّے",
+            "meaningUrdu": "ایک ہی جیسے لوگ، ہم خیال"
+          },
+          {
+            "term": "ساہُو کاری",
+            "meaningUrdu": "سود کا کاروبار"
+          },
+          {
+            "term": "بِسوہ داری",
+            "meaningUrdu": "زمین داری کا نظام"
+          }
+        ]
+      }
+    ],
+    "reflectionQuestion": "How does the poet's use of irony in the second verse challenge the traditional perception of governance and economic systems?",
+    "takeaway": "The poem suggests that despite different labels, various systems of power and finance often share the same underlying nature, and that preserving one's integrity is paramount.",
+    "themes": [
+      "Satire",
+      "Integrity",
+      "Social Critique",
+      "Governance"
+    ],
+    "historicalContext": {
+      "period": "1908 or later",
+      "place": "Unknown",
+      "summaryUrdu": "یہ نظم بانگِ درا کے تیسرے حصے 'ظریفانہ' میں شامل ہے، جو ۱۹۰۸ء کے بعد کے کلام پر مشتمل ہے۔",
+      "summaryEnglish": "This poem is included in the third part of Bang-e-Dara titled 'Zarifana', which contains works written from 1908 onwards.",
+      "confidence": "likely",
+      "sourceNote": "Context derived from the collection title and publication metadata provided by Iqbal Academy Pakistan."
+    },
+    "editorialWarnings": [
+      "The term 'ست' and 'تَت' are used in a philosophical/colloquial sense that may have specific cultural connotations beyond literal dictionary definitions.",
+      "The interpretation of 'ساہُو کاری' and 'بِسوہ داری' as inherently negative is based on the satirical tone of the poem and requires further historical analysis of Iqbal's socio-political views.",
+      "The exact date of composition for this specific poem is not provided in the source metadata, only the collection period."
+    ]
+  }
+}

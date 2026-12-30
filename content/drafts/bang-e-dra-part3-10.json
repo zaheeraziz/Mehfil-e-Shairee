@@ -1,0 +1,425 @@
+{
+  "schemaVersion": 1,
+  "id": "bang-e-dra-part3-10",
+  "status": "draft",
+  "generatedAt": "2026-12-30T05:30:13.894Z",
+  "generator": {
+    "provider": "google-gemini-ai-studio",
+    "model": "gemini-3.1-flash-lite"
+  },
+  "usage": {
+    "source": "generateContent.usageMetadata",
+    "inputTokens": 1120,
+    "cachedInputTokens": 0,
+    "outputTokens": 2661,
+    "thinkingTokens": 0,
+    "totalTokens": 3781
+  },
+  "cost": {
+    "currency": "USD",
+    "tier": "paid-standard",
+    "inputUsd": 0.00028,
+    "uncachedInputUsd": 0.00028,
+    "cachedInputUsd": 0,
+    "outputUsd": 0.0039915,
+    "totalUsd": 0.0042715,
+    "rates": {
+      "inputPerMillionTokens": 0.25,
+      "cachedInputPerMillionTokens": 0.025,
+      "outputPerMillionTokens": 1.5,
+      "outputIncludesThinking": true
+    },
+    "pricingCheckedOn": "2026-06-25",
+    "pricingSourceUrl": "https://ai.google.dev/gemini-api/docs/pricing"
+  },
+  "source": {
+    "id": "bang-e-dra-part3-10",
+    "title": "وطنیّت",
+    "subtitle": "یعنی وطن بحیثیت ایک سیاسی تصور کے",
+    "sourceUrl": "https://www.allamaiqbal.com/poetry.php?bookbup=22&conType=ur&lang=4&lang_code=ur&orderno=103",
+    "legacySourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bang/text/part03/10.htm",
+    "sequence": 103,
+    "section": {
+      "key": "part3",
+      "kind": "poem",
+      "collection": "بانگِ درا · حصہ سوم (۱۹۰۸ء سے)"
+    },
+    "collection": "بانگِ درا · حصہ سوم (۱۹۰۸ء سے)",
+    "sourceChecked": true,
+    "importStatus": "reviewed_against_iqbal_academy_html",
+    "reviewNotes": [
+      "Promoted from full-book Academy import for batch generation.",
+      "Generated explanation, translation, context, and word meanings still require editorial review before public use."
+    ],
+    "lineCount": 24,
+    "comparedLineCount": 24,
+    "verses": [
+      {
+        "lines": [
+          "اس دور میں مے اور ہے، جام اور ہے جم اور",
+          "ساقی نے بِنا کی روِشِ لُطف و ستم اور"
+        ],
+        "stanza": 1
+      },
+      {
+        "lines": [
+          "مسلم نے بھی تعمیر کِیا اپنا حرم اور",
+          "تہذیب کے آزر نے ترشوائے صنم اور"
+        ],
+        "stanza": 1
+      },
+      {
+        "lines": [
+          "ان تازہ خداؤں میں بڑا سب سے وطن ہے",
+          "جو پیرہن اس کا ہے، وہ مذہب کا کفن ہے"
+        ],
+        "stanza": 1
+      },
+      {
+        "lines": [
+          "یہ بُت کہ تراشیدۂ تہذیبِ نوی ہے",
+          "غارت گرِ کاشانۂ دینِ نبَوی ہے"
+        ],
+        "stanza": 2
+      },
+      {
+        "lines": [
+          "بازو ترا توحید کی قوّت سے قوی ہے",
+          "اسلام ترا دیس ہے، تُو مصطفوی ہے"
+        ],
+        "stanza": 2
+      },
+      {
+        "lines": [
+          "نظّارۂ دیرینہ زمانے کو دِکھا دے",
+          "اے مصطفَوی خاک میں اس بُت کو ملا دے!"
+        ],
+        "stanza": 2
+      },
+      {
+        "lines": [
+          "ہو قیدِ مقامی تو نتیجہ ہے تباہی",
+          "رہ بحر میں آزادِ وطن صُورتِ ماہی"
+        ],
+        "stanza": 3
+      },
+      {
+        "lines": [
+          "ہے ترکِ وطن سُنّتِ محبوبؐ الٰہی",
+          "دے تُو بھی نبوّت کی صداقت پہ گواہی"
+        ],
+        "stanza": 3
+      },
+      {
+        "lines": [
+          "گُفتارِ سیاست میں وطن اور ہی کچھ ہے",
+          "ارشادِ نبوّت میں وطن اور ہی کچھ ہے"
+        ],
+        "stanza": 3
+      },
+      {
+        "lines": [
+          "اقوامِ جہاں میں ہے رقابت تو اسی سے",
+          "تسخیر ہے مقصودِ تجارت تو اسی سے"
+        ],
+        "stanza": 4
+      },
+      {
+        "lines": [
+          "خالی ہے صداقت سے سیاست تو اسی سے",
+          "کمزور کا گھر ہوتا ہے غارت تو اسی سے"
+        ],
+        "stanza": 4
+      },
+      {
+        "lines": [
+          "اقوام میں مخلوقِ خدا بٹتی ہے اس سے",
+          "قومیّتِ اسلام کی جڑ کٹتی ہے اس سے"
+        ],
+        "stanza": 4
+      }
+    ],
+    "verification": {
+      "source": "Iqbal Academy Pakistan Unicode HTML",
+      "checkedOn": "2026-12-30",
+      "note": "Promoted from the full-book Academy import for batch generation."
+    }
+  },
+  "annotations": {
+    "verseAnnotations": [
+      {
+        "verseIndex": 0,
+        "explanationUrdu": "اس شعر میں شاعر موجودہ دور کے بدلتے ہوئے حالات اور سیاسی تصورات کی طرف اشارہ کر رہا ہے۔ ایسا لگتا ہے کہ پرانے اصولوں کی جگہ نئے اور مختلف سیاسی نظریات نے لے لی ہے۔",
+        "englishTranslation": "In this era, the wine is different, the cup is different, and the Jam (ruler) is different; the cup-bearer has established a new way of kindness and oppression.",
+        "difficultWords": [
+          {
+            "term": "مے",
+            "meaningUrdu": "شراب"
+          },
+          {
+            "term": "جام",
+            "meaningUrdu": "پیالہ"
+          },
+          {
+            "term": "جم",
+            "meaningUrdu": "جمشید (بادشاہ)"
+          },
+          {
+            "term": "ساقی",
+            "meaningUrdu": "پلانے والا"
+          },
+          {
+            "term": "روِش",
+            "meaningUrdu": "طریقہ"
+          }
+        ]
+      },
+      {
+        "verseIndex": 1,
+        "explanationUrdu": "یہاں شاعر تنقید کر رہا ہے کہ مسلمانوں نے بھی اپنی الگ شناخت یا مرکز بنا لیے ہیں، اور جدید تہذیب نے نئے بت تراش لیے ہیں۔",
+        "englishTranslation": "The Muslim, too, has constructed another sanctuary for himself; the Azar of civilization has had new idols carved.",
+        "difficultWords": [
+          {
+            "term": "حرم",
+            "meaningUrdu": "مقدس مقام"
+          },
+          {
+            "term": "تہذیب",
+            "meaningUrdu": "ثقافت"
+          },
+          {
+            "term": "آزر",
+            "meaningUrdu": "حضرت ابراہیم علیہ السلام کے والد جو بت تراش تھے"
+          },
+          {
+            "term": "صنم",
+            "meaningUrdu": "بت"
+          }
+        ]
+      },
+      {
+        "verseIndex": 2,
+        "explanationUrdu": "شاعر وطن پرستی کے جدید سیاسی تصور کو ایک نیا بت قرار دیتا ہے اور کہتا ہے کہ یہ مذہب کے لیے نقصان دہ ہے۔",
+        "englishTranslation": "Among these new gods, the greatest is the homeland; the garment it wears is the shroud of religion.",
+        "difficultWords": [
+          {
+            "term": "تازہ خداؤں",
+            "meaningUrdu": "نئے معبود"
+          },
+          {
+            "term": "وطن",
+            "meaningUrdu": "ملک"
+          },
+          {
+            "term": "پیرہن",
+            "meaningUrdu": "لباس"
+          },
+          {
+            "term": "کفن",
+            "meaningUrdu": "میت کا لباس"
+          }
+        ]
+      },
+      {
+        "verseIndex": 3,
+        "explanationUrdu": "اس شعر میں وطن پرستی کے تصور کو دینِ نبوی کے لیے تباہ کن قرار دیا گیا ہے۔",
+        "englishTranslation": "This idol is the creation of modern civilization; it is the destroyer of the house of the Prophetic religion.",
+        "difficultWords": [
+          {
+            "term": "بُت",
+            "meaningUrdu": "مورتی"
+          },
+          {
+            "term": "تراشیدۂ",
+            "meaningUrdu": "تراشا ہوا"
+          },
+          {
+            "term": "غارت گرِ",
+            "meaningUrdu": "تباہ کرنے والا"
+          },
+          {
+            "term": "کاشانۂ",
+            "meaningUrdu": "گھر"
+          }
+        ]
+      },
+      {
+        "verseIndex": 4,
+        "explanationUrdu": "شاعر مخاطب کو یاد دلاتا ہے کہ اس کی اصل طاقت توحید ہے اور اس کی پہچان اسلام سے وابستہ ہے۔",
+        "englishTranslation": "Your arm is strong with the power of monotheism; Islam is your country, you are a follower of the Prophet.",
+        "difficultWords": [
+          {
+            "term": "بازو",
+            "meaningUrdu": "ہاتھ"
+          },
+          {
+            "term": "توحید",
+            "meaningUrdu": "اللہ کو ایک ماننا"
+          },
+          {
+            "term": "قوّت",
+            "meaningUrdu": "طاقت"
+          },
+          {
+            "term": "مصطفوی",
+            "meaningUrdu": "مصطفیٰ (صلی اللہ علیہ وسلم) کا پیروکار"
+          }
+        ]
+      },
+      {
+        "verseIndex": 5,
+        "explanationUrdu": "شاعر مسلمانوں کو دعوت دیتا ہے کہ وہ اس نئے بت (وطن پرستی) کو ختم کر کے اپنی پرانی شان دوبارہ دکھائیں۔",
+        "englishTranslation": "Show the world the ancient spectacle; O follower of the Prophet, grind this idol into the dust!",
+        "difficultWords": [
+          {
+            "term": "نظّارۂ",
+            "meaningUrdu": "منظر"
+          },
+          {
+            "term": "دیرینہ",
+            "meaningUrdu": "پرانا"
+          },
+          {
+            "term": "خاک",
+            "meaningUrdu": "مٹی"
+          }
+        ]
+      },
+      {
+        "verseIndex": 6,
+        "explanationUrdu": "یہاں وطن کی قید کو محدودیت اور تباہی کا باعث بتایا گیا ہے، جبکہ سمندر میں مچھلی کی طرح آزادی کی مثال دی گئی ہے۔",
+        "englishTranslation": "If there is the confinement of locality, the result is destruction; live in the ocean free of the homeland like a fish.",
+        "difficultWords": [
+          {
+            "term": "قیدِ مقامی",
+            "meaningUrdu": "ایک جگہ کی پابندی"
+          },
+          {
+            "term": "بحر",
+            "meaningUrdu": "سمندر"
+          },
+          {
+            "term": "ماہی",
+            "meaningUrdu": "مچھلی"
+          }
+        ]
+      },
+      {
+        "verseIndex": 7,
+        "explanationUrdu": "شاعر ہجرت کو سنتِ نبوی قرار دیتے ہوئے اس کی اہمیت پر زور دیتا ہے۔",
+        "englishTranslation": "Leaving the homeland is the tradition of the Beloved of God; you too should bear witness to the truth of Prophethood.",
+        "difficultWords": [
+          {
+            "term": "ترکِ وطن",
+            "meaningUrdu": "وطن چھوڑنا"
+          },
+          {
+            "term": "سُنّتِ",
+            "meaningUrdu": "طریقہ"
+          },
+          {
+            "term": "صداقت",
+            "meaningUrdu": "سچائی"
+          }
+        ]
+      },
+      {
+        "verseIndex": 8,
+        "explanationUrdu": "سیاسی نقطہ نظر اور نبوی تعلیمات میں وطن کے مفہوم کے فرق کو واضح کیا گیا ہے۔",
+        "englishTranslation": "In the discourse of politics, 'homeland' is something else; in the instruction of Prophethood, 'homeland' is something else.",
+        "difficultWords": [
+          {
+            "term": "گُفتار",
+            "meaningUrdu": "گفتگو"
+          },
+          {
+            "term": "سیاست",
+            "meaningUrdu": "حکمتِ عملی"
+          },
+          {
+            "term": "ارشاد",
+            "meaningUrdu": "فرمان"
+          }
+        ]
+      },
+      {
+        "verseIndex": 9,
+        "explanationUrdu": "وطن پرستی کی بنیاد پر قوموں کے درمیان رقابت اور تجارتی تسلط کی خواہش پر تنقید کی گئی ہے۔",
+        "englishTranslation": "Rivalry among the nations of the world is due to this; the conquest of trade is intended because of this.",
+        "difficultWords": [
+          {
+            "term": "اقوام",
+            "meaningUrdu": "قومیں"
+          },
+          {
+            "term": "رقابت",
+            "meaningUrdu": "دشمنی"
+          },
+          {
+            "term": "تسخیر",
+            "meaningUrdu": "فتح"
+          },
+          {
+            "term": "مقصود",
+            "meaningUrdu": "مقصد"
+          }
+        ]
+      },
+      {
+        "verseIndex": 10,
+        "explanationUrdu": "سیاست میں صداقت کی کمی اور کمزوروں کے استحصال کو وطن پرستی کے تصور سے جوڑا گیا ہے۔",
+        "englishTranslation": "Politics is devoid of truth because of this; the house of the weak is destroyed because of this.",
+        "difficultWords": [
+          {
+            "term": "صداقت",
+            "meaningUrdu": "سچائی"
+          },
+          {
+            "term": "غارت",
+            "meaningUrdu": "تباہ"
+          }
+        ]
+      },
+      {
+        "verseIndex": 11,
+        "explanationUrdu": "وطن پرستی کی بنیاد پر انسانیت کی تقسیم اور اسلامی قومیت کے تصور کو نقصان پہنچنے کا ذکر ہے۔",
+        "englishTranslation": "God's creation is divided among nations because of this; the root of Islamic nationality is cut because of this.",
+        "difficultWords": [
+          {
+            "term": "مخلوقِ خدا",
+            "meaningUrdu": "اللہ کی بنائی ہوئی مخلوق"
+          },
+          {
+            "term": "قومیّت",
+            "meaningUrdu": "قوم ہونے کی حیثیت"
+          },
+          {
+            "term": "جڑ",
+            "meaningUrdu": "بنیاد"
+          }
+        ]
+      }
+    ],
+    "reflectionQuestion": "How does Iqbal distinguish between the political concept of 'homeland' and the spiritual concept of the Muslim community (Ummah)?",
+    "takeaway": "Iqbal argues that prioritizing nationalistic identity over universal religious identity leads to division, exploitation, and the erosion of spiritual values.",
+    "themes": [
+      "Nationalism",
+      "Islamic Unity",
+      "Critique of Modernity",
+      "Universalism"
+    ],
+    "historicalContext": {
+      "period": "1908 onwards",
+      "place": "Unknown",
+      "summaryUrdu": "یہ نظم بانگِ درا کے تیسرے حصے میں شامل ہے جو ۱۹۰۸ء کے بعد کی تخلیقات پر مشتمل ہے۔",
+      "summaryEnglish": "This poem is included in the third part of Bang-e-Dara, which consists of works written from 1908 onwards.",
+      "confidence": "likely",
+      "sourceNote": "The collection context is provided by the metadata; specific poem-level writing date and location are not explicitly stated."
+    },
+    "editorialWarnings": [
+      "The interpretation of 'Azar' as a metaphor for modern civilization is a common literary reading but remains an interpretation.",
+      "The distinction between 'political homeland' and 'religious identity' is the poet's perspective and should not be taken as a universal historical fact.",
+      "The poem's critique of nationalism is specific to Iqbal's philosophical framework during this period."
+    ]
+  }
+}

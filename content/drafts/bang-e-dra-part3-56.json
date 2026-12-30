@@ -1,0 +1,262 @@
+{
+  "schemaVersion": 1,
+  "id": "bang-e-dra-part3-56",
+  "status": "draft",
+  "generatedAt": "2026-12-30T05:42:04.725Z",
+  "generator": {
+    "provider": "google-gemini-ai-studio",
+    "model": "gemini-3.1-flash-lite"
+  },
+  "usage": {
+    "source": "generateContent.usageMetadata",
+    "inputTokens": 942,
+    "cachedInputTokens": 0,
+    "outputTokens": 1701,
+    "thinkingTokens": 0,
+    "totalTokens": 2643
+  },
+  "cost": {
+    "currency": "USD",
+    "tier": "paid-standard",
+    "inputUsd": 0.0002355,
+    "uncachedInputUsd": 0.0002355,
+    "cachedInputUsd": 0,
+    "outputUsd": 0.0025515,
+    "totalUsd": 0.002787,
+    "rates": {
+      "inputPerMillionTokens": 0.25,
+      "cachedInputPerMillionTokens": 0.025,
+      "outputPerMillionTokens": 1.5,
+      "outputIncludesThinking": true
+    },
+    "pricingCheckedOn": "2026-06-25",
+    "pricingSourceUrl": "https://ai.google.dev/gemini-api/docs/pricing"
+  },
+  "source": {
+    "id": "bang-e-dra-part3-56",
+    "title": "تضمین بر شعرِ صائبؔ",
+    "sourceUrl": "https://www.allamaiqbal.com/poetry.php?bookbup=22&conType=ur&lang=4&lang_code=ur&orderno=149",
+    "legacySourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bang/text/part03/56.htm",
+    "sequence": 149,
+    "section": {
+      "key": "part3",
+      "kind": "poem",
+      "collection": "بانگِ درا · حصہ سوم (۱۹۰۸ء سے)"
+    },
+    "collection": "بانگِ درا · حصہ سوم (۱۹۰۸ء سے)",
+    "sourceChecked": true,
+    "importStatus": "reviewed_against_iqbal_academy_html",
+    "reviewNotes": [
+      "Promoted from full-book Academy import for batch generation.",
+      "Generated explanation, translation, context, and word meanings still require editorial review before public use."
+    ],
+    "lineCount": 14,
+    "comparedLineCount": 14,
+    "verses": [
+      {
+        "lines": [
+          "کہاں اقبالؔ تُو نے آ بنایا آشیاں اپنا",
+          "نوا اس باغ میں بُلبل کو ہے سامانِ رُسوائی"
+        ]
+      },
+      {
+        "lines": [
+          "شرارے وادیِ ایمن کے تُو بوتا تو ہے لیکن",
+          "نہیں ممکن کہ پھوٹے اس زمیں سے تُخمِ سِینائی"
+        ]
+      },
+      {
+        "lines": [
+          "کلی زورِ نفَس سے بھی وہاں گُل ہو نہیں سکتی",
+          "جہاں ہر شے ہو محرومِ تقاضائے خود افزائی"
+        ]
+      },
+      {
+        "lines": [
+          "قیامت ہے کہ فطرت سو گئی اہلِ گلستاں کی",
+          "نہ ہے بیدار دل پِیری، نہ ہمّت خواہ برنائی"
+        ]
+      },
+      {
+        "lines": [
+          "دلِ آگاہ جب خوابیدہ ہو جاتے ہیں سینوں میں",
+          "نوا گر کے لیے زہراب ہوتی ہے شکرخائی"
+        ]
+      },
+      {
+        "lines": [
+          "نہیں ضبطِ نوا ممکن تو اُڑ جا اس گُلستاں سے",
+          "کہ اس محفل سے خوشتر ہے کسی صحرا کی تنہائی"
+        ]
+      },
+      {
+        "lines": [
+          "“ہماں بہتر کہ لیلیٰ در بیاباں جلوہ گر باشد",
+          "ندارد تنگناے شہر تابِ حُسنِ صحرائی”"
+        ]
+      }
+    ],
+    "verification": {
+      "source": "Iqbal Academy Pakistan Unicode HTML",
+      "checkedOn": "2026-12-30",
+      "note": "Promoted from the full-book Academy import for batch generation."
+    }
+  },
+  "annotations": {
+    "verseAnnotations": [
+      {
+        "verseIndex": 0,
+        "explanationUrdu": "اقبال اس شعر میں اپنے مقام اور حالات پر غور کر رہے ہیں۔ وہ پوچھتے ہیں کہ انہوں نے اپنا ٹھکانہ کہاں بنا لیا ہے، جہاں ان کے کلام یا آواز کی قدر نہیں بلکہ یہ باعثِ شرمندگی ہے۔",
+        "englishTranslation": "Where have you built your nest, Iqbal? In this garden, the nightingale's song is merely a cause for disgrace.",
+        "difficultWords": [
+          {
+            "term": "آشیاں",
+            "meaningUrdu": "گھونسلا"
+          },
+          {
+            "term": "نوا",
+            "meaningUrdu": "آواز"
+          },
+          {
+            "term": "سامانِ رُسوائی",
+            "meaningUrdu": "بدنامی کا سبب"
+          }
+        ]
+      },
+      {
+        "verseIndex": 1,
+        "explanationUrdu": "یہاں وادیِ ایمن اور طورِ سینا کی علامتیں استعمال کی گئی ہیں۔ شاعر کا کہنا ہے کہ جس زمین میں صلاحیت نہ ہو، وہاں اعلیٰ خیالات یا الہامی روشنی کا بیج بونا بے سود ہے۔",
+        "englishTranslation": "You are indeed sowing the sparks of the Valley of Ayman, but it is impossible for the seed of Sinai to sprout from this land.",
+        "difficultWords": [
+          {
+            "term": "شرارے",
+            "meaningUrdu": "چنگاریاں"
+          },
+          {
+            "term": "وادیِ ایمن",
+            "meaningUrdu": "وہ وادی جہاں حضرت موسیٰؑ کو تجلی ملی"
+          },
+          {
+            "term": "تُخمِ سِینائی",
+            "meaningUrdu": "کوہِ طور کا بیج"
+          }
+        ]
+      },
+      {
+        "verseIndex": 2,
+        "explanationUrdu": "شاعر اس ماحول کی نشاندہی کر رہے ہیں جہاں ترقی کی خواہش ختم ہو چکی ہے۔ ایسی جگہ پر کتنا ہی زور لگایا جائے، کوئی بہتری ممکن نہیں۔",
+        "englishTranslation": "Even with the power of breath, a bud cannot bloom there, where every thing is deprived of the demand for self-growth.",
+        "difficultWords": [
+          {
+            "term": "زورِ نفَس",
+            "meaningUrdu": "سانس کی طاقت"
+          },
+          {
+            "term": "محرومِ",
+            "meaningUrdu": "ناکام"
+          },
+          {
+            "term": "خود افزائی",
+            "meaningUrdu": "اپنی ذات کو بڑھانا"
+          }
+        ]
+      },
+      {
+        "verseIndex": 3,
+        "explanationUrdu": "یہاں معاشرے کی بے حسی پر افسوس کا اظہار ہے۔ نہ بوڑھے بیدار ہیں اور نہ ہی نوجوانوں میں ہمت باقی ہے۔",
+        "englishTranslation": "It is a calamity that the nature of the garden-dwellers has fallen asleep; neither is the heart of the elder awake, nor the courage of the youth.",
+        "difficultWords": [
+          {
+            "term": "قیامت",
+            "meaningUrdu": "بڑی مصیبت"
+          },
+          {
+            "term": "پِیری",
+            "meaningUrdu": "بڑھاپا"
+          },
+          {
+            "term": "برنائی",
+            "meaningUrdu": "جوانی"
+          }
+        ]
+      },
+      {
+        "verseIndex": 4,
+        "explanationUrdu": "جب لوگ حقائق سے غافل ہو جائیں تو سچی بات کہنے والے کے لیے اپنی بات کہنا زہر پینے کے مترادف ہو جاتا ہے۔",
+        "englishTranslation": "When aware hearts fall asleep in chests, then for the singer, sweet speech becomes like poison.",
+        "difficultWords": [
+          {
+            "term": "دلِ آگاہ",
+            "meaningUrdu": "جاننے والا دل"
+          },
+          {
+            "term": "خوابیدہ",
+            "meaningUrdu": "سویا ہوا"
+          },
+          {
+            "term": "زہراب",
+            "meaningUrdu": "زہر ملا پانی"
+          },
+          {
+            "term": "شکرخائی",
+            "meaningUrdu": "میٹھی باتیں کرنا"
+          }
+        ]
+      },
+      {
+        "verseIndex": 5,
+        "explanationUrdu": "شاعر مشورہ دیتے ہیں کہ اگر ماحول سازگار نہ ہو اور خاموش رہنا ممکن نہ ہو، تو ایسی جگہ چھوڑ دینا ہی بہتر ہے۔",
+        "englishTranslation": "If controlling your song is not possible, then fly away from this garden, for the solitude of some wilderness is better than this gathering.",
+        "difficultWords": [
+          {
+            "term": "ضبطِ نوا",
+            "meaningUrdu": "آواز کو روکنا"
+          },
+          {
+            "term": "خوشتر",
+            "meaningUrdu": "زیادہ بہتر"
+          }
+        ]
+      },
+      {
+        "verseIndex": 6,
+        "explanationUrdu": "یہ صائب تبریزی کے فارسی شعر کی تضمین ہے۔ اس کا مفہوم یہ ہے کہ لیلیٰ کا حسن بیابان میں ہی سجتا ہے، شہر کی تنگ جگہ اس کے حسن کی تاب نہیں لا سکتی۔",
+        "englishTranslation": "It is better that Laila should manifest in the wilderness; the narrowness of the city cannot bear the beauty of the desert.",
+        "difficultWords": [
+          {
+            "term": "ہماں",
+            "meaningUrdu": "وہی"
+          },
+          {
+            "term": "جلوہ گر",
+            "meaningUrdu": "ظاہر ہونے والی"
+          },
+          {
+            "term": "تنگناے",
+            "meaningUrdu": "تنگ جگہ"
+          }
+        ]
+      }
+    ],
+    "reflectionQuestion": "How does the poet's use of the desert as a symbol of freedom contrast with his view of the 'garden' or society?",
+    "takeaway": "The poem suggests that when a society loses its vitality and awareness, the individual who seeks truth or growth may find more peace in isolation than in a stagnant community.",
+    "themes": [
+      "Social stagnation",
+      "The role of the poet",
+      "Alienation",
+      "The necessity of spiritual awakening"
+    ],
+    "historicalContext": {
+      "period": "1908 onwards",
+      "place": "Unknown",
+      "summaryUrdu": "یہ نظم بانگِ درا کے تیسرے حصے میں شامل ہے جو ۱۹۰۸ء کے بعد کی تخلیقات پر مشتمل ہے۔",
+      "summaryEnglish": "This poem is included in the third part of Bang-e-Dara, which contains works from 1908 onwards.",
+      "confidence": "likely",
+      "sourceNote": "Context derived from the collection title provided in the metadata."
+    },
+    "editorialWarnings": [
+      "The interpretation of 'Valley of Ayman' and 'Sinai' as metaphors for spiritual awakening is a common literary reading but remains an interpretation.",
+      "The poem is a 'Tazmeen' (incorporation) of a Persian verse by Saib Tabrizi; the analysis focuses on Iqbal's application of this borrowed concept."
+    ]
+  }
+}

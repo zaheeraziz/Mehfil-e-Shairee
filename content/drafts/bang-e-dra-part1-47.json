@@ -1,0 +1,477 @@
+{
+  "schemaVersion": 1,
+  "id": "bang-e-dra-part1-47",
+  "status": "draft",
+  "generatedAt": "2026-12-30T05:05:25.278Z",
+  "generator": {
+    "provider": "google-gemini-ai-studio",
+    "model": "gemini-3.1-flash-lite"
+  },
+  "usage": {
+    "source": "generateContent.usageMetadata",
+    "inputTokens": 1288,
+    "cachedInputTokens": 0,
+    "outputTokens": 3087,
+    "thinkingTokens": 0,
+    "totalTokens": 4375
+  },
+  "cost": {
+    "currency": "USD",
+    "tier": "paid-standard",
+    "inputUsd": 0.000322,
+    "uncachedInputUsd": 0.000322,
+    "cachedInputUsd": 0,
+    "outputUsd": 0.0046305,
+    "totalUsd": 0.0049525,
+    "rates": {
+      "inputPerMillionTokens": 0.25,
+      "cachedInputPerMillionTokens": 0.025,
+      "outputPerMillionTokens": 1.5,
+      "outputIncludesThinking": true
+    },
+    "pricingCheckedOn": "2026-06-25",
+    "pricingSourceUrl": "https://ai.google.dev/gemini-api/docs/pricing"
+  },
+  "source": {
+    "id": "bang-e-dra-part1-47",
+    "title": "بچّہ اور شمع",
+    "sourceUrl": "https://www.allamaiqbal.com/poetry.php?bookbup=22&conType=ur&lang=4&lang_code=ur&orderno=47",
+    "legacySourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bang/text/part01/47.htm",
+    "sequence": 47,
+    "section": {
+      "key": "part1",
+      "kind": "poem",
+      "collection": "بانگِ درا · حصہ اول (۱۹۰۵ء تک)"
+    },
+    "collection": "بانگِ درا · حصہ اول (۱۹۰۵ء تک)",
+    "sourceChecked": true,
+    "importStatus": "reviewed_against_iqbal_academy_html",
+    "reviewNotes": [
+      "Promoted from full-book Academy import for batch generation.",
+      "Generated explanation, translation, context, and word meanings still require editorial review before public use."
+    ],
+    "lineCount": 30,
+    "comparedLineCount": 30,
+    "verses": [
+      {
+        "lines": [
+          "کیسی حیرانی ہے یہ اے طفلکِ پروانہ خُو!",
+          "شمع کے شعلوں کو گھڑیوں دیکھتا رہتا ہے تو"
+        ],
+        "stanza": 1
+      },
+      {
+        "lines": [
+          "یہ مری آغوش میں بیٹھے ہوئے جُنبش ہے کیا",
+          "روشنی سے کیا بغَل گیری ہے تیرا مدّعا؟"
+        ],
+        "stanza": 1
+      },
+      {
+        "lines": [
+          "اس نظارے سے ترا ننھّا سا دل حیران ہے",
+          "یہ کسی دیکھی ہُوئی شے کی مگر پہچان ہے"
+        ],
+        "stanza": 1
+      },
+      {
+        "lines": [
+          "شمع اک شعلہ ہے لیکن تُو سراپا نور ہے",
+          "آہ! اس محفل میں یہ عُریاں ہے تُو مستور ہے"
+        ],
+        "stanza": 2
+      },
+      {
+        "lines": [
+          "دستِ قُدرت نے اسے کیا جانے کیوں عُریاں کیا!",
+          "تُجھ کو خاکِ تِیرہ کے فانوس میں پنہاں کیا"
+        ],
+        "stanza": 2
+      },
+      {
+        "lines": [
+          "نور تیرا چھُپ گیا زیرِ نقابِ آگہی",
+          "ہے غبارِ دیدۂ بینا حجابِ آگہی"
+        ],
+        "stanza": 2
+      },
+      {
+        "lines": [
+          "زندگانی جس کو کہتے ہیں فراموشی ہے یہ",
+          "خواب ہے، غفلت ہے، سرمستی ہے، بے ہوشی ہے یہ"
+        ],
+        "stanza": 2
+      },
+      {
+        "lines": [
+          "محفلِ قُدرت ہے اک دریائے بے پایانِ حُسن",
+          "آنکھ اگر دیکھے تو ہر قطرے میں ہے طوفانِ حُسن"
+        ],
+        "stanza": 3
+      },
+      {
+        "lines": [
+          "حُسن، کوہستاں کی ہیبت ناک خاموشی میں ہے",
+          "مِہر کی ضوگستری، شب کی سِیہ پوشی میں ہے"
+        ],
+        "stanza": 3
+      },
+      {
+        "lines": [
+          "آسمانِ صبح کی آئینہ پوشی میں ہے یہ",
+          "شام کی ظُلمت، شفَق کی گُل فرو شی میں ہے یہ"
+        ],
+        "stanza": 3
+      },
+      {
+        "lines": [
+          "عظمتِ دیرینہ کے مِٹتے ہُوئے آثار میں",
+          "طفلکِ ناآشنا کی کوششِ گُفتار میں"
+        ],
+        "stanza": 3
+      },
+      {
+        "lines": [
+          "ساکنانِ صحنِ گُلشن کی ہم آوازی میں ہے",
+          "ننھّے ننھّے طائروں کی آشیاں سازی میں ہے"
+        ],
+        "stanza": 3
+      },
+      {
+        "lines": [
+          "چشمۂ کُہسار میں، دریا کی آزادی میں حُسن",
+          "شہر میں، صحرا میں، ویرانے میں، آبادی میں حُسن"
+        ],
+        "stanza": 3
+      },
+      {
+        "lines": [
+          "رُوح کو لیکن کسی گُم گشتہ شے کی ہے ہوس",
+          "ورنہ اس صحرا میں کیوں نالاں ہے یہ مثلِ جرس!"
+        ],
+        "stanza": 3
+      },
+      {
+        "lines": [
+          "حُسن کے اس عام جلوے میں بھی یہ بے تاب ہے",
+          "زندگی اس کی مثالِ ماہیِ بے آب ہے"
+        ],
+        "stanza": 3
+      }
+    ],
+    "verification": {
+      "source": "Iqbal Academy Pakistan Unicode HTML",
+      "checkedOn": "2026-12-30",
+      "note": "Promoted from the full-book Academy import for batch generation."
+    }
+  },
+  "annotations": {
+    "verseAnnotations": [
+      {
+        "verseIndex": 0,
+        "explanationUrdu": "اس شعر میں شاعر بچے سے مخاطب ہے جو پروانے کی طرح شمع کو دیکھ رہا ہے۔ یہ حیرت اس بات کی طرف اشارہ ہو سکتی ہے کہ بچہ فطری طور پر روشنی کی طرف مائل ہے۔",
+        "englishTranslation": "What kind of wonder is this, O child with the nature of a moth! You keep staring at the flames of the candle for hours.",
+        "difficultWords": [
+          {
+            "term": "طفلکِ",
+            "meaningUrdu": "چھوٹا بچہ"
+          },
+          {
+            "term": "پروانہ خُو",
+            "meaningUrdu": "پروانے جیسی عادت رکھنے والا"
+          }
+        ]
+      },
+      {
+        "verseIndex": 1,
+        "explanationUrdu": "شاعر بچے کی حرکت کو دیکھ کر پوچھ رہا ہے کہ کیا وہ روشنی کو گلے لگانا چاہتا ہے یا اس سے کوئی تعلق قائم کرنا چاہتا ہے۔",
+        "englishTranslation": "What is this movement while sitting in my lap? Is your intention to embrace the light?",
+        "difficultWords": [
+          {
+            "term": "جُنبش",
+            "meaningUrdu": "حرکت"
+          },
+          {
+            "term": "بغَل گیری",
+            "meaningUrdu": "گلے لگانا"
+          },
+          {
+            "term": "مدّعا",
+            "meaningUrdu": "مقصد"
+          }
+        ]
+      },
+      {
+        "verseIndex": 2,
+        "explanationUrdu": "بچے کی حیرانی کو دیکھ کر شاعر سوچتا ہے کہ شاید اسے کوئی پرانی یاد یا کوئی جانی پہچانی چیز نظر آ رہی ہے۔",
+        "englishTranslation": "Your tiny heart is amazed by this sight; perhaps this is the recognition of something seen before.",
+        "difficultWords": [
+          {
+            "term": "نظارے",
+            "meaningUrdu": "دیکھنے کی چیز"
+          },
+          {
+            "term": "ننھّا",
+            "meaningUrdu": "چھوٹا"
+          }
+        ]
+      },
+      {
+        "verseIndex": 3,
+        "explanationUrdu": "یہاں شاعر بچے کی روح کی پاکیزگی اور شمع کی ظاہری روشنی کا موازنہ کر رہا ہے۔ بچہ نورِ الٰہی کا مظہر ہے جو دنیا میں آ کر چھپ گیا ہے۔",
+        "englishTranslation": "The candle is but a flame, but you are light incarnate; alas! In this gathering, you are exposed while you are hidden.",
+        "difficultWords": [
+          {
+            "term": "سراپا",
+            "meaningUrdu": "مکمل طور پر"
+          },
+          {
+            "term": "عُریاں",
+            "meaningUrdu": "ننگا یا ظاہر"
+          },
+          {
+            "term": "مستور",
+            "meaningUrdu": "چھپا ہوا"
+          }
+        ]
+      },
+      {
+        "verseIndex": 4,
+        "explanationUrdu": "شاعر قدرت کے اس تضاد پر غور کر رہا ہے کہ شمع کو تو ظاہر کر دیا گیا لیکن انسان کی روح کو مٹی کے جسم میں قید کر دیا گیا۔",
+        "englishTranslation": "Who knows why the hand of power made it (the candle) exposed! And hid you in a lantern of dark clay.",
+        "difficultWords": [
+          {
+            "term": "دستِ قُدرت",
+            "meaningUrdu": "خدا کا ہاتھ"
+          },
+          {
+            "term": "خاکِ تِیرہ",
+            "meaningUrdu": "اندھیری مٹی"
+          },
+          {
+            "term": "فانوس",
+            "meaningUrdu": "شمع دان"
+          },
+          {
+            "term": "پنہاں",
+            "meaningUrdu": "چھپا ہوا"
+          }
+        ]
+      },
+      {
+        "verseIndex": 5,
+        "explanationUrdu": "انسان کا اصل نور اس کی شعوری آگہی کے پردے میں چھپ گیا ہے۔ دنیاوی علم اور بصارت خود ایک حجاب بن گئے ہیں۔",
+        "englishTranslation": "Your light is hidden under the veil of awareness; the dust of the seeing eye is a veil of awareness.",
+        "difficultWords": [
+          {
+            "term": "نقابِ آگہی",
+            "meaningUrdu": "جاننے کا پردہ"
+          },
+          {
+            "term": "غبارِ دیدۂ بینا",
+            "meaningUrdu": "دیکھنے والی آنکھ کا گرد و غبار"
+          },
+          {
+            "term": "حجاب",
+            "meaningUrdu": "پردہ"
+          }
+        ]
+      },
+      {
+        "verseIndex": 6,
+        "explanationUrdu": "شاعر دنیاوی زندگی کو ایک غفلت اور بے ہوشی سے تعبیر کر رہا ہے، جس میں انسان اپنی اصل حقیقت کو بھول جاتا ہے۔",
+        "englishTranslation": "What is called life is this forgetfulness; it is a dream, it is negligence, it is intoxication, it is unconsciousness.",
+        "difficultWords": [
+          {
+            "term": "فراموشی",
+            "meaningUrdu": "بھول جانا"
+          },
+          {
+            "term": "غفلت",
+            "meaningUrdu": "لاپرواہی"
+          },
+          {
+            "term": "سرمستی",
+            "meaningUrdu": "نشہ"
+          }
+        ]
+      },
+      {
+        "verseIndex": 7,
+        "explanationUrdu": "کائنات قدرت کے حسن کا ایک سمندر ہے، اگر انسان غور کرے تو ہر چھوٹی چیز میں بھی حسن کی جھلک موجود ہے۔",
+        "englishTranslation": "The gathering of nature is an endless ocean of beauty; if the eye sees, then there is a storm of beauty in every drop.",
+        "difficultWords": [
+          {
+            "term": "دریائے بے پایانِ حُسن",
+            "meaningUrdu": "حسن کا نہ ختم ہونے والا سمندر"
+          },
+          {
+            "term": "قطرے",
+            "meaningUrdu": "بوند"
+          }
+        ]
+      },
+      {
+        "verseIndex": 8,
+        "explanationUrdu": "شاعر بتاتا ہے کہ حسن پہاڑوں کی خاموشی، سورج کی روشنی اور رات کے اندھیرے میں ہر جگہ بکھرا ہوا ہے۔",
+        "englishTranslation": "Beauty is in the terrifying silence of the mountains; it is in the radiance of the sun and the darkness of the night.",
+        "difficultWords": [
+          {
+            "term": "ہیبت ناک",
+            "meaningUrdu": "خوفناک"
+          },
+          {
+            "term": "مِہر",
+            "meaningUrdu": "سورج"
+          },
+          {
+            "term": "ضوگستری",
+            "meaningUrdu": "روشنی پھیلانا"
+          },
+          {
+            "term": "سِیہ پوشی",
+            "meaningUrdu": "کالا لباس پہننا"
+          }
+        ]
+      },
+      {
+        "verseIndex": 9,
+        "explanationUrdu": "حسن صبح کے آسمان اور شام کے رنگوں میں بھی موجود ہے۔",
+        "englishTranslation": "It is in the mirror-like covering of the morning sky; it is in the darkness of evening and the flower-scattering of twilight.",
+        "difficultWords": [
+          {
+            "term": "آئینہ پوشی",
+            "meaningUrdu": "آئینہ بن جانا"
+          },
+          {
+            "term": "ظُلمت",
+            "meaningUrdu": "اندھیرا"
+          },
+          {
+            "term": "شفَق",
+            "meaningUrdu": "شام کی سرخی"
+          },
+          {
+            "term": "گُل فرو شی",
+            "meaningUrdu": "پھول بیچنا یا بکھیرنا"
+          }
+        ]
+      },
+      {
+        "verseIndex": 10,
+        "explanationUrdu": "پرانی تاریخ کے آثار اور بچے کی بولنے کی کوشش میں بھی حسن کا ایک پہلو پنہاں ہے۔",
+        "englishTranslation": "In the fading traces of ancient greatness; in the attempt of a child unfamiliar with speech.",
+        "difficultWords": [
+          {
+            "term": "عظمتِ دیرینہ",
+            "meaningUrdu": "پرانی شان و شوکت"
+          },
+          {
+            "term": "آثار",
+            "meaningUrdu": "نشانیاں"
+          },
+          {
+            "term": "ناآشنا",
+            "meaningUrdu": "ناواقف"
+          },
+          {
+            "term": "کوششِ گُفتار",
+            "meaningUrdu": "بولنے کی کوشش"
+          }
+        ]
+      },
+      {
+        "verseIndex": 11,
+        "explanationUrdu": "پرندوں کی چہچہاہٹ اور ان کے گھونسلے بنانے میں بھی قدرت کا حسن کارفرما ہے۔",
+        "englishTranslation": "It is in the harmony of the inhabitants of the garden; it is in the nest-building of tiny birds.",
+        "difficultWords": [
+          {
+            "term": "ساکنانِ صحنِ گُلشن",
+            "meaningUrdu": "باغ کے رہنے والے"
+          },
+          {
+            "term": "ہم آوازی",
+            "meaningUrdu": "ایک ساتھ آواز نکالنا"
+          },
+          {
+            "term": "طائروں",
+            "meaningUrdu": "پرندوں"
+          },
+          {
+            "term": "آشیاں سازی",
+            "meaningUrdu": "گھونسلہ بنانا"
+          }
+        ]
+      },
+      {
+        "verseIndex": 12,
+        "explanationUrdu": "حسن ہر جگہ موجود ہے، چاہے وہ شہر ہو یا ویران صحرا۔",
+        "englishTranslation": "Beauty is in the mountain spring, in the freedom of the river; in the city, in the desert, in the wilderness, in the populated area.",
+        "difficultWords": [
+          {
+            "term": "چشمۂ کُہسار",
+            "meaningUrdu": "پہاڑی چشمہ"
+          },
+          {
+            "term": "ویرانے",
+            "meaningUrdu": "سنسان جگہ"
+          }
+        ]
+      },
+      {
+        "verseIndex": 13,
+        "explanationUrdu": "انسان کی روح کسی کھوئی ہوئی چیز کی تلاش میں ہے، اسی لیے وہ دنیا میں بے چین اور نالاں ہے۔",
+        "englishTranslation": "But the soul has a desire for some lost thing; otherwise, why is it wailing in this desert like a bell!",
+        "difficultWords": [
+          {
+            "term": "گُم گشتہ",
+            "meaningUrdu": "کھوئی ہوئی"
+          },
+          {
+            "term": "نالاں",
+            "meaningUrdu": "روتا ہوا"
+          },
+          {
+            "term": "جرس",
+            "meaningUrdu": "گھنٹی"
+          }
+        ]
+      },
+      {
+        "verseIndex": 14,
+        "explanationUrdu": "دنیا میں حسن کے باوجود انسان کی روح بے چین ہے، جیسے مچھلی پانی کے بغیر تڑپتی ہے۔",
+        "englishTranslation": "Even in this common display of beauty, it is restless; its life is like a fish out of water.",
+        "difficultWords": [
+          {
+            "term": "بے تاب",
+            "meaningUrdu": "بے چین"
+          },
+          {
+            "term": "ماہیِ بے آب",
+            "meaningUrdu": "پانی کے بغیر مچھلی"
+          }
+        ]
+      }
+    ],
+    "reflectionQuestion": "How does the poet contrast the child's innocence with the adult's perception of the world?",
+    "takeaway": "The poem suggests that human restlessness stems from a spiritual longing for a lost connection with the divine, which is often obscured by worldly awareness.",
+    "themes": [
+      "Innocence",
+      "Spiritual longing",
+      "Nature as a reflection of beauty",
+      "The limitations of human perception"
+    ],
+    "historicalContext": {
+      "period": "1905ء تک",
+      "place": "Unknown",
+      "summaryUrdu": "یہ نظم بانگِ درا کے پہلے حصے میں شامل ہے جو ۱۹۰۵ء سے پہلے کی تخلیقات پر مشتمل ہے۔",
+      "summaryEnglish": "This poem is included in the first part of Bang-e-Dara, which consists of works written up to 1905.",
+      "confidence": "likely",
+      "sourceNote": "Context derived from the collection title provided in the metadata."
+    },
+    "editorialWarnings": [
+      "The interpretation of the child as a symbol of the soul is a common literary reading but remains an interpretation.",
+      "The exact date and place of composition for this specific poem are not provided in the source metadata."
+    ]
+  }
+}

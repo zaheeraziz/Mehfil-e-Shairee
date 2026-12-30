@@ -1,0 +1,220 @@
+{
+  "schemaVersion": 1,
+  "id": "bang-e-dra-part1-42",
+  "status": "draft",
+  "generatedAt": "2026-12-30T05:04:54.250Z",
+  "generator": {
+    "provider": "google-gemini-ai-studio",
+    "model": "gemini-3.1-flash-lite"
+  },
+  "usage": {
+    "source": "generateContent.usageMetadata",
+    "inputTokens": 1007,
+    "cachedInputTokens": 0,
+    "outputTokens": 1347,
+    "thinkingTokens": 0,
+    "totalTokens": 2354
+  },
+  "cost": {
+    "currency": "USD",
+    "tier": "paid-standard",
+    "inputUsd": 0.00025175,
+    "uncachedInputUsd": 0.00025175,
+    "cachedInputUsd": 0,
+    "outputUsd": 0.0020205,
+    "totalUsd": 0.00227225,
+    "rates": {
+      "inputPerMillionTokens": 0.25,
+      "cachedInputPerMillionTokens": 0.025,
+      "outputPerMillionTokens": 1.5,
+      "outputIncludesThinking": true
+    },
+    "pricingCheckedOn": "2026-06-25",
+    "pricingSourceUrl": "https://ai.google.dev/gemini-api/docs/pricing"
+  },
+  "source": {
+    "id": "bang-e-dra-part1-42",
+    "title": "ہندوستانی بچوں کا قومی گیت",
+    "sourceUrl": "https://www.allamaiqbal.com/poetry.php?bookbup=22&conType=ur&lang=4&lang_code=ur&orderno=42",
+    "legacySourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bang/text/part01/42.htm",
+    "sequence": 42,
+    "section": {
+      "key": "part1",
+      "kind": "poem",
+      "collection": "بانگِ درا · حصہ اول (۱۹۰۵ء تک)"
+    },
+    "collection": "بانگِ درا · حصہ اول (۱۹۰۵ء تک)",
+    "sourceChecked": true,
+    "importStatus": "reviewed_against_iqbal_academy_html",
+    "reviewNotes": [
+      "Promoted from full-book Academy import for batch generation.",
+      "Generated explanation, translation, context, and word meanings still require editorial review before public use."
+    ],
+    "refrain": "میرا وطن وہی ہے، میرا وطن وہی ہے",
+    "lineCount": 20,
+    "comparedLineCount": 20,
+    "verses": [
+      {
+        "lines": [
+          "چشتیؒ نے جس زمیں میں پیغامِ حق سُنایا",
+          "نانک نے جس چمن میں وحدت کا گیت گایا",
+          "تاتاریوں نے جس کو اپنا وطن بنایا",
+          "جس نے حجازیوں سے دشتِ عرب چھُڑایا",
+          "میرا وطن وہی ہے، میرا وطن وہی ہے"
+        ]
+      },
+      {
+        "lines": [
+          "یُونانیوں کو جس نے حیران کر دیا تھا",
+          "سارے جہاں کو جس نے علم و ہُنر دیا تھا",
+          "مٹّی کو جس کی حق نے زر کا اثر دیا تھا",
+          "تُرکوں کا جس نے دامن ہیروں سے بھر دیا تھا",
+          "میرا وطن وہی ہے، میرا وطن وہی ہے"
+        ]
+      },
+      {
+        "lines": [
+          "ٹُوٹے تھے جو ستارے فارس کے آسماں سے",
+          "پھر تاب دے کے جس نے چمکائے کہکشاں سے",
+          "وحدت کی لَے سُنی تھی دنیا نے جس مکاں سے",
+          "میرِ عربؐ کو آئی ٹھنڈی ہوا جہاں سے",
+          "میرا وطن وہی ہے، میرا وطن وہی ہے"
+        ]
+      },
+      {
+        "lines": [
+          "بندے کلیم جس کے، پربت جہاں کے سِینا",
+          "نوحِؑ نبی کا آ کر ٹھہرا جہاں سفینا",
+          "رفعت ہے جس زمیں کی بام فلک کا زینا",
+          "جنّت کی زندگی ہے جس کی فضا میں جینا",
+          "میرا وطن وہی ہے، میرا وطن وہی ہے"
+        ]
+      }
+    ],
+    "verification": {
+      "source": "Iqbal Academy Pakistan Unicode HTML",
+      "checkedOn": "2026-12-30",
+      "note": "Promoted from the full-book Academy import for batch generation."
+    }
+  },
+  "annotations": {
+    "verseAnnotations": [
+      {
+        "verseIndex": 0,
+        "explanationUrdu": "اس بند میں شاعر نے ہندوستان کی تاریخی اور روحانی اہمیت کو اجاگر کیا ہے۔ چشتی اور نانک جیسی شخصیات کے حوالے سے یہاں کے روحانی ماحول اور مختلف اقوام کے یہاں بسنے کا ذکر کیا گیا ہے۔",
+        "englishTranslation": "The land where Chishti proclaimed the message of Truth, the garden where Nanak sang the song of Unity, which the Tatars made their home, and which liberated the Hijazis from the desert of Arabia; that is my homeland, that is my homeland.",
+        "difficultWords": [
+          {
+            "term": "زمیں",
+            "meaningUrdu": "زمین"
+          },
+          {
+            "term": "پیغامِ حق",
+            "meaningUrdu": "سچائی کا پیغام"
+          },
+          {
+            "term": "وحدت",
+            "meaningUrdu": "ایک ہونا"
+          },
+          {
+            "term": "دشتِ عرب",
+            "meaningUrdu": "عرب کا صحرا"
+          }
+        ]
+      },
+      {
+        "verseIndex": 1,
+        "explanationUrdu": "یہاں ہندوستان کی علمی اور تہذیبی برتری کا ذکر ہے۔ شاعر اس بات کی طرف اشارہ کر رہے ہیں کہ یہ سرزمین علم و ہنر کا گہوارہ رہی ہے اور اس کی مٹی میں خاص تاثیر ہے۔",
+        "englishTranslation": "The one that left the Greeks astonished, the one that gave knowledge and art to the whole world, whose soil God endowed with the effect of gold, which filled the skirts of the Turks with diamonds; that is my homeland, that is my homeland.",
+        "difficultWords": [
+          {
+            "term": "حیران",
+            "meaningUrdu": "ششدَر"
+          },
+          {
+            "term": "علم و ہُنر",
+            "meaningUrdu": "جانکاری اور ہنر"
+          },
+          {
+            "term": "زر",
+            "meaningUrdu": "سونا"
+          },
+          {
+            "term": "دامن",
+            "meaningUrdu": "پلو"
+          }
+        ]
+      },
+      {
+        "verseIndex": 2,
+        "explanationUrdu": "اس بند میں شاعر نے ہندوستان کے روحانی تعلق اور اس کی عظمتِ رفتہ کو بیان کیا ہے۔ یہاں سے اٹھنے والی وحدت کی آواز اور عرب سے آنے والی ٹھنڈی ہوا کا ذکر ایک گہرے جذباتی تعلق کو ظاہر کرتا ہے۔",
+        "englishTranslation": "The stars that had fallen from the sky of Persia, which it then polished and made shine like the galaxy, the place from where the world heard the melody of Unity, from where the cool breeze came to the Leader of the Arabs; that is my homeland, that is my homeland.",
+        "difficultWords": [
+          {
+            "term": "فارس",
+            "meaningUrdu": "ایران"
+          },
+          {
+            "term": "تاب",
+            "meaningUrdu": "چمک"
+          },
+          {
+            "term": "کہکشاں",
+            "meaningUrdu": "ستاروں کا جھرمٹ"
+          },
+          {
+            "term": "میرِ عرب",
+            "meaningUrdu": "عرب کے سردار"
+          }
+        ]
+      },
+      {
+        "verseIndex": 3,
+        "explanationUrdu": "شاعر نے اس بند میں ہندوستان کی جغرافیائی اور روحانی بلندیوں کو بیان کیا ہے۔ انبیاء کے واقعات اور جنت جیسی فضا کا ذکر اس سرزمین کی تقدیس کو ظاہر کرتا ہے۔",
+        "englishTranslation": "Whose servants are like Moses, whose mountains are like Sinai, where the ark of Noah the Prophet came to rest, whose height is a ladder to the roof of the sky, in whose atmosphere living is like the life of Paradise; that is my homeland, that is my homeland.",
+        "difficultWords": [
+          {
+            "term": "کلیم",
+            "meaningUrdu": "حضرت موسیٰ کا لقب"
+          },
+          {
+            "term": "پربت",
+            "meaningUrdu": "پہاڑ"
+          },
+          {
+            "term": "سفینا",
+            "meaningUrdu": "کشتی"
+          },
+          {
+            "term": "رفعت",
+            "meaningUrdu": "بلندی"
+          },
+          {
+            "term": "بامِ فلک",
+            "meaningUrdu": "آسمان کی چھت"
+          }
+        ]
+      }
+    ],
+    "reflectionQuestion": "How does the poet use historical and religious references to define the identity of the homeland?",
+    "takeaway": "The poem portrays the homeland not just as a geographical entity, but as a space defined by its spiritual, intellectual, and historical contributions to humanity.",
+    "themes": [
+      "Patriotism",
+      "Spiritual Heritage",
+      "Historical Continuity",
+      "Unity"
+    ],
+    "historicalContext": {
+      "period": "1905ء تک",
+      "place": "Unknown",
+      "summaryUrdu": "یہ نظم بانگِ درا کے پہلے حصے میں شامل ہے جو ۱۹۰۵ء تک کی علامہ اقبال کی شاعری پر مشتمل ہے۔",
+      "summaryEnglish": "This poem is included in the first part of Bang-e-Dara, which contains Allama Iqbal's poetry up to 1905.",
+      "confidence": "likely",
+      "sourceNote": "Context derived from the collection title and publication metadata provided."
+    },
+    "editorialWarnings": [
+      "The interpretation of historical figures and religious references is based on poetic context and should not be taken as a literal historical account.",
+      "The poem uses highly metaphorical language; specific geographical claims should be understood as expressions of national pride rather than empirical facts."
+    ]
+  }
+}

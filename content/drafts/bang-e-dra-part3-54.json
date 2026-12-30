@@ -1,0 +1,291 @@
+{
+  "schemaVersion": 1,
+  "id": "bang-e-dra-part3-54",
+  "status": "draft",
+  "generatedAt": "2026-12-30T06:16:13.311Z",
+  "generator": {
+    "provider": "google-gemini-ai-studio",
+    "model": "gemini-3.1-flash-lite"
+  },
+  "usage": {
+    "source": "generateContent.usageMetadata",
+    "inputTokens": 1041,
+    "cachedInputTokens": 0,
+    "outputTokens": 1885,
+    "thinkingTokens": 0,
+    "totalTokens": 2926
+  },
+  "cost": {
+    "currency": "USD",
+    "tier": "paid-standard",
+    "inputUsd": 0.00026025,
+    "uncachedInputUsd": 0.00026025,
+    "cachedInputUsd": 0,
+    "outputUsd": 0.0028275,
+    "totalUsd": 0.00308775,
+    "rates": {
+      "inputPerMillionTokens": 0.25,
+      "cachedInputPerMillionTokens": 0.025,
+      "outputPerMillionTokens": 1.5,
+      "outputIncludesThinking": true
+    },
+    "pricingCheckedOn": "2026-06-25",
+    "pricingSourceUrl": "https://ai.google.dev/gemini-api/docs/pricing"
+  },
+  "source": {
+    "id": "bang-e-dra-part3-54",
+    "title": "مسلمان اور تعلیمِ جدید",
+    "subtitle": "تضمین بر شعر ملک قمی",
+    "sourceUrl": "https://www.allamaiqbal.com/poetry.php?bookbup=22&conType=ur&lang=4&lang_code=ur&orderno=147",
+    "legacySourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bang/text/part03/54.htm",
+    "sequence": 147,
+    "section": {
+      "key": "part3",
+      "kind": "poem",
+      "collection": "بانگِ درا · حصہ سوم (۱۹۰۸ء سے)"
+    },
+    "collection": "بانگِ درا · حصہ سوم (۱۹۰۸ء سے)",
+    "sourceChecked": true,
+    "importStatus": "reviewed_against_iqbal_academy_html",
+    "reviewNotes": [
+      "Promoted from full-book Academy import for batch generation.",
+      "Generated explanation, translation, context, and word meanings still require editorial review before public use.",
+      "Importer repair: Replaced the Academy HTML encoding artifact یک لحظ غافل with یک لحظہ غافل."
+    ],
+    "lineCount": 17,
+    "comparedLineCount": 17,
+    "verses": [
+      {
+        "lines": [
+          "مُرشد کی یہ تعلیم تھی اے مسلمِ شوریدہ سر",
+          "لازم ہے رہرو کے لیے دُنیا میں سامانِ سفر"
+        ]
+      },
+      {
+        "lines": [
+          "بدلی زمانے کی ہوا، ایسا تغیّر آگیا",
+          "تھے جو گراں قیمت کبھی، اب ہیں متاعِ کس مخر"
+        ]
+      },
+      {
+        "lines": [
+          "وہ شُعلۂ روشن ترا، ظُلمت گریزاں جس سے تھی",
+          "گھَٹ کر ہُوا مثلِ شرر تارے سے بھی کم نُور تر"
+        ]
+      },
+      {
+        "lines": [
+          "شیدائیِ غائب نہ رہ، دیوانۂ موجود ہو",
+          "غالب ہے اب اقوام پر معبودِ حاضر کا اثر"
+        ]
+      },
+      {
+        "lines": [
+          "ممکن نہیں اس باغ میں کوشِش ہو بارآور تری",
+          "فرسُودہ ہے پھندا ترا، زِیرک ہے مُرغِ تیز پر"
+        ]
+      },
+      {
+        "lines": [
+          "اس دَور میں تعلیم ہے امراضِ مِلّت کی دوا",
+          "ہے خُونِ فاسد کے لیے تعلیم مثلِ نیشتر"
+        ]
+      },
+      {
+        "lines": [
+          "رہبر کے ایما سے ہُوا تعلیم کا سودا مجھے",
+          "واجب ہے صحراگرد پر تعمیل فرمانِ خضَر"
+        ]
+      },
+      {
+        "lines": [
+          "لیکن نگاہِ نُکتہ‌بیں دیکھے زبُوں بختی مری",
+          "“رفتم کہ خار از پا کشم، محمل نہاں شد از نظر",
+          "یک لحظہ غافل گشتم و صد سالہ را ہم دُور شد”"
+        ]
+      }
+    ],
+    "verification": {
+      "source": "Iqbal Academy Pakistan Unicode HTML",
+      "checkedOn": "2026-12-30",
+      "note": "Promoted from the full-book Academy import for batch generation."
+    }
+  },
+  "annotations": {
+    "verseAnnotations": [
+      {
+        "verseIndex": 0,
+        "explanationUrdu": "اس شعر میں شاعر اپنے مرشد کی نصیحت کا ذکر کر رہا ہے کہ ایک بے چین اور پریشان حال مسلمان کے لیے دنیا کے سفر میں ضروری ساز و سامان کا ہونا لازمی ہے۔",
+        "englishTranslation": "This was the teaching of the mentor, O restless-headed Muslim, it is necessary for the traveler in the world to have the provisions for the journey.",
+        "difficultWords": [
+          {
+            "term": "مُرشد",
+            "meaningUrdu": "رہنما"
+          },
+          {
+            "term": "شوریدہ سر",
+            "meaningUrdu": "بے چین"
+          },
+          {
+            "term": "رہرو",
+            "meaningUrdu": "مسافر"
+          }
+        ]
+      },
+      {
+        "verseIndex": 1,
+        "explanationUrdu": "شاعر کہتا ہے کہ زمانے کی ہوا بدل گئی ہے اور حالات میں ایسی تبدیلی آئی ہے کہ جو چیزیں پہلے بہت قیمتی تھیں اب ان کی کوئی قدر نہیں رہی۔",
+        "englishTranslation": "The wind of the time has changed, such a transformation has come, those which were once precious, are now goods of no value.",
+        "difficultWords": [
+          {
+            "term": "تغیّر",
+            "meaningUrdu": "تبدیلی"
+          },
+          {
+            "term": "گراں قیمت",
+            "meaningUrdu": "مہنگی"
+          },
+          {
+            "term": "متاعِ کس مخر",
+            "meaningUrdu": "بے قیمت سامان"
+          }
+        ]
+      },
+      {
+        "verseIndex": 2,
+        "explanationUrdu": "یہاں ماضی کے روشن دور کا موازنہ موجودہ زوال سے کیا گیا ہے، جہاں وہ شعلہ جو اندھیروں کو مٹاتا تھا اب ایک چنگاری کی طرح کمزور ہو گیا ہے۔",
+        "englishTranslation": "That bright flame of yours, from which darkness used to flee, has diminished to become like a spark, less bright than a star.",
+        "difficultWords": [
+          {
+            "term": "ظُلمت",
+            "meaningUrdu": "اندھیرا"
+          },
+          {
+            "term": "گریزاں",
+            "meaningUrdu": "بھاگنے والی"
+          },
+          {
+            "term": "شرر",
+            "meaningUrdu": "چنگاری"
+          }
+        ]
+      },
+      {
+        "verseIndex": 3,
+        "explanationUrdu": "شاعر نصیحت کرتا ہے کہ غیب کی باتوں میں کھونے کے بجائے موجودہ دور کے تقاضوں کو سمجھنا چاہیے کیونکہ آج کے دور میں مادی طاقت کا اثر زیادہ ہے۔",
+        "englishTranslation": "Do not remain a lover of the unseen, be a seeker of the present; the influence of the present deity now dominates the nations.",
+        "difficultWords": [
+          {
+            "term": "شیدائیِ",
+            "meaningUrdu": "عاشق"
+          },
+          {
+            "term": "غائب",
+            "meaningUrdu": "جو نظر نہ آئے"
+          },
+          {
+            "term": "موجود",
+            "meaningUrdu": "حاضر"
+          }
+        ]
+      },
+      {
+        "verseIndex": 4,
+        "explanationUrdu": "اس شعر میں استعارہ استعمال ہوا ہے کہ پرانے طریقے اب کارگر نہیں رہے کیونکہ مخالف فریق بہت ہوشیار اور تیز رفتار ہو چکا ہے۔",
+        "englishTranslation": "It is not possible for your efforts to be fruitful in this garden; your trap is worn out, the bird is clever and swift-winged.",
+        "difficultWords": [
+          {
+            "term": "بارآور",
+            "meaningUrdu": "پھل دینے والی"
+          },
+          {
+            "term": "فرسُودہ",
+            "meaningUrdu": "پرانا"
+          },
+          {
+            "term": "زِیرک",
+            "meaningUrdu": "ہوشیار"
+          }
+        ]
+      },
+      {
+        "verseIndex": 5,
+        "explanationUrdu": "شاعر جدید تعلیم کو ملت کے امراض کا علاج قرار دیتا ہے اور اسے فاسد خون نکالنے والے نشتر سے تشبیہ دیتا ہے۔",
+        "englishTranslation": "In this era, education is the cure for the ailments of the nation; for corrupt blood, education is like a lancet.",
+        "difficultWords": [
+          {
+            "term": "امراضِ",
+            "meaningUrdu": "بیماریاں"
+          },
+          {
+            "term": "خُونِ فاسد",
+            "meaningUrdu": "خراب خون"
+          },
+          {
+            "term": "نیشتر",
+            "meaningUrdu": "جراحی کا آلہ"
+          }
+        ]
+      },
+      {
+        "verseIndex": 6,
+        "explanationUrdu": "شاعر کہتا ہے کہ اپنے رہبر کے کہنے پر میں نے تعلیم حاصل کرنے کا فیصلہ کیا ہے کیونکہ ایک مسافر کے لیے اپنے رہنما کے حکم کی تعمیل ضروری ہے۔",
+        "englishTranslation": "At the suggestion of the guide, the desire for education came to me; it is obligatory for the desert-wanderer to follow the command of Khizr.",
+        "difficultWords": [
+          {
+            "term": "ایما",
+            "meaningUrdu": "اشارہ"
+          },
+          {
+            "term": "صحراگرد",
+            "meaningUrdu": "صحرا میں گھومنے والا"
+          },
+          {
+            "term": "تعمیل",
+            "meaningUrdu": "پیروی"
+          }
+        ]
+      },
+      {
+        "verseIndex": 7,
+        "explanationUrdu": "یہاں شاعر اپنی کوتاہی کا اعتراف کرتا ہے کہ ایک لمحے کی غفلت نے اسے منزل سے کتنا دور کر دیا ہے، جس کا اظہار فارسی اشعار کے ذریعے کیا گیا ہے۔",
+        "englishTranslation": "But let the critical eye see my wretchedness: 'I went to pull a thorn from my foot, the litter disappeared from sight; I was negligent for a moment, and a hundred-year journey became distant.'",
+        "difficultWords": [
+          {
+            "term": "نُکتہ‌بیں",
+            "meaningUrdu": "باریک بین"
+          },
+          {
+            "term": "زبُوں بختی",
+            "meaningUrdu": "بدقسمتی"
+          },
+          {
+            "term": "محمل",
+            "meaningUrdu": "اونٹ پر رکھی سواری"
+          }
+        ]
+      }
+    ],
+    "reflectionQuestion": "How does the poet reconcile the need for traditional guidance with the necessity of adapting to modern educational demands?",
+    "takeaway": "The poem emphasizes that while foundational values remain important, a nation must adapt its methods and tools to survive and progress in a changing world.",
+    "themes": [
+      "Modern Education",
+      "National Decline",
+      "Adaptation",
+      "Guidance"
+    ],
+    "historicalContext": {
+      "period": "1908 onwards",
+      "place": "Unknown",
+      "summaryUrdu": "یہ نظم بانگِ درا کے تیسرے حصے میں شامل ہے جو ۱۹۰۸ء کے بعد کے کلام پر مشتمل ہے۔",
+      "summaryEnglish": "This poem is included in the third part of Bang-e-Dara, which consists of works from 1908 onwards.",
+      "confidence": "likely",
+      "sourceNote": "Context derived from the collection title provided in the metadata."
+    },
+    "editorialWarnings": [
+      "The interpretation of 'Khizr' as a metaphor for a mentor is a common literary reading but remains an interpretation.",
+      "The Persian verses at the end are quoted by Iqbal; their translation is provided for context but may not capture the full nuance of the original Persian idiom.",
+      "The poem's specific date and place of composition are not explicitly stated in the metadata."
+    ]
+  }
+}

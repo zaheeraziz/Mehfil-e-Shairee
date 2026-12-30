@@ -1,0 +1,146 @@
+{
+  "schemaVersion": 1,
+  "id": "bang-e-dra-part3-zarifana-06",
+  "status": "draft",
+  "generatedAt": "2026-12-30T05:50:59.296Z",
+  "generator": {
+    "provider": "google-gemini-ai-studio",
+    "model": "gemini-3.1-flash-lite"
+  },
+  "usage": {
+    "source": "generateContent.usageMetadata",
+    "inputTokens": 788,
+    "cachedInputTokens": 0,
+    "outputTokens": 793,
+    "thinkingTokens": 0,
+    "totalTokens": 1581
+  },
+  "cost": {
+    "currency": "USD",
+    "tier": "paid-standard",
+    "inputUsd": 0.000197,
+    "uncachedInputUsd": 0.000197,
+    "cachedInputUsd": 0,
+    "outputUsd": 0.0011895,
+    "totalUsd": 0.0013865,
+    "rates": {
+      "inputPerMillionTokens": 0.25,
+      "cachedInputPerMillionTokens": 0.025,
+      "outputPerMillionTokens": 1.5,
+      "outputIncludesThinking": true
+    },
+    "pricingCheckedOn": "2026-06-25",
+    "pricingSourceUrl": "https://ai.google.dev/gemini-api/docs/pricing"
+  },
+  "source": {
+    "id": "bang-e-dra-part3-zarifana-06",
+    "title": "کچھ غم نہیں جو حضرتِ واعظ ہیں تنگ دست",
+    "sourceUrl": "https://www.allamaiqbal.com/poetry.php?bookbup=22&conType=ur&lang=4&lang_code=ur&orderno=177",
+    "legacySourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bang/text/part03/Zarifana/06.htm",
+    "sequence": 177,
+    "section": {
+      "key": "part3-zarifana",
+      "kind": "zarifana",
+      "collection": "بانگِ درا · حصہ سوم (۱۹۰۸ء سے) · ظریفانہ"
+    },
+    "collection": "بانگِ درا · حصہ سوم (۱۹۰۸ء سے) · ظریفانہ",
+    "sourceChecked": true,
+    "importStatus": "reviewed_against_iqbal_academy_html",
+    "reviewNotes": [
+      "Promoted from full-book Academy import for batch generation.",
+      "Generated explanation, translation, context, and word meanings still require editorial review before public use."
+    ],
+    "lineCount": 4,
+    "comparedLineCount": 4,
+    "verses": [
+      {
+        "lines": [
+          "کچھ غم نہیں جو حضرتِ واعظ ہیں تنگ دست",
+          "تہذیبِ نَو کے سامنے سر اپنا خم کریں"
+        ]
+      },
+      {
+        "lines": [
+          "ردِّ جہاد میں تو بہت کچھ لِکھا گیا",
+          "تردیدِ حج میں کوئی رسالہ رقم کریں"
+        ]
+      }
+    ],
+    "verification": {
+      "source": "Iqbal Academy Pakistan Unicode HTML",
+      "checkedOn": "2026-12-30",
+      "note": "Promoted from the full-book Academy import for batch generation."
+    }
+  },
+  "annotations": {
+    "verseAnnotations": [
+      {
+        "verseIndex": 0,
+        "explanationUrdu": "شاعر یہاں طنزیہ انداز میں کہتا ہے کہ اگر واعظ کے پاس دنیاوی دولت نہیں تو کوئی بات نہیں، وہ اپنی علمی اور اخلاقی حیثیت کو جدید تہذیب کے سامنے جھکا کر گزارا کر سکتے ہیں۔",
+        "englishTranslation": "It is no cause for sorrow if the honorable preacher is penniless; he may bow his head before the new civilization.",
+        "difficultWords": [
+          {
+            "term": "حضرتِ واعظ",
+            "meaningUrdu": "وعظ کرنے والے بزرگ"
+          },
+          {
+            "term": "تنگ دست",
+            "meaningUrdu": "غریب، مفلس"
+          },
+          {
+            "term": "تہذیبِ نَو",
+            "meaningUrdu": "جدید تہذیب"
+          },
+          {
+            "term": "خم",
+            "meaningUrdu": "جھکا ہوا"
+          }
+        ]
+      },
+      {
+        "verseIndex": 1,
+        "explanationUrdu": "شاعر طنز کرتے ہوئے تجویز دیتے ہیں کہ جس طرح جہاد کی مخالفت میں بہت کچھ لکھا گیا ہے، اسی طرح اب حج کی تردید میں بھی کوئی کتاب یا رسالہ لکھنا چاہیے۔",
+        "englishTranslation": "Much has already been written in refutation of Jihad; let them now compose a treatise in refutation of Hajj.",
+        "difficultWords": [
+          {
+            "term": "ردِّ جہاد",
+            "meaningUrdu": "جہاد کی مخالفت"
+          },
+          {
+            "term": "تردیدِ حج",
+            "meaningUrdu": "حج کو غلط ثابت کرنا"
+          },
+          {
+            "term": "رسالہ",
+            "meaningUrdu": "چھوٹی کتاب"
+          },
+          {
+            "term": "رقم کریں",
+            "meaningUrdu": "لکھیں"
+          }
+        ]
+      }
+    ],
+    "reflectionQuestion": "How does the poet use irony to critique the intellectual consistency of religious figures in the context of modern influences?",
+    "takeaway": "The poem employs satire to highlight the perceived hypocrisy of religious authorities who adapt their stances to suit modern trends.",
+    "themes": [
+      "Satire",
+      "Religious hypocrisy",
+      "Modernity vs Tradition",
+      "Intellectual integrity"
+    ],
+    "historicalContext": {
+      "period": "1908 or later",
+      "place": "Unknown",
+      "summaryUrdu": "یہ نظم بانگِ درا کے حصہ سوم (ظریفانہ) میں شامل ہے جو ۱۹۰۸ء کے بعد کی تخلیقات پر مشتمل ہے۔",
+      "summaryEnglish": "This poem is included in the third part of Bang-e-Dara (Zarifana), which consists of works written from 1908 onwards.",
+      "confidence": "likely",
+      "sourceNote": "Context derived from the collection title Bang-e-Dara Part 3 (1908 onwards)."
+    },
+    "editorialWarnings": [
+      "The interpretation of 'Zarifana' (satirical) verses requires caution as the tone is intentionally provocative.",
+      "The specific target of the preacher's critique is not explicitly named in the text.",
+      "The historical context is based on the collection publication date, not a specific date of composition for this poem."
+    ]
+  }
+}

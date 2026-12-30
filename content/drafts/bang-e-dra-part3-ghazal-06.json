@@ -1,0 +1,263 @@
+{
+  "schemaVersion": 1,
+  "id": "bang-e-dra-part3-ghazal-06",
+  "status": "draft",
+  "generatedAt": "2026-12-30T05:50:10.988Z",
+  "generator": {
+    "provider": "google-gemini-ai-studio",
+    "model": "gemini-3.1-flash-lite"
+  },
+  "usage": {
+    "source": "generateContent.usageMetadata",
+    "inputTokens": 1021,
+    "cachedInputTokens": 0,
+    "outputTokens": 1887,
+    "thinkingTokens": 0,
+    "totalTokens": 2908
+  },
+  "cost": {
+    "currency": "USD",
+    "tier": "paid-standard",
+    "inputUsd": 0.00025525,
+    "uncachedInputUsd": 0.00025525,
+    "cachedInputUsd": 0,
+    "outputUsd": 0.0028305,
+    "totalUsd": 0.00308575,
+    "rates": {
+      "inputPerMillionTokens": 0.25,
+      "cachedInputPerMillionTokens": 0.025,
+      "outputPerMillionTokens": 1.5,
+      "outputIncludesThinking": true
+    },
+    "pricingCheckedOn": "2026-06-25",
+    "pricingSourceUrl": "https://ai.google.dev/gemini-api/docs/pricing"
+  },
+  "source": {
+    "id": "bang-e-dra-part3-ghazal-06",
+    "title": "کبھی اے حقیقتِ منتظَر! نظر آ لباسِ مجاز میں",
+    "sourceUrl": "https://www.allamaiqbal.com/poetry.php?bookbup=22&conType=ur&lang=4&lang_code=ur&orderno=169",
+    "legacySourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bang/text/part03/Ghazals/06.htm",
+    "sequence": 169,
+    "section": {
+      "key": "part3-ghazal",
+      "kind": "ghazal",
+      "collection": "بانگِ درا · حصہ سوم (۱۹۰۸ء سے) · غزلیات"
+    },
+    "collection": "بانگِ درا · حصہ سوم (۱۹۰۸ء سے) · غزلیات",
+    "sourceChecked": true,
+    "importStatus": "reviewed_against_iqbal_academy_html",
+    "reviewNotes": [
+      "Promoted from full-book Academy import for batch generation.",
+      "Generated explanation, translation, context, and word meanings still require editorial review before public use."
+    ],
+    "lineCount": 14,
+    "comparedLineCount": 14,
+    "verses": [
+      {
+        "lines": [
+          "کبھی اے حقیقتِ منتظَر! نظر آ لباسِ مجاز میں",
+          "کہ ہزاروں سجدے تڑپ رہے ہیں مری جبینِ نیاز میں"
+        ]
+      },
+      {
+        "lines": [
+          "طرَب آشنائے خروش ہو، تُو نَوا ہے محرمِ گوش ہو",
+          "وہ سرود کیا کہ چھُپا ہوا ہو سکوتِ پردۂ ساز میں"
+        ]
+      },
+      {
+        "lines": [
+          "تُو بچا بچا کے نہ رکھ اسے، ترا آئنہ ہے وہ آئنہ",
+          "کہ شکستہ ہو تو عزیز تر ہے نگاہِ آئنہ ساز میں"
+        ]
+      },
+      {
+        "lines": [
+          "دمِ طوف کرمکِ شمع نے یہ کہا کہ وہ اَثرِ کہن",
+          "نہ تری حکایتِ سوز میں، نہ مری حدیثِ گداز میں"
+        ]
+      },
+      {
+        "lines": [
+          "نہ کہیں جہاں میں اماں مِلی، جو اماں مِلی تو کہاں مِلی",
+          "مرے جُرمِ خانہ خراب کو ترے عفوِ بندہ نواز میں"
+        ]
+      },
+      {
+        "lines": [
+          "نہ وہ عشق میں رہیں گرمیاں، نہ وہ حُسن میں رہیں شوخیاں",
+          "نہ وہ غزنوی میں تڑپ رہی، نہ وہ خم ہے زُلفِ ایاز میں"
+        ]
+      },
+      {
+        "lines": [
+          "جو میں سر بسجدہ ہُوا کبھی تو زمیں سے آنے لگی صدا",
+          "ترا دل تو ہے صنَم آشنا، تجھے کیا مِلے گا نماز میں"
+        ]
+      }
+    ],
+    "verification": {
+      "source": "Iqbal Academy Pakistan Unicode HTML",
+      "checkedOn": "2026-12-30",
+      "note": "Promoted from the full-book Academy import for batch generation."
+    }
+  },
+  "annotations": {
+    "verseAnnotations": [
+      {
+        "verseIndex": 0,
+        "explanationUrdu": "شاعر اس شعر میں خدا سے مخاطب ہے اور خواہش ظاہر کرتا ہے کہ وہ اپنی اصلیت کو ظاہری دنیا کے روپ میں دکھائے تاکہ انسان اسے محسوس کر سکے۔ یہ ایک روحانی تڑپ کا اظہار ہے جہاں انسان اپنی عقیدت کو عملی شکل دینا چاہتا ہے۔",
+        "englishTranslation": "O awaited reality! Appear sometimes in the garb of metaphor, for thousands of prostrations are yearning within my forehead of devotion.",
+        "difficultWords": [
+          {
+            "term": "حقیقتِ منتظَر",
+            "meaningUrdu": "وہ سچائی جس کا انتظار ہو"
+          },
+          {
+            "term": "لباسِ مجاز",
+            "meaningUrdu": "ظاہری دنیا کا روپ"
+          },
+          {
+            "term": "جبینِ نیاز",
+            "meaningUrdu": "عاجزی والی پیشانی"
+          }
+        ]
+      },
+      {
+        "verseIndex": 1,
+        "explanationUrdu": "یہاں شاعر آواز اور خاموشی کے تعلق پر بات کر رہا ہے۔ وہ کہتا ہے کہ اصل نغمہ وہی ہے جو سنائی دے، نہ کہ وہ جو ساز کی خاموشی میں چھپا رہے۔ یہ تخلیقی اظہار کی اہمیت کی طرف اشارہ ہو سکتا ہے۔",
+        "englishTranslation": "May you become familiar with the joy of clamor, may you be a melody familiar to the ear; what kind of song is that which remains hidden in the silence of the instrument's veil?",
+        "difficultWords": [
+          {
+            "term": "طرَب آشنائے خروش",
+            "meaningUrdu": "شور یا آواز سے واقف"
+          },
+          {
+            "term": "محرمِ گوش",
+            "meaningUrdu": "کانوں کے لیے مانوس"
+          },
+          {
+            "term": "سکوتِ پردۂ ساز",
+            "meaningUrdu": "ساز کی خاموشی"
+          }
+        ]
+      },
+      {
+        "verseIndex": 2,
+        "explanationUrdu": "شاعر دل کو ایک آئینے سے تشبیہ دیتا ہے اور کہتا ہے کہ اسے چھپا کر نہیں رکھنا چاہیے۔ ٹوٹا ہوا آئینہ بنانے والے کی نظر میں زیادہ قیمتی ہوتا ہے، شاید اس کا مطلب یہ ہے کہ ٹوٹا ہوا دل خدا کے زیادہ قریب ہوتا ہے۔",
+        "englishTranslation": "Do not keep it saved and protected, that mirror of yours is such a mirror, that if it is broken, it is dearer in the sight of the mirror-maker.",
+        "difficultWords": [
+          {
+            "term": "آئنہ",
+            "meaningUrdu": "شیشہ"
+          },
+          {
+            "term": "شکستہ",
+            "meaningUrdu": "ٹوٹا ہوا"
+          },
+          {
+            "term": "آئنہ ساز",
+            "meaningUrdu": "آئینہ بنانے والا"
+          }
+        ]
+      },
+      {
+        "verseIndex": 3,
+        "explanationUrdu": "یہاں پروانے اور شمع کے استعارے کے ذریعے پرانی روایتوں یا جذبوں کے ختم ہونے کا ذکر ہے۔ شاعر کہتا ہے کہ اب وہ پرانی تڑپ اور سوز باقی نہیں رہا۔",
+        "englishTranslation": "At the moment of circling, the moth of the candle said that that ancient effect, is neither in your tale of burning, nor in my story of melting.",
+        "difficultWords": [
+          {
+            "term": "دمِ طوف",
+            "meaningUrdu": "چکر لگانے کے وقت"
+          },
+          {
+            "term": "کرمکِ شمع",
+            "meaningUrdu": "شمع کا پروانہ"
+          },
+          {
+            "term": "اَثرِ کہن",
+            "meaningUrdu": "پرانا اثر"
+          }
+        ]
+      },
+      {
+        "verseIndex": 4,
+        "explanationUrdu": "شاعر اپنی غلطیوں کا اعتراف کرتے ہوئے کہتا ہے کہ دنیا میں اسے کہیں پناہ نہیں ملی، صرف خدا کی بخشش ہی واحد جگہ ہے جہاں اسے سکون مل سکتا ہے۔",
+        "englishTranslation": "I found shelter nowhere in the world, and if I found shelter, where did I find it? In my ruined crime, within your servant-cherishing forgiveness.",
+        "difficultWords": [
+          {
+            "term": "اماں",
+            "meaningUrdu": "پناہ"
+          },
+          {
+            "term": "جُرمِ خانہ خراب",
+            "meaningUrdu": "تباہ کن گناہ"
+          },
+          {
+            "term": "عفوِ بندہ نواز",
+            "meaningUrdu": "بندوں پر مہربان معافی"
+          }
+        ]
+      },
+      {
+        "verseIndex": 5,
+        "explanationUrdu": "یہ شعر ماضی کی عظمت اور موجودہ دور کے زوال کی طرف اشارہ کرتا ہے۔ غزنوی اور ایاز کے کرداروں کے ذریعے وہ محبت اور حسن کے بدلتے ہوئے معیاروں پر افسوس کر رہا ہے۔",
+        "englishTranslation": "Neither those ardors remain in love, nor those coquettishness remain in beauty; neither that yearning remains in Ghaznavi, nor that curve remains in the tress of Ayaz.",
+        "difficultWords": [
+          {
+            "term": "گرمیاں",
+            "meaningUrdu": "جوش و خروش"
+          },
+          {
+            "term": "شوخیاں",
+            "meaningUrdu": "چنچل پن"
+          },
+          {
+            "term": "زُلفِ ایاز",
+            "meaningUrdu": "ایاز کے بال"
+          }
+        ]
+      },
+      {
+        "verseIndex": 6,
+        "explanationUrdu": "شاعر کہتا ہے کہ جب وہ سجدے میں گیا تو اسے محسوس ہوا کہ اس کا دل خدا کی بجائے بتوں کی محبت میں گرفتار ہے، اس لیے اس کی عبادت میں وہ خلوص نہیں جو اسے خدا تک پہنچا سکے۔",
+        "englishTranslation": "Whenever I became prostrate, a voice began to come from the earth; your heart is idol-acquainted, what will you get in prayer?",
+        "difficultWords": [
+          {
+            "term": "سر بسجدہ",
+            "meaningUrdu": "سجدے میں سر جھکائے ہوئے"
+          },
+          {
+            "term": "صنَم آشنا",
+            "meaningUrdu": "بتوں سے واقف یا محبت کرنے والا"
+          },
+          {
+            "term": "نماز",
+            "meaningUrdu": "عبادت"
+          }
+        ]
+      }
+    ],
+    "reflectionQuestion": "How does the poet's use of the 'broken mirror' metaphor challenge traditional notions of perfection in spiritual devotion?",
+    "takeaway": "The poem explores the tension between human longing for the divine and the perceived inadequacy of current spiritual practices, emphasizing the need for sincerity over ritual.",
+    "themes": [
+      "Divine longing",
+      "Spiritual sincerity",
+      "Critique of contemporary decline",
+      "The nature of love and devotion"
+    ],
+    "historicalContext": {
+      "period": "1908 onwards",
+      "place": "Unknown",
+      "summaryUrdu": "یہ کلام بانگِ درا کے تیسرے حصے میں شامل ہے جو ۱۹۰۸ء کے بعد کی تخلیقات پر مشتمل ہے۔",
+      "summaryEnglish": "This poem is part of the third section of Bang-e-Dara, which contains works written from 1908 onwards.",
+      "confidence": "likely",
+      "sourceNote": "Context derived from the collection title provided in the metadata."
+    },
+    "editorialWarnings": [
+      "The interpretation of 'broken mirror' as a reference to the 'broken heart' is a common literary reading but remains an interpretation, not a literal translation.",
+      "The historical context is based on the collection's publication period and does not specify the exact date of composition for this specific ghazal.",
+      "The identification of 'Ghaznavi' and 'Ayaz' refers to historical figures, but their symbolic use here is subject to varying critical interpretations."
+    ]
+  }
+}

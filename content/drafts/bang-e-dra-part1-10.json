@@ -1,0 +1,232 @@
+{
+  "schemaVersion": 1,
+  "id": "bang-e-dra-part1-10",
+  "status": "draft",
+  "generatedAt": "2026-12-30T04:55:09.962Z",
+  "generator": {
+    "provider": "google-gemini-ai-studio",
+    "model": "gemini-3.1-flash-lite"
+  },
+  "usage": {
+    "source": "generateContent.usageMetadata",
+    "inputTokens": 902,
+    "cachedInputTokens": 0,
+    "outputTokens": 1254,
+    "thinkingTokens": 0,
+    "totalTokens": 2156
+  },
+  "cost": {
+    "currency": "USD",
+    "tier": "paid-standard",
+    "inputUsd": 0.0002255,
+    "uncachedInputUsd": 0.0002255,
+    "cachedInputUsd": 0,
+    "outputUsd": 0.0018809999999999999,
+    "totalUsd": 0.0021065,
+    "rates": {
+      "inputPerMillionTokens": 0.25,
+      "cachedInputPerMillionTokens": 0.025,
+      "outputPerMillionTokens": 1.5,
+      "outputIncludesThinking": true
+    },
+    "pricingCheckedOn": "2026-06-25",
+    "pricingSourceUrl": "https://ai.google.dev/gemini-api/docs/pricing"
+  },
+  "source": {
+    "id": "bang-e-dra-part1-10",
+    "title": "ہمدردی",
+    "subtitle": "ماخوذ از ولیم کوپر · بچوں کے لیے",
+    "sourceUrl": "https://www.allamaiqbal.com/poetry.php?bookbup=22&conType=ur&lang=4&lang_code=ur&orderno=10",
+    "legacySourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bang/text/part01/10.htm",
+    "sequence": 10,
+    "section": {
+      "key": "part1",
+      "kind": "poem",
+      "collection": "بانگِ درا · حصہ اول (۱۹۰۵ء تک)"
+    },
+    "collection": "بانگِ درا · حصہ اول (۱۹۰۵ء تک)",
+    "sourceChecked": true,
+    "importStatus": "reviewed_against_iqbal_academy_html",
+    "reviewNotes": [
+      "Promoted from full-book Academy import for batch generation.",
+      "Generated explanation, translation, context, and word meanings still require editorial review before public use."
+    ],
+    "lineCount": 16,
+    "comparedLineCount": 16,
+    "verses": [
+      {
+        "lines": [
+          "ٹہنی پہ کسی شجر کی تنہا",
+          "بُلبل تھا کوئی اُداس بیٹھا"
+        ]
+      },
+      {
+        "lines": [
+          "کہتا تھا کہ رات سر پہ آئی",
+          "اُڑنے چُگنے میں دن گزارا"
+        ]
+      },
+      {
+        "lines": [
+          "پہنچوں کِس طرح آشیاں تک",
+          "ہر چیز پہ چھا گیا اندھیرا"
+        ]
+      },
+      {
+        "lines": [
+          "سُن کر بُلبل کی آہ و زاری",
+          "جُگنو کوئی پاس ہی سے بولا"
+        ]
+      },
+      {
+        "lines": [
+          "حاضر ہُوں مدد کو جان و دل سے",
+          "کِیڑا ہوں اگرچہ مَیں ذرا سا"
+        ]
+      },
+      {
+        "lines": [
+          "کیا غم ہے جو رات ہے اندھیری",
+          "مَیں راہ میں روشنی کروں گا"
+        ]
+      },
+      {
+        "lines": [
+          "اللہ نے دی ہے مجھ کو مشعل",
+          "چمکا کے مجھے دِیا بنایا"
+        ]
+      },
+      {
+        "lines": [
+          "ہیں لوگ وہی جہاں میں اچھّے",
+          "آتے ہیں جو کام دوسرں کے"
+        ]
+      }
+    ],
+    "verification": {
+      "source": "Iqbal Academy Pakistan Unicode HTML",
+      "checkedOn": "2026-12-30",
+      "note": "Promoted from the full-book Academy import for batch generation."
+    }
+  },
+  "annotations": {
+    "verseAnnotations": [
+      {
+        "verseIndex": 0,
+        "explanationUrdu": "اس شعر میں شاعر ایک تنہا بلبل کی کیفیت بیان کر رہا ہے جو کسی درخت کی شاخ پر اداس بیٹھا ہے۔ یہ منظر تنہائی اور بے بسی کی عکاسی کرتا ہے۔",
+        "englishTranslation": "On the branch of some tree, all alone, a nightingale sat sad.",
+        "difficultWords": [
+          {
+            "term": "شجر",
+            "meaningUrdu": "درخت"
+          },
+          {
+            "term": "تنہا",
+            "meaningUrdu": "اکیلا"
+          }
+        ]
+      },
+      {
+        "verseIndex": 1,
+        "explanationUrdu": "بلبل اپنی دن بھر کی مصروفیت کا ذکر کر رہا ہے اور رات کے قریب آنے پر فکر مند ہے۔",
+        "englishTranslation": "It said that night has arrived, I spent the day flying and pecking.",
+        "difficultWords": [
+          {
+            "term": "چُگنے",
+            "meaningUrdu": "دانہ چگنا"
+          }
+        ]
+      },
+      {
+        "verseIndex": 2,
+        "explanationUrdu": "اندھیرا چھا جانے کی وجہ سے بلبل کو اپنے گھونسلے تک پہنچنے کی فکر لاحق ہے۔",
+        "englishTranslation": "How should I reach my nest, darkness has covered everything.",
+        "difficultWords": [
+          {
+            "term": "آشیاں",
+            "meaningUrdu": "گھونسلا"
+          }
+        ]
+      },
+      {
+        "verseIndex": 3,
+        "explanationUrdu": "بلبل کی پریشانی سن کر ایک جگنو اس کی مدد کے لیے آگے آتا ہے۔",
+        "englishTranslation": "Hearing the nightingale's sigh and lament, a firefly spoke from nearby.",
+        "difficultWords": [
+          {
+            "term": "آہ و زاری",
+            "meaningUrdu": "رونا دھونا"
+          }
+        ]
+      },
+      {
+        "verseIndex": 4,
+        "explanationUrdu": "جگنو اپنی چھوٹی سی جسامت کے باوجود بلبل کی مدد کرنے کا جذبہ رکھتا ہے۔",
+        "englishTranslation": "I am present to help with heart and soul, even though I am a tiny insect.",
+        "difficultWords": [
+          {
+            "term": "کِیڑا",
+            "meaningUrdu": "حشرہ"
+          }
+        ]
+      },
+      {
+        "verseIndex": 5,
+        "explanationUrdu": "جگنو بلبل کو تسلی دیتا ہے کہ اندھیری رات میں وہ اسے راستہ دکھانے کے لیے روشنی فراہم کرے گا۔",
+        "englishTranslation": "What grief is there if the night is dark, I will create light on the path.",
+        "difficultWords": [
+          {
+            "term": "راہ",
+            "meaningUrdu": "راستہ"
+          }
+        ]
+      },
+      {
+        "verseIndex": 6,
+        "explanationUrdu": "جگنو اپنی روشنی کو خدا کی عطا کردہ نعمت سمجھتا ہے جس سے وہ دوسروں کی مدد کر سکتا ہے۔",
+        "englishTranslation": "God has given me a torch, by making me shine, He made me a lamp.",
+        "difficultWords": [
+          {
+            "term": "مشعل",
+            "meaningUrdu": "روشنی کا ذریعہ"
+          },
+          {
+            "term": "دِیا",
+            "meaningUrdu": "چراغ"
+          }
+        ]
+      },
+      {
+        "verseIndex": 7,
+        "explanationUrdu": "یہ شعر نظم کا مرکزی خیال پیش کرتا ہے کہ انسانیت کی معراج دوسروں کے کام آنا ہے۔",
+        "englishTranslation": "Those people are good in the world, who come to the aid of others.",
+        "difficultWords": [
+          {
+            "term": "جہاں",
+            "meaningUrdu": "دنیا"
+          }
+        ]
+      }
+    ],
+    "reflectionQuestion": "How does the interaction between the nightingale and the firefly illustrate the concept of empathy regardless of one's size or status?",
+    "takeaway": "True goodness is defined by the willingness to help others, regardless of how small or insignificant one might feel.",
+    "themes": [
+      "Empathy",
+      "Altruism",
+      "Nature",
+      "Service to others"
+    ],
+    "historicalContext": {
+      "period": "1905ء تک",
+      "place": "Unknown",
+      "summaryUrdu": "یہ نظم بانگِ درا کے پہلے حصے میں شامل ہے جو ۱۹۰۵ء تک کی تخلیقات پر مشتمل ہے۔ یہ ولیم کوپر کی نظم سے ماخوذ ہے۔",
+      "summaryEnglish": "This poem is part of the first section of Bang-e-Dara, covering works up to 1905. It is adapted from William Cowper.",
+      "confidence": "likely",
+      "sourceNote": "The collection context is verified, but specific poem-level composition details are not provided in the source."
+    },
+    "editorialWarnings": [
+      "The attribution to William Cowper is based on the poem's subtitle and requires further literary verification for exact source mapping.",
+      "The interpretation of the firefly as a symbol of altruism is a common literary reading but remains an interpretation."
+    ]
+  }
+}

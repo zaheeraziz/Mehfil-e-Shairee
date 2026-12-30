@@ -1,0 +1,258 @@
+{
+  "schemaVersion": 1,
+  "id": "bang-e-dra-part3-49",
+  "status": "draft",
+  "generatedAt": "2026-12-30T05:41:35.063Z",
+  "generator": {
+    "provider": "google-gemini-ai-studio",
+    "model": "gemini-3.1-flash-lite"
+  },
+  "usage": {
+    "source": "generateContent.usageMetadata",
+    "inputTokens": 994,
+    "cachedInputTokens": 0,
+    "outputTokens": 1679,
+    "thinkingTokens": 0,
+    "totalTokens": 2673
+  },
+  "cost": {
+    "currency": "USD",
+    "tier": "paid-standard",
+    "inputUsd": 0.0002485,
+    "uncachedInputUsd": 0.0002485,
+    "cachedInputUsd": 0,
+    "outputUsd": 0.0025185,
+    "totalUsd": 0.002767,
+    "rates": {
+      "inputPerMillionTokens": 0.25,
+      "cachedInputPerMillionTokens": 0.025,
+      "outputPerMillionTokens": 1.5,
+      "outputIncludesThinking": true
+    },
+    "pricingCheckedOn": "2026-06-25",
+    "pricingSourceUrl": "https://ai.google.dev/gemini-api/docs/pricing"
+  },
+  "source": {
+    "id": "bang-e-dra-part3-49",
+    "title": "عُرفیؔ",
+    "sourceUrl": "https://www.allamaiqbal.com/poetry.php?bookbup=22&conType=ur&lang=4&lang_code=ur&orderno=142",
+    "legacySourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bang/text/part03/49.htm",
+    "sequence": 142,
+    "section": {
+      "key": "part3",
+      "kind": "poem",
+      "collection": "بانگِ درا · حصہ سوم (۱۹۰۸ء سے)"
+    },
+    "collection": "بانگِ درا · حصہ سوم (۱۹۰۸ء سے)",
+    "sourceChecked": true,
+    "importStatus": "reviewed_against_iqbal_academy_html",
+    "reviewNotes": [
+      "Promoted from full-book Academy import for batch generation.",
+      "Generated explanation, translation, context, and word meanings still require editorial review before public use."
+    ],
+    "lineCount": 15,
+    "comparedLineCount": 15,
+    "verses": [
+      {
+        "lines": [
+          "محل ایسا کِیا تعمیر عُرفیؔ کے تخیّل نے",
+          "تَصدّق جس پہ حیرت خانۂ سیناؔ و فارابیؔ"
+        ],
+        "stanza": 1
+      },
+      {
+        "lines": [
+          "فضائے عشق پر تحریر کی اُس نے نوا ایسی",
+          "میّسر جس سے ہیں آنکھوں کو اب تک اشکِ عُنّابی"
+        ],
+        "stanza": 1
+      },
+      {
+        "lines": [
+          "مرے دل نے یہ اک دن اُس کی تُربت سے شکایت کی",
+          "نہیں ہنگامۂ عالم میں اب سامانِ بیتابی"
+        ],
+        "stanza": 1
+      },
+      {
+        "lines": [
+          "مزاجِ اہلِ عالم میں تغیّر آگیا ایسا",
+          "کہ رخصت ہوگئی دنیا سے کیفیّت وہ سیمابی"
+        ],
+        "stanza": 1
+      },
+      {
+        "lines": [
+          "فغانِ نیم شب شاعر کی بارِ گوش ہوتی ہے",
+          "نہ ہو جب چشمِ محفل آشنائے لُطفِ بے خوابی"
+        ],
+        "stanza": 1
+      },
+      {
+        "lines": [
+          "کسی کا شُعلۂ فریاد ہو ظُلمت رُبا کیونکر",
+          "گراں ہے شب پرستوں پر سحَر کی آسماں تابی"
+        ],
+        "stanza": 1
+      },
+      {
+        "lines": [
+          "صدا تُربت سے آئی “شکوۂ اہلِ جہاں کم گو",
+          "نوارا تلخ تر می زن چو ذوقِ نغمہ کم یابی",
+          "حُدی را تیز تر می خواں چو محمل را گراں بینی”"
+        ],
+        "stanza": 1
+      }
+    ],
+    "verification": {
+      "source": "Iqbal Academy Pakistan Unicode HTML",
+      "checkedOn": "2026-12-30",
+      "note": "Promoted from the full-book Academy import for batch generation."
+    }
+  },
+  "annotations": {
+    "verseAnnotations": [
+      {
+        "verseIndex": 0,
+        "explanationUrdu": "اس شعر میں اقبال نے فارسی کے شاعر عرفی شیرازی کی تخیلاتی بلندی کی تعریف کی ہے۔ شاعر کا کہنا ہے کہ عرفی کے تصورات اتنے بلند اور حیران کن ہیں کہ ابن سینا اور فارابی جیسے بڑے مفکرین بھی ان کے سامنے حیرت زدہ رہ جائیں۔",
+        "englishTranslation": "Urfi's imagination constructed such a palace, that the wonder-houses of Sina and Farabi would be a sacrifice to it.",
+        "difficultWords": [
+          {
+            "term": "تخیّل",
+            "meaningUrdu": "تصور"
+          },
+          {
+            "term": "تَصدّق",
+            "meaningUrdu": "قربان"
+          },
+          {
+            "term": "حیرت خانۂ",
+            "meaningUrdu": "حیرت کا گھر"
+          }
+        ]
+      },
+      {
+        "verseIndex": 1,
+        "explanationUrdu": "یہاں عرفی کی شاعری کے اثر کا ذکر ہے۔ شاعر کہتا ہے کہ عرفی نے عشق کے موضوع پر ایسی شاعری کی ہے کہ اسے پڑھ کر آج بھی آنکھوں سے خون جیسے سرخ آنسو نکل آتے ہیں۔",
+        "englishTranslation": "He wrote such melodies on the atmosphere of love, that from them, ruby-colored tears are still available to the eyes.",
+        "difficultWords": [
+          {
+            "term": "نوا",
+            "meaningUrdu": "آواز"
+          },
+          {
+            "term": "اشکِ عُنّابی",
+            "meaningUrdu": "سرخ آنسو"
+          }
+        ]
+      },
+      {
+        "verseIndex": 2,
+        "explanationUrdu": "شاعر اپنی کیفیت کا اظہار کرتے ہوئے کہتا ہے کہ اس نے عرفی کی قبر پر جا کر شکایت کی کہ آج کی دنیا میں وہ تڑپ اور بے چینی باقی نہیں رہی جو کبھی ہوا کرتی تھی۔",
+        "englishTranslation": "One day my heart complained to his grave, that there is no longer any material for restlessness in the world's commotion.",
+        "difficultWords": [
+          {
+            "term": "تُربت",
+            "meaningUrdu": "قبر"
+          },
+          {
+            "term": "ہنگامۂ",
+            "meaningUrdu": "شور و غل"
+          },
+          {
+            "term": "سامانِ بیتابی",
+            "meaningUrdu": "بے چینی کا سامان"
+          }
+        ]
+      },
+      {
+        "verseIndex": 3,
+        "explanationUrdu": "اس شعر میں زمانے کی بے حسی پر تبصرہ ہے۔ شاعر کہتا ہے کہ لوگوں کے مزاج بدل گئے ہیں اور وہ بے چینی اور اضطراب والی کیفیت اب دنیا سے ختم ہو چکی ہے۔",
+        "englishTranslation": "Such a change has come into the temperament of the people of the world, that that mercurial quality has departed from the world.",
+        "difficultWords": [
+          {
+            "term": "تغیّر",
+            "meaningUrdu": "تبدیلی"
+          },
+          {
+            "term": "سیمابی",
+            "meaningUrdu": "پارے جیسی حرکت"
+          }
+        ]
+      },
+      {
+        "verseIndex": 4,
+        "explanationUrdu": "شاعر کہتا ہے کہ جب محفل کے لوگ بیداری اور عشق کے ذوق سے ناواقف ہوں، تو شاعر کی رات کی فریاد انہیں اچھی نہیں لگتی بلکہ گراں گزرتی ہے۔",
+        "englishTranslation": "The poet's midnight lament becomes a burden to the ear, when the eye of the assembly is not familiar with the pleasure of sleeplessness.",
+        "difficultWords": [
+          {
+            "term": "فغانِ نیم شب",
+            "meaningUrdu": "آدھی رات کی فریاد"
+          },
+          {
+            "term": "بارِ گوش",
+            "meaningUrdu": "کانوں پر بوجھ"
+          }
+        ]
+      },
+      {
+        "verseIndex": 5,
+        "explanationUrdu": "یہاں شاعر کہتا ہے کہ جو لوگ اندھیرے کے عادی ہو چکے ہیں، انہیں صبح کی روشنی اور سچائی کی چمک برداشت نہیں ہوتی۔",
+        "englishTranslation": "How can someone's flame of lamentation remove darkness? The brightness of dawn is heavy upon those who worship the night.",
+        "difficultWords": [
+          {
+            "term": "شُعلۂ فریاد",
+            "meaningUrdu": "فریاد کی آگ"
+          },
+          {
+            "term": "ظُلمت رُبا",
+            "meaningUrdu": "اندھیرا دور کرنے والا"
+          },
+          {
+            "term": "شب پرستوں",
+            "meaningUrdu": "رات کے پجاری"
+          }
+        ]
+      },
+      {
+        "verseIndex": 6,
+        "explanationUrdu": "آخر میں عرفی کی قبر سے جواب آتا ہے کہ دنیا والوں سے شکوہ کرنا چھوڑ دو۔ اگر تم نغمہ سننے والے کم پاتے ہو تو اپنی آواز کو اور تلخ بناؤ، اور اگر سفر کا بوجھ بھاری دیکھو تو اپنی رفتار تیز کر لو۔",
+        "englishTranslation": "A voice came from the grave: 'Complain less of the people of the world; strike the melody more bitterly when you find the taste for song is scarce; sing the camel-driver's song more sharply when you see the load is heavy.'",
+        "difficultWords": [
+          {
+            "term": "تُربت",
+            "meaningUrdu": "قبر"
+          },
+          {
+            "term": "شکوۂ",
+            "meaningUrdu": "شکایت"
+          },
+          {
+            "term": "حُدی",
+            "meaningUrdu": "اونٹ ہانکنے کا گیت"
+          }
+        ]
+      }
+    ],
+    "reflectionQuestion": "How does the poet's dialogue with the deceased poet Urfi reflect his own frustration with the contemporary society's lack of passion?",
+    "takeaway": "The poem suggests that when society loses its depth and passion, the artist must not complain but rather intensify their creative expression to challenge the status quo.",
+    "themes": [
+      "Artistic legacy",
+      "Societal apathy",
+      "The role of the poet",
+      "Spiritual restlessness"
+    ],
+    "historicalContext": {
+      "period": "1908 onwards",
+      "place": "Unknown",
+      "summaryUrdu": "یہ نظم بانگِ درا کے تیسرے حصے میں شامل ہے جو ۱۹۰۸ء کے بعد کے کلام پر مشتمل ہے۔",
+      "summaryEnglish": "This poem is included in the third part of Bang-e-Dara, which consists of works from 1908 onwards.",
+      "confidence": "likely",
+      "sourceNote": "Context derived from the collection title provided in the source metadata."
+    },
+    "editorialWarnings": [
+      "The interpretation of the final verse relies on the translation of Persian phrases within the Urdu text; these are subject to varying literary interpretations.",
+      "The poem's specific date and place of composition are not explicitly provided in the source metadata."
+    ]
+  }
+}

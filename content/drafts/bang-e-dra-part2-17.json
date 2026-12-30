@@ -1,0 +1,365 @@
+{
+  "schemaVersion": 1,
+  "id": "bang-e-dra-part2-17",
+  "status": "draft",
+  "generatedAt": "2026-12-30T05:17:04.701Z",
+  "generator": {
+    "provider": "google-gemini-ai-studio",
+    "model": "gemini-3.1-flash-lite"
+  },
+  "usage": {
+    "source": "generateContent.usageMetadata",
+    "inputTokens": 995,
+    "cachedInputTokens": 0,
+    "outputTokens": 2187,
+    "thinkingTokens": 0,
+    "totalTokens": 3182
+  },
+  "cost": {
+    "currency": "USD",
+    "tier": "paid-standard",
+    "inputUsd": 0.00024875,
+    "uncachedInputUsd": 0.00024875,
+    "cachedInputUsd": 0,
+    "outputUsd": 0.0032805000000000004,
+    "totalUsd": 0.0035292500000000003,
+    "rates": {
+      "inputPerMillionTokens": 0.25,
+      "cachedInputPerMillionTokens": 0.025,
+      "outputPerMillionTokens": 1.5,
+      "outputIncludesThinking": true
+    },
+    "pricingCheckedOn": "2026-06-25",
+    "pricingSourceUrl": "https://ai.google.dev/gemini-api/docs/pricing"
+  },
+  "source": {
+    "id": "bang-e-dra-part2-17",
+    "title": "اِنسان",
+    "sourceUrl": "https://www.allamaiqbal.com/poetry.php?bookbup=22&conType=ur&lang=4&lang_code=ur&orderno=79",
+    "legacySourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bang/text/part02/17.htm",
+    "sequence": 79,
+    "section": {
+      "key": "part2",
+      "kind": "poem",
+      "collection": "بانگِ درا · حصہ دوم (۱۹۰۵ء سے ۱۹۰۸ء تک)"
+    },
+    "collection": "بانگِ درا · حصہ دوم (۱۹۰۵ء سے ۱۹۰۸ء تک)",
+    "sourceChecked": true,
+    "importStatus": "reviewed_against_iqbal_academy_html",
+    "reviewNotes": [
+      "Promoted from full-book Academy import for batch generation.",
+      "Generated explanation, translation, context, and word meanings still require editorial review before public use."
+    ],
+    "lineCount": 21,
+    "comparedLineCount": 21,
+    "verses": [
+      {
+        "lines": [
+          "قُدرت کا عجیب یہ ستم ہے!"
+        ],
+        "stanza": 1
+      },
+      {
+        "lines": [
+          "انسان کو راز جو بنایا",
+          "راز اس کی نگاہ سے چھُپایا"
+        ],
+        "stanza": 1
+      },
+      {
+        "lines": [
+          "بے تاب ہے ذوق آگہی کا",
+          "کھُلتا نہیں بھید زندگی کا"
+        ],
+        "stanza": 1
+      },
+      {
+        "lines": [
+          "حیرت آغاز و انتہا ہے",
+          "آئینے کے گھر میں اور کیا ہے"
+        ],
+        "stanza": 1
+      },
+      {
+        "lines": [
+          "ہے گرمِ خرام موجِ دریا",
+          "دریا سوئے بحر جادہ پیما"
+        ],
+        "stanza": 2
+      },
+      {
+        "lines": [
+          "بادل کو ہوا اُڑا رہی ہے",
+          "شانوں پہ اُٹھائے لا رہی ہے"
+        ],
+        "stanza": 2
+      },
+      {
+        "lines": [
+          "تارے مستِ شرابِ تقدیر",
+          "زندانِ فلک میں پا بہ زنجیر"
+        ],
+        "stanza": 2
+      },
+      {
+        "lines": [
+          "خورشید، وہ عابدِ سحَر خیز",
+          "لانے والا پیامِ ’برخیز‘"
+        ],
+        "stanza": 2
+      },
+      {
+        "lines": [
+          "مغرب کی پہاڑیوں میں چھُپ کر",
+          "پیتا ہے مئے شفَق کا ساغر"
+        ],
+        "stanza": 2
+      },
+      {
+        "lines": [
+          "لذّت گیرِ وجود ہر شے",
+          "سر مستِ مئے نمود ہر شے"
+        ],
+        "stanza": 2
+      },
+      {
+        "lines": [
+          "کوئی نہیں غم گُسارِ انساں",
+          "کیا تلخ ہے روزگارِ انساں!"
+        ],
+        "stanza": 2
+      }
+    ],
+    "verification": {
+      "source": "Iqbal Academy Pakistan Unicode HTML",
+      "checkedOn": "2026-12-30",
+      "note": "Promoted from the full-book Academy import for batch generation."
+    }
+  },
+  "annotations": {
+    "verseAnnotations": [
+      {
+        "verseIndex": 0,
+        "explanationUrdu": "شاعر قدرت کے اس عجیب تضاد کی طرف اشارہ کر رہے ہیں کہ انسان کی تخلیق میں ہی ایک ایسا پہلو رکھا گیا ہے جو اسے مسلسل کشمکش میں رکھتا ہے۔",
+        "englishTranslation": "This is a strange tyranny of nature!",
+        "difficultWords": [
+          {
+            "term": "قُدرت",
+            "meaningUrdu": "فطرت، خالق"
+          },
+          {
+            "term": "ستم",
+            "meaningUrdu": "ظلم، زیادتی"
+          }
+        ]
+      },
+      {
+        "verseIndex": 1,
+        "explanationUrdu": "یہاں اس بات پر غور کیا گیا ہے کہ انسان خود ایک راز ہے، مگر اس کی اپنی حقیقت اس کی نظروں سے اوجھل رکھی گئی ہے۔",
+        "englishTranslation": "Having made man a mystery, the secret was hidden from his sight.",
+        "difficultWords": [
+          {
+            "term": "راز",
+            "meaningUrdu": "بھید، پوشیدہ بات"
+          },
+          {
+            "term": "نگاہ",
+            "meaningUrdu": "نظر، بصیرت"
+          }
+        ]
+      },
+      {
+        "verseIndex": 2,
+        "explanationUrdu": "انسان کے اندر جاننے کی خواہش تو بہت ہے، مگر زندگی کی حقیقت اس پر پوری طرح واضح نہیں ہوتی۔",
+        "englishTranslation": "The desire for knowledge is restless, the mystery of life does not unfold.",
+        "difficultWords": [
+          {
+            "term": "بے تاب",
+            "meaningUrdu": "بے چین"
+          },
+          {
+            "term": "ذوق آگہی",
+            "meaningUrdu": "جاننے کا شوق"
+          },
+          {
+            "term": "بھید",
+            "meaningUrdu": "راز"
+          }
+        ]
+      },
+      {
+        "verseIndex": 3,
+        "explanationUrdu": "انسان کی زندگی کا آغاز اور انجام دونوں ہی حیرت کا باعث ہیں، جیسے وہ کسی آئینے کے گھر میں قید ہو۔",
+        "englishTranslation": "Wonder is the beginning and the end, what else is there in the house of mirrors?",
+        "difficultWords": [
+          {
+            "term": "آغاز",
+            "meaningUrdu": "شروعات"
+          },
+          {
+            "term": "انتہا",
+            "meaningUrdu": "آخر، انجام"
+          },
+          {
+            "term": "آئینے",
+            "meaningUrdu": "شیشہ"
+          }
+        ]
+      },
+      {
+        "verseIndex": 4,
+        "explanationUrdu": "کائنات کی ہر چیز اپنی منزل کی طرف رواں دواں ہے، جیسے دریا سمندر کی تلاش میں سفر کر رہا ہے۔",
+        "englishTranslation": "The wave of the river is warm in its movement, the river is traveling towards the sea.",
+        "difficultWords": [
+          {
+            "term": "گرمِ خرام",
+            "meaningUrdu": "تیز رفتار، چلنے میں مصروف"
+          },
+          {
+            "term": "بحر",
+            "meaningUrdu": "سمندر"
+          },
+          {
+            "term": "جادہ پیما",
+            "meaningUrdu": "سفر کرنے والا"
+          }
+        ]
+      },
+      {
+        "verseIndex": 5,
+        "explanationUrdu": "قدرتی مناظر کی تصویر کشی کی گئی ہے جہاں بادل ہوا کے دوش پر سفر کر رہے ہیں۔",
+        "englishTranslation": "The wind is blowing the cloud, carrying it on its shoulders.",
+        "difficultWords": [
+          {
+            "term": "بادل",
+            "meaningUrdu": "ابر"
+          },
+          {
+            "term": "شانوں",
+            "meaningUrdu": "کندھوں"
+          }
+        ]
+      },
+      {
+        "verseIndex": 6,
+        "explanationUrdu": "ستارے اپنی تقدیر کے پابند ہیں اور آسمان کے قید خانے میں جکڑے ہوئے معلوم ہوتے ہیں۔",
+        "englishTranslation": "The stars are intoxicated with the wine of destiny, chained in the prison of the sky.",
+        "difficultWords": [
+          {
+            "term": "مست",
+            "meaningUrdu": "سرشار، مدہوش"
+          },
+          {
+            "term": "زندانِ فلک",
+            "meaningUrdu": "آسمان کا قید خانہ"
+          },
+          {
+            "term": "پا بہ زنجیر",
+            "meaningUrdu": "زنجیروں میں جکڑا ہوا"
+          }
+        ]
+      },
+      {
+        "verseIndex": 7,
+        "explanationUrdu": "سورج کو ایک عبادت گزار کے طور پر پیش کیا گیا ہے جو صبح سویرے بیدار ہو کر بیداری کا پیغام لاتا ہے۔",
+        "englishTranslation": "The sun, that early-rising worshiper, is the bringer of the message 'arise'.",
+        "difficultWords": [
+          {
+            "term": "خورشید",
+            "meaningUrdu": "سورج"
+          },
+          {
+            "term": "عابد",
+            "meaningUrdu": "عبادت کرنے والا"
+          },
+          {
+            "term": "سحَر خیز",
+            "meaningUrdu": "صبح سویرے اٹھنے والا"
+          }
+        ]
+      },
+      {
+        "verseIndex": 8,
+        "explanationUrdu": "غروبِ آفتاب کے منظر کو ایک جام پینے سے تشبیہ دی گئی ہے۔",
+        "englishTranslation": "Hiding in the mountains of the west, it drinks the goblet of the wine of twilight.",
+        "difficultWords": [
+          {
+            "term": "مغرب",
+            "meaningUrdu": "مغرب کی سمت"
+          },
+          {
+            "term": "مئے",
+            "meaningUrdu": "شراب"
+          },
+          {
+            "term": "شفَق",
+            "meaningUrdu": "شام کی سرخی"
+          },
+          {
+            "term": "ساغر",
+            "meaningUrdu": "پیالہ"
+          }
+        ]
+      },
+      {
+        "verseIndex": 9,
+        "explanationUrdu": "کائنات کی ہر چیز اپنے وجود اور نمود پر نازاں اور سرشار دکھائی دیتی ہے۔",
+        "englishTranslation": "Every thing is a recipient of the pleasure of existence, every thing is intoxicated with the wine of manifestation.",
+        "difficultWords": [
+          {
+            "term": "لذّت گیر",
+            "meaningUrdu": "مزہ لینے والا"
+          },
+          {
+            "term": "وجود",
+            "meaningUrdu": "ہونا، ہستی"
+          },
+          {
+            "term": "نمود",
+            "meaningUrdu": "ظاہری شکل، نمودار ہونا"
+          }
+        ]
+      },
+      {
+        "verseIndex": 10,
+        "explanationUrdu": "آخر میں انسان کی تنہائی اور اس کی زندگی کی تلخی کا ذکر ہے کہ اس کا کوئی غم بانٹنے والا نہیں۔",
+        "englishTranslation": "There is no one to share the sorrow of man, how bitter is the life of man!",
+        "difficultWords": [
+          {
+            "term": "غم گُسار",
+            "meaningUrdu": "غم بانٹنے والا"
+          },
+          {
+            "term": "تلخ",
+            "meaningUrdu": "کڑوا"
+          },
+          {
+            "term": "روزگار",
+            "meaningUrdu": "زندگی، زمانہ"
+          }
+        ]
+      }
+    ],
+    "reflectionQuestion": "How does the poet contrast the purposeful movement of nature with the existential isolation of the human being?",
+    "takeaway": "The poem highlights the paradox of human existence: while nature operates in a harmonious and purposeful cycle, humanity remains burdened by an unquenchable thirst for knowledge and a profound sense of loneliness.",
+    "themes": [
+      "Existentialism",
+      "Nature",
+      "Human Isolation",
+      "The Mystery of Life"
+    ],
+    "historicalContext": {
+      "period": "1905-1908",
+      "place": "Unknown",
+      "summaryUrdu": "یہ نظم بانگِ درا کے دوسرے حصے میں شامل ہے، جو اقبال کے یورپ میں قیام کے دوران اور اس کے فوراً بعد کے دور کی عکاسی کرتی ہے۔",
+      "summaryEnglish": "This poem is part of the second section of Bang-e-Dara, which reflects the period of Iqbal's stay in Europe and the years immediately following.",
+      "confidence": "likely",
+      "sourceNote": "The collection context is provided by the metadata, but the specific date and place of composition for this poem are not explicitly stated."
+    },
+    "editorialWarnings": [
+      "The interpretation of 'nature's tyranny' is subjective and depends on the reader's philosophical perspective.",
+      "The connection between the sun's 'message' and specific historical or religious calls is an interpretive choice, not an explicit textual fact.",
+      "The poem's tone shifts from cosmic observation to personal existential lament; ensure the transition is understood as a thematic choice."
+    ]
+  }
+}

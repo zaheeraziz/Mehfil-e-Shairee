@@ -1,0 +1,297 @@
+{
+  "schemaVersion": 1,
+  "id": "bang-e-dra-part3-59",
+  "status": "draft",
+  "generatedAt": "2026-12-30T05:43:14.982Z",
+  "generator": {
+    "provider": "google-gemini-ai-studio",
+    "model": "gemini-3.1-flash-lite"
+  },
+  "usage": {
+    "source": "generateContent.usageMetadata",
+    "inputTokens": 1007,
+    "cachedInputTokens": 0,
+    "outputTokens": 1948,
+    "thinkingTokens": 0,
+    "totalTokens": 2955
+  },
+  "cost": {
+    "currency": "USD",
+    "tier": "paid-standard",
+    "inputUsd": 0.00025175,
+    "uncachedInputUsd": 0.00025175,
+    "cachedInputUsd": 0,
+    "outputUsd": 0.002922,
+    "totalUsd": 0.0031737500000000004,
+    "rates": {
+      "inputPerMillionTokens": 0.25,
+      "cachedInputPerMillionTokens": 0.025,
+      "outputPerMillionTokens": 1.5,
+      "outputIncludesThinking": true
+    },
+    "pricingCheckedOn": "2026-06-25",
+    "pricingSourceUrl": "https://ai.google.dev/gemini-api/docs/pricing"
+  },
+  "source": {
+    "id": "bang-e-dra-part3-59",
+    "title": "جنگِ یرموک کا ایک واقعہ",
+    "sourceUrl": "https://www.allamaiqbal.com/poetry.php?bookbup=22&conType=ur&lang=4&lang_code=ur&orderno=152",
+    "legacySourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bang/text/part03/59.htm",
+    "sequence": 152,
+    "section": {
+      "key": "part3",
+      "kind": "poem",
+      "collection": "بانگِ درا · حصہ سوم (۱۹۰۸ء سے)"
+    },
+    "collection": "بانگِ درا · حصہ سوم (۱۹۰۸ء سے)",
+    "sourceChecked": true,
+    "importStatus": "reviewed_against_iqbal_academy_html",
+    "reviewNotes": [
+      "Promoted from full-book Academy import for batch generation.",
+      "Generated explanation, translation, context, and word meanings still require editorial review before public use."
+    ],
+    "lineCount": 20,
+    "comparedLineCount": 20,
+    "verses": [
+      {
+        "lines": [
+          "صف بستہ تھے عرب کے جوانانِ تیغ بند",
+          "تھی منتظر حِنا کی عروسِ زمینِ شام"
+        ]
+      },
+      {
+        "lines": [
+          "اک نوجوان صُورتِ سیماب مُضطرب",
+          "آ کر ہُوا امیرِ عساکر سے ہم کلام"
+        ]
+      },
+      {
+        "lines": [
+          "اے بُوعبیدہ رُخصتِ پیکار دے مجھے",
+          "لبریز ہو گیا مرے صبر و سکُوں کا جام"
+        ]
+      },
+      {
+        "lines": [
+          "بے تاب ہو رہا ہوں فراقِ رسُولؐ میں",
+          "اک دم کی زندگی بھی محبّت میں ہے حرام"
+        ]
+      },
+      {
+        "lines": [
+          "جاتا ہوں مَیں حضورِ رسالت پناہؐ میں",
+          "لے جاؤں گا خوشی سے اگر ہو کوئی پیام"
+        ]
+      },
+      {
+        "lines": [
+          "یہ ذوق و شوق دیکھ کے پُرنم ہوئی وہ آنکھ",
+          "جس کی نگاہ تھی صفَتِ تیغِ بے نیام"
+        ]
+      },
+      {
+        "lines": [
+          "بولا امیرِ فوج کہ “وہ نوجواں ہے تُو",
+          "پِیروں پہ تیرے عشق کا واجب ہے احترام"
+        ]
+      },
+      {
+        "lines": [
+          "پُوری کرے خدائے محمدؐ تری مراد",
+          "کتنا بلند تیری محبّت کا ہے مقام!"
+        ]
+      },
+      {
+        "lines": [
+          "پہنچے جو بارگاہِ رسُولِ امیںؐ میں تُو",
+          "کرنا یہ عرض میری طرف سے پس از سلام"
+        ]
+      },
+      {
+        "lines": [
+          "ہم پر کرم کِیا ہے خدائے غیور نے",
+          "پُورے ہوئے جو وعدے کیے تھے حضورؐ نے”"
+        ]
+      }
+    ],
+    "verification": {
+      "source": "Iqbal Academy Pakistan Unicode HTML",
+      "checkedOn": "2026-12-30",
+      "note": "Promoted from the full-book Academy import for batch generation."
+    }
+  },
+  "annotations": {
+    "verseAnnotations": [
+      {
+        "verseIndex": 0,
+        "explanationUrdu": "اس شعر میں شام کے میدانِ جنگ کا منظر پیش کیا گیا ہے جہاں عرب مجاہدین صف بستہ کھڑے ہیں۔ شاعر نے زمینِ شام کو ایک دلہن سے تشبیہ دی ہے جو حِنا (مہندی) کی منتظر ہے، یعنی جنگ کے لیے تیار ہے۔",
+        "englishTranslation": "The sword-bearing youth of Arabia were standing in ranks; the bride of the land of Syria was awaiting henna.",
+        "difficultWords": [
+          {
+            "term": "صف بستہ",
+            "meaningUrdu": "قطار میں کھڑے ہوئے"
+          },
+          {
+            "term": "تیغ بند",
+            "meaningUrdu": "تلوار باندھے ہوئے"
+          },
+          {
+            "term": "عروس",
+            "meaningUrdu": "دلہن"
+          }
+        ]
+      },
+      {
+        "verseIndex": 1,
+        "explanationUrdu": "ایک نوجوان سپاہی کا ذکر ہے جو پارے کی طرح بے چین ہے اور اپنے کمانڈر (امیرِ عساکر) کے پاس آ کر بات کرتا ہے۔",
+        "englishTranslation": "A youth, restless like quicksilver, came and spoke to the commander of the armies.",
+        "difficultWords": [
+          {
+            "term": "صُورتِ سیماب",
+            "meaningUrdu": "پارے کی طرح"
+          },
+          {
+            "term": "مُضطرب",
+            "meaningUrdu": "بے چین"
+          },
+          {
+            "term": "امیرِ عساکر",
+            "meaningUrdu": "فوج کا سردار"
+          }
+        ]
+      },
+      {
+        "verseIndex": 2,
+        "explanationUrdu": "نوجوان سپاہی حضرت ابوعبیدہ سے جنگ میں جانے کی اجازت مانگ رہا ہے کیونکہ اس کا صبر اب جواب دے چکا ہے۔",
+        "englishTranslation": "O Abu Ubaidah, grant me permission for battle; the cup of my patience and tranquility has become full to the brim.",
+        "difficultWords": [
+          {
+            "term": "رُخصتِ پیکار",
+            "meaningUrdu": "جنگ کی اجازت"
+          },
+          {
+            "term": "لبریز",
+            "meaningUrdu": "بھرا ہوا"
+          }
+        ]
+      },
+      {
+        "verseIndex": 3,
+        "explanationUrdu": "نوجوان رسول اللہ صلی اللہ علیہ وسلم کی جدائی میں بے تاب ہے اور کہتا ہے کہ اب ایک لمحہ بھی زندہ رہنا اس کے لیے مشکل ہے۔",
+        "englishTranslation": "I am becoming restless in the separation from the Messenger; even a moment of life is forbidden in love.",
+        "difficultWords": [
+          {
+            "term": "فراقِ رسُولؐ",
+            "meaningUrdu": "رسول کی جدائی"
+          },
+          {
+            "term": "حرام",
+            "meaningUrdu": "ناجائز یا ناممکن"
+          }
+        ]
+      },
+      {
+        "verseIndex": 4,
+        "explanationUrdu": "نوجوان کا ارادہ ہے کہ وہ بارگاہِ رسالت میں حاضر ہو جائے گا اور اگر کمانڈر کا کوئی پیغام ہو تو وہ بھی پہنچا دے گا۔",
+        "englishTranslation": "I am going into the presence of the Prophet; I will gladly carry any message if you have one.",
+        "difficultWords": [
+          {
+            "term": "حضورِ رسالت پناہؐ",
+            "meaningUrdu": "رسول کی بارگاہ"
+          }
+        ]
+      },
+      {
+        "verseIndex": 5,
+        "explanationUrdu": "نوجوان کا جذبہ دیکھ کر حضرت ابوعبیدہ کی آنکھیں بھر آتی ہیں، حالانکہ ان کی اپنی نگاہیں تلوار کی طرح تیز تھیں۔",
+        "englishTranslation": "Seeing this passion and longing, that eye became tearful, whose gaze was like a naked sword.",
+        "difficultWords": [
+          {
+            "term": "ذوق و شوق",
+            "meaningUrdu": "جذبہ اور لگن"
+          },
+          {
+            "term": "صفَتِ تیغِ بے نیام",
+            "meaningUrdu": "میان سے نکلی ہوئی تلوار کی طرح"
+          }
+        ]
+      },
+      {
+        "verseIndex": 6,
+        "explanationUrdu": "امیرِ فوج اس نوجوان کی ہمت کی تعریف کرتے ہیں اور کہتے ہیں کہ تمہارے عشق کا احترام کرنا ضروری ہے۔",
+        "englishTranslation": "The commander of the army said, 'Are you that youth? Your love deserves respect even from the elders.'",
+        "difficultWords": [
+          {
+            "term": "پِیروں",
+            "meaningUrdu": "بزرگوں"
+          },
+          {
+            "term": "واجب",
+            "meaningUrdu": "ضروری"
+          }
+        ]
+      },
+      {
+        "verseIndex": 7,
+        "explanationUrdu": "امیرِ فوج نوجوان کے لیے دعا کرتے ہیں اور اس کے عشق کے مقام کی بلندی کا اعتراف کرتے ہیں۔",
+        "englishTranslation": "May the God of Muhammad fulfill your desire; how high is the station of your love!",
+        "difficultWords": [
+          {
+            "term": "مراد",
+            "meaningUrdu": "خواہش"
+          },
+          {
+            "term": "مقام",
+            "meaningUrdu": "درجہ"
+          }
+        ]
+      },
+      {
+        "verseIndex": 8,
+        "explanationUrdu": "امیرِ فوج نوجوان کو ہدایت دیتے ہیں کہ جب وہ بارگاہِ رسالت میں پہنچے تو ان کی طرف سے سلام عرض کرے۔",
+        "englishTranslation": "When you reach the court of the trustworthy Messenger, convey this message from me after the salutation.",
+        "difficultWords": [
+          {
+            "term": "بارگاہِ رسُولِ امیںؐ",
+            "meaningUrdu": "امین رسول کی بارگاہ"
+          },
+          {
+            "term": "پس از سلام",
+            "meaningUrdu": "سلام کے بعد"
+          }
+        ]
+      },
+      {
+        "verseIndex": 9,
+        "explanationUrdu": "پیغام یہ ہے کہ اللہ نے مسلمانوں پر کرم کیا ہے اور حضور کے وعدے پورے ہو رہے ہیں۔",
+        "englishTranslation": "The God of honor has shown favor upon us; the promises that the Messenger had made have been fulfilled.",
+        "difficultWords": [
+          {
+            "term": "خدائے غیور",
+            "meaningUrdu": "غیرت والا خدا"
+          }
+        ]
+      }
+    ],
+    "reflectionQuestion": "How does the poet use the metaphor of a 'bride' and 'henna' to describe the atmosphere of the battlefield in the opening verse?",
+    "takeaway": "The poem illustrates the intense spiritual devotion of the early Muslims, where the desire for the afterlife and the presence of the Prophet transcends the fear of death in battle.",
+    "themes": [
+      "Ishq-e-Rasool",
+      "Martyrdom",
+      "Spiritual longing",
+      "Battlefield ethics"
+    ],
+    "historicalContext": {
+      "period": "1908 onwards (Bang-e-Dara Part 3)",
+      "place": "Unknown",
+      "summaryUrdu": "یہ نظم بانگِ درا کے تیسرے حصے میں شامل ہے جو ۱۹۰۸ء کے بعد کی تخلیقات پر مشتمل ہے۔ یہ جنگِ یرموک کے ایک تاریخی واقعے پر مبنی ہے۔",
+      "summaryEnglish": "This poem is included in the third part of Bang-e-Dara, which contains works from 1908 onwards. It is based on a historical event from the Battle of Yarmouk.",
+      "confidence": "likely",
+      "sourceNote": "The collection context is verified from the provided metadata, but the specific date and place of composition for this poem are not explicitly stated."
+    },
+    "editorialWarnings": [
+      "The poem is based on historical narrative; however, the specific dialogue is poetic interpretation by Iqbal and should not be treated as a verbatim historical record.",
+      "The term 'ghayoor' is interpreted as 'possessing honor/ghairat', which is a theological attribute, but contextually refers to divine favor."
+    ]
+  }
+}

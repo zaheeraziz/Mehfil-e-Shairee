@@ -1,0 +1,239 @@
+{
+  "schemaVersion": 1,
+  "id": "bang-e-dra-part2-19",
+  "status": "draft",
+  "generatedAt": "2026-12-30T05:17:28.914Z",
+  "generator": {
+    "provider": "google-gemini-ai-studio",
+    "model": "gemini-3.1-flash-lite"
+  },
+  "usage": {
+    "source": "generateContent.usageMetadata",
+    "inputTokens": 891,
+    "cachedInputTokens": 0,
+    "outputTokens": 1320,
+    "thinkingTokens": 0,
+    "totalTokens": 2211
+  },
+  "cost": {
+    "currency": "USD",
+    "tier": "paid-standard",
+    "inputUsd": 0.00022275,
+    "uncachedInputUsd": 0.00022275,
+    "cachedInputUsd": 0,
+    "outputUsd": 0.00198,
+    "totalUsd": 0.00220275,
+    "rates": {
+      "inputPerMillionTokens": 0.25,
+      "cachedInputPerMillionTokens": 0.025,
+      "outputPerMillionTokens": 1.5,
+      "outputIncludesThinking": true
+    },
+    "pricingCheckedOn": "2026-06-25",
+    "pricingSourceUrl": "https://ai.google.dev/gemini-api/docs/pricing"
+  },
+  "source": {
+    "id": "bang-e-dra-part2-19",
+    "title": "ایک شام",
+    "subtitle": "دریائے نیکر 'ہائیڈل برگ' کے کنارے پر",
+    "sourceUrl": "https://www.allamaiqbal.com/poetry.php?bookbup=22&conType=ur&lang=4&lang_code=ur&orderno=81",
+    "legacySourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bang/text/part02/19.htm",
+    "sequence": 81,
+    "section": {
+      "key": "part2",
+      "kind": "poem",
+      "collection": "بانگِ درا · حصہ دوم (۱۹۰۵ء سے ۱۹۰۸ء تک)"
+    },
+    "collection": "بانگِ درا · حصہ دوم (۱۹۰۵ء سے ۱۹۰۸ء تک)",
+    "sourceChecked": true,
+    "importStatus": "reviewed_against_iqbal_academy_html",
+    "reviewNotes": [
+      "Promoted from full-book Academy import for batch generation.",
+      "Generated explanation, translation, context, and word meanings still require editorial review before public use."
+    ],
+    "lineCount": 14,
+    "comparedLineCount": 14,
+    "verses": [
+      {
+        "lines": [
+          "خاموش ہے چاندنی قمر کی",
+          "شاخیں ہیں خموش ہر شجر کی"
+        ]
+      },
+      {
+        "lines": [
+          "وادی کے نوا فروش خاموش",
+          "کُہسار کے سبز پوش خاموش"
+        ]
+      },
+      {
+        "lines": [
+          "فطرت بے ہوش ہو گئی ہے",
+          "آغوش میں شب کے سو گئی ہے"
+        ]
+      },
+      {
+        "lines": [
+          "کچھ ایسا سکُوت کا فُسوں ہے",
+          "نیکر کا خرام بھی سکُوں ہے"
+        ]
+      },
+      {
+        "lines": [
+          "تاروں کا خموش کارواں ہے",
+          "یہ قافلہ بے درا رواں ہے"
+        ]
+      },
+      {
+        "lines": [
+          "خاموش ہیں کوہ و دشت و دریا",
+          "قُدرت ہے مُراقبے میں گویا"
+        ]
+      },
+      {
+        "lines": [
+          "اے دِل! تُو بھی خموش ہو جا",
+          "آغوش میں غم کو لے کے سو جا"
+        ]
+      }
+    ],
+    "verification": {
+      "source": "Iqbal Academy Pakistan Unicode HTML",
+      "checkedOn": "2026-12-30",
+      "note": "Promoted from the full-book Academy import for batch generation."
+    }
+  },
+  "annotations": {
+    "verseAnnotations": [
+      {
+        "verseIndex": 0,
+        "explanationUrdu": "اس شعر میں شاعر رات کے پرسکون منظر کی عکاسی کر رہا ہے جہاں چاند کی روشنی اور درختوں کی شاخیں مکمل خاموشی میں ڈوبی ہوئی ہیں۔",
+        "englishTranslation": "The moonlight is silent, the branches of every tree are silent.",
+        "difficultWords": [
+          {
+            "term": "قمر",
+            "meaningUrdu": "چاند"
+          },
+          {
+            "term": "شجر",
+            "meaningUrdu": "درخت"
+          }
+        ]
+      },
+      {
+        "verseIndex": 1,
+        "explanationUrdu": "شاعر وادی کے پرندوں اور پہاڑوں کے سبزے کا ذکر کر رہا ہے جو اس وقت خاموش ہیں۔",
+        "englishTranslation": "The singers of the valley are silent, the green-clad ones of the mountains are silent.",
+        "difficultWords": [
+          {
+            "term": "نوا فروش",
+            "meaningUrdu": "گانے والے (پرندے)"
+          },
+          {
+            "term": "کُہسار",
+            "meaningUrdu": "پہاڑی سلسلہ"
+          }
+        ]
+      },
+      {
+        "verseIndex": 2,
+        "explanationUrdu": "یہاں فطرت کے سکون کو ایک سوئے ہوئے انسان سے تشبیہ دی گئی ہے جو رات کی آغوش میں ہے۔",
+        "englishTranslation": "Nature has become unconscious, it has fallen asleep in the lap of the night.",
+        "difficultWords": [
+          {
+            "term": "فطرت",
+            "meaningUrdu": "قدرت"
+          },
+          {
+            "term": "آغوش",
+            "meaningUrdu": "گود"
+          }
+        ]
+      },
+      {
+        "verseIndex": 3,
+        "explanationUrdu": "شاعر دریائے نیکر کے بہاؤ میں بھی سکون محسوس کر رہا ہے جو اس خاموشی کے جادو کا حصہ ہے۔",
+        "englishTranslation": "There is such a magic of silence, even the flow of the Neckar is tranquil.",
+        "difficultWords": [
+          {
+            "term": "سکُوت",
+            "meaningUrdu": "خاموشی"
+          },
+          {
+            "term": "فُسوں",
+            "meaningUrdu": "جادو"
+          },
+          {
+            "term": "خرام",
+            "meaningUrdu": "چلنا"
+          }
+        ]
+      },
+      {
+        "verseIndex": 4,
+        "explanationUrdu": "آسمان پر ستاروں کی حرکت کو ایک ایسے قافلے سے تشبیہ دی گئی ہے جو بغیر کسی آواز کے رواں دواں ہے۔",
+        "englishTranslation": "There is a silent caravan of stars, this caravan is moving without a bell.",
+        "difficultWords": [
+          {
+            "term": "کارواں",
+            "meaningUrdu": "قافلہ"
+          },
+          {
+            "term": "درا",
+            "meaningUrdu": "گھنٹی"
+          }
+        ]
+      },
+      {
+        "verseIndex": 5,
+        "explanationUrdu": "شاعر پوری کائنات کو ایک ایسی کیفیت میں دیکھ رہا ہے جیسے وہ کسی گہرے مراقبے یا عبادت میں ہو۔",
+        "englishTranslation": "Mountains, deserts, and rivers are silent; nature is as if in meditation.",
+        "difficultWords": [
+          {
+            "term": "کوہ",
+            "meaningUrdu": "پہاڑ"
+          },
+          {
+            "term": "دشت",
+            "meaningUrdu": "صحرا"
+          },
+          {
+            "term": "مُراقبے",
+            "meaningUrdu": "دھیان"
+          }
+        ]
+      },
+      {
+        "verseIndex": 6,
+        "explanationUrdu": "آخر میں شاعر اپنے دل کو مخاطب کر کے اسے بھی اس خاموشی اور سکون میں شامل ہونے کی تلقین کر رہا ہے۔",
+        "englishTranslation": "O heart! You too become silent, take your grief into your lap and sleep.",
+        "difficultWords": [
+          {
+            "term": "دِل",
+            "meaningUrdu": "قلب"
+          }
+        ]
+      }
+    ],
+    "reflectionQuestion": "How does the poet use the imagery of silence to bridge the gap between the external natural world and the internal state of the human heart?",
+    "takeaway": "The poem illustrates a moment of profound stillness where the observer finds a reflection of their own internal need for peace within the quietude of the natural landscape.",
+    "themes": [
+      "Nature",
+      "Silence",
+      "Meditation",
+      "Inner Peace"
+    ],
+    "historicalContext": {
+      "period": "1905-1908",
+      "place": "Heidelberg, Germany",
+      "summaryUrdu": "یہ نظم بانگِ درا کے دوسرے حصے میں شامل ہے جو اقبال کے یورپ میں قیام کے دوران لکھی گئی۔",
+      "summaryEnglish": "This poem is part of the second section of Bang-e-Dara, written during Iqbal's stay in Europe.",
+      "confidence": "verified",
+      "sourceNote": "The poem's subtitle explicitly mentions the banks of the Neckar in Heidelberg."
+    },
+    "editorialWarnings": [
+      "The interpretation of 'nature in meditation' is a poetic reading and should not be taken as a literal theological claim.",
+      "The connection between the poet's personal grief and the request for the heart to sleep is subjective."
+    ]
+  }
+}

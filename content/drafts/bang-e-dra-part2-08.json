@@ -1,0 +1,310 @@
+{
+  "schemaVersion": 1,
+  "id": "bang-e-dra-part2-08",
+  "status": "draft",
+  "generatedAt": "2026-12-30T05:16:16.659Z",
+  "generator": {
+    "provider": "google-gemini-ai-studio",
+    "model": "gemini-3.1-flash-lite"
+  },
+  "usage": {
+    "source": "generateContent.usageMetadata",
+    "inputTokens": 1081,
+    "cachedInputTokens": 0,
+    "outputTokens": 1963,
+    "thinkingTokens": 0,
+    "totalTokens": 3044
+  },
+  "cost": {
+    "currency": "USD",
+    "tier": "paid-standard",
+    "inputUsd": 0.00027025,
+    "uncachedInputUsd": 0.00027025,
+    "cachedInputUsd": 0,
+    "outputUsd": 0.0029445,
+    "totalUsd": 0.00321475,
+    "rates": {
+      "inputPerMillionTokens": 0.25,
+      "cachedInputPerMillionTokens": 0.025,
+      "outputPerMillionTokens": 1.5,
+      "outputIncludesThinking": true
+    },
+    "pricingCheckedOn": "2026-06-25",
+    "pricingSourceUrl": "https://ai.google.dev/gemini-api/docs/pricing"
+  },
+  "source": {
+    "id": "bang-e-dra-part2-08",
+    "title": "۔۔۔۔ کی گود میں بِلّی دیکھ کر",
+    "sourceUrl": "https://www.allamaiqbal.com/poetry.php?bookbup=22&conType=ur&lang=4&lang_code=ur&orderno=70",
+    "legacySourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bang/text/part02/08.htm",
+    "sequence": 70,
+    "section": {
+      "key": "part2",
+      "kind": "poem",
+      "collection": "بانگِ درا · حصہ دوم (۱۹۰۵ء سے ۱۹۰۸ء تک)"
+    },
+    "collection": "بانگِ درا · حصہ دوم (۱۹۰۵ء سے ۱۹۰۸ء تک)",
+    "sourceChecked": true,
+    "importStatus": "reviewed_against_iqbal_academy_html",
+    "reviewNotes": [
+      "Promoted from full-book Academy import for batch generation.",
+      "Generated explanation, translation, context, and word meanings still require editorial review before public use."
+    ],
+    "lineCount": 22,
+    "comparedLineCount": 22,
+    "verses": [
+      {
+        "lines": [
+          "تجھ کو دُزدیدہ نگاہی یہ سِکھا دی کس نے",
+          "رمز آغازِ محبّت کی بتا دی کس نے"
+        ]
+      },
+      {
+        "lines": [
+          "ہر ادا سے تری پیدا ہے محبّت کیسی",
+          "نیلی آنکھوں سے ٹپکتی ہے ذکاوت کیسی"
+        ]
+      },
+      {
+        "lines": [
+          "دیکھتی ہے کبھی ان کو، کبھی شرماتی ہے",
+          "کبھی اُٹھتی ہے، کبھی لیٹ کے سو جاتی ہے"
+        ]
+      },
+      {
+        "lines": [
+          "آنکھ تیری صفَتِ آئنہ حیران ہے کیا",
+          "نُورِ آگاہی سے روشن تری پہچان ہے کیا"
+        ]
+      },
+      {
+        "lines": [
+          "مارتی ہے انھیں پونہچوں سے، عجب ناز ہے یہ",
+          "چھیڑ ہے، غُصّہ ہے یا پیار کا انداز ہے یہ؟"
+        ]
+      },
+      {
+        "lines": [
+          "شوخ تُو ہوگی تو گودی سے اُتاریں گے تجھے",
+          "گِر گیا پھُول جو سینے کا تو ماریں گے تجھے"
+        ]
+      },
+      {
+        "lines": [
+          "کیا تجسّس ہے تجھے، کس کی تمنّائی ہے",
+          "آہ! کیا تُو بھی اسی چیز کی سودائی ہے"
+        ]
+      },
+      {
+        "lines": [
+          "خاص انسان سے کچھ حُسن کا احساس نہیں",
+          "صُورتِ دل ہے یہ ہر چیز کے باطن میں مکیں"
+        ]
+      },
+      {
+        "lines": [
+          "شیشۂ دہر میں مانندِ مئے ناب ہے عشق",
+          "رُوح خورشید ہے، خونِ رگِ مہتاب ہے عشق"
+        ]
+      },
+      {
+        "lines": [
+          "دلِ ہر ذرّہ میں پوشیدہ کسک ہے اس کی",
+          "نور یہ وہ ہے کہ ہر شے میں جھلک ہے اس کی"
+        ]
+      },
+      {
+        "lines": [
+          "کہیں سامانِ مسرّت، کہیں سازِ غم ہے",
+          "کہیں گوہر ہے، کہیں اشک، کہیں شبنم ہے"
+        ]
+      }
+    ],
+    "verification": {
+      "source": "Iqbal Academy Pakistan Unicode HTML",
+      "checkedOn": "2026-12-30",
+      "note": "Promoted from the full-book Academy import for batch generation."
+    }
+  },
+  "annotations": {
+    "verseAnnotations": [
+      {
+        "verseIndex": 0,
+        "explanationUrdu": "شاعر بلی کی چوری چھپی نظروں کو دیکھ کر یہ سوال کر رہا ہے کہ اسے یہ انداز کس نے سکھایا ہے اور محبت کی شروعات کا راز اسے کس نے بتایا ہے۔",
+        "englishTranslation": "Who taught you this stolen glance? Who revealed to you the secret of the beginning of love?",
+        "difficultWords": [
+          {
+            "term": "دُزدیدہ نگاہی",
+            "meaningUrdu": "چوری چھپی نظر"
+          },
+          {
+            "term": "رمز",
+            "meaningUrdu": "راز"
+          }
+        ]
+      },
+      {
+        "verseIndex": 1,
+        "explanationUrdu": "بلی کی ہر حرکت سے محبت کا اظہار ہو رہا ہے اور اس کی نیلی آنکھوں میں ایک خاص قسم کی ذہانت اور چمک نظر آتی ہے۔",
+        "englishTranslation": "What kind of love is evident from your every gesture? What kind of intelligence drips from your blue eyes?",
+        "difficultWords": [
+          {
+            "term": "ادا",
+            "meaningUrdu": "انداز"
+          },
+          {
+            "term": "ذکاوت",
+            "meaningUrdu": "ذہانت"
+          }
+        ]
+      },
+      {
+        "verseIndex": 2,
+        "explanationUrdu": "شاعر بلی کی مختلف کیفیات کا ذکر کر رہا ہے کہ وہ کبھی کسی کو دیکھتی ہے، کبھی شرماتی ہے اور کبھی سو جاتی ہے۔",
+        "englishTranslation": "Sometimes you look at them, sometimes you feel shy; sometimes you rise, sometimes you lie down and sleep.",
+        "difficultWords": [
+          {
+            "term": "شرماتی",
+            "meaningUrdu": "حیا کرتی"
+          }
+        ]
+      },
+      {
+        "verseIndex": 3,
+        "explanationUrdu": "شاعر بلی کی آنکھوں کی چمک کو آئینے کی طرح حیران کن قرار دے رہا ہے اور پوچھ رہا ہے کہ کیا یہ آگاہی کا نور ہے۔",
+        "englishTranslation": "Is your eye astonished like a mirror? Is your identity illuminated by the light of awareness?",
+        "difficultWords": [
+          {
+            "term": "صفَتِ آئنہ",
+            "meaningUrdu": "آئینے کی طرح"
+          },
+          {
+            "term": "نُورِ آگاہی",
+            "meaningUrdu": "جاننے کی روشنی"
+          }
+        ]
+      },
+      {
+        "verseIndex": 4,
+        "explanationUrdu": "بلی کے پنجوں سے مارنے کے انداز کو شاعر ایک ناز اور پیار کا اظہار سمجھ رہا ہے، جس میں چھیڑ چھاڑ کا پہلو بھی ہے۔",
+        "englishTranslation": "You strike them with your paws, what a strange grace this is; is this teasing, anger, or a style of love?",
+        "difficultWords": [
+          {
+            "term": "پونہچوں",
+            "meaningUrdu": "پنجوں"
+          },
+          {
+            "term": "ناز",
+            "meaningUrdu": "انداز"
+          }
+        ]
+      },
+      {
+        "verseIndex": 5,
+        "explanationUrdu": "شاعر بلی کو تنبیہ کر رہا ہے کہ اگر وہ زیادہ شوخی دکھائے گی تو اسے گود سے اتار دیا جائے گا اور پھول گرنے پر سزا دی جائے گی۔",
+        "englishTranslation": "If you become mischievous, we will take you down from our lap; if the flower of the chest falls, we will strike you.",
+        "difficultWords": [
+          {
+            "term": "شوخ",
+            "meaningUrdu": "شرارتی"
+          }
+        ]
+      },
+      {
+        "verseIndex": 6,
+        "explanationUrdu": "شاعر بلی کی تجسس بھری کیفیت کو دیکھ کر سوچتا ہے کہ کیا یہ بھی محبت کی طلبگار ہے۔",
+        "englishTranslation": "What curiosity do you have, whose desire do you seek? Alas! Are you also a seeker of this same thing?",
+        "difficultWords": [
+          {
+            "term": "تجسّس",
+            "meaningUrdu": "جستجو"
+          },
+          {
+            "term": "سودائی",
+            "meaningUrdu": "دیوانی"
+          }
+        ]
+      },
+      {
+        "verseIndex": 7,
+        "explanationUrdu": "یہاں شاعر فلسفیانہ بات کر رہا ہے کہ حسن کا احساس صرف انسان تک محدود نہیں بلکہ کائنات کی ہر چیز کے باطن میں محبت موجود ہے۔",
+        "englishTranslation": "The sense of beauty is not limited to humans; this is the state of the heart, hidden in the essence of everything.",
+        "difficultWords": [
+          {
+            "term": "باطن",
+            "meaningUrdu": "اندرونی حصہ"
+          },
+          {
+            "term": "مکیں",
+            "meaningUrdu": "رہنے والا"
+          }
+        ]
+      },
+      {
+        "verseIndex": 8,
+        "explanationUrdu": "عشق کو کائنات میں ایک ایسی قوت قرار دیا گیا ہے جو ہر جگہ موجود ہے، جیسے شراب، سورج کی روح اور چاند کی رگوں کا خون۔",
+        "englishTranslation": "Love is like pure wine in the glass of the world; love is the soul of the sun and the blood of the moon's veins.",
+        "difficultWords": [
+          {
+            "term": "شیشۂ دہر",
+            "meaningUrdu": "دنیا کا گلاس"
+          },
+          {
+            "term": "مئے ناب",
+            "meaningUrdu": "خالص شراب"
+          }
+        ]
+      },
+      {
+        "verseIndex": 9,
+        "explanationUrdu": "ہر ذرے کے دل میں عشق کی ایک کسک موجود ہے اور یہ وہ نور ہے جو ہر چیز میں جھلکتا ہے۔",
+        "englishTranslation": "In the heart of every atom is hidden its ache; this is the light that is reflected in everything.",
+        "difficultWords": [
+          {
+            "term": "ذرّہ",
+            "meaningUrdu": "چھوٹا سا ٹکڑا"
+          },
+          {
+            "term": "کسک",
+            "meaningUrdu": "درد"
+          }
+        ]
+      },
+      {
+        "verseIndex": 10,
+        "explanationUrdu": "عشق کی مختلف شکلیں ہیں، کہیں یہ خوشی کا سامان ہے، کہیں غم کا ساز، کہیں موتی، کہیں آنسو اور کہیں شبنم ہے۔",
+        "englishTranslation": "Somewhere it is the means of joy, somewhere the instrument of sorrow; somewhere it is a pearl, somewhere a tear, somewhere dew.",
+        "difficultWords": [
+          {
+            "term": "مسرّت",
+            "meaningUrdu": "خوشی"
+          },
+          {
+            "term": "گوہر",
+            "meaningUrdu": "موتی"
+          }
+        ]
+      }
+    ],
+    "reflectionQuestion": "How does the poet transition from observing a domestic cat to discussing the universal nature of love?",
+    "takeaway": "The poem suggests that the capacity for love and the sense of beauty are not exclusive to humans but are fundamental forces present in all of creation.",
+    "themes": [
+      "Nature of Love",
+      "Universal Consciousness",
+      "Observation of Nature",
+      "Philosophical Reflection"
+    ],
+    "historicalContext": {
+      "period": "1905-1908",
+      "place": "Unknown",
+      "summaryUrdu": "یہ نظم بانگِ درا کے دوسرے حصے میں شامل ہے جو ۱۹۰۵ء سے ۱۹۰۸ء کے درمیان لکھی گئی تھی۔",
+      "summaryEnglish": "This poem is included in the second part of Bang-e-Dara, which covers the period from 1905 to 1908.",
+      "confidence": "likely",
+      "sourceNote": "Context is derived from the collection title provided in the metadata."
+    },
+    "editorialWarnings": [
+      "The transition from the observation of the cat to the philosophical discourse on love is abrupt and may be interpreted as a stylistic shift rather than a direct logical progression.",
+      "The interpretation of 'Ishq' in this poem is highly metaphorical and should not be taken as a literal description of the cat's behavior."
+    ]
+  }
+}

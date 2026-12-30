@@ -1,0 +1,464 @@
+{
+  "schemaVersion": 1,
+  "id": "bang-e-dra-part2-24",
+  "status": "draft",
+  "generatedAt": "2026-12-30T05:22:57.892Z",
+  "generator": {
+    "provider": "google-gemini-ai-studio",
+    "model": "gemini-3.1-flash-lite"
+  },
+  "usage": {
+    "source": "generateContent.usageMetadata",
+    "inputTokens": 1353,
+    "cachedInputTokens": 0,
+    "outputTokens": 2918,
+    "thinkingTokens": 0,
+    "totalTokens": 4271
+  },
+  "cost": {
+    "currency": "USD",
+    "tier": "paid-standard",
+    "inputUsd": 0.00033825,
+    "uncachedInputUsd": 0.00033825,
+    "cachedInputUsd": 0,
+    "outputUsd": 0.004377,
+    "totalUsd": 0.00471525,
+    "rates": {
+      "inputPerMillionTokens": 0.25,
+      "cachedInputPerMillionTokens": 0.025,
+      "outputPerMillionTokens": 1.5,
+      "outputIncludesThinking": true
+    },
+    "pricingCheckedOn": "2026-06-25",
+    "pricingSourceUrl": "https://ai.google.dev/gemini-api/docs/pricing"
+  },
+  "source": {
+    "id": "bang-e-dra-part2-24",
+    "title": "صِقلیہ",
+    "subtitle": "جزیرہ سسلی",
+    "sourceUrl": "https://www.allamaiqbal.com/poetry.php?bookbup=22&conType=ur&lang=4&lang_code=ur&orderno=86",
+    "legacySourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bang/text/part02/24.htm",
+    "sequence": 86,
+    "section": {
+      "key": "part2",
+      "kind": "poem",
+      "collection": "بانگِ درا · حصہ دوم (۱۹۰۵ء سے ۱۹۰۸ء تک)"
+    },
+    "collection": "بانگِ درا · حصہ دوم (۱۹۰۵ء سے ۱۹۰۸ء تک)",
+    "sourceChecked": true,
+    "importStatus": "reviewed_against_iqbal_academy_html",
+    "reviewNotes": [
+      "Promoted from full-book Academy import for batch generation.",
+      "Generated explanation, translation, context, and word meanings still require editorial review before public use."
+    ],
+    "lineCount": 34,
+    "comparedLineCount": 34,
+    "verses": [
+      {
+        "lines": [
+          "رو لے اب دل کھول کر اے دیدۂ خُوننابہ بار",
+          "وہ نظر آتا ہے تہذیبِ حجازی کا مزار"
+        ],
+        "stanza": 1
+      },
+      {
+        "lines": [
+          "تھا یہاں ہنگامہ ان صحرا نشینوں کا کبھی",
+          "بحر بازی گاہ تھا جن کے سفینوں کا کبھی"
+        ],
+        "stanza": 1
+      },
+      {
+        "lines": [
+          "زلزلے جن سے شہنشاہوں کے درباروں میں تھے",
+          "بجلیوں کے آشیانے جن کی تلواروں میں تھے"
+        ],
+        "stanza": 1
+      },
+      {
+        "lines": [
+          "اک جہانِ تازہ کا پیغام تھا جن کا ظُہور",
+          "کھا گئی عصرِ کُہن کو جن کی تیغِ نا صبور"
+        ],
+        "stanza": 1
+      },
+      {
+        "lines": [
+          "مُردہ عالَم زندہ جن کی شورشِ قُم سے ہُوا",
+          "آدمی آزاد زنجیرِ توہّم سے ہُوا"
+        ],
+        "stanza": 1
+      },
+      {
+        "lines": [
+          "غلغلوں سے جس کے لذّت گیر اب تک گوش ہے",
+          "کیا وہ تکبیر اب ہمیشہ کے لیے خاموش ہے؟"
+        ],
+        "stanza": 1
+      },
+      {
+        "lines": [
+          "آہ اے سِسلی! سمندرکی ہے تجھ سے آبرو",
+          "رہنما کی طرح اس پانی کے صحرا میں ہے تو"
+        ],
+        "stanza": 2
+      },
+      {
+        "lines": [
+          "زیب تیرے خال سے رُخسارِ دریا کو رہے",
+          "تیری شمعوں سے تسلّی بحر پیما کو رہے"
+        ],
+        "stanza": 2
+      },
+      {
+        "lines": [
+          "ہو سُبک چشمِ مسافر پر ترا منظر مدام",
+          "موج رقصاں تیرے ساحل کی چٹانوں پر مدام"
+        ],
+        "stanza": 2
+      },
+      {
+        "lines": [
+          "تُو کبھی اُس قوم کی تہذیب کا گہوارہ تھا",
+          "حُسنِ عالم سوز جس کا آتشِ نظّارہ تھا"
+        ],
+        "stanza": 2
+      },
+      {
+        "lines": [
+          "نالہ کش شیراز کا بُلبل ہُوا بغداد پر",
+          "داغؔ رویا خُون کے آنسو جہان آباد پر"
+        ],
+        "stanza": 3
+      },
+      {
+        "lines": [
+          "آسماں نے دولتِ غرناطہ جب برباد کی",
+          "ابنِ بدرُوں کے دلِ ناشاد نے فریاد کی"
+        ],
+        "stanza": 3
+      },
+      {
+        "lines": [
+          "غم نصیب اقبالؔ کو بخشا گیا ماتم ترا",
+          "چُن لیا تقدیر نے وہ دل کہ تھا محرم ترا"
+        ],
+        "stanza": 3
+      },
+      {
+        "lines": [
+          "ہے ترے آثار میں پوشیدہ کس کی داستاں",
+          "تیرے ساحل کی خموشی میں ہے اندازِ بیاں"
+        ],
+        "stanza": 4
+      },
+      {
+        "lines": [
+          "درد اپنا مجھ سے کہہ، مَیں بھی سراپا درد ہوں",
+          "جس کی تُو منزل تھا، میں اُس کارواں کی گرد ہوں"
+        ],
+        "stanza": 4
+      },
+      {
+        "lines": [
+          "رنگ تصویرِ کُہن میں بھر کے دِکھلا دے مجھے",
+          "قصّہ ایّامِ سلَف کا کہہ کے تڑپا دے مجھے"
+        ],
+        "stanza": 4
+      },
+      {
+        "lines": [
+          "مَیں ترا تُحفہ سوئے ہندوستاں لے جاؤں گا",
+          "خود یہاں روتا ہوں، اَوروں کو وہاں رُلواؤں گا"
+        ],
+        "stanza": 4
+      }
+    ],
+    "verification": {
+      "source": "Iqbal Academy Pakistan Unicode HTML",
+      "checkedOn": "2026-12-30",
+      "note": "Promoted from the full-book Academy import for batch generation."
+    }
+  },
+  "annotations": {
+    "verseAnnotations": [
+      {
+        "verseIndex": 0,
+        "explanationUrdu": "شاعر اپنی آنکھوں کو مخاطب کر کے کہتا ہے کہ اب کھل کر رو لو کیونکہ سامنے حجازی تہذیب کی تباہی کے آثار یعنی مزار موجود ہے۔ یہ مزار ماضی کی شان و شوکت کی یاد دلاتا ہے۔",
+        "englishTranslation": "Weep now with an open heart, O blood-shedding eye, for there appears the tomb of the Hijazi civilization.",
+        "difficultWords": [
+          {
+            "term": "دیدۂ خُوننابہ بار",
+            "meaningUrdu": "خون کے آنسو بہانے والی آنکھ"
+          },
+          {
+            "term": "تہذیبِ حجازی",
+            "meaningUrdu": "عرب کی تہذیب"
+          }
+        ]
+      },
+      {
+        "verseIndex": 1,
+        "explanationUrdu": "یہاں ان صحرا نشینوں کا ذکر ہے جنہوں نے سمندروں کو اپنی کشتیوں کے لیے کھیل کا میدان بنا رکھا تھا۔",
+        "englishTranslation": "Once there was the commotion of those desert-dwellers here, for whom the ocean was a playground for their ships.",
+        "difficultWords": [
+          {
+            "term": "ہنگامہ",
+            "meaningUrdu": "شور و غل"
+          },
+          {
+            "term": "سفینوں",
+            "meaningUrdu": "کشتیوں"
+          }
+        ]
+      },
+      {
+        "verseIndex": 2,
+        "explanationUrdu": "ان کی تلواروں میں ایسی طاقت تھی کہ بڑے بڑے بادشاہوں کے دربار لرز اٹھتے تھے۔",
+        "englishTranslation": "Those who caused earthquakes in the courts of emperors, and whose swords held the nests of lightning.",
+        "difficultWords": [
+          {
+            "term": "زلزلے",
+            "meaningUrdu": "لرزہ طاری ہونا"
+          },
+          {
+            "term": "آشیانے",
+            "meaningUrdu": "گھر"
+          }
+        ]
+      },
+      {
+        "verseIndex": 3,
+        "explanationUrdu": "ان کا ظہور ایک نئی دنیا کے پیغام کی طرح تھا جس نے پرانے فرسودہ نظام کو ختم کر دیا۔",
+        "englishTranslation": "Whose appearance was a message of a new world, and whose impatient sword consumed the ancient era.",
+        "difficultWords": [
+          {
+            "term": "ظُہور",
+            "meaningUrdu": "ظاہر ہونا"
+          },
+          {
+            "term": "عصرِ کُہن",
+            "meaningUrdu": "پرانا زمانہ"
+          }
+        ]
+      },
+      {
+        "verseIndex": 4,
+        "explanationUrdu": "ان کی جدوجہد سے مردہ قومیں زندہ ہوئیں اور انسان توہمات کی زنجیروں سے آزاد ہوا۔",
+        "englishTranslation": "The dead world became alive through their cry of 'Arise', and man became free from the chains of superstition.",
+        "difficultWords": [
+          {
+            "term": "شورشِ قُم",
+            "meaningUrdu": "اٹھ کھڑے ہونے کی پکار"
+          },
+          {
+            "term": "توہّم",
+            "meaningUrdu": "غلط عقیدہ"
+          }
+        ]
+      },
+      {
+        "verseIndex": 5,
+        "explanationUrdu": "شاعر سوال کرتا ہے کہ کیا وہ تکبیر جو کبھی گونجتی تھی اب ہمیشہ کے لیے خاموش ہو گئی ہے؟",
+        "englishTranslation": "Whose echoes still delight the ear, is that proclamation now silent forever?",
+        "difficultWords": [
+          {
+            "term": "غلغلوں",
+            "meaningUrdu": "شور و غل"
+          },
+          {
+            "term": "تکبیر",
+            "meaningUrdu": "اللہ اکبر کہنا"
+          }
+        ]
+      },
+      {
+        "verseIndex": 6,
+        "explanationUrdu": "سسلی کو مخاطب کر کے کہا گیا ہے کہ سمندر کی خوبصورتی تجھ سے ہے اور تو اس سمندر میں ایک رہنما کی مانند ہے۔",
+        "englishTranslation": "Alas, O Sicily! The ocean derives its dignity from you; you are like a guide in this desert of water.",
+        "difficultWords": [
+          {
+            "term": "آبرو",
+            "meaningUrdu": "عزت"
+          },
+          {
+            "term": "رہنما",
+            "meaningUrdu": "راستہ دکھانے والا"
+          }
+        ]
+      },
+      {
+        "verseIndex": 7,
+        "explanationUrdu": "تیری موجودگی سمندر کے چہرے کو خوبصورت بناتی ہے اور تیری روشنی مسافروں کو تسلی دیتی ہے۔",
+        "englishTranslation": "May your beauty remain a mole on the cheek of the sea, and may your lights provide comfort to the ocean-traveler.",
+        "difficultWords": [
+          {
+            "term": "زیب",
+            "meaningUrdu": "خوبصورتی"
+          },
+          {
+            "term": "بحر پیما",
+            "meaningUrdu": "سمندر کا سفر کرنے والا"
+          }
+        ]
+      },
+      {
+        "verseIndex": 8,
+        "explanationUrdu": "مسافر کی آنکھوں کو تیرا منظر ہمیشہ اچھا لگے اور تیرے ساحل پر لہریں رقص کرتی رہیں۔",
+        "englishTranslation": "May your sight always be light to the traveler's eye, and may waves dance on your coastal rocks forever.",
+        "difficultWords": [
+          {
+            "term": "سُبک",
+            "meaningUrdu": "ہلکا"
+          },
+          {
+            "term": "مدام",
+            "meaningUrdu": "ہمیشہ"
+          }
+        ]
+      },
+      {
+        "verseIndex": 9,
+        "explanationUrdu": "تو کبھی اس عظیم تہذیب کا مرکز تھا جس کا حسن دنیا کو متاثر کرنے والا تھا۔",
+        "englishTranslation": "You were once the cradle of that nation's civilization, whose world-burning beauty was the fire of observation.",
+        "difficultWords": [
+          {
+            "term": "گہوارہ",
+            "meaningUrdu": "پنگھوڑا"
+          },
+          {
+            "term": "عالم سوز",
+            "meaningUrdu": "دنیا کو جلانے والا"
+          }
+        ]
+      },
+      {
+        "verseIndex": 10,
+        "explanationUrdu": "شاعر کہتا ہے کہ جیسے شیراز کے بلبل نے بغداد پر اور داغ نے جہان آباد پر ماتم کیا، ویسے ہی میں تجھ پر رو رہا ہوں۔",
+        "englishTranslation": "The nightingale of Shiraz lamented over Baghdad, and Dagh wept tears of blood over Jahanabad.",
+        "difficultWords": [
+          {
+            "term": "نالہ کش",
+            "meaningUrdu": "رونے والا"
+          },
+          {
+            "term": "بُلبل",
+            "meaningUrdu": "ایک پرندہ"
+          }
+        ]
+      },
+      {
+        "verseIndex": 11,
+        "explanationUrdu": "جب غرناطہ کی دولت برباد ہوئی تو ابن بدرون نے فریاد کی تھی۔",
+        "englishTranslation": "When the heavens destroyed the wealth of Granada, the sorrowful heart of Ibn-e-Badroon cried out.",
+        "difficultWords": [
+          {
+            "term": "دولتِ غرناطہ",
+            "meaningUrdu": "غرناطہ کی سلطنت"
+          },
+          {
+            "term": "ناشاد",
+            "meaningUrdu": "ناخوش"
+          }
+        ]
+      },
+      {
+        "verseIndex": 12,
+        "explanationUrdu": "اقبال کہتا ہے کہ مجھے تیرا ماتم کرنے کے لیے چنا گیا ہے کیونکہ میرا دل تیرے درد کو سمجھتا ہے۔",
+        "englishTranslation": "Sorrowful Iqbal has been gifted your mourning; destiny chose a heart that was a confidant of your pain.",
+        "difficultWords": [
+          {
+            "term": "غم نصیب",
+            "meaningUrdu": "غم پانے والا"
+          },
+          {
+            "term": "محرم",
+            "meaningUrdu": "رازدار"
+          }
+        ]
+      },
+      {
+        "verseIndex": 13,
+        "explanationUrdu": "تیرے آثار میں کسی کی کہانی چھپی ہے اور تیری خاموشی خود بول رہی ہے۔",
+        "englishTranslation": "Whose story is hidden in your ruins? There is a style of expression in the silence of your shores.",
+        "difficultWords": [
+          {
+            "term": "آثار",
+            "meaningUrdu": "نشانیاں"
+          },
+          {
+            "term": "اندازِ بیاں",
+            "meaningUrdu": "بات کرنے کا طریقہ"
+          }
+        ]
+      },
+      {
+        "verseIndex": 14,
+        "explanationUrdu": "اپنا درد مجھے بتا، میں بھی درد سے بھرا ہوا ہوں اور اس قافلے کی گرد ہوں جس کی منزل تو تھا۔",
+        "englishTranslation": "Tell me your pain, I too am all pain; I am the dust of that caravan for which you were the destination.",
+        "difficultWords": [
+          {
+            "term": "سراپا",
+            "meaningUrdu": "مکمل"
+          },
+          {
+            "term": "کارواں",
+            "meaningUrdu": "قافلہ"
+          }
+        ]
+      },
+      {
+        "verseIndex": 15,
+        "explanationUrdu": "پرانی تصویر میں رنگ بھر کر مجھے دکھا اور ماضی کے قصے سنا کر مجھے تڑپا دے۔",
+        "englishTranslation": "Fill the ancient picture with color and show me; tell me the story of the days of the past and make me restless.",
+        "difficultWords": [
+          {
+            "term": "تصویرِ کُہن",
+            "meaningUrdu": "پرانی تصویر"
+          },
+          {
+            "term": "ایّامِ سلَف",
+            "meaningUrdu": "گزرا ہوا زمانہ"
+          }
+        ]
+      },
+      {
+        "verseIndex": 16,
+        "explanationUrdu": "میں تیرا تحفہ ہندوستان لے جاؤں گا، خود یہاں رو رہا ہوں اور دوسروں کو بھی رلاؤں گا۔",
+        "englishTranslation": "I will take your gift to India; I weep here myself, and I will make others weep there.",
+        "difficultWords": [
+          {
+            "term": "تُحفہ",
+            "meaningUrdu": "تحفہ"
+          },
+          {
+            "term": "ہندوستاں",
+            "meaningUrdu": "ہندوستان"
+          }
+        ]
+      }
+    ],
+    "reflectionQuestion": "How does the poet use the physical ruins of Sicily to reflect on the broader decline of Islamic civilization?",
+    "takeaway": "The poem serves as an elegy for lost glory, using the landscape of Sicily to bridge the gap between historical grandeur and the poet's contemporary sense of loss.",
+    "themes": [
+      "Nostalgia",
+      "Historical decline",
+      "Civilizational identity",
+      "Mourning",
+      "The passage of time"
+    ],
+    "historicalContext": {
+      "period": "1905-1908",
+      "place": "Unknown",
+      "summaryUrdu": "یہ نظم بانگِ درا کے دوسرے حصے میں شامل ہے جو اقبال کے دورِ یورپ کے بعد کی تخلیقات پر مشتمل ہے۔",
+      "summaryEnglish": "This poem is included in the second part of Bang-e-Dara, which contains works written after Iqbal's period in Europe.",
+      "confidence": "likely",
+      "sourceNote": "The collection context is verified from the provided metadata, but the specific poem's writing location is not explicitly stated in the source."
+    },
+    "editorialWarnings": [
+      "The interpretation of 'Hijazi civilization' as a direct reference to the Islamic Caliphate is a common scholarly reading but remains an interpretation.",
+      "The poem's emotional tone is subjective and should be read as a literary expression rather than a historical record.",
+      "The identification of specific historical figures like Ibn-e-Badroon is based on literary tradition and requires external verification for historical accuracy."
+    ]
+  }
+}

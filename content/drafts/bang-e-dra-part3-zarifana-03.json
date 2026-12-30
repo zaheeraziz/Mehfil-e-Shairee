@@ -1,0 +1,132 @@
+{
+  "schemaVersion": 1,
+  "id": "bang-e-dra-part3-zarifana-03",
+  "status": "draft",
+  "generatedAt": "2026-12-30T05:50:51.089Z",
+  "generator": {
+    "provider": "google-gemini-ai-studio",
+    "model": "gemini-3.1-flash-lite"
+  },
+  "usage": {
+    "source": "generateContent.usageMetadata",
+    "inputTokens": 795,
+    "cachedInputTokens": 0,
+    "outputTokens": 676,
+    "thinkingTokens": 0,
+    "totalTokens": 1471
+  },
+  "cost": {
+    "currency": "USD",
+    "tier": "paid-standard",
+    "inputUsd": 0.00019875,
+    "uncachedInputUsd": 0.00019875,
+    "cachedInputUsd": 0,
+    "outputUsd": 0.001014,
+    "totalUsd": 0.0012127499999999999,
+    "rates": {
+      "inputPerMillionTokens": 0.25,
+      "cachedInputPerMillionTokens": 0.025,
+      "outputPerMillionTokens": 1.5,
+      "outputIncludesThinking": true
+    },
+    "pricingCheckedOn": "2026-06-25",
+    "pricingSourceUrl": "https://ai.google.dev/gemini-api/docs/pricing"
+  },
+  "source": {
+    "id": "bang-e-dra-part3-zarifana-03",
+    "title": "شیخ صاحب بھی تو پردے کے کوئی حامی نہیں",
+    "sourceUrl": "https://www.allamaiqbal.com/poetry.php?bookbup=22&conType=ur&lang=4&lang_code=ur&orderno=174",
+    "legacySourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bang/text/part03/Zarifana/03.htm",
+    "sequence": 174,
+    "section": {
+      "key": "part3-zarifana",
+      "kind": "zarifana",
+      "collection": "بانگِ درا · حصہ سوم (۱۹۰۸ء سے) · ظریفانہ"
+    },
+    "collection": "بانگِ درا · حصہ سوم (۱۹۰۸ء سے) · ظریفانہ",
+    "sourceChecked": true,
+    "importStatus": "reviewed_against_iqbal_academy_html",
+    "reviewNotes": [
+      "Promoted from full-book Academy import for batch generation.",
+      "Generated explanation, translation, context, and word meanings still require editorial review before public use."
+    ],
+    "lineCount": 4,
+    "comparedLineCount": 4,
+    "verses": [
+      {
+        "lines": [
+          "شیخ صاحب بھی تو پردے کے کوئی حامی نہیں",
+          "مفت میں کالج کے لڑکے ان سے بدظن ہو گئے"
+        ]
+      },
+      {
+        "lines": [
+          "وعظ میں فرما دیا کل آپ نے یہ صاف صاف",
+          "“پروہ آخر کس سے ہو جب مرد ہی زن ہو گئے”"
+        ]
+      }
+    ],
+    "verification": {
+      "source": "Iqbal Academy Pakistan Unicode HTML",
+      "checkedOn": "2026-12-30",
+      "note": "Promoted from the full-book Academy import for batch generation."
+    }
+  },
+  "annotations": {
+    "verseAnnotations": [
+      {
+        "verseIndex": 0,
+        "explanationUrdu": "اس شعر میں شاعر طنزیہ انداز میں شیخ صاحب کے بارے میں بات کر رہا ہے۔ ایسا لگتا ہے کہ شیخ صاحب پردے کے خلاف ہیں، لیکن کالج کے لڑکے غلط فہمی کی وجہ سے ان سے ناراض ہو گئے ہیں۔",
+        "englishTranslation": "Sheikh Sahib is also not a supporter of the veil; the college boys have become suspicious of him for no reason.",
+        "difficultWords": [
+          {
+            "term": "پردے",
+            "meaningUrdu": "اوٹ، حجاب"
+          },
+          {
+            "term": "حامی",
+            "meaningUrdu": "طرفدار، مددگار"
+          },
+          {
+            "term": "بدظن",
+            "meaningUrdu": "بدگمان، ناراض"
+          }
+        ]
+      },
+      {
+        "verseIndex": 1,
+        "explanationUrdu": "یہاں شیخ صاحب کے وعظ کا حوالہ دیا گیا ہے۔ شاعر کہتا ہے کہ انہوں نے تقریر میں یہ بات کہی کہ جب مرد خود عورتوں جیسی فطرت اختیار کر لیں تو پھر پردہ کس سے کیا جائے۔",
+        "englishTranslation": "In your sermon yesterday, you stated clearly: 'When men have become women, then from whom should there be a veil?'",
+        "difficultWords": [
+          {
+            "term": "وعظ",
+            "meaningUrdu": "نصیحت، تقریر"
+          },
+          {
+            "term": "زن",
+            "meaningUrdu": "عورت"
+          }
+        ]
+      }
+    ],
+    "reflectionQuestion": "How does the poet use irony to critique the social perceptions of the characters in the poem?",
+    "takeaway": "The poem highlights the gap between public perception and private opinion, using humor to address social contradictions.",
+    "themes": [
+      "Social Satire",
+      "Gender Roles",
+      "Public Opinion"
+    ],
+    "historicalContext": {
+      "period": "1908 onwards",
+      "place": "Unknown",
+      "summaryUrdu": "یہ نظم بانگِ درا کے تیسرے حصے 'ظریفانہ' میں شامل ہے، جو ۱۹۰۸ء کے بعد کی تخلیقات پر مشتمل ہے۔",
+      "summaryEnglish": "This poem is included in the third part of Bang-e-Dara titled 'Zarifana', which consists of works from 1908 onwards.",
+      "confidence": "likely",
+      "sourceNote": "Context derived from the collection title and publication metadata provided by Iqbal Academy."
+    },
+    "editorialWarnings": [
+      "The interpretation of 'مرد ہی زن ہو گئے' as a critique of masculinity requires further literary analysis to confirm the poet's specific intent.",
+      "The identity of 'Sheikh Sahib' is not specified and may be a generic character rather than a historical figure."
+    ]
+  }
+}

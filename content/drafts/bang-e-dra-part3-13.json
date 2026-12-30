@@ -1,0 +1,2288 @@
+{
+  "schemaVersion": 1,
+  "id": "bang-e-dra-part3-13",
+  "status": "draft",
+  "generatedAt": "2026-12-30T05:31:02.473Z",
+  "generator": {
+    "provider": "google-gemini-ai-studio",
+    "model": "gemini-3.1-flash-lite"
+  },
+  "usage": {
+    "source": "summed generateContent.usageMetadata",
+    "inputTokens": 11621,
+    "cachedInputTokens": 0,
+    "outputTokens": 16350,
+    "thinkingTokens": 0,
+    "totalTokens": 27971
+  },
+  "cost": {
+    "currency": "USD",
+    "tier": "paid-standard",
+    "inputUsd": 0.00290525,
+    "uncachedInputUsd": 0.00290525,
+    "cachedInputUsd": 0,
+    "outputUsd": 0.024524999999999998,
+    "totalUsd": 0.027430249999999996,
+    "rates": {
+      "inputPerMillionTokens": 0.25,
+      "cachedInputPerMillionTokens": 0.025,
+      "outputPerMillionTokens": 1.5,
+      "outputIncludesThinking": true
+    },
+    "pricingCheckedOn": "2026-06-25",
+    "pricingSourceUrl": "https://ai.google.dev/gemini-api/docs/pricing"
+  },
+  "source": {
+    "id": "bang-e-dra-part3-13",
+    "title": "شکوَہ",
+    "sourceUrl": "https://www.allamaiqbal.com/poetry.php?bookbup=22&conType=ur&lang=4&lang_code=ur&orderno=106",
+    "legacySourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bang/text/part03/13.htm",
+    "sequence": 106,
+    "section": {
+      "key": "part3",
+      "kind": "poem",
+      "collection": "بانگِ درا · حصہ سوم (۱۹۰۸ء سے)"
+    },
+    "collection": "بانگِ درا · حصہ سوم (۱۹۰۸ء سے)",
+    "sourceChecked": true,
+    "importStatus": "reviewed_against_iqbal_academy_html",
+    "reviewNotes": [
+      "Promoted from full-book Academy import for batch generation.",
+      "Generated explanation, translation, context, and word meanings still require editorial review before public use."
+    ],
+    "lineCount": 186,
+    "comparedLineCount": 186,
+    "verses": [
+      {
+        "lines": [
+          "کیوں زیاں کار بنوں، سُود فراموش رہوں",
+          "فکرِ فردا نہ کروں محوِ غمِ دوش رہوں"
+        ],
+        "stanza": 1
+      },
+      {
+        "lines": [
+          "نالے بُلبل کے سُنوں اور ہمہ تن گوش رہوں",
+          "ہم نَوا مَیں بھی کوئی گُل ہوں کہ خاموش رہوں"
+        ],
+        "stanza": 1
+      },
+      {
+        "lines": [
+          "جُرأت آموز مری تابِ سخن ہے مجھ کو",
+          "شکوہ اللہ سے، خاکم بدہن، ہے مجھ کو"
+        ],
+        "stanza": 1
+      },
+      {
+        "lines": [
+          "ہے بجا شیوۂ تسلیم میں مشہور ہیں ہم",
+          "قصّۂ درد سُناتے ہیں کہ مجبور ہیں ہم"
+        ],
+        "stanza": 2
+      },
+      {
+        "lines": [
+          "سازِ خاموش ہیں، فریاد سے معمور ہیں ہم",
+          "نالہ آتا ہے اگر لب پہ تو معذور ہیں ہم"
+        ],
+        "stanza": 2
+      },
+      {
+        "lines": [
+          "اے خدا! شکوۂ اربابِ وفا بھی سُن لے",
+          "خُوگرِ حمد سے تھوڑا سا گِلا بھی سُن لے"
+        ],
+        "stanza": 2
+      },
+      {
+        "lines": [
+          "تھی تو موجود ازل سے ہی تری ذاتِ قدیم",
+          "پھُول تھا زیبِ چمن پر نہ پریشاں تھی شمیم"
+        ],
+        "stanza": 3
+      },
+      {
+        "lines": [
+          "شرطِ انصاف ہے اے صاحبِ الطافِ عمیم",
+          "بُوئے گُل پھیلتی کس طرح جو ہوتی نہ نسیم"
+        ],
+        "stanza": 3
+      },
+      {
+        "lines": [
+          "ہم کو جمعیّتِ خاطر یہ پریشانی تھی",
+          "ورنہ اُمّت ترے محبوبؐ کی دیوانی تھی؟"
+        ],
+        "stanza": 3
+      },
+      {
+        "lines": [
+          "ہم سے پہلے تھا عجب تیرے جہاں کا منظر",
+          "کہیں مسجود تھے پتھّر، کہیں معبود شجر"
+        ],
+        "stanza": 4
+      },
+      {
+        "lines": [
+          "خُوگرِ پیکرِ محسوس تھی انساں کی نظر",
+          "مانتا پھر کوئی اَن دیکھے خدا کو کیونکر"
+        ],
+        "stanza": 4
+      },
+      {
+        "lines": [
+          "تجھ کو معلوم ہے لیتا تھا کوئی نام ترا؟",
+          "قوّتِ بازوئے مسلم نے کیا کام ترا"
+        ],
+        "stanza": 4
+      },
+      {
+        "lines": [
+          "بس رہے تھے یہیں سلجوق بھی، تُورانی بھی",
+          "اہلِ چِیں چِین میں، ایران میں ساسانی بھی"
+        ],
+        "stanza": 5
+      },
+      {
+        "lines": [
+          "اسی معمورے میں آباد تھے یونانی بھی",
+          "اسی دنیا میں یہودی بھی تھے، نصرانی بھی"
+        ],
+        "stanza": 5
+      },
+      {
+        "lines": [
+          "پر ترے نام پہ تلوار اُٹھائی کس نے",
+          "بات جو بگڑی ہوئی تھی، وہ بنائی کس نے"
+        ],
+        "stanza": 5
+      },
+      {
+        "lines": [
+          "تھے ہمیں ایک ترے معرکہ آراؤں میں",
+          "خشکیوں میں کبھی لڑتے، کبھی دریاؤں میں"
+        ],
+        "stanza": 6
+      },
+      {
+        "lines": [
+          "دِیں اذانیں کبھی یورپ کے کلیساؤں میں",
+          "کبھی افریقہ کے تپتے ہوئے صحراؤں میں"
+        ],
+        "stanza": 6
+      },
+      {
+        "lines": [
+          "شان آنکھوں میں نہ جچتی تھی جہاںداروں کی",
+          "کلِمہ پڑھتے تھے ہم چھاؤں میں تلواروں کی"
+        ],
+        "stanza": 6
+      },
+      {
+        "lines": [
+          "ہم جو جیتے تھے تو جنگوں کی مصیبت کے لیے",
+          "اور مرتے تھے ترے نام کی عظمت کے لیے"
+        ],
+        "stanza": 7
+      },
+      {
+        "lines": [
+          "تھی نہ کچھ تیغ‌زنی اپنی حکومت کے لیے",
+          "سربکف پھرتے تھے کیا دہر میں دولت کے لیے؟"
+        ],
+        "stanza": 7
+      },
+      {
+        "lines": [
+          "قوم اپنی جو زر و مالِ جہاں پر مرتی",
+          "بُت فروشی کے عَوض بُت شکَنی کیوں کرتی!"
+        ],
+        "stanza": 7
+      },
+      {
+        "lines": [
+          "ٹل نہ سکتے تھے اگر جنگ میں اَڑ جاتے تھے",
+          "پاؤں شیروں کے بھی میداں سے اُکھڑ جاتے تھے"
+        ],
+        "stanza": 8
+      },
+      {
+        "lines": [
+          "تجھ سے سرکش ہُوا کوئی تو بگڑ جاتے تھے",
+          "تیغ کیا چیز ہے، ہم توپ سے لڑ جاتے تھے"
+        ],
+        "stanza": 8
+      },
+      {
+        "lines": [
+          "نقش توحید کا ہر دل پہ بٹھایا ہم نے",
+          "زیرِ خنجر بھی یہ پیغام سُنایا ہم نے"
+        ],
+        "stanza": 8
+      },
+      {
+        "lines": [
+          "تُو ہی کہہ دے کہ اُکھاڑا درِ خیبر کس نے",
+          "شہر قیصر کا جو تھا، اُس کو کِیا سر کس نے"
+        ],
+        "stanza": 9
+      },
+      {
+        "lines": [
+          "توڑے مخلوق خداوندوں کے پیکر کس نے",
+          "کاٹ کر رکھ دیے کُفّار کے لشکر کس نے"
+        ],
+        "stanza": 9
+      },
+      {
+        "lines": [
+          "کس نے ٹھنڈا کِیا آتشکدۂ ایراں کو؟",
+          "کس نے پھر زندہ کِیا تذکرۂ یزداں کو؟"
+        ],
+        "stanza": 9
+      },
+      {
+        "lines": [
+          "کون سی قوم فقط تیری طلب گار ہوئی",
+          "اور تیرے لیے زحمت کشِ پیکار ہوئی"
+        ],
+        "stanza": 10
+      },
+      {
+        "lines": [
+          "کس کی شمشیر جہاں‌گیر، جہاں‌دار ہوئی",
+          "کس کی تکبیر سے دنیا تری بیدار ہوئی"
+        ],
+        "stanza": 10
+      },
+      {
+        "lines": [
+          "کس کی ہیبت سے صنم سہمے ہوئے رہتے تھے",
+          "مُنہ کے بَل گر کے ’ھُوَاللہُاَحَد‘ کہتے تھے"
+        ],
+        "stanza": 10
+      },
+      {
+        "lines": [
+          "آگیا عین لڑائی میں اگر وقتِ نماز",
+          "قبلہ رُو ہو کے زمیں بوس ہوئی قومِ حجاز"
+        ],
+        "stanza": 11
+      },
+      {
+        "lines": [
+          "ایک ہی صف میں کھڑے ہو گئے محمود و ایاز",
+          "نہ کوئی بندہ رہا اور نہ کوئی بندہ نواز"
+        ],
+        "stanza": 11
+      },
+      {
+        "lines": [
+          "بندہ و صاحب و محتاج و غنی ایک ہوئے",
+          "تیری سرکار میں پہنچے تو سبھی ایک ہوئے"
+        ],
+        "stanza": 11
+      },
+      {
+        "lines": [
+          "محفلِ کون و مکاں میں سحَر و شام پھرے",
+          "مئے توحید کو لے کر صفَتِ جام پھرے"
+        ],
+        "stanza": 12
+      },
+      {
+        "lines": [
+          "کوہ میں، دشت میں لے کر ترا پیغام پھرے",
+          "اور معلوم ہے تجھ کو، کبھی ناکام پھرے!"
+        ],
+        "stanza": 12
+      },
+      {
+        "lines": [
+          "دشت تو دشت ہیں، دریا بھی نہ چھوڑے ہم نے",
+          "بحرِ ظلمات میں دوڑا دیے گھوڑے ہم نے"
+        ],
+        "stanza": 12
+      },
+      {
+        "lines": [
+          "صفحۂ دہر سے باطل کو مِٹایا ہم نے",
+          "نوعِ انساں کو غلامی سے چھُڑایا ہم نے"
+        ],
+        "stanza": 13
+      },
+      {
+        "lines": [
+          "تیرے کعبے کو جبینوں سے بسایا ہم نے",
+          "تیرے قرآن کو سینوں سے لگایا ہم نے"
+        ],
+        "stanza": 13
+      },
+      {
+        "lines": [
+          "پھر بھی ہم سے یہ گلہ ہے کہ وفادار نہیں",
+          "ہم وفادار نہیں، تُو بھی تو دِلدار نہیں!"
+        ],
+        "stanza": 13
+      },
+      {
+        "lines": [
+          "اُمتّیں اور بھی ہیں، ان میں گنہ‌گار بھی ہیں",
+          "عجز والے بھی ہیں، مستِ مئے پندار بھی ہیں"
+        ],
+        "stanza": 14
+      },
+      {
+        "lines": [
+          "ان میں کاہل بھی ہیں، غافل بھی ہیں، ہشیار بھی ہیں",
+          "سینکڑوں ہیں کہ ترے نام سے بیزار بھی ہیں"
+        ],
+        "stanza": 14
+      },
+      {
+        "lines": [
+          "رحمتیں ہیں تری اغیار کے کاشانوں پر",
+          "برق گرتی ہے تو بیچارے مسلمانوں پر"
+        ],
+        "stanza": 14
+      },
+      {
+        "lines": [
+          "بُت صنم خانوں میں کہتے ہیں، مسلمان گئے",
+          "ہے خوشی ان کو کہ کعبے کے نگہبان گئے"
+        ],
+        "stanza": 15
+      },
+      {
+        "lines": [
+          "منزلِ دہر سے اونٹوں کے حُدی خوان گئے",
+          "اپنی بغلوں میں دبائے ہوئے قرآن گئے"
+        ],
+        "stanza": 15
+      },
+      {
+        "lines": [
+          "خندہ زن کُفر ہے، احساس تجھے ہے کہ نہیں",
+          "اپنی توحید کا کچھ پاس تجھے ہے کہ نہیں"
+        ],
+        "stanza": 15
+      },
+      {
+        "lines": [
+          "یہ شکایت نہیں، ہیں اُن کے خزانے معمور",
+          "نہیں محفل میں جنھیں بات بھی کرنے کا شعور"
+        ],
+        "stanza": 16
+      },
+      {
+        "lines": [
+          "قہر تو یہ ہے کہ کافر کو مِلیں حُور و قصور",
+          "اور بیچارے مسلماں کو فقط وعدۂ حور"
+        ],
+        "stanza": 16
+      },
+      {
+        "lines": [
+          "اب وہ اَلطاف نہیں، ہم پہ عنایات نہیں",
+          "بات یہ کیا ہے کہ پہلی سی مدارات نہیں"
+        ],
+        "stanza": 16
+      },
+      {
+        "lines": [
+          "کیوں مسلمانوں میں ہے دولتِ دنیا نایاب",
+          "تیری قُدرت تو ہے وہ جس کی نہ حد ہے نہ حساب"
+        ],
+        "stanza": 17
+      },
+      {
+        "lines": [
+          "تُو جو چاہے تو اُٹھے سینۂ صحرا سے حباب",
+          "رہروِ دشت ہو سیلی زدۂ موجِ سراب"
+        ],
+        "stanza": 17
+      },
+      {
+        "lines": [
+          "طعنِ اغیار ہے، رُسوائی ہے، ناداری ہے",
+          "کیا ترے نام پہ مرنے کا عوض خواری ہے؟"
+        ],
+        "stanza": 17
+      },
+      {
+        "lines": [
+          "بنی اغیار کی اب چاہنے والی دنیا",
+          "رہ گئی اپنے لیے ایک خیالی دنیا"
+        ],
+        "stanza": 18
+      },
+      {
+        "lines": [
+          "ہم تو رخصت ہوئے، اَوروں نے سنبھالی دنیا",
+          "پھر نہ کہنا ہوئی توحید سے خالی دنیا"
+        ],
+        "stanza": 18
+      },
+      {
+        "lines": [
+          "ہم تو جیتے ہیں کہ دنیا میں ترا نام رہے",
+          "کہیں ممکن ہے کہ ساقی نہ رہے، جام رہے!"
+        ],
+        "stanza": 18
+      },
+      {
+        "lines": [
+          "تیری محفل بھی گئی، چاہنے والے بھی گئے",
+          "شب کی آہیں بھی گئیں، صبح کے نالے بھی گئے"
+        ],
+        "stanza": 19
+      },
+      {
+        "lines": [
+          "دل تجھے دے بھی گئے، اپنا صِلا لے بھی گئے",
+          "آ کے بیٹھے بھی نہ تھے اور نکالے بھی گئے"
+        ],
+        "stanza": 19
+      },
+      {
+        "lines": [
+          "آئے عُشّاق، گئے وعدۂ فردا لے کر",
+          "اب اُنھیں ڈھُونڈ چراغِ رُخِ زیبا لے کر"
+        ],
+        "stanza": 19
+      },
+      {
+        "lines": [
+          "دردِ لیلیٰ بھی وہی، قیس کا پہلو بھی وہی",
+          "نجد کے دشت و جبل میں رمِ آہو بھی وہی"
+        ],
+        "stanza": 20
+      },
+      {
+        "lines": [
+          "عشق کا دل بھی وہی، حُسن کا جادو بھی وہی",
+          "اُمّتِ احمدِ مرسلؐ بھی وہی، تُو بھی وہی"
+        ],
+        "stanza": 20
+      },
+      {
+        "lines": [
+          "پھر یہ آزردگیِ غیرِ سبب کیا معنی",
+          "اپنے شیداؤں پہ یہ چشمِ غضب کیا معنی"
+        ],
+        "stanza": 20
+      },
+      {
+        "lines": [
+          "تجھ کو چھوڑا کہ رَسُولِ عرَبیؐ کو چھوڑا؟",
+          "بُت گری پیشہ کِیا، بُت شکَنی کو چھوڑا؟"
+        ],
+        "stanza": 21
+      },
+      {
+        "lines": [
+          "عشق کو، عشق کی آشفتہ سری کو چھوڑا؟",
+          "رسمِ سلمانؓ و اویسِ قرَنیؓ کو چھوڑا؟"
+        ],
+        "stanza": 21
+      },
+      {
+        "lines": [
+          "آگ تکبیر کی سینوں میں دبی رکھتے ہیں",
+          "زندگی مثلِ بلالِ حَبشیؓ رکھتے ہیں"
+        ],
+        "stanza": 21
+      },
+      {
+        "lines": [
+          "عشق کی خیر وہ پہلی سی ادا بھی نہ سہی",
+          "جادہ پیمائیِ تسلیم و رضا بھی نہ سہی"
+        ],
+        "stanza": 22
+      },
+      {
+        "lines": [
+          "مُضطرب دل صفَتِ قبلہ نما بھی نہ سہی",
+          "اور پابندیِ آئینِ وفا بھی نہ سہی"
+        ],
+        "stanza": 22
+      },
+      {
+        "lines": [
+          "کبھی ہم سے، کبھی غیروں سے شناسائی ہے",
+          "بات کہنے کی نہیں، تُو بھی تو ہرجائی ہے!"
+        ],
+        "stanza": 22
+      },
+      {
+        "lines": [
+          "سرِ فاراں پہ کِیا دین کو کامل تو نے",
+          "اک اشارے میں ہزاروں کے لیے دل تو نے"
+        ],
+        "stanza": 23
+      },
+      {
+        "lines": [
+          "آتش اندوز کِیا عشق کا حاصل تو نے",
+          "پھُونک دی گرمیِ رُخسار سے محفل تو نے"
+        ],
+        "stanza": 23
+      },
+      {
+        "lines": [
+          "آج کیوں سینے ہمارے شرر آباد نہیں",
+          "ہم وہی سوختہ ساماں ہیں، تجھے یاد نہیں؟"
+        ],
+        "stanza": 23
+      },
+      {
+        "lines": [
+          "وادیِ نجد میں وہ شورِ سلاسل نہ رہا",
+          "قیس دیوانۂ نظّارۂ محمل نہ رہا"
+        ],
+        "stanza": 24
+      },
+      {
+        "lines": [
+          "حوصلے وہ نہ رہے، ہم نہ رہے، دل نہ رہا",
+          "گھر یہ اُجڑا ہے کہ تُو رونقِ محفل نہ رہا"
+        ],
+        "stanza": 24
+      },
+      {
+        "lines": [
+          "اے خوش آں روز کہ آئی و بصد ناز آئی",
+          "بے حجابانہ سُوئے محفلِ ما باز آئی"
+        ],
+        "stanza": 24
+      },
+      {
+        "lines": [
+          "بادہ کش غیر ہیں گلشن میں لبِ جُو بیٹھے",
+          "سُنتے ہیں جام بکف نغمۂ کُوکُو بیٹھے"
+        ],
+        "stanza": 25
+      },
+      {
+        "lines": [
+          "دور ہنگامۂ گُلزار سے یک سُو بیٹھے",
+          "تیرے دیوانے بھی ہیں منتظرِ ’ھُو‘ بیٹھے"
+        ],
+        "stanza": 25
+      },
+      {
+        "lines": [
+          "اپنے پروانوں کو پھر ذوقِ خُود افروزی دے",
+          "برقِ دیرینہ کو فرمانِ جگر سوزی دے"
+        ],
+        "stanza": 25
+      },
+      {
+        "lines": [
+          "قومِ آوارہ عناں تاب ہے پھر سُوئے حجاز",
+          "لے اُڑا بُلبلِ بے پر کو مذاقِ پرواز"
+        ],
+        "stanza": 26
+      },
+      {
+        "lines": [
+          "مضطرب باغ کے ہر غنچے میں ہے بُوئے نیاز",
+          "تُو ذرا چھیڑ تو دے، تشنۂ مضراب ہے ساز"
+        ],
+        "stanza": 26
+      },
+      {
+        "lines": [
+          "نغمے بے تاب ہیں تاروں سے نکلنے کے لیے",
+          "طُور مضطر ہے اُسی آگ میں جلنے کے لیے"
+        ],
+        "stanza": 26
+      },
+      {
+        "lines": [
+          "مُشکلیں اُمّتِ مرحُوم کی آساں کر دے",
+          "مُورِ بے مایہ کو ہمدوشِ سلیماں کر دے"
+        ],
+        "stanza": 27
+      },
+      {
+        "lines": [
+          "جنسِ نایابِ محبّت کو پھر ارزاں کر دے",
+          "ہند کے دَیر نشینوں کو مسلماں کر دے"
+        ],
+        "stanza": 27
+      },
+      {
+        "lines": [
+          "جُوئے خوں می چکد از حسرتِ دیرینۂ ما",
+          "می تپد نالہ بہ نشتر کدۂ سینۂ ما"
+        ],
+        "stanza": 27
+      },
+      {
+        "lines": [
+          "بُوئے گُل لے گئی بیرونِ چمن رازِ چمن",
+          "کیا قیامت ہے کہ خود پھُول ہیں غمّازِ چمن!"
+        ],
+        "stanza": 28
+      },
+      {
+        "lines": [
+          "عہدِ گُل ختم ہوا، ٹُوٹ گیا سازِ چمن",
+          "اُڑ گئے ڈالیوں سے زمزمہ پردازِ چمن"
+        ],
+        "stanza": 28
+      },
+      {
+        "lines": [
+          "ایک بُلبل ہے کہ ہے محوِ ترنّم اب تک",
+          "اس کے سینے میں ہے نغموں کا تلاطم اب تک"
+        ],
+        "stanza": 28
+      },
+      {
+        "lines": [
+          "قُمریاں شاخِ صنوبر سے گُریزاں بھی ہوئیں",
+          "پیّتاں پھُول کی جھڑ جھڑ کے پریشاں بھی ہوئیں"
+        ],
+        "stanza": 29
+      },
+      {
+        "lines": [
+          "وہ پُرانی روِشیں باغ کی ویراں بھی ہوئیں",
+          "ڈالیاں پیرہنِ برگ سے عُریاں بھی ہوئیں"
+        ],
+        "stanza": 29
+      },
+      {
+        "lines": [
+          "قیدِ موسم سے طبیعت رہی آزاد اس کی",
+          "کاش گُلشن میں سمجھتا کوئی فریاد اس کی!"
+        ],
+        "stanza": 29
+      },
+      {
+        "lines": [
+          "لُطف مرنے میں ہے باقی، نہ مزا جینے میں",
+          "کچھ مزا ہے تو یہی خُونِ جگر پینے میں"
+        ],
+        "stanza": 30
+      },
+      {
+        "lines": [
+          "کتنے بے تاب ہیں جوہر مرے آئینے میں",
+          "کس قدر جلوے تڑپتے ہیں مرے سینے میں"
+        ],
+        "stanza": 30
+      },
+      {
+        "lines": [
+          "اس گُلستاں میں مگر دیکھنے والے ہی نہیں",
+          "داغ جو سینے میں رکھتے ہوں، وہ لالے ہی نہیں"
+        ],
+        "stanza": 30
+      },
+      {
+        "lines": [
+          "چاک اس بُلبلِ تنہا کی نوا سے دل ہوں",
+          "جاگنے والے اسی بانگِ درا سے دل ہوں"
+        ],
+        "stanza": 31
+      },
+      {
+        "lines": [
+          "یعنی پھر زندہ نئے عہدِ وفا سے دل ہوں",
+          "پھر اسی بادۂ دیرینہ کے پیاسے دل ہوں"
+        ],
+        "stanza": 31
+      },
+      {
+        "lines": [
+          "عجَمی خُم ہے تو کیا، مے تو حجازی ہے مری",
+          "نغمہ ہندی ہے تو کیا، لَے تو حجازی ہے مری!"
+        ],
+        "stanza": 31
+      }
+    ],
+    "verification": {
+      "source": "Iqbal Academy Pakistan Unicode HTML",
+      "checkedOn": "2026-12-30",
+      "note": "Promoted from the full-book Academy import for batch generation."
+    }
+  },
+  "annotations": {
+    "reflectionQuestion": "How does the poet reconcile the historical glory of the Muslim community with its contemporary state of decline, and what does this imply about the nature of the relationship between the Creator and the created?",
+    "takeaway": "The poem serves as a bold, metaphorical dialogue with the Divine, arguing that the decline of the Muslim community is not due to a loss of faith, but a loss of the original fervor and purpose that once defined their existence, urging a return to the foundational spirit of 'Tawhid' (Oneness of God).",
+    "themes": [
+      "Divine Justice",
+      "Historical Nostalgia",
+      "Spiritual Decay",
+      "The Nature of Faith",
+      "Islamic Identity",
+      "The Call to Action"
+    ],
+    "historicalContext": {
+      "period": "Early 20th Century (1908)",
+      "place": "British India",
+      "summaryUrdu": "یہ نظم بیسویں صدی کے اوائل میں لکھی گئی جب برصغیر کے مسلمان سیاسی اور سماجی زوال کا شکار تھے۔ اقبال نے اس دور کے مایوس کن حالات کو مدنظر رکھتے ہوئے مسلمانوں کی ماضی کی شان و شوکت اور موجودہ بے بسی کا موازنہ کیا ہے۔",
+      "summaryEnglish": "Written in the early 20th century, this poem reflects the socio-political decline of Muslims in British India. Iqbal contrasts the past glory and historical achievements of the Muslim community with their contemporary state of stagnation and helplessness.",
+      "confidence": "verified",
+      "sourceNote": "The poem is part of the collection 'Bang-e-Dara' (Part 3), published in 1924, containing works from 1908 onwards."
+    },
+    "editorialWarnings": [
+      "The poem is a highly sensitive theological and literary work; it should be read as a metaphorical 'Shikwa' (complaint) rather than a literal challenge to divine authority.",
+      "The historical references to the 'Seljuks', 'Sasanians', and 'conquest of Constantinople' are specific to Islamic history and require contextual knowledge to fully appreciate the poet's argument.",
+      "The final stanza contains a famous claim regarding the 'Hijazi' nature of the poet's message, which is central to understanding Iqbal's pan-Islamic philosophy."
+    ],
+    "verseAnnotations": [
+      {
+        "verseIndex": 0,
+        "explanationUrdu": "شاعر کہتا ہے کہ میں اپنا نقصان کیوں کروں اور نفع کو کیوں بھول جاؤں؟ میں مستقبل کی فکر کیوں نہ کروں اور صرف ماضی کے غموں میں کیوں کھویا رہوں؟",
+        "englishTranslation": "Why should I be a loser, why should I remain oblivious to profit? Why should I not think of tomorrow, and why should I remain absorbed in the grief of yesterday?",
+        "difficultWords": [
+          {
+            "term": "زیاں کار",
+            "meaningUrdu": "نقصان اٹھانے والا"
+          },
+          {
+            "term": "سُود",
+            "meaningUrdu": "فائدہ"
+          },
+          {
+            "term": "فردا",
+            "meaningUrdu": "آنے والا کل"
+          },
+          {
+            "term": "دوش",
+            "meaningUrdu": "گزرا ہوا کل"
+          }
+        ]
+      },
+      {
+        "verseIndex": 1,
+        "explanationUrdu": "میں بلبل کی فریادیں سن کر خاموش کیوں رہوں؟ اے ہم نوا، کیا میں بھی کوئی پھول ہوں کہ چپ چاپ بیٹھا رہوں؟",
+        "englishTranslation": "Why should I listen to the nightingale's laments and remain all ears? O companion, am I also some flower that I should remain silent?",
+        "difficultWords": [
+          {
+            "term": "ہمہ تن گوش",
+            "meaningUrdu": "سراپا توجہ"
+          },
+          {
+            "term": "ہم نَوا",
+            "meaningUrdu": "ساتھی"
+          }
+        ]
+      },
+      {
+        "verseIndex": 2,
+        "explanationUrdu": "میری قوتِ گویائی مجھے ہمت دیتی ہے کہ میں اللہ سے شکوہ کروں، حالانکہ ایسا کہنا میرے لیے باعثِ شرمندگی ہے۔",
+        "englishTranslation": "My power of speech gives me the courage to complain to God, may my mouth be filled with dust, I have to do it.",
+        "difficultWords": [
+          {
+            "term": "جُرأت آموز",
+            "meaningUrdu": "ہمت بڑھانے والی"
+          },
+          {
+            "term": "تابِ سخن",
+            "meaningUrdu": "بولنے کی طاقت"
+          },
+          {
+            "term": "خاکم بدہن",
+            "meaningUrdu": "منہ میں خاک (افسوس کا اظہار)"
+          }
+        ]
+      },
+      {
+        "verseIndex": 3,
+        "explanationUrdu": "یہ بات درست ہے کہ ہم تسلیم و رضا کے لیے جانے جاتے ہیں، لیکن ہم اپنا دکھ اس لیے بیان کر رہے ہیں کیونکہ ہم مجبور ہیں۔",
+        "englishTranslation": "It is true that we are famous for the habit of submission, we tell the story of our pain because we are helpless.",
+        "difficultWords": [
+          {
+            "term": "بجا",
+            "meaningUrdu": "درست"
+          },
+          {
+            "term": "شیوۂ تسلیم",
+            "meaningUrdu": "مان لینے کا طریقہ"
+          }
+        ]
+      },
+      {
+        "verseIndex": 4,
+        "explanationUrdu": "ہم خاموش ساز کی طرح ہیں جس کے اندر فریاد بھری ہوئی ہے، اگر ہمارے لبوں پر شکایت آتی ہے تو ہم اس کے لیے معذرت خواہ ہیں۔",
+        "englishTranslation": "We are silent instruments, filled with lamentation; if a complaint comes to our lips, then we are excused.",
+        "difficultWords": [
+          {
+            "term": "سازِ خاموش",
+            "meaningUrdu": "خاموش آلہ موسیقی"
+          },
+          {
+            "term": "معمور",
+            "meaningUrdu": "بھرا ہوا"
+          },
+          {
+            "term": "معذور",
+            "meaningUrdu": "عذر رکھنے والا"
+          }
+        ]
+      },
+      {
+        "verseIndex": 5,
+        "explanationUrdu": "اے خدا! تو اپنے وفادار بندوں کی شکایت بھی سن لے، جو ہمیشہ تیری تعریف کرتے ہیں ان کی تھوڑی سی شکایت بھی سن لے۔",
+        "englishTranslation": "O God! Listen also to the complaint of those who are loyal, listen also to a little grievance from those accustomed to praising You.",
+        "difficultWords": [
+          {
+            "term": "اربابِ وفا",
+            "meaningUrdu": "وفا کرنے والے لوگ"
+          },
+          {
+            "term": "خُوگرِ حمد",
+            "meaningUrdu": "تعریف کرنے کا عادی"
+          }
+        ]
+      },
+      {
+        "verseIndex": 6,
+        "explanationUrdu": "تیری ذات ازل سے موجود تھی، لیکن اس وقت نہ تو پھول باغ کی زینت تھے اور نہ ہی خوشبو ادھر ادھر پھیلتی تھی۔",
+        "englishTranslation": "Your ancient Being was present from eternity, there was no flower to adorn the garden, nor was the fragrance scattered.",
+        "difficultWords": [
+          {
+            "term": "ازل",
+            "meaningUrdu": "شروعات"
+          },
+          {
+            "term": "ذاتِ قدیم",
+            "meaningUrdu": "ہمیشہ رہنے والی ہستی"
+          },
+          {
+            "term": "زیبِ چمن",
+            "meaningUrdu": "باغ کی زینت"
+          },
+          {
+            "term": "شمیم",
+            "meaningUrdu": "خوشبو"
+          }
+        ]
+      },
+      {
+        "verseIndex": 7,
+        "explanationUrdu": "اے وسیع رحمتوں والے خدا، انصاف کا تقاضا یہ ہے کہ اگر ہوا نہ چلتی تو پھول کی خوشبو کیسے پھیلتی؟",
+        "englishTranslation": "It is a condition of justice, O Lord of vast favors, how would the scent of the flower spread if there were no breeze?",
+        "difficultWords": [
+          {
+            "term": "صاحبِ الطافِ عمیم",
+            "meaningUrdu": "عام فضل و کرم کرنے والا"
+          },
+          {
+            "term": "نسیم",
+            "meaningUrdu": "ٹھنڈی ہوا"
+          }
+        ]
+      },
+      {
+        "verseIndex": 8,
+        "explanationUrdu": "ہمیں جو سکون حاصل تھا وہ دراصل ایک پریشانی تھی، ورنہ کیا تیرے محبوب کی امت تجھ سے دور ہو سکتی تھی؟",
+        "englishTranslation": "The peace of mind we had was actually this restlessness, otherwise, was the Ummah of Your beloved crazy (to be away from You)?",
+        "difficultWords": [
+          {
+            "term": "جمعیّتِ خاطر",
+            "meaningUrdu": "دل کا سکون"
+          }
+        ]
+      },
+      {
+        "verseIndex": 9,
+        "explanationUrdu": "ہم سے پہلے دنیا کا منظر عجیب تھا، کہیں پتھروں کو سجدہ کیا جاتا تھا اور کہیں درختوں کو خدا مانا جاتا تھا۔",
+        "englishTranslation": "Before us, the scene of Your world was strange, somewhere stones were worshipped, somewhere trees were considered gods.",
+        "difficultWords": [
+          {
+            "term": "مسجود",
+            "meaningUrdu": "سجدہ کیا جانے والا"
+          },
+          {
+            "term": "معبود",
+            "meaningUrdu": "عبادت کے لائق"
+          }
+        ]
+      },
+      {
+        "verseIndex": 10,
+        "explanationUrdu": "انسان کی نظر صرف مادی اور ظاہری چیزوں کو دیکھنے کی عادی تھی، اس لیے اس کے لیے کسی ایسی ذات کو ماننا مشکل تھا جو نظر نہ آتی ہو۔",
+        "englishTranslation": "Human vision was accustomed to tangible forms, how then could anyone believe in an unseen God?",
+        "difficultWords": [
+          {
+            "term": "خُوگرِ",
+            "meaningUrdu": "عادی"
+          },
+          {
+            "term": "پیکرِ محسوس",
+            "meaningUrdu": "ظاہری شکل و صورت"
+          }
+        ]
+      },
+      {
+        "verseIndex": 11,
+        "explanationUrdu": "شاعر سوال کرتا ہے کہ کیا کوئی اور تیرا نام لیتا تھا؟ تیرے دین کی سربلندی کا کام صرف مسلمانوں کے بازوؤں کی طاقت نے کیا تھا۔",
+        "englishTranslation": "Do You know if anyone else took Your name? It was the strength of the Muslim's arm that performed Your work.",
+        "difficultWords": [
+          {
+            "term": "قوّتِ بازوئے مسلم",
+            "meaningUrdu": "مسلمانوں کی طاقت"
+          }
+        ]
+      },
+      {
+        "verseIndex": 12,
+        "explanationUrdu": "اس دنیا میں سلجوق، تورانی، چینی اور ایرانی قومیں پہلے سے موجود تھیں۔",
+        "englishTranslation": "The Seljuks and the Turanians were dwelling right here, the people of China in China, and the Sasanians in Iran.",
+        "difficultWords": [
+          {
+            "term": "سلجوق",
+            "meaningUrdu": "ایک ترک قبیلہ"
+          },
+          {
+            "term": "تُورانی",
+            "meaningUrdu": "وسط ایشیا کے باشندے"
+          }
+        ]
+      },
+      {
+        "verseIndex": 13,
+        "explanationUrdu": "اسی دنیا میں یونانی، یہودی اور عیسائی قومیں بھی آباد تھیں۔",
+        "englishTranslation": "In this same inhabited world, the Greeks were settled, and in this same world were the Jews and the Christians.",
+        "difficultWords": [
+          {
+            "term": "معمورے",
+            "meaningUrdu": "آباد دنیا"
+          },
+          {
+            "term": "نصرانی",
+            "meaningUrdu": "عیسائی"
+          }
+        ]
+      },
+      {
+        "verseIndex": 14,
+        "explanationUrdu": "شاعر پوچھتا ہے کہ ان تمام قوموں میں سے تیرے نام پر تلوار کس نے اٹھائی اور بگڑے ہوئے حالات کو کس نے سنبھالا؟",
+        "englishTranslation": "But who raised the sword in Your name? Who set right the matters that had gone wrong?",
+        "difficultWords": [
+          {
+            "term": "تلوار",
+            "meaningUrdu": "شمشیر"
+          }
+        ]
+      },
+      {
+        "verseIndex": 15,
+        "explanationUrdu": "ہم ہی تیرے وہ سپاہی تھے جو تیرے دین کی خاطر خشکی اور سمندروں میں لڑتے رہے۔",
+        "englishTranslation": "We alone were among Your warriors, sometimes fighting on land, sometimes in the seas.",
+        "difficultWords": [
+          {
+            "term": "معرکہ آراؤں",
+            "meaningUrdu": "جنگ کرنے والے"
+          }
+        ]
+      },
+      {
+        "verseIndex": 16,
+        "explanationUrdu": "ہم نے یورپ کے گرجا گھروں اور افریقہ کے گرم صحراؤں میں تیری توحید کی اذانیں بلند کیں۔",
+        "englishTranslation": "We sounded the call to prayer sometimes in the churches of Europe, and sometimes in the scorching deserts of Africa.",
+        "difficultWords": [
+          {
+            "term": "کلیساؤں",
+            "meaningUrdu": "گرجا گھر"
+          },
+          {
+            "term": "تپتے ہوئے",
+            "meaningUrdu": "گرم"
+          }
+        ]
+      },
+      {
+        "verseIndex": 17,
+        "explanationUrdu": "ہمیں دنیا کے بادشاہوں کی شان و شوکت سے کوئی ڈر نہیں تھا، ہم تلواروں کے سائے میں تیرا کلمہ پڑھتے تھے۔",
+        "englishTranslation": "The grandeur of worldly rulers did not impress our eyes; we recited the creed under the shade of swords.",
+        "difficultWords": [
+          {
+            "term": "جہاںداروں",
+            "meaningUrdu": "حکمران"
+          },
+          {
+            "term": "کلِمہ",
+            "meaningUrdu": "توحید کا اقرار"
+          }
+        ]
+      },
+      {
+        "verseIndex": 18,
+        "explanationUrdu": "ہماری زندگی کا مقصد جنگوں کی مشکلات جھیلنا اور موت کا مقصد تیری عظمت کو بلند کرنا تھا۔",
+        "englishTranslation": "We who lived, lived for the hardships of war, and we died for the glory of Your name.",
+        "difficultWords": [
+          {
+            "term": "عظمت",
+            "meaningUrdu": "بڑائی"
+          }
+        ]
+      },
+      {
+        "verseIndex": 19,
+        "explanationUrdu": "ہماری تلواریں اپنی حکومت قائم کرنے کے لیے نہیں تھیں، ہم دنیا میں دولت کے لیے نہیں بلکہ جان ہتھیلی پر رکھ کر پھرتے تھے۔",
+        "englishTranslation": "Our sword-fighting was not for our own rule; did we wander the world with our lives in our hands for the sake of wealth?",
+        "difficultWords": [
+          {
+            "term": "تیغ‌زنی",
+            "meaningUrdu": "تلوار چلانا"
+          },
+          {
+            "term": "سربکف",
+            "meaningUrdu": "جان ہتھیلی پر لیے ہوئے"
+          },
+          {
+            "term": "دہر",
+            "meaningUrdu": "دنیا"
+          }
+        ]
+      },
+      {
+        "verseIndex": 20,
+        "explanationUrdu": "شاعر کہتا ہے کہ اگر ہماری قوم دنیاوی دولت کی محبت میں گرفتار ہو جائے تو وہ بت پرستی کے بدلے بت شکنی کا کام کیسے انجام دے سکتی ہے۔",
+        "englishTranslation": "If our nation were to die for the wealth and riches of the world, why would it engage in idol-breaking in exchange for idol-selling?",
+        "difficultWords": [
+          {
+            "term": "زر",
+            "meaningUrdu": "سونا، دولت"
+          },
+          {
+            "term": "بُت فروشی",
+            "meaningUrdu": "بت بیچنا"
+          },
+          {
+            "term": "بُت شکَنی",
+            "meaningUrdu": "بت توڑنا"
+          }
+        ]
+      },
+      {
+        "verseIndex": 21,
+        "explanationUrdu": "ہماری قوم کے لوگ جنگ کے میدان میں جب ڈٹ جاتے تھے تو پیچھے نہیں ہٹتے تھے، ان کی بہادری کے سامنے شیر بھی میدان چھوڑنے پر مجبور ہو جاتے تھے۔",
+        "englishTranslation": "They could not be moved if they stood firm in battle; even the feet of lions would be uprooted from the field.",
+        "difficultWords": [
+          {
+            "term": "ٹل",
+            "meaningUrdu": "ہٹنا"
+          },
+          {
+            "term": "میداں",
+            "meaningUrdu": "جنگ کا میدان"
+          }
+        ]
+      },
+      {
+        "verseIndex": 22,
+        "explanationUrdu": "اگر کوئی تیری ذات کے مقابلے میں سرکشی کرتا تو ہم غصے میں آ جاتے تھے، ہم تلوار تو کیا توپوں کے سامنے بھی لڑنے سے نہیں گھبراتے تھے۔",
+        "englishTranslation": "If anyone became rebellious against You, we would become enraged; what is a sword, we would fight against cannons.",
+        "difficultWords": [
+          {
+            "term": "سرکش",
+            "meaningUrdu": "باغی، نافرمان"
+          },
+          {
+            "term": "تیغ",
+            "meaningUrdu": "تلوار"
+          }
+        ]
+      },
+      {
+        "verseIndex": 23,
+        "explanationUrdu": "ہم نے ہر انسان کے دل میں اللہ کی وحدانیت کا یقین پیدا کیا اور موت کے خوف کے باوجود یہ پیغام پہنچایا۔",
+        "englishTranslation": "We imprinted the image of monotheism on every heart; even under the dagger, we proclaimed this message.",
+        "difficultWords": [
+          {
+            "term": "نقش",
+            "meaningUrdu": "تصویر، اثر"
+          },
+          {
+            "term": "توحید",
+            "meaningUrdu": "اللہ کو ایک ماننا"
+          },
+          {
+            "term": "خنجر",
+            "meaningUrdu": "چھری، تلوار"
+          }
+        ]
+      },
+      {
+        "verseIndex": 24,
+        "explanationUrdu": "اے اللہ! تو خود بتا کہ خیبر کا مضبوط دروازہ کس نے اکھاڑا تھا اور قیصر کے شہر کو کس نے فتح کیا تھا۔",
+        "englishTranslation": "You yourself say, who uprooted the gate of Khaybar? Who conquered the city that belonged to Caesar?",
+        "difficultWords": [
+          {
+            "term": "درِ خیبر",
+            "meaningUrdu": "خیبر کا دروازہ"
+          },
+          {
+            "term": "سر",
+            "meaningUrdu": "فتح"
+          }
+        ]
+      },
+      {
+        "verseIndex": 25,
+        "explanationUrdu": "مخلوق کو خدا ماننے والوں کے بتوں کو کس نے توڑا اور کافروں کے لشکروں کو کس نے شکست دی۔",
+        "englishTranslation": "Who broke the idols of the created gods? Who cut down and defeated the armies of the infidels?",
+        "difficultWords": [
+          {
+            "term": "پیکر",
+            "meaningUrdu": "شکل، مورتیاں"
+          },
+          {
+            "term": "کُفّار",
+            "meaningUrdu": "کافر، منکر"
+          }
+        ]
+      },
+      {
+        "verseIndex": 26,
+        "explanationUrdu": "ایران کے آتش کدوں کو کس نے ٹھنڈا کیا اور اللہ کی یاد کو دنیا میں دوبارہ کس نے زندہ کیا۔",
+        "englishTranslation": "Who cooled the fire-temple of Iran? Who revived the remembrance of God again?",
+        "difficultWords": [
+          {
+            "term": "آتشکدۂ",
+            "meaningUrdu": "آگ کا مندر"
+          },
+          {
+            "term": "یزداں",
+            "meaningUrdu": "خدا"
+          }
+        ]
+      },
+      {
+        "verseIndex": 27,
+        "explanationUrdu": "وہ کون سی قوم تھی جو صرف تیری رضا کی طلب گار تھی اور تیری خاطر جنگ کی مشکلات برداشت کرتی تھی۔",
+        "englishTranslation": "Which nation was only a seeker of You, and became a bearer of the hardships of struggle for Your sake?",
+        "difficultWords": [
+          {
+            "term": "طلب گار",
+            "meaningUrdu": "خواہشمند"
+          },
+          {
+            "term": "زحمت کشِ پیکار",
+            "meaningUrdu": "لڑائی کی تکلیف اٹھانے والا"
+          }
+        ]
+      },
+      {
+        "verseIndex": 28,
+        "explanationUrdu": "کس کی تلوار نے دنیا کو فتح کیا اور کس کی تکبیر کی آواز سے دنیا غفلت سے بیدار ہوئی۔",
+        "englishTranslation": "Whose sword became world-conquering and world-possessing? By whose proclamation of greatness (Takbir) did the world awaken?",
+        "difficultWords": [
+          {
+            "term": "شمشیر",
+            "meaningUrdu": "تلوار"
+          },
+          {
+            "term": "تکبیر",
+            "meaningUrdu": "اللہ اکبر کہنا"
+          }
+        ]
+      },
+      {
+        "verseIndex": 29,
+        "explanationUrdu": "کس کے رعب سے بت ڈرے ہوئے رہتے تھے اور وہ منہ کے بل گر کر اللہ کی وحدانیت کا اقرار کرتے تھے۔",
+        "englishTranslation": "From whose awe did the idols remain terrified? Falling on their faces, they would say 'He is Allah, the One'.",
+        "difficultWords": [
+          {
+            "term": "ہیبت",
+            "meaningUrdu": "رعب، ڈر"
+          },
+          {
+            "term": "صنم",
+            "meaningUrdu": "بت"
+          },
+          {
+            "term": "سہمے",
+            "meaningUrdu": "ڈرے ہوئے"
+          }
+        ]
+      },
+      {
+        "verseIndex": 30,
+        "explanationUrdu": "شاعر کہتا ہے کہ اگر جنگ کے دوران بھی نماز کا وقت آ جاتا تو مسلمان قبلہ رخ ہو کر سجدہ ریز ہو جاتے۔",
+        "englishTranslation": "If the time for prayer arrived right in the midst of battle, the Hijazi nation would turn toward the Qibla and bow to the ground.",
+        "difficultWords": [
+          {
+            "term": "عین",
+            "meaningUrdu": "درمیان"
+          },
+          {
+            "term": "قبلہ رُو",
+            "meaningUrdu": "قبلے کی طرف رخ کرنے والا"
+          },
+          {
+            "term": "زمیں بوس",
+            "meaningUrdu": "سجدہ ریز"
+          }
+        ]
+      },
+      {
+        "verseIndex": 31,
+        "explanationUrdu": "اسلامی مساوات کا ذکر ہے کہ بادشاہ اور غلام ایک ہی صف میں کھڑے ہوتے تھے اور ان کے درمیان کوئی فرق نہیں رہتا تھا۔",
+        "englishTranslation": "Mahmud and Ayaz stood together in a single row; neither remained a servant nor a master.",
+        "difficultWords": [
+          {
+            "term": "صف",
+            "meaningUrdu": "قطار"
+          },
+          {
+            "term": "بندہ نواز",
+            "meaningUrdu": "آقا"
+          }
+        ]
+      },
+      {
+        "verseIndex": 32,
+        "explanationUrdu": "اللہ کے دربار میں سب انسان برابر ہیں، چاہے وہ امیر ہوں یا غریب۔",
+        "englishTranslation": "Servant and master, needy and wealthy became one; when they reached Your court, all became one.",
+        "difficultWords": [
+          {
+            "term": "صاحب",
+            "meaningUrdu": "مالک"
+          },
+          {
+            "term": "غنی",
+            "meaningUrdu": "امیر"
+          }
+        ]
+      },
+      {
+        "verseIndex": 33,
+        "explanationUrdu": "مسلمان توحید کا پیغام لے کر پوری دنیا میں پھیل گئے۔",
+        "englishTranslation": "We wandered through the gathering of existence, carrying the wine of monotheism like a cup.",
+        "difficultWords": [
+          {
+            "term": "کون و مکاں",
+            "meaningUrdu": "دنیا"
+          },
+          {
+            "term": "مئے توحید",
+            "meaningUrdu": "اللہ کی وحدانیت کا پیغام"
+          },
+          {
+            "term": "صفَتِ",
+            "meaningUrdu": "طرح"
+          }
+        ]
+      },
+      {
+        "verseIndex": 34,
+        "explanationUrdu": "مسلمانوں نے ہر جگہ اللہ کا پیغام پہنچایا اور کبھی ناکام نہیں ہوئے۔",
+        "englishTranslation": "We wandered through mountains and deserts carrying Your message, and do You know if we ever returned unsuccessful?",
+        "difficultWords": [
+          {
+            "term": "دشت",
+            "meaningUrdu": "صحرا"
+          },
+          {
+            "term": "ناکام",
+            "meaningUrdu": "نامراد"
+          }
+        ]
+      },
+      {
+        "verseIndex": 35,
+        "explanationUrdu": "مسلمانوں نے خشکی کے ساتھ ساتھ سمندروں میں بھی اسلام کی تبلیغ کی۔",
+        "englishTranslation": "Deserts are just deserts, we did not even spare the oceans; we drove our horses into the dark sea.",
+        "difficultWords": [
+          {
+            "term": "بحرِ ظلمات",
+            "meaningUrdu": "اندھیرا سمندر"
+          }
+        ]
+      },
+      {
+        "verseIndex": 36,
+        "explanationUrdu": "مسلمانوں نے دنیا سے ظلم اور باطل کو ختم کیا اور انسانوں کو غلامی سے نجات دلائی۔",
+        "englishTranslation": "We erased falsehood from the page of the world; we freed mankind from slavery.",
+        "difficultWords": [
+          {
+            "term": "صفحۂ دہر",
+            "meaningUrdu": "دنیا کا صفحہ"
+          },
+          {
+            "term": "باطل",
+            "meaningUrdu": "جھوٹ"
+          },
+          {
+            "term": "نوعِ انساں",
+            "meaningUrdu": "بنی نوع انسان"
+          }
+        ]
+      },
+      {
+        "verseIndex": 37,
+        "explanationUrdu": "مسلمانوں نے کعبے کو آباد کیا اور قرآن کو اپنے دلوں میں بسایا۔",
+        "englishTranslation": "We filled Your Kaaba with our foreheads; we held Your Quran close to our hearts.",
+        "difficultWords": [
+          {
+            "term": "جبینوں",
+            "meaningUrdu": "پیشانیوں"
+          }
+        ]
+      },
+      {
+        "verseIndex": 38,
+        "explanationUrdu": "شاعر کہتا ہے کہ اگر ہم وفادار نہیں تو اے اللہ تو بھی تو ہم سے محبت کرنے والا نہیں رہا۔",
+        "englishTranslation": "Yet we are accused of not being loyal; if we are not loyal, You too are not a loving beloved!",
+        "difficultWords": [
+          {
+            "term": "گلہ",
+            "meaningUrdu": "شکوہ"
+          },
+          {
+            "term": "دِلدار",
+            "meaningUrdu": "محبت کرنے والا"
+          }
+        ]
+      },
+      {
+        "verseIndex": 39,
+        "explanationUrdu": "دنیا میں اور بھی امتیں ہیں جن میں گنہگار اور مغرور لوگ موجود ہیں۔",
+        "englishTranslation": "There are other nations too, among them are sinners as well; there are those who are humble, and those intoxicated with the wine of pride.",
+        "difficultWords": [
+          {
+            "term": "عجز",
+            "meaningUrdu": "عاجزی"
+          },
+          {
+            "term": "مستِ مئے پندار",
+            "meaningUrdu": "غرور کے نشے میں دھت"
+          }
+        ]
+      },
+      {
+        "verseIndex": 40,
+        "explanationUrdu": "اس شعر میں اقبال مسلمانوں کی مختلف اقسام کا ذکر کر رہے ہیں کہ ان میں سست، غفلت برتنے والے اور ہوشیار سب طرح کے لوگ موجود ہیں۔",
+        "englishTranslation": "Among them are the lazy, the negligent, and the alert as well; there are hundreds who are even weary of Your name.",
+        "difficultWords": [
+          {
+            "term": "کاہل",
+            "meaningUrdu": "سست"
+          },
+          {
+            "term": "غافل",
+            "meaningUrdu": "بے خبر"
+          },
+          {
+            "term": "بیزار",
+            "meaningUrdu": "تنگ"
+          }
+        ]
+      },
+      {
+        "verseIndex": 41,
+        "explanationUrdu": "شاعر شکوہ کرتے ہوئے کہتا ہے کہ غیروں کے گھروں پر تیری رحمتیں برستی ہیں جبکہ مسلمانوں پر مصیبتوں کی بجلی گرتی ہے۔",
+        "englishTranslation": "Your mercies are upon the dwellings of strangers; when lightning strikes, it falls upon the poor Muslims.",
+        "difficultWords": [
+          {
+            "term": "اغیار",
+            "meaningUrdu": "غیر لوگ"
+          },
+          {
+            "term": "کاشانوں",
+            "meaningUrdu": "گھروں"
+          },
+          {
+            "term": "برق",
+            "meaningUrdu": "بجلی"
+          }
+        ]
+      },
+      {
+        "verseIndex": 42,
+        "explanationUrdu": "بت خانے میں موجود بتوں کی زبان سے کہا جا رہا ہے کہ مسلمان دنیا سے ختم ہو گئے ہیں اور وہ اس بات پر خوش ہیں کہ کعبے کے محافظ اب نہیں رہے۔",
+        "englishTranslation": "Idols in the idol-houses say that Muslims are gone; they are happy that the guardians of the Kaaba are gone.",
+        "difficultWords": [
+          {
+            "term": "صنم خانوں",
+            "meaningUrdu": "بت خانے"
+          },
+          {
+            "term": "نگہبان",
+            "meaningUrdu": "محافظ"
+          }
+        ]
+      },
+      {
+        "verseIndex": 43,
+        "explanationUrdu": "دنیا کے سفر سے وہ لوگ چلے گئے جو اللہ کا نام لینے والے تھے اور اپنے ساتھ قرآن کی تعلیمات لے کر رخصت ہو گئے۔",
+        "englishTranslation": "The singers of the camel-drivers' songs have departed from the stage of the world, carrying the Quran tucked under their arms.",
+        "difficultWords": [
+          {
+            "term": "منزلِ دہر",
+            "meaningUrdu": "دنیا کا سفر"
+          },
+          {
+            "term": "حُدی خوان",
+            "meaningUrdu": "اونٹ ہانکتے وقت گیت گانے والے"
+          }
+        ]
+      },
+      {
+        "verseIndex": 44,
+        "explanationUrdu": "کفر مسلمانوں کی حالت پر ہنس رہا ہے، کیا تجھے اس کا احساس ہے؟ کیا تجھے اپنی توحید کی لاج رکھنے کا خیال ہے؟",
+        "englishTranslation": "Infidelity is laughing, do You have any realization of this? Do You have any regard for Your own Oneness or not?",
+        "difficultWords": [
+          {
+            "term": "خندہ زن",
+            "meaningUrdu": "ہنسنے والا"
+          },
+          {
+            "term": "پاس",
+            "meaningUrdu": "لحاظ"
+          }
+        ]
+      },
+      {
+        "verseIndex": 45,
+        "explanationUrdu": "یہ شکایت نہیں کہ غیروں کے خزانے بھرے ہوئے ہیں، بلکہ دکھ یہ ہے کہ جن کے پاس شعور نہیں ان کے پاس دنیاوی دولت ہے۔",
+        "englishTranslation": "This is not a complaint that their treasuries are full; it is about those in the gathering who lack the sense to even speak.",
+        "difficultWords": [
+          {
+            "term": "معمور",
+            "meaningUrdu": "بھرے ہوئے"
+          },
+          {
+            "term": "شعور",
+            "meaningUrdu": "سمجھ بوجھ"
+          }
+        ]
+      },
+      {
+        "verseIndex": 46,
+        "explanationUrdu": "اصل دکھ یہ ہے کہ کافروں کو دنیا میں ہی حور و قصور مل رہے ہیں اور مسلمانوں کو صرف آخرت کے وعدوں پر ٹالا جا رہا ہے۔",
+        "englishTranslation": "The tragedy is that the infidel receives houris and palaces, while the poor Muslim gets only the promise of houris.",
+        "difficultWords": [
+          {
+            "term": "قہر",
+            "meaningUrdu": "مصیبت"
+          },
+          {
+            "term": "قصور",
+            "meaningUrdu": "محل"
+          }
+        ]
+      },
+      {
+        "verseIndex": 47,
+        "explanationUrdu": "اب وہ پہلے جیسی نوازشیں اور عنایات نہیں رہیں، کیا وجہ ہے کہ وہ پہلی سی مدارات ختم ہو گئی ہے؟",
+        "englishTranslation": "Now those favors are no more, those bounties upon us are gone; what is the reason that there is no longer the same hospitality?",
+        "difficultWords": [
+          {
+            "term": "اَلطاف",
+            "meaningUrdu": "نوازشیں"
+          },
+          {
+            "term": "مدارات",
+            "meaningUrdu": "آؤ بھگت"
+          }
+        ]
+      },
+      {
+        "verseIndex": 48,
+        "explanationUrdu": "مسلمانوں میں دنیاوی دولت کیوں نایاب ہے؟ حالانکہ تیری قدرت تو بے حد و حساب ہے۔",
+        "englishTranslation": "Why is worldly wealth scarce among Muslims? Your power is such that it has no limit and no count.",
+        "difficultWords": [
+          {
+            "term": "نایاب",
+            "meaningUrdu": "کم ملنے والی"
+          },
+          {
+            "term": "قُدرت",
+            "meaningUrdu": "طاقت"
+          }
+        ]
+      },
+      {
+        "verseIndex": 49,
+        "explanationUrdu": "اگر تو چاہے تو صحرا سے پانی کے بلبلے اٹھا دے اور مسافر کو سراب کی موجوں کا شکار بنا دے۔",
+        "englishTranslation": "If You wish, a bubble can rise from the breast of the desert; the traveler of the wilderness can be struck by the wave of a mirage.",
+        "difficultWords": [
+          {
+            "term": "حباب",
+            "meaningUrdu": "پانی کا بلبلہ"
+          },
+          {
+            "term": "رہروِ دشت",
+            "meaningUrdu": "صحرا کا مسافر"
+          },
+          {
+            "term": "سراب",
+            "meaningUrdu": "دھوکا"
+          }
+        ]
+      },
+      {
+        "verseIndex": 50,
+        "explanationUrdu": "شاعر کہتا ہے کہ ہمیں غیروں کی طعنہ زنی، بدنامی اور غربت کا سامنا ہے۔ کیا تیرے نام پر قربان ہونے کا صلہ صرف ذلت و خواری ہی ہے؟",
+        "englishTranslation": "There is the taunt of strangers, there is disgrace, there is poverty. Is the reward for dying in Your name only humiliation?",
+        "difficultWords": [
+          {
+            "term": "طعنِ",
+            "meaningUrdu": "طعنہ زنی"
+          },
+          {
+            "term": "اغیار",
+            "meaningUrdu": "غیر لوگ"
+          },
+          {
+            "term": "ناداری",
+            "meaningUrdu": "غربت"
+          },
+          {
+            "term": "عوض",
+            "meaningUrdu": "بدلہ"
+          },
+          {
+            "term": "خواری",
+            "meaningUrdu": "ذلت"
+          }
+        ]
+      },
+      {
+        "verseIndex": 51,
+        "explanationUrdu": "اب یہ دنیا غیروں کی محبت کرنے والی بن گئی ہے اور ہمارے لیے صرف ایک خیالی دنیا رہ گئی ہے۔",
+        "englishTranslation": "The world has now become a lover of strangers; for us, it has remained only an imaginary world.",
+        "difficultWords": [
+          {
+            "term": "اغیار",
+            "meaningUrdu": "غیر لوگ"
+          },
+          {
+            "term": "خیالی",
+            "meaningUrdu": "تصوراتی"
+          }
+        ]
+      },
+      {
+        "verseIndex": 52,
+        "explanationUrdu": "ہم تو دنیا سے رخصت ہو گئے اور دوسروں نے اسے سنبھال لیا۔ اب یہ نہ کہنا کہ دنیا توحید سے خالی ہو گئی ہے۔",
+        "englishTranslation": "We have departed, others have taken over the world; do not say again that the world has become empty of monotheism.",
+        "difficultWords": [
+          {
+            "term": "رخصت",
+            "meaningUrdu": "روانہ"
+          },
+          {
+            "term": "توحید",
+            "meaningUrdu": "خدا کو ایک ماننا"
+          }
+        ]
+      },
+      {
+        "verseIndex": 53,
+        "explanationUrdu": "ہم تو اس لیے زندہ ہیں کہ دنیا میں تیرا نام باقی رہے۔ کیا یہ ممکن ہے کہ ساقی نہ ہو اور جام باقی رہ جائے؟",
+        "englishTranslation": "We live so that Your name may remain in the world. Is it possible that the cup-bearer remains not, but the cup remains?",
+        "difficultWords": [
+          {
+            "term": "ساقی",
+            "meaningUrdu": "پلانے والا"
+          },
+          {
+            "term": "جام",
+            "meaningUrdu": "پیالہ"
+          }
+        ]
+      },
+      {
+        "verseIndex": 54,
+        "explanationUrdu": "تیری محفل ختم ہو گئی، تیرے چاہنے والے چلے گئے، رات کی دعائیں اور صبح کی فریادیں بھی ختم ہو گئیں۔",
+        "englishTranslation": "Your gathering is gone, the lovers are gone; the sighs of the night are gone, the lamentations of the morning are gone.",
+        "difficultWords": [
+          {
+            "term": "محفل",
+            "meaningUrdu": "مجلس"
+          },
+          {
+            "term": "آہیں",
+            "meaningUrdu": "ٹھنڈی سانسیں"
+          },
+          {
+            "term": "نالے",
+            "meaningUrdu": "فریادیں"
+          }
+        ]
+      },
+      {
+        "verseIndex": 55,
+        "explanationUrdu": "عاشق اپنا دل تجھے دے کر تیرا صلہ لے گئے، وہ ابھی محفل میں ٹھیک سے بیٹھے بھی نہ تھے کہ نکال دیے گئے۔",
+        "englishTranslation": "They gave You their hearts and took their reward; they had not even sat down when they were turned out.",
+        "difficultWords": [
+          {
+            "term": "صِلا",
+            "meaningUrdu": "بدلہ"
+          }
+        ]
+      },
+      {
+        "verseIndex": 56,
+        "explanationUrdu": "عاشق آئے اور کل کے وعدے لے کر چلے گئے۔ اب ان خوبصورت چہروں والوں کو کہاں ڈھونڈیں۔",
+        "englishTranslation": "The lovers came and went, taking the promise of tomorrow; now search for them with a lamp of a beautiful face.",
+        "difficultWords": [
+          {
+            "term": "عُشّاق",
+            "meaningUrdu": "عاشق"
+          },
+          {
+            "term": "وعدۂ فردا",
+            "meaningUrdu": "کل کا وعدہ"
+          },
+          {
+            "term": "چراغِ رُخِ زیبا",
+            "meaningUrdu": "خوبصورت چہرے کا چراغ"
+          }
+        ]
+      },
+      {
+        "verseIndex": 57,
+        "explanationUrdu": "لیلیٰ کا درد وہی ہے اور قیس کا پہلو بھی وہی ہے۔ نجد کے صحرا اور پہاڑوں میں ہرن کی دوڑ بھی وہی ہے۔",
+        "englishTranslation": "The pain of Laila is the same, and the side of Qais is the same; in the deserts and mountains of Najd, the running of the deer is the same.",
+        "difficultWords": [
+          {
+            "term": "دشت",
+            "meaningUrdu": "صحرا"
+          },
+          {
+            "term": "جبل",
+            "meaningUrdu": "پہاڑ"
+          },
+          {
+            "term": "رمِ آہو",
+            "meaningUrdu": "ہرن کی دوڑ"
+          }
+        ]
+      },
+      {
+        "verseIndex": 58,
+        "explanationUrdu": "عشق کا دل وہی ہے، حسن کا جادو بھی وہی ہے۔ امتِ محمدی بھی وہی ہے اور تو بھی وہی ہے۔",
+        "englishTranslation": "The heart of love is the same, the magic of beauty is the same; the Ummah of the sent Prophet is the same, and You are the same.",
+        "difficultWords": [
+          {
+            "term": "اُمّتِ احمدِ مرسلؐ",
+            "meaningUrdu": "حضرت محمدؐ کی امت"
+          }
+        ]
+      },
+      {
+        "verseIndex": 59,
+        "explanationUrdu": "پھر یہ بلاوجہ کی ناراضگی کیسی؟ اپنے چاہنے والوں پر یہ غصے کی نظر کا کیا مطلب ہے؟",
+        "englishTranslation": "Then what is the meaning of this displeasure without cause? What is the meaning of this look of wrath upon Your lovers?",
+        "difficultWords": [
+          {
+            "term": "آزردگیِ",
+            "meaningUrdu": "ناراضگی"
+          },
+          {
+            "term": "غیرِ سبب",
+            "meaningUrdu": "بغیر وجہ کے"
+          },
+          {
+            "term": "شیداؤں",
+            "meaningUrdu": "عاشقوں"
+          },
+          {
+            "term": "چشمِ غضب",
+            "meaningUrdu": "غصے کی نظر"
+          }
+        ]
+      },
+      {
+        "verseIndex": 60,
+        "explanationUrdu": "شاعر اللہ سے پوچھتا ہے کہ کیا ہم نے تجھے چھوڑ دیا ہے یا تیرے رسولؐ کی پیروی ترک کر دی ہے؟ کیا ہم نے بت پرستی شروع کر دی ہے اور بت شکنی کا کام چھوڑ دیا ہے؟",
+        "englishTranslation": "Have we forsaken You, or have we forsaken the Arab Messenger? Have we adopted idol-making as a profession, and abandoned idol-breaking?",
+        "difficultWords": [
+          {
+            "term": "بُت گری",
+            "meaningUrdu": "بت بنانا"
+          },
+          {
+            "term": "بُت شکَنی",
+            "meaningUrdu": "بت توڑنا"
+          }
+        ]
+      },
+      {
+        "verseIndex": 61,
+        "explanationUrdu": "کیا ہم نے عشقِ حقیقی اور اس کی دیوانگی کو چھوڑ دیا ہے؟ کیا ہم نے حضرت سلمان فارسیؓ اور حضرت اویس قرنیؓ جیسے بزرگوں کے طریقے کو ترک کر دیا ہے؟",
+        "englishTranslation": "Have we forsaken love, and the frenzy of love? Have we forsaken the tradition of Salman and Owais Qarni?",
+        "difficultWords": [
+          {
+            "term": "آشفتہ سری",
+            "meaningUrdu": "دیوانگی"
+          }
+        ]
+      },
+      {
+        "verseIndex": 62,
+        "explanationUrdu": "ہمارے سینوں میں اللہ کی بڑائی کی آگ اب بھی دبی ہوئی ہے اور ہم حضرت بلال حبشیؓ جیسی زندگی گزارنے کی کوشش کرتے ہیں۔",
+        "englishTranslation": "We keep the fire of Takbir suppressed in our chests; we maintain a life like that of Bilal Habashi.",
+        "difficultWords": [
+          {
+            "term": "تکبیر",
+            "meaningUrdu": "اللہ اکبر کہنا"
+          },
+          {
+            "term": "مثلِ",
+            "meaningUrdu": "طرح"
+          }
+        ]
+      },
+      {
+        "verseIndex": 63,
+        "explanationUrdu": "اگرچہ اب عشق کی وہ پرانی ادا باقی نہیں رہی اور نہ ہی تسلیم و رضا کے راستے پر چلنے کا جذبہ پہلے جیسا رہا۔",
+        "englishTranslation": "Even if that former style of love is no more, and even if the journeying on the path of submission and contentment is no more.",
+        "difficultWords": [
+          {
+            "term": "جادہ پیمائی",
+            "meaningUrdu": "راستہ طے کرنا"
+          },
+          {
+            "term": "تسلیم و رضا",
+            "meaningUrdu": "مان لینا اور راضی رہنا"
+          }
+        ]
+      },
+      {
+        "verseIndex": 64,
+        "explanationUrdu": "ہمارے دل اب قبلہ نما کی طرح مضطرب نہیں رہے اور ہم نے وفا کے اصولوں کی پابندی بھی چھوڑ دی ہے۔",
+        "englishTranslation": "Even if the restless heart is no longer like a compass, and even if the adherence to the code of loyalty is no more.",
+        "difficultWords": [
+          {
+            "term": "مُضطرب",
+            "meaningUrdu": "بے چین"
+          },
+          {
+            "term": "صفَتِ",
+            "meaningUrdu": "طرح"
+          },
+          {
+            "term": "قبلہ نما",
+            "meaningUrdu": "سمت بتانے والا آلہ"
+          }
+        ]
+      },
+      {
+        "verseIndex": 65,
+        "explanationUrdu": "ہم کبھی تجھ سے تعلق جوڑتے ہیں اور کبھی غیروں سے، یہ بات کہنے کی نہیں مگر اے اللہ تو بھی تو ہر جگہ موجود ہے۔",
+        "englishTranslation": "Sometimes we have familiarity with You, sometimes with others; this is not a matter to be spoken of, but You too are everywhere!",
+        "difficultWords": [
+          {
+            "term": "شناسائی",
+            "meaningUrdu": "جان پہچان"
+          },
+          {
+            "term": "ہرجائی",
+            "meaningUrdu": "ہر جگہ موجود"
+          }
+        ]
+      },
+      {
+        "verseIndex": 66,
+        "explanationUrdu": "تو نے کوہِ فاراں پر دین کو مکمل کیا اور ایک اشارے سے ہزاروں لوگوں کے دلوں کو بدل دیا۔",
+        "englishTranslation": "You perfected the religion on the peak of Faran; with a single gesture, You won the hearts of thousands.",
+        "difficultWords": [
+          {
+            "term": "سرِ فاراں",
+            "meaningUrdu": "کوہِ فاراں کی چوٹی"
+          },
+          {
+            "term": "کامل",
+            "meaningUrdu": "مکمل"
+          }
+        ]
+      },
+      {
+        "verseIndex": 67,
+        "explanationUrdu": "تو نے عشق کے حاصل کو آگ سے بھر دیا اور اپنے چہرے کی گرمی سے محفل کو روشن کر دیا۔",
+        "englishTranslation": "You made the fruit of love fire-laden; with the warmth of Your countenance, You set the assembly ablaze.",
+        "difficultWords": [
+          {
+            "term": "آتش اندوز",
+            "meaningUrdu": "آگ لگانے والا"
+          },
+          {
+            "term": "رُخسار",
+            "meaningUrdu": "چہرہ"
+          }
+        ]
+      },
+      {
+        "verseIndex": 68,
+        "explanationUrdu": "آج ہمارے سینے عشق کی آگ سے خالی کیوں ہیں؟ کیا تجھے یاد نہیں کہ ہم وہی لوگ ہیں جو تیری راہ میں جلنے والے تھے؟",
+        "englishTranslation": "Why are our chests not filled with sparks today? We are the same burnt-out ones, do You not remember?",
+        "difficultWords": [
+          {
+            "term": "شرر آباد",
+            "meaningUrdu": "چنگاریوں سے بھرا ہوا"
+          },
+          {
+            "term": "سوختہ ساماں",
+            "meaningUrdu": "جلنے والے"
+          }
+        ]
+      },
+      {
+        "verseIndex": 69,
+        "explanationUrdu": "وادیِ نجد میں اب وہ زنجیروں کی آواز نہیں رہی اور قیس اب لیلیٰ کے محمل کو دیکھنے کا دیوانہ نہیں رہا۔",
+        "englishTranslation": "In the valley of Najd, that clamor of chains remains no more; Qais is no longer the madman gazing at the litter.",
+        "difficultWords": [
+          {
+            "term": "شورِ سلاسل",
+            "meaningUrdu": "زنجیروں کا شور"
+          },
+          {
+            "term": "نظّارۂ",
+            "meaningUrdu": "دیکھنا"
+          },
+          {
+            "term": "محمل",
+            "meaningUrdu": "اونٹ پر رکھی سواری"
+          }
+        ]
+      },
+      {
+        "verseIndex": 70,
+        "explanationUrdu": "شاعر کہتا ہے کہ اب مسلمانوں میں وہ پہلے جیسے بلند حوصلے اور جذبے باقی نہیں رہے، دلوں کی کیفیت بدل گئی ہے اور گھر کی رونق ختم ہو گئی ہے کیونکہ اللہ کی یاد اور اس کا تعلق دلوں سے نکل گیا ہے۔",
+        "englishTranslation": "Those spirits remain no more, we remain no more, the heart remains no more; this house is ruined because You are no longer the splendor of the gathering.",
+        "difficultWords": [
+          {
+            "term": "حوصلے",
+            "meaningUrdu": "ہمتیں"
+          },
+          {
+            "term": "رونقِ محفل",
+            "meaningUrdu": "محفل کی چمک دمک"
+          }
+        ]
+      },
+      {
+        "verseIndex": 71,
+        "explanationUrdu": "یہ فارسی کا شعر ہے جس میں شاعر اس دور کو یاد کر رہا ہے جب اللہ کی تجلیات اور عنایات مسلمانوں پر نازل ہوتی تھیں اور وہ بے تکلفی سے اللہ کی بارگاہ میں حاضر ہوتے تھے۔",
+        "englishTranslation": "Oh, happy is that day when You came and came with a hundred graces; unveiled, You returned toward our gathering.",
+        "difficultWords": [
+          {
+            "term": "خوش آں روز",
+            "meaningUrdu": "کتنا اچھا ہے وہ دن"
+          },
+          {
+            "term": "بصد ناز",
+            "meaningUrdu": "سو ناز کے ساتھ"
+          },
+          {
+            "term": "بے حجابانہ",
+            "meaningUrdu": "بغیر پردے کے"
+          },
+          {
+            "term": "باز آئی",
+            "meaningUrdu": "واپس آئی"
+          }
+        ]
+      },
+      {
+        "verseIndex": 72,
+        "explanationUrdu": "شاعر کہتا ہے کہ اب باغِ دنیا میں دوسرے لوگ شرابِ معرفت پی رہے ہیں اور اللہ کی یاد کے نغمے سن رہے ہیں، جبکہ مسلمان اس سے محروم ہیں۔",
+        "englishTranslation": "Others are the wine-drinkers sitting by the riverbank in the garden; they are sitting with cups in hand, listening to the song of 'Ku-Ku'.",
+        "difficultWords": [
+          {
+            "term": "بادہ کش",
+            "meaningUrdu": "شراب پینے والے"
+          },
+          {
+            "term": "لبِ جُو",
+            "meaningUrdu": "ندی کا کنارہ"
+          },
+          {
+            "term": "جام بکف",
+            "meaningUrdu": "ہاتھ میں پیالہ لیے ہوئے"
+          }
+        ]
+      },
+      {
+        "verseIndex": 73,
+        "explanationUrdu": "مسلمان اب دنیاوی ہنگاموں سے دور ایک طرف بیٹھے ہیں، لیکن وہ اب بھی اللہ کی ذات کی پہچان اور اس کی یاد کے منتظر ہیں۔",
+        "englishTranslation": "Sitting far away from the commotion of the garden, even Your lovers are sitting waiting for 'Hu'.",
+        "difficultWords": [
+          {
+            "term": "ہنگامۂ گُلزار",
+            "meaningUrdu": "باغ کا شور و غل"
+          },
+          {
+            "term": "یک سُو",
+            "meaningUrdu": "ایک طرف"
+          },
+          {
+            "term": "منتظرِ ’ھُو‘",
+            "meaningUrdu": "اللہ کی ذات کے منتظر"
+          }
+        ]
+      },
+      {
+        "verseIndex": 74,
+        "explanationUrdu": "شاعر اللہ سے دعا کرتا ہے کہ وہ اپنے ماننے والوں کو دوبارہ وہ جوش اور جذبہ عطا کرے جس سے وہ خود کو روشن کر سکیں اور ان کے دلوں میں عشق کی آگ پیدا کر دے۔",
+        "englishTranslation": "Grant Your moths the passion for self-illumination again; grant the ancient lightning the command to burn the heart.",
+        "difficultWords": [
+          {
+            "term": "پروانوں",
+            "meaningUrdu": "عاشقوں"
+          },
+          {
+            "term": "ذوقِ خُود افروزی",
+            "meaningUrdu": "خود کو روشن کرنے کا شوق"
+          },
+          {
+            "term": "برقِ دیرینہ",
+            "meaningUrdu": "پرانی بجلی"
+          },
+          {
+            "term": "جگر سوزی",
+            "meaningUrdu": "دل جلانے کی کیفیت"
+          }
+        ]
+      },
+      {
+        "verseIndex": 75,
+        "explanationUrdu": "امتِ مسلمہ جو بھٹک گئی تھی، اب دوبارہ حجاز کی طرف متوجہ ہو رہی ہے اور ان میں پرواز کرنے کا شوق پیدا ہو گیا ہے۔",
+        "englishTranslation": "The wandering nation is again turning its reins toward Hijaz; the desire for flight has made the wingless nightingale fly.",
+        "difficultWords": [
+          {
+            "term": "آوارہ",
+            "meaningUrdu": "بھٹکی ہوئی"
+          },
+          {
+            "term": "عناں تاب",
+            "meaningUrdu": "رخ موڑنے والی"
+          },
+          {
+            "term": "مذاقِ پرواز",
+            "meaningUrdu": "اڑنے کا شوق"
+          }
+        ]
+      },
+      {
+        "verseIndex": 76,
+        "explanationUrdu": "ہر طرف بے چینی ہے اور لوگ اللہ کی رحمت کے طلبگار ہیں، بس ایک اشارے کی ضرورت ہے تاکہ سازِ حیات سے نغمے پھوٹ پڑیں۔",
+        "englishTranslation": "There is a scent of need in every bud of the garden; if You just touch it, the instrument is thirsty for the plectrum.",
+        "difficultWords": [
+          {
+            "term": "مضطرب",
+            "meaningUrdu": "بے چین"
+          },
+          {
+            "term": "بُوئے نیاز",
+            "meaningUrdu": "عاجزی کی خوشبو"
+          },
+          {
+            "term": "تشنۂ مضراب",
+            "meaningUrdu": "مضراب کا پیاسا"
+          }
+        ]
+      },
+      {
+        "verseIndex": 77,
+        "explanationUrdu": "نغمے تاروں سے نکلنے کے لیے بے تاب ہیں اور کوہِ طور کی طرح امت بھی اللہ کی تجلی کی آگ میں جلنے کے لیے تیار ہے۔",
+        "englishTranslation": "The melodies are restless to emerge from the strings; the Mount of Tur is restless to burn in that same fire.",
+        "difficultWords": [
+          {
+            "term": "بے تاب",
+            "meaningUrdu": "بے چین"
+          },
+          {
+            "term": "طُور",
+            "meaningUrdu": "وہ پہاڑ جہاں حضرت موسیٰ علیہ السلام گئے تھے"
+          },
+          {
+            "term": "مضطر",
+            "meaningUrdu": "بے قرار"
+          }
+        ]
+      },
+      {
+        "verseIndex": 78,
+        "explanationUrdu": "شاعر اللہ سے دعا کرتا ہے کہ وہ امتِ مرحوم کی مشکلات کو آسان کر دے اور کمزور لوگوں کو حضرت سلیمان علیہ السلام جیسی شان عطا کرے۔",
+        "englishTranslation": "Make the difficulties of the blessed nation easy; make the worthless ant equal to Solomon.",
+        "difficultWords": [
+          {
+            "term": "اُمّتِ مرحُوم",
+            "meaningUrdu": "امتِ مسلمہ"
+          },
+          {
+            "term": "مُورِ بے مایہ",
+            "meaningUrdu": "کمزور چیونٹی"
+          },
+          {
+            "term": "ہمدوشِ سلیماں",
+            "meaningUrdu": "حضرت سلیمان کے برابر"
+          }
+        ]
+      },
+      {
+        "verseIndex": 79,
+        "explanationUrdu": "محبت جو اب نایاب ہو گئی ہے اسے دوبارہ عام کر دے اور ہند کے مندروں میں بیٹھے ہوئے لوگوں کو سچا مسلمان بنا دے۔",
+        "englishTranslation": "Make the rare commodity of love affordable again; make the temple-dwellers of India Muslims.",
+        "difficultWords": [
+          {
+            "term": "جنسِ نایابِ",
+            "meaningUrdu": "نایاب چیز"
+          },
+          {
+            "term": "ارزاں",
+            "meaningUrdu": "سستی"
+          },
+          {
+            "term": "دَیر نشینوں",
+            "meaningUrdu": "مندروں میں بیٹھنے والوں"
+          }
+        ]
+      },
+      {
+        "verseIndex": 80,
+        "explanationUrdu": "شاعر کہتا ہے کہ ہماری پرانی حسرتوں کی وجہ سے آنکھوں سے خون کے آنسو بہہ رہے ہیں اور ہمارے سینے میں چھپی ہوئی فریاد نشتر کی طرح تکلیف دے رہی ہے۔",
+        "englishTranslation": "Blood drips from our age-old longing, the lament throbs in the lancet-chamber of our breast.",
+        "difficultWords": [
+          {
+            "term": "جُوئے خوں",
+            "meaningUrdu": "خون کی ندی"
+          },
+          {
+            "term": "حسرتِ دیرینہ",
+            "meaningUrdu": "پرانی خواہش یا افسوس"
+          },
+          {
+            "term": "نشتر کدۂ",
+            "meaningUrdu": "نشتر رکھنے کی جگہ"
+          }
+        ]
+      },
+      {
+        "verseIndex": 81,
+        "explanationUrdu": "پھولوں کی خوشبو باغ کا راز باہر لے گئی ہے، یہ کتنی عجیب بات ہے کہ خود پھول ہی باغ کے راز کو ظاہر کرنے والے بن گئے ہیں۔",
+        "englishTranslation": "The scent of the flower carried the secret of the garden outside; what a calamity that the flowers themselves are the informers of the garden!",
+        "difficultWords": [
+          {
+            "term": "بیرونِ چمن",
+            "meaningUrdu": "باغ سے باہر"
+          },
+          {
+            "term": "غمّازِ",
+            "meaningUrdu": "چغلی کھانے والا یا راز فاش کرنے والا"
+          }
+        ]
+      },
+      {
+        "verseIndex": 82,
+        "explanationUrdu": "بہار کا زمانہ گزر گیا، باغ کا ساز ٹوٹ گیا اور وہ پرندے جو گیت گاتے تھے وہ شاخوں سے اڑ گئے ہیں۔",
+        "englishTranslation": "The era of the flower ended, the instrument of the garden broke; the singers of the garden flew away from the branches.",
+        "difficultWords": [
+          {
+            "term": "عہدِ گُل",
+            "meaningUrdu": "پھولوں کا زمانہ یا بہار"
+          },
+          {
+            "term": "زمزمہ پردازِ",
+            "meaningUrdu": "گیت گانے والے"
+          }
+        ]
+      },
+      {
+        "verseIndex": 83,
+        "explanationUrdu": "صرف ایک بلبل ہے جو اب بھی گانے میں مصروف ہے اور اس کے سینے میں نغموں کی لہریں اٹھ رہی ہیں۔",
+        "englishTranslation": "There is one nightingale that is still absorbed in melody; in its breast, there is a turbulence of songs even now.",
+        "difficultWords": [
+          {
+            "term": "محوِ ترنّم",
+            "meaningUrdu": "گانے میں مگن"
+          },
+          {
+            "term": "تلاطم",
+            "meaningUrdu": "لہروں کا جوش"
+          }
+        ]
+      },
+      {
+        "verseIndex": 84,
+        "explanationUrdu": "قمری پرندے صنوبر کی شاخوں سے دور ہو گئے ہیں اور پھولوں کی پتیاں جھڑ کر بکھر گئی ہیں۔",
+        "englishTranslation": "The doves even fled from the pine branch, the petals of the flower also fell and became scattered.",
+        "difficultWords": [
+          {
+            "term": "قُمریاں",
+            "meaningUrdu": "ایک قسم کے پرندے"
+          },
+          {
+            "term": "صنوبر",
+            "meaningUrdu": "ایک لمبا درخت"
+          },
+          {
+            "term": "گُریزاں",
+            "meaningUrdu": "بھاگنے والے"
+          },
+          {
+            "term": "پریشاں",
+            "meaningUrdu": "بکھرے ہوئے"
+          }
+        ]
+      },
+      {
+        "verseIndex": 85,
+        "explanationUrdu": "باغ کے پرانے راستے ویران ہو گئے ہیں اور درختوں کی شاخیں پتوں کے لباس سے خالی ہو گئی ہیں۔",
+        "englishTranslation": "Those old paths of the garden also became desolate, the branches also became naked of the garment of leaves.",
+        "difficultWords": [
+          {
+            "term": "روِشیں",
+            "meaningUrdu": "راستے"
+          },
+          {
+            "term": "پیرہنِ برگ",
+            "meaningUrdu": "پتوں کا لباس"
+          },
+          {
+            "term": "عُریاں",
+            "meaningUrdu": "ننگے"
+          }
+        ]
+      },
+      {
+        "verseIndex": 86,
+        "explanationUrdu": "اس بلبل کی طبیعت موسم کی قید سے آزاد ہے، کاش باغ میں کوئی اس کی فریاد کو سمجھنے والا ہوتا۔",
+        "englishTranslation": "Its nature remained free from the imprisonment of the season; I wish someone in the garden understood its lament!",
+        "difficultWords": [
+          {
+            "term": "قیدِ موسم",
+            "meaningUrdu": "موسم کی پابندی"
+          },
+          {
+            "term": "گُلشن",
+            "meaningUrdu": "باغ"
+          }
+        ]
+      },
+      {
+        "verseIndex": 87,
+        "explanationUrdu": "اب نہ مرنے میں کوئی لطف ہے اور نہ جینے میں کوئی مزہ، اگر کوئی مزہ ہے تو وہ صرف اپنے خونِ جگر کو پینے (یعنی غم سہنے) میں ہے۔",
+        "englishTranslation": "There is no pleasure left in dying, nor enjoyment in living; if there is any pleasure, it is in drinking this blood of the liver.",
+        "difficultWords": [
+          {
+            "term": "خُونِ جگر",
+            "meaningUrdu": "انتہائی رنج و غم"
+          }
+        ]
+      },
+      {
+        "verseIndex": 88,
+        "explanationUrdu": "میرے آئینے (دل) میں کتنے ہی جوہر بے تاب ہیں اور میرے سینے میں کتنے ہی جلوے تڑپ رہے ہیں۔",
+        "englishTranslation": "How restless are the essences in my mirror; how much splendor throbs in my breast.",
+        "difficultWords": [
+          {
+            "term": "بے تاب",
+            "meaningUrdu": "بے چین"
+          },
+          {
+            "term": "جوہر",
+            "meaningUrdu": "صلاحیتیں یا خوبیاں"
+          },
+          {
+            "term": "جلوے",
+            "meaningUrdu": "نظارے"
+          }
+        ]
+      },
+      {
+        "verseIndex": 89,
+        "explanationUrdu": "لیکن اس باغ میں ان جلووں کو دیکھنے والے ہی نہیں ہیں، اور ایسے لوگ نہیں ہیں جو اپنے سینے میں درد کا داغ رکھتے ہوں۔",
+        "englishTranslation": "But in this garden, there are no observers; there are no tulips that keep a scar in their breast.",
+        "difficultWords": [
+          {
+            "term": "گُلستاں",
+            "meaningUrdu": "باغ"
+          },
+          {
+            "term": "داغ",
+            "meaningUrdu": "نشان یا درد"
+          },
+          {
+            "term": "لالے",
+            "meaningUrdu": "لالہ کے پھول"
+          }
+        ]
+      },
+      {
+        "verseIndex": 90,
+        "explanationUrdu": "شاعر دعا گو ہے کہ اس تنہا بلبل یعنی خود شاعر کی آواز سے لوگوں کے دلوں میں تڑپ پیدا ہو اور وہ غفلت کی نیند سے بیدار ہو جائیں۔",
+        "englishTranslation": "May hearts be torn by the melody of this lonely nightingale, may hearts awaken by this sound of the caravan bell.",
+        "difficultWords": [
+          {
+            "term": "چاک",
+            "meaningUrdu": "پھٹا ہوا"
+          },
+          {
+            "term": "بُلبلِ تنہا",
+            "meaningUrdu": "اکیلا پرندہ"
+          },
+          {
+            "term": "نوا",
+            "meaningUrdu": "آواز"
+          },
+          {
+            "term": "بانگِ درا",
+            "meaningUrdu": "قافلے کے گھنٹی کی آواز"
+          }
+        ]
+      },
+      {
+        "verseIndex": 91,
+        "explanationUrdu": "شاعر چاہتا ہے کہ لوگ دوبارہ عہدِ وفا کی طرف لوٹ آئیں اور ان کے دلوں میں وہی پرانی روحانی تڑپ اور عشق پیدا ہو جائے۔",
+        "englishTranslation": "Meaning, may hearts become alive again with a new pledge of loyalty, may hearts again be thirsty for that ancient wine.",
+        "difficultWords": [
+          {
+            "term": "عہدِ وفا",
+            "meaningUrdu": "وفاداری کا وعدہ"
+          },
+          {
+            "term": "بادۂ",
+            "meaningUrdu": "شراب"
+          },
+          {
+            "term": "دیرینہ",
+            "meaningUrdu": "پرانی"
+          }
+        ]
+      },
+      {
+        "verseIndex": 92,
+        "explanationUrdu": "شاعر کہتا ہے کہ اگرچہ میرا کلام ہندی زبان میں ہے اور اس کا انداز عجمی ہے، لیکن اس کے اندر کا جوہر اور اصل روح اسلامی اور حجازی ہے۔",
+        "englishTranslation": "If the wine-jar is non-Arab, what of it? My wine is Hijazi; if the melody is Indian, what of it? My rhythm is Hijazi!",
+        "difficultWords": [
+          {
+            "term": "عجَمی",
+            "meaningUrdu": "غیر عرب"
+          },
+          {
+            "term": "خُم",
+            "meaningUrdu": "شراب کا مٹکا"
+          },
+          {
+            "term": "مے",
+            "meaningUrdu": "شراب"
+          },
+          {
+            "term": "حجازی",
+            "meaningUrdu": "حجاز سے منسوب"
+          },
+          {
+            "term": "لَے",
+            "meaningUrdu": "آواز کا اتار چڑھاؤ"
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,275 @@
+{
+  "schemaVersion": 1,
+  "id": "bang-e-dra-part2-05",
+  "status": "draft",
+  "generatedAt": "2026-12-30T05:16:04.469Z",
+  "generator": {
+    "provider": "google-gemini-ai-studio",
+    "model": "gemini-3.1-flash-lite"
+  },
+  "usage": {
+    "source": "generateContent.usageMetadata",
+    "inputTokens": 938,
+    "cachedInputTokens": 0,
+    "outputTokens": 1865,
+    "thinkingTokens": 0,
+    "totalTokens": 2803
+  },
+  "cost": {
+    "currency": "USD",
+    "tier": "paid-standard",
+    "inputUsd": 0.0002345,
+    "uncachedInputUsd": 0.0002345,
+    "cachedInputUsd": 0,
+    "outputUsd": 0.0027974999999999996,
+    "totalUsd": 0.0030319999999999995,
+    "rates": {
+      "inputPerMillionTokens": 0.25,
+      "cachedInputPerMillionTokens": 0.025,
+      "outputPerMillionTokens": 1.5,
+      "outputIncludesThinking": true
+    },
+    "pricingCheckedOn": "2026-06-25",
+    "pricingSourceUrl": "https://ai.google.dev/gemini-api/docs/pricing"
+  },
+  "source": {
+    "id": "bang-e-dra-part2-05",
+    "title": "طلبۂ علی گڑھ کالج کے نام",
+    "sourceUrl": "https://www.allamaiqbal.com/poetry.php?bookbup=22&conType=ur&lang=4&lang_code=ur&orderno=67",
+    "legacySourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bang/text/part02/05.htm",
+    "sequence": 67,
+    "section": {
+      "key": "part2",
+      "kind": "poem",
+      "collection": "بانگِ درا · حصہ دوم (۱۹۰۵ء سے ۱۹۰۸ء تک)"
+    },
+    "collection": "بانگِ درا · حصہ دوم (۱۹۰۵ء سے ۱۹۰۸ء تک)",
+    "sourceChecked": true,
+    "importStatus": "reviewed_against_iqbal_academy_html",
+    "reviewNotes": [
+      "Promoted from full-book Academy import for batch generation.",
+      "Generated explanation, translation, context, and word meanings still require editorial review before public use."
+    ],
+    "lineCount": 14,
+    "comparedLineCount": 14,
+    "verses": [
+      {
+        "lines": [
+          "اَوروں کا ہے پیام اور، میرا پیام اور ہے",
+          "عشق کے درد مند کا طرزِ کلام اور ہے"
+        ]
+      },
+      {
+        "lines": [
+          "طائرِ زیرِ دام کے نالے تو سُن چُکے ہو تم",
+          "یہ بھی سُنو کہ نالۂ طائرِ بام اور ہے"
+        ]
+      },
+      {
+        "lines": [
+          "آتی تھی کوہ سے صدا رازِ حیات ہے سکُوں",
+          "کہتا تھا مورِ ناتواں لُطفِ خرام اور ہے"
+        ]
+      },
+      {
+        "lines": [
+          "جذبِ حرم سے ہے فروغ انجمنِ حجاز کا",
+          "اس کا مقام اور ہے، اس کا نظام اور ہے"
+        ]
+      },
+      {
+        "lines": [
+          "موت ہے عیشِ جاوداں، ذوقِ طلب اگر نہ ہو",
+          "گردشِ آدمی ہے اور، گردشِ جام اور ہے"
+        ]
+      },
+      {
+        "lines": [
+          "شمعِ سحَر یہ کہہ گئی سوز ہے زندگی کا ساز",
+          "غم کدۂ نمود میں شرطِ دوام اور ہے"
+        ]
+      },
+      {
+        "lines": [
+          "بادہ ہے نیم رس ابھی، شوق ہے نارسا ابھی",
+          "رہنے دو خُم کے سر پہ تم خشتِ کلیسیا ابھی"
+        ]
+      }
+    ],
+    "verification": {
+      "source": "Iqbal Academy Pakistan Unicode HTML",
+      "checkedOn": "2026-12-30",
+      "note": "Promoted from the full-book Academy import for batch generation."
+    }
+  },
+  "annotations": {
+    "verseAnnotations": [
+      {
+        "verseIndex": 0,
+        "explanationUrdu": "شاعر یہاں یہ کہنا چاہتا ہے کہ اس کا پیغام اور بات کرنے کا انداز عام لوگوں سے مختلف ہے۔ عشق کی کیفیت میں مبتلا شخص کے جذبات اور اظہار کا طریقہ روایتی طریقوں سے الگ ہوتا ہے۔",
+        "englishTranslation": "The message of others is one thing, my message is another; the style of speech of one who suffers from love is different.",
+        "difficultWords": [
+          {
+            "term": "پیام",
+            "meaningUrdu": "پیغام"
+          },
+          {
+            "term": "طرزِ کلام",
+            "meaningUrdu": "بات کرنے کا انداز"
+          }
+        ]
+      },
+      {
+        "verseIndex": 1,
+        "explanationUrdu": "شاعر قید میں رہنے والے پرندے اور آزاد پرندے کے نالوں میں فرق بیان کر رہا ہے۔ یہ ممکنہ طور پر غلامی اور آزادی کی کیفیات کی طرف اشارہ ہے۔",
+        "englishTranslation": "You have heard the laments of the bird beneath the net; listen also to the lament of the bird on the roof.",
+        "difficultWords": [
+          {
+            "term": "طائرِ زیرِ دام",
+            "meaningUrdu": "جال کے نیچے قید پرندہ"
+          },
+          {
+            "term": "نالے",
+            "meaningUrdu": "فریادیں"
+          },
+          {
+            "term": "طائرِ بام",
+            "meaningUrdu": "چھت پر بیٹھا پرندہ"
+          }
+        ]
+      },
+      {
+        "verseIndex": 2,
+        "explanationUrdu": "یہاں دو مختلف نظریات کا موازنہ ہے۔ ایک طرف سکون کو زندگی کا راز سمجھا گیا ہے، دوسری طرف حرکت اور جدوجہد کو زندگی کا لطف قرار دیا گیا ہے۔",
+        "englishTranslation": "A voice used to come from the mountain that the secret of life is stillness; the weak ant used to say that the pleasure of movement is something else.",
+        "difficultWords": [
+          {
+            "term": "کوہ",
+            "meaningUrdu": "پہاڑ"
+          },
+          {
+            "term": "رازِ حیات",
+            "meaningUrdu": "زندگی کا بھید"
+          },
+          {
+            "term": "مورِ ناتواں",
+            "meaningUrdu": "کمزور چیونٹی"
+          },
+          {
+            "term": "لُطفِ خرام",
+            "meaningUrdu": "چلنے کا مزہ"
+          }
+        ]
+      },
+      {
+        "verseIndex": 3,
+        "explanationUrdu": "شاعر حجاز کی انجمن کے فروغ کا تعلق حرم (خانہ کعبہ) سے جوڑ رہا ہے۔ اس کا مطلب یہ ہو سکتا ہے کہ روحانی مرکزیت ہی کسی معاشرے کے نظام کی بنیاد ہے۔",
+        "englishTranslation": "The splendor of the assembly of Hijaz is from the attraction of the Haram; its status is different, its system is different.",
+        "difficultWords": [
+          {
+            "term": "جذبِ حرم",
+            "meaningUrdu": "حرم کی کشش"
+          },
+          {
+            "term": "فروغ",
+            "meaningUrdu": "چمک دمک"
+          },
+          {
+            "term": "انجمنِ حجاز",
+            "meaningUrdu": "حجاز کی محفل"
+          }
+        ]
+      },
+      {
+        "verseIndex": 4,
+        "explanationUrdu": "اگر انسان میں کچھ پانے کی تڑپ نہ ہو تو زندگی بے معنی ہے۔ یہاں گردشِ آدمی اور گردشِ جام کے فرق سے مراد زندگی کے مقصد اور محض نشے کی کیفیت کا فرق ہے۔",
+        "englishTranslation": "Death is eternal life, if there is no desire for seeking; the movement of man is one thing, the movement of the cup is another.",
+        "difficultWords": [
+          {
+            "term": "عیشِ جاوداں",
+            "meaningUrdu": "ہمیشہ رہنے والی زندگی"
+          },
+          {
+            "term": "ذوقِ طلب",
+            "meaningUrdu": "تلاش کا شوق"
+          },
+          {
+            "term": "گردشِ آدمی",
+            "meaningUrdu": "انسان کی جدوجہد"
+          },
+          {
+            "term": "گردشِ جام",
+            "meaningUrdu": "شراب کے پیالے کا گھومنا"
+          }
+        ]
+      },
+      {
+        "verseIndex": 5,
+        "explanationUrdu": "صبح کی شمع یہ پیغام دیتی ہے کہ زندگی کا ساز سوز (درد) سے بنتا ہے۔ دنیا میں ہمیشہ رہنے کے لیے کچھ خاص شرائط درکار ہوتی ہیں۔",
+        "englishTranslation": "The morning candle said that burning is the instrument of life; in this abode of appearance, the condition for permanence is different.",
+        "difficultWords": [
+          {
+            "term": "شمعِ سحَر",
+            "meaningUrdu": "صبح کی شمع"
+          },
+          {
+            "term": "سوز",
+            "meaningUrdu": "جلن"
+          },
+          {
+            "term": "غم کدۂ نمود",
+            "meaningUrdu": "ظاہری دنیا"
+          },
+          {
+            "term": "شرطِ دوام",
+            "meaningUrdu": "ہمیشہ رہنے کی شرط"
+          }
+        ]
+      },
+      {
+        "verseIndex": 6,
+        "explanationUrdu": "یہاں شراب کے کچے ہونے اور شوق کے نامکمل ہونے کا ذکر ہے۔ یہ ممکنہ طور پر کسی فکری یا روحانی سفر کی نامکمل حالت کی طرف اشارہ ہے۔",
+        "englishTranslation": "The wine is still half-ready, the desire is still unfulfilled; let the brick of the church remain on the head of the jar for now.",
+        "difficultWords": [
+          {
+            "term": "نیم رس",
+            "meaningUrdu": "ادھ پکا"
+          },
+          {
+            "term": "نارسا",
+            "meaningUrdu": "نامکمل"
+          },
+          {
+            "term": "خُم",
+            "meaningUrdu": "شراب کا مٹکا"
+          },
+          {
+            "term": "خشتِ کلیسیا",
+            "meaningUrdu": "چرچ کی اینٹ"
+          }
+        ]
+      }
+    ],
+    "reflectionQuestion": "How does the poet differentiate between the 'lament of the bird beneath the net' and the 'lament of the bird on the roof' in the context of personal freedom?",
+    "takeaway": "The poem emphasizes that true life is defined by constant striving, spiritual depth, and a unique perspective that transcends conventional or superficial existence.",
+    "themes": [
+      "Self-realization",
+      "Spiritual longing",
+      "The nature of life",
+      "Freedom vs. Constraint"
+    ],
+    "historicalContext": {
+      "period": "1905-1908",
+      "place": "Unknown",
+      "summaryUrdu": "یہ نظم بانگِ درا کے دوسرے حصے میں شامل ہے جو ۱۹۰۵ء سے ۱۹۰۸ء کے درمیان لکھی گئی تھی۔",
+      "summaryEnglish": "This poem is part of the second section of Bang-e-Dara, which covers the period from 1905 to 1908.",
+      "confidence": "likely",
+      "sourceNote": "Context derived from the collection title provided in the metadata."
+    },
+    "editorialWarnings": [
+      "The interpretation of 'bird beneath the net' as a political metaphor for colonial rule is a common scholarly reading but is not explicitly stated in the text.",
+      "The reference to 'brick of the church' is highly symbolic and its exact intended meaning remains open to multiple interpretations.",
+      "The poem is addressed to Aligarh students, but the verses themselves contain universal philosophical themes rather than specific institutional advice."
+    ]
+  }
+}

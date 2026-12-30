@@ -1,0 +1,351 @@
+{
+  "schemaVersion": 1,
+  "id": "bang-e-dra-part3-26",
+  "status": "draft",
+  "generatedAt": "2026-12-30T05:33:13.400Z",
+  "generator": {
+    "provider": "google-gemini-ai-studio",
+    "model": "gemini-3.1-flash-lite"
+  },
+  "usage": {
+    "source": "generateContent.usageMetadata",
+    "inputTokens": 1110,
+    "cachedInputTokens": 0,
+    "outputTokens": 2296,
+    "thinkingTokens": 0,
+    "totalTokens": 3406
+  },
+  "cost": {
+    "currency": "USD",
+    "tier": "paid-standard",
+    "inputUsd": 0.0002775,
+    "uncachedInputUsd": 0.0002775,
+    "cachedInputUsd": 0,
+    "outputUsd": 0.003444,
+    "totalUsd": 0.0037215,
+    "rates": {
+      "inputPerMillionTokens": 0.25,
+      "cachedInputPerMillionTokens": 0.025,
+      "outputPerMillionTokens": 1.5,
+      "outputIncludesThinking": true
+    },
+    "pricingCheckedOn": "2026-06-25",
+    "pricingSourceUrl": "https://ai.google.dev/gemini-api/docs/pricing"
+  },
+  "source": {
+    "id": "bang-e-dra-part3-26",
+    "title": "حضورِ رسالت مآبؐ میں",
+    "sourceUrl": "https://www.allamaiqbal.com/poetry.php?bookbup=22&conType=ur&lang=4&lang_code=ur&orderno=119",
+    "legacySourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bang/text/part03/26.htm",
+    "sequence": 119,
+    "section": {
+      "key": "part3",
+      "kind": "poem",
+      "collection": "بانگِ درا · حصہ سوم (۱۹۰۸ء سے)"
+    },
+    "collection": "بانگِ درا · حصہ سوم (۱۹۰۸ء سے)",
+    "sourceChecked": true,
+    "importStatus": "reviewed_against_iqbal_academy_html",
+    "reviewNotes": [
+      "Promoted from full-book Academy import for batch generation.",
+      "Generated explanation, translation, context, and word meanings still require editorial review before public use."
+    ],
+    "lineCount": 22,
+    "comparedLineCount": 22,
+    "verses": [
+      {
+        "lines": [
+          "گراں جو مجھ پہ یہ ہنگامۂ زمانہ ہُوا",
+          "جہاں سے باندھ کے رختِ سفر روانہ ہُوا"
+        ],
+        "stanza": 1
+      },
+      {
+        "lines": [
+          "قیودِ شام و سحَر میں بسر تو کی لیکن",
+          "نظامِ کُہنۂ عالم سے آشنا نہ ہُوا"
+        ],
+        "stanza": 1
+      },
+      {
+        "lines": [
+          "فرشتے بزمِ رسالتؐ میں لے گئے مجھ کو",
+          "حضورِ آیۂ رحمتؐ میں لے گئے مجھ کو"
+        ],
+        "stanza": 1
+      },
+      {
+        "lines": [
+          "کہا حضورؐ نے، اے عندلیبِ باغِ حجاز!",
+          "کلی کلی ہے تری گرمیِ نوا سے گُداز"
+        ],
+        "stanza": 2
+      },
+      {
+        "lines": [
+          "ہمیشہ سرخوشِ جامِ وِلا ہے دل تیرا",
+          "فتادگی ہے تری غیرتِ سجودِ نیاز"
+        ],
+        "stanza": 2
+      },
+      {
+        "lines": [
+          "اُڑا جو پستیِ دنیا سے تُو سُوئے گردُوں",
+          "سِکھائی تجھ کو ملائک نے رفعتِ پرواز"
+        ],
+        "stanza": 2
+      },
+      {
+        "lines": [
+          "نکل کے باغِ جہاں سے برنگِ بُو آیا",
+          "ہمارے واسطے کیا تُحفہ لے کے تُو آیا؟"
+        ],
+        "stanza": 2
+      },
+      {
+        "lines": [
+          "“حضورؐ! دہر میں آسُودگی نہیں مِلتی",
+          "تلاش جس کی ہے وہ زندگی نہیں مِلتی"
+        ],
+        "stanza": 3
+      },
+      {
+        "lines": [
+          "ہزاروں لالہ و گُل ہیں ریاضِ ہستی میں",
+          "وفا کی جس میں ہو بُو، وہ کلی نہیں مِلتی"
+        ],
+        "stanza": 3
+      },
+      {
+        "lines": [
+          "مگر میں نذر کو اک آبگینہ لایا ہوں",
+          "جو چیز اس میں ہے، جنّت میں بھی نہیں ملتی"
+        ],
+        "stanza": 3
+      },
+      {
+        "lines": [
+          "جھلکتی ہے تری اُمّت کی آبرو اس میں",
+          "طرابلس کے شہیدوں کا ہے لہُو اس میں”"
+        ],
+        "stanza": 3
+      }
+    ],
+    "verification": {
+      "source": "Iqbal Academy Pakistan Unicode HTML",
+      "checkedOn": "2026-12-30",
+      "note": "Promoted from the full-book Academy import for batch generation."
+    }
+  },
+  "annotations": {
+    "verseAnnotations": [
+      {
+        "verseIndex": 0,
+        "explanationUrdu": "شاعر کہتا ہے کہ جب دنیا کا شور و غل اس کے لیے ناقابلِ برداشت ہو گیا تو اس نے اس دنیا سے رخصت ہونے کا فیصلہ کر لیا۔",
+        "englishTranslation": "When the clamor of the world became burdensome for me, I packed my belongings and departed from the world.",
+        "difficultWords": [
+          {
+            "term": "گراں",
+            "meaningUrdu": "بھاری"
+          },
+          {
+            "term": "ہنگامۂ زمانہ",
+            "meaningUrdu": "دنیا کا شور و غل"
+          },
+          {
+            "term": "رختِ سفر",
+            "meaningUrdu": "سفر کا سامان"
+          }
+        ]
+      },
+      {
+        "verseIndex": 1,
+        "explanationUrdu": "شاعر اپنی زندگی کے بارے میں بتاتا ہے کہ اس نے وقت کی قید میں زندگی تو گزاری، مگر وہ اس دنیا کے پرانے اور روایتی نظام سے کبھی ہم آہنگ نہ ہو سکا۔",
+        "englishTranslation": "I did spend my life within the constraints of day and night, but I never became familiar with the old order of the world.",
+        "difficultWords": [
+          {
+            "term": "قیودِ شام و سحَر",
+            "meaningUrdu": "وقت کی پابندیاں"
+          },
+          {
+            "term": "نظامِ کُہنۂ",
+            "meaningUrdu": "پرانا نظام"
+          }
+        ]
+      },
+      {
+        "verseIndex": 2,
+        "explanationUrdu": "یہاں شاعر ایک روحانی سفر کا ذکر کرتا ہے جہاں فرشتے اسے بارگاہِ نبویؐ میں لے گئے۔",
+        "englishTranslation": "The angels took me to the assembly of the Prophet, they took me into the presence of the sign of mercy.",
+        "difficultWords": [
+          {
+            "term": "بزمِ رسالت",
+            "meaningUrdu": "رسول اللہ کی محفل"
+          },
+          {
+            "term": "حضورِ آیۂ رحمت",
+            "meaningUrdu": "رحمت کی نشانی (نبی کریم) کی بارگاہ"
+          }
+        ]
+      },
+      {
+        "verseIndex": 3,
+        "explanationUrdu": "نبی کریمؐ شاعر کو مخاطب کر کے کہتے ہیں کہ اے حجاز کے باغ کے بلبل، تمہاری آواز میں اتنی تاثیر ہے کہ ہر کلی پگھل جاتی ہے۔",
+        "englishTranslation": "The Prophet said, 'O nightingale of the garden of Hijaz! Every bud is melted by the warmth of your melody.'",
+        "difficultWords": [
+          {
+            "term": "عندلیبِ باغِ حجاز",
+            "meaningUrdu": "حجاز کے باغ کا بلبل"
+          },
+          {
+            "term": "گرمیِ نوا",
+            "meaningUrdu": "آواز کی گرمی یا تاثیر"
+          },
+          {
+            "term": "گُداز",
+            "meaningUrdu": "پگھلا ہوا"
+          }
+        ]
+      },
+      {
+        "verseIndex": 4,
+        "explanationUrdu": "نبی کریمؐ شاعر کے دل کی کیفیت بیان کرتے ہوئے کہتے ہیں کہ تمہارا دل ہمیشہ اللہ کی محبت کے جام سے سرشار رہتا ہے اور تمہاری عاجزی سجدے کی غیرت کے برابر ہے۔",
+        "englishTranslation": "Your heart is always intoxicated with the cup of love, your humility is the envy of the prostration of devotion.",
+        "difficultWords": [
+          {
+            "term": "سرخوشِ جامِ وِلا",
+            "meaningUrdu": "محبت کے جام سے مست"
+          },
+          {
+            "term": "فتادگی",
+            "meaningUrdu": "عاجزی"
+          },
+          {
+            "term": "غیرتِ سجودِ نیاز",
+            "meaningUrdu": "عاجزانہ سجدے کی شان"
+          }
+        ]
+      },
+      {
+        "verseIndex": 5,
+        "explanationUrdu": "نبی کریمؐ فرماتے ہیں کہ جب تم نے دنیا کی پستی سے اوپر اٹھنے کی کوشش کی تو فرشتوں نے تمہیں بلندی پر پرواز کرنا سکھایا۔",
+        "englishTranslation": "When you flew from the lowliness of the world towards the sky, the angels taught you the height of flight.",
+        "difficultWords": [
+          {
+            "term": "پستیِ دنیا",
+            "meaningUrdu": "دنیا کی نیچائی"
+          },
+          {
+            "term": "سُوئے گردُوں",
+            "meaningUrdu": "آسمان کی طرف"
+          },
+          {
+            "term": "رفعتِ پرواز",
+            "meaningUrdu": "پرواز کی بلندی"
+          }
+        ]
+      },
+      {
+        "verseIndex": 6,
+        "explanationUrdu": "نبی کریمؐ شاعر سے پوچھتے ہیں کہ تم دنیا سے خوشبو کی طرح نکل کر آئے ہو، تو بتاؤ ہمارے لیے کیا تحفہ لائے ہو؟",
+        "englishTranslation": "Having emerged from the garden of the world like a fragrance, what gift have you brought for us?",
+        "difficultWords": [
+          {
+            "term": "برنگِ بُو",
+            "meaningUrdu": "خوشبو کی طرح"
+          },
+          {
+            "term": "تُحفہ",
+            "meaningUrdu": "تحفہ"
+          }
+        ]
+      },
+      {
+        "verseIndex": 7,
+        "explanationUrdu": "شاعر جواب دیتا ہے کہ دنیا میں سکون نہیں ہے اور جس زندگی کی تلاش ہے وہ وہاں نہیں ملتی۔",
+        "englishTranslation": "I said, 'O Prophet! There is no peace in the world, the life that is sought is not found there.'",
+        "difficultWords": [
+          {
+            "term": "دہر",
+            "meaningUrdu": "دنیا"
+          },
+          {
+            "term": "آسُودگی",
+            "meaningUrdu": "سکون"
+          }
+        ]
+      },
+      {
+        "verseIndex": 8,
+        "explanationUrdu": "شاعر کہتا ہے کہ دنیا میں بہت سے پھول ہیں مگر ان میں وفا کی خوشبو والی کلی نہیں ملتی۔",
+        "englishTranslation": "There are thousands of tulips and flowers in the garden of existence, but the bud that contains the fragrance of loyalty is not found.",
+        "difficultWords": [
+          {
+            "term": "ریاضِ ہستی",
+            "meaningUrdu": "زندگی کا باغ"
+          },
+          {
+            "term": "وفا",
+            "meaningUrdu": "وفاداری"
+          }
+        ]
+      },
+      {
+        "verseIndex": 9,
+        "explanationUrdu": "شاعر کہتا ہے کہ میں ایک آبگینہ (شیشہ) تحفے میں لایا ہوں جس میں ایسی چیز ہے جو جنت میں بھی نہیں ملتی۔",
+        "englishTranslation": "But I have brought a glass vessel as an offering, the thing that is in it is not found even in Paradise.",
+        "difficultWords": [
+          {
+            "term": "نذر",
+            "meaningUrdu": "پیشکش"
+          },
+          {
+            "term": "آبگینہ",
+            "meaningUrdu": "شیشے کا برتن"
+          }
+        ]
+      },
+      {
+        "verseIndex": 10,
+        "explanationUrdu": "شاعر بتاتا ہے کہ اس آبگینے میں امت کی عزت ہے، جس میں طرابلس کے شہیدوں کا خون شامل ہے۔",
+        "englishTranslation": "The honor of your Ummah glimmers in it, it contains the blood of the martyrs of Tripoli.",
+        "difficultWords": [
+          {
+            "term": "آبرو",
+            "meaningUrdu": "عزت"
+          },
+          {
+            "term": "طرابلس",
+            "meaningUrdu": "شہر کا نام"
+          },
+          {
+            "term": "لہُو",
+            "meaningUrdu": "خون"
+          }
+        ]
+      }
+    ],
+    "reflectionQuestion": "How does the poet use the imagery of the 'glass vessel' to represent the sacrifice of the martyrs of Tripoli in the context of the Ummah's honor?",
+    "takeaway": "The poem illustrates a spiritual dialogue where worldly suffering is transformed into a sacred offering through the lens of sacrifice and loyalty to the faith.",
+    "themes": [
+      "Spiritual journey",
+      "Devotion to the Prophet",
+      "Sacrifice",
+      "The state of the Ummah",
+      "Disillusionment with the material world"
+    ],
+    "historicalContext": {
+      "period": "1908 onwards",
+      "place": "Unknown",
+      "summaryUrdu": "یہ نظم بانگِ درا کے تیسرے حصے میں شامل ہے جو ۱۹۰۸ء کے بعد کی تخلیقات پر مشتمل ہے۔",
+      "summaryEnglish": "This poem is included in the third part of Bang-e-Dara, which contains works from 1908 onwards.",
+      "confidence": "likely",
+      "sourceNote": "Context derived from the collection title 'بانگِ درا · حصہ سوم (۱۹۰۸ء سے)'."
+    },
+    "editorialWarnings": [
+      "The interpretation of 'Tripoli' refers to the historical context of the Italo-Turkish War, which should be verified against specific historical timelines if needed.",
+      "The dialogue between the poet and the Prophet is a literary device and should be understood within the tradition of Na'at and spiritual poetry.",
+      "The exact date of composition for this specific poem is not provided in the source metadata."
+    ]
+  }
+}

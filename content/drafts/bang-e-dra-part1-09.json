@@ -1,0 +1,227 @@
+{
+  "schemaVersion": 1,
+  "id": "bang-e-dra-part1-09",
+  "status": "draft",
+  "generatedAt": "2026-12-30T04:55:06.438Z",
+  "generator": {
+    "provider": "google-gemini-ai-studio",
+    "model": "gemini-3.1-flash-lite"
+  },
+  "usage": {
+    "source": "generateContent.usageMetadata",
+    "inputTokens": 883,
+    "cachedInputTokens": 0,
+    "outputTokens": 1363,
+    "thinkingTokens": 0,
+    "totalTokens": 2246
+  },
+  "cost": {
+    "currency": "USD",
+    "tier": "paid-standard",
+    "inputUsd": 0.00022075,
+    "uncachedInputUsd": 0.00022075,
+    "cachedInputUsd": 0,
+    "outputUsd": 0.0020445000000000003,
+    "totalUsd": 0.0022652500000000003,
+    "rates": {
+      "inputPerMillionTokens": 0.25,
+      "cachedInputPerMillionTokens": 0.025,
+      "outputPerMillionTokens": 1.5,
+      "outputIncludesThinking": true
+    },
+    "pricingCheckedOn": "2026-06-25",
+    "pricingSourceUrl": "https://ai.google.dev/gemini-api/docs/pricing"
+  },
+  "source": {
+    "id": "bang-e-dra-part1-09",
+    "title": "بچے کی دُعا",
+    "subtitle": "ماخوذ · بچوں کے لیے",
+    "sourceUrl": "https://www.allamaiqbal.com/poetry.php?bookbup=22&conType=ur&lang=4&lang_code=ur&orderno=9",
+    "legacySourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bang/text/part01/09.htm",
+    "sequence": 9,
+    "section": {
+      "key": "part1",
+      "kind": "poem",
+      "collection": "بانگِ درا · حصہ اول (۱۹۰۵ء تک)"
+    },
+    "collection": "بانگِ درا · حصہ اول (۱۹۰۵ء تک)",
+    "sourceChecked": true,
+    "importStatus": "reviewed_against_iqbal_academy_html",
+    "reviewNotes": [
+      "Promoted from full-book Academy import for batch generation.",
+      "Generated explanation, translation, context, and word meanings still require editorial review before public use."
+    ],
+    "lineCount": 12,
+    "comparedLineCount": 12,
+    "verses": [
+      {
+        "lines": [
+          "لب پہ آتی ہے دُعا بن کے تمنّا میری",
+          "زندگی شمع کی صورت ہو خدایا میری"
+        ]
+      },
+      {
+        "lines": [
+          "دُور دنیا کا مرے دَم سے اندھیرا ہو جائے",
+          "ہر جگہ میرے چمکنے سے اُجالا ہو جائے"
+        ]
+      },
+      {
+        "lines": [
+          "ہو مرے دَم سے یونہی میرے وطن کی زینت",
+          "جس طرح پھُول سے ہوتی ہے چمن کی زینت"
+        ]
+      },
+      {
+        "lines": [
+          "زندگی ہو مری پروانے کی صورت یا رب",
+          "عِلم کی شمع سے ہو مجھ کو محبت یا رب!"
+        ]
+      },
+      {
+        "lines": [
+          "ہو مرا کام غریبوں کی حمایت کرنا",
+          "دردمندوں سے، ضعیفوں سے محبت کرنا"
+        ]
+      },
+      {
+        "lines": [
+          "مرے اللہ! بُرائی سے بچانا مجھ کو",
+          "نیک جو راہ ہو، اُس رہ پہ چلانا مجھ کو"
+        ]
+      }
+    ],
+    "verification": {
+      "source": "Iqbal Academy Pakistan Unicode HTML",
+      "checkedOn": "2026-12-30",
+      "note": "Promoted from the full-book Academy import for batch generation."
+    }
+  },
+  "annotations": {
+    "verseAnnotations": [
+      {
+        "verseIndex": 0,
+        "explanationUrdu": "اس شعر میں بچہ اللہ سے دعا کر رہا ہے کہ اس کی زندگی ایک شمع کی طرح ہو جو خود جل کر دوسروں کو روشنی پہنچاتی ہے۔ یہ دوسروں کے لیے فائدہ مند ہونے کی خواہش کا اظہار ہے۔",
+        "englishTranslation": "My desire comes to my lips as a prayer, O God, may my life be like a candle.",
+        "difficultWords": [
+          {
+            "term": "لب",
+            "meaningUrdu": "ہونٹ"
+          },
+          {
+            "term": "تمنّا",
+            "meaningUrdu": "خواہش"
+          },
+          {
+            "term": "شمع",
+            "meaningUrdu": "موم بتی"
+          }
+        ]
+      },
+      {
+        "verseIndex": 1,
+        "explanationUrdu": "بچہ خواہش کرتا ہے کہ اس کے وجود سے دنیا کی تاریکی یعنی جہالت اور برائی ختم ہو جائے اور اس کے عمل سے ہر طرف نیکی اور علم کا اجالا پھیل جائے۔",
+        "englishTranslation": "May the darkness of the world be removed by my presence, may there be light everywhere because of my shining.",
+        "difficultWords": [
+          {
+            "term": "دَم",
+            "meaningUrdu": "وجود"
+          },
+          {
+            "term": "اندھیرا",
+            "meaningUrdu": "تاریکی"
+          },
+          {
+            "term": "اُجالا",
+            "meaningUrdu": "روشنی"
+          }
+        ]
+      },
+      {
+        "verseIndex": 2,
+        "explanationUrdu": "یہاں بچہ اپنے وطن کے لیے دعا گو ہے کہ وہ اپنے کاموں سے اپنے ملک کی خوبصورتی میں اضافہ کرے، جیسے ایک پھول پورے باغ کی رونق بڑھاتا ہے۔",
+        "englishTranslation": "May my homeland be adorned by my presence, just as a garden is adorned by a flower.",
+        "difficultWords": [
+          {
+            "term": "زینت",
+            "meaningUrdu": "خوبصورتی"
+          },
+          {
+            "term": "چمن",
+            "meaningUrdu": "باغ"
+          }
+        ]
+      },
+      {
+        "verseIndex": 3,
+        "explanationUrdu": "بچہ علم حاصل کرنے کی شدید خواہش رکھتا ہے اور پروانے کی مثال دے کر یہ بتانا چاہتا ہے کہ اسے علم کی روشنی سے ایسی ہی لگن ہو جیسی پروانے کو شمع سے ہوتی ہے۔",
+        "englishTranslation": "May my life be like that of a moth, O Lord, may I have a love for the candle of knowledge, O Lord!",
+        "difficultWords": [
+          {
+            "term": "پروانے",
+            "meaningUrdu": "ایک کیڑا جو روشنی پر مر مٹتا ہے"
+          },
+          {
+            "term": "عِلم",
+            "meaningUrdu": "جانکاری"
+          }
+        ]
+      },
+      {
+        "verseIndex": 4,
+        "explanationUrdu": "اس شعر میں بچہ اللہ سے یہ توفیق مانگ رہا ہے کہ وہ معاشرے کے کمزور اور دکھی لوگوں کی مدد کرے اور ان سے ہمدردی کا رویہ رکھے۔",
+        "englishTranslation": "May my work be to support the poor, to love the suffering and the weak.",
+        "difficultWords": [
+          {
+            "term": "حمایت",
+            "meaningUrdu": "مدد"
+          },
+          {
+            "term": "دردمندوں",
+            "meaningUrdu": "دکھ اٹھانے والے"
+          },
+          {
+            "term": "ضعیفوں",
+            "meaningUrdu": "کمزور لوگ"
+          }
+        ]
+      },
+      {
+        "verseIndex": 5,
+        "explanationUrdu": "آخر میں بچہ اللہ سے دعا کرتا ہے کہ اسے ہر قسم کی برائی سے محفوظ رکھے اور ہمیشہ سچائی اور نیکی کے راستے پر چلنے کی ہمت عطا کرے۔",
+        "englishTranslation": "My God! Save me from evil, and guide me to walk on the path that is righteous.",
+        "difficultWords": [
+          {
+            "term": "بُرائی",
+            "meaningUrdu": "خرابی"
+          },
+          {
+            "term": "نیک",
+            "meaningUrdu": "اچھی"
+          }
+        ]
+      }
+    ],
+    "reflectionQuestion": "How does the metaphor of the candle and the moth reflect the child's desire for self-sacrifice and pursuit of knowledge?",
+    "takeaway": "The poem emphasizes the importance of selfless service, the pursuit of knowledge, and moral integrity as the foundation for a meaningful life.",
+    "themes": [
+      "Selfless service",
+      "Patriotism",
+      "Pursuit of knowledge",
+      "Moral guidance",
+      "Compassion for the weak"
+    ],
+    "historicalContext": {
+      "period": "1905ء تک",
+      "place": "Unknown",
+      "summaryUrdu": "یہ نظم بانگِ درا کے پہلے حصے میں شامل ہے جو ۱۹۰۵ء تک کی شاعری پر مشتمل ہے۔",
+      "summaryEnglish": "This poem is included in the first part of Bang-e-Dara, which covers poetry written up to 1905.",
+      "confidence": "likely",
+      "sourceNote": "Context derived from the collection title 'بانگِ درا · حصہ اول (۱۹۰۵ء تک)'."
+    },
+    "editorialWarnings": [
+      "The interpretation of 'moth' as a symbol for knowledge-seeking is a common literary reading but remains an interpretation.",
+      "The poem is often used in educational settings; ensure that the distinction between the child's voice and the poet's philosophical intent is maintained."
+    ]
+  }
+}

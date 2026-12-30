@@ -1,0 +1,339 @@
+{
+  "schemaVersion": 1,
+  "id": "bang-e-dra-part3-22",
+  "status": "draft",
+  "generatedAt": "2026-12-30T05:31:50.776Z",
+  "generator": {
+    "provider": "google-gemini-ai-studio",
+    "model": "gemini-3.1-flash-lite"
+  },
+  "usage": {
+    "source": "generateContent.usageMetadata",
+    "inputTokens": 1157,
+    "cachedInputTokens": 0,
+    "outputTokens": 2243,
+    "thinkingTokens": 0,
+    "totalTokens": 3400
+  },
+  "cost": {
+    "currency": "USD",
+    "tier": "paid-standard",
+    "inputUsd": 0.00028925,
+    "uncachedInputUsd": 0.00028925,
+    "cachedInputUsd": 0,
+    "outputUsd": 0.0033645000000000003,
+    "totalUsd": 0.0036537500000000003,
+    "rates": {
+      "inputPerMillionTokens": 0.25,
+      "cachedInputPerMillionTokens": 0.025,
+      "outputPerMillionTokens": 1.5,
+      "outputIncludesThinking": true
+    },
+    "pricingCheckedOn": "2026-06-25",
+    "pricingSourceUrl": "https://ai.google.dev/gemini-api/docs/pricing"
+  },
+  "source": {
+    "id": "bang-e-dra-part3-22",
+    "title": "خطاب بہ جوانانِ اسلام",
+    "sourceUrl": "https://www.allamaiqbal.com/poetry.php?bookbup=22&conType=ur&lang=4&lang_code=ur&orderno=115",
+    "legacySourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bang/text/part03/22.htm",
+    "sequence": 115,
+    "section": {
+      "key": "part3",
+      "kind": "poem",
+      "collection": "بانگِ درا · حصہ سوم (۱۹۰۸ء سے)"
+    },
+    "collection": "بانگِ درا · حصہ سوم (۱۹۰۸ء سے)",
+    "sourceChecked": true,
+    "importStatus": "reviewed_against_iqbal_academy_html",
+    "reviewNotes": [
+      "Promoted from full-book Academy import for batch generation.",
+      "Generated explanation, translation, context, and word meanings still require editorial review before public use."
+    ],
+    "lineCount": 24,
+    "comparedLineCount": 24,
+    "verses": [
+      {
+        "lines": [
+          "کبھی اے نوجواں مسلم! تدبّر بھی کِیا تُو نے",
+          "وہ کیا گردُوں تھا تُو جس کا ہے اک ٹُوٹا ہوا تارا"
+        ]
+      },
+      {
+        "lines": [
+          "تجھے اس قوم نے پالا ہے آغوشِ محبّت میں",
+          "کُچل ڈالا تھا جس نے پاؤں میں تاجِ سرِ دارا"
+        ]
+      },
+      {
+        "lines": [
+          "تمدّن آفریں، خلاّقِ آئینِ جہاں داری",
+          "وہ صحرائے عرب یعنی شتربانوں کا گہوارا"
+        ]
+      },
+      {
+        "lines": [
+          "سماں ’الفُقْرَ و فَخرْی‘ کا رہا شانِ امارت میں",
+          "“بآب و رنگ و خال و خط چہ حاجت رُوے زیبا را”"
+        ]
+      },
+      {
+        "lines": [
+          "گدائی میں بھی وہ اللہ والے تھے غیور اتنے",
+          "کہ مُنعم کو گدا کے ڈر سے بخشش کا نہ تھا یارا"
+        ]
+      },
+      {
+        "lines": [
+          "غرض مَیں کیا کہُوں تجھ سے کہ وہ صحرا نشیں کیا تھے",
+          "جہاں‌گیر و جہاں‌دار و جہاں‌بان و جہاں‌آرا"
+        ]
+      },
+      {
+        "lines": [
+          "اگر چاہوں تو نقشہ کھینچ کر الفاظ میں رکھ دوں",
+          "مگر تیرے تخیّل سے فزوں تر ہے وہ نظّارا"
+        ]
+      },
+      {
+        "lines": [
+          "تجھے آبا سے اپنے کوئی نسبت ہو نہیں سکتی",
+          "کہ تُو گُفتار وہ کردار، تُو ثابت وہ سیّارا"
+        ]
+      },
+      {
+        "lines": [
+          "گنوا دی ہم نے جو اسلاف سے میراث پائی تھی",
+          "ثُریّا سے زمیں پر آسماں نے ہم کو دے مارا"
+        ]
+      },
+      {
+        "lines": [
+          "حکومت کا تو کیا رونا کہ وہ اک عارضی شے تھی",
+          "نہیں دنیا کے آئینِ مسلَّم سے کوئی چارا"
+        ]
+      },
+      {
+        "lines": [
+          "مگر وہ عِلم کے موتی، کتابیں اپنے آبا کی",
+          "جو دیکھیں ان کو یورپ میں تو دل ہوتا ہے سیپارا"
+        ]
+      },
+      {
+        "lines": [
+          "“غنیؔ! روزِ سیاہِ پیرِ کنعاں را تماشا کُن",
+          "کہ نُورِ دیدہ اش روشن کُند چشمِ زلیخا را”"
+        ]
+      }
+    ],
+    "verification": {
+      "source": "Iqbal Academy Pakistan Unicode HTML",
+      "checkedOn": "2026-12-30",
+      "note": "Promoted from the full-book Academy import for batch generation."
+    }
+  },
+  "annotations": {
+    "verseAnnotations": [
+      {
+        "verseIndex": 0,
+        "explanationUrdu": "شاعر نوجوان مسلمان کو مخاطب کر کے پوچھتے ہیں کہ کیا کبھی اس نے غور کیا ہے کہ اس کے اسلاف کا مقام کتنا بلند تھا، اور آج وہ خود اس عظیم ماضی سے کٹ کر ایک ٹوٹے ہوئے تارے کی طرح تنہا رہ گیا ہے۔",
+        "englishTranslation": "O young Muslim! Have you ever pondered, what kind of sky was that, of which you are but a fallen star?",
+        "difficultWords": [
+          {
+            "term": "تدبّر",
+            "meaningUrdu": "غور و فکر"
+          },
+          {
+            "term": "گردُوں",
+            "meaningUrdu": "آسمان"
+          }
+        ]
+      },
+      {
+        "verseIndex": 1,
+        "explanationUrdu": "اس شعر میں اسلاف کی عظمت کا ذکر ہے جنہوں نے دنیا کی بڑی طاقتوں کو شکست دی، اور شاعر اسی قوم کی نسبت یاد دلا رہے ہیں۔",
+        "englishTranslation": "You have been nurtured in the lap of love by that nation, which had trampled the crown of Dara under its feet.",
+        "difficultWords": [
+          {
+            "term": "آغوشِ",
+            "meaningUrdu": "گود"
+          },
+          {
+            "term": "دارا",
+            "meaningUrdu": "ایران کا بادشاہ"
+          }
+        ]
+      },
+      {
+        "verseIndex": 2,
+        "explanationUrdu": "عرب کے صحرا نشینوں کی تہذیب اور ان کے نظامِ حکومت کی تعریف کی گئی ہے کہ انہوں نے دنیا کو تہذیب اور قانون سکھایا۔",
+        "englishTranslation": "The creators of civilization, the originators of the laws of governance, that desert of Arabia, meaning the cradle of camel-herders.",
+        "difficultWords": [
+          {
+            "term": "تمدّن آفریں",
+            "meaningUrdu": "تہذیب پیدا کرنے والے"
+          },
+          {
+            "term": "گہوارا",
+            "meaningUrdu": "پنگھوڑا"
+          }
+        ]
+      },
+      {
+        "verseIndex": 3,
+        "explanationUrdu": "اسلاف کی سادگی اور فقر میں بھی شانِ امارت کا ذکر ہے، جہاں ظاہری آرائش کی ضرورت نہیں تھی۔",
+        "englishTranslation": "The state of 'Al-Faqru Fakhri' remained in the glory of their rule, 'When the face is beautiful, what need is there for water, color, mole, and line?'",
+        "difficultWords": [
+          {
+            "term": "سماں",
+            "meaningUrdu": "عالم"
+          },
+          {
+            "term": "امارت",
+            "meaningUrdu": "حکمرانی"
+          }
+        ]
+      },
+      {
+        "verseIndex": 4,
+        "explanationUrdu": "مسلمانوں کی خودداری کا ذکر ہے کہ وہ اتنے غیور تھے کہ مالدار بھی ان کے سامنے کچھ دینے میں ہچکچاتے تھے۔",
+        "englishTranslation": "Even in poverty, those men of God were so self-respecting, that the wealthy dared not offer charity for fear of the beggar.",
+        "difficultWords": [
+          {
+            "term": "گدائی",
+            "meaningUrdu": "مانگنا"
+          },
+          {
+            "term": "مُنعم",
+            "meaningUrdu": "دولت مند"
+          }
+        ]
+      },
+      {
+        "verseIndex": 5,
+        "explanationUrdu": "شاعر ان صحرا نشینوں کی ہمہ جہت خوبیوں کا احاطہ کر رہے ہیں جنہوں نے دنیا کو فتح کیا اور سنوارا۔",
+        "englishTranslation": "In short, how can I tell you what those desert-dwellers were; they were world-conquerors, world-rulers, world-guardians, and world-adorners.",
+        "difficultWords": [
+          {
+            "term": "صحرا نشیں",
+            "meaningUrdu": "صحرا میں رہنے والے"
+          },
+          {
+            "term": "جہاں‌گیر",
+            "meaningUrdu": "دنیا فتح کرنے والا"
+          }
+        ]
+      },
+      {
+        "verseIndex": 6,
+        "explanationUrdu": "شاعر کہتے ہیں کہ ان کی عظمت کا نقشہ الفاظ میں بیان کرنا ممکن نہیں کیونکہ وہ تخیل کی پہنچ سے باہر ہے۔",
+        "englishTranslation": "If I wish, I could draw a picture in words, but that spectacle is beyond your imagination.",
+        "difficultWords": [
+          {
+            "term": "تخیّل",
+            "meaningUrdu": "سوچ"
+          },
+          {
+            "term": "فزوں تر",
+            "meaningUrdu": "زیادہ بلند"
+          }
+        ]
+      },
+      {
+        "verseIndex": 7,
+        "explanationUrdu": "موجودہ نسل اور اسلاف کے کردار میں فرق واضح کیا گیا ہے کہ اسلاف ثابت قدم تھے اور آج کی نسل صرف باتیں کرتی ہے۔",
+        "englishTranslation": "You can have no connection with your ancestors, for you are mere talk, they were action; you are stationary, they were like planets.",
+        "difficultWords": [
+          {
+            "term": "آبا",
+            "meaningUrdu": "بڑے"
+          },
+          {
+            "term": "سیّارا",
+            "meaningUrdu": "چلنے والا ستارہ"
+          }
+        ]
+      },
+      {
+        "verseIndex": 8,
+        "explanationUrdu": "اسلاف کی میراث گنوا دینے کا دکھ ہے کہ ہم بلندیوں سے گر کر پستی میں آ گئے ہیں۔",
+        "englishTranslation": "We have lost the heritage we received from our ancestors; the sky has thrown us down from the Pleiades to the earth.",
+        "difficultWords": [
+          {
+            "term": "اسلاف",
+            "meaningUrdu": "بزرگ"
+          },
+          {
+            "term": "ثُریّا",
+            "meaningUrdu": "ستاروں کا ایک جھرمٹ"
+          }
+        ]
+      },
+      {
+        "verseIndex": 9,
+        "explanationUrdu": "حکومت کا جانا کوئی بڑی بات نہیں کیونکہ دنیا کا قانون ہی یہی ہے کہ عروج کے بعد زوال آتا ہے۔",
+        "englishTranslation": "What is the lament for government, for it was a temporary thing; there is no escape from the established laws of the world.",
+        "difficultWords": [
+          {
+            "term": "عارضی",
+            "meaningUrdu": "فانی"
+          },
+          {
+            "term": "آئینِ",
+            "meaningUrdu": "قانون"
+          }
+        ]
+      },
+      {
+        "verseIndex": 10,
+        "explanationUrdu": "اصل دکھ علم اور کتابوں کا یورپ میں ہونا ہے جو دراصل مسلمانوں کی اپنی میراث تھی۔",
+        "englishTranslation": "But those pearls of knowledge, the books of our ancestors, if one sees them in Europe, the heart is torn to pieces.",
+        "difficultWords": [
+          {
+            "term": "موتی",
+            "meaningUrdu": "گہر"
+          },
+          {
+            "term": "سیپارا",
+            "meaningUrdu": "ٹکڑے ٹکڑے"
+          }
+        ]
+      },
+      {
+        "verseIndex": 11,
+        "explanationUrdu": "یہ شعر فارسی میں ہے جس میں حضرت یعقوبؑ کے غم اور ان کی بصارت کے لوٹنے کی طرف اشارہ کر کے مسلمانوں کی حالت پر افسوس کیا گیا ہے۔",
+        "englishTranslation": "O Ghani! Behold the dark day of the elder of Canaan, that the light of his eyes illuminates the eyes of Zulaikha.",
+        "difficultWords": [
+          {
+            "term": "روزِ سیاہِ",
+            "meaningUrdu": "کالا دن"
+          },
+          {
+            "term": "نُورِ دیدہ",
+            "meaningUrdu": "آنکھوں کا نور"
+          }
+        ]
+      }
+    ],
+    "reflectionQuestion": "How does the poet contrast the 'talk' of the current generation with the 'action' of the ancestors, and what does this imply about the nature of cultural decline?",
+    "takeaway": "The poem serves as a critique of the contemporary Muslim youth, urging them to reclaim their intellectual and moral heritage rather than mourning the loss of political power.",
+    "themes": [
+      "Cultural decline",
+      "Intellectual heritage",
+      "Self-reflection",
+      "Historical greatness"
+    ],
+    "historicalContext": {
+      "period": "1908 onwards",
+      "place": "Unknown",
+      "summaryUrdu": "یہ نظم بانگِ درا کے تیسرے حصے میں شامل ہے جو ۱۹۰۸ء کے بعد کی تخلیقات پر مشتمل ہے۔",
+      "summaryEnglish": "This poem is included in the third part of Bang-e-Dara, which consists of works written from 1908 onwards.",
+      "confidence": "likely",
+      "sourceNote": "Context derived from the collection title and metadata provided."
+    },
+    "editorialWarnings": [
+      "The interpretation of the final Persian verse requires caution as it relies on complex literary allusions to the story of Joseph (Yusuf) and Jacob (Yaqub).",
+      "The historical context is based on the collection's publication period and does not specify the exact date of composition for this poem."
+    ]
+  }
+}

@@ -1,0 +1,376 @@
+{
+  "schemaVersion": 1,
+  "id": "bang-e-dra-part1-48",
+  "status": "draft",
+  "generatedAt": "2026-12-30T05:10:34.507Z",
+  "generator": {
+    "provider": "google-gemini-ai-studio",
+    "model": "gemini-3.1-flash-lite"
+  },
+  "usage": {
+    "source": "generateContent.usageMetadata",
+    "inputTokens": 1048,
+    "cachedInputTokens": 0,
+    "outputTokens": 2470,
+    "thinkingTokens": 0,
+    "totalTokens": 3518
+  },
+  "cost": {
+    "currency": "USD",
+    "tier": "paid-standard",
+    "inputUsd": 0.000262,
+    "uncachedInputUsd": 0.000262,
+    "cachedInputUsd": 0,
+    "outputUsd": 0.003705,
+    "totalUsd": 0.003967,
+    "rates": {
+      "inputPerMillionTokens": 0.25,
+      "cachedInputPerMillionTokens": 0.025,
+      "outputPerMillionTokens": 1.5,
+      "outputIncludesThinking": true
+    },
+    "pricingCheckedOn": "2026-06-25",
+    "pricingSourceUrl": "https://ai.google.dev/gemini-api/docs/pricing"
+  },
+  "source": {
+    "id": "bang-e-dra-part1-48",
+    "title": "کنارِ راوی",
+    "sourceUrl": "https://www.allamaiqbal.com/poetry.php?bookbup=22&conType=ur&lang=4&lang_code=ur&orderno=48",
+    "legacySourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bang/text/part01/48.htm",
+    "sequence": 48,
+    "section": {
+      "key": "part1",
+      "kind": "poem",
+      "collection": "بانگِ درا · حصہ اول (۱۹۰۵ء تک)"
+    },
+    "collection": "بانگِ درا · حصہ اول (۱۹۰۵ء تک)",
+    "sourceChecked": true,
+    "importStatus": "reviewed_against_iqbal_academy_html",
+    "reviewNotes": [
+      "Promoted from full-book Academy import for batch generation.",
+      "Generated explanation, translation, context, and word meanings still require editorial review before public use."
+    ],
+    "lineCount": 24,
+    "comparedLineCount": 24,
+    "verses": [
+      {
+        "lines": [
+          "سکُوتِ شام میں محوِ سرود ہے راوی",
+          "نہ پُوچھ مجھ سے جو ہے کیفیت مرے دل کی"
+        ]
+      },
+      {
+        "lines": [
+          "پیام سجدے کا یہ زیروبم ہُوا مجھ کو",
+          "جہاں تمام سوادِ حرم ہُوا مجھ کو"
+        ]
+      },
+      {
+        "lines": [
+          "سرِ کنارۂ آبِ رواں کھڑا ہوں میں",
+          "خبر نہیں مجھے لیکن کہاں کھڑا ہوں میں"
+        ]
+      },
+      {
+        "lines": [
+          "شرابِ سُرخ سے رنگیں ہوا ہے دامنِ شام",
+          "لیے ہے پیرِ فلک دستِ رعشہ دار میں جام"
+        ]
+      },
+      {
+        "lines": [
+          "عَدم کو قافلۂ روز تیزگام چلا",
+          "شفَق نہیں ہے، یہ سورج کے پھُول ہیں گویا"
+        ]
+      },
+      {
+        "lines": [
+          "کھڑے ہیں دُور وہ عظمت فزائے تنہائی",
+          "منارِ خواب گہِ شہسوارِ چغتائی"
+        ]
+      },
+      {
+        "lines": [
+          "فسانۂ ستمِ انقلاب ہے یہ محل",
+          "کوئی زمانِ سلَف کی کتاب ہے یہ محل"
+        ]
+      },
+      {
+        "lines": [
+          "مقام کیا ہے، سرودِ خموش ہے گویا",
+          "شجر، یہ انجمنِ بے خروش ہے گویا"
+        ]
+      },
+      {
+        "lines": [
+          "رواں ہے سینۂ دریا پہ اک سفینۂ تیز",
+          "ہُوا ہے موج سے ملاّح جس کا گرمِ ستیز"
+        ]
+      },
+      {
+        "lines": [
+          "سبک روی میں ہے مثلِ نگاہ یہ کشتی",
+          "نِکل کے حلقہ حدّ نظر سے دُور گئی"
+        ]
+      },
+      {
+        "lines": [
+          "جہازِ زندگیِ آدمی رواں ہے یونہی",
+          "ابَد کے بحر میں پیدا یونہی، نہاں ہے یونہی"
+        ]
+      },
+      {
+        "lines": [
+          "شکست سے یہ کبھی آشنا نہیں ہوتا",
+          "نظر سے چھُپتا ہے لیکن فنا نہیں ہوتا"
+        ]
+      }
+    ],
+    "verification": {
+      "source": "Iqbal Academy Pakistan Unicode HTML",
+      "checkedOn": "2026-12-30",
+      "note": "Promoted from the full-book Academy import for batch generation."
+    }
+  },
+  "annotations": {
+    "verseAnnotations": [
+      {
+        "verseIndex": 0,
+        "explanationUrdu": "اس شعر میں شاعر دریائے راوی کے پرسکون ماحول کی عکاسی کر رہا ہے، جہاں شام کی خاموشی میں ایک خاص قسم کا نغمہ محسوس ہوتا ہے جو شاعر کے دل کی کیفیت کو بدل دیتا ہے۔",
+        "englishTranslation": "The Ravi is absorbed in melody in the silence of the evening; do not ask me of the state of my heart.",
+        "difficultWords": [
+          {
+            "term": "سکُوتِ",
+            "meaningUrdu": "خاموشی"
+          },
+          {
+            "term": "محوِ",
+            "meaningUrdu": "کھویا ہوا"
+          },
+          {
+            "term": "سرود",
+            "meaningUrdu": "نغمہ"
+          }
+        ]
+      },
+      {
+        "verseIndex": 1,
+        "explanationUrdu": "شاعر یہاں ایک روحانی کیفیت کا ذکر کر رہا ہے جہاں اسے ہر طرف سجدہ گاہ کا احساس ہوتا ہے اور پوری کائنات ایک مقدس مقام معلوم ہوتی ہے۔",
+        "englishTranslation": "This message of prostration became clear to me; the whole world became a sanctuary to me.",
+        "difficultWords": [
+          {
+            "term": "پیام",
+            "meaningUrdu": "پیغام"
+          },
+          {
+            "term": "زیروبم",
+            "meaningUrdu": "آواز کے اتار چڑھاؤ"
+          },
+          {
+            "term": "سوادِ حرم",
+            "meaningUrdu": "حرم کا علاقہ"
+          }
+        ]
+      },
+      {
+        "verseIndex": 2,
+        "explanationUrdu": "شاعر دریائے راوی کے کنارے کھڑے ہو کر خود کو ایک ایسی کیفیت میں پاتا ہے جہاں اسے اپنے مقام و محل وقوع کا شعور نہیں رہتا۔",
+        "englishTranslation": "I am standing at the edge of the flowing water; yet I have no news of where I am standing.",
+        "difficultWords": [
+          {
+            "term": "کنارۂ",
+            "meaningUrdu": "کنارہ"
+          },
+          {
+            "term": "آبِ رواں",
+            "meaningUrdu": "بہتا ہوا پانی"
+          }
+        ]
+      },
+      {
+        "verseIndex": 3,
+        "explanationUrdu": "شام کے منظر کو ایک بوڑھے فلک سے تشبیہ دی گئی ہے جس کے ہاتھ میں سرخی مائل جام ہے، جو غروبِ آفتاب کے رنگوں کی عکاسی کرتا ہے۔",
+        "englishTranslation": "The skirt of the evening is colored with red wine; the old sky holds a cup in its trembling hand.",
+        "difficultWords": [
+          {
+            "term": "شرابِ سُرخ",
+            "meaningUrdu": "سرخ رنگ کی شراب"
+          },
+          {
+            "term": "پیرِ فلک",
+            "meaningUrdu": "بوڑھا آسمان"
+          },
+          {
+            "term": "دستِ رعشہ دار",
+            "meaningUrdu": "کانپتا ہوا ہاتھ"
+          }
+        ]
+      },
+      {
+        "verseIndex": 4,
+        "explanationUrdu": "دن کے گزرنے اور سورج کے غروب ہونے کو ایک قافلے کے عدم کی طرف کوچ کرنے سے تشبیہ دی گئی ہے۔",
+        "englishTranslation": "The fast-paced caravan of the day has moved towards non-existence; this is not twilight, it is as if these are flowers of the sun.",
+        "difficultWords": [
+          {
+            "term": "عَدم",
+            "meaningUrdu": "ناپیدگی"
+          },
+          {
+            "term": "تیزگام",
+            "meaningUrdu": "تیز چلنے والا"
+          },
+          {
+            "term": "شفَق",
+            "meaningUrdu": "غروب کے بعد کی سرخی"
+          }
+        ]
+      },
+      {
+        "verseIndex": 5,
+        "explanationUrdu": "یہاں کسی تاریخی عمارت یا مغل دور کی یادگار کا ذکر ہے جو تنہائی میں کھڑی اپنی عظمت کا اظہار کر رہی ہے۔",
+        "englishTranslation": "They stand far away, enhancing the grandeur of solitude; the minaret of the sleeping chamber of the Chagatai rider.",
+        "difficultWords": [
+          {
+            "term": "عظمت فزائے",
+            "meaningUrdu": "عظمت بڑھانے والی"
+          },
+          {
+            "term": "خواب گہِ",
+            "meaningUrdu": "سونے کی جگہ"
+          },
+          {
+            "term": "شہسوارِ چغتائی",
+            "meaningUrdu": "مغل بادشاہ"
+          }
+        ]
+      },
+      {
+        "verseIndex": 6,
+        "explanationUrdu": "شاعر اس محل کو ماضی کے انقلابات اور تاریخ کی ایک زندہ کتاب کے طور پر دیکھ رہا ہے۔",
+        "englishTranslation": "This palace is a tale of the tyranny of revolution; this palace is like a book of the past era.",
+        "difficultWords": [
+          {
+            "term": "فسانۂ",
+            "meaningUrdu": "کہانی"
+          },
+          {
+            "term": "ستمِ انقلاب",
+            "meaningUrdu": "انقلاب کا ظلم"
+          },
+          {
+            "term": "زمانِ سلَف",
+            "meaningUrdu": "گزرا ہوا زمانہ"
+          }
+        ]
+      },
+      {
+        "verseIndex": 7,
+        "explanationUrdu": "محل کی خاموشی کو ایک ایسے نغمے سے تشبیہ دی گئی ہے جو سنائی نہیں دیتا مگر محسوس ہوتا ہے۔",
+        "englishTranslation": "What is this place, it is as if it is a silent melody; the trees, it is as if this is a gathering without noise.",
+        "difficultWords": [
+          {
+            "term": "سرودِ خموش",
+            "meaningUrdu": "خاموش نغمہ"
+          },
+          {
+            "term": "انجمنِ بے خروش",
+            "meaningUrdu": "شور سے خالی محفل"
+          }
+        ]
+      },
+      {
+        "verseIndex": 8,
+        "explanationUrdu": "دریا پر چلتی کشتی کو زندگی کے سفر سے تشبیہ دی گئی ہے جو مسلسل جدوجہد میں مصروف ہے۔",
+        "englishTranslation": "A fast boat is moving on the chest of the river; whose sailor is engaged in a struggle with the waves.",
+        "difficultWords": [
+          {
+            "term": "سفینۂ",
+            "meaningUrdu": "کشتی"
+          },
+          {
+            "term": "ملاّح",
+            "meaningUrdu": "کشتی چلانے والا"
+          },
+          {
+            "term": "گرمِ ستیز",
+            "meaningUrdu": "لڑائی میں مصروف"
+          }
+        ]
+      },
+      {
+        "verseIndex": 9,
+        "explanationUrdu": "کشتی کی تیز رفتاری اور نظروں سے اوجھل ہونے کو زندگی کے گزرنے کے عمل سے ملایا گیا ہے۔",
+        "englishTranslation": "In its swiftness, this boat is like a glance; it went far away after leaving the circle of sight.",
+        "difficultWords": [
+          {
+            "term": "سبک روی",
+            "meaningUrdu": "تیز رفتاری"
+          },
+          {
+            "term": "حلقہ حدّ نظر",
+            "meaningUrdu": "دیکھنے کی حد"
+          }
+        ]
+      },
+      {
+        "verseIndex": 10,
+        "explanationUrdu": "انسانی زندگی کا سفر بھی اسی کشتی کی طرح ہے جو ابدیت کے سمندر میں نمودار ہوتی ہے اور پھر غائب ہو جاتی ہے۔",
+        "englishTranslation": "The ship of human life is moving just like this; it is born in the ocean of eternity just like this, and remains hidden just like this.",
+        "difficultWords": [
+          {
+            "term": "جہازِ زندگیِ",
+            "meaningUrdu": "زندگی کا جہاز"
+          },
+          {
+            "term": "ابَد",
+            "meaningUrdu": "ہمیشہ رہنے والا"
+          },
+          {
+            "term": "نہاں",
+            "meaningUrdu": "چھپا ہوا"
+          }
+        ]
+      },
+      {
+        "verseIndex": 11,
+        "explanationUrdu": "یہاں زندگی کی حقیقت بیان کی گئی ہے کہ وہ فنا نہیں ہوتی بلکہ صرف نظروں سے اوجھل ہو جاتی ہے۔",
+        "englishTranslation": "It never becomes acquainted with defeat; it hides from sight but it does not perish.",
+        "difficultWords": [
+          {
+            "term": "شکست",
+            "meaningUrdu": "ہار"
+          },
+          {
+            "term": "آشنا",
+            "meaningUrdu": "واقف"
+          },
+          {
+            "term": "فنا",
+            "meaningUrdu": "مٹ جانا"
+          }
+        ]
+      }
+    ],
+    "reflectionQuestion": "How does the poet use the imagery of the river and the boat to bridge the gap between physical observation and philosophical reflection on human existence?",
+    "takeaway": "The poem uses the serene setting of the Ravi river to contemplate the transient nature of life, suggesting that while physical forms may disappear from sight, the essence of existence remains eternal.",
+    "themes": [
+      "Nature",
+      "Transience of life",
+      "Eternity",
+      "Historical reflection",
+      "Spiritual contemplation"
+    ],
+    "historicalContext": {
+      "period": "1905ء تک",
+      "place": "Unknown",
+      "summaryUrdu": "یہ نظم بانگِ درا کے پہلے حصے میں شامل ہے جو علامہ اقبال کے ابتدائی دور کی شاعری پر مشتمل ہے۔",
+      "summaryEnglish": "This poem is included in the first part of Bang-e-Dara, which contains poetry from Allama Iqbal's early period.",
+      "confidence": "likely",
+      "sourceNote": "Context derived from the collection title provided in the source metadata."
+    },
+    "editorialWarnings": [
+      "The interpretation of 'Chagatai rider' as a specific historical reference is a common literary assumption but requires further historical verification regarding the specific site mentioned.",
+      "The philosophical link between the river's movement and human eternity is an interpretive reading and should not be treated as a literal statement of fact."
+    ]
+  }
+}

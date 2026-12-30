@@ -1,0 +1,213 @@
+{
+  "schemaVersion": 1,
+  "id": "bang-e-dra-part3-61",
+  "status": "draft",
+  "generatedAt": "2026-12-30T05:43:21.343Z",
+  "generator": {
+    "provider": "google-gemini-ai-studio",
+    "model": "gemini-3.1-flash-lite"
+  },
+  "usage": {
+    "source": "generateContent.usageMetadata",
+    "inputTokens": 907,
+    "cachedInputTokens": 0,
+    "outputTokens": 1284,
+    "thinkingTokens": 0,
+    "totalTokens": 2191
+  },
+  "cost": {
+    "currency": "USD",
+    "tier": "paid-standard",
+    "inputUsd": 0.00022675,
+    "uncachedInputUsd": 0.00022675,
+    "cachedInputUsd": 0,
+    "outputUsd": 0.001926,
+    "totalUsd": 0.00215275,
+    "rates": {
+      "inputPerMillionTokens": 0.25,
+      "cachedInputPerMillionTokens": 0.025,
+      "outputPerMillionTokens": 1.5,
+      "outputIncludesThinking": true
+    },
+    "pricingCheckedOn": "2026-06-25",
+    "pricingSourceUrl": "https://ai.google.dev/gemini-api/docs/pricing"
+  },
+  "source": {
+    "id": "bang-e-dra-part3-61",
+    "title": "پیوستہ رہ شجر سے، امیدِ بہار رکھ!",
+    "sourceUrl": "https://www.allamaiqbal.com/poetry.php?bookbup=22&conType=ur&lang=4&lang_code=ur&orderno=154",
+    "legacySourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bang/text/part03/61.htm",
+    "sequence": 154,
+    "section": {
+      "key": "part3",
+      "kind": "poem",
+      "collection": "بانگِ درا · حصہ سوم (۱۹۰۸ء سے)"
+    },
+    "collection": "بانگِ درا · حصہ سوم (۱۹۰۸ء سے)",
+    "sourceChecked": true,
+    "importStatus": "reviewed_against_iqbal_academy_html",
+    "reviewNotes": [
+      "Promoted from full-book Academy import for batch generation.",
+      "Generated explanation, translation, context, and word meanings still require editorial review before public use."
+    ],
+    "lineCount": 12,
+    "comparedLineCount": 12,
+    "verses": [
+      {
+        "lines": [
+          "ڈالی گئی جو فصلِ خزاں میں شَجر سے ٹُوٹ",
+          "مُمکن نہیں ہری ہو سحابِ بہار سے"
+        ]
+      },
+      {
+        "lines": [
+          "ہے لازوال عہدِ خزاں اُس کے واسطے",
+          "کچھ واسطہ نہیں ہے اُسے برگ و بار سے"
+        ]
+      },
+      {
+        "lines": [
+          "ہے تیرے گُلِستاں میں بھی فصلِ خزاں کا دَور",
+          "خالی ہے جیبِ گُل زرِ کامل عیار سے"
+        ]
+      },
+      {
+        "lines": [
+          "جو نغمہ‌زن تھے خَلوتِ اوراق میں طیور",
+          "رُخصت ہوئے ترے شجَرِ سایہ‌دار سے"
+        ]
+      },
+      {
+        "lines": [
+          "شاخِ بُریدہ سے سبق اندوز ہو کہ تُو",
+          "ناآشنا ہے قاعدۂ روزگار سے"
+        ]
+      },
+      {
+        "lines": [
+          "مِلّت کے ساتھ رابطۂ اُستوار رکھ",
+          "پیوستہ رہ شجَر سے، امیدِ بہار رکھ!"
+        ]
+      }
+    ],
+    "verification": {
+      "source": "Iqbal Academy Pakistan Unicode HTML",
+      "checkedOn": "2026-12-30",
+      "note": "Promoted from the full-book Academy import for batch generation."
+    }
+  },
+  "annotations": {
+    "verseAnnotations": [
+      {
+        "verseIndex": 0,
+        "explanationUrdu": "اس شعر میں شاعر ایک ٹوٹی ہوئی شاخ کی مثال دے کر سمجھا رہے ہیں کہ جو شاخ موسمِ خزاں میں درخت سے الگ ہو جائے، وہ بہار کے بادلوں کے برسنے کے باوجود دوبارہ ہری نہیں ہو سکتی۔",
+        "englishTranslation": "The branch that breaks from the tree in the autumn season, cannot possibly turn green again by the clouds of spring.",
+        "difficultWords": [
+          {
+            "term": "شَجر",
+            "meaningUrdu": "درخت"
+          },
+          {
+            "term": "سحابِ بہار",
+            "meaningUrdu": "بہار کے بادل"
+          }
+        ]
+      },
+      {
+        "verseIndex": 1,
+        "explanationUrdu": "جو شاخ درخت سے ٹوٹ چکی ہو، اس کے لیے خزاں کا دور ہمیشہ کے لیے قائم ہو جاتا ہے اور اسے پھولوں اور پھلوں سے کوئی تعلق نہیں رہتا۔",
+        "englishTranslation": "For it, the era of autumn is eternal; it has no connection left with leaves and fruits.",
+        "difficultWords": [
+          {
+            "term": "لازوال",
+            "meaningUrdu": "ہمیشہ رہنے والا"
+          },
+          {
+            "term": "برگ و بار",
+            "meaningUrdu": "پتے اور پھل"
+          }
+        ]
+      },
+      {
+        "verseIndex": 2,
+        "explanationUrdu": "شاعر یہاں مخاطب کو متنبہ کر رہے ہیں کہ تمہارے گلستاں (معاشرے) میں بھی خزاں کا دور ہے اور پھولوں کی جیبیں خالص سونے (یعنی حقیقی قدر و قیمت) سے خالی ہیں۔",
+        "englishTranslation": "In your garden too, there is a season of autumn; the flower's pocket is empty of pure gold.",
+        "difficultWords": [
+          {
+            "term": "گُلِستاں",
+            "meaningUrdu": "باغ"
+          },
+          {
+            "term": "زرِ کامل عیار",
+            "meaningUrdu": "کھرا سونا"
+          }
+        ]
+      },
+      {
+        "verseIndex": 3,
+        "explanationUrdu": "جو پرندے پہلے پتوں کی اوٹ میں بیٹھ کر گیت گاتے تھے، اب وہ تمہارے سایہ دار درخت سے رخصت ہو چکے ہیں، یعنی رونق ختم ہو گئی ہے۔",
+        "englishTranslation": "The birds that were singing in the solitude of the leaves, have departed from your shady tree.",
+        "difficultWords": [
+          {
+            "term": "نغمہ‌زن",
+            "meaningUrdu": "گانے والے"
+          },
+          {
+            "term": "خَلوتِ اوراق",
+            "meaningUrdu": "پتوں کی تنہائی"
+          }
+        ]
+      },
+      {
+        "verseIndex": 4,
+        "explanationUrdu": "شاعر نصیحت کرتے ہیں کہ ٹوٹی ہوئی شاخ سے سبق حاصل کرو، کیونکہ جو اس سے سبق نہیں لیتا وہ دنیا کے اصولوں سے ناواقف ہے۔",
+        "englishTranslation": "Learn a lesson from the severed branch, for you are unfamiliar with the rules of the world.",
+        "difficultWords": [
+          {
+            "term": "شاخِ بُریدہ",
+            "meaningUrdu": "کٹی ہوئی شاخ"
+          },
+          {
+            "term": "سبق اندوز",
+            "meaningUrdu": "سبق حاصل کرنے والا"
+          }
+        ]
+      },
+      {
+        "verseIndex": 5,
+        "explanationUrdu": "یہاں شاعر اپنی قوم کو نصیحت کر رہے ہیں کہ اپنی ملت کے ساتھ مضبوط تعلق قائم رکھو اور درخت سے جڑے رہو تاکہ بہار کی امید باقی رہے۔",
+        "englishTranslation": "Maintain a firm connection with the nation; remain attached to the tree, and keep hope for spring.",
+        "difficultWords": [
+          {
+            "term": "مِلّت",
+            "meaningUrdu": "قوم"
+          },
+          {
+            "term": "رابطۂ اُستوار",
+            "meaningUrdu": "مضبوط تعلق"
+          }
+        ]
+      }
+    ],
+    "reflectionQuestion": "How does the metaphor of a severed branch illustrate the importance of communal identity in Iqbal's philosophy?",
+    "takeaway": "Individual survival and growth are dependent on maintaining a strong, organic connection to one's community, just as a branch depends on the tree for life.",
+    "themes": [
+      "Community",
+      "Unity",
+      "Hope",
+      "Consequences of isolation"
+    ],
+    "historicalContext": {
+      "period": "1908ء سے",
+      "place": "Unknown",
+      "summaryUrdu": "یہ نظم بانگِ درا کے تیسرے حصے میں شامل ہے جو ۱۹۰۸ء کے بعد کے کلام پر مشتمل ہے۔",
+      "summaryEnglish": "This poem is included in the third part of Bang-e-Dara, which contains works from 1908 onwards.",
+      "confidence": "likely",
+      "sourceNote": "Context derived from the collection title provided in the source metadata."
+    },
+    "editorialWarnings": [
+      "The interpretation of 'millat' as 'nation' is a common reading but may vary based on specific ideological perspectives.",
+      "The poem's specific date of composition is not provided, only the collection's publication period."
+    ]
+  }
+}

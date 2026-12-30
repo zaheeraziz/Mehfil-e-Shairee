@@ -1,0 +1,443 @@
+{
+  "schemaVersion": 1,
+  "id": "bang-e-dra-part1-ghazal-09",
+  "status": "draft",
+  "generatedAt": "2026-12-30T05:15:05.245Z",
+  "generator": {
+    "provider": "google-gemini-ai-studio",
+    "model": "gemini-3.1-flash-lite"
+  },
+  "usage": {
+    "source": "generateContent.usageMetadata",
+    "inputTokens": 1369,
+    "cachedInputTokens": 0,
+    "outputTokens": 3104,
+    "thinkingTokens": 0,
+    "totalTokens": 4473
+  },
+  "cost": {
+    "currency": "USD",
+    "tier": "paid-standard",
+    "inputUsd": 0.00034225,
+    "uncachedInputUsd": 0.00034225,
+    "cachedInputUsd": 0,
+    "outputUsd": 0.004656,
+    "totalUsd": 0.00499825,
+    "rates": {
+      "inputPerMillionTokens": 0.25,
+      "cachedInputPerMillionTokens": 0.025,
+      "outputPerMillionTokens": 1.5,
+      "outputIncludesThinking": true
+    },
+    "pricingCheckedOn": "2026-06-25",
+    "pricingSourceUrl": "https://ai.google.dev/gemini-api/docs/pricing"
+  },
+  "source": {
+    "id": "bang-e-dra-part1-ghazal-09",
+    "title": "جنھیں مَیں ڈھُونڈتا تھا آسمانوں میں زمینوں میں",
+    "sourceUrl": "https://www.allamaiqbal.com/poetry.php?bookbup=22&conType=ur&lang=4&lang_code=ur&orderno=58",
+    "legacySourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bang/text/part01/ghazals/09.htm",
+    "sequence": 58,
+    "section": {
+      "key": "part1-ghazal",
+      "kind": "ghazal",
+      "collection": "بانگِ درا · حصہ اول (۱۹۰۵ء تک) · غزلیات"
+    },
+    "collection": "بانگِ درا · حصہ اول (۱۹۰۵ء تک) · غزلیات",
+    "sourceChecked": true,
+    "importStatus": "reviewed_against_iqbal_academy_html",
+    "reviewNotes": [
+      "Promoted from full-book Academy import for batch generation.",
+      "Generated explanation, translation, context, and word meanings still require editorial review before public use."
+    ],
+    "lineCount": 36,
+    "comparedLineCount": 36,
+    "verses": [
+      {
+        "lines": [
+          "جنھیں مَیں ڈھُونڈتا تھا آسمانوں میں زمینوں میں",
+          "وہ نکلے میرے ظلمت خانۂ دل کے مکینوں میں"
+        ]
+      },
+      {
+        "lines": [
+          "حقیقت اپنی آنکھوں پر نمایاں جب ہوئی اپنی",
+          "مکاں نکلا ہمارے خانۂ دل کے مکینوں میں"
+        ]
+      },
+      {
+        "lines": [
+          "اگر کچھ آشنا ہوتا مذاقِ جبَہہ سائی سے",
+          "تو سنگِ آستانِ کعبہ جا مِلتا جبینوں میں"
+        ]
+      },
+      {
+        "lines": [
+          "کبھی اپنا بھی نظّارہ کِیا ہے تو نے اے مجنوں",
+          "کہ لیلیٰ کی طرح تو خود بھی ہے محمل نشینوں میں"
+        ]
+      },
+      {
+        "lines": [
+          "مہینے وصل کے گھڑیوں کی صورت اُڑتے جاتے ہیں",
+          "مگر گھڑیاں جُدائی کی گزرتی ہیں مہینوں میں"
+        ]
+      },
+      {
+        "lines": [
+          "مجھے روکے گا تُو اے ناخدا کیا غرق ہونے سے",
+          "کہ جن کو ڈوبنا ہو، ڈوب جاتے ہیں سفینوں میں"
+        ]
+      },
+      {
+        "lines": [
+          "چھُپایا حُسن کو اپنے کلیم اللہ سے جس نے",
+          "وہی ناز آفریں ہے جلوہ پیرا نازنینوں میں"
+        ]
+      },
+      {
+        "lines": [
+          "جلا سکتی ہے شمعِ کشتہ کو موجِ نفَس ان کی",
+          "الٰہی! کیا چھُپا ہوتا ہے اہل دل کے سینوں میں"
+        ]
+      },
+      {
+        "lines": [
+          "تمنّا دردِ دل کی ہو تو کر خدمت فقیروں کی",
+          "نہیں ملتا یہ گوہر بادشاہوں کے خزینوں میں"
+        ]
+      },
+      {
+        "lines": [
+          "نہ پُوچھ ان خرقہ پوشوں کی، ارادت ہو تو دیکھ ان کو",
+          "یدِ بیضا لیے بیٹھے ہیں اپنی آستینوں میں"
+        ]
+      },
+      {
+        "lines": [
+          "ترستی ہے نگاہِ نارسا جس کے نظارے کو",
+          "وہ رونق انجمن کی ہے انھی خلوت گزینوں میں"
+        ]
+      },
+      {
+        "lines": [
+          "کسی ایسے شرر سے پھُونک اپنے خرمنِ دل کو",
+          "کہ خورشیدِ قیامت بھی ہو تیرے خوشہ چینوں میں"
+        ]
+      },
+      {
+        "lines": [
+          "محبّت کے لیے دل ڈھُونڈ کوئی ٹُوٹنے والا",
+          "یہ وہ مے ہے جسے رکھتے ہیں نازک آبگینوں میں"
+        ]
+      },
+      {
+        "lines": [
+          "سراپا حُسن بن جاتا ہے جس کے حُسن کا عاشق",
+          "بھلا اے دل حسیں ایسا بھی ہے کوئی حسیِنوں میں"
+        ]
+      },
+      {
+        "lines": [
+          "پھڑک اُٹھّا کوئی تیری ادائے ’مَا عَرَفْنا‘ پر",
+          "ترا رُتبہ رہا بڑھ چڑھ کے سب ناز آفرینوں میں"
+        ]
+      },
+      {
+        "lines": [
+          "نمایاں ہو کے دِکھلا دے کبھی ان کو جمال اپنا",
+          "بہت مدّت سے چرچے ہیں ترے باریک بینوں میں"
+        ]
+      },
+      {
+        "lines": [
+          "خموش اے دل!، بھری محفل میں چِلّانا نہیں اچھّا",
+          "ادب پہلا قرینہ ہے محبّت کے قرینوں میں"
+        ]
+      },
+      {
+        "lines": [
+          "بُرا سمجھوں انھیں، مجھ سے تو ایسا ہو نہیں سکتا",
+          "کہ میں خود بھی تو ہوں اقبالؔ اپنے نُکتہ چینوں میں"
+        ]
+      }
+    ],
+    "verification": {
+      "source": "Iqbal Academy Pakistan Unicode HTML",
+      "checkedOn": "2026-12-30",
+      "note": "Promoted from the full-book Academy import for batch generation."
+    }
+  },
+  "annotations": {
+    "verseAnnotations": [
+      {
+        "verseIndex": 0,
+        "explanationUrdu": "شاعر کہتا ہے کہ جن محبوب یا حقیقت کی تلاش میں وہ زمین و آسمان کی خاک چھانتا رہا، وہ دراصل اس کے اپنے دل کے تاریک گوشوں میں موجود تھے۔",
+        "englishTranslation": "Those whom I used to search for in the heavens and in the earths, they turned out to be the dwellers of my own dark house of the heart.",
+        "difficultWords": [
+          {
+            "term": "ظلمت خانۂ دل",
+            "meaningUrdu": "دل کا تاریک گھر"
+          },
+          {
+            "term": "مکینوں",
+            "meaningUrdu": "رہنے والے"
+          }
+        ]
+      },
+      {
+        "verseIndex": 1,
+        "explanationUrdu": "جب اپنی حقیقت خود پر آشکار ہوئی تو معلوم ہوا کہ جس مقام کی تلاش تھی، وہ بھی اسی دل کے اندر ہی موجود تھا۔",
+        "englishTranslation": "When my own reality became manifest to my eyes, the destination turned out to be among the dwellers of my house of the heart.",
+        "difficultWords": [
+          {
+            "term": "نمایاں",
+            "meaningUrdu": "ظاہر"
+          },
+          {
+            "term": "مکاں",
+            "meaningUrdu": "جگہ یا ٹھکانہ"
+          }
+        ]
+      },
+      {
+        "verseIndex": 2,
+        "explanationUrdu": "اگر انسان سجدہ کرنے کے حقیقی ذوق سے واقف ہوتا تو اسے کعبے کے پتھروں میں سر رگڑنے کی ضرورت نہ پڑتی، بلکہ وہ خود کو ہی سجدہ گاہ بنا لیتا۔",
+        "englishTranslation": "If one were familiar with the taste of prostration, then the stone of the threshold of the Kaaba would have met with the foreheads.",
+        "difficultWords": [
+          {
+            "term": "مذاقِ جبَہہ سائی",
+            "meaningUrdu": "سجدہ کرنے کا ذوق"
+          },
+          {
+            "term": "سنگِ آستانِ کعبہ",
+            "meaningUrdu": "کعبے کی چوکھٹ کا پتھر"
+          }
+        ]
+      },
+      {
+        "verseIndex": 3,
+        "explanationUrdu": "شاعر خود سے مخاطب ہے کہ اے مجنوں، کیا کبھی تو نے خود کو بھی دیکھا ہے؟ تو لیلیٰ کی طرح خود بھی محمل میں سوار ہے۔",
+        "englishTranslation": "Have you ever looked at yourself, O Majnun, that like Laila, you yourself are also among those seated in the litter?",
+        "difficultWords": [
+          {
+            "term": "محمل نشینوں",
+            "meaningUrdu": "اونٹ پر سوار ہونے والے"
+          }
+        ]
+      },
+      {
+        "verseIndex": 4,
+        "explanationUrdu": "وصل کے لمحات اتنی تیزی سے گزرتے ہیں جیسے گھڑیاں ہوں، مگر جدائی کا وقت بہت طویل محسوس ہوتا ہے۔",
+        "englishTranslation": "The months of union fly away like moments, but the moments of separation pass in months.",
+        "difficultWords": [
+          {
+            "term": "وصل",
+            "meaningUrdu": "ملاپ"
+          }
+        ]
+      },
+      {
+        "verseIndex": 5,
+        "explanationUrdu": "ناخدا (ملاح) کو مخاطب کر کے کہا گیا ہے کہ وہ ڈوبنے سے کیا روکے گا، کیونکہ جن کی قسمت میں ڈوبنا ہے وہ کشتیوں میں بھی ڈوب جاتے ہیں۔",
+        "englishTranslation": "What will you stop me from drowning, O boatman, for those who are destined to drown, drown even in ships.",
+        "difficultWords": [
+          {
+            "term": "ناخدا",
+            "meaningUrdu": "ملاح"
+          },
+          {
+            "term": "سفینوں",
+            "meaningUrdu": "کشتیوں"
+          }
+        ]
+      },
+      {
+        "verseIndex": 6,
+        "explanationUrdu": "جس ذات نے حضرت موسیٰ (کلیم اللہ) سے اپنا حسن چھپایا، وہی ناز آفریں آج حسینوں میں جلوہ گر ہے۔",
+        "englishTranslation": "The one who hid His beauty from the Interlocutor of God (Moses), the same beauty-bestower is manifest among the beautiful ones.",
+        "difficultWords": [
+          {
+            "term": "کلیم اللہ",
+            "meaningUrdu": "حضرت موسیٰ علیہ السلام"
+          },
+          {
+            "term": "جلوہ پیرا",
+            "meaningUrdu": "ظاہر ہونے والا"
+          }
+        ]
+      },
+      {
+        "verseIndex": 7,
+        "explanationUrdu": "اہلِ دل کے سینوں میں ایسی کیا چیز چھپی ہے کہ ان کی سانسوں کی لہر بجھی ہوئی شمع کو بھی دوبارہ روشن کر سکتی ہے۔",
+        "englishTranslation": "Their wave of breath can ignite a dead candle; O God! what is hidden in the chests of the people of the heart?",
+        "difficultWords": [
+          {
+            "term": "شمعِ کشتہ",
+            "meaningUrdu": "بجھی ہوئی شمع"
+          },
+          {
+            "term": "موجِ نفَس",
+            "meaningUrdu": "سانس کی لہر"
+          }
+        ]
+      },
+      {
+        "verseIndex": 8,
+        "explanationUrdu": "اگر دل کا درد چاہیے تو فقیروں کی خدمت کرو، کیونکہ یہ قیمتی گوہر بادشاہوں کے خزانے میں نہیں ملتا۔",
+        "englishTranslation": "If you desire the pain of the heart, then serve the dervishes; this jewel is not found in the treasures of kings.",
+        "difficultWords": [
+          {
+            "term": "گوہر",
+            "meaningUrdu": "موتی"
+          },
+          {
+            "term": "خزینوں",
+            "meaningUrdu": "خزانوں"
+          }
+        ]
+      },
+      {
+        "verseIndex": 9,
+        "explanationUrdu": "ان فقیروں (خرقہ پوشوں) کی ظاہری حالت نہ دیکھو، اگر عقیدت ہو تو دیکھو کہ وہ اپنی آستینوں میں یدِ بیضا (معجزہ) چھپائے بیٹھے ہیں۔",
+        "englishTranslation": "Do not ask about these dervishes, if you have devotion then look at them; they are sitting with the 'White Hand' (miracle) in their sleeves.",
+        "difficultWords": [
+          {
+            "term": "خرقہ پوشوں",
+            "meaningUrdu": "فقیر"
+          },
+          {
+            "term": "یدِ بیضا",
+            "meaningUrdu": "حضرت موسیٰ کا معجزہ"
+          }
+        ]
+      },
+      {
+        "verseIndex": 10,
+        "explanationUrdu": "جس کے نظارے کے لیے ہر نگاہ ترستی ہے، وہ رونق دراصل انہی خلوت نشینوں کے پاس ہے۔",
+        "englishTranslation": "The one for whose sight the short-sighted eye yearns, that splendor of the assembly is among these recluses.",
+        "difficultWords": [
+          {
+            "term": "نگاہِ نارسا",
+            "meaningUrdu": "کمزور نظر"
+          },
+          {
+            "term": "خلوت گزینوں",
+            "meaningUrdu": "تنہائی پسند"
+          }
+        ]
+      },
+      {
+        "verseIndex": 11,
+        "explanationUrdu": "اپنے دل کے کھیت کو ایسی آگ سے جلاؤ کہ قیامت کا سورج بھی تمہارے خوشہ چینوں (پیروکاروں) میں شامل ہو جائے۔",
+        "englishTranslation": "Burn your harvest of the heart with such a spark, that even the sun of resurrection may be among your gleaners.",
+        "difficultWords": [
+          {
+            "term": "شرر",
+            "meaningUrdu": "چنگاری"
+          },
+          {
+            "term": "خرمنِ دل",
+            "meaningUrdu": "دل کی فصل"
+          }
+        ]
+      },
+      {
+        "verseIndex": 12,
+        "explanationUrdu": "محبت کے لیے ایسا دل تلاش کرو جو ٹوٹنے کی صلاحیت رکھتا ہو، کیونکہ یہ شراب نازک آبگینوں (شیشوں) میں ہی رکھی جاتی ہے۔",
+        "englishTranslation": "For love, find a heart that is capable of breaking; this is the wine that is kept in delicate glass vessels.",
+        "difficultWords": [
+          {
+            "term": "آبگینوں",
+            "meaningUrdu": "شیشوں"
+          }
+        ]
+      },
+      {
+        "verseIndex": 13,
+        "explanationUrdu": "جس کے حسن کا عاشق سراپا حسن بن جائے، کیا حسینوں میں کوئی ایسا بھی ہے؟",
+        "englishTranslation": "The one whose lover becomes all beauty, tell me O heart, is there any such person among the beautiful ones?",
+        "difficultWords": [
+          {
+            "term": "سراپا",
+            "meaningUrdu": "مکمل طور پر"
+          }
+        ]
+      },
+      {
+        "verseIndex": 14,
+        "explanationUrdu": "تیری 'ما عرفنا' (ہم نے تجھے نہیں پہچانا) کی ادا پر کوئی پھڑک اٹھا، تیرا رتبہ سب ناز کرنے والوں میں بلند رہا۔",
+        "englishTranslation": "Someone fluttered at your expression of 'we have not known you'; your status remained higher than all the beauty-bestowers.",
+        "difficultWords": [
+          {
+            "term": "ادائے",
+            "meaningUrdu": "انداز"
+          },
+          {
+            "term": "رُتبہ",
+            "meaningUrdu": "درجہ"
+          }
+        ]
+      },
+      {
+        "verseIndex": 15,
+        "explanationUrdu": "کبھی اپنا جمال دکھا دے، کیونکہ باریک بین لوگ بہت عرصے سے تیرے چرچے کر رہے ہیں۔",
+        "englishTranslation": "By becoming manifest, show them your beauty sometime; for a long time there have been discussions about you among the keen-sighted.",
+        "difficultWords": [
+          {
+            "term": "جمال",
+            "meaningUrdu": "خوبصورتی"
+          },
+          {
+            "term": "باریک بینوں",
+            "meaningUrdu": "گہرائی سے دیکھنے والے"
+          }
+        ]
+      },
+      {
+        "verseIndex": 16,
+        "explanationUrdu": "اے دل خاموش رہ، محفل میں شور مچانا اچھا نہیں، کیونکہ محبت کے آداب میں ادب سب سے پہلا قرینہ ہے۔",
+        "englishTranslation": "Be silent, O heart! It is not good to shout in a full assembly; politeness is the first rule among the rules of love.",
+        "difficultWords": [
+          {
+            "term": "قرینہ",
+            "meaningUrdu": "طریقہ"
+          }
+        ]
+      },
+      {
+        "verseIndex": 17,
+        "explanationUrdu": "میں ان نکتہ چینوں کو برا کیسے سمجھوں، کیونکہ میں خود بھی تو اقبالؔ ان میں شامل ہوں۔",
+        "englishTranslation": "How can I consider them bad, it is not possible for me; for I myself am also among those who criticize me, O Iqbal.",
+        "difficultWords": [
+          {
+            "term": "نُکتہ چینوں",
+            "meaningUrdu": "اعتراض کرنے والے"
+          }
+        ]
+      }
+    ],
+    "reflectionQuestion": "How does the poet reconcile the external search for the divine with the internal realization of the heart?",
+    "takeaway": "The poem emphasizes that true spiritual discovery often requires looking inward rather than outward, and that humility and ادب (etiquette) are essential in the path of love.",
+    "themes": [
+      "Self-realization",
+      "Divine love",
+      "Humility",
+      "The nature of the heart",
+      "Spiritual devotion"
+    ],
+    "historicalContext": {
+      "period": "1905ء تک",
+      "place": "Unknown",
+      "summaryUrdu": "یہ غزل علامہ اقبال کی کتاب 'بانگِ درا' کے پہلے حصے میں شامل ہے، جو ۱۹۰۵ء تک کی تخلیقات پر مشتمل ہے۔",
+      "summaryEnglish": "This ghazal is included in the first part of Allama Iqbal's collection 'Bang-e-Dara', which contains works written up to 1905.",
+      "confidence": "likely",
+      "sourceNote": "Context derived from the collection title 'بانگِ درا · حصہ اول (۱۹۰۵ء تک)'."
+    },
+    "editorialWarnings": [
+      "The interpretation of 'ما عرفنا' as a specific spiritual state is a common literary reading but remains subjective.",
+      "The identification of 'مکینوں' as purely internal is one of several possible readings of the metaphor.",
+      "The historical context is based on the collection publication date; the specific date of composition for this ghazal is not explicitly provided in the source."
+    ]
+  }
+}

@@ -1,0 +1,136 @@
+{
+  "schemaVersion": 1,
+  "id": "bang-e-dra-part3-zarifana-14",
+  "status": "draft",
+  "generatedAt": "2026-12-30T05:51:24.490Z",
+  "generator": {
+    "provider": "google-gemini-ai-studio",
+    "model": "gemini-3.1-flash-lite"
+  },
+  "usage": {
+    "source": "generateContent.usageMetadata",
+    "inputTokens": 792,
+    "cachedInputTokens": 0,
+    "outputTokens": 743,
+    "thinkingTokens": 0,
+    "totalTokens": 1535
+  },
+  "cost": {
+    "currency": "USD",
+    "tier": "paid-standard",
+    "inputUsd": 0.000198,
+    "uncachedInputUsd": 0.000198,
+    "cachedInputUsd": 0,
+    "outputUsd": 0.0011145,
+    "totalUsd": 0.0013125,
+    "rates": {
+      "inputPerMillionTokens": 0.25,
+      "cachedInputPerMillionTokens": 0.025,
+      "outputPerMillionTokens": 1.5,
+      "outputIncludesThinking": true
+    },
+    "pricingCheckedOn": "2026-06-25",
+    "pricingSourceUrl": "https://ai.google.dev/gemini-api/docs/pricing"
+  },
+  "source": {
+    "id": "bang-e-dra-part3-zarifana-14",
+    "title": "ہندوستاں میں جزوِ حکومت ہیں کونسلیں",
+    "sourceUrl": "https://www.allamaiqbal.com/poetry.php?bookbup=22&conType=ur&lang=4&lang_code=ur&orderno=185",
+    "legacySourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bang/text/part03/Zarifana/14.htm",
+    "sequence": 185,
+    "section": {
+      "key": "part3-zarifana",
+      "kind": "zarifana",
+      "collection": "بانگِ درا · حصہ سوم (۱۹۰۸ء سے) · ظریفانہ"
+    },
+    "collection": "بانگِ درا · حصہ سوم (۱۹۰۸ء سے) · ظریفانہ",
+    "sourceChecked": true,
+    "importStatus": "reviewed_against_iqbal_academy_html",
+    "reviewNotes": [
+      "Promoted from full-book Academy import for batch generation.",
+      "Generated explanation, translation, context, and word meanings still require editorial review before public use."
+    ],
+    "lineCount": 4,
+    "comparedLineCount": 4,
+    "verses": [
+      {
+        "lines": [
+          "ہندوستاں میں جزوِ حکومت ہیں کونسلیں",
+          "آغاز ہے ہمارے سیاسی کمال کا"
+        ]
+      },
+      {
+        "lines": [
+          "ہم تو فقیر تھے ہی، ہمارا تو کام تھا",
+          "سِیکھیں سلیقہ اب اُمَرا بھی ’سوال‘ کا"
+        ]
+      }
+    ],
+    "verification": {
+      "source": "Iqbal Academy Pakistan Unicode HTML",
+      "checkedOn": "2026-12-30",
+      "note": "Promoted from the full-book Academy import for batch generation."
+    }
+  },
+  "annotations": {
+    "verseAnnotations": [
+      {
+        "verseIndex": 0,
+        "explanationUrdu": "اس شعر میں شاعر طنزیہ انداز میں کونسلوں کے قیام پر تبصرہ کر رہے ہیں۔ ایسا لگتا ہے کہ وہ سیاسی نظام میں ان کونسلوں کی شمولیت کو ایک نئے دور کا آغاز قرار دے رہے ہیں، جس میں طنز کا پہلو نمایاں ہے۔",
+        "englishTranslation": "In India, councils are a part of the government; it is the beginning of our political perfection.",
+        "difficultWords": [
+          {
+            "term": "جزوِ حکومت",
+            "meaningUrdu": "حکومت کا حصہ"
+          },
+          {
+            "term": "سیاسی کمال",
+            "meaningUrdu": "سیاست میں مہارت یا عروج"
+          }
+        ]
+      },
+      {
+        "verseIndex": 1,
+        "explanationUrdu": "شاعر یہاں سماجی طبقوں کے رویے پر طنز کرتے ہیں۔ وہ کہتے ہیں کہ مانگنا تو فقیروں کا کام تھا، لیکن اب کونسلوں کے نظام میں امیر طبقہ بھی سوال کرنے (مطالبے کرنے) کا طریقہ سیکھ رہا ہے۔",
+        "englishTranslation": "We were beggars anyway, it was our job; let the nobles now learn the etiquette of 'asking'.",
+        "difficultWords": [
+          {
+            "term": "فقیر",
+            "meaningUrdu": "مانگنے والا"
+          },
+          {
+            "term": "سلیقہ",
+            "meaningUrdu": "طریقہ یا ڈھنگ"
+          },
+          {
+            "term": "اُمَرا",
+            "meaningUrdu": "امیر لوگ"
+          },
+          {
+            "term": "سوال",
+            "meaningUrdu": "مانگنا یا مطالبہ کرنا"
+          }
+        ]
+      }
+    ],
+    "reflectionQuestion": "How does the poet use the concept of 'begging' to critique the political participation of the elite class in the colonial council system?",
+    "takeaway": "The poem employs irony to highlight the shift in political culture, suggesting that the formalization of political demands in councils has turned even the elite into petitioners.",
+    "themes": [
+      "Political Satire",
+      "Colonial Governance",
+      "Social Critique"
+    ],
+    "historicalContext": {
+      "period": "1908 onwards",
+      "place": "Unknown",
+      "summaryUrdu": "یہ نظم بانگِ درا کے تیسرے حصے 'ظریفانہ' میں شامل ہے، جو ۱۹۰۸ء کے بعد کی تخلیقات پر مشتمل ہے۔",
+      "summaryEnglish": "This poem is included in the third part of Bang-e-Dara titled 'Zarifana', which contains works from 1908 onwards.",
+      "confidence": "likely",
+      "sourceNote": "Context derived from the collection title and publication metadata provided in the source."
+    },
+    "editorialWarnings": [
+      "The interpretation of 'political perfection' (سیاسی کمال) as ironic is a common literary reading but remains an interpretation.",
+      "The specific historical councils referred to are not explicitly named in the text; historical context is inferred from the collection's general timeframe."
+    ]
+  }
+}

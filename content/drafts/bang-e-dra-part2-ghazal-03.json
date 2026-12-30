@@ -1,0 +1,393 @@
+{
+  "schemaVersion": 1,
+  "id": "bang-e-dra-part2-ghazal-03",
+  "status": "draft",
+  "generatedAt": "2026-12-30T05:23:12.901Z",
+  "generator": {
+    "provider": "google-gemini-ai-studio",
+    "model": "gemini-3.1-flash-lite"
+  },
+  "usage": {
+    "source": "generateContent.usageMetadata",
+    "inputTokens": 1280,
+    "cachedInputTokens": 0,
+    "outputTokens": 2795,
+    "thinkingTokens": 0,
+    "totalTokens": 4075
+  },
+  "cost": {
+    "currency": "USD",
+    "tier": "paid-standard",
+    "inputUsd": 0.00032,
+    "uncachedInputUsd": 0.00032,
+    "cachedInputUsd": 0,
+    "outputUsd": 0.0041925,
+    "totalUsd": 0.0045125,
+    "rates": {
+      "inputPerMillionTokens": 0.25,
+      "cachedInputPerMillionTokens": 0.025,
+      "outputPerMillionTokens": 1.5,
+      "outputIncludesThinking": true
+    },
+    "pricingCheckedOn": "2026-06-25",
+    "pricingSourceUrl": "https://ai.google.dev/gemini-api/docs/pricing"
+  },
+  "source": {
+    "id": "bang-e-dra-part2-ghazal-03",
+    "title": "زمانہ دیکھے گا جب مرے دل سے محشر اُٹھّے گا گفتگو کا",
+    "sourceUrl": "https://www.allamaiqbal.com/poetry.php?bookbup=22&conType=ur&lang=4&lang_code=ur&orderno=89",
+    "legacySourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bang/text/part02/Ghazals/03.htm",
+    "sequence": 89,
+    "section": {
+      "key": "part2-ghazal",
+      "kind": "ghazal",
+      "collection": "بانگِ درا · حصہ دوم (۱۹۰۵ء سے ۱۹۰۸ء تک) · غزلیات"
+    },
+    "collection": "بانگِ درا · حصہ دوم (۱۹۰۵ء سے ۱۹۰۸ء تک) · غزلیات",
+    "sourceChecked": true,
+    "importStatus": "reviewed_against_iqbal_academy_html",
+    "reviewNotes": [
+      "Promoted from full-book Academy import for batch generation.",
+      "Generated explanation, translation, context, and word meanings still require editorial review before public use."
+    ],
+    "lineCount": 26,
+    "comparedLineCount": 26,
+    "verses": [
+      {
+        "lines": [
+          "زمانہ دیکھے گا جب مرے دل سے محشر اُٹھّے گا گفتگو کا",
+          "مری خموشی نہیں ہے، گویا مزار ہے حرفِ آرزو کا"
+        ]
+      },
+      {
+        "lines": [
+          "جو موجِ دریا لگی یہ کہنے، سفر سے قائم ہے شان میری",
+          "گُہر یہ بولا صدف نشینی ہے مجھ کو سامان آبرو کا"
+        ]
+      },
+      {
+        "lines": [
+          "نہ ہو طبیعت ہی جن کی قابل، وہ تربیت سے نہیں سنورتے",
+          "ہُوا نہ سرسبز رہ کے پانی میں عکس سروِ کنارِ جُو کا"
+        ]
+      },
+      {
+        "lines": [
+          "کوئی دل ایسا نظر نہ آیا نہ جس میں خوابیدہ ہو تمنّا",
+          "الٰہی تیرا جہان کیا ہے، نگار خانہ ہے آرزو کا"
+        ]
+      },
+      {
+        "lines": [
+          "کھُلا یہ مر کر کہ زندگی اپنی تھی طلسمِ ہوَس سراپا",
+          "جسے سمجھتے تھے جسمِ خاکی، غُبار تھا کُوئے آرزو کا"
+        ]
+      },
+      {
+        "lines": [
+          "اگر کوئی شے نہیں ہے پنہاں تو کیوں سراپا تلاش ہوں میں",
+          "نِگہ کو نظّارے کی تمنا ہے، دل کو سودا ہے جُستجو کا"
+        ]
+      },
+      {
+        "lines": [
+          "چمن میں گُلچیں سے غنچہ کہتا تھا، اتنا بیدرد کیوں ہے انساں",
+          "تری نگاہوں میں ہے تبسّم شکستہ ہونا مرے سبو کا"
+        ]
+      },
+      {
+        "lines": [
+          "ریاضِ ہستی کے ذرّے ذرّے سے ہے محبّت کا جلوہ پیدا",
+          "حقیقتِ گُل کو تُو جو سمجھے تو یہ بھی پیماں ہے رنگ و بو کا"
+        ]
+      },
+      {
+        "lines": [
+          "تمام مضموں مرے پرانے، کلام میرا خطا سراپا",
+          "ہُنر کوئی دیکھتا ہے مجھ میں تو عیب ہے میرے عیب جُو کا"
+        ]
+      },
+      {
+        "lines": [
+          "سپاس شرطِ ادب ہے ورنہ کرم ترا ہے ستم سے بڑھ کر",
+          "ذرا سا اک دل دیا ہے، وہ بھی فریب خوردہ ہے آرزو کا"
+        ]
+      },
+      {
+        "lines": [
+          "کمالِ وحدت عیاں ہے ایسا کہ نوکِ نشتر سے تُو جو چھیڑے",
+          "یقیں ہے مجھ کو گرے رگِ گُل سے قطرہ انسان کے لہُو کا"
+        ]
+      },
+      {
+        "lines": [
+          "گیا ہے تقلید کا زمانہ، مجاز رختِ سفر اُٹھائے",
+          "ہوئی حقیقت ہی جب نمایاں تو کس کو یارا ہے گفتگو کا"
+        ]
+      },
+      {
+        "lines": [
+          "جو گھر سے اقبالؔ دور ہُوں میں، تو ہوں نہ مُحزوں عزیز میرے",
+          "مثالِ گوہر وطن کی فرقت کمال ہے میری آبرو کا"
+        ]
+      }
+    ],
+    "verification": {
+      "source": "Iqbal Academy Pakistan Unicode HTML",
+      "checkedOn": "2026-12-30",
+      "note": "Promoted from the full-book Academy import for batch generation."
+    }
+  },
+  "annotations": {
+    "verseAnnotations": [
+      {
+        "verseIndex": 0,
+        "explanationUrdu": "شاعر کہتا ہے کہ میری خاموشی دراصل میرے اندر چھپے ہوئے جذبات اور خیالات کا ایک مزار ہے، جب یہ جذبات باہر آئیں گے تو ایک طوفانِ گفتگو برپا ہوگا۔",
+        "englishTranslation": "The world will see when from my heart a tumult of discourse will arise; my silence is not mere silence, it is as if it were a tomb for the word of desire.",
+        "difficultWords": [
+          {
+            "term": "محشر",
+            "meaningUrdu": "قیامت، ہنگامہ"
+          },
+          {
+            "term": "مزار",
+            "meaningUrdu": "قبر"
+          },
+          {
+            "term": "حرفِ آرزو",
+            "meaningUrdu": "خواہش کا لفظ"
+          }
+        ]
+      },
+      {
+        "verseIndex": 1,
+        "explanationUrdu": "دریا کی موج سفر میں اپنی شان دیکھتی ہے، جبکہ موتی کا ماننا ہے کہ صدف (سیپی) کے اندر چھپے رہنا ہی اس کی عزت کا باعث ہے۔",
+        "englishTranslation": "The wave of the river began to say, 'My glory is established by travel'; the pearl spoke, 'Remaining within the shell is the means of my honor.'",
+        "difficultWords": [
+          {
+            "term": "موجِ دریا",
+            "meaningUrdu": "دریا کی لہر"
+          },
+          {
+            "term": "گُہر",
+            "meaningUrdu": "موتی"
+          },
+          {
+            "term": "صدف نشینی",
+            "meaningUrdu": "سیپی میں رہنا"
+          }
+        ]
+      },
+      {
+        "verseIndex": 2,
+        "explanationUrdu": "جو لوگ فطری طور پر سیکھنے کی صلاحیت نہیں رکھتے، ان پر تربیت کا کوئی اثر نہیں ہوتا، جیسے پانی کے کنارے اگنے والا سرو کا درخت پانی میں عکس ہونے کے باوجود سرسبز نہیں ہوتا۔",
+        "englishTranslation": "Those whose nature is not capable, they do not improve with training; the reflection of the cypress on the riverbank did not become green even while staying in the water.",
+        "difficultWords": [
+          {
+            "term": "قابل",
+            "meaningUrdu": "صلاحیت رکھنے والا"
+          },
+          {
+            "term": "سروِ کنارِ جُو",
+            "meaningUrdu": "ندی کے کنارے کا سرو کا درخت"
+          }
+        ]
+      },
+      {
+        "verseIndex": 3,
+        "explanationUrdu": "شاعر پوری دنیا کو خواہشات کا ایک نگار خانہ قرار دیتا ہے کیونکہ ہر دل میں کوئی نہ کوئی تمنا سوئی ہوئی ہے۔",
+        "englishTranslation": "I did not see any heart in which a desire was not sleeping; O God, what is Your world? It is a picture gallery of desire.",
+        "difficultWords": [
+          {
+            "term": "خوابیدہ",
+            "meaningUrdu": "سوئی ہوئی"
+          },
+          {
+            "term": "نگار خانہ",
+            "meaningUrdu": "تصویروں کا گھر"
+          }
+        ]
+      },
+      {
+        "verseIndex": 4,
+        "explanationUrdu": "موت کے بعد یہ حقیقت کھلی کہ زندگی محض خواہشات کا ایک طلسم تھی اور جسے ہم جسم سمجھتے تھے وہ دراصل خواہشات کی خاک تھی۔",
+        "englishTranslation": "It was revealed after death that our life was entirely a magic of desire; what we considered a physical body was dust from the street of desire.",
+        "difficultWords": [
+          {
+            "term": "طلسمِ ہوَس",
+            "meaningUrdu": "خواہش کا جادو"
+          },
+          {
+            "term": "جسمِ خاکی",
+            "meaningUrdu": "مٹی کا جسم"
+          },
+          {
+            "term": "کُوئے آرزو",
+            "meaningUrdu": "خواہش کی گلی"
+          }
+        ]
+      },
+      {
+        "verseIndex": 5,
+        "explanationUrdu": "اگر کائنات میں کوئی چیز چھپی ہوئی نہیں ہے تو پھر میں کیوں تلاش میں سرگرداں ہوں؟ میری آنکھیں نظارے کی متلاشی ہیں اور دل جستجو کا سودا رکھتا ہے۔",
+        "englishTranslation": "If there is nothing hidden, then why am I a search from head to toe? The eye desires a sight, and the heart has a passion for the quest.",
+        "difficultWords": [
+          {
+            "term": "پنہاں",
+            "meaningUrdu": "چھپا ہوا"
+          },
+          {
+            "term": "سراپا",
+            "meaningUrdu": "سر سے پاؤں تک"
+          },
+          {
+            "term": "سودا",
+            "meaningUrdu": "جنون"
+          }
+        ]
+      },
+      {
+        "verseIndex": 6,
+        "explanationUrdu": "کلی گلچیں (پھول توڑنے والے) سے پوچھتی ہے کہ انسان اتنا بے درد کیوں ہے کہ اسے میرے ٹوٹنے میں بھی مسکراہٹ نظر آتی ہے۔",
+        "englishTranslation": "In the garden, the bud said to the flower-picker, 'Why is man so heartless? In your eyes, there is a smile at the breaking of my cup.'",
+        "difficultWords": [
+          {
+            "term": "گُلچیں",
+            "meaningUrdu": "پھول توڑنے والا"
+          },
+          {
+            "term": "تبسّم",
+            "meaningUrdu": "مسکراہٹ"
+          },
+          {
+            "term": "سبو",
+            "meaningUrdu": "پیالہ"
+          }
+        ]
+      },
+      {
+        "verseIndex": 7,
+        "explanationUrdu": "دنیا کے ہر ذرے میں محبت کا جلوہ ہے، اگر تم پھول کی حقیقت کو سمجھو تو یہ رنگ و بو کا ایک عہد ہے۔",
+        "englishTranslation": "From every particle of the garden of existence, the manifestation of love is apparent; if you understand the reality of the flower, then this too is a covenant of color and scent.",
+        "difficultWords": [
+          {
+            "term": "ریاضِ ہستی",
+            "meaningUrdu": "زندگی کا باغ"
+          },
+          {
+            "term": "پیماں",
+            "meaningUrdu": "عہد، وعدہ"
+          }
+        ]
+      },
+      {
+        "verseIndex": 8,
+        "explanationUrdu": "شاعر اپنی عاجزی کا اظہار کرتے ہوئے کہتا ہے کہ میرا کلام پرانا اور خطاؤں سے بھرا ہے، اگر کوئی اس میں ہنر دیکھتا ہے تو یہ دیکھنے والے کی اپنی نظر کا عیب ہے۔",
+        "englishTranslation": "All my themes are old, my speech is entirely error; if anyone sees art in me, then it is a fault of my fault-finder.",
+        "difficultWords": [
+          {
+            "term": "مضموں",
+            "meaningUrdu": "موضوعات"
+          },
+          {
+            "term": "خطا سراپا",
+            "meaningUrdu": "مکمل غلطی"
+          },
+          {
+            "term": "عیب جُو",
+            "meaningUrdu": "عیب نکالنے والا"
+          }
+        ]
+      },
+      {
+        "verseIndex": 9,
+        "explanationUrdu": "شکر گزاری ادب کا تقاضا ہے ورنہ تیرا کرم ستم سے بڑھ کر ہے، کیونکہ تو نے جو دل دیا وہ بھی خواہشات کا فریب کھائے ہوئے ہے۔",
+        "englishTranslation": "Gratitude is a condition of etiquette, otherwise Your kindness is greater than oppression; You have given a small heart, and that too is deceived by desire.",
+        "difficultWords": [
+          {
+            "term": "سپاس",
+            "meaningUrdu": "شکر"
+          },
+          {
+            "term": "فریب خوردہ",
+            "meaningUrdu": "دھوکا کھایا ہوا"
+          }
+        ]
+      },
+      {
+        "verseIndex": 10,
+        "explanationUrdu": "وحدت کا کمال ایسا ہے کہ اگر تو پھول کی رگ کو نشتر سے چھیڑے تو مجھے یقین ہے کہ اس سے انسان کے خون کا قطرہ نکلے گا۔",
+        "englishTranslation": "The perfection of unity is so apparent that if you prick with the tip of a lancet, I am certain that a drop of human blood will fall from the vein of the flower.",
+        "difficultWords": [
+          {
+            "term": "کمالِ وحدت",
+            "meaningUrdu": "وحدت کی انتہا"
+          },
+          {
+            "term": "نشتر",
+            "meaningUrdu": "جراحی کا آلہ"
+          },
+          {
+            "term": "رگِ گُل",
+            "meaningUrdu": "پھول کی رگ"
+          }
+        ]
+      },
+      {
+        "verseIndex": 11,
+        "explanationUrdu": "تقلید کا دور ختم ہو چکا ہے، جب حقیقت سامنے آ جائے تو پھر گفتگو کی گنجائش نہیں رہتی۔",
+        "englishTranslation": "The time of imitation has passed, metaphor has packed its bags; when the truth itself has become apparent, then who has the capacity for discourse?",
+        "difficultWords": [
+          {
+            "term": "تقلید",
+            "meaningUrdu": "پیروی"
+          },
+          {
+            "term": "مجاز",
+            "meaningUrdu": "ظاہری شکل"
+          },
+          {
+            "term": "رختِ سفر",
+            "meaningUrdu": "سفر کا سامان"
+          }
+        ]
+      },
+      {
+        "verseIndex": 12,
+        "explanationUrdu": "اقبال کہتا ہے کہ اگر میں وطن سے دور ہوں تو غمگین نہ ہوں، کیونکہ وطن سے دوری بھی میری عزت کا کمال ہے۔",
+        "englishTranslation": "If I, Iqbal, am far from home, then do not be sad, my dear ones; like a pearl, separation from the homeland is the perfection of my honor.",
+        "difficultWords": [
+          {
+            "term": "مُحزوں",
+            "meaningUrdu": "غمگین"
+          },
+          {
+            "term": "فرقت",
+            "meaningUrdu": "جدائی"
+          }
+        ]
+      }
+    ],
+    "reflectionQuestion": "How does the poet reconcile the concept of 'desire' as both a source of human motivation and a source of deception?",
+    "takeaway": "The poem explores the tension between human ambition, the search for truth, and the inherent limitations of worldly existence.",
+    "themes": [
+      "Desire",
+      "Truth",
+      "Self-reflection",
+      "Separation",
+      "Unity"
+    ],
+    "historicalContext": {
+      "period": "1905-1908",
+      "place": "Unknown",
+      "summaryUrdu": "یہ غزل بانگِ درا کے دوسرے حصے میں شامل ہے جو ۱۹۰۵ء سے ۱۹۰۸ء کے درمیان لکھی گئی تھی۔",
+      "summaryEnglish": "This ghazal is part of the second section of Bang-e-Dara, which covers poems written between 1905 and 1908.",
+      "confidence": "likely",
+      "sourceNote": "Context derived from the collection title provided in the metadata."
+    },
+    "editorialWarnings": [
+      "The interpretation of 'desire' (آرزو) as both positive and negative is a common literary trope in Iqbal's work but remains an interpretative choice.",
+      "The historical context is based on the collection's publication period and does not specify the exact date of this individual poem's composition."
+    ]
+  }
+}

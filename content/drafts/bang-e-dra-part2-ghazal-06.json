@@ -1,0 +1,310 @@
+{
+  "schemaVersion": 1,
+  "id": "bang-e-dra-part2-ghazal-06",
+  "status": "draft",
+  "generatedAt": "2026-12-30T05:23:26.505Z",
+  "generator": {
+    "provider": "google-gemini-ai-studio",
+    "model": "gemini-3.1-flash-lite"
+  },
+  "usage": {
+    "source": "generateContent.usageMetadata",
+    "inputTokens": 1026,
+    "cachedInputTokens": 0,
+    "outputTokens": 2029,
+    "thinkingTokens": 0,
+    "totalTokens": 3055
+  },
+  "cost": {
+    "currency": "USD",
+    "tier": "paid-standard",
+    "inputUsd": 0.0002565,
+    "uncachedInputUsd": 0.0002565,
+    "cachedInputUsd": 0,
+    "outputUsd": 0.0030435,
+    "totalUsd": 0.0033,
+    "rates": {
+      "inputPerMillionTokens": 0.25,
+      "cachedInputPerMillionTokens": 0.025,
+      "outputPerMillionTokens": 1.5,
+      "outputIncludesThinking": true
+    },
+    "pricingCheckedOn": "2026-06-25",
+    "pricingSourceUrl": "https://ai.google.dev/gemini-api/docs/pricing"
+  },
+  "source": {
+    "id": "bang-e-dra-part2-ghazal-06",
+    "title": "مثالِ پرتوِ مے طوفِ جام کرتے ہیں",
+    "sourceUrl": "https://www.allamaiqbal.com/poetry.php?bookbup=22&conType=ur&lang=4&lang_code=ur&orderno=92",
+    "legacySourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bang/text/part02/Ghazals/06.htm",
+    "sequence": 92,
+    "section": {
+      "key": "part2-ghazal",
+      "kind": "ghazal",
+      "collection": "بانگِ درا · حصہ دوم (۱۹۰۵ء سے ۱۹۰۸ء تک) · غزلیات"
+    },
+    "collection": "بانگِ درا · حصہ دوم (۱۹۰۵ء سے ۱۹۰۸ء تک) · غزلیات",
+    "sourceChecked": true,
+    "importStatus": "reviewed_against_iqbal_academy_html",
+    "reviewNotes": [
+      "Promoted from full-book Academy import for batch generation.",
+      "Generated explanation, translation, context, and word meanings still require editorial review before public use."
+    ],
+    "lineCount": 20,
+    "comparedLineCount": 20,
+    "verses": [
+      {
+        "lines": [
+          "مثالِ پرتوِ مے طوفِ جام کرتے ہیں",
+          "یہی نماز ادا صبح و شام کرتے ہیں"
+        ]
+      },
+      {
+        "lines": [
+          "خصوصیت نہیں کچھ اس میں اے کلیم تری",
+          "شجر حجر بھی خدا سے کلام کرتے ہیں"
+        ]
+      },
+      {
+        "lines": [
+          "نیا جہاں کوئی اے شمع! ڈھونڈیے کہ یہاں",
+          "ستم کشِ تپشِ ناتمام کرتے ہیں"
+        ]
+      },
+      {
+        "lines": [
+          "بھلی ہے ہم نفَسو اِس چمن میں خاموشی",
+          "کہ خوشنواؤں کو پابندِ دام کرتے ہیں"
+        ]
+      },
+      {
+        "lines": [
+          "غرض نشاط ہے شغلِ شراب سے جن کی",
+          "حلال چیز کو گویا حرام کرتے ہیں"
+        ]
+      },
+      {
+        "lines": [
+          "بھلا نِبھے گی تری ہم سے کیونکر اے واعظ!",
+          "کہ ہم تو رسمِ محبّت کو عام کرتے ہیں"
+        ]
+      },
+      {
+        "lines": [
+          "الٰہی سِحر ہے پیرانِ خرقہ پوش میں کیا!",
+          "کہ اک نظر سے جوانوں کو رام کرتے ہیں"
+        ]
+      },
+      {
+        "lines": [
+          "میں اُن کی محفلِ عشرت سے کانپ جاتا ہُوں",
+          "جو گھر کو پھونک کے دنیا میں نام کرتے ہیں"
+        ]
+      },
+      {
+        "lines": [
+          "ہرے رہو وطنِ مازنی کے میدانو!",
+          "جہاز پر سے تمھیں ہم سلام کرتے ہیں"
+        ]
+      },
+      {
+        "lines": [
+          "جو بے نماز کبھی پڑھتے ہیں نماز اقبالؔ",
+          "بُلا کے دَیر سے مجھ کو امام کرتے ہیں"
+        ]
+      }
+    ],
+    "verification": {
+      "source": "Iqbal Academy Pakistan Unicode HTML",
+      "checkedOn": "2026-12-30",
+      "note": "Promoted from the full-book Academy import for batch generation."
+    }
+  },
+  "annotations": {
+    "verseAnnotations": [
+      {
+        "verseIndex": 0,
+        "explanationUrdu": "اس شعر میں شاعر شراب کے جام کے گرد طواف کرنے والے پرتو کی مثال دے رہا ہے، جس سے ایک روحانی یا صوفیانہ کیفیت کا اظہار ہوتا ہے جو صبح و شام جاری رہتی ہے۔",
+        "englishTranslation": "Like the reflection of wine, they perform the circumambulation of the cup; this is the prayer they perform morning and evening.",
+        "difficultWords": [
+          {
+            "term": "پرتوِ مے",
+            "meaningUrdu": "شراب کا عکس"
+          },
+          {
+            "term": "طوفِ جام",
+            "meaningUrdu": "جام کے گرد گھومنا"
+          }
+        ]
+      },
+      {
+        "verseIndex": 1,
+        "explanationUrdu": "شاعر حضرت موسیٰ (کلیم) کو مخاطب کر کے کہتا ہے کہ خدا سے کلام کرنا صرف آپ کی خصوصیت نہیں، بلکہ کائنات کی ہر چیز خدا سے ہم کلام ہے۔",
+        "englishTranslation": "There is no exclusivity in this, O Kaleem (Moses), for even trees and stones converse with God.",
+        "difficultWords": [
+          {
+            "term": "کلیم",
+            "meaningUrdu": "حضرت موسیٰ کا لقب"
+          },
+          {
+            "term": "شجر",
+            "meaningUrdu": "درخت"
+          },
+          {
+            "term": "حجر",
+            "meaningUrdu": "پتھر"
+          }
+        ]
+      },
+      {
+        "verseIndex": 2,
+        "explanationUrdu": "یہاں شاعر شمع کو مخاطب کر کے ایک نئی دنیا کی تلاش کا مشورہ دے رہا ہے کیونکہ موجودہ دنیا میں تپش اور ستم کا سامنا ہے۔",
+        "englishTranslation": "Seek a new world, O candle, for here, they are victims of endless heat.",
+        "difficultWords": [
+          {
+            "term": "ستم کشِ",
+            "meaningUrdu": "ظلم سہنے والا"
+          },
+          {
+            "term": "تپشِ ناتمام",
+            "meaningUrdu": "ختم نہ ہونے والی گرمی"
+          }
+        ]
+      },
+      {
+        "verseIndex": 3,
+        "explanationUrdu": "شاعر اپنے ساتھیوں کو مشورہ دے رہا ہے کہ اس چمن (دنیا) میں خاموش رہنا بہتر ہے کیونکہ یہاں خوش آواز پرندوں کو بھی جال میں قید کر لیا جاتا ہے۔",
+        "englishTranslation": "Silence is better in this garden, O companions, for they bind the melodious ones in a trap.",
+        "difficultWords": [
+          {
+            "term": "ہم نفَسو",
+            "meaningUrdu": "اے میرے ساتھیو"
+          },
+          {
+            "term": "خوشنواؤں",
+            "meaningUrdu": "اچھی آواز والے"
+          },
+          {
+            "term": "پابندِ دام",
+            "meaningUrdu": "جال میں قید"
+          }
+        ]
+      },
+      {
+        "verseIndex": 4,
+        "explanationUrdu": "یہاں ان لوگوں پر تنقید کی گئی ہے جو شراب نوشی کو ہی زندگی کا مقصد سمجھتے ہیں اور اس عمل سے حلال چیزوں کو بھی مشکوک بنا دیتے ہیں۔",
+        "englishTranslation": "Those whose only purpose is the pleasure of drinking, they make the lawful thing seem forbidden.",
+        "difficultWords": [
+          {
+            "term": "نشاط",
+            "meaningUrdu": "خوشی"
+          },
+          {
+            "term": "شغلِ شراب",
+            "meaningUrdu": "شراب پینے کا کام"
+          }
+        ]
+      },
+      {
+        "verseIndex": 5,
+        "explanationUrdu": "شاعر واعظ سے مخاطب ہے کہ ان کے اور واعظ کے نظریات میں تضاد ہے کیونکہ شاعر محبت کی رسم کو عام کرنا چاہتا ہے جو شاید واعظ کو قبول نہ ہو۔",
+        "englishTranslation": "How will you get along with us, O preacher, when we are the ones who spread the tradition of love?",
+        "difficultWords": [
+          {
+            "term": "واعظ",
+            "meaningUrdu": "نصیحت کرنے والا"
+          },
+          {
+            "term": "رسمِ محبّت",
+            "meaningUrdu": "پیار کا طریقہ"
+          }
+        ]
+      },
+      {
+        "verseIndex": 6,
+        "explanationUrdu": "شاعر خرقہ پوش پیروں کے اثر و رسوخ پر حیران ہے کہ وہ اپنی ایک نظر سے نوجوانوں کو اپنا گرویدہ بنا لیتے ہیں۔",
+        "englishTranslation": "What magic is there in the robed elders, O God, that they captivate the youth with a single glance?",
+        "difficultWords": [
+          {
+            "term": "سِحر",
+            "meaningUrdu": "جادو"
+          },
+          {
+            "term": "پیرانِ خرقہ پوش",
+            "meaningUrdu": "لباس پہننے والے بزرگ"
+          },
+          {
+            "term": "رام",
+            "meaningUrdu": "قابو میں کرنا"
+          }
+        ]
+      },
+      {
+        "verseIndex": 7,
+        "explanationUrdu": "شاعر ان لوگوں کی محفل سے دور رہنے کی بات کر رہا ہے جو دنیا میں نام کمانے کے لیے اپنا گھر بار برباد کر دیتے ہیں۔",
+        "englishTranslation": "I tremble at their gathering of pleasure, those who burn their homes to make a name in the world.",
+        "difficultWords": [
+          {
+            "term": "محفلِ عشرت",
+            "meaningUrdu": "خوشی کی محفل"
+          },
+          {
+            "term": "گھر کو پھونک",
+            "meaningUrdu": "گھر کو جلا کر"
+          }
+        ]
+      },
+      {
+        "verseIndex": 8,
+        "explanationUrdu": "یہ شعر وطن سے دوری کے احساس کو ظاہر کرتا ہے، جہاں شاعر جہاز پر سفر کرتے ہوئے اپنے وطن کے میدانوں کو سلام بھیج رہا ہے۔",
+        "englishTranslation": "Stay green, O plains of Mazni! We salute you from the ship.",
+        "difficultWords": [
+          {
+            "term": "وطنِ مازنی",
+            "meaningUrdu": "ایک مخصوص مقام کا نام"
+          },
+          {
+            "term": "میدانو",
+            "meaningUrdu": "میدان کی جمع"
+          }
+        ]
+      },
+      {
+        "verseIndex": 9,
+        "explanationUrdu": "مقطع میں شاعر طنزیہ انداز میں کہتا ہے کہ جو لوگ خود نماز نہیں پڑھتے، وہ اقبال کو بلا کر امام بناتے ہیں۔",
+        "englishTranslation": "Those who never pray, O Iqbal, call me from the temple to lead the prayer.",
+        "difficultWords": [
+          {
+            "term": "دَیر",
+            "meaningUrdu": "مندر"
+          },
+          {
+            "term": "امام",
+            "meaningUrdu": "نماز پڑھانے والا"
+          }
+        ]
+      }
+    ],
+    "reflectionQuestion": "How does the poet contrast the spiritual sincerity of nature with the hypocrisy of human social and religious institutions?",
+    "takeaway": "The poem explores themes of spiritual authenticity, the hypocrisy of religious figures, and the poet's personal detachment from worldly fame and superficial rituals.",
+    "themes": [
+      "Spiritual longing",
+      "Critique of hypocrisy",
+      "Nature's connection to the Divine",
+      "Detachment from worldly fame"
+    ],
+    "historicalContext": {
+      "period": "1905-1908",
+      "place": "Unknown",
+      "summaryUrdu": "یہ غزل بانگِ درا کے دوسرے حصے میں شامل ہے جو ۱۹۰۵ء سے ۱۹۰۸ء کے درمیان لکھی گئی تھی۔",
+      "summaryEnglish": "This ghazal is part of the second section of Bang-e-Dara, which covers the period from 1905 to 1908.",
+      "confidence": "likely",
+      "sourceNote": "The period is derived from the collection title provided in the metadata."
+    },
+    "editorialWarnings": [
+      "The interpretation of 'Mazni' as a specific location requires further historical verification.",
+      "The poem contains satirical elements regarding religious figures which may be interpreted in multiple ways.",
+      "The term 'Dair' (temple) in the final verse is used metaphorically and should not be taken as a literal reference to a specific place of worship."
+    ]
+  }
+}

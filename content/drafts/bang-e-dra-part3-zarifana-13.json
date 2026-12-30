@@ -1,0 +1,134 @@
+{
+  "schemaVersion": 1,
+  "id": "bang-e-dra-part3-zarifana-13",
+  "status": "draft",
+  "generatedAt": "2026-12-30T05:51:21.520Z",
+  "generator": {
+    "provider": "google-gemini-ai-studio",
+    "model": "gemini-3.1-flash-lite"
+  },
+  "usage": {
+    "source": "generateContent.usageMetadata",
+    "inputTokens": 794,
+    "cachedInputTokens": 0,
+    "outputTokens": 722,
+    "thinkingTokens": 0,
+    "totalTokens": 1516
+  },
+  "cost": {
+    "currency": "USD",
+    "tier": "paid-standard",
+    "inputUsd": 0.0001985,
+    "uncachedInputUsd": 0.0001985,
+    "cachedInputUsd": 0,
+    "outputUsd": 0.001083,
+    "totalUsd": 0.0012815,
+    "rates": {
+      "inputPerMillionTokens": 0.25,
+      "cachedInputPerMillionTokens": 0.025,
+      "outputPerMillionTokens": 1.5,
+      "outputIncludesThinking": true
+    },
+    "pricingCheckedOn": "2026-06-25",
+    "pricingSourceUrl": "https://ai.google.dev/gemini-api/docs/pricing"
+  },
+  "source": {
+    "id": "bang-e-dra-part3-zarifana-13",
+    "title": "ناداں تھے اس قدر کہ نہ جانی عرب کی قدر",
+    "sourceUrl": "https://www.allamaiqbal.com/poetry.php?bookbup=22&conType=ur&lang=4&lang_code=ur&orderno=184",
+    "legacySourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bang/text/part03/Zarifana/13.htm",
+    "sequence": 184,
+    "section": {
+      "key": "part3-zarifana",
+      "kind": "zarifana",
+      "collection": "بانگِ درا · حصہ سوم (۱۹۰۸ء سے) · ظریفانہ"
+    },
+    "collection": "بانگِ درا · حصہ سوم (۱۹۰۸ء سے) · ظریفانہ",
+    "sourceChecked": true,
+    "importStatus": "reviewed_against_iqbal_academy_html",
+    "reviewNotes": [
+      "Promoted from full-book Academy import for batch generation.",
+      "Generated explanation, translation, context, and word meanings still require editorial review before public use."
+    ],
+    "lineCount": 4,
+    "comparedLineCount": 4,
+    "verses": [
+      {
+        "lines": [
+          "ناداں تھے اس قدر کہ نہ جانی عرب کی قدر",
+          "حاصل ہوا یہی، نہ بچے مار پِیٹ سے"
+        ]
+      },
+      {
+        "lines": [
+          "مغرب میں ہے جہازِ بیاباں شُتَر کا نام",
+          "تُرکوں نے کام کچھ نہ لیا اس فلیِٹ سے"
+        ]
+      }
+    ],
+    "verification": {
+      "source": "Iqbal Academy Pakistan Unicode HTML",
+      "checkedOn": "2026-12-30",
+      "note": "Promoted from the full-book Academy import for batch generation."
+    }
+  },
+  "annotations": {
+    "verseAnnotations": [
+      {
+        "verseIndex": 0,
+        "explanationUrdu": "اس شعر میں شاعر طنزیہ انداز میں ان لوگوں کی جہالت کا ذکر کر رہے ہیں جو اپنی ثقافتی یا تاریخی قدر و قیمت سے ناواقف تھے۔ اس نادانی کا نتیجہ یہ نکلا کہ انہیں نقصان اٹھانا پڑا۔",
+        "englishTranslation": "They were so ignorant that they did not know the value of Arabia; the only result obtained was that they did not escape from being beaten.",
+        "difficultWords": [
+          {
+            "term": "ناداں",
+            "meaningUrdu": "ناسمجھ"
+          },
+          {
+            "term": "قدر",
+            "meaningUrdu": "قیمت"
+          }
+        ]
+      },
+      {
+        "verseIndex": 1,
+        "explanationUrdu": "شاعر یہاں مغرب اور مشرق کے رویوں کا موازنہ کر رہے ہیں۔ مغرب میں اونٹ کو صحرا کا جہاز سمجھ کر اس کی اہمیت مانی گئی، جبکہ ترکوں نے اس سے کوئی فائدہ نہیں اٹھایا۔",
+        "englishTranslation": "In the West, the name of the ship of the desert is the camel; the Turks did not take any work from this fleet.",
+        "difficultWords": [
+          {
+            "term": "جہازِ بیاباں",
+            "meaningUrdu": "صحرا کا جہاز"
+          },
+          {
+            "term": "شُتَر",
+            "meaningUrdu": "اونٹ"
+          },
+          {
+            "term": "فلیِٹ",
+            "meaningUrdu": "بیڑا"
+          }
+        ]
+      }
+    ],
+    "reflectionQuestion": "How does Iqbal use the contrast between the Western appreciation of the camel and the Turkish neglect of it to comment on societal progress?",
+    "takeaway": "The poem highlights the importance of recognizing the value of one's own resources and the consequences of ignorance or failure to adapt.",
+    "themes": [
+      "Satire",
+      "Cultural Awareness",
+      "Resource Management",
+      "Comparison of Civilizations"
+    ],
+    "historicalContext": {
+      "period": "1908ء سے",
+      "place": "Unknown",
+      "summaryUrdu": "یہ نظم بانگِ درا کے تیسرے حصے 'ظریفانہ' میں شامل ہے، جو 1908ء کے بعد کے کلام پر مشتمل ہے۔",
+      "summaryEnglish": "This poem is included in the third part of Bang-e-Dara titled 'Zarifana', which contains works from 1908 onwards.",
+      "confidence": "likely",
+      "sourceNote": "Context is derived from the collection title and publication metadata provided by Iqbal Academy."
+    },
+    "editorialWarnings": [
+      "The term 'fleet' is used metaphorically for a group of camels; this is a stylistic choice by the poet and requires careful reading.",
+      "The historical accuracy of the claim regarding the Turks and their use of camels is not verified and should be treated as a poetic observation.",
+      "The tone is satirical; literal interpretation of the historical events mentioned may be misleading."
+    ]
+  }
+}

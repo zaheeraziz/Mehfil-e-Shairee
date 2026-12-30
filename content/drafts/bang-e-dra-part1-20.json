@@ -1,0 +1,619 @@
+{
+  "schemaVersion": 1,
+  "id": "bang-e-dra-part1-20",
+  "status": "draft",
+  "generatedAt": "2026-12-30T05:01:42.146Z",
+  "generator": {
+    "provider": "google-gemini-ai-studio",
+    "model": "gemini-3.1-flash-lite"
+  },
+  "usage": {
+    "source": "generateContent.usageMetadata",
+    "inputTokens": 1459,
+    "cachedInputTokens": 0,
+    "outputTokens": 4019,
+    "thinkingTokens": 0,
+    "totalTokens": 5478
+  },
+  "cost": {
+    "currency": "USD",
+    "tier": "paid-standard",
+    "inputUsd": 0.00036475,
+    "uncachedInputUsd": 0.00036475,
+    "cachedInputUsd": 0,
+    "outputUsd": 0.0060285,
+    "totalUsd": 0.00639325,
+    "rates": {
+      "inputPerMillionTokens": 0.25,
+      "cachedInputPerMillionTokens": 0.025,
+      "outputPerMillionTokens": 1.5,
+      "outputIncludesThinking": true
+    },
+    "pricingCheckedOn": "2026-06-25",
+    "pricingSourceUrl": "https://ai.google.dev/gemini-api/docs/pricing"
+  },
+  "source": {
+    "id": "bang-e-dra-part1-20",
+    "title": "آفتابِ صبح",
+    "sourceUrl": "https://www.allamaiqbal.com/poetry.php?bookbup=22&conType=ur&lang=4&lang_code=ur&orderno=20",
+    "legacySourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bang/text/part01/20.htm",
+    "sequence": 20,
+    "section": {
+      "key": "part1",
+      "kind": "poem",
+      "collection": "بانگِ درا · حصہ اول (۱۹۰۵ء تک)"
+    },
+    "collection": "بانگِ درا · حصہ اول (۱۹۰۵ء تک)",
+    "sourceChecked": true,
+    "importStatus": "reviewed_against_iqbal_academy_html",
+    "reviewNotes": [
+      "Promoted from full-book Academy import for batch generation.",
+      "Generated explanation, translation, context, and word meanings still require editorial review before public use."
+    ],
+    "lineCount": 42,
+    "comparedLineCount": 42,
+    "verses": [
+      {
+        "lines": [
+          "شورشِ میخانۂ انساں سے بالاتر ہے تو",
+          "زینتِ بزمِ فلک ہو جس سے وہ ساغر ہے تو"
+        ],
+        "stanza": 1
+      },
+      {
+        "lines": [
+          "ہو دُرِ گوشِ عروسِ صبح وہ گوہر ہے تو",
+          "جس پہ سیمائے اُفق نازاں ہو وہ زیور ہے تو"
+        ],
+        "stanza": 1
+      },
+      {
+        "lines": [
+          "صفحۂ ایّام سے داغِ مدادِ شب مِٹا",
+          "آسماں سے نقشِ باطل کی طرح کوکب مٹا"
+        ],
+        "stanza": 1
+      },
+      {
+        "lines": [
+          "حُسن تیرا جب ہُوا بامِ فلک سے جلوہ گر",
+          "آنکھ سے اُڑتا ہے یک دم خواب کی مے کا اثر"
+        ],
+        "stanza": 2
+      },
+      {
+        "lines": [
+          "نور سے معمور ہو جاتا ہے دامانِ نظر",
+          "کھولتی ہے چشمِ ظاہر کو ضیا تیری مگر"
+        ],
+        "stanza": 2
+      },
+      {
+        "lines": [
+          "ڈھُونڈتی ہیں جس کو آنکھیں وہ تماشا چاہیے",
+          "چشمِ باطن جس سے کھُل جائے وہ جلوا چاہیے"
+        ],
+        "stanza": 2
+      },
+      {
+        "lines": [
+          "شوقِ آزادی کے دنیا میں نہ نِکلے حوصلے",
+          "زندگی بھر قید زنجیرِ تعلّق میں رہے"
+        ],
+        "stanza": 3
+      },
+      {
+        "lines": [
+          "زیر و بالا ایک ہیں تیری نگاہوں کے لیے",
+          "آرزو ہے کچھ اسی چشمِ تماشا کی مجھے"
+        ],
+        "stanza": 3
+      },
+      {
+        "lines": [
+          "آنکھ میری اور کے غم میں سرشک آباد ہو",
+          "امتیازِ ملّت و آئِیں سے دل آزاد ہو"
+        ],
+        "stanza": 3
+      },
+      {
+        "lines": [
+          "بستۂ رنگِ خصوصیّت نہ ہو میری زباں",
+          "نوعِ انساں قوم ہو میری، وطن میرا جہاں"
+        ],
+        "stanza": 4
+      },
+      {
+        "lines": [
+          "دیدۂ باطن پہ رازِ نظمِ قدرت ہو عیاں",
+          "ہو شناسائے فلک شمعِ تخیّل کا دھُواں"
+        ],
+        "stanza": 4
+      },
+      {
+        "lines": [
+          "عقدۂ اضداد کی کاوش نہ تڑپائے مجھے",
+          "حُسنِ عشق انگیز ہر شے میں نظر آئے مجھے"
+        ],
+        "stanza": 4
+      },
+      {
+        "lines": [
+          "صدمہ آ جائے ہوا سے گُل کی پتّی کو اگر",
+          "اشک بن کر میری آنکھوں سے ٹپک جائے اثر"
+        ],
+        "stanza": 5
+      },
+      {
+        "lines": [
+          "دل میں ہو سوزِ محبت کا وہ چھوٹا سا شرر",
+          "نور سے جس کے مِلے رازِ حقیقت کی خبر"
+        ],
+        "stanza": 5
+      },
+      {
+        "lines": [
+          "شاہدِ قُدرت کا آئینہ ہو، دل میرا نہ ہو",
+          "سر میں جُز ہمدردیِ انساں کوئی سودا نہ ہو"
+        ],
+        "stanza": 5
+      },
+      {
+        "lines": [
+          "تُو اگر زحمت کشِ ہنگامۂ عالم نہیں",
+          "یہ فضیلت کا نشاں اے نیّرِ اعظم نہیں"
+        ],
+        "stanza": 6
+      },
+      {
+        "lines": [
+          "اپنے حُسنِ عالم آرا سے جو تُو محرَم نہیں",
+          "ہمسرِ یک ذرّۂ خاکِ درِ آدم نہیں"
+        ],
+        "stanza": 6
+      },
+      {
+        "lines": [
+          "نورِ مسجودِ مَلک گرمِ تماشا ہی رہا",
+          "اور تُو منّت پذیرِ صبحِ فردا ہی رہا"
+        ],
+        "stanza": 6
+      },
+      {
+        "lines": [
+          "آرزو نورِ حقیقت کی ہمارے دل میں ہے",
+          "لیلیِ ذوقِ طلب کا گھر اسی محمل میں ہے"
+        ],
+        "stanza": 7
+      },
+      {
+        "lines": [
+          "کس قدر لذّت کشودِ عقدۂ مشکل میں ہے",
+          "لُطفِ صد حاصل ہماری سعیِ بے حاصل میں ہے"
+        ],
+        "stanza": 7
+      },
+      {
+        "lines": [
+          "دردِ استفہام سے واقف ترا پہلو نہیں",
+          "جستجوئے رازِ قُدرت کا شناسا تو نہیں"
+        ],
+        "stanza": 7
+      }
+    ],
+    "verification": {
+      "source": "Iqbal Academy Pakistan Unicode HTML",
+      "checkedOn": "2026-12-30",
+      "note": "Promoted from the full-book Academy import for batch generation."
+    }
+  },
+  "annotations": {
+    "verseAnnotations": [
+      {
+        "verseIndex": 0,
+        "explanationUrdu": "شاعر سورج سے مخاطب ہے کہ تم انسانی دنیا کے ہنگاموں سے بلند ہو اور آسمان کی محفل کی رونق کا باعث ہو۔",
+        "englishTranslation": "You are beyond the tumult of the human tavern; you are the cup that adorns the celestial assembly.",
+        "difficultWords": [
+          {
+            "term": "شورش",
+            "meaningUrdu": "ہنگامہ"
+          },
+          {
+            "term": "میخانۂ",
+            "meaningUrdu": "شراب خانہ"
+          },
+          {
+            "term": "زینت",
+            "meaningUrdu": "آرائش"
+          },
+          {
+            "term": "ساغر",
+            "meaningUrdu": "پیالہ"
+          }
+        ]
+      },
+      {
+        "verseIndex": 1,
+        "explanationUrdu": "تم صبح کی دلہن کے کان کا موتی اور افق کی پیشانی کا وہ زیور ہو جس پر افق فخر کرتا ہے۔",
+        "englishTranslation": "You are the pearl in the ear of the morning bride; you are the ornament of which the horizon's forehead is proud.",
+        "difficultWords": [
+          {
+            "term": "دُرِ گوش",
+            "meaningUrdu": "کان کا موتی"
+          },
+          {
+            "term": "عروس",
+            "meaningUrdu": "دلہن"
+          },
+          {
+            "term": "سیمائے",
+            "meaningUrdu": "پیشانی"
+          },
+          {
+            "term": "نازاں",
+            "meaningUrdu": "فخر کرنے والا"
+          }
+        ]
+      },
+      {
+        "verseIndex": 2,
+        "explanationUrdu": "سورج کے طلوع ہوتے ہی رات کا اندھیرا مٹ گیا اور ستارے ایسے غائب ہوئے جیسے جھوٹ کا کوئی وجود نہ ہو۔",
+        "englishTranslation": "The stain of night's ink was erased from the page of days; the star vanished from the sky like a false impression.",
+        "difficultWords": [
+          {
+            "term": "صفحۂ ایّام",
+            "meaningUrdu": "دنوں کا صفحہ"
+          },
+          {
+            "term": "مداد",
+            "meaningUrdu": "سیاہی"
+          },
+          {
+            "term": "کوکب",
+            "meaningUrdu": "ستارہ"
+          }
+        ]
+      },
+      {
+        "verseIndex": 3,
+        "explanationUrdu": "جب تمہارا حسن آسمان سے ظاہر ہوتا ہے تو آنکھوں سے نیند کا خمار فوراً اتر جاتا ہے۔",
+        "englishTranslation": "When your beauty manifests from the roof of the sky, the effect of the wine of sleep instantly flies from the eyes.",
+        "difficultWords": [
+          {
+            "term": "بامِ فلک",
+            "meaningUrdu": "آسمان کی بلندی"
+          },
+          {
+            "term": "جلوہ گر",
+            "meaningUrdu": "ظاہر ہونا"
+          },
+          {
+            "term": "مے",
+            "meaningUrdu": "شراب"
+          }
+        ]
+      },
+      {
+        "verseIndex": 4,
+        "explanationUrdu": "تمہاری روشنی سے نظر تو بھر جاتی ہے لیکن یہ صرف ظاہری آنکھ کو کھولتی ہے، باطنی بصیرت نہیں۔",
+        "englishTranslation": "The scope of vision becomes filled with light, yet your radiance only opens the physical eye.",
+        "difficultWords": [
+          {
+            "term": "معمور",
+            "meaningUrdu": "بھرا ہوا"
+          },
+          {
+            "term": "دامانِ نظر",
+            "meaningUrdu": "نظر کا دائرہ"
+          },
+          {
+            "term": "ضیا",
+            "meaningUrdu": "روشنی"
+          }
+        ]
+      },
+      {
+        "verseIndex": 5,
+        "explanationUrdu": "شاعر کہتا ہے کہ مجھے وہ روشنی چاہیے جو باطنی آنکھ کو کھول دے اور حقیقت کا تماشا دکھائے۔",
+        "englishTranslation": "The spectacle that the eyes seek is needed; the vision that opens the inner eye is required.",
+        "difficultWords": [
+          {
+            "term": "چشمِ باطن",
+            "meaningUrdu": "دل کی آنکھ"
+          },
+          {
+            "term": "جلوا",
+            "meaningUrdu": "نظارہ"
+          }
+        ]
+      },
+      {
+        "verseIndex": 6,
+        "explanationUrdu": "دنیا میں انسان کے شوقِ آزادی کے حوصلے کبھی پورے نہیں ہوتے اور وہ تعلقات کی زنجیروں میں قید رہتا ہے۔",
+        "englishTranslation": "The aspirations for freedom in the world never emerge; one remains imprisoned in the chains of attachment for a lifetime.",
+        "difficultWords": [
+          {
+            "term": "شوقِ آزادی",
+            "meaningUrdu": "آزادی کی خواہش"
+          },
+          {
+            "term": "حوصلے",
+            "meaningUrdu": "ارادے"
+          },
+          {
+            "term": "زنجیرِ تعلّق",
+            "meaningUrdu": "تعلقات کی قید"
+          }
+        ]
+      },
+      {
+        "verseIndex": 7,
+        "explanationUrdu": "تمہاری نظر میں اونچ نیچ برابر ہے، مجھے بھی ایسی ہی بصیرت کی خواہش ہے۔",
+        "englishTranslation": "For your eyes, high and low are the same; I desire that very eye of vision.",
+        "difficultWords": [
+          {
+            "term": "زیر و بالا",
+            "meaningUrdu": "نیچے اور اوپر"
+          },
+          {
+            "term": "چشمِ تماشا",
+            "meaningUrdu": "دیکھنے والی آنکھ"
+          }
+        ]
+      },
+      {
+        "verseIndex": 8,
+        "explanationUrdu": "میری آنکھ دوسروں کے دکھ میں روئے اور میرا دل ملت اور آئین کی قید سے آزاد ہو۔",
+        "englishTranslation": "May my eye be filled with tears for another's grief; may my heart be free from the distinctions of nation and creed.",
+        "difficultWords": [
+          {
+            "term": "سرشک آباد",
+            "meaningUrdu": "آنسوؤں سے بھرا ہوا"
+          },
+          {
+            "term": "امتیازِ ملّت",
+            "meaningUrdu": "قوم کا فرق"
+          }
+        ]
+      },
+      {
+        "verseIndex": 9,
+        "explanationUrdu": "میری زبان کسی خاص گروہ کی ترجمان نہ ہو، پوری انسانیت میری قوم اور ساری دنیا میرا وطن ہو۔",
+        "englishTranslation": "May my tongue not be bound by the color of exclusivity; may humanity be my nation, and the world my home.",
+        "difficultWords": [
+          {
+            "term": "بستۂ",
+            "meaningUrdu": "بندھا ہوا"
+          },
+          {
+            "term": "رنگِ خصوصیّت",
+            "meaningUrdu": "خاص رنگ"
+          },
+          {
+            "term": "نوعِ انساں",
+            "meaningUrdu": "انسانیت"
+          }
+        ]
+      },
+      {
+        "verseIndex": 10,
+        "explanationUrdu": "میری باطنی آنکھ پر قدرت کے نظام کے راز کھل جائیں اور میرا تخیل آسمانی حقیقتوں کو پہچان سکے۔",
+        "englishTranslation": "May the secret of nature's order be manifest to my inner eye; may the smoke of imagination be a knower of the heavens.",
+        "difficultWords": [
+          {
+            "term": "دیدۂ باطن",
+            "meaningUrdu": "دل کی آنکھ"
+          },
+          {
+            "term": "نظمِ قدرت",
+            "meaningUrdu": "قدرت کا نظام"
+          },
+          {
+            "term": "شناسائے",
+            "meaningUrdu": "جاننے والا"
+          }
+        ]
+      },
+      {
+        "verseIndex": 11,
+        "explanationUrdu": "مجھے متضاد چیزوں کی الجھن پریشان نہ کرے اور میں ہر چیز میں عشق انگیز حسن دیکھ سکوں۔",
+        "englishTranslation": "May the struggle of the knot of opposites not torment me; may I see love-inspiring beauty in everything.",
+        "difficultWords": [
+          {
+            "term": "عقدۂ اضداد",
+            "meaningUrdu": "متضاد چیزوں کی گرہ"
+          },
+          {
+            "term": "کاوش",
+            "meaningUrdu": "کوشش"
+          },
+          {
+            "term": "عشق انگیز",
+            "meaningUrdu": "عشق پیدا کرنے والا"
+          }
+        ]
+      },
+      {
+        "verseIndex": 12,
+        "explanationUrdu": "اگر ہوا سے پھول کی پتی کو ذرا سا بھی صدمہ پہنچے تو اس کا اثر میری آنکھوں سے آنسو بن کر نکلے۔",
+        "englishTranslation": "If a flower's petal receives a shock from the wind, may the effect drip from my eyes as tears.",
+        "difficultWords": [
+          {
+            "term": "صدمہ",
+            "meaningUrdu": "تکلیف"
+          },
+          {
+            "term": "گُل",
+            "meaningUrdu": "پھول"
+          },
+          {
+            "term": "اشک",
+            "meaningUrdu": "آنسو"
+          }
+        ]
+      },
+      {
+        "verseIndex": 13,
+        "explanationUrdu": "دل میں محبت کی وہ چھوٹی سی چنگاری ہو جس کی روشنی سے حقیقت کے راز معلوم ہو سکیں۔",
+        "englishTranslation": "May there be that small spark of love's burning in the heart, by whose light the secret of truth is found.",
+        "difficultWords": [
+          {
+            "term": "سوزِ محبت",
+            "meaningUrdu": "محبت کی جلن"
+          },
+          {
+            "term": "شرر",
+            "meaningUrdu": "چنگاری"
+          }
+        ]
+      },
+      {
+        "verseIndex": 14,
+        "explanationUrdu": "میرا دل قدرت کے حسن کا آئینہ بنے اور میرے سر میں انسانیت کی ہمدردی کے سوا کوئی اور جنون نہ ہو۔",
+        "englishTranslation": "May my heart be a mirror for the witness of nature, not my own; may there be no obsession in my head other than sympathy for humanity.",
+        "difficultWords": [
+          {
+            "term": "شاہدِ قُدرت",
+            "meaningUrdu": "قدرت کا گواہ"
+          },
+          {
+            "term": "سودا",
+            "meaningUrdu": "جنون"
+          }
+        ]
+      },
+      {
+        "verseIndex": 15,
+        "explanationUrdu": "اے سورج، اگر تو کائنات کے ہنگاموں میں شامل نہیں تو یہ تیری عظمت کی نشانی نہیں۔",
+        "englishTranslation": "If you are not a sufferer of the world's tumult, O great luminary, this is not a sign of excellence.",
+        "difficultWords": [
+          {
+            "term": "زحمت کش",
+            "meaningUrdu": "تکلیف اٹھانے والا"
+          },
+          {
+            "term": "ہنگامۂ عالم",
+            "meaningUrdu": "دنیا کا ہنگامہ"
+          },
+          {
+            "term": "نیّرِ اعظم",
+            "meaningUrdu": "بڑا سورج"
+          }
+        ]
+      },
+      {
+        "verseIndex": 16,
+        "explanationUrdu": "اگر تو اپنے حسن سے واقف نہیں تو تو انسان کے قدموں کی خاک کے ایک ذرے کے برابر بھی نہیں۔",
+        "englishTranslation": "If you are not acquainted with your world-adorning beauty, you are not the equal of a single particle of dust from Adam's path.",
+        "difficultWords": [
+          {
+            "term": "حُسنِ عالم آرا",
+            "meaningUrdu": "دنیا کو سجانے والا حسن"
+          },
+          {
+            "term": "محرَم",
+            "meaningUrdu": "واقف"
+          },
+          {
+            "term": "ہمسر",
+            "meaningUrdu": "برابر"
+          }
+        ]
+      },
+      {
+        "verseIndex": 17,
+        "explanationUrdu": "فرشتوں کا مسجود (انسان) تو ہمیشہ تماشے میں مصروف رہا اور تو صرف کل کی صبح کا منتظر رہا۔",
+        "englishTranslation": "The one prostrated to by angels remained busy in spectacle, and you remained a seeker of tomorrow's morning.",
+        "difficultWords": [
+          {
+            "term": "مسجودِ مَلک",
+            "meaningUrdu": "جسے فرشتوں نے سجدہ کیا"
+          },
+          {
+            "term": "گرمِ تماشا",
+            "meaningUrdu": "تماشے میں مصروف"
+          },
+          {
+            "term": "منّت پذیر",
+            "meaningUrdu": "امیدوار"
+          }
+        ]
+      },
+      {
+        "verseIndex": 18,
+        "explanationUrdu": "حقیقت کی روشنی کی خواہش ہمارے دل میں ہے اور طلب کی لیلیٰ اسی دل میں بستی ہے۔",
+        "englishTranslation": "The desire for the light of truth is in our heart; the Laila of the desire for seeking resides in this caravan.",
+        "difficultWords": [
+          {
+            "term": "نورِ حقیقت",
+            "meaningUrdu": "سچائی کی روشنی"
+          },
+          {
+            "term": "ذوقِ طلب",
+            "meaningUrdu": "تلاش کا شوق"
+          },
+          {
+            "term": "محمل",
+            "meaningUrdu": "اونٹ کا کجاوہ"
+          }
+        ]
+      },
+      {
+        "verseIndex": 19,
+        "explanationUrdu": "مشکل کے حل ہونے میں کتنی لذت ہے اور ہماری ناکام کوششوں میں بھی کتنا لطف ہے۔",
+        "englishTranslation": "How much pleasure is there in the resolution of a difficult knot; there is joy in our fruitless effort.",
+        "difficultWords": [
+          {
+            "term": "کشود",
+            "meaningUrdu": "کھلنا"
+          },
+          {
+            "term": "عقدۂ مشکل",
+            "meaningUrdu": "مشکل گرہ"
+          },
+          {
+            "term": "سعیِ بے حاصل",
+            "meaningUrdu": "بے نتیجہ کوشش"
+          }
+        ]
+      },
+      {
+        "verseIndex": 20,
+        "explanationUrdu": "تیرا پہلو سوال کرنے کے درد سے واقف نہیں اور تو قدرت کے رازوں کی تلاش سے ناواقف ہے۔",
+        "englishTranslation": "Your side is not acquainted with the pain of questioning; you are not a knower of the search for nature's secrets.",
+        "difficultWords": [
+          {
+            "term": "دردِ استفہام",
+            "meaningUrdu": "سوال کرنے کا درد"
+          },
+          {
+            "term": "جستجوئے راز",
+            "meaningUrdu": "راز کی تلاش"
+          }
+        ]
+      }
+    ],
+    "reflectionQuestion": "How does the poet contrast the physical light of the sun with the inner light of human consciousness?",
+    "takeaway": "The poem suggests that true excellence lies not in mere brilliance or physical presence, but in the capacity for empathy, questioning, and the pursuit of inner truth.",
+    "themes": [
+      "Nature",
+      "Human Consciousness",
+      "Spiritual Awakening",
+      "Universalism",
+      "The Quest for Truth"
+    ],
+    "historicalContext": {
+      "period": "1905ء تک",
+      "place": "Unknown",
+      "summaryUrdu": "یہ نظم بانگِ درا کے پہلے حصے میں شامل ہے، جو اقبال کے ابتدائی دور کی شاعری پر مشتمل ہے۔",
+      "summaryEnglish": "This poem is included in the first part of Bang-e-Dara, which contains poetry from Iqbal's early period.",
+      "confidence": "likely",
+      "sourceNote": "Context derived from the collection title provided in the metadata."
+    },
+    "editorialWarnings": [
+      "The interpretation of the sun as a metaphor for divine or human consciousness is a common literary reading but remains an interpretation.",
+      "The distinction between 'physical eye' and 'inner eye' is a philosophical construct and should be treated as such.",
+      "The poem's address to the sun is a rhetorical device; the sun's lack of 'pain' is a poetic personification."
+    ]
+  }
+}

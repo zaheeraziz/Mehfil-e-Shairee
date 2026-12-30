@@ -1,0 +1,245 @@
+{
+  "schemaVersion": 1,
+  "id": "bang-e-dra-part2-04",
+  "status": "draft",
+  "generatedAt": "2026-12-30T05:15:56.653Z",
+  "generator": {
+    "provider": "google-gemini-ai-studio",
+    "model": "gemini-3.1-flash-lite"
+  },
+  "usage": {
+    "source": "generateContent.usageMetadata",
+    "inputTokens": 905,
+    "cachedInputTokens": 0,
+    "outputTokens": 1621,
+    "thinkingTokens": 0,
+    "totalTokens": 2526
+  },
+  "cost": {
+    "currency": "USD",
+    "tier": "paid-standard",
+    "inputUsd": 0.00022625,
+    "uncachedInputUsd": 0.00022625,
+    "cachedInputUsd": 0,
+    "outputUsd": 0.0024315,
+    "totalUsd": 0.00265775,
+    "rates": {
+      "inputPerMillionTokens": 0.25,
+      "cachedInputPerMillionTokens": 0.025,
+      "outputPerMillionTokens": 1.5,
+      "outputIncludesThinking": true
+    },
+    "pricingCheckedOn": "2026-06-25",
+    "pricingSourceUrl": "https://ai.google.dev/gemini-api/docs/pricing"
+  },
+  "source": {
+    "id": "bang-e-dra-part2-04",
+    "title": "سوامی رام تیرتھ",
+    "sourceUrl": "https://www.allamaiqbal.com/poetry.php?bookbup=22&conType=ur&lang=4&lang_code=ur&orderno=66",
+    "legacySourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bang/text/part02/04.htm",
+    "sequence": 66,
+    "section": {
+      "key": "part2",
+      "kind": "poem",
+      "collection": "بانگِ درا · حصہ دوم (۱۹۰۵ء سے ۱۹۰۸ء تک)"
+    },
+    "collection": "بانگِ درا · حصہ دوم (۱۹۰۵ء سے ۱۹۰۸ء تک)",
+    "sourceChecked": true,
+    "importStatus": "reviewed_against_iqbal_academy_html",
+    "reviewNotes": [
+      "Promoted from full-book Academy import for batch generation.",
+      "Generated explanation, translation, context, and word meanings still require editorial review before public use."
+    ],
+    "lineCount": 12,
+    "comparedLineCount": 12,
+    "verses": [
+      {
+        "lines": [
+          "ہم بغَل دریا سے ہے اے قطرۂ بے تاب تو",
+          "پہلے گوہر تھا، بنا اب گوہرِ نایاب تو"
+        ]
+      },
+      {
+        "lines": [
+          "آہ! کھولا کس ادا سے تو نے رازِ رنگ و بو",
+          "میں ابھی تک ہوں اسیرِ امتیازِ رنگ و بو"
+        ]
+      },
+      {
+        "lines": [
+          "مِٹ کے غوغا زندگی کا شورشِ محشر بنا",
+          "یہ شرارہ بُجھ کے آتش خانۂ آزر بنا"
+        ]
+      },
+      {
+        "lines": [
+          "نفیِ ہستی اک کرشمہ ہے دلِ آگاہ کا",
+          "’لا‘ کے دریا میں نہاں موتی ہے ’الاّاللہ‘ کا"
+        ]
+      },
+      {
+        "lines": [
+          "چشمِ نابینا سے مخفی معنیِ انجام ہے",
+          "تھم گئی جس دم تڑپ، سیماب سیمِ خام ہے"
+        ]
+      },
+      {
+        "lines": [
+          "توڑ دیتا ہے بُتِ ہستی کو ابراہیمِ عشق",
+          "ہوش کا دارُو ہے گویا مستیِ تسنیمِ عشق"
+        ]
+      }
+    ],
+    "verification": {
+      "source": "Iqbal Academy Pakistan Unicode HTML",
+      "checkedOn": "2026-12-30",
+      "note": "Promoted from the full-book Academy import for batch generation."
+    }
+  },
+  "annotations": {
+    "verseAnnotations": [
+      {
+        "verseIndex": 0,
+        "explanationUrdu": "یہاں شاعر ایک قطرے کو مخاطب کر کے کہتا ہے کہ تم دریا میں مل کر اپنی انفرادیت کھو کر ایک نایاب موتی بن گئے ہو۔ یہ عمل فنا اور بقا کے فلسفے کی طرف اشارہ ہو سکتا ہے۔",
+        "englishTranslation": "O restless drop, you are now in the embrace of the river; you were a pearl before, now you have become a rare pearl.",
+        "difficultWords": [
+          {
+            "term": "ہم بغَل",
+            "meaningUrdu": "گلے ملا ہوا"
+          },
+          {
+            "term": "قطرۂ بے تاب",
+            "meaningUrdu": "بے چین قطرہ"
+          },
+          {
+            "term": "گوہرِ نایاب",
+            "meaningUrdu": "بہت قیمتی موتی"
+          }
+        ]
+      },
+      {
+        "verseIndex": 1,
+        "explanationUrdu": "شاعر سوامی رام تیرتھ کی کیفیت پر رشک کر رہا ہے کہ انہوں نے کس طرح ظاہری دنیا کے امتیازات سے اوپر اٹھ کر حقیقت کو پا لیا، جبکہ شاعر خود ابھی ان ظاہری فرقوں میں الجھا ہوا ہے۔",
+        "englishTranslation": "Alas! With what grace did you reveal the secret of color and scent; I am still a prisoner of the distinction of color and scent.",
+        "difficultWords": [
+          {
+            "term": "رازِ رنگ و بو",
+            "meaningUrdu": "ظاہری دنیا کے بھید"
+          },
+          {
+            "term": "اسیرِ امتیازِ رنگ و بو",
+            "meaningUrdu": "ظاہری فرقوں کا قیدی"
+          }
+        ]
+      },
+      {
+        "verseIndex": 2,
+        "explanationUrdu": "یہاں فنا ہونے کے عمل کو بیان کیا گیا ہے کہ جب انسان اپنی ذات کو مٹا دیتا ہے تو وہ ایک بڑی حقیقت کا حصہ بن جاتا ہے۔",
+        "englishTranslation": "By perishing, the clamor of life became the tumult of the Day of Judgment; this spark, having been extinguished, became the fire-temple of Azar.",
+        "difficultWords": [
+          {
+            "term": "غوغا",
+            "meaningUrdu": "شور و غل"
+          },
+          {
+            "term": "شورشِ محشر",
+            "meaningUrdu": "قیامت کا ہنگامہ"
+          },
+          {
+            "term": "شرارہ",
+            "meaningUrdu": "چنگاری"
+          },
+          {
+            "term": "آتش خانۂ آزر",
+            "meaningUrdu": "آزر کا بت خانہ"
+          }
+        ]
+      },
+      {
+        "verseIndex": 3,
+        "explanationUrdu": "یہ شعر توحید کے تصور کو بیان کرتا ہے کہ اپنی ہستی کی نفی کرنا ہی دراصل اللہ کی پہچان کا راستہ ہے۔",
+        "englishTranslation": "The negation of existence is a miracle of the aware heart; in the river of 'La' (no), the pearl of 'Illallah' (except God) is hidden.",
+        "difficultWords": [
+          {
+            "term": "نفیِ ہستی",
+            "meaningUrdu": "اپنی ذات کو مٹانا"
+          },
+          {
+            "term": "دلِ آگاہ",
+            "meaningUrdu": "بیدار دل"
+          },
+          {
+            "term": "نہاں",
+            "meaningUrdu": "چھپا ہوا"
+          }
+        ]
+      },
+      {
+        "verseIndex": 4,
+        "explanationUrdu": "شاعر کہتا ہے کہ جو لوگ حقیقت کو نہیں دیکھتے وہ انجام سے بے خبر رہتے ہیں، اور جب انسان کی تڑپ ختم ہو جائے تو وہ بے کار ہو جاتا ہے۔",
+        "englishTranslation": "The meaning of the end is hidden from the blind eye; the moment the restlessness stops, the quicksilver becomes raw silver.",
+        "difficultWords": [
+          {
+            "term": "چشمِ نابینا",
+            "meaningUrdu": "اندھی آنکھ"
+          },
+          {
+            "term": "مخفی",
+            "meaningUrdu": "چھپا ہوا"
+          },
+          {
+            "term": "سیماب",
+            "meaningUrdu": "پارہ"
+          },
+          {
+            "term": "سیمِ خام",
+            "meaningUrdu": "کچا چاندی"
+          }
+        ]
+      },
+      {
+        "verseIndex": 5,
+        "explanationUrdu": "عشق کی طاقت کو ابراہیم علیہ السلام کے بت توڑنے کے عمل سے تشبیہ دی گئی ہے، جو انسان کے اندر کے جھوٹے غرور کو ختم کر دیتا ہے۔",
+        "englishTranslation": "The Abraham of love breaks the idol of existence; it is as if the intoxication of the nectar of love is the medicine for consciousness.",
+        "difficultWords": [
+          {
+            "term": "بُتِ ہستی",
+            "meaningUrdu": "وجود کا بت"
+          },
+          {
+            "term": "ابراہیمِ عشق",
+            "meaningUrdu": "عشق کرنے والا جو بت شکن ہو"
+          },
+          {
+            "term": "ہوش کا دارُو",
+            "meaningUrdu": "عقل کا علاج"
+          },
+          {
+            "term": "مستیِ تسنیمِ عشق",
+            "meaningUrdu": "عشق کی شراب کا نشہ"
+          }
+        ]
+      }
+    ],
+    "reflectionQuestion": "How does the poet use the metaphor of 'breaking the idol of existence' to describe the spiritual journey of the individual?",
+    "takeaway": "The poem explores the Sufi concept of self-negation (fana) as a necessary step toward achieving a higher spiritual reality and divine union.",
+    "themes": [
+      "Self-negation",
+      "Spiritual awakening",
+      "Divine love",
+      "Transcendence"
+    ],
+    "historicalContext": {
+      "period": "1905-1908",
+      "place": "Unknown",
+      "summaryUrdu": "یہ نظم بانگِ درا کے دوسرے حصے میں شامل ہے جو اقبال کے دورِ قیامِ یورپ اور اس کے فوراً بعد کے زمانے کی عکاس ہے۔",
+      "summaryEnglish": "This poem is included in the second part of Bang-e-Dara, which reflects Iqbal's period of stay in Europe and the time immediately following it.",
+      "confidence": "likely",
+      "sourceNote": "Context derived from the collection metadata provided in the source."
+    },
+    "editorialWarnings": [
+      "The interpretation of 'Abraham of love' as a metaphor for the individual's spiritual struggle is a common literary reading but remains subjective.",
+      "The poem's specific dedication to Swami Ram Tirath suggests a cross-cultural philosophical dialogue that requires careful academic study to avoid oversimplification."
+    ]
+  }
+}

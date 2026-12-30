@@ -1,0 +1,150 @@
+{
+  "schemaVersion": 1,
+  "id": "bang-e-dra-part3-29",
+  "status": "draft",
+  "generatedAt": "2026-12-30T05:39:24.629Z",
+  "generator": {
+    "provider": "google-gemini-ai-studio",
+    "model": "gemini-3.1-flash-lite"
+  },
+  "usage": {
+    "source": "generateContent.usageMetadata",
+    "inputTokens": 796,
+    "cachedInputTokens": 0,
+    "outputTokens": 868,
+    "thinkingTokens": 0,
+    "totalTokens": 1664
+  },
+  "cost": {
+    "currency": "USD",
+    "tier": "paid-standard",
+    "inputUsd": 0.000199,
+    "uncachedInputUsd": 0.000199,
+    "cachedInputUsd": 0,
+    "outputUsd": 0.001302,
+    "totalUsd": 0.001501,
+    "rates": {
+      "inputPerMillionTokens": 0.25,
+      "cachedInputPerMillionTokens": 0.025,
+      "outputPerMillionTokens": 1.5,
+      "outputIncludesThinking": true
+    },
+    "pricingCheckedOn": "2026-06-25",
+    "pricingSourceUrl": "https://ai.google.dev/gemini-api/docs/pricing"
+  },
+  "source": {
+    "id": "bang-e-dra-part3-29",
+    "title": "ساقی",
+    "sourceUrl": "https://www.allamaiqbal.com/poetry.php?bookbup=22&conType=ur&lang=4&lang_code=ur&orderno=122",
+    "legacySourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bang/text/part03/29.htm",
+    "sequence": 122,
+    "section": {
+      "key": "part3",
+      "kind": "poem",
+      "collection": "بانگِ درا · حصہ سوم (۱۹۰۸ء سے)"
+    },
+    "collection": "بانگِ درا · حصہ سوم (۱۹۰۸ء سے)",
+    "sourceChecked": true,
+    "importStatus": "reviewed_against_iqbal_academy_html",
+    "reviewNotes": [
+      "Promoted from full-book Academy import for batch generation.",
+      "Generated explanation, translation, context, and word meanings still require editorial review before public use."
+    ],
+    "lineCount": 6,
+    "comparedLineCount": 6,
+    "verses": [
+      {
+        "lines": [
+          "نشہ پِلا کے گِرانا تو سب کو آتا ہے",
+          "مزا تو جب ہے کہ گِرتوں کو تھام لے ساقی"
+        ]
+      },
+      {
+        "lines": [
+          "جو بادہ کش تھے پُرانے، وہ اُٹھتے جاتے ہیں",
+          "کہیں سے آبِ بقائے دوام لے ساقی!"
+        ]
+      },
+      {
+        "lines": [
+          "کٹی ہے رات تو ہنگامہ گُستری میں تری",
+          "سحَر قریب ہے، اللہ کا نام لے ساقی!"
+        ]
+      }
+    ],
+    "verification": {
+      "source": "Iqbal Academy Pakistan Unicode HTML",
+      "checkedOn": "2026-12-30",
+      "note": "Promoted from the full-book Academy import for batch generation."
+    }
+  },
+  "annotations": {
+    "verseAnnotations": [
+      {
+        "verseIndex": 0,
+        "explanationUrdu": "اس شعر میں ساقی سے مخاطب ہو کر کہا گیا ہے کہ کسی کو نشہ پلا کر گرا دینا آسان کام ہے، اصل کمال اور خوبی یہ ہے کہ جو لوگ گر چکے ہیں، انہیں سہارا دیا جائے اور سنبھالا جائے۔",
+        "englishTranslation": "It is easy for everyone to make someone drink and let them fall; the real pleasure is when you hold up those who have fallen, O Saqi.",
+        "difficultWords": [
+          {
+            "term": "نشہ",
+            "meaningUrdu": "مدہوشی"
+          },
+          {
+            "term": "ساقی",
+            "meaningUrdu": "شراب پلانے والا"
+          }
+        ]
+      },
+      {
+        "verseIndex": 1,
+        "explanationUrdu": "شاعر کہتا ہے کہ پرانے دور کے لوگ یا وہ لوگ جو حقیقت کے متلاشی تھے، اب دنیا سے رخصت ہو رہے ہیں۔ اس لیے اب ضرورت ہے کہ کوئی ایسا آبِ حیات لایا جائے جو ہمیشہ قائم رہنے والی زندگی بخش سکے۔",
+        "englishTranslation": "Those who were the old drinkers are departing; bring from somewhere the water of eternal life, O Saqi!",
+        "difficultWords": [
+          {
+            "term": "بادہ کش",
+            "meaningUrdu": "شراب پینے والے"
+          },
+          {
+            "term": "آبِ بقائے دوام",
+            "meaningUrdu": "ہمیشہ رہنے والی زندگی کا پانی"
+          }
+        ]
+      },
+      {
+        "verseIndex": 2,
+        "explanationUrdu": "یہاں رات گزرنے اور سحر کے قریب ہونے کا ذکر ہے، جس سے مراد ایک دور کا خاتمہ اور نئے دور کا آغاز ہو سکتا ہے۔ ساقی کو نصیحت کی گئی ہے کہ اب وقت ہے کہ اللہ کا نام لیا جائے۔",
+        "englishTranslation": "The night has passed in your clamor; the dawn is near, take the name of Allah, O Saqi!",
+        "difficultWords": [
+          {
+            "term": "ہنگامہ گُستری",
+            "meaningUrdu": "شور و غل مچانا"
+          },
+          {
+            "term": "سحَر",
+            "meaningUrdu": "صبح"
+          }
+        ]
+      }
+    ],
+    "reflectionQuestion": "How does the poet redefine the role of the 'Saqi' from a traditional provider of wine to a provider of spiritual or moral support?",
+    "takeaway": "True leadership or guidance is not found in leading others to excess, but in providing support and stability to those who are struggling or have fallen.",
+    "themes": [
+      "Guidance",
+      "Spiritual Renewal",
+      "Transition of Eras",
+      "Moral Responsibility"
+    ],
+    "historicalContext": {
+      "period": "1908 onwards",
+      "place": "Unknown",
+      "summaryUrdu": "یہ نظم بانگِ درا کے تیسرے حصے میں شامل ہے جو ۱۹۰۸ء کے بعد کے کلام پر مشتمل ہے۔",
+      "summaryEnglish": "This poem is included in the third part of Bang-e-Dara, which consists of works written from 1908 onwards.",
+      "confidence": "likely",
+      "sourceNote": "Context derived from the collection title 'بانگِ درا · حصہ سوم (۱۹۰۸ء سے)'."
+    },
+    "editorialWarnings": [
+      "The term 'Saqi' is often used metaphorically in Iqbal's poetry; interpretations regarding its specific spiritual or political identity remain subjective.",
+      "The historical context is based on the collection's general timeframe and does not specify the exact date or location of composition for this particular poem."
+    ]
+  }
+}

@@ -1,0 +1,211 @@
+{
+  "schemaVersion": 1,
+  "id": "bang-e-dra-part3-66",
+  "status": "draft",
+  "generatedAt": "2026-12-30T05:43:42.047Z",
+  "generator": {
+    "provider": "google-gemini-ai-studio",
+    "model": "gemini-3.1-flash-lite"
+  },
+  "usage": {
+    "source": "generateContent.usageMetadata",
+    "inputTokens": 835,
+    "cachedInputTokens": 0,
+    "outputTokens": 1250,
+    "thinkingTokens": 0,
+    "totalTokens": 2085
+  },
+  "cost": {
+    "currency": "USD",
+    "tier": "paid-standard",
+    "inputUsd": 0.00020875,
+    "uncachedInputUsd": 0.00020875,
+    "cachedInputUsd": 0,
+    "outputUsd": 0.001875,
+    "totalUsd": 0.00208375,
+    "rates": {
+      "inputPerMillionTokens": 0.25,
+      "cachedInputPerMillionTokens": 0.025,
+      "outputPerMillionTokens": 1.5,
+      "outputIncludesThinking": true
+    },
+    "pricingCheckedOn": "2026-06-25",
+    "pricingSourceUrl": "https://ai.google.dev/gemini-api/docs/pricing"
+  },
+  "source": {
+    "id": "bang-e-dra-part3-66",
+    "title": "اسِیری",
+    "sourceUrl": "https://www.allamaiqbal.com/poetry.php?bookbup=22&conType=ur&lang=4&lang_code=ur&orderno=159",
+    "legacySourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bang/text/part03/66.htm",
+    "sequence": 159,
+    "section": {
+      "key": "part3",
+      "kind": "poem",
+      "collection": "بانگِ درا · حصہ سوم (۱۹۰۸ء سے)"
+    },
+    "collection": "بانگِ درا · حصہ سوم (۱۹۰۸ء سے)",
+    "sourceChecked": true,
+    "importStatus": "reviewed_against_iqbal_academy_html",
+    "reviewNotes": [
+      "Promoted from full-book Academy import for batch generation.",
+      "Generated explanation, translation, context, and word meanings still require editorial review before public use."
+    ],
+    "lineCount": 8,
+    "comparedLineCount": 8,
+    "verses": [
+      {
+        "lines": [
+          "ہے اسِیری اعتبار افزا جو ہو فطرت بلند",
+          "قطرۂ نیساں ہے زندانِ صدَف سے ارجمند"
+        ]
+      },
+      {
+        "lines": [
+          "مُشکِ اَذفر چیز کیا ہے، اک لہُو کی بوند ہے",
+          "مُشک بن جاتی ہے ہو کر نافۂ آہُو میں بند"
+        ]
+      },
+      {
+        "lines": [
+          "ہر کسی کی تربیت کرتی نہیں قُدرت، مگر",
+          "کم ہیں وہ طائر کہ ہیں دام و قفَس سے بہرہ مند"
+        ]
+      },
+      {
+        "lines": [
+          "“شہپر زاغ و زغن در بندِ قید و صید نیست",
+          "ایں سعادت قسمتِ شہباز و شاہیں کردہ اند”"
+        ]
+      }
+    ],
+    "verification": {
+      "source": "Iqbal Academy Pakistan Unicode HTML",
+      "checkedOn": "2026-12-30",
+      "note": "Promoted from the full-book Academy import for batch generation."
+    }
+  },
+  "annotations": {
+    "verseAnnotations": [
+      {
+        "verseIndex": 0,
+        "explanationUrdu": "اس شعر میں شاعر کہتا ہے کہ اگر انسان کی فطرت بلند ہو تو قید بھی اس کے لیے باعثِ عزت بن جاتی ہے۔ جس طرح بارش کا قطرہ جب سیپی کے اندر قید ہوتا ہے تو وہ موتی بن کر قیمتی ہو جاتا ہے۔",
+        "englishTranslation": "Captivity enhances one's worth if the nature is noble; the raindrop of spring becomes precious through the prison of the oyster shell.",
+        "difficultWords": [
+          {
+            "term": "اسِیری",
+            "meaningUrdu": "قید"
+          },
+          {
+            "term": "اعتبار افزا",
+            "meaningUrdu": "عزت بڑھانے والی"
+          },
+          {
+            "term": "قطرۂ نیساں",
+            "meaningUrdu": "بارش کا قطرہ"
+          },
+          {
+            "term": "صدَف",
+            "meaningUrdu": "سیپی"
+          },
+          {
+            "term": "ارجمند",
+            "meaningUrdu": "قیمتی"
+          }
+        ]
+      },
+      {
+        "verseIndex": 1,
+        "explanationUrdu": "مشک کی مثال دی گئی ہے کہ وہ اصل میں خون کا ایک قطرہ ہے، لیکن جب وہ ہرن کی ناف میں قید ہو جاتا ہے تو خوشبو دار مشک بن جاتا ہے۔",
+        "englishTranslation": "What is fragrant musk? It is but a drop of blood; it becomes musk by being confined within the navel of the deer.",
+        "difficultWords": [
+          {
+            "term": "مُشکِ اَذفر",
+            "meaningUrdu": "خوشبو دار مشک"
+          },
+          {
+            "term": "نافۂ آہُو",
+            "meaningUrdu": "ہرن کی ناف"
+          }
+        ]
+      },
+      {
+        "verseIndex": 2,
+        "explanationUrdu": "شاعر کہتا ہے کہ قدرت ہر کسی کی تربیت نہیں کرتی۔ ایسے پرندے بہت کم ہیں جو قید اور جال سے فائدہ اٹھا کر اپنی صلاحیتوں کو نکھار سکیں۔",
+        "englishTranslation": "Nature does not train everyone, yet; few are those birds who benefit from the net and the cage.",
+        "difficultWords": [
+          {
+            "term": "تربیت",
+            "meaningUrdu": "پرورش"
+          },
+          {
+            "term": "طائر",
+            "meaningUrdu": "پرندہ"
+          },
+          {
+            "term": "دام",
+            "meaningUrdu": "جال"
+          },
+          {
+            "term": "قفَس",
+            "meaningUrdu": "پنجرہ"
+          },
+          {
+            "term": "بہرہ مند",
+            "meaningUrdu": "فائدہ اٹھانے والا"
+          }
+        ]
+      },
+      {
+        "verseIndex": 3,
+        "explanationUrdu": "یہ فارسی کا شعر ہے جس میں کہا گیا ہے کہ کوے اور چیل جیسے پرندے قید یا شکار کا مقدر نہیں رکھتے، یہ سعادت تو صرف شاہین جیسے بلند پرواز پرندوں کے حصے میں آتی ہے۔",
+        "englishTranslation": "The wings of the crow and the kite are not bound by captivity and hunting; this fortune has been decreed for the falcon and the eagle.",
+        "difficultWords": [
+          {
+            "term": "شہپر",
+            "meaningUrdu": "بڑے پر"
+          },
+          {
+            "term": "زاغ",
+            "meaningUrdu": "کوا"
+          },
+          {
+            "term": "زغن",
+            "meaningUrdu": "چیل"
+          },
+          {
+            "term": "صید",
+            "meaningUrdu": "شکار"
+          },
+          {
+            "term": "شہباز",
+            "meaningUrdu": "ایک شکاری پرندہ"
+          },
+          {
+            "term": "شاہیں",
+            "meaningUrdu": "عقاب"
+          }
+        ]
+      }
+    ],
+    "reflectionQuestion": "How does the poet's comparison between the raindrop, the musk, and the falcon change your perspective on the concept of 'confinement'?",
+    "takeaway": "True greatness is not defined by freedom from external constraints, but by how one utilizes those constraints to develop inner potential.",
+    "themes": [
+      "Self-development",
+      "Resilience",
+      "Potential",
+      "Nature of greatness"
+    ],
+    "historicalContext": {
+      "period": "1908 onwards",
+      "place": "Unknown",
+      "summaryUrdu": "یہ نظم بانگِ درا کے تیسرے حصے میں شامل ہے جو ۱۹۰۸ء کے بعد کے کلام پر مشتمل ہے۔",
+      "summaryEnglish": "This poem is included in the third part of Bang-e-Dara, which contains works from 1908 onwards.",
+      "confidence": "likely",
+      "sourceNote": "Context derived from the collection title provided in the metadata."
+    },
+    "editorialWarnings": [
+      "The interpretation of the Persian verse relies on standard literary translation and may vary in nuance.",
+      "The poem's specific date and place of composition are not explicitly stated in the provided metadata."
+    ]
+  }
+}

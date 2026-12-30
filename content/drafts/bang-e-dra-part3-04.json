@@ -1,0 +1,1601 @@
+{
+  "schemaVersion": 1,
+  "id": "bang-e-dra-part3-04",
+  "status": "draft",
+  "generatedAt": "2026-12-30T05:29:32.001Z",
+  "generator": {
+    "provider": "google-gemini-ai-studio",
+    "model": "gemini-3.1-flash-lite"
+  },
+  "usage": {
+    "source": "summed generateContent.usageMetadata",
+    "inputTokens": 7294,
+    "cachedInputTokens": 0,
+    "outputTokens": 11328,
+    "thinkingTokens": 0,
+    "totalTokens": 18622
+  },
+  "cost": {
+    "currency": "USD",
+    "tier": "paid-standard",
+    "inputUsd": 0.0018235,
+    "uncachedInputUsd": 0.0018235,
+    "cachedInputUsd": 0,
+    "outputUsd": 0.016992,
+    "totalUsd": 0.0188155,
+    "rates": {
+      "inputPerMillionTokens": 0.25,
+      "cachedInputPerMillionTokens": 0.025,
+      "outputPerMillionTokens": 1.5,
+      "outputIncludesThinking": true
+    },
+    "pricingCheckedOn": "2026-06-25",
+    "pricingSourceUrl": "https://ai.google.dev/gemini-api/docs/pricing"
+  },
+  "source": {
+    "id": "bang-e-dra-part3-04",
+    "title": "گورستانِ شاہی",
+    "sourceUrl": "https://www.allamaiqbal.com/poetry.php?bookbup=22&conType=ur&lang=4&lang_code=ur&orderno=97",
+    "legacySourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bang/text/part03/04.htm",
+    "sequence": 97,
+    "section": {
+      "key": "part3",
+      "kind": "poem",
+      "collection": "بانگِ درا · حصہ سوم (۱۹۰۸ء سے)"
+    },
+    "collection": "بانگِ درا · حصہ سوم (۱۹۰۸ء سے)",
+    "sourceChecked": true,
+    "importStatus": "reviewed_against_iqbal_academy_html",
+    "reviewNotes": [
+      "Promoted from full-book Academy import for batch generation.",
+      "Generated explanation, translation, context, and word meanings still require editorial review before public use."
+    ],
+    "lineCount": 116,
+    "comparedLineCount": 116,
+    "verses": [
+      {
+        "lines": [
+          "آسماں، بادل کا پہنے خرقۂ دیرینہ ہے",
+          "کچھ مکدّر سا جبینِ ماہ کا آئینہ ہے"
+        ],
+        "stanza": 1
+      },
+      {
+        "lines": [
+          "چاندنی پھیکی ہے اس نظّارۂ خاموش میں",
+          "صُبحِ صادق سو رہی ہے رات کی آغوش میں"
+        ],
+        "stanza": 1
+      },
+      {
+        "lines": [
+          "کس قدر اشجار کی حیرت فزا ہے خامشی",
+          "بربطِ قُدرت کی دھیمی سی نوا ہے خامشی"
+        ],
+        "stanza": 1
+      },
+      {
+        "lines": [
+          "باطنِ ہر ذرّۂ عالم سراپا درد ہے",
+          "اور خاموشی لبِ ہستی پہ آہِ سرد ہے"
+        ],
+        "stanza": 1
+      },
+      {
+        "lines": [
+          "آہ! جولاں گاہِ عالم گیر یعنی وہ حصار",
+          "دوش پر اپنے اُٹھائے سیکڑوں صدیوں کا بار"
+        ],
+        "stanza": 2
+      },
+      {
+        "lines": [
+          "زندگی سے تھا کبھی معمور، اب سنسان ہے",
+          "یہ خموشی اس کے ہنگاموں کا گورستان ہے"
+        ],
+        "stanza": 2
+      },
+      {
+        "lines": [
+          "اپنے سُکاّنِ کُہن کی خاک کا دلدادہ ہے",
+          "کوہ کے سر پر مثالِ پاسباں اِستادہ ہے"
+        ],
+        "stanza": 2
+      },
+      {
+        "lines": [
+          "ابر کے روزن سے وہ بالائے بامِ آسماں",
+          "ناظرِ عالم ہے نجمِ سبز فامِ آسماں"
+        ],
+        "stanza": 3
+      },
+      {
+        "lines": [
+          "خاک بازی وسعتِ دنیا کا ہے منظر اسے",
+          "داستاں ناکامیِ انساں کی ہے ازبر اسے"
+        ],
+        "stanza": 3
+      },
+      {
+        "lines": [
+          "ہے ازل سے یہ مسافر سُوئے منزل جا رہا",
+          "آسماں سے انقلابوں کا تماشا دیکھتا"
+        ],
+        "stanza": 3
+      },
+      {
+        "lines": [
+          "گو سکُوں ممکن نہیں عالم میں اختر کے لیے",
+          "فاتحہ خوانی کو یہ ٹھہرا ہے دم بھر کے لیے"
+        ],
+        "stanza": 3
+      },
+      {
+        "lines": [
+          "رنگ و آبِ زندگی سے گل بدامن ہے زمیں",
+          "سینکڑوں خُوں گشتہ تہذیبوں کا مدفن ہے زمیں"
+        ],
+        "stanza": 3
+      },
+      {
+        "lines": [
+          "خواب گہ شاہوں کی ہے یہ منزلِ حسرت فزا",
+          "دیدۂ عبرت! خراجِ اشکِ گُلگُوں کر ادا"
+        ],
+        "stanza": 4
+      },
+      {
+        "lines": [
+          "ہے تو گورستاں مگر یہ خاک گردُوں پایہ ہے",
+          "آہ! اک برگشتہ قسمت قوم کا سرمایہ ہے"
+        ],
+        "stanza": 4
+      },
+      {
+        "lines": [
+          "مقبروں کی شان حیرت آفریں ہے اس قدر",
+          "جنبشِ مِژگاں سے ہے چشمِ تماشا کو حذر"
+        ],
+        "stanza": 4
+      },
+      {
+        "lines": [
+          "کیفیت ایسی ہے ناکامی کی اس تصویر میں",
+          "جو اُتر سکتی نہیں آئینۂ تحریر میں"
+        ],
+        "stanza": 4
+      },
+      {
+        "lines": [
+          "سوتے ہیں خاموش، آبادی کے ہنگاموں سے دُور",
+          "مضطرب رکھتی تھی جن کو آرزوئے ناصبور"
+        ],
+        "stanza": 5
+      },
+      {
+        "lines": [
+          "قبر کی ظُلمت میں ہے اُن آفتابوں کی چمک",
+          "جن کے دروازوں پہ رہتا تھا جبیں گستر فلک"
+        ],
+        "stanza": 5
+      },
+      {
+        "lines": [
+          "کیا یہی ہے اُن شہنشاہوں کی عظمت کا مآل",
+          "جن کی تدبیرِ جہاں بانی سے ڈرتا تھا زوال"
+        ],
+        "stanza": 5
+      },
+      {
+        "lines": [
+          "رعبِ فغفوری ہو دنیا میں کہ شانِ قیصری",
+          "ٹل نہیں سکتی غنیمِ موت کی یورش کبھی"
+        ],
+        "stanza": 5
+      },
+      {
+        "lines": [
+          "بادشاہوں کی بھی کشتِ عمر کا حاصل ہے گور",
+          "جادۂ عظمت کی گویا آخری منزل ہے گور"
+        ],
+        "stanza": 5
+      },
+      {
+        "lines": [
+          "شورشِ بزمِ طرب کیا، عُود کی تقریر کیا",
+          "درد مندانِ جہاں کا نالۂ شب گیر کیا"
+        ],
+        "stanza": 6
+      },
+      {
+        "lines": [
+          "عرصۂ پیکار میں ہنگامۂ شمشیر کیا",
+          "خُون کو گرمانے والا نعرۂ تکبیر کیا"
+        ],
+        "stanza": 6
+      },
+      {
+        "lines": [
+          "اب کوئی آواز سوتوں کو جگا سکتی نہیں",
+          "سینۂ ویراں میں جانِ رفتہ آ سکتی نہیں"
+        ],
+        "stanza": 6
+      },
+      {
+        "lines": [
+          "روح، مُشتِ خاک میں زحمت کشِ بیداد ہے",
+          "کوچہ گردِ نَے ہُوا جس دم نفَس، فریاد ہے"
+        ],
+        "stanza": 7
+      },
+      {
+        "lines": [
+          "زندگی انساں کی ہے مانندِ مرغِ خوش نوا",
+          "شاخ پر بیٹھا، کوئی دم چہچہایا، اُڑ گیا"
+        ],
+        "stanza": 7
+      },
+      {
+        "lines": [
+          "آہ! کیا آئے ریاضِ دہر میں ہم، کیا گئے!",
+          "زندگی کی شاخ سے پھُوٹے، کھِلے، مُرجھا گئے"
+        ],
+        "stanza": 7
+      },
+      {
+        "lines": [
+          "موت ہر شاہ و گدا کے خواب کی تعبیر ہے",
+          "اس ستم گر کا ستم انصاف کی تصویر ہے"
+        ],
+        "stanza": 7
+      },
+      {
+        "lines": [
+          "سلسلہ ہستی کا ہے اک بحرِ نا پیدا کنار",
+          "اور اس دریائے بے پایاں کی موجیں ہیں مزار"
+        ],
+        "stanza": 8
+      },
+      {
+        "lines": [
+          "اے ہوَس! خُوں رو کہ ہے یہ زندگی بے اعتبار",
+          "یہ شرارے کا تبسّم، یہ خسِ آتش سوار"
+        ],
+        "stanza": 8
+      },
+      {
+        "lines": [
+          "چاند، جو صورت گرِ ہستی کا اک اعجاز ہے",
+          "پہنے سیمابی قبا محوِ خرامِ ناز ہے"
+        ],
+        "stanza": 8
+      },
+      {
+        "lines": [
+          "چرخِ بے انجم کی دہشت ناک وسعت میں مگر",
+          "بے کسی اس کی کوئی دیکھے ذرا وقتِ سحَر"
+        ],
+        "stanza": 8
+      },
+      {
+        "lines": [
+          "اک ذرا سا ابر کا ٹُکڑا ہے، جو مہتاب تھا",
+          "آخری آنسو ٹپک جانے میں ہو جس کی فنا"
+        ],
+        "stanza": 8
+      },
+      {
+        "lines": [
+          "زندگی اقوام کی بھی ہے یونہی بے اعتبار",
+          "رنگ ہائے رفتہ کی تصویر ہے ان کی بہار"
+        ],
+        "stanza": 9
+      },
+      {
+        "lines": [
+          "اس زیاں خانے میں کوئی ملّتِ گردُوں وقار",
+          "رہ نہیں سکتی ابد تک بارِ دوشِ روزگار"
+        ],
+        "stanza": 9
+      },
+      {
+        "lines": [
+          "اس قدر قوموں کی بربادی سے ہے خُوگر جہاں",
+          "دیکھتا بے اعتنائی سے ہے یہ منظر جہاں"
+        ],
+        "stanza": 9
+      },
+      {
+        "lines": [
+          "ایک صورت پر نہیں رہتا کسی شے کو قرار",
+          "ذوقِ جدّت سے ہے ترکیبِ مزاجِ روزگار"
+        ],
+        "stanza": 9
+      },
+      {
+        "lines": [
+          "ہے نگینِ دہر کی زینت ہمیشہ نامِ نو",
+          "مادرِ گیتی رہی آبستنِ اقوامِ نو"
+        ],
+        "stanza": 9
+      },
+      {
+        "lines": [
+          "ہے ہزاروں قافلوں سے آشنا یہ رہ گزر",
+          "چشمِ کوہِ نُور نے دیکھے ہیں کتنے تاجور"
+        ],
+        "stanza": 10
+      },
+      {
+        "lines": [
+          "مصر و بابِل مٹ گئے، باقی نشاں تک بھی نہیں",
+          "دفترِ ہستی میں ان کی داستاں تک بھی نہیں"
+        ],
+        "stanza": 10
+      },
+      {
+        "lines": [
+          "آ دبایا مہرِ ایراں کو اجل کی شام نے",
+          "عظمتِ یُونان و روما لُوٹ لی ایّام نے"
+        ],
+        "stanza": 10
+      },
+      {
+        "lines": [
+          "آہ! مسلم بھی زمانے سے یونہی رخصت ہوا",
+          "آسماں سے ابرِ آذاری اُٹھا، برسا، گیا"
+        ],
+        "stanza": 10
+      },
+      {
+        "lines": [
+          "ہے رگِ گُل صبح کے اشکوں سے موتی کی لڑی",
+          "کوئی سُورج کی کرن شبنم میں ہے اُلجھی ہوئی"
+        ],
+        "stanza": 11
+      },
+      {
+        "lines": [
+          "سینۂ دریا شُعاعوں کے لیے گہوارہ ہے",
+          "کس قدر پیارا لبِ جُو مہر کا نظّارہ ہے"
+        ],
+        "stanza": 11
+      },
+      {
+        "lines": [
+          "محوِ زینت ہے صنوبر، جوئبار آئینہ ہے",
+          "غنچۂ گُل کے لیے بادِ بہار آئینہ ہے"
+        ],
+        "stanza": 11
+      },
+      {
+        "lines": [
+          "نعرہ زن رہتی ہے کوئل باغ کے کاشانے میں",
+          "چشمِ انساں سے نہاں، پتّوں کے عُزلت خانے میں"
+        ],
+        "stanza": 11
+      },
+      {
+        "lines": [
+          "اور بُلبل، مطربِ رنگیں نوائے گُلِستاں",
+          "جس کے دم سے زندہ ہے گویا ہوائے گُلِستاں"
+        ],
+        "stanza": 11
+      },
+      {
+        "lines": [
+          "عشق کے ہنگاموں کی اُڑتی ہوئی تصویر ہے",
+          "خامۂ قُدرت کی کیسی شوخ یہ تحریر ہے"
+        ],
+        "stanza": 11
+      },
+      {
+        "lines": [
+          "باغ میں خاموش جلسے گُلِستاں زادوں کے ہیں",
+          "وادیِ کُہسار میں نعرے شباں زادوں کے ہیں"
+        ],
+        "stanza": 11
+      },
+      {
+        "lines": [
+          "زندگی سے یہ پُرانا خاک‌داں معمور ہے",
+          "موت میں بھی زندگانی کی تڑپ مستور ہے"
+        ],
+        "stanza": 11
+      },
+      {
+        "lines": [
+          "پتّیاں پھولوں کی گرتی ہیں خزاں میں اس طرح",
+          "دستِ طفلِ خُفتہ سے رنگیں کھلونے جس طرح"
+        ],
+        "stanza": 11
+      },
+      {
+        "lines": [
+          "اس نشاط آباد میں گو عیش بے اندازہ ہے",
+          "ایک غم، یعنی غمِ ملّت ہمیشہ تازہ ہے"
+        ],
+        "stanza": 11
+      },
+      {
+        "lines": [
+          "دل ہمارے یادِ عہدِ رفتہ سے خالی نہیں",
+          "اپنے شاہوں کو یہ اُمّت بھولنے والی نہیں"
+        ],
+        "stanza": 12
+      },
+      {
+        "lines": [
+          "اشک باری کے بہانے ہیں یہ اُجڑے بام و در",
+          "گریۂ پیہم سے بینا ہے ہماری چشمِ تر"
+        ],
+        "stanza": 12
+      },
+      {
+        "lines": [
+          "دہر کو دیتے ہیں موتی دیدۂ گریاں کے ہم",
+          "آخری بادل ہیں اک گزرے ہوئے طوفاں کے ہم"
+        ],
+        "stanza": 12
+      },
+      {
+        "lines": [
+          "ہیں ابھی صدہا گُہر اس ابر کی آغوش میں",
+          "برق ابھی باقی ہے اس کے سینۂ خاموش میں"
+        ],
+        "stanza": 12
+      },
+      {
+        "lines": [
+          "وادیِ گُل، خاکِ صحرا کو بنا سکتا ہے یہ",
+          "خواب سے اُمّیدِ دہقاں کو جگا سکتا ہے یہ"
+        ],
+        "stanza": 12
+      },
+      {
+        "lines": [
+          "ہو چُکا گو قوم کی شانِ جلالی کا ظہور",
+          "ہے مگر باقی ابھی شانِ جمالی کا ظہور"
+        ],
+        "stanza": 12
+      }
+    ],
+    "verification": {
+      "source": "Iqbal Academy Pakistan Unicode HTML",
+      "checkedOn": "2026-12-30",
+      "note": "Promoted from the full-book Academy import for batch generation."
+    }
+  },
+  "annotations": {
+    "reflectionQuestion": "How does the poet reconcile the inevitable decay of civilizations and human life with the persistent, cyclical renewal of nature?",
+    "takeaway": "The poem serves as a meditation on the transience of worldly power and the inevitability of death, while ultimately shifting from a lament for past glory to a call for the preservation of cultural memory and the potential for future revival.",
+    "themes": [
+      "Transience of power",
+      "Historical decay",
+      "Nature as a witness to human history",
+      "The inevitability of death",
+      "Cultural identity and memory",
+      "Cyclical nature of time"
+    ],
+    "historicalContext": {
+      "period": "1908",
+      "place": "London/Europe",
+      "summaryUrdu": "یہ نظم علامہ اقبال کے دورِ قیامِ یورپ کے دوران لکھی گئی، جس میں انہوں نے ماضی کی عظیم تہذیبوں کے زوال اور مسلم قوم کی موجودہ حالت پر غور و فکر کیا ہے۔",
+      "summaryEnglish": "Written during Iqbal's stay in Europe, this poem reflects on the decline of past great civilizations and the contemporary state of the Muslim community.",
+      "confidence": "verified",
+      "sourceNote": "The poem is included in Bang-e-Dara, Part 3, which contains works written from 1908 onwards."
+    },
+    "editorialWarnings": [
+      "The poem contains complex metaphors regarding historical ruins that require careful contextual reading to distinguish between universal human mortality and specific civilizational decline.",
+      "The transition from the lament of the graveyard to the final stanza's optimism regarding the 'Ummah' represents a specific ideological shift characteristic of Iqbal's middle period."
+    ],
+    "verseAnnotations": [
+      {
+        "verseIndex": 0,
+        "explanationUrdu": "آسمان پر بادل چھائے ہوئے ہیں جو پرانے پھٹے ہوئے لباس کی طرح معلوم ہوتے ہیں اور چاند کی چمک ماند پڑ گئی ہے۔",
+        "englishTranslation": "The sky is wearing a tattered cloak of clouds, and the mirror of the moon's forehead is somewhat clouded.",
+        "difficultWords": [
+          {
+            "term": "خرقۂ",
+            "meaningUrdu": "پھٹا ہوا لباس"
+          },
+          {
+            "term": "دیرینہ",
+            "meaningUrdu": "پرانا"
+          },
+          {
+            "term": "مکدّر",
+            "meaningUrdu": "دھندلا"
+          },
+          {
+            "term": "جبینِ",
+            "meaningUrdu": "پیشانی"
+          }
+        ]
+      },
+      {
+        "verseIndex": 1,
+        "explanationUrdu": "اس خاموش منظر میں چاند کی روشنی مدھم ہے اور ایسا لگتا ہے جیسے صبح ہونے میں ابھی دیر ہے اور وہ رات کی گود میں سو رہی ہے۔",
+        "englishTranslation": "The moonlight is pale in this silent spectacle; the true dawn is sleeping in the lap of the night.",
+        "difficultWords": [
+          {
+            "term": "پھیکی",
+            "meaningUrdu": "مدھم"
+          },
+          {
+            "term": "نظّارۂ",
+            "meaningUrdu": "منظر"
+          },
+          {
+            "term": "صُبحِ صادق",
+            "meaningUrdu": "طلوعِ فجر"
+          },
+          {
+            "term": "آغوش",
+            "meaningUrdu": "گود"
+          }
+        ]
+      },
+      {
+        "verseIndex": 2,
+        "explanationUrdu": "درختوں کی خاموشی بہت حیران کن ہے اور یہ خاموشی قدرت کے ساز کی ایک ہلکی سی آواز معلوم ہوتی ہے۔",
+        "englishTranslation": "How wonder-inducing is the silence of the trees; silence is the soft melody of nature's lute.",
+        "difficultWords": [
+          {
+            "term": "اشجار",
+            "meaningUrdu": "درخت"
+          },
+          {
+            "term": "حیرت فزا",
+            "meaningUrdu": "حیران کرنے والی"
+          },
+          {
+            "term": "بربطِ",
+            "meaningUrdu": "ایک قسم کا ساز"
+          },
+          {
+            "term": "نوا",
+            "meaningUrdu": "آواز"
+          }
+        ]
+      },
+      {
+        "verseIndex": 3,
+        "explanationUrdu": "کائنات کے ہر ذرے کے اندر درد چھپا ہے اور یہ خاموشی ہستی کے ہونٹوں پر ایک ٹھنڈی آہ کی طرح ہے۔",
+        "englishTranslation": "The inner essence of every particle of the world is full of pain, and silence is a cold sigh upon the lips of existence.",
+        "difficultWords": [
+          {
+            "term": "باطنِ",
+            "meaningUrdu": "اندرونی حصہ"
+          },
+          {
+            "term": "ذرّۂ",
+            "meaningUrdu": "چھوٹا سا ٹکڑا"
+          },
+          {
+            "term": "سراپا",
+            "meaningUrdu": "مکمل طور پر"
+          },
+          {
+            "term": "لبِ ہستی",
+            "meaningUrdu": "زندگی کے ہونٹ"
+          }
+        ]
+      },
+      {
+        "verseIndex": 4,
+        "explanationUrdu": "افسوس! وہ قلعہ جو کبھی دنیا پر چھایا ہوا تھا، اب صدیوں کا بوجھ اٹھائے کھڑا ہے۔",
+        "englishTranslation": "Alas! That world-conquering arena, that is to say that fortress, carrying on its shoulders the burden of hundreds of centuries.",
+        "difficultWords": [
+          {
+            "term": "جولاں گاہِ",
+            "meaningUrdu": "دوڑنے کی جگہ"
+          },
+          {
+            "term": "حصار",
+            "meaningUrdu": "قلعہ"
+          },
+          {
+            "term": "دوش",
+            "meaningUrdu": "کندھا"
+          }
+        ]
+      },
+      {
+        "verseIndex": 5,
+        "explanationUrdu": "یہ جگہ کبھی زندگی سے بھری ہوئی تھی لیکن اب ویران ہے اور یہ خاموشی اس کے پرانے ہنگاموں کی قبر ہے۔",
+        "englishTranslation": "It was once filled with life, now it is desolate; this silence is the graveyard of its commotions.",
+        "difficultWords": [
+          {
+            "term": "معمور",
+            "meaningUrdu": "بھرا ہوا"
+          },
+          {
+            "term": "سنسان",
+            "meaningUrdu": "ویران"
+          },
+          {
+            "term": "ہنگاموں",
+            "meaningUrdu": "شور و غل"
+          },
+          {
+            "term": "گورستان",
+            "meaningUrdu": "قبرستان"
+          }
+        ]
+      },
+      {
+        "verseIndex": 6,
+        "explanationUrdu": "یہ قلعہ اپنے پرانے مکینوں کی مٹی سے محبت کرتا ہے اور پہاڑ کی چوٹی پر پہرے دار کی طرح کھڑا ہے۔",
+        "englishTranslation": "It is fond of the dust of its ancient inhabitants; it stands upon the mountain's head like a guard.",
+        "difficultWords": [
+          {
+            "term": "سُکاّنِ",
+            "meaningUrdu": "رہنے والے"
+          },
+          {
+            "term": "کُہن",
+            "meaningUrdu": "پرانے"
+          },
+          {
+            "term": "دلدادہ",
+            "meaningUrdu": "عاشق"
+          },
+          {
+            "term": "پاسباں",
+            "meaningUrdu": "پہرہ دار"
+          },
+          {
+            "term": "اِستادہ",
+            "meaningUrdu": "کھڑا ہوا"
+          }
+        ]
+      },
+      {
+        "verseIndex": 7,
+        "explanationUrdu": "بادلوں کے درمیان سے آسمان کا سبز ستارہ اس قلعے کو دیکھ رہا ہے جیسے وہ دنیا کا مشاہدہ کر رہا ہو۔",
+        "englishTranslation": "From the window of the cloud, high above the roof of the sky, the green-hued star of the sky is an observer of the world.",
+        "difficultWords": [
+          {
+            "term": "روزن",
+            "meaningUrdu": "سوراخ"
+          },
+          {
+            "term": "بالائے",
+            "meaningUrdu": "اوپر"
+          },
+          {
+            "term": "ناظرِ",
+            "meaningUrdu": "دیکھنے والا"
+          },
+          {
+            "term": "نجمِ",
+            "meaningUrdu": "ستارہ"
+          }
+        ]
+      },
+      {
+        "verseIndex": 8,
+        "explanationUrdu": "اس ستارے کو دنیا کی وسعت کا منظر معلوم ہے اور اسے انسان کی ناکامیوں کی کہانی زبانی یاد ہے۔",
+        "englishTranslation": "The spectacle of the world's vastness is a view to it; the tale of human failure is memorized by it.",
+        "difficultWords": [
+          {
+            "term": "خاک بازی",
+            "meaningUrdu": "دنیا کا کھیل"
+          },
+          {
+            "term": "وسعتِ",
+            "meaningUrdu": "پھیلاؤ"
+          },
+          {
+            "term": "داستاں",
+            "meaningUrdu": "کہانی"
+          },
+          {
+            "term": "ازبر",
+            "meaningUrdu": "زبانی یاد"
+          }
+        ]
+      },
+      {
+        "verseIndex": 9,
+        "explanationUrdu": "یہ ستارہ ازل سے اپنی منزل کی طرف رواں دواں ہے اور آسمان سے دنیا میں ہونے والے انقلابوں کو دیکھ رہا ہے۔",
+        "englishTranslation": "It has been traveling towards its destination since eternity, watching the spectacle of revolutions from the sky.",
+        "difficultWords": [
+          {
+            "term": "ازل",
+            "meaningUrdu": "شروعات"
+          },
+          {
+            "term": "مسافر",
+            "meaningUrdu": "سفر کرنے والا"
+          },
+          {
+            "term": "انقلابوں",
+            "meaningUrdu": "تبدیلیوں"
+          },
+          {
+            "term": "تماشا",
+            "meaningUrdu": "نظارہ"
+          }
+        ]
+      },
+      {
+        "verseIndex": 10,
+        "explanationUrdu": "شاعر کہتا ہے کہ اس دنیا میں کسی بھی ستارے یا انسان کے لیے سکون ممکن نہیں ہے، لیکن یہ جگہ تھوڑی دیر کے لیے فاتحہ خوانی کرنے کے لیے مناسب ہے۔",
+        "englishTranslation": "Although peace is not possible in the world for a star, this place has been chosen for a moment to recite the Fatiha.",
+        "difficultWords": [
+          {
+            "term": "سکُوں",
+            "meaningUrdu": "آرام"
+          },
+          {
+            "term": "فاتحہ خوانی",
+            "meaningUrdu": "میت کے لیے دعا کرنا"
+          },
+          {
+            "term": "دم بھر",
+            "meaningUrdu": "تھوڑی دیر"
+          }
+        ]
+      },
+      {
+        "verseIndex": 11,
+        "explanationUrdu": "یہ زمین زندگی کی رونقوں سے بھری ہوئی ہے، مگر یہ ان سینکڑوں تہذیبوں کا قبرستان بھی ہے جو ختم ہو چکی ہیں۔",
+        "englishTranslation": "The earth is adorned with the color and luster of life; the earth is the burial place of hundreds of blood-slain civilizations.",
+        "difficultWords": [
+          {
+            "term": "رنگ و آب",
+            "meaningUrdu": "رونق اور چمک"
+          },
+          {
+            "term": "گل بدامن",
+            "meaningUrdu": "پھولوں سے بھرا ہوا"
+          },
+          {
+            "term": "خُوں گشتہ",
+            "meaningUrdu": "قتل شدہ یا تباہ شدہ"
+          },
+          {
+            "term": "مدفن",
+            "meaningUrdu": "دفن ہونے کی جگہ"
+          }
+        ]
+      },
+      {
+        "verseIndex": 12,
+        "explanationUrdu": "یہ جگہ بادشاہوں کی آرام گاہ ہے جو دکھ اور حسرت پیدا کرتی ہے۔ اے عبرت حاصل کرنے والی آنکھ! یہاں آنسوؤں کا نذرانہ پیش کر۔",
+        "englishTranslation": "This is the sleeping place of kings, a destination that increases sorrow; O eye of admonition, pay the tribute of blood-red tears.",
+        "difficultWords": [
+          {
+            "term": "خواب گہ",
+            "meaningUrdu": "سونے کی جگہ"
+          },
+          {
+            "term": "حسرت فزا",
+            "meaningUrdu": "افسوس بڑھانے والی"
+          },
+          {
+            "term": "دیدۂ عبرت",
+            "meaningUrdu": "سبق حاصل کرنے والی آنکھ"
+          },
+          {
+            "term": "خراجِ اشکِ گُلگُوں",
+            "meaningUrdu": "سرخ آنسوؤں کا نذرانہ"
+          }
+        ]
+      },
+      {
+        "verseIndex": 13,
+        "explanationUrdu": "اگرچہ یہ ایک قبرستان ہے، لیکن اس کی مٹی بہت بلند مرتبہ رکھتی ہے کیونکہ یہ ایک بدقسمت قوم کی آخری نشانی ہے۔",
+        "englishTranslation": "Although it is a graveyard, this soil is of high status; alas, it is the legacy of a nation with reversed fortune.",
+        "difficultWords": [
+          {
+            "term": "گورستاں",
+            "meaningUrdu": "قبرستان"
+          },
+          {
+            "term": "گردُوں پایہ",
+            "meaningUrdu": "آسمان کے برابر مرتبہ رکھنے والا"
+          },
+          {
+            "term": "برگشتہ قسمت",
+            "meaningUrdu": "بدقسمت"
+          },
+          {
+            "term": "سرمایہ",
+            "meaningUrdu": "اثاثہ"
+          }
+        ]
+      },
+      {
+        "verseIndex": 14,
+        "explanationUrdu": "یہاں کے مقبروں کی شان اتنی حیران کن ہے کہ دیکھنے والی آنکھ کو پلک جھپکنے سے بھی ڈر لگتا ہے کہ کہیں یہ منظر اوجھل نہ ہو جائے۔",
+        "englishTranslation": "The grandeur of the tombs is so astonishing that the eye of the spectator fears even the movement of eyelashes.",
+        "difficultWords": [
+          {
+            "term": "حیرت آفریں",
+            "meaningUrdu": "حیرت پیدا کرنے والی"
+          },
+          {
+            "term": "جنبشِ مِژگاں",
+            "meaningUrdu": "پلکوں کا ہلنا"
+          },
+          {
+            "term": "چشمِ تماشا",
+            "meaningUrdu": "دیکھنے والی آنکھ"
+          },
+          {
+            "term": "حذر",
+            "meaningUrdu": "ڈر یا پرہیز"
+          }
+        ]
+      },
+      {
+        "verseIndex": 15,
+        "explanationUrdu": "اس تصویر میں ناکامی کی ایسی کیفیت ہے جسے الفاظ کے ذریعے بیان کرنا ممکن نہیں ہے۔",
+        "englishTranslation": "There is such a state of failure in this picture that it cannot be captured in the mirror of writing.",
+        "difficultWords": [
+          {
+            "term": "کیفیت",
+            "meaningUrdu": "حالت"
+          },
+          {
+            "term": "آئینۂ تحریر",
+            "meaningUrdu": "لکھائی کا آئینہ"
+          }
+        ]
+      },
+      {
+        "verseIndex": 16,
+        "explanationUrdu": "یہاں وہ لوگ خاموشی سے سو رہے ہیں جو دنیا کی بھیڑ سے دور ہیں، جنہیں کبھی بے چین آرزوئیں ستاتی تھیں۔",
+        "englishTranslation": "They sleep silently, far from the commotions of the populace, those whom restless desires used to keep anxious.",
+        "difficultWords": [
+          {
+            "term": "ہنگاموں",
+            "meaningUrdu": "شور و غل"
+          },
+          {
+            "term": "مضطرب",
+            "meaningUrdu": "بے چین"
+          },
+          {
+            "term": "آرزوئے ناصبور",
+            "meaningUrdu": "بے چین خواہش"
+          }
+        ]
+      },
+      {
+        "verseIndex": 17,
+        "explanationUrdu": "قبر کے اندھیرے میں بھی ان عظیم لوگوں کی چمک موجود ہے جن کے درباروں میں بڑے بڑے حکمران سر جھکاتے تھے۔",
+        "englishTranslation": "In the darkness of the grave is the radiance of those suns at whose doors the heavens used to bow their foreheads.",
+        "difficultWords": [
+          {
+            "term": "ظُلمت",
+            "meaningUrdu": "اندھیرا"
+          },
+          {
+            "term": "آفتابوں",
+            "meaningUrdu": "سورج (بڑے لوگ)"
+          },
+          {
+            "term": "جبیں گستر",
+            "meaningUrdu": "پیشانی جھکانے والا"
+          }
+        ]
+      },
+      {
+        "verseIndex": 18,
+        "explanationUrdu": "کیا ان بادشاہوں کی عظمت کا انجام یہی ہے جن کی حکومت کرنے کی تدبیروں سے زوال بھی ڈرتا تھا؟",
+        "englishTranslation": "Is this the end of the greatness of those emperors whose strategy of world-governance was feared by decline?",
+        "difficultWords": [
+          {
+            "term": "شہنشاہوں",
+            "meaningUrdu": "بادشاہوں"
+          },
+          {
+            "term": "مآل",
+            "meaningUrdu": "انجام"
+          },
+          {
+            "term": "تدبیرِ جہاں بانی",
+            "meaningUrdu": "دنیا چلانے کی حکمت عملی"
+          },
+          {
+            "term": "زوال",
+            "meaningUrdu": "تنزل"
+          }
+        ]
+      },
+      {
+        "verseIndex": 19,
+        "explanationUrdu": "چاہے دنیا میں بادشاہت کا رعب ہو یا قیصر کی شان، موت کا دشمن کبھی بھی حملہ کر سکتا ہے اور اسے کوئی ٹال نہیں سکتا۔",
+        "englishTranslation": "Whether it be the awe of Faghfur or the glory of Caesar in the world, the attack of the enemy, death, can never be averted.",
+        "difficultWords": [
+          {
+            "term": "رعبِ فغفوری",
+            "meaningUrdu": "بادشاہوں کا دبدبہ"
+          },
+          {
+            "term": "شانِ قیصری",
+            "meaningUrdu": "قیصر کی شان و شوکت"
+          },
+          {
+            "term": "غنیمِ موت",
+            "meaningUrdu": "موت کا دشمن"
+          },
+          {
+            "term": "یورش",
+            "meaningUrdu": "حملہ"
+          }
+        ]
+      },
+      {
+        "verseIndex": 20,
+        "explanationUrdu": "بادشاہوں کی زندگی کی کھیتی کا انجام قبر ہی ہے۔ یہ قبر عظمت کے راستے کی آخری جگہ ہے۔",
+        "englishTranslation": "The grave is the harvest of the field of life even for kings; it is, as it were, the final destination on the path of grandeur.",
+        "difficultWords": [
+          {
+            "term": "کشتِ عمر",
+            "meaningUrdu": "زندگی کی کھیتی"
+          },
+          {
+            "term": "گور",
+            "meaningUrdu": "قبر"
+          },
+          {
+            "term": "جادۂ عظمت",
+            "meaningUrdu": "بڑائی کا راستہ"
+          }
+        ]
+      },
+      {
+        "verseIndex": 21,
+        "explanationUrdu": "محفل کی رونق، موسیقی کی آواز اور دکھی لوگوں کی رات کی فریاد سب بے معنی ہو جاتی ہے۔",
+        "englishTranslation": "What is the tumult of the festive gathering, what is the discourse of the lute; what is the night-piercing lament of the world's sorrowful ones?",
+        "difficultWords": [
+          {
+            "term": "شورشِ بزمِ طرب",
+            "meaningUrdu": "خوشی کی محفل کا ہنگامہ"
+          },
+          {
+            "term": "عُود",
+            "meaningUrdu": "ایک ساز"
+          },
+          {
+            "term": "نالۂ شب گیر",
+            "meaningUrdu": "رات کے وقت کی فریاد"
+          }
+        ]
+      },
+      {
+        "verseIndex": 22,
+        "explanationUrdu": "جنگ کے میدان میں تلواروں کا شور اور خون گرمانے والے نعرے سب ختم ہو جاتے ہیں۔",
+        "englishTranslation": "What is the clamor of the sword in the field of battle, what is the cry of 'Allahu Akbar' that warms the blood?",
+        "difficultWords": [
+          {
+            "term": "عرصۂ پیکار",
+            "meaningUrdu": "جنگ کا میدان"
+          },
+          {
+            "term": "ہنگامۂ شمشیر",
+            "meaningUrdu": "تلواروں کا شور"
+          },
+          {
+            "term": "نعرۂ تکبیر",
+            "meaningUrdu": "اللہ اکبر کی پکار"
+          }
+        ]
+      },
+      {
+        "verseIndex": 23,
+        "explanationUrdu": "اب قبر میں سوئے ہوئے لوگوں کو کوئی آواز بیدار نہیں کر سکتی اور ان کے ویران سینوں میں زندگی واپس نہیں آ سکتی۔",
+        "englishTranslation": "Now no voice can awaken those who sleep; the departed life cannot return to the desolate chest.",
+        "difficultWords": [
+          {
+            "term": "سینۂ ویراں",
+            "meaningUrdu": "خالی سینہ"
+          },
+          {
+            "term": "جانِ رفتہ",
+            "meaningUrdu": "گئی ہوئی زندگی"
+          }
+        ]
+      },
+      {
+        "verseIndex": 24,
+        "explanationUrdu": "روح مٹی کے جسم میں قید ہو کر ظلم سہتی ہے، جب سانس ہوا میں گھلتی ہے تو وہ فریاد بن جاتی ہے۔",
+        "englishTranslation": "The soul, in the handful of dust, is a sufferer of oppression; when the breath becomes a wanderer of the air, it is a lament.",
+        "difficultWords": [
+          {
+            "term": "مُشتِ خاک",
+            "meaningUrdu": "مٹھی بھر مٹی یعنی جسم"
+          },
+          {
+            "term": "زحمت کشِ بیداد",
+            "meaningUrdu": "ظلم سہنے والا"
+          },
+          {
+            "term": "کوچہ گردِ نَے",
+            "meaningUrdu": "ہوا میں بھٹکنے والا"
+          }
+        ]
+      },
+      {
+        "verseIndex": 25,
+        "explanationUrdu": "انسان کی زندگی ایک خوش آواز پرندے کی طرح ہے جو شاخ پر تھوڑی دیر بیٹھ کر چہچہاتا ہے اور پھر اڑ جاتا ہے۔",
+        "englishTranslation": "The life of man is like a sweet-singing bird; it sat on a branch, chirped for a moment, and flew away.",
+        "difficultWords": [
+          {
+            "term": "مرغِ خوش نوا",
+            "meaningUrdu": "اچھی آواز والا پرندہ"
+          },
+          {
+            "term": "کوئی دم",
+            "meaningUrdu": "تھوڑی دیر"
+          }
+        ]
+      },
+      {
+        "verseIndex": 26,
+        "explanationUrdu": "افسوس! ہم دنیا کے باغ میں آئے اور چلے گئے، زندگی کی شاخ پر پھول کی طرح کھلے اور مرجھا گئے۔",
+        "englishTranslation": "Alas! How did we come into the garden of the world, and how did we leave! We blossomed on the branch of life, bloomed, and withered.",
+        "difficultWords": [
+          {
+            "term": "ریاضِ دہر",
+            "meaningUrdu": "دنیا کا باغ"
+          },
+          {
+            "term": "مُرجھا گئے",
+            "meaningUrdu": "سوکھ گئے"
+          }
+        ]
+      },
+      {
+        "verseIndex": 27,
+        "explanationUrdu": "موت ہر امیر و غریب کے خواب کا انجام ہے، یہ بظاہر ظالم نظر آنے والی موت دراصل انصاف کی تصویر ہے۔",
+        "englishTranslation": "Death is the interpretation of the dream of every king and beggar; the oppression of this oppressor is a picture of justice.",
+        "difficultWords": [
+          {
+            "term": "شاہ و گدا",
+            "meaningUrdu": "بادشاہ اور فقیر"
+          },
+          {
+            "term": "ستم گر",
+            "meaningUrdu": "ظلم کرنے والا"
+          }
+        ]
+      },
+      {
+        "verseIndex": 28,
+        "explanationUrdu": "زندگی کا سلسلہ ایک ایسے سمندر کی طرح ہے جس کا کوئی کنارہ نہیں، اور اس لامتناہی سمندر کی لہریں قبریں ہیں۔",
+        "englishTranslation": "The chain of existence is a shoreless ocean, and the waves of this endless sea are graves.",
+        "difficultWords": [
+          {
+            "term": "بحرِ نا پیدا کنار",
+            "meaningUrdu": "بے کنار سمندر"
+          },
+          {
+            "term": "دریائے بے پایاں",
+            "meaningUrdu": "لامتناہی سمندر"
+          },
+          {
+            "term": "مزار",
+            "meaningUrdu": "قبریں"
+          }
+        ]
+      },
+      {
+        "verseIndex": 29,
+        "explanationUrdu": "اے خواہش! رو کیونکہ یہ زندگی بھروسے کے قابل نہیں، یہ چنگاری کی ہنسی اور آگ پر سوار تنکے کی طرح ہے۔",
+        "englishTranslation": "O desire! Weep, for this life is unreliable; it is the smile of a spark, it is a straw riding on fire.",
+        "difficultWords": [
+          {
+            "term": "خُوں رو",
+            "meaningUrdu": "خون کے آنسو رو"
+          },
+          {
+            "term": "بے اعتبار",
+            "meaningUrdu": "ناقابلِ بھروسہ"
+          },
+          {
+            "term": "خسِ آتش سوار",
+            "meaningUrdu": "آگ پر سوار تنکا"
+          }
+        ]
+      },
+      {
+        "verseIndex": 30,
+        "explanationUrdu": "چاند جو اللہ تعالیٰ کی تخلیق کا ایک حسین نمونہ ہے، وہ چاندی جیسی چمکدار پوشاک پہنے ہوئے ناز و انداز کے ساتھ چل رہا ہے۔",
+        "englishTranslation": "The moon, which is a miracle of the Creator of existence, is wearing a silvery robe and is absorbed in a graceful gait.",
+        "difficultWords": [
+          {
+            "term": "صورت گرِ ہستی",
+            "meaningUrdu": "تخلیق کرنے والا"
+          },
+          {
+            "term": "اعجاز",
+            "meaningUrdu": "معجزہ"
+          },
+          {
+            "term": "سیمابی",
+            "meaningUrdu": "چاندی جیسا"
+          },
+          {
+            "term": "قبا",
+            "meaningUrdu": "لباس"
+          },
+          {
+            "term": "محوِ خرامِ ناز",
+            "meaningUrdu": "ناز سے چلنے میں مصروف"
+          }
+        ]
+      },
+      {
+        "verseIndex": 31,
+        "explanationUrdu": "آسمان کی تاروں کے بغیر خالی اور خوفناک وسعت میں، صبح کے وقت چاند کی تنہائی اور بے بسی کو دیکھنا چاہیے۔",
+        "englishTranslation": "Yet in the terrifying vastness of the starless sky, let someone observe its helplessness at the time of dawn.",
+        "difficultWords": [
+          {
+            "term": "چرخِ بے انجم",
+            "meaningUrdu": "تاروں کے بغیر آسمان"
+          },
+          {
+            "term": "دہشت ناک",
+            "meaningUrdu": "خوفناک"
+          },
+          {
+            "term": "وقتِ سحَر",
+            "meaningUrdu": "صبح کا وقت"
+          }
+        ]
+      },
+      {
+        "verseIndex": 32,
+        "explanationUrdu": "جو چاند کبھی پوری آب و تاب کے ساتھ چمک رہا تھا، اب وہ بادل کے ایک چھوٹے سے ٹکڑے کی طرح نظر آتا ہے جو ختم ہونے والا ہے۔",
+        "englishTranslation": "It is but a small piece of cloud, that which was the moon, whose end lies in the falling of the last tear.",
+        "difficultWords": [
+          {
+            "term": "مہتاب",
+            "meaningUrdu": "چاند"
+          },
+          {
+            "term": "فنا",
+            "meaningUrdu": "ختم ہو جانا"
+          }
+        ]
+      },
+      {
+        "verseIndex": 33,
+        "explanationUrdu": "قوموں کی زندگی بھی اسی طرح عارضی اور بے بھروسہ ہے، ان کی خوشحالی اور بہار گزرے ہوئے رنگوں کی ایک تصویر کی مانند ہے۔",
+        "englishTranslation": "The life of nations is likewise unreliable; their spring is but a picture of faded colors.",
+        "difficultWords": [
+          {
+            "term": "بے اعتبار",
+            "meaningUrdu": "جس پر بھروسہ نہ ہو"
+          },
+          {
+            "term": "رنگ ہائے رفتہ",
+            "meaningUrdu": "گزرے ہوئے رنگ"
+          }
+        ]
+      },
+      {
+        "verseIndex": 34,
+        "explanationUrdu": "اس دنیا میں، جو نقصان کا گھر ہے، کوئی بھی بلند مرتبہ قوم ہمیشہ کے لیے وقت کا بوجھ نہیں بنی رہ سکتی۔",
+        "englishTranslation": "In this house of loss, no nation of high dignity can remain a burden upon time forever.",
+        "difficultWords": [
+          {
+            "term": "زیاں خانے",
+            "meaningUrdu": "نقصان کی جگہ"
+          },
+          {
+            "term": "ملّتِ گردُوں وقار",
+            "meaningUrdu": "بلند مرتبہ قوم"
+          },
+          {
+            "term": "ابد",
+            "meaningUrdu": "ہمیشہ"
+          },
+          {
+            "term": "بارِ دوشِ روزگار",
+            "meaningUrdu": "وقت کا بوجھ"
+          }
+        ]
+      },
+      {
+        "verseIndex": 35,
+        "explanationUrdu": "دنیا قوموں کے مٹنے کی اتنی عادی ہو چکی ہے کہ وہ اس منظر کو لاپرواہی سے دیکھتی ہے۔",
+        "englishTranslation": "The world is so accustomed to the destruction of nations that it views this spectacle with indifference.",
+        "difficultWords": [
+          {
+            "term": "خُوگر",
+            "meaningUrdu": "عادی"
+          },
+          {
+            "term": "بے اعتنائی",
+            "meaningUrdu": "لاپرواہی"
+          }
+        ]
+      },
+      {
+        "verseIndex": 36,
+        "explanationUrdu": "کوئی بھی چیز ایک حالت پر قائم نہیں رہتی، کیونکہ زمانے کی فطرت میں نیا پن پیدا کرنے کا شوق شامل ہے۔",
+        "englishTranslation": "Nothing remains in one state; the temperament of time is composed of a desire for novelty.",
+        "difficultWords": [
+          {
+            "term": "قرار",
+            "meaningUrdu": "ٹھہراؤ"
+          },
+          {
+            "term": "ذوقِ جدّت",
+            "meaningUrdu": "نیا پن لانے کا شوق"
+          },
+          {
+            "term": "ترکیبِ مزاجِ روزگار",
+            "meaningUrdu": "زمانے کی فطرت کی ساخت"
+          }
+        ]
+      },
+      {
+        "verseIndex": 37,
+        "explanationUrdu": "دنیا کی انگوٹھی کی زینت ہمیشہ نئے ناموں سے ہوتی ہے، اور یہ زمین ہمیشہ نئی قوموں کو جنم دیتی رہی ہے۔",
+        "englishTranslation": "The ornament of the ring of the world is always a new name; the mother earth has remained pregnant with new nations.",
+        "difficultWords": [
+          {
+            "term": "نگینِ دہر",
+            "meaningUrdu": "دنیا کی انگوٹھی"
+          },
+          {
+            "term": "مادرِ گیتی",
+            "meaningUrdu": "زمین"
+          },
+          {
+            "term": "آبستن",
+            "meaningUrdu": "حاملہ"
+          }
+        ]
+      },
+      {
+        "verseIndex": 38,
+        "explanationUrdu": "یہ راستہ ہزاروں قافلوں سے واقف ہے، اور کوہِ نور کی آنکھ نے جانے کتنے بادشاہوں کو آتے جاتے دیکھا ہے۔",
+        "englishTranslation": "This path is familiar with thousands of caravans; the eye of the mountain of light has seen how many kings.",
+        "difficultWords": [
+          {
+            "term": "آشنا",
+            "meaningUrdu": "واقف"
+          },
+          {
+            "term": "تاجور",
+            "meaningUrdu": "بادشاہ"
+          }
+        ]
+      },
+      {
+        "verseIndex": 39,
+        "explanationUrdu": "مصر اور بابل جیسی عظیم تہذیبیں مٹ گئیں، اب ان کا کوئی نشان باقی نہیں اور تاریخ کی کتاب میں ان کا کوئی ذکر بھی نہیں ملتا۔",
+        "englishTranslation": "Egypt and Babylon have perished, not even a trace remains; there is not even a story of them in the register of existence.",
+        "difficultWords": [
+          {
+            "term": "مٹ گئے",
+            "meaningUrdu": "ختم ہو گئے"
+          },
+          {
+            "term": "دفترِ ہستی",
+            "meaningUrdu": "زندگی کی کتاب"
+          }
+        ]
+      },
+      {
+        "verseIndex": 40,
+        "explanationUrdu": "شاعر کہتا ہے کہ ایران کی شان و شوکت کو موت نے ختم کر دیا اور وقت نے یونان اور روم کی عظمت کو بھی مٹا دیا ہے۔",
+        "englishTranslation": "The evening of death has suppressed the sun of Iran; time has plundered the greatness of Greece and Rome.",
+        "difficultWords": [
+          {
+            "term": "مہرِ ایراں",
+            "meaningUrdu": "ایران کا سورج"
+          },
+          {
+            "term": "اجل",
+            "meaningUrdu": "موت"
+          },
+          {
+            "term": "ایّام",
+            "meaningUrdu": "دن، زمانہ"
+          }
+        ]
+      },
+      {
+        "verseIndex": 41,
+        "explanationUrdu": "افسوس کہ مسلمان بھی اسی طرح دنیا سے رخصت ہو گئے جیسے بادل کا ٹکڑا اٹھتا ہے، برستا ہے اور ختم ہو جاتا ہے۔",
+        "englishTranslation": "Alas! The Muslim also departed from the world in this same way; a cloud of Azar rose from the sky, rained, and passed away.",
+        "difficultWords": [
+          {
+            "term": "رخصت",
+            "meaningUrdu": "جانا، روانگی"
+          },
+          {
+            "term": "ابرِ آذاری",
+            "meaningUrdu": "آذار کے مہینے کا بادل"
+          }
+        ]
+      },
+      {
+        "verseIndex": 42,
+        "explanationUrdu": "صبح کے وقت پھول کی رگوں پر شبنم کے قطرے ایسے لگ رہے ہیں جیسے موتیوں کی لڑی ہو، اور سورج کی روشنی شبنم میں الجھی ہوئی معلوم ہوتی ہے۔",
+        "englishTranslation": "The vein of the flower is a string of pearls due to the morning tears; some ray of the sun is entangled in the dew.",
+        "difficultWords": [
+          {
+            "term": "رگِ گُل",
+            "meaningUrdu": "پھول کی رگ"
+          },
+          {
+            "term": "اشکوں",
+            "meaningUrdu": "آنسو"
+          }
+        ]
+      },
+      {
+        "verseIndex": 43,
+        "explanationUrdu": "دریا کا سینہ سورج کی کرنوں کے لیے گہوارہ بنا ہوا ہے اور ندی کے کنارے سورج کا نظارہ بہت خوبصورت ہے۔",
+        "englishTranslation": "The bosom of the river is a cradle for the rays; how lovely is the sight of the sun at the riverbank.",
+        "difficultWords": [
+          {
+            "term": "شُعاعوں",
+            "meaningUrdu": "کرنیں"
+          },
+          {
+            "term": "گہوارہ",
+            "meaningUrdu": "جھولا"
+          },
+          {
+            "term": "لبِ جُو",
+            "meaningUrdu": "ندی کا کنارہ"
+          }
+        ]
+      },
+      {
+        "verseIndex": 44,
+        "explanationUrdu": "صنوبر کا درخت خود کو سنوارنے میں مصروف ہے، ندی آئینے کی طرح ہے اور بہار کی ہوا پھول کی کلی کے لیے آئینہ ہے۔",
+        "englishTranslation": "The cypress is busy adorning itself, the stream is a mirror; the spring breeze is a mirror for the flower bud.",
+        "difficultWords": [
+          {
+            "term": "محوِ زینت",
+            "meaningUrdu": "سجاوٹ میں مصروف"
+          },
+          {
+            "term": "صنوبر",
+            "meaningUrdu": "ایک قسم کا درخت"
+          },
+          {
+            "term": "جوئبار",
+            "meaningUrdu": "ندی"
+          },
+          {
+            "term": "غنچۂ گُل",
+            "meaningUrdu": "پھول کی کلی"
+          }
+        ]
+      },
+      {
+        "verseIndex": 45,
+        "explanationUrdu": "کوئل باغ کے گھر میں نعرہ زن ہے، لیکن وہ پتوں کے چھپے ہوئے گوشے میں انسان کی آنکھ سے اوجھل ہے۔",
+        "englishTranslation": "The cuckoo remains vocal in the garden's abode; hidden from human eyes, in the secluded corner of the leaves.",
+        "difficultWords": [
+          {
+            "term": "نعرہ زن",
+            "meaningUrdu": "شور مچانے والی"
+          },
+          {
+            "term": "کاشانے",
+            "meaningUrdu": "گھر"
+          },
+          {
+            "term": "نہاں",
+            "meaningUrdu": "چھپا ہوا"
+          },
+          {
+            "term": "عُزلت خانے",
+            "meaningUrdu": "تنہائی کا مقام"
+          }
+        ]
+      },
+      {
+        "verseIndex": 46,
+        "explanationUrdu": "اور بلبل جو باغ کا رنگین گانے والا ہے، اس کے دم سے ہی گویا باغ کی ہوا میں زندگی ہے۔",
+        "englishTranslation": "And the nightingale, the colorful singer of the garden; by whose breath the air of the garden is as if alive.",
+        "difficultWords": [
+          {
+            "term": "مطرب",
+            "meaningUrdu": "گانے والا"
+          },
+          {
+            "term": "رنگیں نوائے",
+            "meaningUrdu": "رنگین آواز"
+          }
+        ]
+      },
+      {
+        "verseIndex": 47,
+        "explanationUrdu": "یہ بلبل عشق کے ہنگاموں کی ایک تصویر ہے اور قدرت کے قلم کی ایک بہت خوبصورت تحریر ہے۔",
+        "englishTranslation": "It is a flying image of the tumults of love; what a lively writing this is of the pen of nature.",
+        "difficultWords": [
+          {
+            "term": "ہنگاموں",
+            "meaningUrdu": "شور و غل"
+          },
+          {
+            "term": "خامۂ قُدرت",
+            "meaningUrdu": "قدرت کا قلم"
+          }
+        ]
+      },
+      {
+        "verseIndex": 48,
+        "explanationUrdu": "باغ میں پھولوں کے رہنے والوں کی خاموش محفلیں ہیں اور پہاڑی وادیوں میں چرواہوں کے نعرے گونج رہے ہیں۔",
+        "englishTranslation": "In the garden are silent gatherings of the garden-dwellers; in the mountain valley are the shouts of the shepherd-born.",
+        "difficultWords": [
+          {
+            "term": "گُلِستاں زادوں",
+            "meaningUrdu": "باغ میں پیدا ہونے والے"
+          },
+          {
+            "term": "کُہسار",
+            "meaningUrdu": "پہاڑی سلسلہ"
+          },
+          {
+            "term": "شباں زادوں",
+            "meaningUrdu": "چرواہوں کی اولاد"
+          }
+        ]
+      },
+      {
+        "verseIndex": 49,
+        "explanationUrdu": "یہ دنیا زندگی سے بھری ہوئی ہے اور موت کے اندر بھی زندگی کی تڑپ چھپی ہوئی ہے۔",
+        "englishTranslation": "This old earth is full of life; even in death, the yearning for life is hidden.",
+        "difficultWords": [
+          {
+            "term": "خاک‌داں",
+            "meaningUrdu": "دنیا"
+          },
+          {
+            "term": "معمور",
+            "meaningUrdu": "بھرا ہوا"
+          },
+          {
+            "term": "مستور",
+            "meaningUrdu": "چھپا ہوا"
+          }
+        ]
+      },
+      {
+        "verseIndex": 50,
+        "explanationUrdu": "شاعر کہتا ہے کہ خزاں کے موسم میں پھولوں کی پتیاں اس طرح گرتی ہیں جیسے کسی سوئے ہوئے بچے کے ہاتھ سے رنگین کھلونے گر جاتے ہیں۔",
+        "englishTranslation": "The petals of flowers fall in autumn in such a way, as colorful toys fall from the hand of a sleeping child.",
+        "difficultWords": [
+          {
+            "term": "خُفتہ",
+            "meaningUrdu": "سویا ہوا"
+          },
+          {
+            "term": "دستِ طفل",
+            "meaningUrdu": "بچے کا ہاتھ"
+          }
+        ]
+      },
+      {
+        "verseIndex": 51,
+        "explanationUrdu": "اس دنیا میں اگرچہ خوشیاں بہت ہیں لیکن ایک غم ایسا ہے جو ہمیشہ تازہ رہتا ہے اور وہ اپنی قوم کا غم ہے۔",
+        "englishTranslation": "In this abode of joy, although there is boundless pleasure, one grief, that is, the grief of the nation, is always fresh.",
+        "difficultWords": [
+          {
+            "term": "نشاط آباد",
+            "meaningUrdu": "خوشی کا مقام"
+          },
+          {
+            "term": "بے اندازہ",
+            "meaningUrdu": "بے حساب"
+          }
+        ]
+      },
+      {
+        "verseIndex": 52,
+        "explanationUrdu": "ہمارے دلوں میں گزرے ہوئے وقت کی یادیں موجود ہیں اور یہ امت اپنے بادشاہوں کو فراموش نہیں کر سکتی۔",
+        "englishTranslation": "Our hearts are not empty of the memory of the past era; this nation is not one to forget its kings.",
+        "difficultWords": [
+          {
+            "term": "عہدِ رفتہ",
+            "meaningUrdu": "گزرا ہوا زمانہ"
+          }
+        ]
+      },
+      {
+        "verseIndex": 53,
+        "explanationUrdu": "یہ ویران عمارتیں ہمارے رونے کا بہانہ ہیں، ہماری آنکھیں مسلسل آنسو بہانے کی وجہ سے بینائی رکھتی ہیں۔",
+        "englishTranslation": "These ruined roofs and doors are excuses for shedding tears; our moist eyes are perceptive due to constant weeping.",
+        "difficultWords": [
+          {
+            "term": "اشک باری",
+            "meaningUrdu": "آنسو بہانا"
+          },
+          {
+            "term": "بام و در",
+            "meaningUrdu": "چھت اور دروازے"
+          },
+          {
+            "term": "گریۂ پیہم",
+            "meaningUrdu": "مسلسل رونا"
+          },
+          {
+            "term": "چشمِ تر",
+            "meaningUrdu": "نم آنکھ"
+          }
+        ]
+      },
+      {
+        "verseIndex": 54,
+        "explanationUrdu": "ہم اپنی روتی ہوئی آنکھوں سے دنیا کو موتی دیتے ہیں، ہم اس طوفان کے آخری بادل ہیں جو گزر چکا ہے۔",
+        "englishTranslation": "We give the world pearls from our weeping eyes; we are the last clouds of a storm that has passed.",
+        "difficultWords": [
+          {
+            "term": "دہر",
+            "meaningUrdu": "دنیا"
+          },
+          {
+            "term": "دیدۂ گریاں",
+            "meaningUrdu": "روتی ہوئی آنکھ"
+          }
+        ]
+      },
+      {
+        "verseIndex": 55,
+        "explanationUrdu": "اس بادل (قوم) کے اندر ابھی بہت سے موتی باقی ہیں اور اس کے خاموش سینے میں ابھی بجلی کی طاقت موجود ہے۔",
+        "englishTranslation": "There are still hundreds of pearls in the embrace of this cloud; lightning still remains in its silent chest.",
+        "difficultWords": [
+          {
+            "term": "صدہا",
+            "meaningUrdu": "سینکڑوں"
+          },
+          {
+            "term": "گُہر",
+            "meaningUrdu": "موتی"
+          },
+          {
+            "term": "برق",
+            "meaningUrdu": "بجلی"
+          }
+        ]
+      },
+      {
+        "verseIndex": 56,
+        "explanationUrdu": "یہ قوم ویران زمین کو دوبارہ گلزار بنا سکتی ہے اور کسان کی امیدوں کو خواب سے بیدار کر سکتی ہے۔",
+        "englishTranslation": "It can turn the soil of the desert into a valley of flowers; it can awaken the hope of the farmer from a dream.",
+        "difficultWords": [
+          {
+            "term": "وادیِ گُل",
+            "meaningUrdu": "پھولوں کی وادی"
+          },
+          {
+            "term": "دہقاں",
+            "meaningUrdu": "کسان"
+          }
+        ]
+      },
+      {
+        "verseIndex": 57,
+        "explanationUrdu": "اگرچہ قوم کی شانِ جلالی (طاقت) کا ظہور ہو چکا ہے، لیکن ابھی شانِ جمالی (حسن و نرمی) کا ظہور ہونا باقی ہے۔",
+        "englishTranslation": "Although the manifestation of the nation's glory has occurred, the manifestation of its beauty still remains.",
+        "difficultWords": [
+          {
+            "term": "شانِ جلالی",
+            "meaningUrdu": "رعب و دبدبے والی شان"
+          },
+          {
+            "term": "شانِ جمالی",
+            "meaningUrdu": "حسن و خوبی والی شان"
+          }
+        ]
+      }
+    ]
+  }
+}

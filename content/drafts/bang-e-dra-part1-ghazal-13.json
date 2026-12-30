@@ -1,0 +1,356 @@
+{
+  "schemaVersion": 1,
+  "id": "bang-e-dra-part1-ghazal-13",
+  "status": "draft",
+  "generatedAt": "2026-12-30T05:15:25.868Z",
+  "generator": {
+    "provider": "google-gemini-ai-studio",
+    "model": "gemini-3.1-flash-lite"
+  },
+  "usage": {
+    "source": "generateContent.usageMetadata",
+    "inputTokens": 1097,
+    "cachedInputTokens": 0,
+    "outputTokens": 2333,
+    "thinkingTokens": 0,
+    "totalTokens": 3430
+  },
+  "cost": {
+    "currency": "USD",
+    "tier": "paid-standard",
+    "inputUsd": 0.00027425,
+    "uncachedInputUsd": 0.00027425,
+    "cachedInputUsd": 0,
+    "outputUsd": 0.0034995,
+    "totalUsd": 0.00377375,
+    "rates": {
+      "inputPerMillionTokens": 0.25,
+      "cachedInputPerMillionTokens": 0.025,
+      "outputPerMillionTokens": 1.5,
+      "outputIncludesThinking": true
+    },
+    "pricingCheckedOn": "2026-06-25",
+    "pricingSourceUrl": "https://ai.google.dev/gemini-api/docs/pricing"
+  },
+  "source": {
+    "id": "bang-e-dra-part1-ghazal-13",
+    "title": "مجنوں نے شہر چھوڑا تو صحرا بھی چھوڑ دے",
+    "sourceUrl": "https://www.allamaiqbal.com/poetry.php?bookbup=22&conType=ur&lang=4&lang_code=ur&orderno=62",
+    "legacySourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bang/text/part01/ghazals/13.htm",
+    "sequence": 62,
+    "section": {
+      "key": "part1-ghazal",
+      "kind": "ghazal",
+      "collection": "بانگِ درا · حصہ اول (۱۹۰۵ء تک) · غزلیات"
+    },
+    "collection": "بانگِ درا · حصہ اول (۱۹۰۵ء تک) · غزلیات",
+    "sourceChecked": true,
+    "importStatus": "reviewed_against_iqbal_academy_html",
+    "reviewNotes": [
+      "Promoted from full-book Academy import for batch generation.",
+      "Generated explanation, translation, context, and word meanings still require editorial review before public use."
+    ],
+    "lineCount": 24,
+    "comparedLineCount": 24,
+    "verses": [
+      {
+        "lines": [
+          "مجنوں نے شہر چھوڑا تو صحرا بھی چھوڑ دے",
+          "نظّارے کی ہوس ہو تو لیلیٰ بھی چھوڑ دے"
+        ]
+      },
+      {
+        "lines": [
+          "واعظ! کمالِ ترک سے مِلتی ہے یاں مراد",
+          "دنیا جو چھوڑ دی ہے تو عقبیٰ بھی چھوڑ دے"
+        ]
+      },
+      {
+        "lines": [
+          "تقلید کی روِش سے تو بہتر ہے خودکُشی",
+          "رستہ بھی ڈھُونڈ، خِضر کا سودا بھی چھوڑ دے"
+        ]
+      },
+      {
+        "lines": [
+          "مانندِ خامہ تیری زباں پر ہے حرفِ غیر",
+          "بیگانہ شے پہ نازشِ بے جا بھی چھوڑ دے"
+        ]
+      },
+      {
+        "lines": [
+          "لُطفِ کلام کیا جو نہ ہو دل میں دردِ عشق",
+          "بِسمل نہیں ہے تُو تو تڑپنا بھی چھوڑ دے"
+        ]
+      },
+      {
+        "lines": [
+          "شبنم کی طرح پھُولوں پہ رو، اور چمن سے چل",
+          "اس باغ میں قیام کا سودا بھی چھوڑ دے"
+        ]
+      },
+      {
+        "lines": [
+          "ہے عاشقی میں رسم الگ سب سے بیٹھنا",
+          "بُت خانہ بھی، حرم بھی، کلیسا بھی چھوڑ دے"
+        ]
+      },
+      {
+        "lines": [
+          "سوداگری نہیں، یہ عبادت خدا کی ہے",
+          "اے بے خبر! جزا کی تمنّا بھی چھوڑ دے"
+        ]
+      },
+      {
+        "lines": [
+          "اچھّا ہے دل کے ساتھ رہے پاسبانِ عقل",
+          "لیکن کبھی کبھی اسے تنہا بھی چھوڑ دے"
+        ]
+      },
+      {
+        "lines": [
+          "جینا وہ کیا جو ہو نفَسِ غیر پر مدار",
+          "شہرت کی زندگی کا بھروسا بھی چھوڑ دے"
+        ]
+      },
+      {
+        "lines": [
+          "شوخی سی ہے سوالِ مکرّر میں اے کلیم!",
+          "شرطِ رضا یہ ہے کہ تقاضا بھی چھوڑ دے"
+        ]
+      },
+      {
+        "lines": [
+          "واعظ ثبوت لائے جو مے کے جواز میں",
+          "اقبالؔ کو یہ ضد ہے کہ پینا بھی چھوڑ دے"
+        ]
+      }
+    ],
+    "verification": {
+      "source": "Iqbal Academy Pakistan Unicode HTML",
+      "checkedOn": "2026-12-30",
+      "note": "Promoted from the full-book Academy import for batch generation."
+    }
+  },
+  "annotations": {
+    "verseAnnotations": [
+      {
+        "verseIndex": 0,
+        "explanationUrdu": "اس شعر میں شاعر عشق کی انتہا اور خود کو مکمل طور پر مٹانے کی بات کر رہا ہے۔ اگر محبوب کو دیکھنے کی خواہش باقی ہے تو یہ بھی ایک طرح کی وابستگی ہے، جسے ترک کرنا ضروری ہے۔",
+        "englishTranslation": "If Majnun has left the city, he should also leave the desert; if there is a desire for a sight, he should also leave Laila.",
+        "difficultWords": [
+          {
+            "term": "نظّارے",
+            "meaningUrdu": "دیکھنے کا عمل"
+          },
+          {
+            "term": "ہوس",
+            "meaningUrdu": "خواہش"
+          }
+        ]
+      },
+      {
+        "verseIndex": 1,
+        "explanationUrdu": "شاعر واعظ کو مخاطب کر کے کہتا ہے کہ اگر دنیا کو چھوڑنے کا دعویٰ ہے تو آخرت کی خواہش بھی چھوڑ دینی چاہیے، کیونکہ حقیقی ترکِ تعلق میں کوئی غرض نہیں ہوتی۔",
+        "englishTranslation": "O preacher! Perfection in renunciation is achieved here; if you have left the world, then leave the hereafter as well.",
+        "difficultWords": [
+          {
+            "term": "واعظ",
+            "meaningUrdu": "نصیحت کرنے والا"
+          },
+          {
+            "term": "ترک",
+            "meaningUrdu": "چھوڑنا"
+          },
+          {
+            "term": "عقبیٰ",
+            "meaningUrdu": "آخرت"
+          }
+        ]
+      },
+      {
+        "verseIndex": 2,
+        "explanationUrdu": "یہاں اندھی تقلید کی مذمت کی گئی ہے۔ شاعر کہتا ہے کہ دوسروں کے پیچھے چلنے سے بہتر ہے کہ انسان اپنی راہ خود تلاش کرے اور کسی رہنما کے سہارے کی امید چھوڑ دے۔",
+        "englishTranslation": "Suicide is better than the way of imitation; find a path yourself, and abandon the obsession with Khizr.",
+        "difficultWords": [
+          {
+            "term": "تقلید",
+            "meaningUrdu": "پیروی"
+          },
+          {
+            "term": "خِضر",
+            "meaningUrdu": "ایک پیغمبر جو رہنمائی کے لیے مشہور ہیں"
+          },
+          {
+            "term": "سودا",
+            "meaningUrdu": "خیال یا جنون"
+          }
+        ]
+      },
+      {
+        "verseIndex": 3,
+        "explanationUrdu": "شاعر انسان کو اپنی خودی اور اپنی زبان کی اہمیت سمجھا رہا ہے۔ دوسروں کی تعریف یا غیروں کی چیزوں پر فخر کرنے سے گریز کرنے کا مشورہ دیا گیا ہے۔",
+        "englishTranslation": "Like a pen, your tongue speaks of others; abandon this unjustified pride in things that are alien.",
+        "difficultWords": [
+          {
+            "term": "خامہ",
+            "meaningUrdu": "قلم"
+          },
+          {
+            "term": "نازشِ",
+            "meaningUrdu": "فخر"
+          },
+          {
+            "term": "بے جا",
+            "meaningUrdu": "غیر مناسب"
+          }
+        ]
+      },
+      {
+        "verseIndex": 4,
+        "explanationUrdu": "عشق میں درد کا ہونا ضروری ہے۔ اگر دل میں درد نہیں تو کلام بے اثر ہے، اور اگر کوئی زخمی نہیں تو اسے تڑپنے کا کوئی حق نہیں۔",
+        "englishTranslation": "What is the pleasure of speech if there is no pain of love in the heart? If you are not wounded, then stop writhing.",
+        "difficultWords": [
+          {
+            "term": "لُطفِ",
+            "meaningUrdu": "مزہ"
+          },
+          {
+            "term": "بِسمل",
+            "meaningUrdu": "ذبح کیا ہوا"
+          }
+        ]
+      },
+      {
+        "verseIndex": 5,
+        "explanationUrdu": "دنیا کی زندگی عارضی ہے۔ شاعر اسے شبنم کی طرح قرار دے کر کہتا ہے کہ یہاں قیام کی خواہش رکھنا عبث ہے۔",
+        "englishTranslation": "Weep on the flowers like dew, and move on from the garden; abandon the obsession of staying in this garden.",
+        "difficultWords": [
+          {
+            "term": "شبنم",
+            "meaningUrdu": "اوس"
+          },
+          {
+            "term": "قیام",
+            "meaningUrdu": "ٹھہرنا"
+          }
+        ]
+      },
+      {
+        "verseIndex": 6,
+        "explanationUrdu": "عاشقی کا تقاضا ہے کہ انسان ہر قسم کی بندشوں سے آزاد ہو جائے۔ چاہے وہ بت خانہ ہو، حرم ہو یا کلیسا، سب سے الگ ہونا ہی اصل عشق ہے۔",
+        "englishTranslation": "It is the custom in love to sit apart from everyone; leave the idol-temple, the sanctuary, and the church as well.",
+        "difficultWords": [
+          {
+            "term": "بُت خانہ",
+            "meaningUrdu": "مندر"
+          },
+          {
+            "term": "حرم",
+            "meaningUrdu": "مقدس مقام"
+          },
+          {
+            "term": "کلیسا",
+            "meaningUrdu": "چرچ"
+          }
+        ]
+      },
+      {
+        "verseIndex": 7,
+        "explanationUrdu": "عبادت میں کسی صلے کی امید نہیں ہونی چاہیے۔ اگر عبادت میں جزا کی تمنا شامل ہو تو وہ تجارت بن جاتی ہے۔",
+        "englishTranslation": "This is not trade, this is the worship of God; O ignorant one! Abandon even the desire for reward.",
+        "difficultWords": [
+          {
+            "term": "سوداگری",
+            "meaningUrdu": "تجارت"
+          },
+          {
+            "term": "جزا",
+            "meaningUrdu": "بدلہ"
+          }
+        ]
+      },
+      {
+        "verseIndex": 8,
+        "explanationUrdu": "عقل کا ساتھ ضروری ہے لیکن کبھی کبھی اسے تنہا چھوڑ دینا چاہیے تاکہ دل کے جذبات کو کھل کر اظہار کا موقع ملے۔",
+        "englishTranslation": "It is good that the guardian of reason stays with the heart, but sometimes leave it alone as well.",
+        "difficultWords": [
+          {
+            "term": "پاسبانِ",
+            "meaningUrdu": "محافظ"
+          }
+        ]
+      },
+      {
+        "verseIndex": 9,
+        "explanationUrdu": "اپنی خودی پر انحصار کرنا چاہیے۔ دوسروں کے دم پر جینا یا شہرت کے پیچھے بھاگنا زندگی نہیں ہے۔",
+        "englishTranslation": "What kind of life is that which depends on the breath of others? Abandon the reliance on a life of fame.",
+        "difficultWords": [
+          {
+            "term": "نفَسِ",
+            "meaningUrdu": "سانس"
+          },
+          {
+            "term": "مدار",
+            "meaningUrdu": "انحصار"
+          }
+        ]
+      },
+      {
+        "verseIndex": 10,
+        "explanationUrdu": "بار بار سوال کرنا یا تقاضا کرنا رضا کے خلاف ہے۔ کلیم (موسیٰ علیہ السلام) کے حوالے سے شاعر صبر اور رضا کا درس دے رہا ہے۔",
+        "englishTranslation": "There is playfulness in repeated questioning, O Kaleem! The condition of contentment is that you should also abandon the demand.",
+        "difficultWords": [
+          {
+            "term": "شوخی",
+            "meaningUrdu": "شرارت"
+          },
+          {
+            "term": "مکرّر",
+            "meaningUrdu": "بار بار"
+          },
+          {
+            "term": "تقاضا",
+            "meaningUrdu": "مطالبہ"
+          }
+        ]
+      },
+      {
+        "verseIndex": 11,
+        "explanationUrdu": "شاعر واعظ کے دوہرے معیار پر طنز کر رہا ہے۔ اگر واعظ شراب کے جواز ڈھونڈتا ہے تو اقبال اسے چیلنج کرتا ہے کہ وہ خود بھی اسے چھوڑ دے۔",
+        "englishTranslation": "If the preacher brings proof for the permissibility of wine, Iqbal has this defiance that he should also stop drinking.",
+        "difficultWords": [
+          {
+            "term": "جواز",
+            "meaningUrdu": "اجازت"
+          },
+          {
+            "term": "ضد",
+            "meaningUrdu": "ہٹ دھرمی"
+          }
+        ]
+      }
+    ],
+    "reflectionQuestion": "How does the poet's definition of 'renunciation' (tark) challenge traditional religious or social expectations of his time?",
+    "takeaway": "The poem emphasizes self-reliance, sincerity in love, and the rejection of superficial rituals or external dependencies in both spiritual and worldly life.",
+    "themes": [
+      "Renunciation",
+      "Self-reliance",
+      "Sincerity in Love",
+      "Critique of Hypocrisy",
+      "Spiritual Freedom"
+    ],
+    "historicalContext": {
+      "period": "1905ء تک",
+      "place": "Unknown",
+      "summaryUrdu": "یہ غزل بانگِ درا کے پہلے حصے میں شامل ہے جو ۱۹۰۵ء تک کی شاعری پر مشتمل ہے۔",
+      "summaryEnglish": "This ghazal is included in the first part of Bang-e-Dara, which consists of poetry written up to 1905.",
+      "confidence": "likely",
+      "sourceNote": "Context derived from the collection title provided in the metadata."
+    },
+    "editorialWarnings": [
+      "The interpretation of 'Khizr' and 'Kaleem' as symbols for specific types of guidance or questioning is a common literary reading but remains an interpretation.",
+      "The poem's tone is highly critical and satirical; ensure that the distinction between the poet's persona and the addressed figures (like the preacher) is maintained."
+    ]
+  }
+}

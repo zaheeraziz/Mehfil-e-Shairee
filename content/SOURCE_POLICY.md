@@ -24,3 +24,14 @@ Every imported poem must retain its exact Iqbal Academy poem URL in `sourceUrl`.
 6. Full-book imports from Academy HTML must stay `reviewRequired: true` until
    poem boundaries, line pairing, and title metadata are checked. They are not
    eligible for website/Gmail approval by import alone.
+
+## Bang-e-Dra
+
+- Text: the Iqbal Academy's current site (`poetry.php?bookbup=22`, entries 1-200),
+  which keeps stanza breaks and diacritics.
+- Comparison: the Academy's older Unicode pages, starting at
+  `https://www.allamaiqbal.com/works/poetry/urdu/bang/text/contents.htm`.
+- Each entry keeps both URLs. Wording differences are stored in
+  `sourceDifferences` and must be settled against the printed book, not by a model.
+- `scripts/books/bang-e-dra.mjs` lists every known page irregularity. Title and
+  subtitle fixes there may change spacing only; the importer rejects letter changes.

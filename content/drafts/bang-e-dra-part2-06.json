@@ -1,0 +1,223 @@
+{
+  "schemaVersion": 1,
+  "id": "bang-e-dra-part2-06",
+  "status": "draft",
+  "generatedAt": "2026-12-30T05:16:08.134Z",
+  "generator": {
+    "provider": "google-gemini-ai-studio",
+    "model": "gemini-3.1-flash-lite"
+  },
+  "usage": {
+    "source": "generateContent.usageMetadata",
+    "inputTokens": 928,
+    "cachedInputTokens": 0,
+    "outputTokens": 1352,
+    "thinkingTokens": 0,
+    "totalTokens": 2280
+  },
+  "cost": {
+    "currency": "USD",
+    "tier": "paid-standard",
+    "inputUsd": 0.000232,
+    "uncachedInputUsd": 0.000232,
+    "cachedInputUsd": 0,
+    "outputUsd": 0.002028,
+    "totalUsd": 0.00226,
+    "rates": {
+      "inputPerMillionTokens": 0.25,
+      "cachedInputPerMillionTokens": 0.025,
+      "outputPerMillionTokens": 1.5,
+      "outputIncludesThinking": true
+    },
+    "pricingCheckedOn": "2026-06-25",
+    "pricingSourceUrl": "https://ai.google.dev/gemini-api/docs/pricing"
+  },
+  "source": {
+    "id": "bang-e-dra-part2-06",
+    "title": "اخترِ صُبح",
+    "sourceUrl": "https://www.allamaiqbal.com/poetry.php?bookbup=22&conType=ur&lang=4&lang_code=ur&orderno=68",
+    "legacySourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bang/text/part02/06.htm",
+    "sequence": 68,
+    "section": {
+      "key": "part2",
+      "kind": "poem",
+      "collection": "بانگِ درا · حصہ دوم (۱۹۰۵ء سے ۱۹۰۸ء تک)"
+    },
+    "collection": "بانگِ درا · حصہ دوم (۱۹۰۵ء سے ۱۹۰۸ء تک)",
+    "sourceChecked": true,
+    "importStatus": "reviewed_against_iqbal_academy_html",
+    "reviewNotes": [
+      "Promoted from full-book Academy import for batch generation.",
+      "Generated explanation, translation, context, and word meanings still require editorial review before public use."
+    ],
+    "lineCount": 12,
+    "comparedLineCount": 12,
+    "verses": [
+      {
+        "lines": [
+          "ستارہ صبح کا روتا تھا اور یہ کہتا تھا",
+          "مِلی نگاہ مگر فرصتِ نظر نہ ملی"
+        ],
+        "stanza": 1
+      },
+      {
+        "lines": [
+          "ہوئی ہے زندہ دمِ آفتاب سے ہر شے",
+          "اماں مجھی کو تہِ دامنِ سحَر نہ ملی"
+        ],
+        "stanza": 1
+      },
+      {
+        "lines": [
+          "بساط کیا ہے بھلا صبح کے ستارے کی",
+          "نفَس حباب کا، تابندگی شرارے کی"
+        ],
+        "stanza": 1
+      },
+      {
+        "lines": [
+          "کہا یہ میں نے کہ اے زیورِ جبینِ سحَر!",
+          "غمِ فنا ہے تجھے! گُنبدِ فلک سے اُتر"
+        ],
+        "stanza": 2
+      },
+      {
+        "lines": [
+          "ٹپک بلندیِ گردُوں سے ہمرہِ شبنم",
+          "مرے ریاضِ سخن کی فضا ہے جاں پرور"
+        ],
+        "stanza": 2
+      },
+      {
+        "lines": [
+          "میں باغباں ہوں، محبّت بہار ہے اس کی",
+          "بِنا مثالِ ابد پائدار ہے اس کی"
+        ],
+        "stanza": 2
+      }
+    ],
+    "verification": {
+      "source": "Iqbal Academy Pakistan Unicode HTML",
+      "checkedOn": "2026-12-30",
+      "note": "Promoted from the full-book Academy import for batch generation."
+    }
+  },
+  "annotations": {
+    "verseAnnotations": [
+      {
+        "verseIndex": 0,
+        "explanationUrdu": "اس شعر میں شاعر صبح کے ستارے کی کیفیت بیان کر رہا ہے جو اپنی مختصر زندگی پر افسوس کر رہا ہے کہ اسے دیکھنے کی صلاحیت تو ملی مگر اسے استعمال کرنے کا وقت بہت کم ملا۔",
+        "englishTranslation": "The morning star was weeping and saying this: I received the power of sight, but not the opportunity to look.",
+        "difficultWords": [
+          {
+            "term": "فرصتِ نظر",
+            "meaningUrdu": "دیکھنے کا وقت"
+          }
+        ]
+      },
+      {
+        "verseIndex": 1,
+        "explanationUrdu": "ستارہ یہ شکوہ کر رہا ہے کہ سورج نکلتے ہی دنیا کی ہر چیز میں جان پڑ جاتی ہے، مگر اسے صبح کے دامن میں پناہ نہیں مل سکی۔",
+        "englishTranslation": "Everything has become alive with the breath of the sun; I alone did not find shelter under the skirt of dawn.",
+        "difficultWords": [
+          {
+            "term": "دمِ آفتاب",
+            "meaningUrdu": "سورج کی سانس یا روشنی"
+          },
+          {
+            "term": "تہِ دامنِ سحَر",
+            "meaningUrdu": "صبح کے دامن کے نیچے"
+          }
+        ]
+      },
+      {
+        "verseIndex": 2,
+        "explanationUrdu": "یہاں ستارے کی بے ثباتی کا ذکر ہے کہ اس کی حیثیت پانی کے بلبلے کی سانس جیسی ہے اور اس کی چمک ایک چنگاری کی طرح عارضی ہے۔",
+        "englishTranslation": "What is the worth of the morning star? It is like the breath of a bubble, and the radiance of a spark.",
+        "difficultWords": [
+          {
+            "term": "بساط",
+            "meaningUrdu": "حیثیت یا اوقات"
+          },
+          {
+            "term": "حباب",
+            "meaningUrdu": "پانی کا بلبلہ"
+          },
+          {
+            "term": "تابندگی",
+            "meaningUrdu": "چمک"
+          }
+        ]
+      },
+      {
+        "verseIndex": 3,
+        "explanationUrdu": "شاعر ستارے کو مخاطب کر کے کہتا ہے کہ اگر تمہیں مٹنے کا ڈر ہے تو آسمان کی بلندیوں کو چھوڑ کر نیچے آ جاؤ۔",
+        "englishTranslation": "I said this: O ornament of the dawn's forehead! Do you fear extinction? Descend from the dome of the sky.",
+        "difficultWords": [
+          {
+            "term": "زیورِ جبینِ سحَر",
+            "meaningUrdu": "صبح کی پیشانی کا زیور"
+          },
+          {
+            "term": "گُنبدِ فلک",
+            "meaningUrdu": "آسمان کا گنبد"
+          }
+        ]
+      },
+      {
+        "verseIndex": 4,
+        "explanationUrdu": "شاعر ستارے کو دعوت دیتا ہے کہ وہ شبنم کے قطروں کے ساتھ زمین پر آ جائے کیونکہ اس کے کلام کا باغ بہت پرسکون اور زندگی بخش ہے۔",
+        "englishTranslation": "Drip down from the height of the heavens along with the dew; the atmosphere of my garden of poetry is life-giving.",
+        "difficultWords": [
+          {
+            "term": "بلندیِ گردُوں",
+            "meaningUrdu": "آسمان کی بلندی"
+          },
+          {
+            "term": "ریاضِ سخن",
+            "meaningUrdu": "شاعری کا باغ"
+          },
+          {
+            "term": "جاں پرور",
+            "meaningUrdu": "جان کو تازگی دینے والا"
+          }
+        ]
+      },
+      {
+        "verseIndex": 5,
+        "explanationUrdu": "شاعر کہتا ہے کہ وہ اپنے کلام کے باغ کا مالی ہے اور اس میں محبت کی بہار ہے جو ہمیشہ قائم رہنے والی ہے۔",
+        "englishTranslation": "I am the gardener, and love is its spring; its foundation is as eternal as immortality.",
+        "difficultWords": [
+          {
+            "term": "باغباں",
+            "meaningUrdu": "مالی"
+          },
+          {
+            "term": "پائدار",
+            "meaningUrdu": "قائم رہنے والا"
+          }
+        ]
+      }
+    ],
+    "reflectionQuestion": "How does the poet use the metaphor of the morning star to explore the relationship between fleeting existence and the permanence of art?",
+    "takeaway": "The poem contrasts the transient nature of physical existence with the enduring quality of creative expression and love.",
+    "themes": [
+      "Transience of life",
+      "Nature of poetry",
+      "Immortality through art",
+      "Human connection to the cosmos"
+    ],
+    "historicalContext": {
+      "period": "بانگِ درا · حصہ دوم (۱۹۰۵ء سے ۱۹۰۸ء تک)",
+      "place": "Unknown",
+      "summaryUrdu": "یہ نظم بانگِ درا کے دوسرے حصے میں شامل ہے جو اقبال کے ۱۹۰۵ء سے ۱۹۰۸ء کے دورانیے کی تخلیقات پر مشتمل ہے۔",
+      "summaryEnglish": "This poem is included in the second part of Bang-e-Dara, which covers Iqbal's works from 1905 to 1908.",
+      "confidence": "likely",
+      "sourceNote": "Context derived from the collection title provided in the source metadata."
+    },
+    "editorialWarnings": [
+      "The interpretation of the 'garden of poetry' as a metaphor for immortality is a common literary reading but remains subjective.",
+      "The specific date and location of composition for this individual poem are not explicitly stated in the source metadata."
+    ]
+  }
+}

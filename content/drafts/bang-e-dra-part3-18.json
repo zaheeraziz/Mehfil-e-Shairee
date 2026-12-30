@@ -1,0 +1,349 @@
+{
+  "schemaVersion": 1,
+  "id": "bang-e-dra-part3-18",
+  "status": "draft",
+  "generatedAt": "2026-12-30T05:31:26.855Z",
+  "generator": {
+    "provider": "google-gemini-ai-studio",
+    "model": "gemini-3.1-flash-lite"
+  },
+  "usage": {
+    "source": "generateContent.usageMetadata",
+    "inputTokens": 1081,
+    "cachedInputTokens": 0,
+    "outputTokens": 2343,
+    "thinkingTokens": 0,
+    "totalTokens": 3424
+  },
+  "cost": {
+    "currency": "USD",
+    "tier": "paid-standard",
+    "inputUsd": 0.00027025,
+    "uncachedInputUsd": 0.00027025,
+    "cachedInputUsd": 0,
+    "outputUsd": 0.0035145000000000003,
+    "totalUsd": 0.0037847500000000004,
+    "rates": {
+      "inputPerMillionTokens": 0.25,
+      "cachedInputPerMillionTokens": 0.025,
+      "outputPerMillionTokens": 1.5,
+      "outputIncludesThinking": true
+    },
+    "pricingCheckedOn": "2026-06-25",
+    "pricingSourceUrl": "https://ai.google.dev/gemini-api/docs/pricing"
+  },
+  "source": {
+    "id": "bang-e-dra-part3-18",
+    "title": "نصیحت",
+    "sourceUrl": "https://www.allamaiqbal.com/poetry.php?bookbup=22&conType=ur&lang=4&lang_code=ur&orderno=111",
+    "legacySourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bang/text/part03/18.htm",
+    "sequence": 111,
+    "section": {
+      "key": "part3",
+      "kind": "poem",
+      "collection": "بانگِ درا · حصہ سوم (۱۹۰۸ء سے)"
+    },
+    "collection": "بانگِ درا · حصہ سوم (۱۹۰۸ء سے)",
+    "sourceChecked": true,
+    "importStatus": "reviewed_against_iqbal_academy_html",
+    "reviewNotes": [
+      "Promoted from full-book Academy import for batch generation.",
+      "Generated explanation, translation, context, and word meanings still require editorial review before public use."
+    ],
+    "lineCount": 24,
+    "comparedLineCount": 24,
+    "verses": [
+      {
+        "lines": [
+          "میں نے اقبالؔ سے از راہِ نصیحت یہ کہا",
+          "عاملِ روزہ ہے تُو اور نہ پابند نماز"
+        ]
+      },
+      {
+        "lines": [
+          "تُو بھی ہے شیوۂ اربابِ ریا میں کامل",
+          "دل میں لندن کی ہوَس، لب پہ ترے ذکرِ حجاز"
+        ]
+      },
+      {
+        "lines": [
+          "جھُوٹ بھی مصلحت آمیز ترا ہوتا ہے",
+          "تیرا اندازِ تملُّق بھی سراپا اعجاز"
+        ]
+      },
+      {
+        "lines": [
+          "ختم تقریر تری مدحتِ سرکار پہ ہے",
+          "فکرِ روشن ہے ترا مُوجدِ آئینِ نیاز"
+        ]
+      },
+      {
+        "lines": [
+          "درِ حکّام بھی ہے تجھ کو مقامِ محمود",
+          "پالِسی بھی تری پیچیدہ تر از زلفِ ایاز"
+        ]
+      },
+      {
+        "lines": [
+          "اور لوگوں کی طرح تُو بھی چھُپا سکتا ہے",
+          "پردۂ خدمتِ دیں میں ہوَسِ جاہ کا راز"
+        ]
+      },
+      {
+        "lines": [
+          "نظر آجاتا ہے مسجد میں بھی تُو عید کے دن",
+          "اثرِ وعظ سے ہوتی ہے طبیعت بھی گداز"
+        ]
+      },
+      {
+        "lines": [
+          "دست پرورد ترے مُلک کے اخبار بھی ہیں",
+          "چھیڑنا فرض ہے جن پر تری تشہیر کا ساز"
+        ]
+      },
+      {
+        "lines": [
+          "اس پہ طُرّہ ہے کہ تُو شعر بھی کہہ سکتا ہے",
+          "تیری مِینائے سخن میں ہے شرابِ شیراز"
+        ]
+      },
+      {
+        "lines": [
+          "جتنے اوصاف ہیں لیڈر کے، وہ ہیں تجھ میں سبھی",
+          "تجھ کو لازم ہے کہ ہو اُٹھ کے شریکِ تگ و تاز"
+        ]
+      },
+      {
+        "lines": [
+          "غمِ صیّاد نہیں، اور پر و بال بھی ہیں",
+          "پھر سبب کیا ہے، نہیں تجھ کو دماغِ پرواز"
+        ]
+      },
+      {
+        "lines": [
+          "“عاقبت منزلِ ما وادیِ خاموشان است",
+          "حالیا غُلغلہ در گنبدِ افلاک انداز”"
+        ]
+      }
+    ],
+    "verification": {
+      "source": "Iqbal Academy Pakistan Unicode HTML",
+      "checkedOn": "2026-12-30",
+      "note": "Promoted from the full-book Academy import for batch generation."
+    }
+  },
+  "annotations": {
+    "verseAnnotations": [
+      {
+        "verseIndex": 0,
+        "explanationUrdu": "اس شعر میں شاعر خود کو مخاطب کر کے اپنی کوتاہیوں کی طرف اشارہ کر رہا ہے کہ وہ فرائضِ دین جیسے روزہ اور نماز کی پابندی میں سستی برت رہا ہے۔",
+        "englishTranslation": "I said to Iqbal, by way of advice: You are neither a practitioner of fasting nor observant of prayer.",
+        "difficultWords": [
+          {
+            "term": "عامل",
+            "meaningUrdu": "عمل کرنے والا"
+          },
+          {
+            "term": "پابند",
+            "meaningUrdu": "قید رہنے والا، پابندی کرنے والا"
+          }
+        ]
+      },
+      {
+        "verseIndex": 1,
+        "explanationUrdu": "یہاں ریاکاری کی طرف اشارہ ہے کہ دل میں مغربی تہذیب کی خواہش ہے مگر زبان پر حجاز (مقدس مقامات) کا ذکر ہے، جو تضاد کو ظاہر کرتا ہے۔",
+        "englishTranslation": "You too are perfect in the ways of the hypocrites; in your heart is the desire for London, on your lips is the mention of Hijaz.",
+        "difficultWords": [
+          {
+            "term": "شیوۂ",
+            "meaningUrdu": "طریقہ، عادت"
+          },
+          {
+            "term": "اربابِ ریا",
+            "meaningUrdu": "ریاکار لوگ"
+          },
+          {
+            "term": "ہوَس",
+            "meaningUrdu": "خواہش، لالچ"
+          }
+        ]
+      },
+      {
+        "verseIndex": 2,
+        "explanationUrdu": "شاعر اپنی گفتگو میں مصلحت پسندی اور خوشامد کے انداز پر تنقید کر رہا ہے کہ یہ سب کچھ بہت مہارت سے کیا جاتا ہے۔",
+        "englishTranslation": "Your lies are also mixed with expediency; your style of flattery is entirely a miracle.",
+        "difficultWords": [
+          {
+            "term": "مصلحت آمیز",
+            "meaningUrdu": "مصلحت سے ملا ہوا"
+          },
+          {
+            "term": "تملُّق",
+            "meaningUrdu": "خوشامد"
+          },
+          {
+            "term": "اعجاز",
+            "meaningUrdu": "معجزہ، کمال"
+          }
+        ]
+      },
+      {
+        "verseIndex": 3,
+        "explanationUrdu": "یہاں اس بات پر طنز ہے کہ گفتگو کا اختتام مدحتِ سرکار پر ہوتا ہے، جو بظاہر عقیدت معلوم ہوتی ہے مگر اس کے پیچھے کچھ اور مقاصد ہو سکتے ہیں۔",
+        "englishTranslation": "Your speech ends with the praise of the Master; your enlightened thought is the inventor of the code of supplication.",
+        "difficultWords": [
+          {
+            "term": "مدحتِ سرکار",
+            "meaningUrdu": "حکمرانوں یا آقا کی تعریف"
+          },
+          {
+            "term": "مُوجد",
+            "meaningUrdu": "ایجاد کرنے والا"
+          }
+        ]
+      },
+      {
+        "verseIndex": 4,
+        "explanationUrdu": "حکمرانوں کے دربار میں رسائی اور پیچیدہ پالیسیوں پر تبصرہ کیا گیا ہے کہ یہ سب کچھ بہت گہرا اور الجھا ہوا ہے۔",
+        "englishTranslation": "The door of the rulers is also a praiseworthy place for you; your policy is more complex than the tresses of Ayaz.",
+        "difficultWords": [
+          {
+            "term": "درِ حکّام",
+            "meaningUrdu": "حکمرانوں کا دروازہ"
+          },
+          {
+            "term": "مقامِ محمود",
+            "meaningUrdu": "تعریف کے لائق جگہ"
+          },
+          {
+            "term": "پیچیدہ",
+            "meaningUrdu": "الجھا ہوا"
+          }
+        ]
+      },
+      {
+        "verseIndex": 5,
+        "explanationUrdu": "دین کی خدمت کے نام پر ذاتی شہرت اور اقتدار کی خواہش چھپانے کے عمل کو تنقید کا نشانہ بنایا گیا ہے۔",
+        "englishTranslation": "Like other people, you too can hide the secret of the desire for status under the veil of service to religion.",
+        "difficultWords": [
+          {
+            "term": "پردۂ",
+            "meaningUrdu": "آڑ، نقاب"
+          },
+          {
+            "term": "ہوَسِ جاہ",
+            "meaningUrdu": "عہدے یا مرتبے کی خواہش"
+          }
+        ]
+      },
+      {
+        "verseIndex": 6,
+        "explanationUrdu": "صرف عید کے موقع پر مسجد جانے اور وعظ سن کر وقتی طور پر متاثر ہونے کے عمل کو سطحی قرار دیا گیا ہے۔",
+        "englishTranslation": "You are seen in the mosque only on the day of Eid; your nature also softens under the effect of a sermon.",
+        "difficultWords": [
+          {
+            "term": "گداز",
+            "meaningUrdu": "نرم، پگھلا ہوا"
+          }
+        ]
+      },
+      {
+        "verseIndex": 7,
+        "explanationUrdu": "اخبارات کے ذریعے اپنی تشہیر کروانے اور خود کو نمایاں کرنے کے عمل پر طنز کیا گیا ہے۔",
+        "englishTranslation": "The newspapers of your country are also your proteges, whose duty it is to play the instrument of your publicity.",
+        "difficultWords": [
+          {
+            "term": "دست پرورد",
+            "meaningUrdu": "پالا ہوا، تربیت یافتہ"
+          },
+          {
+            "term": "تشہیر",
+            "meaningUrdu": "مشہور کرنا"
+          }
+        ]
+      },
+      {
+        "verseIndex": 8,
+        "explanationUrdu": "شاعری کی صلاحیت کو ایک ہنر کے طور پر بیان کیا گیا ہے جو اپنی بات کو دلکش بنانے کے لیے استعمال ہوتا ہے۔",
+        "englishTranslation": "On top of this, it is a merit that you can also compose poetry; in your wine-cup of speech is the wine of Shiraz.",
+        "difficultWords": [
+          {
+            "term": "طُرّہ",
+            "meaningUrdu": "اضافی خوبی"
+          },
+          {
+            "term": "مِینائے سخن",
+            "meaningUrdu": "شاعری کا پیالہ"
+          }
+        ]
+      },
+      {
+        "verseIndex": 9,
+        "explanationUrdu": "لیڈروں کی صفات کا حامل ہونے کے باوجود عملی میدان میں نہ اترنے پر سوال اٹھایا گیا ہے۔",
+        "englishTranslation": "All the qualities of a leader are in you; it is necessary for you to rise and join the struggle.",
+        "difficultWords": [
+          {
+            "term": "اوصاف",
+            "meaningUrdu": "خوبیاں"
+          },
+          {
+            "term": "تگ و تاز",
+            "meaningUrdu": "دوڑ دھوپ، جدوجہد"
+          }
+        ]
+      },
+      {
+        "verseIndex": 10,
+        "explanationUrdu": "صلاحیتیں موجود ہونے کے باوجود عملی پرواز نہ کرنے کی وجہ پوچھی گئی ہے۔",
+        "englishTranslation": "There is no fear of the hunter, and you have wings too; then what is the reason, you have no desire to fly?",
+        "difficultWords": [
+          {
+            "term": "صیّاد",
+            "meaningUrdu": "شکاری"
+          },
+          {
+            "term": "دماغِ پرواز",
+            "meaningUrdu": "اڑنے کا شوق یا حوصلہ"
+          }
+        ]
+      },
+      {
+        "verseIndex": 11,
+        "explanationUrdu": "فارسی مصرعوں کے ذریعے زندگی کی حقیقت اور وقتی ہنگاموں کے تضاد کو بیان کیا گیا ہے۔",
+        "englishTranslation": "Our final destination is the valley of the silent; for now, create an uproar in the dome of the heavens.",
+        "difficultWords": [
+          {
+            "term": "عاقبت",
+            "meaningUrdu": "انجام، آخرت"
+          },
+          {
+            "term": "گنبدِ افلاک",
+            "meaningUrdu": "آسمانی گنبد"
+          }
+        ]
+      }
+    ],
+    "reflectionQuestion": "How does the poet use self-criticism to address broader societal issues like hypocrisy and the misuse of influence?",
+    "takeaway": "The poem serves as a mirror for the individual to examine their own contradictions, suggesting that true leadership and integrity require consistency between one's inner beliefs and outer actions.",
+    "themes": [
+      "Self-reflection",
+      "Hypocrisy",
+      "Social critique",
+      "The nature of leadership",
+      "The transience of life"
+    ],
+    "historicalContext": {
+      "period": "1908ء سے (بانگِ درا، حصہ سوم)",
+      "place": "Unknown",
+      "summaryUrdu": "یہ نظم بانگِ درا کے تیسرے حصے میں شامل ہے جو ۱۹۰۸ء کے بعد کی تخلیقات پر مشتمل ہے۔",
+      "summaryEnglish": "This poem is included in the third part of Bang-e-Dara, which contains works written from 1908 onwards.",
+      "confidence": "likely",
+      "sourceNote": "Context derived from the collection title provided in the metadata."
+    },
+    "editorialWarnings": [
+      "The poem is written in the form of a self-dialogue (monologue), which may be interpreted as a literary device rather than a literal biographical confession.",
+      "The interpretation of 'London' and 'Hijaz' as symbols of Westernization versus religious identity is a common scholarly reading but remains an interpretation.",
+      "The historical context is based on the collection publication date; specific composition date for this poem is not provided in the source."
+    ]
+  }
+}

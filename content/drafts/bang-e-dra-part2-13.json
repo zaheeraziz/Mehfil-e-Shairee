@@ -1,0 +1,614 @@
+{
+  "schemaVersion": 1,
+  "id": "bang-e-dra-part2-13",
+  "status": "draft",
+  "generatedAt": "2026-12-30T05:16:46.447Z",
+  "generator": {
+    "provider": "google-gemini-ai-studio",
+    "model": "gemini-3.1-flash-lite"
+  },
+  "usage": {
+    "source": "generateContent.usageMetadata",
+    "inputTokens": 1532,
+    "cachedInputTokens": 0,
+    "outputTokens": 4114,
+    "thinkingTokens": 0,
+    "totalTokens": 5646
+  },
+  "cost": {
+    "currency": "USD",
+    "tier": "paid-standard",
+    "inputUsd": 0.000383,
+    "uncachedInputUsd": 0.000383,
+    "cachedInputUsd": 0,
+    "outputUsd": 0.006170999999999999,
+    "totalUsd": 0.006553999999999999,
+    "rates": {
+      "inputPerMillionTokens": 0.25,
+      "cachedInputPerMillionTokens": 0.025,
+      "outputPerMillionTokens": 1.5,
+      "outputIncludesThinking": true
+    },
+    "pricingCheckedOn": "2026-06-25",
+    "pricingSourceUrl": "https://ai.google.dev/gemini-api/docs/pricing"
+  },
+  "source": {
+    "id": "bang-e-dra-part2-13",
+    "title": "عاشقِ ہرجائی",
+    "sourceUrl": "https://www.allamaiqbal.com/poetry.php?bookbup=22&conType=ur&lang=4&lang_code=ur&orderno=75",
+    "legacySourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bang/text/part02/13.htm",
+    "sequence": 75,
+    "section": {
+      "key": "part2",
+      "kind": "poem",
+      "collection": "بانگِ درا · حصہ دوم (۱۹۰۵ء سے ۱۹۰۸ء تک)"
+    },
+    "collection": "بانگِ درا · حصہ دوم (۱۹۰۵ء سے ۱۹۰۸ء تک)",
+    "sourceChecked": true,
+    "importStatus": "reviewed_against_iqbal_academy_html",
+    "reviewNotes": [
+      "Promoted from full-book Academy import for batch generation.",
+      "Generated explanation, translation, context, and word meanings still require editorial review before public use."
+    ],
+    "lineCount": 50,
+    "comparedLineCount": 50,
+    "verses": [
+      {
+        "lines": [
+          "ہے عجب مجموعۂ اضداد اے اقبالؔ تو",
+          "رونقِ ہنگامۂ محفل بھی ہے، تنہا بھی ہے"
+        ]
+      },
+      {
+        "lines": [
+          "تیرے ہنگاموں سے اے دیوانۂ رنگیں نوا!",
+          "زینتِ گُلشن بھی ہے، آرائشِ صحرا بھی ہے"
+        ]
+      },
+      {
+        "lines": [
+          "ہم‌نشیں تاروں کا ہے تُو رفعتِ پرواز سے",
+          "اے زمیں فرسا، قدم تیرا فلک پیما بھی ہے"
+        ]
+      },
+      {
+        "lines": [
+          "عین شغلِ مے میں پیشانی ہے تیری سجدہ ریز",
+          "کچھ ترے مسلک میں رنگِ مشربِ مینا بھی ہے"
+        ]
+      },
+      {
+        "lines": [
+          "مثلِ بُوئے گُل لباسِ رنگ سے عُریاں ہے تو",
+          "ہے تو حکمت آفریں، لیکن تجھے سَودا بھی ہے"
+        ]
+      },
+      {
+        "lines": [
+          "جانبِ منزل رواں بے نقشِ پا مانندِ موج",
+          "اور پھر اُفتادہ مثلِ ساحلِ دریا بھی ہے"
+        ]
+      },
+      {
+        "lines": [
+          "حُسنِ نسوانی ہے بجلی تیری فطرت کے لیے",
+          "پھر عجب یہ ہے کہ تیرا عشق بے پروا بھی ہے"
+        ]
+      },
+      {
+        "lines": [
+          "تیری ہستی کا ہے آئینِ تفنّن پر مدار",
+          "تُو کبھی ایک آستانے پر جبیں فرسا بھی ہے؟"
+        ]
+      },
+      {
+        "lines": [
+          "ہے حسینوں میں وفا ناآشنا تیرا خطاب",
+          "اے تلوّن کیش! تُو مشہور بھی، رُسوا بھی ہے"
+        ]
+      },
+      {
+        "lines": [
+          "لے کے آیا ہے جہاں میں عادتِ سیماب تو",
+          "تیری بے تابی کے صدقے، ہے عجب بے تاب تو"
+        ]
+      },
+      {
+        "lines": [
+          "عشق کی آشفتگی نے کر دیا صحرا جسے",
+          "مُشتِ خاک ایسی نہاں زیرِ قبا رکھتا ہوں میں"
+        ]
+      },
+      {
+        "lines": [
+          "ہیں ہزاروں اس کے پہلو، رنگ ہر پہلو کا اور",
+          "سینے میں ہیرا کوئی ترشا ہوا رکھتا ہوں میں"
+        ]
+      },
+      {
+        "lines": [
+          "دل نہیں شاعر کا، ہے کیفیّتوں کی رستخیز",
+          "کیا خبر تجھ کو، دُرونِ سینہ کیا رکھتا ہوں میں"
+        ]
+      },
+      {
+        "lines": [
+          "آرزو ہر کیفیَت میں اک نئے جلوے کی ہے",
+          "مضطرب ہوں، دل سکُوں ناآشنا رکھتا ہوں میں"
+        ]
+      },
+      {
+        "lines": [
+          "گو حسینِ تازہ ہے ہر لحظہ مقصودِ نظر",
+          "حُسن سے مضبوط پیمانِ وفا رکھتا ہوں میں"
+        ]
+      },
+      {
+        "lines": [
+          "بے نیازی سے ہے پیدا میری فطرت کا نیاز",
+          "سوز و سازِ جُستجو مثلِ صبا رکھتا ہوں میں"
+        ]
+      },
+      {
+        "lines": [
+          "موجبِ تسکیں تماشائے شرارِ جستہ اے",
+          "ہو نہیں سکتا کہ دل برق آشنا رکھتا ہوں میں"
+        ]
+      },
+      {
+        "lines": [
+          "ہر تقاضا عشق کی فطرت کا ہو جس سے خموش",
+          "آہ! وہ کامل تجلّی مُدّعا رکھتا ہوں میں"
+        ]
+      },
+      {
+        "lines": [
+          "جُستجو کُل کی لیے پھِرتی ہے اجزا میں مجھے",
+          "حُسن بے پایاں ہے، دردِ لادوا رکھتا ہوں میں"
+        ]
+      },
+      {
+        "lines": [
+          "زندگی اُلفت کی درد انجامیوں سے ہے مری",
+          "عشق کو آزادِ دستورِ وفا رکھتا ہوں میں"
+        ]
+      },
+      {
+        "lines": [
+          "سچ اگر پُوچھے تو افلاسِ تخیّل ہے وفا",
+          "دل میں ہر دم اک نیا محشر بپا رکھتا ہوں میں"
+        ]
+      },
+      {
+        "lines": [
+          "فیضِ ساقی شبنم آسا، ظرفِ دل دریا طلب",
+          "تشنۂ دائم ہوں آتش زیرِ پا رکھتا ہوں میں"
+        ]
+      },
+      {
+        "lines": [
+          "مجھ کو پیدا کر کے اپنا نُکتہ چیں پیدا کیا",
+          "نقش ہوں، اپنے مصوّر سے گِلا رکھتا ہوں میں"
+        ]
+      },
+      {
+        "lines": [
+          "محفلِ ہستی میں جب ایسا تنک جلوہ تھا حُسن",
+          "پھر تخیّل کس لیے لا انتہا رکھتا ہوں میں"
+        ]
+      },
+      {
+        "lines": [
+          "در بیابانِ طلب پیوستہ می کوشیم ما",
+          "موجِ بحریم و شکستِ خویش بر دوشیم ما"
+        ]
+      }
+    ],
+    "verification": {
+      "source": "Iqbal Academy Pakistan Unicode HTML",
+      "checkedOn": "2026-12-30",
+      "note": "Promoted from the full-book Academy import for batch generation."
+    }
+  },
+  "annotations": {
+    "verseAnnotations": [
+      {
+        "verseIndex": 0,
+        "explanationUrdu": "شاعر خود کو متضاد صفات کا مجموعہ قرار دیتا ہے کہ وہ محفل کی رونق بھی ہے اور تنہائی پسند بھی۔",
+        "englishTranslation": "O Iqbal, you are a strange collection of contradictions; you are the splendor of the gathering's bustle, yet you are also alone.",
+        "difficultWords": [
+          {
+            "term": "مجموعۂ اضداد",
+            "meaningUrdu": "مخالف چیزوں کا مجموعہ"
+          },
+          {
+            "term": "ہنگامۂ محفل",
+            "meaningUrdu": "محفل کا شور و غل"
+          }
+        ]
+      },
+      {
+        "verseIndex": 1,
+        "explanationUrdu": "شاعر کی شخصیت میں رنگینی اور جوش ہے جو گلشن اور صحرا دونوں کو زینت بخشتا ہے۔",
+        "englishTranslation": "Because of your commotions, O colorful-voiced madman! You are the adornment of the garden and the decoration of the desert as well.",
+        "difficultWords": [
+          {
+            "term": "دیوانۂ رنگیں نوا",
+            "meaningUrdu": "خوبصورت آواز والا دیوانہ"
+          },
+          {
+            "term": "زینتِ گُلشن",
+            "meaningUrdu": "باغ کی خوبصورتی"
+          }
+        ]
+      },
+      {
+        "verseIndex": 2,
+        "explanationUrdu": "شاعر کی پرواز بلند ہے مگر اس کے ساتھ ہی وہ زمین سے بھی جڑا ہوا ہے۔",
+        "englishTranslation": "You are a companion of the stars due to your lofty flight; O earth-toucher, your foot is also sky-measuring.",
+        "difficultWords": [
+          {
+            "term": "رفعتِ پرواز",
+            "meaningUrdu": "اڑان کی بلندی"
+          },
+          {
+            "term": "زمیں فرسا",
+            "meaningUrdu": "زمین کو چھونے والا"
+          }
+        ]
+      },
+      {
+        "verseIndex": 3,
+        "explanationUrdu": "شراب نوشی کے دوران بھی سجدہ ریز ہونا شاعر کے متضاد مزاج کی عکاسی کرتا ہے۔",
+        "englishTranslation": "Even in the act of drinking, your forehead is prostrate; perhaps in your path, there is also the color of the wine-cup's temperament.",
+        "difficultWords": [
+          {
+            "term": "شغلِ مے",
+            "meaningUrdu": "شراب نوشی کا کام"
+          },
+          {
+            "term": "سجدہ ریز",
+            "meaningUrdu": "سجدہ کرنے والا"
+          }
+        ]
+      },
+      {
+        "verseIndex": 4,
+        "explanationUrdu": "شاعر خود کو پھول کی خوشبو کی طرح ظاہر اور حکمت و جنون کا مرکب بتاتا ہے۔",
+        "englishTranslation": "Like the scent of a flower, you are bare of the garment of color; you are a creator of wisdom, yet you also possess madness.",
+        "difficultWords": [
+          {
+            "term": "عُریاں",
+            "meaningUrdu": "ننگا"
+          },
+          {
+            "term": "حکمت آفریں",
+            "meaningUrdu": "دانائی پیدا کرنے والا"
+          }
+        ]
+      },
+      {
+        "verseIndex": 5,
+        "explanationUrdu": "شاعر اپنی زندگی کو موج کی طرح رواں اور ساحل کی طرح ساکن قرار دیتا ہے۔",
+        "englishTranslation": "Moving towards the destination without footprints like a wave; and then fallen like the shore of the sea.",
+        "difficultWords": [
+          {
+            "term": "رواں",
+            "meaningUrdu": "چلنے والا"
+          },
+          {
+            "term": "اُفتادہ",
+            "meaningUrdu": "گرا ہوا"
+          }
+        ]
+      },
+      {
+        "verseIndex": 6,
+        "explanationUrdu": "حسینوں کی کشش اور اس کے باوجود عشق میں بے پروا ہونا شاعر کی فطرت کا حصہ ہے۔",
+        "englishTranslation": "Feminine beauty is lightning for your nature; yet it is strange that your love is also indifferent.",
+        "difficultWords": [
+          {
+            "term": "حُسنِ نسوانی",
+            "meaningUrdu": "عورتوں کا حسن"
+          },
+          {
+            "term": "بے پروا",
+            "meaningUrdu": "لاپروا"
+          }
+        ]
+      },
+      {
+        "verseIndex": 7,
+        "explanationUrdu": "شاعر کی زندگی تفنن اور یکسوئی کے درمیان جھولتی رہتی ہے۔",
+        "englishTranslation": "Your existence is based on the principle of amusement; are you also one who bows the forehead at one threshold?",
+        "difficultWords": [
+          {
+            "term": "آئینِ تفنّن",
+            "meaningUrdu": "تفریح کا اصول"
+          },
+          {
+            "term": "جبیں فرسا",
+            "meaningUrdu": "پیشانی رگڑنے والا"
+          }
+        ]
+      },
+      {
+        "verseIndex": 8,
+        "explanationUrdu": "وفا سے ناآشنا ہونے کے طعنے اور شہرت و رسوائی کا ذکر ہے۔",
+        "englishTranslation": "Your reputation among beauties is that of being unacquainted with loyalty; O fickle-natured one! You are both famous and disgraced.",
+        "difficultWords": [
+          {
+            "term": "وفا ناآشنا",
+            "meaningUrdu": "وفا سے ناواقف"
+          },
+          {
+            "term": "تلوّن کیش",
+            "meaningUrdu": "رنگ بدلنے والا"
+          }
+        ]
+      },
+      {
+        "verseIndex": 9,
+        "explanationUrdu": "شاعر اپنی بے چینی اور اضطراب کو پارے کی عادت سے تشبیہ دیتا ہے۔",
+        "englishTranslation": "You have brought the habit of quicksilver into the world; I sacrifice myself for your restlessness, you are strangely restless.",
+        "difficultWords": [
+          {
+            "term": "عادتِ سیماب",
+            "meaningUrdu": "پارے جیسی بے چینی"
+          },
+          {
+            "term": "بے تاب",
+            "meaningUrdu": "بے چین"
+          }
+        ]
+      },
+      {
+        "verseIndex": 10,
+        "explanationUrdu": "عشق کی دیوانگی نے اسے صحرا نشین کر دیا ہے مگر وہ اسے چھپا کر رکھتا ہے۔",
+        "englishTranslation": "That which the madness of love has made a desert; I keep such a handful of dust hidden under my cloak.",
+        "difficultWords": [
+          {
+            "term": "آشفتگی",
+            "meaningUrdu": "دیوانگی"
+          },
+          {
+            "term": "مُشتِ خاک",
+            "meaningUrdu": "مٹھی بھر مٹی"
+          }
+        ]
+      },
+      {
+        "verseIndex": 11,
+        "explanationUrdu": "شاعر اپنے دل کو تراشے ہوئے ہیرے کی طرح کثیر الجہت بتاتا ہے۔",
+        "englishTranslation": "It has thousands of aspects, and the color of every aspect is different; I keep a cut diamond in my chest.",
+        "difficultWords": [
+          {
+            "term": "پہلو",
+            "meaningUrdu": "رخ"
+          },
+          {
+            "term": "ترشا ہوا",
+            "meaningUrdu": "تراشا ہوا"
+          }
+        ]
+      },
+      {
+        "verseIndex": 12,
+        "explanationUrdu": "شاعر کا دل محض دل نہیں بلکہ کیفیات کا ایک ہنگامہ ہے۔",
+        "englishTranslation": "It is not a poet's heart, it is a riot of states; what do you know of what I keep inside my chest.",
+        "difficultWords": [
+          {
+            "term": "رستخیز",
+            "meaningUrdu": "قیامت یا ہنگامہ"
+          },
+          {
+            "term": "دُرونِ سینہ",
+            "meaningUrdu": "سینے کے اندر"
+          }
+        ]
+      },
+      {
+        "verseIndex": 13,
+        "explanationUrdu": "شاعر ہر لمحہ نئے جلوے کا متلاشی اور مضطرب رہتا ہے۔",
+        "englishTranslation": "The desire in every state is for a new manifestation; I am restless, I keep a heart that is unacquainted with peace.",
+        "difficultWords": [
+          {
+            "term": "مضطرب",
+            "meaningUrdu": "بے چین"
+          },
+          {
+            "term": "سکُوں ناآشنا",
+            "meaningUrdu": "سکون سے ناواقف"
+          }
+        ]
+      },
+      {
+        "verseIndex": 14,
+        "explanationUrdu": "ہر لمحہ نئے حسن کی تلاش کے باوجود وہ وفا کے عہد پر قائم ہے۔",
+        "englishTranslation": "Although every fresh beauty is the object of my sight; I keep a strong covenant of loyalty with beauty.",
+        "difficultWords": [
+          {
+            "term": "حسینِ تازہ",
+            "meaningUrdu": "نیا خوبصورت"
+          },
+          {
+            "term": "پیمانِ وفا",
+            "meaningUrdu": "وفا کا عہد"
+          }
+        ]
+      },
+      {
+        "verseIndex": 15,
+        "explanationUrdu": "شاعر کی فطرت میں بے نیازی اور نیاز مندی کا عجیب امتزاج ہے۔",
+        "englishTranslation": "My need is born from indifference; I keep the burning and making of search like the morning breeze.",
+        "difficultWords": [
+          {
+            "term": "بے نیازی",
+            "meaningUrdu": "لاپرواہی"
+          },
+          {
+            "term": "سوز و سازِ",
+            "meaningUrdu": "جلنا اور بنانا"
+          }
+        ]
+      },
+      {
+        "verseIndex": 16,
+        "explanationUrdu": "شاعر کا دل برق آشنا نہیں ہو سکتا کیونکہ وہ تسکین کا متلاشی ہے۔",
+        "englishTranslation": "The sight of a jumping spark is the cause of solace; it cannot be that I keep a heart acquainted with lightning.",
+        "difficultWords": [
+          {
+            "term": "موجبِ تسکیں",
+            "meaningUrdu": "سکون کا سبب"
+          },
+          {
+            "term": "برق آشنا",
+            "meaningUrdu": "بجلی سے واقف"
+          }
+        ]
+      },
+      {
+        "verseIndex": 17,
+        "explanationUrdu": "شاعر ایک ایسی کامل تجلی کا متلاشی ہے جو عشق کے تقاضوں کو خاموش کر دے۔",
+        "englishTranslation": "That which makes every demand of love's nature silent; Ah! I keep that perfect manifestation as my goal.",
+        "difficultWords": [
+          {
+            "term": "تقاضا",
+            "meaningUrdu": "مطالبہ"
+          },
+          {
+            "term": "مُدّعا",
+            "meaningUrdu": "مقصد"
+          }
+        ]
+      },
+      {
+        "verseIndex": 18,
+        "explanationUrdu": "شاعر کل کی تلاش میں اجزاء میں بھٹک رہا ہے اور دردِ لادوا کا شکار ہے۔",
+        "englishTranslation": "The search for the whole makes me wander in the parts; beauty is endless, I keep an incurable pain.",
+        "difficultWords": [
+          {
+            "term": "جُستجو",
+            "meaningUrdu": "تلاش"
+          },
+          {
+            "term": "دردِ لادوا",
+            "meaningUrdu": "لا علاج درد"
+          }
+        ]
+      },
+      {
+        "verseIndex": 19,
+        "explanationUrdu": "شاعر عشق کو دستورِ وفا سے آزاد رکھنا چاہتا ہے۔",
+        "englishTranslation": "My life is from the painful endings of affection; I keep love free from the rules of loyalty.",
+        "difficultWords": [
+          {
+            "term": "درد انجامیوں",
+            "meaningUrdu": "دردناک انجام"
+          },
+          {
+            "term": "دستورِ وفا",
+            "meaningUrdu": "وفا کے رواج"
+          }
+        ]
+      },
+      {
+        "verseIndex": 20,
+        "explanationUrdu": "شاعر وفا کو تخیل کا افلاس قرار دیتا ہے اور اپنے دل میں محشر بپا رکھتا ہے۔",
+        "englishTranslation": "If you ask the truth, loyalty is the poverty of imagination; I keep a new resurrection happening in my heart every moment.",
+        "difficultWords": [
+          {
+            "term": "افلاسِ تخیّل",
+            "meaningUrdu": "تخیل کی کمی"
+          },
+          {
+            "term": "محشر بپا",
+            "meaningUrdu": "قیامت برپا"
+          }
+        ]
+      },
+      {
+        "verseIndex": 21,
+        "explanationUrdu": "شاعر خود کو تشنہ اور آتش زیرِ پا قرار دیتا ہے۔",
+        "englishTranslation": "The bounty of the cupbearer is like dew, the capacity of the heart is sea-seeking; I am eternally thirsty and keep fire under my feet.",
+        "difficultWords": [
+          {
+            "term": "شبنم آسا",
+            "meaningUrdu": "شبنم کی طرح"
+          },
+          {
+            "term": "تشنۂ دائم",
+            "meaningUrdu": "ہمیشہ پیاسا"
+          }
+        ]
+      },
+      {
+        "verseIndex": 22,
+        "explanationUrdu": "شاعر خود کو ایک نقش قرار دیتا ہے اور اپنے خالق سے گلہ مند ہے۔",
+        "englishTranslation": "By creating me, He created His own critic; I am a mark, I keep a complaint against my creator.",
+        "difficultWords": [
+          {
+            "term": "نُکتہ چیں",
+            "meaningUrdu": "تنقید کرنے والا"
+          },
+          {
+            "term": "مصوّر",
+            "meaningUrdu": "تصویر بنانے والا"
+          }
+        ]
+      },
+      {
+        "verseIndex": 23,
+        "explanationUrdu": "اگر حسن محدود ہے تو تخیل کی لا انتہا ضرورت کیوں ہے۔",
+        "englishTranslation": "When beauty was such a small manifestation in the gathering of existence; then why do I keep an endless imagination?",
+        "difficultWords": [
+          {
+            "term": "تنک جلوہ",
+            "meaningUrdu": "کم روشنی والا"
+          },
+          {
+            "term": "لا انتہا",
+            "meaningUrdu": "جس کی کوئی حد نہ ہو"
+          }
+        ]
+      },
+      {
+        "verseIndex": 24,
+        "explanationUrdu": "یہ فارسی شعر شاعر کی مسلسل جدوجہد اور اپنی شکست کو ساتھ لے کر چلنے کی عکاسی کرتا ہے۔",
+        "englishTranslation": "In the desert of search, we are constantly struggling; we are a wave of the sea and carry our own breaking on our shoulders.",
+        "difficultWords": [
+          {
+            "term": "بیابانِ طلب",
+            "meaningUrdu": "تلاش کا صحرا"
+          },
+          {
+            "term": "شکستِ خویش",
+            "meaningUrdu": "اپنی شکست"
+          }
+        ]
+      }
+    ],
+    "reflectionQuestion": "How does the poet reconcile his desire for 'endless imagination' with the 'limited manifestation' of beauty in the world?",
+    "takeaway": "The poem illustrates the internal conflict of a creative soul who finds himself caught between contradictory states—loneliness and social engagement, restlessness and the search for peace, and the desire for loyalty versus the freedom of imagination.",
+    "themes": [
+      "Contradiction in human nature",
+      "The nature of artistic creation",
+      "Restlessness of the soul",
+      "The search for the absolute",
+      "The relationship between the creator and the creation"
+    ],
+    "historicalContext": {
+      "period": "1905-1908",
+      "place": "Unknown",
+      "summaryUrdu": "یہ نظم بانگِ درا کے دوسرے حصے میں شامل ہے جو ۱۹۰۵ء سے ۱۹۰۸ء کے درمیان لکھی گئی تھی۔",
+      "summaryEnglish": "This poem is part of the second section of Bang-e-Dara, which covers the period from 1905 to 1908.",
+      "confidence": "likely",
+      "sourceNote": "The collection-level context is provided by the metadata, but specific poem-level writing date and place are not explicitly stated."
+    },
+    "editorialWarnings": [
+      "The interpretation of the poet's 'contradictions' as a philosophical stance is a subjective reading and should not be taken as the definitive intent of the author.",
+      "The Persian verse at the end is translated literally; its deeper mystical implications require further scholarly analysis.",
+      "The term 'عاشقِ ہرجائی' (The Fickle Lover) in the title is a thematic label and should be interpreted with caution regarding the poet's actual intent."
+    ]
+  }
+}

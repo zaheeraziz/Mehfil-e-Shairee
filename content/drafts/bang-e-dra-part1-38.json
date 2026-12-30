@@ -1,0 +1,455 @@
+{
+  "schemaVersion": 1,
+  "id": "bang-e-dra-part1-38",
+  "status": "draft",
+  "generatedAt": "2026-12-30T05:04:39.535Z",
+  "generator": {
+    "provider": "google-gemini-ai-studio",
+    "model": "gemini-3.1-flash-lite"
+  },
+  "usage": {
+    "source": "generateContent.usageMetadata",
+    "inputTokens": 1254,
+    "cachedInputTokens": 0,
+    "outputTokens": 2979,
+    "thinkingTokens": 0,
+    "totalTokens": 4233
+  },
+  "cost": {
+    "currency": "USD",
+    "tier": "paid-standard",
+    "inputUsd": 0.0003135,
+    "uncachedInputUsd": 0.0003135,
+    "cachedInputUsd": 0,
+    "outputUsd": 0.0044685,
+    "totalUsd": 0.004782,
+    "rates": {
+      "inputPerMillionTokens": 0.25,
+      "cachedInputPerMillionTokens": 0.025,
+      "outputPerMillionTokens": 1.5,
+      "outputIncludesThinking": true
+    },
+    "pricingCheckedOn": "2026-06-25",
+    "pricingSourceUrl": "https://ai.google.dev/gemini-api/docs/pricing"
+  },
+  "source": {
+    "id": "bang-e-dra-part1-38",
+    "title": "سرگزشتِ آدم",
+    "sourceUrl": "https://www.allamaiqbal.com/poetry.php?bookbup=22&conType=ur&lang=4&lang_code=ur&orderno=38",
+    "legacySourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bang/text/part01/38.htm",
+    "sequence": 38,
+    "section": {
+      "key": "part1",
+      "kind": "poem",
+      "collection": "بانگِ درا · حصہ اول (۱۹۰۵ء تک)"
+    },
+    "collection": "بانگِ درا · حصہ اول (۱۹۰۵ء تک)",
+    "sourceChecked": true,
+    "importStatus": "reviewed_against_iqbal_academy_html",
+    "reviewNotes": [
+      "Promoted from full-book Academy import for batch generation.",
+      "Generated explanation, translation, context, and word meanings still require editorial review before public use."
+    ],
+    "lineCount": 36,
+    "comparedLineCount": 36,
+    "verses": [
+      {
+        "lines": [
+          "سُنے کوئی مِری غربت کی داستاں مجھ سے",
+          "بھُلایا قصّۂ پیمانِ اوّلیں میں نے"
+        ]
+      },
+      {
+        "lines": [
+          "لگی نہ میری طبیعت ریاضِ جنّت میں",
+          "پیا شعُور کا جب جامِ آتشیں میں نے"
+        ]
+      },
+      {
+        "lines": [
+          "رہی حقیقتِ عالم کی جُستجو مجھ کو",
+          "دِکھایا اوجِ خیالِ فلک نشیں میں نے"
+        ]
+      },
+      {
+        "lines": [
+          "مِلا مزاج تغیّر پسند کچھ ایسا",
+          "کِیا قرار نہ زیرِ فلک کہیں میں نے"
+        ]
+      },
+      {
+        "lines": [
+          "نکالا کعبے سے پتھّر کی مورتوں کو کبھی",
+          "کبھی بُتوں کو بنایا حرم نشیں میں نے"
+        ]
+      },
+      {
+        "lines": [
+          "کبھی میں ذوقِ تکلّم میں طور پر پہنچا",
+          "چھُپایا نورِ ازل زیرِ آستیں میں نے"
+        ]
+      },
+      {
+        "lines": [
+          "کبھی صلیب پہ اپنوں نے مجھ کو لٹکایا",
+          "کِیا فلک کو سفر، چھوڑ کر زمیں میں نے"
+        ]
+      },
+      {
+        "lines": [
+          "کبھی میں غارِ حرا میں چھُپا رہا برسوں",
+          "دیا جہاں کو کبھی جامِ آخریں میں نے"
+        ]
+      },
+      {
+        "lines": [
+          "سُنایا ہند میں آ کر سرودِ ربّانی",
+          "پسند کی کبھی یُوناں کی سر زمیں میں نے"
+        ]
+      },
+      {
+        "lines": [
+          "دیارِ ہند نے جس دم مری صدا نہ سُنی",
+          "بسایا خطّۂ جاپان و مُلکِ چیں میں نے"
+        ]
+      },
+      {
+        "lines": [
+          "بنایا ذرّوں کی ترکیب سے کبھی عالم",
+          "خلافِ معنیِ تعلیمِ اہلِ دیں میں نے"
+        ]
+      },
+      {
+        "lines": [
+          "لہُو سے لال کیا سینکڑوں زمینوں کو",
+          "جہاں میں چھیڑ کے پیکارِ عقل و دیں میں نے"
+        ]
+      },
+      {
+        "lines": [
+          "سمجھ میں آئی حقیقت نہ جب ستاروں کی",
+          "اسی خیال میں راتیں گزار دیں میں نے"
+        ]
+      },
+      {
+        "lines": [
+          "ڈرا سکِیں نہ کلیسا کی مجھ کو تلواریں",
+          "سِکھایا مسئلۂ گردشِ زمیں میں نے"
+        ]
+      },
+      {
+        "lines": [
+          "کشش کا راز ہوَیدا کِیا زمانے پر",
+          "لگا کے آئنۂ عقلِ دُور بیں میں نے"
+        ]
+      },
+      {
+        "lines": [
+          "کِیا اسیر شعاعوں کو، برقِ مُضطر کو",
+          "بنادی غیرتِ جنّت یہ سرزمیں میں نے"
+        ]
+      },
+      {
+        "lines": [
+          "مگر خبر نہ مِلی آہ! رازِ ہستی کی",
+          "کِیا خرد سے جہاں کو تہِ نگیں میں نے"
+        ]
+      },
+      {
+        "lines": [
+          "ہُوئی جو چشمِ مظاہر پرست وا آخر",
+          "تو پایا خانۂ دل میں اُسے مکیں میں نے"
+        ]
+      }
+    ],
+    "verification": {
+      "source": "Iqbal Academy Pakistan Unicode HTML",
+      "checkedOn": "2026-12-30",
+      "note": "Promoted from the full-book Academy import for batch generation."
+    }
+  },
+  "annotations": {
+    "verseAnnotations": [
+      {
+        "verseIndex": 0,
+        "explanationUrdu": "شاعر یہاں آدم کی زبانی اپنی تنہائی اور دنیا میں آنے کے بعد کے احساسات کا ذکر کر رہا ہے۔ ایسا لگتا ہے کہ انسان اپنی اصل حقیقت اور عہدِ ازلی کو بھول چکا ہے۔",
+        "englishTranslation": "Let someone hear the story of my exile from me; I have forgotten the tale of the first covenant.",
+        "difficultWords": [
+          {
+            "term": "غربت",
+            "meaningUrdu": "وطن سے دوری"
+          },
+          {
+            "term": "پیمانِ اوّلیں",
+            "meaningUrdu": "پہلا عہد"
+          }
+        ]
+      },
+      {
+        "verseIndex": 1,
+        "explanationUrdu": "جنت کے سکون میں انسان کا دل نہ لگا کیونکہ اسے شعور اور آگہی کی طلب تھی۔ یہ شعور ایک تپتی ہوئی کیفیت کی طرح ہے۔",
+        "englishTranslation": "My nature did not find rest in the garden of paradise; when I drank the cup of burning consciousness.",
+        "difficultWords": [
+          {
+            "term": "ریاضِ جنّت",
+            "meaningUrdu": "جنت کے باغات"
+          },
+          {
+            "term": "جامِ آتشیں",
+            "meaningUrdu": "آگ جیسا پیالہ"
+          }
+        ]
+      },
+      {
+        "verseIndex": 2,
+        "explanationUrdu": "انسان کی فطرت میں کائنات کی حقیقت کو جاننے کی خواہش رہی ہے، جس کے لیے اس نے بلند خیالی کا مظاہرہ کیا ہے۔",
+        "englishTranslation": "I remained in search of the reality of the world; I displayed the height of sky-dwelling thought.",
+        "difficultWords": [
+          {
+            "term": "جُستجو",
+            "meaningUrdu": "تلاش"
+          },
+          {
+            "term": "اوجِ خیالِ فلک نشیں",
+            "meaningUrdu": "آسمان تک پہنچنے والی سوچ کی بلندی"
+          }
+        ]
+      },
+      {
+        "verseIndex": 3,
+        "explanationUrdu": "انسان کا مزاج بدلتا رہتا ہے، اسے ایک جگہ سکون نہیں ملتا، وہ ہمیشہ نئی منزلوں کی تلاش میں رہتا ہے۔",
+        "englishTranslation": "I found a change-loving temperament such that; I found no rest anywhere under the sky.",
+        "difficultWords": [
+          {
+            "term": "تغیّر پسند",
+            "meaningUrdu": "بدلاؤ چاہنے والا"
+          },
+          {
+            "term": "زیرِ فلک",
+            "meaningUrdu": "آسمان کے نیچے"
+          }
+        ]
+      },
+      {
+        "verseIndex": 4,
+        "explanationUrdu": "یہاں انسانی تاریخ کے متضاد رویوں کی طرف اشارہ ہے، کبھی بت پرستی اور کبھی توحید کی طرف رجحان۔",
+        "englishTranslation": "Sometimes I removed stone idols from the Kaaba; sometimes I made idols the residents of the sanctuary.",
+        "difficultWords": [
+          {
+            "term": "مورتوں",
+            "meaningUrdu": "بتوں"
+          },
+          {
+            "term": "حرم نشیں",
+            "meaningUrdu": "حرم میں رہنے والے"
+          }
+        ]
+      },
+      {
+        "verseIndex": 5,
+        "explanationUrdu": "انسان کی روحانی بلندی اور خدا سے ہم کلام ہونے کی خواہش کا ذکر ہے، ساتھ ہی اس کے اندر چھپے ہوئے اسرار کی طرف اشارہ ہے۔",
+        "englishTranslation": "Sometimes in the desire for speech I reached Mount Sinai; I hid the light of eternity under my sleeve.",
+        "difficultWords": [
+          {
+            "term": "ذوقِ تکلّم",
+            "meaningUrdu": "بات کرنے کا شوق"
+          },
+          {
+            "term": "نورِ ازل",
+            "meaningUrdu": "شروعاتی روشنی"
+          }
+        ]
+      },
+      {
+        "verseIndex": 6,
+        "explanationUrdu": "انسان کو ہمیشہ مشکلات کا سامنا رہا ہے، لیکن اس کی روح ہمیشہ مادی دنیا سے اوپر اٹھنے کی کوشش کرتی ہے۔",
+        "englishTranslation": "Sometimes my own people hung me on the cross; I traveled to the sky, leaving the earth behind.",
+        "difficultWords": [
+          {
+            "term": "صلیب",
+            "meaningUrdu": "سولی"
+          }
+        ]
+      },
+      {
+        "verseIndex": 7,
+        "explanationUrdu": "انسان کی تنہائی اور پھر انسانیت کی ہدایت کے لیے پیغام لانے کے عمل کو بیان کیا گیا ہے۔",
+        "englishTranslation": "Sometimes I remained hidden in the Cave of Hira for years; sometimes I gave the world the final cup.",
+        "difficultWords": [
+          {
+            "term": "غارِ حرا",
+            "meaningUrdu": "مکہ کے قریب ایک غار"
+          },
+          {
+            "term": "جامِ آخریں",
+            "meaningUrdu": "آخری پیالہ"
+          }
+        ]
+      },
+      {
+        "verseIndex": 8,
+        "explanationUrdu": "انسان کی تہذیبی اور فکری سفر کی وسعت کا ذکر ہے، جو مشرق سے مغرب تک پھیلا ہوا ہے۔",
+        "englishTranslation": "Coming to India, I recited the divine song; sometimes I liked the land of Greece.",
+        "difficultWords": [
+          {
+            "term": "سرودِ ربّانی",
+            "meaningUrdu": "خدائی گیت"
+          },
+          {
+            "term": "سر زمیں",
+            "meaningUrdu": "زمین کا ٹکڑا"
+          }
+        ]
+      },
+      {
+        "verseIndex": 9,
+        "explanationUrdu": "جب ایک جگہ انسان کی بات نہیں سنی گئی تو اس نے دوسری جگہوں پر اپنی فکر کو پھیلایا۔",
+        "englishTranslation": "When the land of India did not hear my voice; I settled in the regions of Japan and the country of China.",
+        "difficultWords": [
+          {
+            "term": "دیارِ ہند",
+            "meaningUrdu": "ہندوستان کا علاقہ"
+          },
+          {
+            "term": "خطّۂ",
+            "meaningUrdu": "علاقہ"
+          }
+        ]
+      },
+      {
+        "verseIndex": 10,
+        "explanationUrdu": "انسان کی سائنسی اور مادی تحقیق کا ذکر ہے جو کبھی کبھی مذہبی تعلیمات کے ظاہری مفہوم سے ٹکرا جاتی ہے۔",
+        "englishTranslation": "Sometimes I created the world from the combination of particles; contrary to the meaning of the teachings of the religious people.",
+        "difficultWords": [
+          {
+            "term": "ذرّوں",
+            "meaningUrdu": "چھوٹے ٹکڑے"
+          },
+          {
+            "term": "ترکیب",
+            "meaningUrdu": "ملاوٹ"
+          }
+        ]
+      },
+      {
+        "verseIndex": 11,
+        "explanationUrdu": "عقل اور دین کے درمیان کشمکش نے انسانی تاریخ میں بہت خون بہایا ہے۔",
+        "englishTranslation": "I reddened hundreds of lands with blood; having stirred up the conflict of reason and faith in the world.",
+        "difficultWords": [
+          {
+            "term": "پیکار",
+            "meaningUrdu": "لڑائی"
+          }
+        ]
+      },
+      {
+        "verseIndex": 12,
+        "explanationUrdu": "کائنات کے اسرار کو سمجھنے کی انسانی کوشش اور اس میں ناکامی پر ہونے والی ذہنی کوفت کا اظہار ہے۔",
+        "englishTranslation": "When the reality of the stars did not come into my understanding; I spent nights in this thought.",
+        "difficultWords": [
+          {
+            "term": "حقیقت",
+            "meaningUrdu": "سچائی"
+          }
+        ]
+      },
+      {
+        "verseIndex": 13,
+        "explanationUrdu": "سائنسی دریافتوں اور مذہبی قدامت پرستی کے درمیان ٹکراؤ کی طرف اشارہ ہے۔",
+        "englishTranslation": "The swords of the church could not frighten me; I taught the theory of the earth's rotation.",
+        "difficultWords": [
+          {
+            "term": "کلیسا",
+            "meaningUrdu": "چرچ"
+          },
+          {
+            "term": "گردشِ زمیں",
+            "meaningUrdu": "زمین کا گھومنا"
+          }
+        ]
+      },
+      {
+        "verseIndex": 14,
+        "explanationUrdu": "عقل کی مدد سے کائنات کے قوانین کو سمجھنے اور انہیں دنیا پر ظاہر کرنے کا ذکر ہے۔",
+        "englishTranslation": "I made the secret of gravity manifest to the world; by applying the mirror of far-seeing reason.",
+        "difficultWords": [
+          {
+            "term": "ہوَیدا",
+            "meaningUrdu": "ظاہر"
+          },
+          {
+            "term": "آئنۂ",
+            "meaningUrdu": "آئینہ"
+          }
+        ]
+      },
+      {
+        "verseIndex": 15,
+        "explanationUrdu": "انسان نے قدرت کی قوتوں کو مسخر کر کے دنیا کو ایک نئی شکل دے دی ہے۔",
+        "englishTranslation": "I made the rays and the restless lightning captive; I made this earth a rival to paradise.",
+        "difficultWords": [
+          {
+            "term": "اسیر",
+            "meaningUrdu": "قیدی"
+          },
+          {
+            "term": "برقِ مُضطر",
+            "meaningUrdu": "بے چین بجلی"
+          }
+        ]
+      },
+      {
+        "verseIndex": 16,
+        "explanationUrdu": "انسان نے مادی دنیا کو تو فتح کر لیا لیکن زندگی کا اصل راز ابھی تک اس کی سمجھ سے باہر ہے۔",
+        "englishTranslation": "But alas! I did not get news of the secret of existence; I brought the world under my control with intellect.",
+        "difficultWords": [
+          {
+            "term": "خرد",
+            "meaningUrdu": "عقل"
+          },
+          {
+            "term": "تہِ نگیں",
+            "meaningUrdu": "قابو میں"
+          }
+        ]
+      },
+      {
+        "verseIndex": 17,
+        "explanationUrdu": "آخر کار جب انسان کی بصیرت بیدار ہوئی تو اسے معلوم ہوا کہ وہ جس کی تلاش میں تھا، وہ تو اس کے اپنے دل میں موجود تھا۔",
+        "englishTranslation": "When the eye that worships manifestations finally opened; I found Him residing in the house of my heart.",
+        "difficultWords": [
+          {
+            "term": "مظاہر پرست",
+            "meaningUrdu": "ظاہری چیزوں کو پوجنے والا"
+          },
+          {
+            "term": "مکیں",
+            "meaningUrdu": "رہنے والا"
+          }
+        ]
+      }
+    ],
+    "reflectionQuestion": "How does the poem balance the human pursuit of scientific knowledge with the spiritual search for the divine?",
+    "takeaway": "The poem depicts the human journey from a state of primordial innocence to intellectual mastery, ultimately suggesting that the true secret of existence is found within the heart rather than in external manifestations.",
+    "themes": [
+      "Human evolution",
+      "Search for truth",
+      "Conflict between reason and faith",
+      "Spiritual discovery",
+      "Human potential"
+    ],
+    "historicalContext": {
+      "period": "1905ء تک",
+      "place": "Unknown",
+      "summaryUrdu": "یہ نظم بانگِ درا کے پہلے حصے میں شامل ہے جو ۱۹۰۵ء تک کی تخلیقات پر مشتمل ہے۔",
+      "summaryEnglish": "This poem is included in the first part of Bang-e-Dara, which consists of works written up to 1905.",
+      "confidence": "likely",
+      "sourceNote": "Context derived from the collection title provided in the metadata."
+    },
+    "editorialWarnings": [
+      "The interpretation of 'secret of existence' as purely internal is one possible reading and should not be considered definitive.",
+      "The historical references (e.g., Greece, Japan, China) are metaphorical representations of human intellectual expansion and should not be treated as a literal historical account of the poet's life.",
+      "The poem's sequence and placement in Bang-e-Dara are verified, but specific dates of composition for this individual poem are not provided in the source metadata."
+    ]
+  }
+}

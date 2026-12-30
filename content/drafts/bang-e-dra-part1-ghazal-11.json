@@ -1,0 +1,300 @@
+{
+  "schemaVersion": 1,
+  "id": "bang-e-dra-part1-ghazal-11",
+  "status": "draft",
+  "generatedAt": "2026-12-30T05:15:15.245Z",
+  "generator": {
+    "provider": "google-gemini-ai-studio",
+    "model": "gemini-3.1-flash-lite"
+  },
+  "usage": {
+    "source": "generateContent.usageMetadata",
+    "inputTokens": 995,
+    "cachedInputTokens": 0,
+    "outputTokens": 1855,
+    "thinkingTokens": 0,
+    "totalTokens": 2850
+  },
+  "cost": {
+    "currency": "USD",
+    "tier": "paid-standard",
+    "inputUsd": 0.00024875,
+    "uncachedInputUsd": 0.00024875,
+    "cachedInputUsd": 0,
+    "outputUsd": 0.0027825000000000003,
+    "totalUsd": 0.00303125,
+    "rates": {
+      "inputPerMillionTokens": 0.25,
+      "cachedInputPerMillionTokens": 0.025,
+      "outputPerMillionTokens": 1.5,
+      "outputIncludesThinking": true
+    },
+    "pricingCheckedOn": "2026-06-25",
+    "pricingSourceUrl": "https://ai.google.dev/gemini-api/docs/pricing"
+  },
+  "source": {
+    "id": "bang-e-dra-part1-ghazal-11",
+    "title": "کُشادہ دستِ کرم جب وہ بے نیاز کرے",
+    "sourceUrl": "https://www.allamaiqbal.com/poetry.php?bookbup=22&conType=ur&lang=4&lang_code=ur&orderno=60",
+    "legacySourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bang/text/part01/ghazals/11.htm",
+    "sequence": 60,
+    "section": {
+      "key": "part1-ghazal",
+      "kind": "ghazal",
+      "collection": "بانگِ درا · حصہ اول (۱۹۰۵ء تک) · غزلیات"
+    },
+    "collection": "بانگِ درا · حصہ اول (۱۹۰۵ء تک) · غزلیات",
+    "sourceChecked": true,
+    "importStatus": "reviewed_against_iqbal_academy_html",
+    "reviewNotes": [
+      "Promoted from full-book Academy import for batch generation.",
+      "Generated explanation, translation, context, and word meanings still require editorial review before public use."
+    ],
+    "lineCount": 18,
+    "comparedLineCount": 18,
+    "verses": [
+      {
+        "lines": [
+          "کُشادہ دستِ کرم جب وہ بے نیاز کرے",
+          "نیاز مند نہ کیوں عاجزی پہ ناز کرے"
+        ]
+      },
+      {
+        "lines": [
+          "بِٹھا کے عرش پہ رکھّا ہے تو نے اے واعظ!",
+          "خدا وہ کیا ہے جو بندوں سے احتراز کرے"
+        ]
+      },
+      {
+        "lines": [
+          "مری نگاہ میں وہ رند ہی نہیں ساقی",
+          "جو ہوشیاری و مستی میں امتیاز کرے"
+        ]
+      },
+      {
+        "lines": [
+          "مدام گوش بہ دل رہ، یہ ساز ہے ایسا",
+          "جو ہو شکستہ تو پیدا نوائے راز کرے"
+        ]
+      },
+      {
+        "lines": [
+          "کوئی یہ پُوچھے کہ واعظ کا کیا بگڑتا ہے",
+          "جو بے عمل پہ بھی رحمت وہ بے نیاز کرے"
+        ]
+      },
+      {
+        "lines": [
+          "سخن میں سوز، الٰہی کہاں سے آتا ہے",
+          "یہ چیز وہ ہے کہ پتھّر کو بھی گداز کرے"
+        ]
+      },
+      {
+        "lines": [
+          "تمیزِ لالہ و گُل سے ہے نالۂ بُلبل",
+          "جہاں میں وا نہ کوئی چشمِ امتیاز کرے"
+        ]
+      },
+      {
+        "lines": [
+          "غرورِ زُہد نے سِکھلا دیا ہے واعظ کو",
+          "کہ بندگانِ خدا پر زباں دراز کرے"
+        ]
+      },
+      {
+        "lines": [
+          "ہوا ہو ایسی کہ ہندوستاں سے اے اقبالؔ",
+          "اُڑا کے مجھ کو غبارِ رہِ حجاز کرے"
+        ]
+      }
+    ],
+    "verification": {
+      "source": "Iqbal Academy Pakistan Unicode HTML",
+      "checkedOn": "2026-12-30",
+      "note": "Promoted from the full-book Academy import for batch generation."
+    }
+  },
+  "annotations": {
+    "verseAnnotations": [
+      {
+        "verseIndex": 0,
+        "explanationUrdu": "اس شعر میں شاعر خدا کی بے نیازی اور کرم کا ذکر کر رہا ہے۔ جب خدا اپنی عطا میں وسعت پیدا کرتا ہے تو بندے کے لیے عاجزی اختیار کرنا ایک فخر کا مقام بن جاتا ہے۔",
+        "englishTranslation": "When He, the Self-Sufficient, opens His hand of generosity, why should the humble not take pride in their humility?",
+        "difficultWords": [
+          {
+            "term": "کُشادہ",
+            "meaningUrdu": "کھلا ہوا"
+          },
+          {
+            "term": "دستِ کرم",
+            "meaningUrdu": "بخشش کا ہاتھ"
+          },
+          {
+            "term": "بے نیاز",
+            "meaningUrdu": "جسے کسی کی پروا نہ ہو"
+          },
+          {
+            "term": "نیاز مند",
+            "meaningUrdu": "عاجز"
+          }
+        ]
+      },
+      {
+        "verseIndex": 1,
+        "explanationUrdu": "شاعر واعظ پر تنقید کر رہا ہے کہ اس نے خدا کو بہت دور اور پہنچ سے باہر بنا دیا ہے، جبکہ خدا تو بندوں کے قریب ہے۔",
+        "englishTranslation": "O preacher! You have placed God upon the throne (Arsh); what kind of God is He who would avoid His servants?",
+        "difficultWords": [
+          {
+            "term": "عرش",
+            "meaningUrdu": "آسمان"
+          },
+          {
+            "term": "واعظ",
+            "meaningUrdu": "نصیحت کرنے والا"
+          },
+          {
+            "term": "احتراز",
+            "meaningUrdu": "پرہیز یا دوری"
+          }
+        ]
+      },
+      {
+        "verseIndex": 2,
+        "explanationUrdu": "یہاں رند کی تعریف کی گئی ہے کہ سچا رند وہ ہے جو ہوش اور مستی کے فرق کو مٹا دے۔",
+        "englishTranslation": "In my view, O Saqi, he is not a true drunkard who distinguishes between sobriety and intoxication.",
+        "difficultWords": [
+          {
+            "term": "رند",
+            "meaningUrdu": "شرابی یا بے باک شخص"
+          },
+          {
+            "term": "امتیاز",
+            "meaningUrdu": "فرق"
+          }
+        ]
+      },
+      {
+        "verseIndex": 3,
+        "explanationUrdu": "شاعر دل کی آواز سننے کی تلقین کر رہا ہے، جو ٹوٹ کر ہی اصل حقیقت بیان کرتی ہے۔",
+        "englishTranslation": "Always keep your ear to your heart, for this is such an instrument that, when broken, it produces the melody of secrets.",
+        "difficultWords": [
+          {
+            "term": "مدام",
+            "meaningUrdu": "ہمیشہ"
+          },
+          {
+            "term": "گوش بہ دل",
+            "meaningUrdu": "دل کی بات سننے والا"
+          },
+          {
+            "term": "شکستہ",
+            "meaningUrdu": "ٹوٹا ہوا"
+          },
+          {
+            "term": "نوائے راز",
+            "meaningUrdu": "راز کی آواز"
+          }
+        ]
+      },
+      {
+        "verseIndex": 4,
+        "explanationUrdu": "شاعر واعظ کی تنگ نظری پر سوال اٹھا رہا ہے کہ اگر خدا بے عمل پر بھی رحمت کرے تو واعظ کو کیا تکلیف ہے۔",
+        "englishTranslation": "Let someone ask what harm it does to the preacher if the Self-Sufficient One shows mercy even to the one who lacks deeds.",
+        "difficultWords": [
+          {
+            "term": "بے عمل",
+            "meaningUrdu": "عمل نہ کرنے والا"
+          },
+          {
+            "term": "رحمت",
+            "meaningUrdu": "مہربانی"
+          }
+        ]
+      },
+      {
+        "verseIndex": 5,
+        "explanationUrdu": "شاعری میں سوز اور اثر کی بات کی گئی ہے جو پتھر جیسے دل کو بھی پگھلا سکتا ہے۔",
+        "englishTranslation": "O God, from where does the burning passion in speech come? This is a thing that can melt even a stone.",
+        "difficultWords": [
+          {
+            "term": "سوز",
+            "meaningUrdu": "جلن یا تڑپ"
+          },
+          {
+            "term": "گداز",
+            "meaningUrdu": "پگھلنا"
+          }
+        ]
+      },
+      {
+        "verseIndex": 6,
+        "explanationUrdu": "دنیا میں امتیاز اور فرق کرنے کی عادت ہی نالے اور فریاد کا سبب بنتی ہے۔",
+        "englishTranslation": "The lament of the nightingale arises from distinguishing between the tulip and the rose; may no one in the world open an eye of discrimination.",
+        "difficultWords": [
+          {
+            "term": "تمیز",
+            "meaningUrdu": "فرق"
+          },
+          {
+            "term": "نالۂ",
+            "meaningUrdu": "فریاد"
+          },
+          {
+            "term": "چشمِ امتیاز",
+            "meaningUrdu": "فرق کرنے والی آنکھ"
+          }
+        ]
+      },
+      {
+        "verseIndex": 7,
+        "explanationUrdu": "شاعر واعظ کے غرور پر تنقید کر رہا ہے کہ وہ اپنی نیکی کے زعم میں دوسروں پر زبان درازی کرتا ہے۔",
+        "englishTranslation": "The pride of piety has taught the preacher to be sharp-tongued toward the servants of God.",
+        "difficultWords": [
+          {
+            "term": "غرورِ زُہد",
+            "meaningUrdu": "نیکی کا تکبر"
+          },
+          {
+            "term": "زباں دراز",
+            "meaningUrdu": "بدتمیزی سے بولنا"
+          }
+        ]
+      },
+      {
+        "verseIndex": 8,
+        "explanationUrdu": "یہاں اقبال اپنی آرزو کا اظہار کر رہے ہیں کہ وہ حجاز کی خاک بن کر اڑ جائیں۔",
+        "englishTranslation": "May there be such a wind, O Iqbal, that it carries me from Hindustan and makes me the dust of the path of Hijaz.",
+        "difficultWords": [
+          {
+            "term": "غبارِ رہِ",
+            "meaningUrdu": "راستے کی دھول"
+          },
+          {
+            "term": "حجاز",
+            "meaningUrdu": "مکہ و مدینہ کا علاقہ"
+          }
+        ]
+      }
+    ],
+    "reflectionQuestion": "How does the poet contrast the preacher's view of God with his own understanding of divine mercy?",
+    "takeaway": "The poem emphasizes the universality of divine mercy and critiques the judgmental attitude of those who claim religious authority.",
+    "themes": [
+      "Divine Mercy",
+      "Critique of Hypocrisy",
+      "Spiritual Longing",
+      "Humility"
+    ],
+    "historicalContext": {
+      "period": "1905ء تک",
+      "place": "Unknown",
+      "summaryUrdu": "یہ غزل بانگِ درا کے پہلے حصے میں شامل ہے جو ۱۹۰۵ء سے پہلے کی تخلیقات پر مشتمل ہے۔",
+      "summaryEnglish": "This ghazal is part of the first section of Bang-e-Dara, which contains works written up to 1905.",
+      "confidence": "likely",
+      "sourceNote": "Context derived from the collection title provided in the metadata."
+    },
+    "editorialWarnings": [
+      "The interpretation of 'Rind' as a spiritual seeker rather than a literal drunkard is a common literary convention in Urdu poetry but remains an interpretation.",
+      "The specific geographical or biographical intent behind the final verse regarding Hijaz is subject to varying scholarly interpretations."
+    ]
+  }
+}

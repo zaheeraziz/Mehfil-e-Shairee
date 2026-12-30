@@ -1,0 +1,222 @@
+{
+  "schemaVersion": 1,
+  "id": "bang-e-dra-part2-02",
+  "status": "draft",
+  "generatedAt": "2026-12-30T05:15:48.395Z",
+  "generator": {
+    "provider": "google-gemini-ai-studio",
+    "model": "gemini-3.1-flash-lite"
+  },
+  "usage": {
+    "source": "generateContent.usageMetadata",
+    "inputTokens": 916,
+    "cachedInputTokens": 0,
+    "outputTokens": 1291,
+    "thinkingTokens": 0,
+    "totalTokens": 2207
+  },
+  "cost": {
+    "currency": "USD",
+    "tier": "paid-standard",
+    "inputUsd": 0.000229,
+    "uncachedInputUsd": 0.000229,
+    "cachedInputUsd": 0,
+    "outputUsd": 0.0019365,
+    "totalUsd": 0.0021655,
+    "rates": {
+      "inputPerMillionTokens": 0.25,
+      "cachedInputPerMillionTokens": 0.025,
+      "outputPerMillionTokens": 1.5,
+      "outputIncludesThinking": true
+    },
+    "pricingCheckedOn": "2026-06-25",
+    "pricingSourceUrl": "https://ai.google.dev/gemini-api/docs/pricing"
+  },
+  "source": {
+    "id": "bang-e-dra-part2-02",
+    "title": "حقیقتِ حُسن",
+    "sourceUrl": "https://www.allamaiqbal.com/poetry.php?bookbup=22&conType=ur&lang=4&lang_code=ur&orderno=64",
+    "legacySourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bang/text/part02/02.htm",
+    "sequence": 64,
+    "section": {
+      "key": "part2",
+      "kind": "poem",
+      "collection": "بانگِ درا · حصہ دوم (۱۹۰۵ء سے ۱۹۰۸ء تک)"
+    },
+    "collection": "بانگِ درا · حصہ دوم (۱۹۰۵ء سے ۱۹۰۸ء تک)",
+    "sourceChecked": true,
+    "importStatus": "reviewed_against_iqbal_academy_html",
+    "reviewNotes": [
+      "Promoted from full-book Academy import for batch generation.",
+      "Generated explanation, translation, context, and word meanings still require editorial review before public use."
+    ],
+    "lineCount": 14,
+    "comparedLineCount": 14,
+    "verses": [
+      {
+        "lines": [
+          "خدا سے حُسن نے اک روز یہ سوال کیا",
+          "جہاں میں کیوں نہ مجھے تُو نے لازوال کیا"
+        ]
+      },
+      {
+        "lines": [
+          "مِلا جواب کہ تصویر خانہ ہے دنیا",
+          "شبِ درازِ عدم کا فسانہ ہے دنیا"
+        ]
+      },
+      {
+        "lines": [
+          "ہوئی ہے رنگِ تغیّر سے جب نمود اس کی",
+          "وُہی حسیں ہے حقیقت زوال ہے جس کی"
+        ]
+      },
+      {
+        "lines": [
+          "کہیں قریب تھا، یہ گُفتگو قمر نے سُنی",
+          "فلک پہ عام ہوئی، اخترِ سحر نے سُنی"
+        ]
+      },
+      {
+        "lines": [
+          "سحَر نے تارے سے سُن کر سُنائی شبنم کو",
+          "فلک کی بات بتا دی زمیں کے محرم کو"
+        ]
+      },
+      {
+        "lines": [
+          "بھر آئے پھُول کے آنسو پیامِ شبنم سے",
+          "کلی کا ننھّا سا دل خون ہو گیا غم سے"
+        ]
+      },
+      {
+        "lines": [
+          "چمن سے روتا ہوا موسم بہار گیا",
+          "شباب سیر کو آیا تھا، سوگوار گیا"
+        ]
+      }
+    ],
+    "verification": {
+      "source": "Iqbal Academy Pakistan Unicode HTML",
+      "checkedOn": "2026-12-30",
+      "note": "Promoted from the full-book Academy import for batch generation."
+    }
+  },
+  "annotations": {
+    "verseAnnotations": [
+      {
+        "verseIndex": 0,
+        "explanationUrdu": "اس شعر میں حسن نے خدا سے سوال کیا ہے کہ اسے دنیا میں ہمیشہ قائم رہنے والی چیز کیوں نہیں بنایا گیا۔",
+        "englishTranslation": "One day Beauty asked God this question: Why did You not make me immortal in the world?",
+        "difficultWords": [
+          {
+            "term": "لازوال",
+            "meaningUrdu": "جسے زوال نہ ہو"
+          }
+        ]
+      },
+      {
+        "verseIndex": 1,
+        "explanationUrdu": "خدا کی طرف سے جواب ملا کہ یہ دنیا ایک عارضی تصویر خانہ ہے اور عدم کی لمبی رات کا ایک قصہ ہے۔",
+        "englishTranslation": "The answer came that the world is a gallery of pictures; the world is a tale of the long night of non-existence.",
+        "difficultWords": [
+          {
+            "term": "تصویر خانہ",
+            "meaningUrdu": "تصویروں کی جگہ"
+          },
+          {
+            "term": "شبِ درازِ عدم",
+            "meaningUrdu": "عدم کی لمبی رات"
+          }
+        ]
+      },
+      {
+        "verseIndex": 2,
+        "explanationUrdu": "یہاں یہ فلسفہ بیان کیا گیا ہے کہ دنیا کی ہر چیز جو بدلتی ہے وہی حقیقت میں حسین ہے اور جس کا زوال یقینی ہے۔",
+        "englishTranslation": "Its appearance has come from the color of change; only that which has a decline is truly beautiful.",
+        "difficultWords": [
+          {
+            "term": "رنگِ تغیّر",
+            "meaningUrdu": "بدلنے کی کیفیت"
+          },
+          {
+            "term": "نمود",
+            "meaningUrdu": "ظاہر ہونا"
+          }
+        ]
+      },
+      {
+        "verseIndex": 3,
+        "explanationUrdu": "یہ گفتگو چاند نے سنی اور پھر یہ بات آسمان پر پھیل گئی اور صبح کے ستارے نے بھی سن لی۔",
+        "englishTranslation": "It was nearby, the moon heard this conversation; it became common in the sky, the morning star heard it.",
+        "difficultWords": [
+          {
+            "term": "قمر",
+            "meaningUrdu": "چاند"
+          },
+          {
+            "term": "اخترِ سحر",
+            "meaningUrdu": "صبح کا ستارہ"
+          }
+        ]
+      },
+      {
+        "verseIndex": 4,
+        "explanationUrdu": "صبح کے ستارے نے یہ بات شبنم کو بتائی اور یوں آسمان کی بات زمین کے رازدار تک پہنچ گئی۔",
+        "englishTranslation": "Morning, having heard from the star, told the dew; it told the secret of the sky to the confidant of the earth.",
+        "difficultWords": [
+          {
+            "term": "شبنم",
+            "meaningUrdu": "اوس"
+          },
+          {
+            "term": "محرم",
+            "meaningUrdu": "رازدار"
+          }
+        ]
+      },
+      {
+        "verseIndex": 5,
+        "explanationUrdu": "شبنم کے ذریعے یہ پیغام سن کر پھولوں کی آنکھوں میں آنسو آ گئے اور کلی کا دل غم سے بھر گیا۔",
+        "englishTranslation": "The flower's eyes filled with tears from the message of the dew; the bud's tiny heart bled with grief.",
+        "difficultWords": [
+          {
+            "term": "پیام",
+            "meaningUrdu": "پیغام"
+          }
+        ]
+      },
+      {
+        "verseIndex": 6,
+        "explanationUrdu": "بہار کا موسم روتا ہوا چمن سے رخصت ہو گیا اور جوانی جو سیر کرنے آئی تھی وہ غمگین ہو کر لوٹ گئی۔",
+        "englishTranslation": "The season of spring left the garden weeping; youth had come for a stroll, but left sorrowful.",
+        "difficultWords": [
+          {
+            "term": "سوگوار",
+            "meaningUrdu": "غمگین"
+          }
+        ]
+      }
+    ],
+    "reflectionQuestion": "How does the poet's perspective on beauty being tied to 'decline' (zawal) change your understanding of the value of temporary things?",
+    "takeaway": "The poem suggests that beauty is inherently linked to change and transience, implying that the fleeting nature of existence is what gives it its true character.",
+    "themes": [
+      "Beauty",
+      "Transience",
+      "Nature",
+      "Philosophy of existence"
+    ],
+    "historicalContext": {
+      "period": "1905ء سے 1908ء تک",
+      "place": "Unknown",
+      "summaryUrdu": "یہ نظم بانگِ درا کے دوسرے حصے میں شامل ہے جو اقبال کے دورِ قیامِ یورپ اور اس کے فوراً بعد کے عرصے پر محیط ہے۔",
+      "summaryEnglish": "This poem is included in the second part of Bang-e-Dara, which covers the period of Iqbal's stay in Europe and the immediate years following it.",
+      "confidence": "likely",
+      "sourceNote": "Context derived from the collection title provided in the source metadata."
+    },
+    "editorialWarnings": [
+      "The interpretation of 'zawal' as a necessary component of beauty is a philosophical reading and should be treated as one of several possible literary interpretations.",
+      "The poem's specific date of composition is not provided in the metadata, only the collection's publication range."
+    ]
+  }
+}

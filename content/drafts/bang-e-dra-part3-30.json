@@ -1,0 +1,172 @@
+{
+  "schemaVersion": 1,
+  "id": "bang-e-dra-part3-30",
+  "status": "draft",
+  "generatedAt": "2026-12-30T05:39:27.925Z",
+  "generator": {
+    "provider": "google-gemini-ai-studio",
+    "model": "gemini-3.1-flash-lite"
+  },
+  "usage": {
+    "source": "generateContent.usageMetadata",
+    "inputTokens": 834,
+    "cachedInputTokens": 0,
+    "outputTokens": 995,
+    "thinkingTokens": 0,
+    "totalTokens": 1829
+  },
+  "cost": {
+    "currency": "USD",
+    "tier": "paid-standard",
+    "inputUsd": 0.0002085,
+    "uncachedInputUsd": 0.0002085,
+    "cachedInputUsd": 0,
+    "outputUsd": 0.0014925,
+    "totalUsd": 0.0017009999999999998,
+    "rates": {
+      "inputPerMillionTokens": 0.25,
+      "cachedInputPerMillionTokens": 0.025,
+      "outputPerMillionTokens": 1.5,
+      "outputIncludesThinking": true
+    },
+    "pricingCheckedOn": "2026-06-25",
+    "pricingSourceUrl": "https://ai.google.dev/gemini-api/docs/pricing"
+  },
+  "source": {
+    "id": "bang-e-dra-part3-30",
+    "title": "تعلیم اور اس کے نتائج",
+    "subtitle": "تضمین بر شعر ملا عرشی",
+    "sourceUrl": "https://www.allamaiqbal.com/poetry.php?bookbup=22&conType=ur&lang=4&lang_code=ur&orderno=123",
+    "legacySourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bang/text/part03/30.htm",
+    "sequence": 123,
+    "section": {
+      "key": "part3",
+      "kind": "poem",
+      "collection": "بانگِ درا · حصہ سوم (۱۹۰۸ء سے)"
+    },
+    "collection": "بانگِ درا · حصہ سوم (۱۹۰۸ء سے)",
+    "sourceChecked": true,
+    "importStatus": "reviewed_against_iqbal_academy_html",
+    "reviewNotes": [
+      "Promoted from full-book Academy import for batch generation.",
+      "Generated explanation, translation, context, and word meanings still require editorial review before public use."
+    ],
+    "lineCount": 8,
+    "comparedLineCount": 8,
+    "verses": [
+      {
+        "lines": [
+          "خوش تو ہیں ہم بھی جوانوں کی ترقّی سے مگر",
+          "لبِ خنداں سے نکل جاتی ہے فریاد بھی ساتھ"
+        ]
+      },
+      {
+        "lines": [
+          "ہم سمجھتے تھے کہ لائے گی فراغت تعلیم",
+          "کیا خبر تھی کہ چلا آئے گا الحاد بھی ساتھ"
+        ]
+      },
+      {
+        "lines": [
+          "گھر میں پرویز کے شیریں تو ہوئی جلوہ نُما",
+          "لے کے آئی ہے مگر تیشۂ فرہاد بھی ساتھ"
+        ]
+      },
+      {
+        "lines": [
+          "“تخمِ دیگر بکف آریم و بکاریم ز نو",
+          "کانچہ کشتیم ز خجلت نتواں کرد درو”"
+        ]
+      }
+    ],
+    "verification": {
+      "source": "Iqbal Academy Pakistan Unicode HTML",
+      "checkedOn": "2026-12-30",
+      "note": "Promoted from the full-book Academy import for batch generation."
+    }
+  },
+  "annotations": {
+    "verseAnnotations": [
+      {
+        "verseIndex": 0,
+        "explanationUrdu": "شاعر نوجوان نسل کی ترقی پر خوشی کا اظہار کرتے ہیں، لیکن ساتھ ہی یہ خدشہ بھی ظاہر کرتے ہیں کہ اس ترقی کے ساتھ کچھ ایسی منفی چیزیں بھی آ رہی ہیں جو دکھ کا باعث ہیں۔",
+        "englishTranslation": "We are indeed happy with the progress of the youth, but along with the smiling lips, a lament also escapes.",
+        "difficultWords": [
+          {
+            "term": "لبِ خنداں",
+            "meaningUrdu": "مسکراتے ہوئے ہونٹ"
+          },
+          {
+            "term": "فریاد",
+            "meaningUrdu": "دکھ بھری پکار"
+          }
+        ]
+      },
+      {
+        "verseIndex": 1,
+        "explanationUrdu": "شاعر کا خیال تھا کہ جدید تعلیم سے معاشرے میں آسودگی آئے گی، مگر انہیں افسوس ہے کہ اس کے ساتھ الحاد اور بے دینی کا رجحان بھی پیدا ہو گیا ہے۔",
+        "englishTranslation": "We thought that education would bring comfort, but who knew that it would also bring along atheism.",
+        "difficultWords": [
+          {
+            "term": "فراغت",
+            "meaningUrdu": "آسودگی"
+          },
+          {
+            "term": "الحاد",
+            "meaningUrdu": "بے دینی"
+          }
+        ]
+      },
+      {
+        "verseIndex": 2,
+        "explanationUrdu": "یہاں پرویز اور شیریں کے استعارے سے مراد یہ ہے کہ جدید تعلیم نے اگرچہ ظاہری ترقی اور آسائشیں تو فراہم کر دی ہیں، لیکن اس کے ساتھ تباہی کے سامان بھی آ گئے ہیں۔",
+        "englishTranslation": "In the house of Parvez, Shirin has indeed appeared, but she has brought with her the axe of Farhad as well.",
+        "difficultWords": [
+          {
+            "term": "جلوہ نُما",
+            "meaningUrdu": "ظاہر ہونا"
+          },
+          {
+            "term": "تیشۂ",
+            "meaningUrdu": "پتھر توڑنے کا اوزار"
+          }
+        ]
+      },
+      {
+        "verseIndex": 3,
+        "explanationUrdu": "یہ فارسی شعر ہے جس میں کہا گیا ہے کہ ہمیں اب نئے بیج بونے ہوں گے کیونکہ جو ہم نے پہلے بویا تھا، اس کی شرمندگی کی وجہ سے ہم اسے کاٹنے کے قابل نہیں ہیں۔",
+        "englishTranslation": "Let us take other seeds in our hands and sow them anew, for what we have sown, we cannot harvest due to shame.",
+        "difficultWords": [
+          {
+            "term": "تخمِ",
+            "meaningUrdu": "بیج"
+          },
+          {
+            "term": "خجلت",
+            "meaningUrdu": "شرمندگی"
+          }
+        ]
+      }
+    ],
+    "reflectionQuestion": "How does the poet balance the appreciation of progress with the critique of its unintended consequences?",
+    "takeaway": "The poem suggests that education is a double-edged sword; while it brings progress, it can also lead to the erosion of traditional values if not guided properly.",
+    "themes": [
+      "Education",
+      "Social Change",
+      "Youth",
+      "Cultural Identity"
+    ],
+    "historicalContext": {
+      "period": "1908 onwards",
+      "place": "Unknown",
+      "summaryUrdu": "یہ نظم بانگِ درا کے تیسرے حصے میں شامل ہے جو ۱۹۰۸ء کے بعد کی تخلیقات پر مشتمل ہے۔",
+      "summaryEnglish": "This poem is part of the third section of Bang-e-Dara, which contains works written from 1908 onwards.",
+      "confidence": "likely",
+      "sourceNote": "Context derived from the collection title provided in the metadata."
+    },
+    "editorialWarnings": [
+      "The interpretation of 'Parvez' and 'Shirin' as metaphors for modern education and its consequences is a common literary reading but remains an interpretation.",
+      "The Persian verse is a 'tazmeen' (incorporation); its specific origin is attributed to Mulla Arshi in the subtitle, but the exact context of the original source is not provided here."
+    ]
+  }
+}

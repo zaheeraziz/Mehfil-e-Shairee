@@ -1,0 +1,151 @@
+{
+  "schemaVersion": 1,
+  "id": "bang-e-dra-part3-zarifana-26",
+  "status": "draft",
+  "generatedAt": "2026-12-30T05:58:08.499Z",
+  "generator": {
+    "provider": "google-gemini-ai-studio",
+    "model": "gemini-3.1-flash-lite"
+  },
+  "usage": {
+    "source": "generateContent.usageMetadata",
+    "inputTokens": 812,
+    "cachedInputTokens": 0,
+    "outputTokens": 819,
+    "thinkingTokens": 0,
+    "totalTokens": 1631
+  },
+  "cost": {
+    "currency": "USD",
+    "tier": "paid-standard",
+    "inputUsd": 0.000203,
+    "uncachedInputUsd": 0.000203,
+    "cachedInputUsd": 0,
+    "outputUsd": 0.0012285,
+    "totalUsd": 0.0014315,
+    "rates": {
+      "inputPerMillionTokens": 0.25,
+      "cachedInputPerMillionTokens": 0.025,
+      "outputPerMillionTokens": 1.5,
+      "outputIncludesThinking": true
+    },
+    "pricingCheckedOn": "2026-06-25",
+    "pricingSourceUrl": "https://ai.google.dev/gemini-api/docs/pricing"
+  },
+  "source": {
+    "id": "bang-e-dra-part3-zarifana-26",
+    "title": "اُٹھا کر پھینک دو باہر گلی میں",
+    "sourceUrl": "https://www.allamaiqbal.com/poetry.php?bookbup=22&conType=ur&lang=4&lang_code=ur&orderno=197",
+    "legacySourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bang/text/part03/Zarifana/26.htm",
+    "sequence": 197,
+    "section": {
+      "key": "part3-zarifana",
+      "kind": "zarifana",
+      "collection": "بانگِ درا · حصہ سوم (۱۹۰۸ء سے) · ظریفانہ"
+    },
+    "collection": "بانگِ درا · حصہ سوم (۱۹۰۸ء سے) · ظریفانہ",
+    "sourceChecked": true,
+    "importStatus": "reviewed_against_iqbal_academy_html",
+    "reviewNotes": [
+      "Promoted from full-book Academy import for batch generation.",
+      "Generated explanation, translation, context, and word meanings still require editorial review before public use."
+    ],
+    "lineCount": 6,
+    "comparedLineCount": 6,
+    "verses": [
+      {
+        "lines": [
+          "اُٹھا کر پھینک دو باہر گلی میں",
+          "نئی تہذیب کے انڈے ہیں گندے"
+        ]
+      },
+      {
+        "lines": [
+          "الکشن، ممبری، کونسل، صدارت",
+          "بنائے خوب آزادی نے پھندے"
+        ]
+      },
+      {
+        "lines": [
+          "میاں نجّار بھی چھیلے گئے ساتھ",
+          "نہایت تیز ہیں یورپ کے رندے"
+        ]
+      }
+    ],
+    "verification": {
+      "source": "Iqbal Academy Pakistan Unicode HTML",
+      "checkedOn": "2026-12-30",
+      "note": "Promoted from the full-book Academy import for batch generation."
+    }
+  },
+  "annotations": {
+    "verseAnnotations": [
+      {
+        "verseIndex": 0,
+        "explanationUrdu": "شاعر اس شعر میں مغربی تہذیب کے اثرات پر تنقید کر رہے ہیں۔ وہ ان خیالات کو ناپسندیدہ قرار دیتے ہوئے انہیں دور پھینک دینے کا مشورہ دے رہے ہیں۔",
+        "englishTranslation": "Pick them up and throw them out into the street, the eggs of the new civilization are rotten.",
+        "difficultWords": [
+          {
+            "term": "تہذیب",
+            "meaningUrdu": "ثقافت"
+          },
+          {
+            "term": "گندے",
+            "meaningUrdu": "خراب"
+          }
+        ]
+      },
+      {
+        "verseIndex": 1,
+        "explanationUrdu": "یہاں جدید سیاسی نظام کے اداروں جیسے الیکشن اور کونسل کو آزادی کے نام پر ایک جال یا پھندا قرار دیا گیا ہے جو انسان کو جکڑ لیتا ہے۔",
+        "englishTranslation": "Election, membership, council, presidency, freedom has created fine snares.",
+        "difficultWords": [
+          {
+            "term": "ممبری",
+            "meaningUrdu": "رکنیت"
+          },
+          {
+            "term": "پھندے",
+            "meaningUrdu": "جال"
+          }
+        ]
+      },
+      {
+        "verseIndex": 2,
+        "explanationUrdu": "شاعر مغرب کی مہارت اور چالاکی پر طنز کر رہے ہیں کہ ان کے طریقے اتنے تیز ہیں کہ عام لوگ بھی ان کی زد میں آ جاتے ہیں۔",
+        "englishTranslation": "Mr. Carpenter was also shaved along with them, Europe's planes are extremely sharp.",
+        "difficultWords": [
+          {
+            "term": "نجّار",
+            "meaningUrdu": "بڑھئی"
+          },
+          {
+            "term": "رندے",
+            "meaningUrdu": "لکڑی چھیلنے کا اوزار"
+          }
+        ]
+      }
+    ],
+    "reflectionQuestion": "How does the poet use the metaphor of 'rotten eggs' and 'carpenter's tools' to critique the political structures of his time?",
+    "takeaway": "The poem serves as a satirical commentary on the adoption of Western political systems, suggesting they may be deceptive traps rather than genuine tools of liberation.",
+    "themes": [
+      "Satire",
+      "Anti-colonialism",
+      "Westernization",
+      "Political critique"
+    ],
+    "historicalContext": {
+      "period": "1908 onwards",
+      "place": "Unknown",
+      "summaryUrdu": "یہ نظم بانگِ درا کے تیسرے حصے 'ظریفانہ' میں شامل ہے جو ۱۹۰۸ء کے بعد کے کلام پر مشتمل ہے۔",
+      "summaryEnglish": "This poem is included in the third part of Bang-e-Dara titled 'Zarifana', which contains works written from 1908 onwards.",
+      "confidence": "likely",
+      "sourceNote": "Context derived from the collection title and publication metadata provided by Iqbal Academy Pakistan."
+    },
+    "editorialWarnings": [
+      "The interpretation of 'rotten eggs' as a critique of Western civilization is a common literary reading but remains an interpretation.",
+      "The specific identity of 'Mian Najjar' (the carpenter) is not explicitly defined in the text and may be a generic reference to the common man or a specific contemporary figure.",
+      "The tone is satirical; literal readings of the imagery may miss the underlying political intent."
+    ]
+  }
+}

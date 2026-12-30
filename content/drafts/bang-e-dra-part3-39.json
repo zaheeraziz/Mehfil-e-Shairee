@@ -1,0 +1,353 @@
+{
+  "schemaVersion": 1,
+  "id": "bang-e-dra-part3-39",
+  "status": "draft",
+  "generatedAt": "2026-12-30T05:40:15.434Z",
+  "generator": {
+    "provider": "google-gemini-ai-studio",
+    "model": "gemini-3.1-flash-lite"
+  },
+  "usage": {
+    "source": "generateContent.usageMetadata",
+    "inputTokens": 1163,
+    "cachedInputTokens": 0,
+    "outputTokens": 2255,
+    "thinkingTokens": 0,
+    "totalTokens": 3418
+  },
+  "cost": {
+    "currency": "USD",
+    "tier": "paid-standard",
+    "inputUsd": 0.00029075,
+    "uncachedInputUsd": 0.00029075,
+    "cachedInputUsd": 0,
+    "outputUsd": 0.0033825,
+    "totalUsd": 0.0036732500000000003,
+    "rates": {
+      "inputPerMillionTokens": 0.25,
+      "cachedInputPerMillionTokens": 0.025,
+      "outputPerMillionTokens": 1.5,
+      "outputIncludesThinking": true
+    },
+    "pricingCheckedOn": "2026-06-25",
+    "pricingSourceUrl": "https://ai.google.dev/gemini-api/docs/pricing"
+  },
+  "source": {
+    "id": "bang-e-dra-part3-39",
+    "title": "غلام قادر رُہیلہ",
+    "sourceUrl": "https://www.allamaiqbal.com/poetry.php?bookbup=22&conType=ur&lang=4&lang_code=ur&orderno=132",
+    "legacySourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bang/text/part03/39.htm",
+    "sequence": 132,
+    "section": {
+      "key": "part3",
+      "kind": "poem",
+      "collection": "بانگِ درا · حصہ سوم (۱۹۰۸ء سے)"
+    },
+    "collection": "بانگِ درا · حصہ سوم (۱۹۰۸ء سے)",
+    "sourceChecked": true,
+    "importStatus": "reviewed_against_iqbal_academy_html",
+    "reviewNotes": [
+      "Promoted from full-book Academy import for batch generation.",
+      "Generated explanation, translation, context, and word meanings still require editorial review before public use."
+    ],
+    "lineCount": 26,
+    "comparedLineCount": 26,
+    "verses": [
+      {
+        "lines": [
+          "رُہیلہ کس قدر ظالم، جفاجُو، کینہ‌پرور تھا",
+          "نکالِیں شاہِ تیموری کی آنکھیں نوکِ خنجر سے"
+        ]
+      },
+      {
+        "lines": [
+          "دیا اہلِ حرم کو رقص کا فرماں ستم‌گر نے",
+          "یہ اندازِ ستم کچھ کم نہ تھا آثارِ محشر سے"
+        ]
+      },
+      {
+        "lines": [
+          "بھلا تعمیل اس فرمانِ غیرت کُش کی ممکن تھی!",
+          "شہنشاہی حرم کی نازنینانِ سمن بر سے"
+        ]
+      },
+      {
+        "lines": [
+          "بنایا آہ! سامانِ طرب بیدرد نے اُن کو",
+          "نہاں تھا حُسن جن کا چشمِ مہر و ماہ و اختر سے"
+        ]
+      },
+      {
+        "lines": [
+          "لرزتے تھے دلِ نازک، قدم مجبورِ جُنبش تھے",
+          "رواں دریائے خُوں، شہزادیوں کے دیدۂ تر سے"
+        ]
+      },
+      {
+        "lines": [
+          "یونہی کچھ دیر تک محوِ نظر آنکھیں رہیں اُس کی",
+          "کِیا گھبرا کے پھر آزاد سر کو بارِ مِغفَر سے"
+        ]
+      },
+      {
+        "lines": [
+          "کمر سے، اُٹھ کے تیغِ جاں‌ستاں، آتش‌فشاں کھولی",
+          "سبق آموز تابانی ہوں انجم جس کے جوہر سے"
+        ]
+      },
+      {
+        "lines": [
+          "رکھا خنجر کو آگے اور پھر کچھ سوچ کر لیٹا",
+          "تقاضا کر رہی تھی نیند گویا چشمِ احمر سے"
+        ]
+      },
+      {
+        "lines": [
+          "بُجھائے خواب کے پانی نے اخگر اُس کی آنکھوں کے",
+          "نظر شرما گئی ظالم کی درد انگیز منظر سے"
+        ]
+      },
+      {
+        "lines": [
+          "پھر اُٹھّا اور تیموری حرم سے یوں لگا کہنے",
+          "شکایت چاہیے تم کو نہ کچھ اپنے مقّدر سے"
+        ]
+      },
+      {
+        "lines": [
+          "مرا مَسند پہ سو جانا بناوٹ تھی، تکلّف تھا",
+          "کہ غفلت دُور ہے شانِ صف آرایانِ لشکر سے"
+        ]
+      },
+      {
+        "lines": [
+          "یہ مقصد تھا مرا اس سے، کوئی تیمور کی بیٹی",
+          "مجھے غافل سمجھ کر مار ڈالے میرے خنجر سے"
+        ]
+      },
+      {
+        "lines": [
+          "مگر یہ راز آخر کھُل گیا سارے زمانے پر",
+          "حِمیّت نام ہے جس کا، گئی تیمور کے گھر سے"
+        ]
+      }
+    ],
+    "verification": {
+      "source": "Iqbal Academy Pakistan Unicode HTML",
+      "checkedOn": "2026-12-30",
+      "note": "Promoted from the full-book Academy import for batch generation."
+    }
+  },
+  "annotations": {
+    "verseAnnotations": [
+      {
+        "verseIndex": 0,
+        "explanationUrdu": "اس شعر میں غلام قادر روہیلہ کے ظلم کا ذکر ہے جس نے تیموری خاندان کے بادشاہ کے ساتھ انتہائی سفاکی کا مظاہرہ کیا۔",
+        "englishTranslation": "How cruel, oppressive, and spiteful the Rohilla was; he gouged out the eyes of the Timurid king with the tip of a dagger.",
+        "difficultWords": [
+          {
+            "term": "جفاجُو",
+            "meaningUrdu": "ظلم کرنے والا"
+          },
+          {
+            "term": "کینہ‌پرور",
+            "meaningUrdu": "دشمنی رکھنے والا"
+          }
+        ]
+      },
+      {
+        "verseIndex": 1,
+        "explanationUrdu": "ظالم نے شاہی خاندان کی خواتین کو رقص کرنے کا حکم دیا، جو قیامت خیز ظلم تھا۔",
+        "englishTranslation": "The tyrant gave an order for dance to the people of the harem; this style of oppression was no less than the signs of the Day of Judgment.",
+        "difficultWords": [
+          {
+            "term": "اہلِ حرم",
+            "meaningUrdu": "حرم کے رہنے والے"
+          },
+          {
+            "term": "آثارِ محشر",
+            "meaningUrdu": "قیامت کی نشانیاں"
+          }
+        ]
+      },
+      {
+        "verseIndex": 2,
+        "explanationUrdu": "شاعر سوال اٹھاتا ہے کہ کیا تیموری خاندان کی باحیا خواتین کے لیے یہ حکم ماننا ممکن تھا؟",
+        "englishTranslation": "Was the compliance of this honor-killing command even possible for the jasmine-bodied beauties of the imperial harem?",
+        "difficultWords": [
+          {
+            "term": "تعمیل",
+            "meaningUrdu": "عمل کرنا"
+          },
+          {
+            "term": "سمن بر",
+            "meaningUrdu": "چنبیلی جیسے بدن والی"
+          }
+        ]
+      },
+      {
+        "verseIndex": 3,
+        "explanationUrdu": "ان خواتین کو رقص پر مجبور کیا گیا جن کا حسن سورج اور چاند کی نظروں سے بھی پوشیدہ تھا۔",
+        "englishTranslation": "Alas! The heartless one made them a means of entertainment, whose beauty was hidden from the eyes of the sun, moon, and stars.",
+        "difficultWords": [
+          {
+            "term": "سامانِ طرب",
+            "meaningUrdu": "خوشی کا سامان"
+          },
+          {
+            "term": "نہاں",
+            "meaningUrdu": "چھپا ہوا"
+          }
+        ]
+      },
+      {
+        "verseIndex": 4,
+        "explanationUrdu": "خواتین کی حالت بیان کی گئی ہے کہ وہ خوف سے کانپ رہی تھیں اور ان کی آنکھوں سے آنسو بہہ رہے تھے۔",
+        "englishTranslation": "Delicate hearts were trembling, feet were forced to move, and a river of blood flowed from the tearful eyes of the princesses.",
+        "difficultWords": [
+          {
+            "term": "جُنبش",
+            "meaningUrdu": "حرکت"
+          },
+          {
+            "term": "دیدۂ تر",
+            "meaningUrdu": "بھیگی ہوئی آنکھیں"
+          }
+        ]
+      },
+      {
+        "verseIndex": 5,
+        "explanationUrdu": "ظالم کچھ دیر تک انہیں دیکھتا رہا اور پھر اپنے سر سے خود (لوہے کا ٹوپ) اتار دیا۔",
+        "englishTranslation": "For some time his eyes remained absorbed in the sight, then, feeling uneasy, he freed his head from the weight of the helmet.",
+        "difficultWords": [
+          {
+            "term": "محوِ نظر",
+            "meaningUrdu": "دیکھنے میں مگن"
+          },
+          {
+            "term": "مِغفَر",
+            "meaningUrdu": "لوہے کا خود"
+          }
+        ]
+      },
+      {
+        "verseIndex": 6,
+        "explanationUrdu": "اس نے اپنی تلوار نکال لی جس کی چمک ستاروں کو بھی سبق دیتی تھی۔",
+        "englishTranslation": "He rose and unsheathed his life-taking, fire-breathing sword, whose brilliance teaches a lesson to the stars.",
+        "difficultWords": [
+          {
+            "term": "تیغِ جاں‌ستاں",
+            "meaningUrdu": "جان لینے والی تلوار"
+          },
+          {
+            "term": "جوہر",
+            "meaningUrdu": "تلوار کی چمک یا دھار"
+          }
+        ]
+      },
+      {
+        "verseIndex": 7,
+        "explanationUrdu": "اس نے خنجر سامنے رکھا اور لیٹ گیا جیسے اسے نیند آ رہی ہو۔",
+        "englishTranslation": "He placed the dagger in front and, after thinking, lay down; it was as if sleep was demanding it from his red eyes.",
+        "difficultWords": [
+          {
+            "term": "تقاضا",
+            "meaningUrdu": "مانگ"
+          },
+          {
+            "term": "چشمِ احمر",
+            "meaningUrdu": "سرخ آنکھ"
+          }
+        ]
+      },
+      {
+        "verseIndex": 8,
+        "explanationUrdu": "نیند کے غلبے سے اس کی آنکھوں کی چمک مدہم پڑ گئی اور وہ منظر دردناک ہو گیا۔",
+        "englishTranslation": "The water of sleep extinguished the embers in his eyes; the sight of the tyrant became shy from the painful scene.",
+        "difficultWords": [
+          {
+            "term": "اخگر",
+            "meaningUrdu": "چنگاری"
+          },
+          {
+            "term": "درد انگیز",
+            "meaningUrdu": "درد پیدا کرنے والا"
+          }
+        ]
+      },
+      {
+        "verseIndex": 9,
+        "explanationUrdu": "وہ اٹھا اور تیموری خواتین سے کہا کہ اب تقدیر کا شکوہ نہ کرو۔",
+        "englishTranslation": "Then he rose and began to say to the Timurid harem, you should not have any complaint against your destiny.",
+        "difficultWords": [
+          {
+            "term": "تیموری حرم",
+            "meaningUrdu": "تیمور کی اولاد کی خواتین"
+          },
+          {
+            "term": "مقدّر",
+            "meaningUrdu": "قسمت"
+          }
+        ]
+      },
+      {
+        "verseIndex": 10,
+        "explanationUrdu": "اس نے بتایا کہ میرا سونا ایک ڈرامہ تھا تاکہ میں دیکھ سکوں کہ کیا کوئی غیرت مند مجھے مارتا ہے۔",
+        "englishTranslation": "My sleeping on the throne was a pretense, a formality, for negligence is far from the nature of those who array armies.",
+        "difficultWords": [
+          {
+            "term": "مَسند",
+            "meaningUrdu": "تخت"
+          },
+          {
+            "term": "صف آرایان",
+            "meaningUrdu": "فوج کی صف بندی کرنے والے"
+          }
+        ]
+      },
+      {
+        "verseIndex": 11,
+        "explanationUrdu": "اس کا مقصد یہ تھا کہ کوئی تیمور کی بیٹی مجھے غافل سمجھ کر قتل کر دے۔",
+        "englishTranslation": "My purpose in this was that some daughter of Timur, thinking me negligent, should kill me with my own dagger.",
+        "difficultWords": [
+          {
+            "term": "غافل",
+            "meaningUrdu": "بے خبر"
+          }
+        ]
+      },
+      {
+        "verseIndex": 12,
+        "explanationUrdu": "آخر کار یہ راز کھل گیا کہ تیمور کے خاندان سے غیرت ختم ہو چکی ہے۔",
+        "englishTranslation": "But this secret was finally revealed to the whole world, that what is called honor has departed from the house of Timur.",
+        "difficultWords": [
+          {
+            "term": "حِمیّت",
+            "meaningUrdu": "غیرت"
+          }
+        ]
+      }
+    ],
+    "reflectionQuestion": "How does the poet use the contrast between the historical cruelty of the Rohilla and the perceived lack of honor in the Timurid descendants to convey his message?",
+    "takeaway": "The poem serves as a critique of the decline of courage and honor in a once-mighty dynasty, using a dramatic historical anecdote to highlight the loss of self-respect.",
+    "themes": [
+      "Historical decline",
+      "Honor and shame",
+      "Tyranny",
+      "Critique of decadence"
+    ],
+    "historicalContext": {
+      "period": "1908 onwards",
+      "place": "Unknown",
+      "summaryUrdu": "یہ نظم بانگِ درا کے تیسرے حصے میں شامل ہے جو ۱۹۰۸ء کے بعد کی تخلیقات پر مشتمل ہے۔",
+      "summaryEnglish": "This poem is included in the third part of Bang-e-Dara, which contains works written after 1908.",
+      "confidence": "likely",
+      "sourceNote": "Context derived from the collection title and publication metadata."
+    },
+    "editorialWarnings": [
+      "The poem depicts a highly sensitive historical narrative involving violence and gender-based humiliation; interpretations should be handled with academic caution.",
+      "The historical accuracy of the specific event described by the poet is not verified by this metadata and remains a subject of literary rather than historical analysis.",
+      "The term 'تیموری حرم' is interpreted as the royal household; the poem's focus is on the perceived loss of honor rather than a literal historical record."
+    ]
+  }
+}

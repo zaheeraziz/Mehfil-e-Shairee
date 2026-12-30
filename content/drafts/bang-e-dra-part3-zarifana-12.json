@@ -1,0 +1,162 @@
+{
+  "schemaVersion": 1,
+  "id": "bang-e-dra-part3-zarifana-12",
+  "status": "draft",
+  "generatedAt": "2026-12-30T05:51:19.377Z",
+  "generator": {
+    "provider": "google-gemini-ai-studio",
+    "model": "gemini-3.1-flash-lite"
+  },
+  "usage": {
+    "source": "generateContent.usageMetadata",
+    "inputTokens": 843,
+    "cachedInputTokens": 0,
+    "outputTokens": 986,
+    "thinkingTokens": 0,
+    "totalTokens": 1829
+  },
+  "cost": {
+    "currency": "USD",
+    "tier": "paid-standard",
+    "inputUsd": 0.00021075,
+    "uncachedInputUsd": 0.00021075,
+    "cachedInputUsd": 0,
+    "outputUsd": 0.0014789999999999998,
+    "totalUsd": 0.0016897499999999998,
+    "rates": {
+      "inputPerMillionTokens": 0.25,
+      "cachedInputPerMillionTokens": 0.025,
+      "outputPerMillionTokens": 1.5,
+      "outputIncludesThinking": true
+    },
+    "pricingCheckedOn": "2026-06-25",
+    "pricingSourceUrl": "https://ai.google.dev/gemini-api/docs/pricing"
+  },
+  "source": {
+    "id": "bang-e-dra-part3-zarifana-12",
+    "title": "وہ مِس بولی اِرادہ خودکشی کا جب کِیا میں نے",
+    "sourceUrl": "https://www.allamaiqbal.com/poetry.php?bookbup=22&conType=ur&lang=4&lang_code=ur&orderno=183",
+    "legacySourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bang/text/part03/Zarifana/12.htm",
+    "sequence": 183,
+    "section": {
+      "key": "part3-zarifana",
+      "kind": "zarifana",
+      "collection": "بانگِ درا · حصہ سوم (۱۹۰۸ء سے) · ظریفانہ"
+    },
+    "collection": "بانگِ درا · حصہ سوم (۱۹۰۸ء سے) · ظریفانہ",
+    "sourceChecked": true,
+    "importStatus": "reviewed_against_iqbal_academy_html",
+    "reviewNotes": [
+      "Promoted from full-book Academy import for batch generation.",
+      "Generated explanation, translation, context, and word meanings still require editorial review before public use."
+    ],
+    "lineCount": 6,
+    "comparedLineCount": 6,
+    "verses": [
+      {
+        "lines": [
+          "وہ مِس بولی اِرادہ خودکشی کا جب کِیا میں نے",
+          "مہذّب ہے تو اے عاشق! قدم باہر نہ دھر حد سے"
+        ]
+      },
+      {
+        "lines": [
+          "نہ جُرأت ہے، نہ خنجر ہے تو قصدِ خودکُشی کیسا",
+          "یہ مانا دردِ ناکامی گیا تیرا گزر حد سے"
+        ]
+      },
+      {
+        "lines": [
+          "کہا میں نے کہ اے جانِ جہاں کچھ نقد دِلوا دو",
+          "کرائے پر منگالوں گا کوئی افغان سرحد سے"
+        ]
+      }
+    ],
+    "verification": {
+      "source": "Iqbal Academy Pakistan Unicode HTML",
+      "checkedOn": "2026-12-30",
+      "note": "Promoted from the full-book Academy import for batch generation."
+    }
+  },
+  "annotations": {
+    "verseAnnotations": [
+      {
+        "verseIndex": 0,
+        "explanationUrdu": "اس شعر میں شاعر نے ایک طنزیہ صورتحال بیان کی ہے جہاں محبوبہ خودکشی کے ارادے پر عاشق کو اخلاقی حدود یاد دلاتی ہے۔ یہ اندازِ بیان ظریفانہ ہے اور عاشق کی جذباتی کیفیت پر ایک تبصرہ معلوم ہوتا ہے۔",
+        "englishTranslation": "When I made the intention of suicide, that Miss said: 'You are civilized, O lover! Do not step beyond the limit.'",
+        "difficultWords": [
+          {
+            "term": "مِس",
+            "meaningUrdu": "خاتون (انگریزی لفظ مس کا استعمال)"
+          },
+          {
+            "term": "مہذّب",
+            "meaningUrdu": "شائستہ، تہذیب یافتہ"
+          },
+          {
+            "term": "حد سے",
+            "meaningUrdu": "حد سے باہر"
+          }
+        ]
+      },
+      {
+        "verseIndex": 1,
+        "explanationUrdu": "یہاں محبوبہ عاشق کی ہمت اور وسائل پر سوال اٹھا رہی ہے۔ یہ شعر عاشق کے دعووں اور اس کی عملی صلاحیت کے درمیان تضاد کو مزاحیہ انداز میں پیش کرتا ہے۔",
+        "englishTranslation": "Neither do you have the courage, nor a dagger, so why this intention of suicide? Granted, the pain of failure has exceeded your limit.",
+        "difficultWords": [
+          {
+            "term": "جُرأت",
+            "meaningUrdu": "ہمت، حوصلہ"
+          },
+          {
+            "term": "خنجر",
+            "meaningUrdu": "چھری، ہتھیار"
+          },
+          {
+            "term": "قصدِ خودکُشی",
+            "meaningUrdu": "خودکشی کا ارادہ"
+          }
+        ]
+      },
+      {
+        "verseIndex": 2,
+        "explanationUrdu": "آخری شعر میں شاعر نے طنز کی انتہا کر دی ہے۔ خودکشی کے لیے ہتھیار کرائے پر لانے کا ذکر عاشق کی سنجیدگی کو مکمل طور پر ختم کر کے اسے ایک مزاحیہ کردار بنا دیتا ہے۔",
+        "englishTranslation": "I said: 'O life of the world, provide some cash; I will get one (a dagger) on rent from the Afghan border.'",
+        "difficultWords": [
+          {
+            "term": "جانِ جہاں",
+            "meaningUrdu": "دنیا کی جان (محبوب کے لیے خطاب)"
+          },
+          {
+            "term": "نقد",
+            "meaningUrdu": "رقم، پیسے"
+          },
+          {
+            "term": "سرحد",
+            "meaningUrdu": "بارڈر، سرحد"
+          }
+        ]
+      }
+    ],
+    "reflectionQuestion": "How does the poet use the juxtaposition of 'civilized' behavior and the 'Afghan border' to undermine the seriousness of the lover's claim?",
+    "takeaway": "The poem utilizes irony and satire to mock the performative nature of romantic despair, contrasting high-flown claims of suicide with mundane practical limitations.",
+    "themes": [
+      "Satire",
+      "Irony",
+      "Romantic disillusionment",
+      "Humor"
+    ],
+    "historicalContext": {
+      "period": "1908ء سے",
+      "place": "Unknown",
+      "summaryUrdu": "یہ نظم بانگِ درا کے تیسرے حصے 'ظریفانہ' میں شامل ہے جو ۱۹۰۸ء کے بعد کی تخلیقات پر مشتمل ہے۔",
+      "summaryEnglish": "This poem is included in the third part of Bang-e-Dara titled 'Zarifana', which contains works from 1908 onwards.",
+      "confidence": "likely",
+      "sourceNote": "Context is derived from the collection title 'Bang-e-Dara · حصہ سوم (۱۹۰۸ء سے) · ظریفانہ'."
+    },
+    "editorialWarnings": [
+      "The interpretation of the poem as purely satirical is a common reading but may not capture all nuances intended by the author.",
+      "The term 'Miss' reflects the colonial-era social context of the time, which may require further historical research for a complete understanding of the social dynamics portrayed."
+    ]
+  }
+}

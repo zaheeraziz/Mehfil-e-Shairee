@@ -1,0 +1,430 @@
+{
+  "schemaVersion": 1,
+  "id": "bang-e-dra-part2-ghazal-07",
+  "status": "draft",
+  "generatedAt": "2026-12-30T05:23:34.487Z",
+  "generator": {
+    "provider": "google-gemini-ai-studio",
+    "model": "gemini-3.1-flash-lite"
+  },
+  "usage": {
+    "source": "generateContent.usageMetadata",
+    "inputTokens": 1443,
+    "cachedInputTokens": 0,
+    "outputTokens": 3043,
+    "thinkingTokens": 0,
+    "totalTokens": 4486
+  },
+  "cost": {
+    "currency": "USD",
+    "tier": "paid-standard",
+    "inputUsd": 0.00036075,
+    "uncachedInputUsd": 0.00036075,
+    "cachedInputUsd": 0,
+    "outputUsd": 0.0045645,
+    "totalUsd": 0.00492525,
+    "rates": {
+      "inputPerMillionTokens": 0.25,
+      "cachedInputPerMillionTokens": 0.025,
+      "outputPerMillionTokens": 1.5,
+      "outputIncludesThinking": true
+    },
+    "pricingCheckedOn": "2026-06-25",
+    "pricingSourceUrl": "https://ai.google.dev/gemini-api/docs/pricing"
+  },
+  "source": {
+    "id": "bang-e-dra-part2-ghazal-07",
+    "title": "زمانہ آیا ہے بے حجابی کا، عام دیدارِ یار ہو گا",
+    "subtitle": "مارچ 1907ء",
+    "sourceUrl": "https://www.allamaiqbal.com/poetry.php?bookbup=22&conType=ur&lang=4&lang_code=ur&orderno=93",
+    "legacySourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bang/text/part02/Ghazals/07.htm",
+    "sequence": 93,
+    "section": {
+      "key": "part2-ghazal",
+      "kind": "ghazal",
+      "collection": "بانگِ درا · حصہ دوم (۱۹۰۵ء سے ۱۹۰۸ء تک) · غزلیات"
+    },
+    "collection": "بانگِ درا · حصہ دوم (۱۹۰۵ء سے ۱۹۰۸ء تک) · غزلیات",
+    "sourceChecked": true,
+    "importStatus": "reviewed_against_iqbal_academy_html",
+    "reviewNotes": [
+      "Promoted from full-book Academy import for batch generation.",
+      "Generated explanation, translation, context, and word meanings still require editorial review before public use."
+    ],
+    "lineCount": 34,
+    "comparedLineCount": 34,
+    "verses": [
+      {
+        "lines": [
+          "زمانہ آیا ہے بے حجابی کا، عام دیدارِ یار ہو گا",
+          "سکُوت تھا پردہ دار جس کا، وہ راز اب آشکار ہوگا"
+        ]
+      },
+      {
+        "lines": [
+          "گزر گیا اب وہ دَور ساقی کہ چھُپ کے پیتے تھے پینے والے",
+          "بنے گا سارا جہان مے‌خانہ، ہر کوئی بادہ خوار ہو گا"
+        ]
+      },
+      {
+        "lines": [
+          "کبھی جو آوارۂ جُنوں تھے، وہ بستیوں میں پھر آ بسیں گے",
+          "برہنہ پائی وہی رہے گی، مگر نیا خارزار ہو گا"
+        ]
+      },
+      {
+        "lines": [
+          "سُنا دیا گوشِ منتظر کو حجاز کی خامشی نے آخر",
+          "جو عہد صحرائیوں سے باندھا گیا تھا، پھر اُستوار ہو گا"
+        ]
+      },
+      {
+        "lines": [
+          "نکل کے صحرا سے جس نے روما کی سلطنت کو اُلٹ دیا تھا",
+          "سُنا ہے یہ قُدسیوں سے مَیں نے، وہ شیر پھر ہوشیار ہو گا"
+        ]
+      },
+      {
+        "lines": [
+          "کِیا مرا تذکرہ جو ساقی نے بادہ خواروں کی انجمن میں",
+          "تو پیرِ میخانہ سُن کے کہنے لگا کہ منہ پھٹ ہے، خوار ہو گا"
+        ]
+      },
+      {
+        "lines": [
+          "دیارِ مغرب کے رہنے والو! خدا کی بستی دکاں نہیں ہے",
+          "کھرا جسے تم سمجھ رہے ہو، وہ اب زرِ کم عیار ہو گا"
+        ]
+      },
+      {
+        "lines": [
+          "تمھاری تہذیب اپنے خنجر سے آپ ہی خود کُشی کرے گی",
+          "جوشاخِ نازک پہ آشیانہ بنے گا، ناپائدار ہو گا"
+        ]
+      },
+      {
+        "lines": [
+          "سفینۂ برگِ گُل بنا لے گا قافلہ مُورِ ناتواں کا",
+          "ہزار موجوں کی ہو کشاکش مگر یہ دریا سے پار ہو گا"
+        ]
+      },
+      {
+        "lines": [
+          "چمن میں لالہ دِکھاتا پھرتا ہے داغ اپنا کلی کلی کو",
+          "یہ جانتا ہے کہ اس دِکھاوے سے دل جلوں میں شمار ہو گا"
+        ]
+      },
+      {
+        "lines": [
+          "جو ایک تھا اے نگاہ تُو نے ہزار کر کے ہمیں دکھایا",
+          "یہی اگر کیفیت ہے تیری تو پھر کسے اعتبار ہو گا"
+        ]
+      },
+      {
+        "lines": [
+          "کہا جو قُمری سے مَیں نے اک دن، یہاں کے آزاد پا بہ گِل ہیں",
+          "تو غُنچے کہنے لگے، ہمارے چمن کا یہ رازدار ہو گا"
+        ]
+      },
+      {
+        "lines": [
+          "خدا کے عاشق تو ہیں ہزاروں، بنوں میں پھِرتے ہیں مارے مارے",
+          "میں اُس کا بندہ بنوں گا جس کو خدا کے بندوں سے پیار ہو گا"
+        ]
+      },
+      {
+        "lines": [
+          "یہ رسمِ بزمِ فنا ہے اے دل! گناہ ہے جنبشِ نظر بھی",
+          "رہے گی کیا آبرُو ہماری جو تُو یہاں بے قرار ہو گا"
+        ]
+      },
+      {
+        "lines": [
+          "میں ظُلمتِ شب میں لے کے نکلوں گا اپنے درماندہ کارواں کو",
+          "شررفشاں ہوگی آہ میری، نفَس مرا شعلہ بار ہو گا"
+        ]
+      },
+      {
+        "lines": [
+          "نہیں ہے غیر از نمود کچھ بھی جو مدّعا تیری زندگی کا",
+          "تو اک نفَس میں جہاں سے مِٹنا تجھے مثالِ شرار ہو گا"
+        ]
+      },
+      {
+        "lines": [
+          "نہ پُوچھ اقبالؔ کا ٹھکانا، ابھی وہی کیفیت ہے اُس کی",
+          "کہیں سرِ رہ گزار بیٹھا ستم کشِ انتظار ہو گا"
+        ]
+      }
+    ],
+    "verification": {
+      "source": "Iqbal Academy Pakistan Unicode HTML",
+      "checkedOn": "2026-12-30",
+      "note": "Promoted from the full-book Academy import for batch generation."
+    }
+  },
+  "annotations": {
+    "verseAnnotations": [
+      {
+        "verseIndex": 0,
+        "explanationUrdu": "شاعر کہتا ہے کہ اب ایسا وقت آ گیا ہے کہ حقائق چھپے نہیں رہیں گے۔ جو باتیں پہلے خاموشی کے پردے میں تھیں، اب وہ سب کے سامنے ظاہر ہو جائیں گی۔",
+        "englishTranslation": "The time for unveiling has arrived, the vision of the Beloved will be common; that which was veiled by silence, that secret will now be revealed.",
+        "difficultWords": [
+          {
+            "term": "بے حجابی",
+            "meaningUrdu": "پردہ نہ ہونا"
+          },
+          {
+            "term": "آشکار",
+            "meaningUrdu": "ظاہر"
+          }
+        ]
+      },
+      {
+        "verseIndex": 1,
+        "explanationUrdu": "اب وہ دور ختم ہو گیا جب لوگ چھپ کر شراب پیتے تھے۔ اب پوری دنیا ایک مے خانہ بن جائے گی اور ہر کوئی اس حقیقت کا متلاشی ہوگا۔",
+        "englishTranslation": "That era has passed, O Saqi, when drinkers used to drink in hiding; the whole world will become a tavern, everyone will be a wine-drinker.",
+        "difficultWords": [
+          {
+            "term": "بادہ خوار",
+            "meaningUrdu": "شراب پینے والا"
+          }
+        ]
+      },
+      {
+        "verseIndex": 2,
+        "explanationUrdu": "جو لوگ پہلے دیوانگی میں صحراؤں میں بھٹکتے تھے، اب وہ واپس بستیوں میں آ جائیں گے۔ ان کی حالت تو وہی رہے گی لیکن ماحول بدل جائے گا۔",
+        "englishTranslation": "Those who were once wanderers of madness will return to settle in the settlements; the barefootedness will remain the same, but the thorn-field will be new.",
+        "difficultWords": [
+          {
+            "term": "آوارۂ جُنوں",
+            "meaningUrdu": "دیوانگی میں بھٹکنے والا"
+          },
+          {
+            "term": "خارزار",
+            "meaningUrdu": "کانٹوں کا میدان"
+          }
+        ]
+      },
+      {
+        "verseIndex": 3,
+        "explanationUrdu": "حجاز کی خاموشی نے اب انتظار کرنے والوں کو پیغام دے دیا ہے کہ صحرائیوں سے کیا گیا وعدہ دوبارہ پورا ہوگا۔",
+        "englishTranslation": "Finally, the silence of Hijaz has spoken to the waiting ear; the covenant that was made with the dwellers of the desert will be strengthened again.",
+        "difficultWords": [
+          {
+            "term": "گوشِ منتظر",
+            "meaningUrdu": "انتظار کرنے والا کان"
+          },
+          {
+            "term": "اُستوار",
+            "meaningUrdu": "مضبوط"
+          }
+        ]
+      },
+      {
+        "verseIndex": 4,
+        "explanationUrdu": "شاعر کہتا ہے کہ میں نے فرشتوں سے سنا ہے کہ وہ قوم جو صحرا سے نکل کر روم جیسی سلطنت کو گرا سکتی تھی، وہ دوبارہ بیدار ہوگی۔",
+        "englishTranslation": "Having emerged from the desert, the one who overturned the empire of Rome; I have heard from the holy ones, that lion will be alert again.",
+        "difficultWords": [
+          {
+            "term": "قُدسیوں",
+            "meaningUrdu": "فرشتوں"
+          },
+          {
+            "term": "ہوشیار",
+            "meaningUrdu": "بیدار"
+          }
+        ]
+      },
+      {
+        "verseIndex": 5,
+        "explanationUrdu": "جب ساقی نے شراب پینے والوں کی محفل میں میرا ذکر کیا تو پیرِ میخانہ نے کہا کہ یہ شخص منہ پھٹ ہے، اسے نقصان اٹھانا پڑے گا۔",
+        "englishTranslation": "When the Saqi mentioned me in the assembly of wine-drinkers; the elder of the tavern heard and said, he is outspoken, he will be ruined.",
+        "difficultWords": [
+          {
+            "term": "منہ پھٹ",
+            "meaningUrdu": "صاف گو"
+          },
+          {
+            "term": "خوار",
+            "meaningUrdu": "ذلیل یا تباہ"
+          }
+        ]
+      },
+      {
+        "verseIndex": 6,
+        "explanationUrdu": "مغربی تہذیب کو مخاطب کر کے کہا گیا ہے کہ دنیا خدا کی ملکیت ہے، یہ کوئی دکان نہیں ہے۔ تم جسے سونا سمجھ رہے ہو، وہ کھوٹا ثابت ہوگا۔",
+        "englishTranslation": "O dwellers of the West! God's world is not a shop; that which you consider pure, will now be currency of low value.",
+        "difficultWords": [
+          {
+            "term": "دیارِ مغرب",
+            "meaningUrdu": "مغربی ممالک"
+          },
+          {
+            "term": "کم عیار",
+            "meaningUrdu": "کھوٹا"
+          }
+        ]
+      },
+      {
+        "verseIndex": 7,
+        "explanationUrdu": "مغربی تہذیب اپنی خود ساختہ اقدار کی وجہ سے خود ہی تباہ ہو جائے گی۔ جو کمزور بنیادوں پر کھڑی ہو، وہ پائیدار نہیں ہوتی۔",
+        "englishTranslation": "Your civilization will commit suicide with its own dagger; the nest that is built on a delicate branch will be unstable.",
+        "difficultWords": [
+          {
+            "term": "ناپائدار",
+            "meaningUrdu": "غیر مستقل"
+          }
+        ]
+      },
+      {
+        "verseIndex": 8,
+        "explanationUrdu": "کمزور لوگ بھی اگر متحد ہو جائیں تو وہ بڑی مشکلات کو عبور کر سکتے ہیں۔",
+        "englishTranslation": "The caravan of the weak ant will make a ship out of a flower petal; even if there is a struggle of a thousand waves, it will cross the river.",
+        "difficultWords": [
+          {
+            "term": "مُورِ ناتواں",
+            "meaningUrdu": "کمزور چیونٹی"
+          },
+          {
+            "term": "کشاکش",
+            "meaningUrdu": "کھینچا تانی"
+          }
+        ]
+      },
+      {
+        "verseIndex": 9,
+        "explanationUrdu": "لالہ کا پھول اپنے داغ دکھا کر یہ ظاہر کرنا چاہتا ہے کہ وہ بھی درد مندوں میں شامل ہے۔",
+        "englishTranslation": "In the garden, the tulip goes around showing its stain to every bud; it knows that by this display, it will be counted among the heart-burned.",
+        "difficultWords": [
+          {
+            "term": "داغ",
+            "meaningUrdu": "نشان"
+          },
+          {
+            "term": "دل جلوں",
+            "meaningUrdu": "درد مند لوگ"
+          }
+        ]
+      },
+      {
+        "verseIndex": 10,
+        "explanationUrdu": "اگر نگاہ حقیقت کو ہزاروں شکلوں میں دکھائے گی تو پھر کسی چیز پر اعتبار کرنا مشکل ہو جائے گا۔",
+        "englishTranslation": "O sight, you showed us the one as a thousand; if this is your state, then who will have trust?",
+        "difficultWords": [
+          {
+            "term": "کیفیت",
+            "meaningUrdu": "حالت"
+          }
+        ]
+      },
+      {
+        "verseIndex": 11,
+        "explanationUrdu": "شاعر نے قُمری سے کہا کہ یہاں کے آزاد بھی قید ہیں، جس پر غنچوں نے کہا کہ یہ راز صرف وہی جان سکتا ہے جو ہمارا ہمدرد ہو۔",
+        "englishTranslation": "When I said to the dove one day, the free ones here are bound to the soil; then the buds began to say, he will be the confidant of our garden.",
+        "difficultWords": [
+          {
+            "term": "پا بہ گِل",
+            "meaningUrdu": "پاؤں مٹی میں دھنسے ہوئے"
+          },
+          {
+            "term": "رازدار",
+            "meaningUrdu": "بھید جاننے والا"
+          }
+        ]
+      },
+      {
+        "verseIndex": 12,
+        "explanationUrdu": "خدا کے عاشق تو بہت ہیں، لیکن اصل بندہ وہ ہے جو خدا کی مخلوق سے محبت کرتا ہے۔",
+        "englishTranslation": "There are thousands of lovers of God, wandering aimlessly in the wilderness; I will be the servant of the one who loves God's servants.",
+        "difficultWords": [
+          {
+            "term": "مارے مارے",
+            "meaningUrdu": "بھٹکتے ہوئے"
+          }
+        ]
+      },
+      {
+        "verseIndex": 13,
+        "explanationUrdu": "محبت کی بزم میں نظر کا ہلنا بھی گناہ سمجھا جاتا ہے۔ اگر تم بے قرار رہو گے تو ہماری عزت کیسے بچے گی؟",
+        "englishTranslation": "This is the custom of the assembly of annihilation, O heart! Even the movement of the eye is a sin; what will remain of our honor if you are restless here?",
+        "difficultWords": [
+          {
+            "term": "بزمِ فنا",
+            "meaningUrdu": "مٹ جانے کی محفل"
+          },
+          {
+            "term": "جنبشِ نظر",
+            "meaningUrdu": "نظر کا ہلنا"
+          }
+        ]
+      },
+      {
+        "verseIndex": 14,
+        "explanationUrdu": "شاعر کہتا ہے کہ میں اندھیری رات میں اپنے تھکے ہوئے قافلے کو لے کر نکلوں گا، میری آہ میں شعلہ بار اثر ہوگا۔",
+        "englishTranslation": "I will emerge in the darkness of the night with my weary caravan; my sigh will be spark-scattering, my breath will be flame-bearing.",
+        "difficultWords": [
+          {
+            "term": "ظُلمتِ شب",
+            "meaningUrdu": "رات کا اندھیرا"
+          },
+          {
+            "term": "درماندہ",
+            "meaningUrdu": "تھکا ہوا"
+          }
+        ]
+      },
+      {
+        "verseIndex": 15,
+        "explanationUrdu": "اگر زندگی کا مقصد صرف نمود و نمائش ہے، تو پھر انسان کا مٹ جانا چنگاری کی طرح فوری ہوگا۔",
+        "englishTranslation": "If your life's purpose is nothing but display; then to be erased from the world in one breath will be like a spark.",
+        "difficultWords": [
+          {
+            "term": "نمود",
+            "meaningUrdu": "دکھاوا"
+          },
+          {
+            "term": "شرار",
+            "meaningUrdu": "چنگاری"
+          }
+        ]
+      },
+      {
+        "verseIndex": 16,
+        "explanationUrdu": "اقبال کی حالت کے بارے میں نہ پوچھو، وہ ابھی بھی انتظار میں بیٹھا ہے۔",
+        "englishTranslation": "Do not ask for Iqbal's whereabouts, he is still in the same state; sitting somewhere on the roadside, suffering the pain of waiting.",
+        "difficultWords": [
+          {
+            "term": "سرِ رہ گزار",
+            "meaningUrdu": "راستے کے کنارے"
+          },
+          {
+            "term": "ستم کشِ انتظار",
+            "meaningUrdu": "انتظار کا دکھ سہنے والا"
+          }
+        ]
+      }
+    ],
+    "reflectionQuestion": "How does the poet contrast the 'outward display' of the tulip with the 'inner sincerity' required for true devotion to God?",
+    "takeaway": "The poem emphasizes that true spiritual and social awakening requires sincerity, service to humanity, and the abandonment of superficiality.",
+    "themes": [
+      "Spiritual awakening",
+      "Critique of Western civilization",
+      "The nature of true devotion",
+      "Resilience of the oppressed"
+    ],
+    "historicalContext": {
+      "period": "1905-1908",
+      "place": "Unknown",
+      "summaryUrdu": "یہ غزل بانگِ درا کے دوسرے حصے میں شامل ہے جو ۱۹۰۵ء سے ۱۹۰۸ء کے دوران لکھی گئی تھی۔",
+      "summaryEnglish": "This ghazal is part of the second section of Bang-e-Dara, which covers the period from 1905 to 1908.",
+      "confidence": "likely",
+      "sourceNote": "The collection context is verified, but the specific poem's writing date and place are not explicitly provided in the source metadata beyond the collection's general timeframe."
+    },
+    "editorialWarnings": [
+      "The interpretation of 'Hijaz' and 'Roman Empire' as specific historical or political allegories requires further scholarly verification.",
+      "The poem's tone shifts between personal reflection and socio-political commentary; the transition between these modes is subjective.",
+      "The term 'Saqi' and 'Pir-e-Maikhana' are traditional Sufi tropes; their specific application here may be metaphorical rather than literal."
+    ]
+  }
+}

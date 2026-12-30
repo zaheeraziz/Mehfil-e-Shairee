@@ -1,0 +1,229 @@
+{
+  "schemaVersion": 1,
+  "id": "bang-e-dra-part3-20",
+  "status": "draft",
+  "generatedAt": "2026-12-30T05:31:34.636Z",
+  "generator": {
+    "provider": "google-gemini-ai-studio",
+    "model": "gemini-3.1-flash-lite"
+  },
+  "usage": {
+    "source": "generateContent.usageMetadata",
+    "inputTokens": 871,
+    "cachedInputTokens": 0,
+    "outputTokens": 1336,
+    "thinkingTokens": 0,
+    "totalTokens": 2207
+  },
+  "cost": {
+    "currency": "USD",
+    "tier": "paid-standard",
+    "inputUsd": 0.00021775,
+    "uncachedInputUsd": 0.00021775,
+    "cachedInputUsd": 0,
+    "outputUsd": 0.0020039999999999997,
+    "totalUsd": 0.0022217499999999998,
+    "rates": {
+      "inputPerMillionTokens": 0.25,
+      "cachedInputPerMillionTokens": 0.025,
+      "outputPerMillionTokens": 1.5,
+      "outputIncludesThinking": true
+    },
+    "pricingCheckedOn": "2026-06-25",
+    "pricingSourceUrl": "https://ai.google.dev/gemini-api/docs/pricing"
+  },
+  "source": {
+    "id": "bang-e-dra-part3-20",
+    "title": "موٹر",
+    "sourceUrl": "https://www.allamaiqbal.com/poetry.php?bookbup=22&conType=ur&lang=4&lang_code=ur&orderno=113",
+    "legacySourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bang/text/part03/20.htm",
+    "sequence": 113,
+    "section": {
+      "key": "part3",
+      "kind": "poem",
+      "collection": "بانگِ درا · حصہ سوم (۱۹۰۸ء سے)"
+    },
+    "collection": "بانگِ درا · حصہ سوم (۱۹۰۸ء سے)",
+    "sourceChecked": true,
+    "importStatus": "reviewed_against_iqbal_academy_html",
+    "reviewNotes": [
+      "Promoted from full-book Academy import for batch generation.",
+      "Generated explanation, translation, context, and word meanings still require editorial review before public use."
+    ],
+    "lineCount": 12,
+    "comparedLineCount": 12,
+    "verses": [
+      {
+        "lines": [
+          "کیسی پتے کی بات جُگندر نے کل کہی",
+          "موٹر ہے ذوالفقار علی خاں کا کیا خموش"
+        ]
+      },
+      {
+        "lines": [
+          "ہنگامہ آفریں نہیں اس کا خرامِ ناز",
+          "مانندِ برق تیز، مثالِ ہوا خموش"
+        ]
+      },
+      {
+        "lines": [
+          "میں نے کہا، نہیں ہے یہ موٹر پہ منحصر",
+          "ہے جادۂ حیات میں ہر تیزپا خموش"
+        ]
+      },
+      {
+        "lines": [
+          "ہے پا شکستہ شیوۂ فریاد سے جرَس",
+          "نکہت کا کارواں ہے مثالِ صبا خموش"
+        ]
+      },
+      {
+        "lines": [
+          "مِینا مدام شورشِ قُلقُل سے پا بَہ گل",
+          "لیکن مزاجِ جامِ خرام آشنا خموش"
+        ]
+      },
+      {
+        "lines": [
+          "شاعر کے فکر کو پرِ پرواز خامشی",
+          "سرمایہ دارِ گرمیِ آواز خامشی!"
+        ]
+      }
+    ],
+    "verification": {
+      "source": "Iqbal Academy Pakistan Unicode HTML",
+      "checkedOn": "2026-12-30",
+      "note": "Promoted from the full-book Academy import for batch generation."
+    }
+  },
+  "annotations": {
+    "verseAnnotations": [
+      {
+        "verseIndex": 0,
+        "explanationUrdu": "شاعر یہاں جگندر نامی شخص کے ایک تبصرے کا ذکر کر رہے ہیں جس میں ذوالفقار علی خان کی موٹر کی خاموشی کی تعریف کی گئی ہے۔",
+        "englishTranslation": "What a sensible thing Joginder said yesterday, how silent is Zulfiqar Ali Khan's motor car.",
+        "difficultWords": [
+          {
+            "term": "پتے کی بات",
+            "meaningUrdu": "کام کی بات"
+          },
+          {
+            "term": "خموش",
+            "meaningUrdu": "خاموش"
+          }
+        ]
+      },
+      {
+        "verseIndex": 1,
+        "explanationUrdu": "اس شعر میں موٹر کی رفتار اور خاموشی کا موازنہ بجلی اور ہوا سے کیا گیا ہے کہ وہ تیز تو ہے مگر شور نہیں کرتی۔",
+        "englishTranslation": "Its graceful movement does not create a commotion; it is fast like lightning, silent like the wind.",
+        "difficultWords": [
+          {
+            "term": "ہنگامہ آفریں",
+            "meaningUrdu": "شور مچانے والی"
+          },
+          {
+            "term": "خرامِ ناز",
+            "meaningUrdu": "خوبصورت چال"
+          },
+          {
+            "term": "مانندِ برق",
+            "meaningUrdu": "بجلی کی طرح"
+          }
+        ]
+      },
+      {
+        "verseIndex": 2,
+        "explanationUrdu": "شاعر کہتے ہیں کہ خاموشی صرف موٹر تک محدود نہیں بلکہ زندگی کے سفر میں ہر تیز رفتار چیز خاموش رہتی ہے۔",
+        "englishTranslation": "I said, this is not limited to the motor; in the path of life, every fast-moving entity is silent.",
+        "difficultWords": [
+          {
+            "term": "منحصر",
+            "meaningUrdu": "انحصار کرنا"
+          },
+          {
+            "term": "جادۂ حیات",
+            "meaningUrdu": "زندگی کا راستہ"
+          },
+          {
+            "term": "تیزپا",
+            "meaningUrdu": "تیز چلنے والا"
+          }
+        ]
+      },
+      {
+        "verseIndex": 3,
+        "explanationUrdu": "یہاں قدرت کی مثالیں دی گئی ہیں کہ جیسے خوشبو کا سفر خاموشی سے ہوتا ہے، اسی طرح بہت سی چیزیں شور کیے بغیر اپنا کام کرتی ہیں۔",
+        "englishTranslation": "The bell is broken-footed from the habit of complaining; the caravan of fragrance is silent like the morning breeze.",
+        "difficultWords": [
+          {
+            "term": "پا شکستہ",
+            "meaningUrdu": "ٹوٹے ہوئے پاؤں والا"
+          },
+          {
+            "term": "جرَس",
+            "meaningUrdu": "گھنٹی"
+          },
+          {
+            "term": "نکہت",
+            "meaningUrdu": "خوشبو"
+          }
+        ]
+      },
+      {
+        "verseIndex": 4,
+        "explanationUrdu": "شراب کی بوتل اور جام کے حوالے سے خاموشی اور حرکت کے تضاد کو بیان کیا گیا ہے۔",
+        "englishTranslation": "The decanter is always stuck with the noise of gurgling, but the temperament of the moving cup is silent.",
+        "difficultWords": [
+          {
+            "term": "مِینا",
+            "meaningUrdu": "شراب کی بوتل"
+          },
+          {
+            "term": "قُلقُل",
+            "meaningUrdu": "پانی یا شراب کے گرنے کی آواز"
+          },
+          {
+            "term": "پا بَہ گل",
+            "meaningUrdu": "پھنسا ہوا"
+          }
+        ]
+      },
+      {
+        "verseIndex": 5,
+        "explanationUrdu": "آخری شعر میں شاعر خاموشی کو شاعری اور فکر کی بلندی کا ذریعہ قرار دیتے ہیں۔",
+        "englishTranslation": "Silence is the wing of flight for the poet's thought; silence is the capital of the warmth of voice.",
+        "difficultWords": [
+          {
+            "term": "پرِ پرواز",
+            "meaningUrdu": "اڑنے کے پر"
+          },
+          {
+            "term": "سرمایہ دار",
+            "meaningUrdu": "مالک"
+          }
+        ]
+      }
+    ],
+    "reflectionQuestion": "How does the poet use the silence of a motor car to reflect on the nature of existence and creativity?",
+    "takeaway": "Silence is often a characteristic of high speed, deep thought, and natural processes, rather than an absence of activity.",
+    "themes": [
+      "Nature of silence",
+      "Speed and motion",
+      "Poetic reflection",
+      "Philosophy of life"
+    ],
+    "historicalContext": {
+      "period": "1908ء سے",
+      "place": "Unknown",
+      "summaryUrdu": "یہ نظم بانگِ درا کے تیسرے حصے میں شامل ہے جو ۱۹۰۸ء کے بعد کے کلام پر مشتمل ہے۔",
+      "summaryEnglish": "This poem is included in the third part of Bang-e-Dara, which contains works from 1908 onwards.",
+      "confidence": "likely",
+      "sourceNote": "Context derived from the collection title provided in the metadata."
+    },
+    "editorialWarnings": [
+      "The interpretation of the poem as a philosophical treatise on silence is a subjective reading of the text.",
+      "The specific identity of 'Joginder' and 'Zulfiqar Ali Khan' is not elaborated upon in the provided text and relies on external historical knowledge not present in the source."
+    ]
+  }
+}

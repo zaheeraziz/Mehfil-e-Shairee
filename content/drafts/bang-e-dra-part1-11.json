@@ -1,0 +1,327 @@
+{
+  "schemaVersion": 1,
+  "id": "bang-e-dra-part1-11",
+  "status": "draft",
+  "generatedAt": "2026-12-30T04:55:14.662Z",
+  "generator": {
+    "provider": "google-gemini-ai-studio",
+    "model": "gemini-3.1-flash-lite"
+  },
+  "usage": {
+    "source": "generateContent.usageMetadata",
+    "inputTokens": 1081,
+    "cachedInputTokens": 0,
+    "outputTokens": 1804,
+    "thinkingTokens": 0,
+    "totalTokens": 2885
+  },
+  "cost": {
+    "currency": "USD",
+    "tier": "paid-standard",
+    "inputUsd": 0.00027025,
+    "uncachedInputUsd": 0.00027025,
+    "cachedInputUsd": 0,
+    "outputUsd": 0.002706,
+    "totalUsd": 0.00297625,
+    "rates": {
+      "inputPerMillionTokens": 0.25,
+      "cachedInputPerMillionTokens": 0.025,
+      "outputPerMillionTokens": 1.5,
+      "outputIncludesThinking": true
+    },
+    "pricingCheckedOn": "2026-06-25",
+    "pricingSourceUrl": "https://ai.google.dev/gemini-api/docs/pricing"
+  },
+  "source": {
+    "id": "bang-e-dra-part1-11",
+    "title": "ماں کا خواب",
+    "subtitle": "ماخوذ · بچوں کے لیے",
+    "sourceUrl": "https://www.allamaiqbal.com/poetry.php?bookbup=22&conType=ur&lang=4&lang_code=ur&orderno=11",
+    "legacySourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bang/text/part01/11.htm",
+    "sequence": 11,
+    "section": {
+      "key": "part1",
+      "kind": "poem",
+      "collection": "بانگِ درا · حصہ اول (۱۹۰۵ء تک)"
+    },
+    "collection": "بانگِ درا · حصہ اول (۱۹۰۵ء تک)",
+    "sourceChecked": true,
+    "importStatus": "reviewed_against_iqbal_academy_html",
+    "reviewNotes": [
+      "Promoted from full-book Academy import for batch generation.",
+      "Generated explanation, translation, context, and word meanings still require editorial review before public use."
+    ],
+    "lineCount": 30,
+    "comparedLineCount": 30,
+    "verses": [
+      {
+        "lines": [
+          "میں سوئی جو اک شب تو دیکھا یہ خواب",
+          "بڑھا اور جس سے مرا اضطراب"
+        ]
+      },
+      {
+        "lines": [
+          "یہ دیکھا کہ مَیں جا رہی ہوں کہیں",
+          "اندھیرا ہے اور راہ مِلتی نہیں"
+        ]
+      },
+      {
+        "lines": [
+          "لرزتا تھا ڈر سے مرا بال بال",
+          "قدم کا تھا دہشت سے اُٹھنا محال"
+        ]
+      },
+      {
+        "lines": [
+          "جو کچھ حوصلہ پا کے آگے بڑھی",
+          "تو دیکھا قطار ایک لڑکوں کی تھی"
+        ]
+      },
+      {
+        "lines": [
+          "زَمرّد سی پوشاک پہنے ہوئے",
+          "دِیے سب کے ہاتھوں میں جلتے ہوئے"
+        ]
+      },
+      {
+        "lines": [
+          "وہ چُپ چاپ تھے آگے پیچھے رواں",
+          "خدا جانے جانا تھا اُن کو کہاں"
+        ]
+      },
+      {
+        "lines": [
+          "اسی سوچ میں تھی کہ میرا پِسر",
+          "مجھے اُس جماعت میں آیا نظر"
+        ]
+      },
+      {
+        "lines": [
+          "وہ پیچھے تھا اور تیز چلتا نہ تھا",
+          "دِیا اُس کے ہاتھوں میں جلتا نہ تھا"
+        ]
+      },
+      {
+        "lines": [
+          "کہا مَیں نے پہچان کر، میری جاں!",
+          "مجھے چھوڑ کر آ گئے تم کہاں؟"
+        ]
+      },
+      {
+        "lines": [
+          "جُدائی میں رہتی ہوں مَیں بے قرار",
+          "پروتی ہوں ہر روز اشکوں کے ہار"
+        ]
+      },
+      {
+        "lines": [
+          "نہ پروا ہماری ذرا تم نے کی",
+          "گئے چھوڑ، اچھّی وفا تم نے کی!"
+        ]
+      },
+      {
+        "lines": [
+          "جو بچّے نے دیکھا مرا پیچ و تاب",
+          "دیا اُس نے مُنہ پھیر کر یوں جواب"
+        ]
+      },
+      {
+        "lines": [
+          "رُلاتی ہے تجھ کو جُدائی مری",
+          "نہیں اس میں کچھ بھی بھلائی مری"
+        ]
+      },
+      {
+        "lines": [
+          "یہ کہہ کر وہ کچھ دیر تک چُپ رہا",
+          "دِیا پھر دِکھا کر یہ کہنے لگا"
+        ]
+      },
+      {
+        "lines": [
+          "سمجھتی ہے تُو ہو گیا کیا اسے؟",
+          "ترے آنسوؤں نے بُجھایا اسے!"
+        ]
+      }
+    ],
+    "verification": {
+      "source": "Iqbal Academy Pakistan Unicode HTML",
+      "checkedOn": "2026-12-30",
+      "note": "Promoted from the full-book Academy import for batch generation."
+    }
+  },
+  "annotations": {
+    "verseAnnotations": [
+      {
+        "verseIndex": 0,
+        "explanationUrdu": "شاعرہ ایک خواب کا ذکر کر رہی ہیں جس نے ان کی بے چینی میں اضافہ کر دیا۔",
+        "englishTranslation": "I was asleep one night when I saw this dream, which increased my anxiety.",
+        "difficultWords": [
+          {
+            "term": "اضطراب",
+            "meaningUrdu": "بے چینی"
+          }
+        ]
+      },
+      {
+        "verseIndex": 1,
+        "explanationUrdu": "خواب میں وہ خود کو ایک تاریک اور انجان راستے پر چلتا ہوا دیکھ رہی ہیں۔",
+        "englishTranslation": "I saw that I was going somewhere; it is dark and the path is not found.",
+        "difficultWords": []
+      },
+      {
+        "verseIndex": 2,
+        "explanationUrdu": "خوف کی شدت کو بیان کیا گیا ہے جس سے جسم کا ہر حصہ کانپ رہا ہے اور چلنا مشکل ہے۔",
+        "englishTranslation": "My every hair was trembling with fear; it was impossible for my feet to move due to terror.",
+        "difficultWords": [
+          {
+            "term": "لرزتا",
+            "meaningUrdu": "کانپتا"
+          },
+          {
+            "term": "دہشت",
+            "meaningUrdu": "خوف"
+          }
+        ]
+      },
+      {
+        "verseIndex": 3,
+        "explanationUrdu": "کچھ ہمت جمع کرنے کے بعد انہیں لڑکوں کی ایک قطار دکھائی دیتی ہے۔",
+        "englishTranslation": "When I gathered some courage and moved forward, I saw a line of boys.",
+        "difficultWords": [
+          {
+            "term": "حوصلہ",
+            "meaningUrdu": "ہمت"
+          }
+        ]
+      },
+      {
+        "verseIndex": 4,
+        "explanationUrdu": "لڑکوں کی ظاہری حالت کا ذکر ہے کہ انہوں نے سبز رنگ کے کپڑے پہنے ہیں اور ہاتھ میں چراغ ہیں۔",
+        "englishTranslation": "Wearing emerald-colored clothes, with burning lamps in all their hands.",
+        "difficultWords": [
+          {
+            "term": "زَمرّد",
+            "meaningUrdu": "سبز رنگ کا قیمتی پتھر"
+          }
+        ]
+      },
+      {
+        "verseIndex": 5,
+        "explanationUrdu": "لڑکے خاموشی سے کسی نامعلوم منزل کی طرف بڑھ رہے ہیں۔",
+        "englishTranslation": "They were moving silently, one after another; God knows where they had to go.",
+        "difficultWords": [
+          {
+            "term": "رواں",
+            "meaningUrdu": "چلتے ہوئے"
+          }
+        ]
+      },
+      {
+        "verseIndex": 6,
+        "explanationUrdu": "ماں کو اس قطار میں اپنا بیٹا نظر آتا ہے۔",
+        "englishTranslation": "I was in this thought when I saw my son in that group.",
+        "difficultWords": [
+          {
+            "term": "پِسر",
+            "meaningUrdu": "بیٹا"
+          }
+        ]
+      },
+      {
+        "verseIndex": 7,
+        "explanationUrdu": "بیٹے کی حالت باقی لڑکوں سے مختلف ہے، وہ آہستہ چل رہا ہے اور اس کے ہاتھ میں دیا نہیں ہے۔",
+        "englishTranslation": "He was behind and was not walking fast; there was no burning lamp in his hands.",
+        "difficultWords": []
+      },
+      {
+        "verseIndex": 8,
+        "explanationUrdu": "ماں اپنے بیٹے کو پہچان کر اس سے سوال کرتی ہے کہ وہ اسے چھوڑ کر کیوں چلا گیا۔",
+        "englishTranslation": "I said, recognizing him, 'My dear! Where have you come, leaving me?'",
+        "difficultWords": [
+          {
+            "term": "میری جاں",
+            "meaningUrdu": "میری جان"
+          }
+        ]
+      },
+      {
+        "verseIndex": 9,
+        "explanationUrdu": "ماں اپنی جدائی کے دکھ اور روزانہ رونے کا اظہار کر رہی ہے۔",
+        "englishTranslation": "I remain restless in separation; I thread a garland of tears every day.",
+        "difficultWords": [
+          {
+            "term": "اشکوں",
+            "meaningUrdu": "آنسوؤں"
+          }
+        ]
+      },
+      {
+        "verseIndex": 10,
+        "explanationUrdu": "ماں بیٹے سے شکوہ کر رہی ہے کہ اس نے ماں کی پروا نہیں کی اور اسے تنہا چھوڑ دیا۔",
+        "englishTranslation": "You did not care for us at all; you left, you showed good loyalty!",
+        "difficultWords": [
+          {
+            "term": "پروا",
+            "meaningUrdu": "فکر"
+          }
+        ]
+      },
+      {
+        "verseIndex": 11,
+        "explanationUrdu": "بیٹا ماں کی بے چینی دیکھ کر منہ پھیر کر جواب دیتا ہے۔",
+        "englishTranslation": "When the child saw my restlessness, he turned his face and answered thus.",
+        "difficultWords": [
+          {
+            "term": "پیچ و تاب",
+            "meaningUrdu": "بے چینی"
+          }
+        ]
+      },
+      {
+        "verseIndex": 12,
+        "explanationUrdu": "بیٹا کہتا ہے کہ ماں کا رونا اس کے لیے تکلیف دہ ہے اور اس میں اس کی کوئی بہتری نہیں ہے۔",
+        "englishTranslation": "My separation makes you cry; there is no good for me in this.",
+        "difficultWords": []
+      },
+      {
+        "verseIndex": 13,
+        "explanationUrdu": "بیٹا خاموشی کے بعد اپنا دیا دکھا کر ماں کو حقیقت بتانے کی کوشش کرتا ہے۔",
+        "englishTranslation": "Saying this, he remained silent for a while, then showing the lamp, he began to say.",
+        "difficultWords": []
+      },
+      {
+        "verseIndex": 14,
+        "explanationUrdu": "بیٹا بتاتا ہے کہ ماں کے آنسوؤں نے اس کے ہاتھ کے دیے کو بجھا دیا ہے۔",
+        "englishTranslation": "Do you understand what has happened to it? Your tears have extinguished it!",
+        "difficultWords": [
+          {
+            "term": "بُجھایا",
+            "meaningUrdu": "خاموش کر دیا"
+          }
+        ]
+      }
+    ],
+    "reflectionQuestion": "How does the poet use the metaphor of a lamp and tears to illustrate the impact of grief on the deceased?",
+    "takeaway": "The poem suggests that excessive mourning by the living may negatively affect the spiritual state or peace of the departed.",
+    "themes": [
+      "Grief",
+      "Mother-child bond",
+      "Afterlife",
+      "Spiritual consequences of mourning"
+    ],
+    "historicalContext": {
+      "period": "1905ء تک",
+      "place": "Unknown",
+      "summaryUrdu": "یہ نظم بانگِ درا کے پہلے حصے میں شامل ہے جو ۱۹۰۵ء تک کی تخلیقات پر مشتمل ہے۔",
+      "summaryEnglish": "This poem is included in the first part of Bang-e-Dara, which contains works up to 1905.",
+      "confidence": "likely",
+      "sourceNote": "Context derived from the collection title and publication metadata."
+    },
+    "editorialWarnings": [
+      "The interpretation of the 'lamp' as a symbol for the child's spiritual light is a common literary reading but remains an interpretation.",
+      "The poem is categorized under 'Children's literature' in the source, which may influence the tone of the narrative."
+    ]
+  }
+}

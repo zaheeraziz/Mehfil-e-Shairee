@@ -1,0 +1,299 @@
+{
+  "schemaVersion": 1,
+  "id": "bang-e-dra-part3-53",
+  "status": "draft",
+  "generatedAt": "2026-12-30T05:41:55.008Z",
+  "generator": {
+    "provider": "google-gemini-ai-studio",
+    "model": "gemini-3.1-flash-lite"
+  },
+  "usage": {
+    "source": "generateContent.usageMetadata",
+    "inputTokens": 1044,
+    "cachedInputTokens": 0,
+    "outputTokens": 1806,
+    "thinkingTokens": 0,
+    "totalTokens": 2850
+  },
+  "cost": {
+    "currency": "USD",
+    "tier": "paid-standard",
+    "inputUsd": 0.000261,
+    "uncachedInputUsd": 0.000261,
+    "cachedInputUsd": 0,
+    "outputUsd": 0.002709,
+    "totalUsd": 0.00297,
+    "rates": {
+      "inputPerMillionTokens": 0.25,
+      "cachedInputPerMillionTokens": 0.025,
+      "outputPerMillionTokens": 1.5,
+      "outputIncludesThinking": true
+    },
+    "pricingCheckedOn": "2026-06-25",
+    "pricingSourceUrl": "https://ai.google.dev/gemini-api/docs/pricing"
+  },
+  "source": {
+    "id": "bang-e-dra-part3-53",
+    "title": "بلالؓ",
+    "sourceUrl": "https://www.allamaiqbal.com/poetry.php?bookbup=22&conType=ur&lang=4&lang_code=ur&orderno=146",
+    "legacySourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bang/text/part03/53.htm",
+    "sequence": 146,
+    "section": {
+      "key": "part3",
+      "kind": "poem",
+      "collection": "بانگِ درا · حصہ سوم (۱۹۰۸ء سے)"
+    },
+    "collection": "بانگِ درا · حصہ سوم (۱۹۰۸ء سے)",
+    "sourceChecked": true,
+    "importStatus": "reviewed_against_iqbal_academy_html",
+    "reviewNotes": [
+      "Promoted from full-book Academy import for batch generation.",
+      "Generated explanation, translation, context, and word meanings still require editorial review before public use."
+    ],
+    "lineCount": 20,
+    "comparedLineCount": 20,
+    "verses": [
+      {
+        "lines": [
+          "لِکھّا ہے ایک مغربیِ حق شناس نے",
+          "اہلِ قلم میں جس کا بہت احترام تھا"
+        ],
+        "stanza": 1
+      },
+      {
+        "lines": [
+          "جولاں گہِ سکندرِ رومی تھا ایشیا",
+          "گردُوں سے بھی بلند تر اُس کا مقام تھا"
+        ],
+        "stanza": 1
+      },
+      {
+        "lines": [
+          "تاریخ کہہ رہی ہے کہ رومی کے سامنے",
+          "دعویٰ کِیا جو پورس و دارا نے، خام تھا"
+        ],
+        "stanza": 1
+      },
+      {
+        "lines": [
+          "دنیا کے اُس شہنشہِ انجم سپاہ کو",
+          "حیرت سے دیکھتا فلکِ نیل فام تھا"
+        ],
+        "stanza": 1
+      },
+      {
+        "lines": [
+          "آج ایشیا میں اُس کو کوئی جانتا نہیں",
+          "تاریخ دان بھی اُسے پہچانتا نہیں"
+        ],
+        "stanza": 1
+      },
+      {
+        "lines": [
+          "لیکن بِلالؓ، وہ حبَشی زادۂ حقیر",
+          "فطرت تھی جس کی نُورِ نبوّت سے مُستنیر"
+        ],
+        "stanza": 2
+      },
+      {
+        "lines": [
+          "جس کا امیں ازل سے ہُوا سینۂ بِلالؓ",
+          "محکوم اُس صدا کے ہیں شاہنشہ و فقیر"
+        ],
+        "stanza": 2
+      },
+      {
+        "lines": [
+          "ہوتا ہے جس سے اسوَد و احمر میں اختلاط",
+          "کرتی ہے جو غریب کو ہم پہلوئے امیر"
+        ],
+        "stanza": 2
+      },
+      {
+        "lines": [
+          "ہے تازہ آج تک وہ نوائے جگر گداز",
+          "صدیوں سے سُن رہا ہے جسے گوشِ چرخِ پیر"
+        ],
+        "stanza": 2
+      },
+      {
+        "lines": [
+          "اقبالؔ! کس کے عشق کا یہ فیضِ عام ہے",
+          "رومی فنا ہُوا، حبَشی کو دوام ہے"
+        ],
+        "stanza": 2
+      }
+    ],
+    "verification": {
+      "source": "Iqbal Academy Pakistan Unicode HTML",
+      "checkedOn": "2026-12-30",
+      "note": "Promoted from the full-book Academy import for batch generation."
+    }
+  },
+  "annotations": {
+    "verseAnnotations": [
+      {
+        "verseIndex": 0,
+        "explanationUrdu": "شاعر ایک مغربی مصنف کا حوالہ دے رہے ہیں جو حق پسند تھا اور علمی حلقوں میں عزت کی نگاہ سے دیکھا جاتا تھا۔",
+        "englishTranslation": "A Westerner who recognized the truth, and who was highly respected among the writers, has written:",
+        "difficultWords": [
+          {
+            "term": "حق شناس",
+            "meaningUrdu": "حق کو پہچاننے والا"
+          },
+          {
+            "term": "اہلِ قلم",
+            "meaningUrdu": "لکھنے والے"
+          }
+        ]
+      },
+      {
+        "verseIndex": 1,
+        "explanationUrdu": "سکندرِ رومی کی سلطنت ایشیا تک پھیلی ہوئی تھی اور اس کا رتبہ آسمان کی بلندیوں کو چھوتا تھا۔",
+        "englishTranslation": "Asia was the arena of Alexander the Roman, whose status was higher than the heavens.",
+        "difficultWords": [
+          {
+            "term": "جولاں گہِ",
+            "meaningUrdu": "دوڑنے کی جگہ"
+          },
+          {
+            "term": "گردُوں",
+            "meaningUrdu": "آسمان"
+          }
+        ]
+      },
+      {
+        "verseIndex": 2,
+        "explanationUrdu": "تاریخ گواہ ہے کہ سکندر کے سامنے پورس اور دارا کے دعوے بے بنیاد اور کمزور ثابت ہوئے۔",
+        "englishTranslation": "History says that before the Roman, the claims made by Porus and Darius were immature.",
+        "difficultWords": [
+          {
+            "term": "خام",
+            "meaningUrdu": "کمزور یا ناپختہ"
+          }
+        ]
+      },
+      {
+        "verseIndex": 3,
+        "explanationUrdu": "سکندر کی شان و شوکت ایسی تھی کہ آسمان بھی اسے حیرت سے دیکھتا تھا۔",
+        "englishTranslation": "The blue-colored sky used to look with astonishment at that emperor of the world whose army was like the stars.",
+        "difficultWords": [
+          {
+            "term": "شہنشہِ انجم سپاہ",
+            "meaningUrdu": "ستاروں جیسی فوج رکھنے والا بادشاہ"
+          },
+          {
+            "term": "فلکِ نیل فام",
+            "meaningUrdu": "نیلے رنگ کا آسمان"
+          }
+        ]
+      },
+      {
+        "verseIndex": 4,
+        "explanationUrdu": "آج ایشیا میں سکندر کا نام و نشان باقی نہیں رہا اور مورخین بھی اسے فراموش کر چکے ہیں۔",
+        "englishTranslation": "Today, no one in Asia knows him, and even historians do not recognize him.",
+        "difficultWords": []
+      },
+      {
+        "verseIndex": 5,
+        "explanationUrdu": "اس کے برعکس حضرت بلالؓ کا ذکر ہے جو بظاہر ایک معمولی حبشی تھے لیکن نبوت کے نور سے منور تھے۔",
+        "englishTranslation": "But Bilal, that humble son of Abyssinia, whose nature was illuminated by the light of Prophethood.",
+        "difficultWords": [
+          {
+            "term": "حبَشی زادۂ",
+            "meaningUrdu": "حبشہ سے تعلق رکھنے والا"
+          },
+          {
+            "term": "مُستنیر",
+            "meaningUrdu": "روشن"
+          }
+        ]
+      },
+      {
+        "verseIndex": 6,
+        "explanationUrdu": "حضرت بلالؓ کا سینہ ازل سے ہی حق کا امین رہا ہے اور ان کی آواز کے سامنے بادشاہ اور فقیر سب برابر ہیں۔",
+        "englishTranslation": "Whose heart Bilal's chest has been the trustee of since eternity; kings and beggars are both subject to that voice.",
+        "difficultWords": [
+          {
+            "term": "امیں",
+            "meaningUrdu": "امین یا محافظ"
+          },
+          {
+            "term": "محکوم",
+            "meaningUrdu": "تابع یا زیرِ اثر"
+          }
+        ]
+      },
+      {
+        "verseIndex": 7,
+        "explanationUrdu": "یہ آواز کالے اور گورے کے فرق کو مٹاتی ہے اور غریب کو امیر کے برابر لا کھڑا کرتی ہے۔",
+        "englishTranslation": "Which causes a mixture between the black and the red, and which brings the poor to the same level as the rich.",
+        "difficultWords": [
+          {
+            "term": "اسوَد",
+            "meaningUrdu": "کالا"
+          },
+          {
+            "term": "احمر",
+            "meaningUrdu": "سرخ یا گورا"
+          },
+          {
+            "term": "اختلاط",
+            "meaningUrdu": "میل جول"
+          }
+        ]
+      },
+      {
+        "verseIndex": 8,
+        "explanationUrdu": "حضرت بلالؓ کی وہ دلگداز آواز آج بھی زندہ ہے جسے زمانہ صدیوں سے سن رہا ہے۔",
+        "englishTranslation": "That heart-melting melody is fresh even today, which the ear of the ancient sky has been hearing for centuries.",
+        "difficultWords": [
+          {
+            "term": "نوائے جگر گداز",
+            "meaningUrdu": "دل کو پگھلا دینے والی آواز"
+          },
+          {
+            "term": "گوشِ چرخِ پیر",
+            "meaningUrdu": "بوڑھے آسمان کا کان"
+          }
+        ]
+      },
+      {
+        "verseIndex": 9,
+        "explanationUrdu": "اقبال سوال کرتے ہیں کہ یہ کس کے عشق کا فیض ہے کہ سکندر فنا ہو گیا مگر بلالؓ کو ابدی زندگی ملی۔",
+        "englishTranslation": "Iqbal! Whose love is this universal grace? The Roman perished, the Abyssinian has eternity.",
+        "difficultWords": [
+          {
+            "term": "فیضِ عام",
+            "meaningUrdu": "سب کے لیے عام فائدہ"
+          },
+          {
+            "term": "دوام",
+            "meaningUrdu": "ہمیشگی"
+          }
+        ]
+      }
+    ],
+    "reflectionQuestion": "How does the poet contrast the temporary nature of worldly power with the eternal legacy of spiritual devotion?",
+    "takeaway": "True greatness is not found in military conquest or worldly status, but in the spiritual light and universal message that transcends social and racial boundaries.",
+    "themes": [
+      "Spiritual vs Worldly Power",
+      "Equality in Islam",
+      "The Legacy of Bilal ibn Rabah",
+      "Transience of History"
+    ],
+    "historicalContext": {
+      "period": "1908 onwards",
+      "place": "Unknown",
+      "summaryUrdu": "یہ نظم بانگِ درا کے تیسرے حصے میں شامل ہے جو ۱۹۰۸ء کے بعد کی تخلیقات پر مشتمل ہے۔",
+      "summaryEnglish": "This poem is included in the third part of Bang-e-Dara, which consists of works written from 1908 onwards.",
+      "confidence": "likely",
+      "sourceNote": "Context derived from the collection title 'بانگِ درا · حصہ سوم (۱۹۰۸ء سے)'."
+    },
+    "editorialWarnings": [
+      "The interpretation of 'Roman' as Alexander is based on the poem's context but requires historical verification regarding the specific Western author alluded to.",
+      "The term 'احمر' is translated as 'red/fair' in the context of racial distinction, which is a standard literary interpretation but may vary in nuance.",
+      "The poem's specific date of composition is not provided, only the collection's publication period."
+    ]
+  }
+}

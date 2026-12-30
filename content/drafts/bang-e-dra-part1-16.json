@@ -1,0 +1,286 @@
+{
+  "schemaVersion": 1,
+  "id": "bang-e-dra-part1-16",
+  "status": "draft",
+  "generatedAt": "2026-12-30T04:55:41.046Z",
+  "generator": {
+    "provider": "google-gemini-ai-studio",
+    "model": "gemini-3.1-flash-lite"
+  },
+  "usage": {
+    "source": "generateContent.usageMetadata",
+    "inputTokens": 1026,
+    "cachedInputTokens": 0,
+    "outputTokens": 1738,
+    "thinkingTokens": 0,
+    "totalTokens": 2764
+  },
+  "cost": {
+    "currency": "USD",
+    "tier": "paid-standard",
+    "inputUsd": 0.0002565,
+    "uncachedInputUsd": 0.0002565,
+    "cachedInputUsd": 0,
+    "outputUsd": 0.002607,
+    "totalUsd": 0.0028634999999999997,
+    "rates": {
+      "inputPerMillionTokens": 0.25,
+      "cachedInputPerMillionTokens": 0.025,
+      "outputPerMillionTokens": 1.5,
+      "outputIncludesThinking": true
+    },
+    "pricingCheckedOn": "2026-06-25",
+    "pricingSourceUrl": "https://ai.google.dev/gemini-api/docs/pricing"
+  },
+  "source": {
+    "id": "bang-e-dra-part1-16",
+    "title": "صدائے درد",
+    "sourceUrl": "https://www.allamaiqbal.com/poetry.php?bookbup=22&conType=ur&lang=4&lang_code=ur&orderno=16",
+    "legacySourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bang/text/part01/16.htm",
+    "sequence": 16,
+    "section": {
+      "key": "part1",
+      "kind": "poem",
+      "collection": "بانگِ درا · حصہ اول (۱۹۰۵ء تک)"
+    },
+    "collection": "بانگِ درا · حصہ اول (۱۹۰۵ء تک)",
+    "sourceChecked": true,
+    "importStatus": "reviewed_against_iqbal_academy_html",
+    "reviewNotes": [
+      "Promoted from full-book Academy import for batch generation.",
+      "Generated explanation, translation, context, and word meanings still require editorial review before public use."
+    ],
+    "lineCount": 18,
+    "comparedLineCount": 18,
+    "verses": [
+      {
+        "lines": [
+          "جل رہا ہوں کل نہیں پڑتی کسی پہلو مجھے",
+          "ہاں ڈبو دے اے محیطِ آبِ گنگا تو مجھے"
+        ],
+        "stanza": 1
+      },
+      {
+        "lines": [
+          "سرزمیں اپنی قیامت کی نفاق انگیز ہے",
+          "وصل کیسا، یاں تو اک قُرب فراق آمیز ہے"
+        ],
+        "stanza": 1
+      },
+      {
+        "lines": [
+          "بدلے یک رنگی کے یہ ناآشنائی ہے غضب",
+          "ایک ہی خرمن کے دانوں میں جُدائی ہے غضب"
+        ],
+        "stanza": 1
+      },
+      {
+        "lines": [
+          "جس کے پھُولوں میں اخوّت کی ہوا آئی نہیں",
+          "اُس چمن میں کوئی لُطفِ نغمہ پیرائی نہیں"
+        ],
+        "stanza": 1
+      },
+      {
+        "lines": [
+          "لذّتِ قُربِ حقیقی پر مِٹا جاتا ہوں میں",
+          "اختلاطِ موجہ و ساحل سے گھبراتا ہوں میں"
+        ],
+        "stanza": 1
+      },
+      {
+        "lines": [
+          "دانۂ خرمن نما ہے شاعرِ معجزبیاں",
+          "ہو نہ خرمن ہی تو اس دانے کی ہستی پھر کہاں"
+        ],
+        "stanza": 2
+      },
+      {
+        "lines": [
+          "حُسن ہو کیا خود نما جب کوئی مائل ہی نہ ہو",
+          "شمع کو جلنے سے کیا مطلب جو محفل ہی نہ ہو"
+        ],
+        "stanza": 2
+      },
+      {
+        "lines": [
+          "ذوقِ گویائی خموشی سے بدلتا کیوں نہیں",
+          "میرے آئینے سے یہ جوہر نکلتا کیوں نہیں"
+        ],
+        "stanza": 2
+      },
+      {
+        "lines": [
+          "کب زباں کھولی ہماری لذّتِ گفتار نے!",
+          "پھُونک ڈالا جب چمن کو آتشِ پیکار نے"
+        ],
+        "stanza": 2
+      }
+    ],
+    "verification": {
+      "source": "Iqbal Academy Pakistan Unicode HTML",
+      "checkedOn": "2026-12-30",
+      "note": "Promoted from the full-book Academy import for batch generation."
+    }
+  },
+  "annotations": {
+    "verseAnnotations": [
+      {
+        "verseIndex": 0,
+        "explanationUrdu": "شاعر اپنی بے چینی اور اضطراب کا اظہار کر رہا ہے۔ وہ گنگا کے پانی میں ڈوب کر اپنی جلن اور تکلیف سے نجات پانے کی خواہش ظاہر کرتا ہے۔",
+        "englishTranslation": "I am burning and find no rest in any position; yes, oh ocean of the Ganges water, drown me.",
+        "difficultWords": [
+          {
+            "term": "محیط",
+            "meaningUrdu": "گھیرنے والا، سمندر"
+          },
+          {
+            "term": "کل",
+            "meaningUrdu": "چین، سکون"
+          }
+        ]
+      },
+      {
+        "verseIndex": 1,
+        "explanationUrdu": "شاعر اپنی سرزمین کے حالات پر افسوس کر رہا ہے جہاں لوگوں کے درمیان شدید نفاق اور دوری پائی جاتی ہے۔ یہاں قربت میں بھی جدائی کا احساس ہے۔",
+        "englishTranslation": "Our land is terribly prone to discord; what union, here even closeness is mixed with separation.",
+        "difficultWords": [
+          {
+            "term": "نفاق انگیز",
+            "meaningUrdu": "پھوٹ ڈالنے والی"
+          },
+          {
+            "term": "فراق آمیز",
+            "meaningUrdu": "جدائی سے بھری ہوئی"
+          }
+        ]
+      },
+      {
+        "verseIndex": 2,
+        "explanationUrdu": "ایک ہی قوم یا گروہ کے لوگوں میں باہمی دوری اور ناواقفیت کا ہونا ایک افسوسناک صورتحال ہے۔",
+        "englishTranslation": "This unfamiliarity in place of unity is a calamity; it is a calamity that there is separation among the grains of the same harvest.",
+        "difficultWords": [
+          {
+            "term": "یک رنگی",
+            "meaningUrdu": "اتحاد، یکجہتی"
+          },
+          {
+            "term": "خرمن",
+            "meaningUrdu": "اناج کا ڈھیر، فصل"
+          }
+        ]
+      },
+      {
+        "verseIndex": 3,
+        "explanationUrdu": "شاعر کہتا ہے کہ جس معاشرے میں بھائی چارے کی فضا نہ ہو، وہاں فن اور شاعری کی لطافت بھی ختم ہو جاتی ہے۔",
+        "englishTranslation": "In that garden where the breeze of brotherhood has not come, there is no pleasure in singing.",
+        "difficultWords": [
+          {
+            "term": "اخوّت",
+            "meaningUrdu": "بھائی چارہ"
+          },
+          {
+            "term": "نغمہ پیرائی",
+            "meaningUrdu": "گانا، نغمہ سرائی"
+          }
+        ]
+      },
+      {
+        "verseIndex": 4,
+        "explanationUrdu": "شاعر حقیقی قربت کی لذت کا متلاشی ہے اور ظاہری یا سطحی میل ملاپ سے بیزار ہے۔",
+        "englishTranslation": "I am dying for the pleasure of true closeness; I am weary of the meeting of the wave and the shore.",
+        "difficultWords": [
+          {
+            "term": "اختلاط",
+            "meaningUrdu": "میل ملاپ"
+          },
+          {
+            "term": "موجہ",
+            "meaningUrdu": "چھوٹی لہر"
+          }
+        ]
+      },
+      {
+        "verseIndex": 5,
+        "explanationUrdu": "شاعر کا خیال ہے کہ شاعر کی اہمیت اس کے معاشرے یا قوم کے وجود سے وابستہ ہے۔ اگر قوم ہی نہ ہو تو شاعر کی انفرادیت بے معنی ہے۔",
+        "englishTranslation": "The miracle-speaking poet is like a grain of the harvest; if there is no harvest, then where is the existence of this grain?",
+        "difficultWords": [
+          {
+            "term": "معجزبیاں",
+            "meaningUrdu": "اعجاز بھری گفتگو کرنے والا"
+          },
+          {
+            "term": "خرمن نما",
+            "meaningUrdu": "فصل کی طرح دکھنے والا"
+          }
+        ]
+      },
+      {
+        "verseIndex": 6,
+        "explanationUrdu": "خوبصورتی اور فن کی قدر تبھی ہوتی ہے جب اسے دیکھنے یا سراہنے والا کوئی موجود ہو۔",
+        "englishTranslation": "What is the use of beauty showing itself when there is no one inclined towards it; what is the point of a candle burning if there is no audience?",
+        "difficultWords": [
+          {
+            "term": "خود نما",
+            "meaningUrdu": "اپنی نمائش کرنے والا"
+          },
+          {
+            "term": "مائل",
+            "meaningUrdu": "راغب، متوجہ"
+          }
+        ]
+      },
+      {
+        "verseIndex": 7,
+        "explanationUrdu": "شاعر اپنی خاموشی اور اپنے اندر چھپے ہوئے جوہر کے اظہار نہ ہونے پر حیران ہے۔",
+        "englishTranslation": "Why does the desire for speech not change into silence; why does this essence not emerge from my mirror?",
+        "difficultWords": [
+          {
+            "term": "ذوقِ گویائی",
+            "meaningUrdu": "بولنے کا شوق"
+          },
+          {
+            "term": "جوہر",
+            "meaningUrdu": "صلاحیت، خوبی"
+          }
+        ]
+      },
+      {
+        "verseIndex": 8,
+        "explanationUrdu": "جب معاشرے میں لڑائی جھگڑے اور تباہی پھیل جائے تو گفتگو کی لذت اور شاعری کا اثر ختم ہو جاتا ہے۔",
+        "englishTranslation": "When did our pleasure of speech open our tongues! When the fire of conflict burned the garden.",
+        "difficultWords": [
+          {
+            "term": "لذّتِ گفتار",
+            "meaningUrdu": "بات کرنے کا مزہ"
+          },
+          {
+            "term": "آتشِ پیکار",
+            "meaningUrdu": "لڑائی کی آگ"
+          }
+        ]
+      }
+    ],
+    "reflectionQuestion": "How does the poet connect the existence of the individual poet to the health of the collective society?",
+    "takeaway": "The poem emphasizes that individual expression and beauty lose their significance and vitality when the collective bond of brotherhood and unity is broken within a society.",
+    "themes": [
+      "Social discord",
+      "Brotherhood",
+      "The role of the poet",
+      "Existential anxiety"
+    ],
+    "historicalContext": {
+      "period": "1905ء تک",
+      "place": "Unknown",
+      "summaryUrdu": "یہ نظم بانگِ درا کے پہلے حصے میں شامل ہے جو ۱۹۰۵ء تک کی شاعری پر مشتمل ہے۔",
+      "summaryEnglish": "This poem is included in the first part of Bang-e-Dara, which contains poetry written up to 1905.",
+      "confidence": "likely",
+      "sourceNote": "Context derived from the collection title and metadata provided."
+    },
+    "editorialWarnings": [
+      "The interpretation of 'Ganga' as a symbol for purification or dissolution is a common literary reading but is not explicitly stated in the text.",
+      "The poem's specific historical or political inspiration is not documented in the provided metadata; interpretations regarding 'discord' remain general.",
+      "The translation of 'محیطِ آبِ گنگا' as 'ocean of the Ganges water' is literal; the geographical or symbolic intent requires further scholarly verification."
+    ]
+  }
+}

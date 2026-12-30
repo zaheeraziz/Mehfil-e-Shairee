@@ -1,0 +1,174 @@
+{
+  "schemaVersion": 1,
+  "id": "bang-e-dra-part3-zarifana-23",
+  "status": "draft",
+  "generatedAt": "2026-12-30T05:56:34.724Z",
+  "generator": {
+    "provider": "google-gemini-ai-studio",
+    "model": "gemini-3.1-flash-lite"
+  },
+  "usage": {
+    "source": "generateContent.usageMetadata",
+    "inputTokens": 848,
+    "cachedInputTokens": 0,
+    "outputTokens": 1038,
+    "thinkingTokens": 0,
+    "totalTokens": 1886
+  },
+  "cost": {
+    "currency": "USD",
+    "tier": "paid-standard",
+    "inputUsd": 0.000212,
+    "uncachedInputUsd": 0.000212,
+    "cachedInputUsd": 0,
+    "outputUsd": 0.0015570000000000002,
+    "totalUsd": 0.0017690000000000002,
+    "rates": {
+      "inputPerMillionTokens": 0.25,
+      "cachedInputPerMillionTokens": 0.025,
+      "outputPerMillionTokens": 1.5,
+      "outputIncludesThinking": true
+    },
+    "pricingCheckedOn": "2026-06-25",
+    "pricingSourceUrl": "https://ai.google.dev/gemini-api/docs/pricing"
+  },
+  "source": {
+    "id": "bang-e-dra-part3-zarifana-23",
+    "title": "محنت و سرمایہ دنیا میں صف آرا ہو گئے",
+    "sourceUrl": "https://www.allamaiqbal.com/poetry.php?bookbup=22&conType=ur&lang=4&lang_code=ur&orderno=194",
+    "legacySourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bang/text/part03/Zarifana/23.htm",
+    "sequence": 194,
+    "section": {
+      "key": "part3-zarifana",
+      "kind": "zarifana",
+      "collection": "بانگِ درا · حصہ سوم (۱۹۰۸ء سے) · ظریفانہ"
+    },
+    "collection": "بانگِ درا · حصہ سوم (۱۹۰۸ء سے) · ظریفانہ",
+    "sourceChecked": true,
+    "importStatus": "reviewed_against_iqbal_academy_html",
+    "reviewNotes": [
+      "Promoted from full-book Academy import for batch generation.",
+      "Generated explanation, translation, context, and word meanings still require editorial review before public use."
+    ],
+    "lineCount": 6,
+    "comparedLineCount": 6,
+    "verses": [
+      {
+        "lines": [
+          "محنت و سرمایہ دنیا میں صف آرا ہو گئے",
+          "دیکھئے ہوتا ہے کس کس کی تمنّاؤں کا خُون"
+        ]
+      },
+      {
+        "lines": [
+          "حکمت و تدبیر سے یہ فتنۂ آشوب خیز",
+          "ٹل نہیں سکتا، وَقَدْ کُنْتُمْ بِہٖ تَسْتَعْجِلُوْنْ،"
+        ]
+      },
+      {
+        "lines": [
+          "’کھُل گئے، یاجوج اور ماجوج کے لشکر تمام",
+          "چشمِ مسلم دیکھ لے تفسیرِ حرفِ ’یَنْسِلُوْنْ‘"
+        ]
+      }
+    ],
+    "verification": {
+      "source": "Iqbal Academy Pakistan Unicode HTML",
+      "checkedOn": "2026-12-30",
+      "note": "Promoted from the full-book Academy import for batch generation."
+    }
+  },
+  "annotations": {
+    "verseAnnotations": [
+      {
+        "verseIndex": 0,
+        "explanationUrdu": "اس شعر میں شاعر محنت کش طبقے اور سرمایہ دار طبقے کے درمیان کشمکش کی طرف اشارہ کر رہے ہیں۔ یہ دونوں قوتیں دنیا میں ایک دوسرے کے مقابل کھڑی ہیں، اور شاعر اس بات پر غور کر رہے ہیں کہ اس تصادم کے نتیجے میں کن لوگوں کی خواہشات اور امیدیں پامال ہوں گی۔",
+        "englishTranslation": "Labor and Capital have arrayed themselves against each other in the world; let us see whose desires are to be sacrificed.",
+        "difficultWords": [
+          {
+            "term": "محنت",
+            "meaningUrdu": "مشقت"
+          },
+          {
+            "term": "سرمایہ",
+            "meaningUrdu": "دولت"
+          },
+          {
+            "term": "صف آرا",
+            "meaningUrdu": "آمادہ جنگ"
+          },
+          {
+            "term": "تمنّاؤں",
+            "meaningUrdu": "خواہشات"
+          }
+        ]
+      },
+      {
+        "verseIndex": 1,
+        "explanationUrdu": "شاعر کہتے ہیں کہ یہ فتنہ اتنا شدید ہے کہ اسے محض عقل یا تدبیر سے نہیں ٹالا جا سکتا۔ مصرعِ ثانی میں قرآن پاک کی آیت کا حوالہ دیا گیا ہے، جو جلد بازی کرنے والوں کے انجام کی طرف اشارہ کرتی ہے۔",
+        "englishTranslation": "This turmoil-raising strife cannot be averted by wisdom and strategy, 'and you were indeed asking for it to be hastened'.",
+        "difficultWords": [
+          {
+            "term": "حکمت",
+            "meaningUrdu": "دانائی"
+          },
+          {
+            "term": "تدبیر",
+            "meaningUrdu": "منصوبہ بندی"
+          },
+          {
+            "term": "فتنۂ",
+            "meaningUrdu": "فساد"
+          },
+          {
+            "term": "آشوب خیز",
+            "meaningUrdu": "ہنگامہ خیز"
+          }
+        ]
+      },
+      {
+        "verseIndex": 2,
+        "explanationUrdu": "یہاں یاجوج و ماجوج کے ظہور کا استعارہ استعمال کیا گیا ہے، جو قیامت کی نشانیوں میں سے ہے۔ شاعر مسلمانوں کو متنبہ کر رہے ہیں کہ وہ اپنے دور کے حالات میں قرآن کی پیش گوئیوں کا عملی مشاہدہ کریں۔",
+        "englishTranslation": "The armies of Gog and Magog have all been released; let the eye of the Muslim see the interpretation of the word 'yansilun'.",
+        "difficultWords": [
+          {
+            "term": "یاجوج",
+            "meaningUrdu": "ایک قوم کا نام"
+          },
+          {
+            "term": "ماجوج",
+            "meaningUrdu": "ایک قوم کا نام"
+          },
+          {
+            "term": "لشکر",
+            "meaningUrdu": "فوج"
+          },
+          {
+            "term": "تفسیر",
+            "meaningUrdu": "وضاحت"
+          }
+        ]
+      }
+    ],
+    "reflectionQuestion": "How does the poet use historical and religious imagery to comment on the socio-economic conflicts of his time?",
+    "takeaway": "The poem highlights the inevitable clash between labor and capital, suggesting that such societal upheavals are deep-rooted and carry significant consequences for humanity.",
+    "themes": [
+      "Socio-economic conflict",
+      "Labor vs Capital",
+      "Religious symbolism",
+      "Social turmoil"
+    ],
+    "historicalContext": {
+      "period": "1908ء سے",
+      "place": "Unknown",
+      "summaryUrdu": "یہ نظم بانگِ درا کے تیسرے حصے میں شامل ہے جو ۱۹۰۸ء کے بعد کی تخلیقات پر مشتمل ہے۔",
+      "summaryEnglish": "This poem is included in the third part of Bang-e-Dara, which consists of works written from 1908 onwards.",
+      "confidence": "likely",
+      "sourceNote": "Context derived from the collection title and metadata provided in the source."
+    },
+    "editorialWarnings": [
+      "The interpretation of 'Gog and Magog' as a specific socio-economic group is a metaphorical reading and should not be taken as a literal theological claim.",
+      "The translation of the Quranic phrase is contextual and intended for literary understanding rather than theological exegesis."
+    ]
+  }
+}

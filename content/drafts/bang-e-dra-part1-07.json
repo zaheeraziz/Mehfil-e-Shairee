@@ -1,0 +1,344 @@
+{
+  "schemaVersion": 1,
+  "id": "bang-e-dra-part1-07",
+  "status": "draft",
+  "generatedAt": "2026-12-30T04:54:54.787Z",
+  "generator": {
+    "provider": "google-gemini-ai-studio",
+    "model": "gemini-3.1-flash-lite"
+  },
+  "usage": {
+    "source": "generateContent.usageMetadata",
+    "inputTokens": 1128,
+    "cachedInputTokens": 0,
+    "outputTokens": 1973,
+    "thinkingTokens": 0,
+    "totalTokens": 3101
+  },
+  "cost": {
+    "currency": "USD",
+    "tier": "paid-standard",
+    "inputUsd": 0.000282,
+    "uncachedInputUsd": 0.000282,
+    "cachedInputUsd": 0,
+    "outputUsd": 0.0029595,
+    "totalUsd": 0.0032415,
+    "rates": {
+      "inputPerMillionTokens": 0.25,
+      "cachedInputPerMillionTokens": 0.025,
+      "outputPerMillionTokens": 1.5,
+      "outputIncludesThinking": true
+    },
+    "pricingCheckedOn": "2026-06-25",
+    "pricingSourceUrl": "https://ai.google.dev/gemini-api/docs/pricing"
+  },
+  "source": {
+    "id": "bang-e-dra-part1-07",
+    "title": "ایک پہاڑ اور گلہری",
+    "subtitle": "ماخوذ از ایمرسن · بچوں کے لیے",
+    "sourceUrl": "https://www.allamaiqbal.com/poetry.php?bookbup=22&conType=ur&lang=4&lang_code=ur&orderno=7",
+    "legacySourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bang/text/part01/07.htm",
+    "sequence": 7,
+    "section": {
+      "key": "part1",
+      "kind": "poem",
+      "collection": "بانگِ درا · حصہ اول (۱۹۰۵ء تک)"
+    },
+    "collection": "بانگِ درا · حصہ اول (۱۹۰۵ء تک)",
+    "sourceChecked": true,
+    "importStatus": "reviewed_against_iqbal_academy_html",
+    "reviewNotes": [
+      "Promoted from full-book Academy import for batch generation.",
+      "Generated explanation, translation, context, and word meanings still require editorial review before public use."
+    ],
+    "lineCount": 24,
+    "comparedLineCount": 24,
+    "verses": [
+      {
+        "lines": [
+          "کوئی پہاڑ یہ کہتا تھا اک گلہری سے",
+          "تجھے ہو شرم تو پانی میں جا کے ڈوب مرے"
+        ],
+        "stanza": 1
+      },
+      {
+        "lines": [
+          "ذرا سی چیز ہے، اس پر غرور، کیا کہنا",
+          "یہ عقل اور یہ سمجھ، یہ شعور، کیا کہنا!"
+        ],
+        "stanza": 1
+      },
+      {
+        "lines": [
+          "خدا کی شان ہے ناچیز چیز بن بیٹھیں",
+          "جو بے شعور ہوں یوں باتمیز بن بیٹھیں"
+        ],
+        "stanza": 1
+      },
+      {
+        "lines": [
+          "تری بساط ہے کیا میری شان کے آگے",
+          "زمیں ہے پست مری آن بان کے آگے"
+        ],
+        "stanza": 1
+      },
+      {
+        "lines": [
+          "جو بات مجھ میں ہے، تجھ کو وہ ہے نصیب کہاں",
+          "بھلا پہاڑ کہاں، جانور غریب کہاں!"
+        ],
+        "stanza": 1
+      },
+      {
+        "lines": [
+          "کہا یہ سُن کے گلہری نے، مُنہ سنبھال ذرا",
+          "یہ کچّی باتیں ہیں دل سے انھیں نکال ذرا"
+        ],
+        "stanza": 2
+      },
+      {
+        "lines": [
+          "جو مَیں بڑی نہیں تیری طرح تو کیا پروا",
+          "نہیں ہے تُو بھی تو آخر مری طرح چھوٹا"
+        ],
+        "stanza": 2
+      },
+      {
+        "lines": [
+          "ہر ایک چیز سے پیدا خدا کی قدرت ہے",
+          "کوئی بڑا، کوئی چھوٹا، یہ اُس کی حکمت ہے"
+        ],
+        "stanza": 2
+      },
+      {
+        "lines": [
+          "بڑا جہان میں تجھ کو بنا دیا اُس نے",
+          "مجھے درخت پہ چڑھنا سِکھا دیا اُس نے"
+        ],
+        "stanza": 2
+      },
+      {
+        "lines": [
+          "قدم اُٹھانے کی طاقت نہیں ذرا تجھ میں",
+          "نِری بڑائی ہے، خوبی ہے اور کیا تجھ میں"
+        ],
+        "stanza": 2
+      },
+      {
+        "lines": [
+          "جو تُو بڑا ہے تو مجھ سا ہُنر دِکھا مجھ کو",
+          "یہ چھالیا ہی ذرا توڑ کر دِکھا مجھ کو"
+        ],
+        "stanza": 2
+      },
+      {
+        "lines": [
+          "نہیں ہے چیز نِکمّی کوئی زمانے میں",
+          "کوئی بُرا نہیں قُدرت کے کارخانے میں"
+        ],
+        "stanza": 2
+      }
+    ],
+    "verification": {
+      "source": "Iqbal Academy Pakistan Unicode HTML",
+      "checkedOn": "2026-12-30",
+      "note": "Promoted from the full-book Academy import for batch generation."
+    }
+  },
+  "annotations": {
+    "verseAnnotations": [
+      {
+        "verseIndex": 0,
+        "explanationUrdu": "پہاڑ گلہری کو حقارت کی نظر سے دیکھتا ہے اور اسے اپنی کم مائیگی پر شرمندہ ہونے کا طعنہ دیتا ہے۔",
+        "englishTranslation": "A mountain once said to a squirrel, 'If you have any shame, go and drown yourself in water.'",
+        "difficultWords": [
+          {
+            "term": "پہاڑ",
+            "meaningUrdu": "کوہ"
+          },
+          {
+            "term": "گلہری",
+            "meaningUrdu": "ایک چھوٹا جانور"
+          }
+        ]
+      },
+      {
+        "verseIndex": 1,
+        "explanationUrdu": "پہاڑ گلہری کی جسامت پر طنز کرتے ہوئے اس کی عقل و شعور کا مذاق اڑاتا ہے۔",
+        "englishTranslation": "What a thing, so tiny, and yet so proud! Such intellect, such understanding, such consciousness—how impressive!",
+        "difficultWords": [
+          {
+            "term": "غرور",
+            "meaningUrdu": "تکبر"
+          },
+          {
+            "term": "شعور",
+            "meaningUrdu": "سمجھ بوجھ"
+          }
+        ]
+      },
+      {
+        "verseIndex": 2,
+        "explanationUrdu": "پہاڑ اپنی بڑائی کے زعم میں گلہری کو ناچیز قرار دیتا ہے اور اس کے بولنے کو گستاخی سمجھتا ہے۔",
+        "englishTranslation": "It is God's glory that insignificant things start acting important, that those without sense start acting refined.",
+        "difficultWords": [
+          {
+            "term": "ناچیز",
+            "meaningUrdu": "حقیر"
+          },
+          {
+            "term": "باتمیز",
+            "meaningUrdu": "سلیقہ مند"
+          }
+        ]
+      },
+      {
+        "verseIndex": 3,
+        "explanationUrdu": "پہاڑ اپنی عظمت اور بلندی کا موازنہ گلہری کی کمزوری سے کرتا ہے۔",
+        "englishTranslation": "What is your worth before my grandeur? The earth is lowly before my majesty and pride.",
+        "difficultWords": [
+          {
+            "term": "بساط",
+            "meaningUrdu": "حیثیت"
+          },
+          {
+            "term": "آن بان",
+            "meaningUrdu": "شان و شوکت"
+          }
+        ]
+      },
+      {
+        "verseIndex": 4,
+        "explanationUrdu": "پہاڑ اپنی برتری کا دعویٰ کرتے ہوئے گلہری کو ایک معمولی جانور قرار دیتا ہے۔",
+        "englishTranslation": "The quality I possess, where would you find it? After all, where is a mountain, and where is a poor animal!",
+        "difficultWords": [
+          {
+            "term": "نصیب",
+            "meaningUrdu": "حصہ"
+          },
+          {
+            "term": "غریب",
+            "meaningUrdu": "بے بس"
+          }
+        ]
+      },
+      {
+        "verseIndex": 5,
+        "explanationUrdu": "گلہری پہاڑ کو جواب دیتی ہے کہ وہ اپنی زبان سنبھال کر بات کرے۔",
+        "englishTranslation": "Hearing this, the squirrel said, 'Mind your tongue! These are immature words, cast them out of your heart.'",
+        "difficultWords": [
+          {
+            "term": "مُنہ سنبھال",
+            "meaningUrdu": "احتیاط سے بولو"
+          },
+          {
+            "term": "کچّی",
+            "meaningUrdu": "ناپختہ"
+          }
+        ]
+      },
+      {
+        "verseIndex": 6,
+        "explanationUrdu": "گلہری کہتی ہے کہ جسامت کا چھوٹا ہونا کوئی عیب نہیں ہے۔",
+        "englishTranslation": "If I am not big like you, then what does it matter? You, too, are not small like me.",
+        "difficultWords": [
+          {
+            "term": "پروا",
+            "meaningUrdu": "فکر"
+          }
+        ]
+      },
+      {
+        "verseIndex": 7,
+        "explanationUrdu": "گلہری کائنات میں ہر چیز کی تخلیق کے پیچھے خدا کی حکمت بیان کرتی ہے۔",
+        "englishTranslation": "God's power is evident in every single thing; that one is big and another small is His wisdom.",
+        "difficultWords": [
+          {
+            "term": "قدرت",
+            "meaningUrdu": "طاقت"
+          },
+          {
+            "term": "حکمت",
+            "meaningUrdu": "دانائی"
+          }
+        ]
+      },
+      {
+        "verseIndex": 8,
+        "explanationUrdu": "گلہری کہتی ہے کہ خدا نے پہاڑ کو بلندی دی تو اسے درخت پر چڑھنے کا ہنر دیا۔",
+        "englishTranslation": "He made you big in the world, and He taught me how to climb a tree.",
+        "difficultWords": [
+          {
+            "term": "جہان",
+            "meaningUrdu": "دنیا"
+          }
+        ]
+      },
+      {
+        "verseIndex": 9,
+        "explanationUrdu": "گلہری پہاڑ کی ساکت حالت پر طنز کرتی ہے کہ اس میں حرکت کرنے کی طاقت نہیں ہے۔",
+        "englishTranslation": "You do not have the strength to take a single step; it is mere size, what other quality is in you?",
+        "difficultWords": [
+          {
+            "term": "نِری",
+            "meaningUrdu": "صرف"
+          },
+          {
+            "term": "بڑائی",
+            "meaningUrdu": "بڑا ہونا"
+          }
+        ]
+      },
+      {
+        "verseIndex": 10,
+        "explanationUrdu": "گلہری پہاڑ کو چیلنج کرتی ہے کہ وہ اس جیسا چھوٹا سا کام کر کے دکھائے۔",
+        "englishTranslation": "If you are big, then show me a skill like mine; show me by breaking this nut.",
+        "difficultWords": [
+          {
+            "term": "ہُنر",
+            "meaningUrdu": "کمال"
+          },
+          {
+            "term": "چھالیا",
+            "meaningUrdu": "سُپاری"
+          }
+        ]
+      },
+      {
+        "verseIndex": 11,
+        "explanationUrdu": "گلہری اس بات پر زور دیتی ہے کہ کائنات میں کوئی بھی چیز بے کار نہیں ہے۔",
+        "englishTranslation": "There is nothing useless in the world; there is nothing bad in the factory of nature.",
+        "difficultWords": [
+          {
+            "term": "نِکمّی",
+            "meaningUrdu": "بے کار"
+          },
+          {
+            "term": "کارخانے",
+            "meaningUrdu": "فیکٹری"
+          }
+        ]
+      }
+    ],
+    "reflectionQuestion": "How does the squirrel's perspective challenge the traditional definition of 'greatness' in this poem?",
+    "takeaway": "Every creature, regardless of size or status, possesses unique qualities and a specific purpose within the natural order.",
+    "themes": [
+      "Humility",
+      "Nature",
+      "Divine Wisdom",
+      "Equality"
+    ],
+    "historicalContext": {
+      "period": "1905ء تک",
+      "place": "Unknown",
+      "summaryUrdu": "یہ نظم بانگِ درا کے پہلے حصے میں شامل ہے جو ۱۹۰۵ء تک کی تخلیقات پر مشتمل ہے۔ یہ ایمرسن کی ایک نظم سے ماخوذ ہے۔",
+      "summaryEnglish": "This poem is included in the first part of Bang-e-Dara, which contains works up to 1905. It is adapted from a poem by Emerson.",
+      "confidence": "likely",
+      "sourceNote": "Context derived from the collection title and subtitle provided in the source metadata."
+    },
+    "editorialWarnings": [
+      "The poem is noted as being adapted from Emerson; the extent of the adaptation is not detailed in the source.",
+      "The interpretation of the squirrel's character as a symbol for the common man is a common literary reading but is not explicitly stated in the text."
+    ]
+  }
+}

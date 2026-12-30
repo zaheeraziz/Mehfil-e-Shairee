@@ -1,0 +1,195 @@
+{
+  "schemaVersion": 1,
+  "id": "bang-e-dra-part3-ghazal-07",
+  "status": "draft",
+  "generatedAt": "2026-12-30T05:50:40.969Z",
+  "generator": {
+    "provider": "google-gemini-ai-studio",
+    "model": "gemini-3.1-flash-lite"
+  },
+  "usage": {
+    "source": "generateContent.usageMetadata",
+    "inputTokens": 897,
+    "cachedInputTokens": 0,
+    "outputTokens": 1336,
+    "thinkingTokens": 0,
+    "totalTokens": 2233
+  },
+  "cost": {
+    "currency": "USD",
+    "tier": "paid-standard",
+    "inputUsd": 0.00022425,
+    "uncachedInputUsd": 0.00022425,
+    "cachedInputUsd": 0,
+    "outputUsd": 0.0020039999999999997,
+    "totalUsd": 0.0022282499999999998,
+    "rates": {
+      "inputPerMillionTokens": 0.25,
+      "cachedInputPerMillionTokens": 0.025,
+      "outputPerMillionTokens": 1.5,
+      "outputIncludesThinking": true
+    },
+    "pricingCheckedOn": "2026-06-25",
+    "pricingSourceUrl": "https://ai.google.dev/gemini-api/docs/pricing"
+  },
+  "source": {
+    "id": "bang-e-dra-part3-ghazal-07",
+    "title": "تہِ دام بھی غزل آشنا رہے طائرانِ چمن تو کیا",
+    "sourceUrl": "https://www.allamaiqbal.com/poetry.php?bookbup=22&conType=ur&lang=4&lang_code=ur&orderno=170",
+    "legacySourceUrl": "https://www.allamaiqbal.com/works/poetry/urdu/bang/text/part03/Ghazals/07.htm",
+    "sequence": 170,
+    "section": {
+      "key": "part3-ghazal",
+      "kind": "ghazal",
+      "collection": "بانگِ درا · حصہ سوم (۱۹۰۸ء سے) · غزلیات"
+    },
+    "collection": "بانگِ درا · حصہ سوم (۱۹۰۸ء سے) · غزلیات",
+    "sourceChecked": true,
+    "importStatus": "reviewed_against_iqbal_academy_html",
+    "reviewNotes": [
+      "Promoted from full-book Academy import for batch generation.",
+      "Generated explanation, translation, context, and word meanings still require editorial review before public use."
+    ],
+    "lineCount": 8,
+    "comparedLineCount": 8,
+    "verses": [
+      {
+        "lines": [
+          "تہِ دام بھی غزل آشنا رہے طائرانِ چمن تو کیا",
+          "جو فغاں دلوں میں تڑپ رہی تھی، نوائے زیرِ لبی رہی"
+        ]
+      },
+      {
+        "lines": [
+          "ترا جلوہ کچھ بھی تسلّیِ دلِ ناصبور نہ کر سکا",
+          "وہی گریۂ سحَری رہا، وہی آہِ نیم شبی رہی"
+        ]
+      },
+      {
+        "lines": [
+          "نہ خدا رہا نہ صنَم رہے، نہ رقیبِ دَیر و حرم رہے",
+          "نہ رہی کہیں اسَدُ اللّہی، نہ کہیں ابولہَبی رہی"
+        ]
+      },
+      {
+        "lines": [
+          "مرا ساز اگرچہ ستم رسیدۂ زخمہ ہائے عجم رہا",
+          "وہ شہیدِ ذوقِ وفا ہوں مَیں کہ نوا مری عَربی رہی"
+        ]
+      }
+    ],
+    "verification": {
+      "source": "Iqbal Academy Pakistan Unicode HTML",
+      "checkedOn": "2026-12-30",
+      "note": "Promoted from the full-book Academy import for batch generation."
+    }
+  },
+  "annotations": {
+    "verseAnnotations": [
+      {
+        "verseIndex": 0,
+        "explanationUrdu": "شاعر کہتا ہے کہ باغ کے پرندے جال میں پھنس کر بھی گانے کی عادت نہیں چھوڑتے۔ اسی طرح انسان کی دلی کیفیات اور جذبات مشکل حالات میں بھی دبے ہوئے الفاظ یا خاموش فریاد کی صورت میں موجود رہتے ہیں۔",
+        "englishTranslation": "If the birds of the garden remain familiar with song even under the net, what of it? The lament that was quivering in the hearts remained a low-voiced melody.",
+        "difficultWords": [
+          {
+            "term": "تہِ دام",
+            "meaningUrdu": "جال کے نیچے"
+          },
+          {
+            "term": "طائرانِ چمن",
+            "meaningUrdu": "باغ کے پرندے"
+          },
+          {
+            "term": "فغاں",
+            "meaningUrdu": "فریاد"
+          },
+          {
+            "term": "نوائے زیرِ لبی",
+            "meaningUrdu": "دبی ہوئی آواز"
+          }
+        ]
+      },
+      {
+        "verseIndex": 1,
+        "explanationUrdu": "محبوب کا جلوہ یا ظاہری حسن بے چین دل کو سکون نہ دے سکا۔ شاعر کا کہنا ہے کہ اس کی کیفیت وہی رہی یعنی صبح کا رونا اور رات کی آہ و زاری برقرار رہی۔",
+        "englishTranslation": "Your manifestation could not provide any solace to the impatient heart; the same morning weeping remained, the same midnight sigh remained.",
+        "difficultWords": [
+          {
+            "term": "تسلّیِ دلِ ناصبور",
+            "meaningUrdu": "بے چین دل کا سکون"
+          },
+          {
+            "term": "گریۂ سحَری",
+            "meaningUrdu": "صبح کا رونا"
+          },
+          {
+            "term": "آہِ نیم شبی",
+            "meaningUrdu": "آدھی رات کی آہ"
+          }
+        ]
+      },
+      {
+        "verseIndex": 2,
+        "explanationUrdu": "یہ شعر مذہبی اور روایتی کشمکش کی نفی کرتا ہے۔ شاعر کے نزدیک نہ خدا کی پہچان رہی نہ بتوں کی، اور نہ ہی دیر و حرم کے جھگڑے باقی رہے۔ اسد اللہی (حضرت علیؓ کی نسبت) اور ابولہبی (کفر کی علامت) کے امتیازات ختم ہو چکے ہیں۔",
+        "englishTranslation": "Neither God remained nor idols remained, nor did the rivals of the temple and the sanctuary remain; neither remained the Asad-Ullahi anywhere, nor did Abu-Lahabi remain anywhere.",
+        "difficultWords": [
+          {
+            "term": "صنَم",
+            "meaningUrdu": "بت"
+          },
+          {
+            "term": "رقیبِ دَیر و حرم",
+            "meaningUrdu": "مندر اور مسجد کے جھگڑے"
+          },
+          {
+            "term": "اسَدُ اللّہی",
+            "meaningUrdu": "اللہ کا شیر (حضرت علیؓ کی نسبت)"
+          },
+          {
+            "term": "ابولہَبی",
+            "meaningUrdu": "ابو لہب سے منسوب (کفر کی علامت)"
+          }
+        ]
+      },
+      {
+        "verseIndex": 3,
+        "explanationUrdu": "شاعر اپنے کلام کے بارے میں کہتا ہے کہ اگرچہ اس پر عجمی اثرات اور ستم ہوئے، لیکن اس کی روح اور ذوقِ وفا خالص عربی یعنی اسلامی اقدار سے جڑا رہا۔",
+        "englishTranslation": "Although my instrument remained a victim of the plectrum of Ajam, I am such a martyr of the taste of loyalty that my melody remained Arabic.",
+        "difficultWords": [
+          {
+            "term": "ستم رسیدۂ",
+            "meaningUrdu": "ظلم کا مارا ہوا"
+          },
+          {
+            "term": "زخمہ ہائے عجم",
+            "meaningUrdu": "عجم کے ساز بجانے کے آلات"
+          },
+          {
+            "term": "شہیدِ ذوقِ وفا",
+            "meaningUrdu": "وفا کے ذوق میں قربان ہونے والا"
+          }
+        ]
+      }
+    ],
+    "reflectionQuestion": "How does the poet reconcile the influence of 'Ajam' (Persian/non-Arab traditions) with his 'Arabic' (Islamic/original) identity in the final verse?",
+    "takeaway": "The poem explores themes of persistent inner expression despite external constraints, the failure of superficial beauty to soothe an impatient heart, and the transcendence of traditional religious divisions.",
+    "themes": [
+      "Resilience",
+      "Spiritual restlessness",
+      "Identity",
+      "Cultural synthesis"
+    ],
+    "historicalContext": {
+      "period": "1908 onwards",
+      "place": "Unknown",
+      "summaryUrdu": "یہ کلام بانگِ درا کے تیسرے حصے میں شامل ہے جو ۱۹۰۸ء کے بعد کی تخلیقات پر مبنی ہے۔",
+      "summaryEnglish": "This poem is part of the third section of Bang-e-Dara, which consists of works written from 1908 onwards.",
+      "confidence": "likely",
+      "sourceNote": "Context derived from the collection title and metadata provided by Iqbal Academy Pakistan."
+    },
+    "editorialWarnings": [
+      "The interpretation of 'Asad-Ullahi' and 'Abu-Lahabi' as the dissolution of religious binaries is a thematic reading and may be subject to theological debate.",
+      "The distinction between 'Ajam' and 'Arabic' in the final verse is a metaphorical claim by the poet regarding his poetic identity and should not be taken as a literal historical statement."
+    ]
+  }
+}
