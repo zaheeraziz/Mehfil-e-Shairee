@@ -5,6 +5,8 @@ const CONFIG = {
   senderName: "Mehfil-e-Shairee",
   deliveryHour: 7,
   timezone: "America/Chicago",
+  // Announced start of the next book. No poem is sent before this date (yyyy-MM-dd, in the timezone above).
+  nextBookStartDate: "2027-01-01",
   sourceUrl: "https://www.allamaiqbal.com/works/poetry/urdu/bal/text/part02/40.htm",
   ownerReceivesDailyEmail: true,
   statusReportRecipient: "",
@@ -133,6 +135,15 @@ function sendDailyReading() {
     ensureReadingQueueSheetCurrent_();
   } catch (error) {
     console.error(`Reading queue refresh failed: ${error.message}`);
+  }
+  if (Utilities.formatDate(new Date(), CONFIG.timezone, "yyyy-MM-dd") < CONFIG.nextBookStartDate) {
+    console.log(`No poem sent. The next book starts on ${CONFIG.nextBookStartDate}.`);
+    try {
+      sendStatusReport_({ event: "manual-status" });
+    } catch (error) {
+      console.error(`Status report failed: ${error.message}`);
+    }
+    return;
   }
   const sentIds = getSentReadingIds_();
   const readings = getApprovedReadings_();
